@@ -1,0 +1,192 @@
+{
+  "robots": "inherit",
+  "seo_title": "Whole-House Ventilation Versus a Window | Why Homes Behave",
+  "meta_description": "A whole-house system is described as a consistent supply of outdoor air that dilutes indoor air. A window is opened when someone chooses, and only while it is open.",
+  "h1": "How Is Whole-House Ventilation Different from a Window?",
+  "dek": "Both can bring outdoor air indoors. Only one of them is described as doing it in a steady amount, and many houses do not have that system at all.",
+  "answer_first": "ENERGY STAR says a whole-house fresh-air system delivers a consistent amount of outdoor air and dilutes indoor contaminants. That page is about certified homes, and it also says cooking and bathing need their own outdoor exhaust because they emit humidity. EPA tells households without that equipment to open a window or run a fan while showering, and to exhaust or open windows while cooking. A window moves air only when it is open and only as weather and people allow. It is not the same device as a designed fresh-air system, and opening it is not automatically drying.",
+  "claim_ids": [
+    "WHV-01",
+    "WHV-02",
+    "WHV-03"
+  ],
+  "source_ids": [
+    "ESTAR-IAQ",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "WHV-01",
+      "text": "A whole-house fresh-air system delivers a consistent amount of outdoor air and dilutes contaminants.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ],
+      "supports": "ENERGY STAR states that for certified homes.",
+      "limitations": "Many existing houses do not have the system, so the result should not be assumed."
+    },
+    {
+      "claim_id": "WHV-02",
+      "text": "EPA offers an open window as a way to ventilate while showering or cooking, not as a whole-house system.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "The brief guide names the window in those activities.",
+      "limitations": "It does not claim the window is equivalent to a designed fresh-air system."
+    },
+    {
+      "claim_id": "WHV-03",
+      "text": "Opening a window does not reliably dry a house, because outdoor air can be the wetter air.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ESTAR-IAQ",
+        "EPA-MOLD"
+      ],
+      "supports": "EPA pairs ventilation with dehumidification and warns against adding moisture; ENERGY STAR treats bath exhaust, not dilution alone, as the humidity control.",
+      "limitations": "On a dry day a window can help. These pages do not define that day with a number."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-IAQ",
+      "title": "Indoor Air Quality Features",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/newhomes/features-benefits/indoor-air-quality-features",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR says a whole-house fresh-air system delivers a consistent amount of outdoor air and dilutes indoor contaminants. Cooking emits humidity and other pollutants, and the U.S. Department of Energy recommends a vented range hood whenever an oven or range is used. Hot, humid air from baths and showers can raise indoor humidity and may lead to mold; bathroom exhaust should vent outdoors.",
+      "limitations": "The page describes features of ENERGY STAR certified homes. Many existing houses do not have these fans or a whole-house system, so the same result should not be assumed."
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "EPA says to keep indoor relative humidity below 60 percent, ideally 30 to 50 percent; dry wet materials within 24–48 hours; treat condensation on windows, walls, or pipes as a sign to dry the surface and reduce the moisture source; run a bathroom fan or open a window when showering; exhaust or open windows when cooking or using a dishwasher; vent clothes dryers outdoors where possible; and use air conditioners or dehumidifiers when needed. It also says covering cold-water pipes with insulation helps prevent condensation, and that more air movement can help.",
+      "limitations": "This is general public guidance. It does not inspect a house, identify whether a stain is a leak, or give medical advice."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "consistent",
+      "text": "Consistency is the difference the page names"
+    },
+    {
+      "type": "paragraph",
+      "text": "The certified-home feature is a system that delivers a consistent amount of outdoor air. Dilution is the stated purpose: indoor contaminants are mixed with outdoor air and their concentration falls. A window can do a version of mixing, but only during the hours someone leaves it open, and the amount changes with wind and with how wide it is. ENERGY STAR does not call a window a whole-house system."
+    },
+    {
+      "type": "source_note",
+      "text": "The page is about certified homes. Existing houses often lack the system.",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exhaust",
+      "text": "Humidity sources want exhaust, not just dilution"
+    },
+    {
+      "type": "paragraph",
+      "text": "The same ENERGY STAR page says cooking emits humidity and other pollutants, and that the Department of Energy recommends a vented range hood whenever the oven or range is used. Bath and shower air can raise indoor humidity and may lead to mold; bathroom exhaust should vent outdoors. Diluting the whole house does not replace capturing steam at the stove or the shower. EPA’s version for an ordinary home is the same split: a bath fan or window during a shower, and exhaust or windows during cooking."
+    },
+    {
+      "type": "source_note",
+      "text": "Source exhaust and whole-house dilution are different jobs.",
+      "source_ids": [
+        "ESTAR-IAQ",
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-drying",
+      "text": "An open window is not a dehumidifier"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA says to use an air conditioner or dehumidifier when humidity is high, and to ventilate in ways that do not simply import wetter air. A window on a humid afternoon can raise the indoor dew point while it dilutes odors. A whole-house system that brings that same outdoor air in will also bring its moisture. Neither page claims that “more ventilation” always means “drier house.”"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-you-have",
+      "text": "Start from the equipment that is actually there"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many houses have windows and a bath fan, and no whole-house system. EPA’s instructions are usable there. Pretending an occasional open window meets the certified-home description invents a consistency the window does not have. Pretending a fresh-air system removes shower steam by itself invents an exhaust the page located at the bathroom fan, ducted outdoors."
+    },
+    {
+      "type": "table",
+      "caption": "Window versus designed ventilation",
+      "headers": [
+        "Feature",
+        "Whole-house system, as described",
+        "Window, as EPA uses it"
+      ],
+      "rows": [
+        [
+          "Outdoor air",
+          "A consistent amount, in certified homes",
+          "Only while open, amount uncontrolled"
+        ],
+        [
+          "Purpose named",
+          "Dilute indoor contaminants",
+          "A stand-in when showering or cooking"
+        ],
+        [
+          "Shower humidity",
+          "Still wants a bath fan outdoors",
+          "Can be the stand-in EPA allows"
+        ],
+        [
+          "Humid weather",
+          "Can import outdoor moisture",
+          "Can import outdoor moisture"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Use outdoor-vented exhaust at the stove and the shower even if a fresh-air system exists.",
+        "Treat a window as occasional air exchange, not as a steady system.",
+        "Do not open windows for drying when the outdoor air is the wetter air.",
+        "Do not assume an existing house has the certified-home equipment."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Dilution is not source control",
+      "text": "Spreading bathroom vapor through the house lowers the concentration in the bathroom and raises it everywhere else. Exhaust outdoors removes it."
+    }
+  ],
+  "related_articles": [
+    "how-does-ventilation-remove-indoor-moisture",
+    "why-can-a-tight-house-stay-humid",
+    "why-does-a-bathroom-fan-clear-a-fogged-mirror"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "WHOLE-HOUSE-VS-WINDOW",
+  "locale": "en-US",
+  "slug": "how-is-whole-house-ventilation-different-from-a-window",
+  "translation_of": "WHOLE-HOUSE-VS-WINDOW",
+  "topic_id": "heat-airflow"
+}

@@ -1,0 +1,192 @@
+{
+  "robots": "inherit",
+  "seo_title": "把結露擦掉，窗戶的問題就解決了嗎？｜住宅現象研究室",
+  "meta_description": "擦拭只移走一次液體。美國環保署說要降低水分來源。CDC 說黴菌跟著留下來的水。",
+  "h1": "把結露擦掉，就算解決濕窗戶了嗎？",
+  "dek": "抹布拿走已經形成的水。它不改變房間的露點，也不改變玻璃的溫度。",
+  "answer_first": "擦拭是美國環保署指示裡「弄乾濕表面」的那一半。另一半是降低水分來源。如果淋浴、煮飯或加濕器讓空氣持續潮濕，水膜會回來。CDC 補充，材料一直濕著可能長黴，所以把窗台留成潮的擦法是不完整的。",
+  "claim_ids": [
+    "WIP-01",
+    "WIP-02",
+    "WIP-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD",
+    "CDC-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "WIP-01",
+      "text": "弄乾表面只是美國環保署結露指示的一半。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "美國環保署說弄乾表面並降低水分來源。",
+      "limitations": "它不禁止擦拭；它加上第二步。"
+    },
+    {
+      "claim_id": "WIP-02",
+      "text": "留下來的水分是黴菌使用的東西。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "CDC-MOLD"
+      ],
+      "supports": "CDC 說黴菌長在有水分處，並在 24 到 48 小時內弄乾。",
+      "limitations": "被擦乾且完全乾燥的窗台，沒有被描述成黴菌場所。"
+    },
+    {
+      "claim_id": "WIP-03",
+      "text": "如果玻璃仍比仍然潮濕的空氣的露點更冷，水膜會回來。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "這把美國環保署的降低來源建議，和濕度仍高時結露會再出現的事實合在一起。",
+      "limitations": "美國環保署沒有公布玻璃溫度表。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國環保署建議室內相對濕度低於 60%，理想是 30% 到 50%；漏水或濺濕後於 24 到 48 小時內弄乾；窗、牆或管線出現結露時應擦乾表面並降低水氣來源；淋浴時開浴室排風扇或窗戶；煮飯或使用洗碗機時排氣或開窗；乾衣機盡可能排到室外；必要時使用冷氣或除濕機。該頁也說明為冷水管加裝保溫可幫助減少結露，並可在可行時增加空氣流動。",
+      "limitations": "這是給一般民眾的說明，不能代替房屋檢查，也不能判定污漬是否為漏水，或提供醫療建議。"
+    },
+    {
+      "source_id": "CDC-MOLD",
+      "title": "Mold",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "source_type": "Public-health guidance",
+      "url": "https://www.cdc.gov/mold-health/about/index.html",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國疾病管制與預防中心說明黴菌生長在有水分的地方，包括漏水周圍或淹水之後；它可長在紙、木材、石膏板、地毯與織物上。室內濕度應盡量保持偏低，全天不高於 50%，必要時用冷氣或除濕機。清理黴菌的同時必須處理水分問題。淹水後應在 24 到 48 小時內弄乾。",
+      "limitations": "這是與健康相關的清理與預防說明，不是針對單一建築的診斷，也不是施工規範。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "half",
+      "text": "弄乾是必要的，但不是充分的"
+    },
+    {
+      "type": "paragraph",
+      "text": "美國環保署說看到結露時，要趕快弄乾表面並降低水分來源。毛巾做了第一個動詞。排風扇、少用加濕器、乾衣機外排做第二個。跳過第二個，就是同一片玻璃早上又濕的原因。"
+    },
+    {
+      "type": "source_note",
+      "text": "美國環保署把弄乾和降低來源配在一起。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sill",
+      "text": "留在窗框上的水仍然是水"
+    },
+    {
+      "type": "paragraph",
+      "text": "CDC 說黴菌長在水分留下的地方，包括木材和灰塵，淹水或漏水後應在 24 到 48 小時內弄乾。把水擦到木材上而不是擦離木材，等於讓那個時鐘繼續走。目標是材料變乾，不是十分鐘的視線。"
+    },
+    {
+      "type": "source_note",
+      "text": "CDC 的乾燥窗口適用於一直濕著的材料。",
+      "source_ids": [
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "returns",
+      "text": "水膜回來是有物理原因的"
+    },
+    {
+      "type": "paragraph",
+      "text": "只要玻璃比露點冷，新的水氣就會變成新的液體。擦拭沒有把玻璃變暖，也沒有把水氣移出房間。美國環保署的濕度範圍——低於 60%，理想 30% 到 50%——才是讓水膜比較不會回來的條件。"
+    },
+    {
+      "type": "source_note",
+      "text": "美國環保署的濕度範圍是擦完之後的預防步驟。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "when-wipe",
+      "text": "擦拭仍然重要的時候"
+    },
+    {
+      "type": "paragraph",
+      "text": "擦的目的是不讓水停在窗扇角落。然後改變水分。如果只做一件，這些機構的文字說水分問題還在。"
+    },
+    {
+      "type": "table",
+      "caption": "擦拭與改變空氣",
+      "headers": [
+        "動作",
+        "現在移走液體",
+        "阻止下一層水膜"
+      ],
+      "rows": [
+        [
+          "用毛巾擦玻璃",
+          "是",
+          "否"
+        ],
+        [
+          "淋浴時排氣",
+          "間接，藉由降低水氣",
+          "若玻璃高於新露點，是"
+        ],
+        [
+          "兩件都做",
+          "是",
+          "比較可能"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "把窗台弄乾，不只是把視線弄乾。",
+        "如果每天早上窗戶都濕，就降低加濕器。",
+        "讓浴室和廚房排氣接到室外。",
+        "不要期望一塊布能取代比露點更冷的表面。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "擦拭是整理，不是修復",
+      "text": "如果水在玻璃夾層裡，或乾季仍從窗框接縫流出，室內結露的擦拭建議解釋不了那條路徑。"
+    }
+  ],
+  "related_articles": [
+    "why-do-windows-get-condensation-on-the-inside",
+    "why-can-windows-be-wet-when-the-room-feels-dry",
+    "can-condensation-lead-to-mold-growth"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "WIPING-CONDENSATION",
+  "locale": "zh-TW",
+  "slug": "does-wiping-condensation-solve-a-wet-window",
+  "translation_of": "WIPING-CONDENSATION",
+  "topic_id": "condensation"
+}

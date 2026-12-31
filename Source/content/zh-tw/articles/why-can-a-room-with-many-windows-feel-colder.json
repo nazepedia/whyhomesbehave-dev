@@ -1,0 +1,194 @@
+{
+  "content_id": "why-can-a-room-with-many-windows-feel-colder",
+  "locale": "zh-TW",
+  "slug": "why-can-a-room-with-many-windows-feel-colder",
+  "translation_of": "why-can-a-room-with-many-windows-feel-colder",
+  "topic_id": "heat-airflow",
+  "seo_title": "為什麼窗戶多的房間感覺比較冷？｜住宅現象研究室",
+  "meta_description": "窗戶多的房間可能因玻璃表面溫度較低、熱傳及冷窗輻射效應而感到偏冷；窗戶性能與氣密也會影響結果。",
+  "h1": "為什麼窗戶多的房間感覺比較冷？",
+  "dek": "人的冷熱感不只取決於空氣溫度，也受到窗戶等周圍表面溫度與氣流影響。",
+  "answer_first": "窗戶多的房間可能因窗面比室內其他表面冷，增加熱量向窗戶方向散失，並形成不均勻輻射環境；窗戶氣密與玻璃性能也會影響體感。",
+  "claim_ids": [
+    "C5-01",
+    "C5-02",
+    "C5-03"
+  ],
+  "source_ids": [
+    "S-WINDOW-ASHRAE",
+    "S-WINDOW-DOE",
+    "S-WINDOW-HEAT"
+  ],
+  "claims": [
+    {
+      "claim_id": "C5-01",
+      "text": "窗戶的玻璃與框體是建築外殼的一部分，會透過傳導、對流與輻射等機制與室外交換熱量；窗戶性能與面積會影響室內熱環境。",
+      "source_ids": [
+        "S-WINDOW-DOE",
+        "S-WINDOW-HEAT"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C5-02",
+      "text": "冬季若窗戶內表面明顯比室內其他表面冷，人體會面對不均勻的輻射環境，即使空氣溫度讀數看似足夠，仍可能感到偏冷或不舒服。",
+      "source_ids": [
+        "S-WINDOW-ASHRAE"
+      ],
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C5-03",
+      "text": "雙層或三層玻璃、低輻射鍍膜與隔熱窗框等設計可降低窗戶熱傳，並有助於提高室內表面溫度與舒適度。",
+      "source_ids": [
+        "S-WINDOW-DOE"
+      ],
+      "risk_level": "GREEN"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-WINDOW-ASHRAE",
+      "title": "Thermal Comfort",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx",
+      "supports": "說明冷窗與未隔熱牆面可能造成不均勻輻射環境，人在室內即使空氣溫度尚可，也可能感到熱舒適不佳。",
+      "limitations": "章節討論的是熱舒適原理，不代表每一扇窗戶或每一種房間都會產生相同程度的不適。"
+    },
+    {
+      "source_id": "S-WINDOW-DOE",
+      "title": "High-Performance Window Systems: Glass",
+      "publisher": "美國能源部 Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/high-performance-window-systems-glass",
+      "supports": "說明玻璃會傳遞熱量，以及多層玻璃、低輻射鍍膜與隔熱窗框等設計如何減少熱傳並改善舒適度。",
+      "limitations": "資料介紹窗戶設計特性，未提供特定住宅的窗戶面積、氣候或熱損失計算。"
+    },
+    {
+      "source_id": "S-WINDOW-HEAT",
+      "title": "Heat Flow",
+      "publisher": "美國能源部 Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/heat-flow",
+      "supports": "說明住宅熱傳的傳導、對流與輻射三種基本機制，可用於解釋窗戶和室內空氣之間的熱交換。",
+      "limitations": "屬於基礎原理說明，不能單獨量化個別窗戶的性能。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "窗戶多的房間在冬天可能比其他房間更容易讓人感到冷，即使溫度計顯示的空氣溫度差距不大。原因不一定是室內空氣本身特別冷，而可能是窗戶內表面的溫度低，改變了人體與周圍表面之間的熱交換。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-ASHRAE",
+        "S-WINDOW-DOE",
+        "S-WINDOW-HEAT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "window-heat-transfer",
+      "text": "窗戶為什麼容易形成熱交換？"
+    },
+    {
+      "type": "paragraph",
+      "text": "窗戶是建築外殼的一部分，熱量會透過玻璃、窗框與接縫傳遞。熱傳包含固體內部的傳導、空氣流動造成的對流，以及表面之間的輻射。不同玻璃層數、鍍膜、窗框材料與安裝細節，會使窗戶的熱傳性能有所差異。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-DOE",
+        "S-WINDOW-HEAT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-window-radiant-discomfort",
+      "text": "冷窗如何影響人的體感？"
+    },
+    {
+      "type": "paragraph",
+      "text": "人在房間裡不只與空氣交換熱量，也會與窗戶、牆壁、地板等周圍表面進行輻射熱交換。若窗戶內表面在冬季比周圍表面冷很多，身體朝向窗戶的一側會處於較冷的輻射環境。ASHRAE 將這類不均勻輻射稱為輻射不對稱；它可能讓人感到不舒服，即使室內空氣溫度本身並不低。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-ASHRAE"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "窗戶面積越大，室內與窗面之間的熱交換可能越值得注意；但不能只用窗戶數量判斷結果。窗戶的 U 值、玻璃層數、窗框、氣密程度、窗簾、日照與房間布局，都可能改變最終感受。高性能玻璃系統透過多層玻璃與低輻射鍍膜等設計，可降低熱傳並改善窗面附近的舒適度。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-DOE",
+        "S-WINDOW-HEAT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-check-near-windows",
+      "text": "如何理解窗邊的冷感？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "比較窗邊與房間中央的空氣溫度，觀察是否存在局部差異。",
+        "留意窗框或接縫是否有明顯氣流；冷風感可能涉及漏風，而不只是玻璃表面偏冷。",
+        "觀察夜間與白天、晴天與陰天的差別，因為日照會改變窗戶與室內表面的熱狀態。",
+        "確認窗戶玻璃、框體與安裝狀況；不能只依窗戶數量推定性能。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-ASHRAE",
+        "S-WINDOW-DOE"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "「感覺冷」可能來自冷表面的輻射影響、冷空氣流動，或兩者同時存在。單一室內溫度讀數無法完整描述熱舒適。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-ASHRAE",
+        "S-WINDOW-HEAT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-many-windows",
+      "text": "重點整理"
+    },
+    {
+      "type": "paragraph",
+      "text": "窗戶多的房間可能因玻璃與窗框的熱傳，以及冷窗造成的輻射不對稱而感到較冷。判斷時應同時考慮窗戶性能、接縫氣密與人體周圍表面的溫度，而不是只看房間空氣溫度。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-ASHRAE",
+        "S-WINDOW-DOE",
+        "S-WINDOW-HEAT"
+      ]
+    }
+  ],
+  "related_articles": [
+    "how-does-a-thermal-camera-reveal-heat-loss",
+    "why-can-a-house-with-a-wood-stove-have-uneven-heating"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "risk_level": "GREEN"
+}

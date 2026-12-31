@@ -1,0 +1,201 @@
+{
+  "slug": "why-can-a-bathroom-fan-that-vents-into-the-attic-cause-problems",
+  "topic_id": "moisture",
+  "seo_title": "浴室排風扇排進閣樓為何會造成受潮問題？",
+  "meta_description": "浴室排風若排進閣樓，濕空氣可能在較冷的屋頂構件上結露，增加保溫材受潮、發霉與木材劣化風險。了解原因與檢查重點。",
+  "h1": "浴室排風扇排進閣樓為什麼會造成問題？",
+  "dek": "排風扇雖然把浴室濕氣抽走，但若出口停在閣樓，水氣只是從一個空間轉移到另一個更容易受冷的空間。",
+  "answer_first": "浴室排風扇應把濕空氣直接排到室外。若風管在閣樓內終止，水氣可能接觸較冷的屋頂板、木構件或保溫材並形成結露，長期反覆受潮會提高發霉與材料劣化風險。實際程度取決於氣候、閣樓溫度、排氣量、構造與空氣密封狀況。",
+  "risk_level": "YELLOW",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "淋浴會增加浴室空氣中的水氣；浴室排風的目的之一，是把這些濕氣直接排到室外。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C02",
+      "text": "若排風管把濕空氣排進閣樓，水氣可能在較冷的屋頂板、釘桁架或保溫材料附近凝結，並增加材料受潮、發霉或腐朽的風險。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C03",
+      "text": "是否發生明顯結露，取決於排氣量、排放時間、閣樓溫度、屋頂構造、通風與空氣密封狀況；不能只憑排風扇運轉聲判斷排氣是否正確。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "美國環境保護署",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "source_type": "官方技術資料",
+      "supports": "浴室通風應把濕氣排至室外，而不是排進閣樓或建築內部空間；浴室通風有助降低濕氣及黴菌風險。",
+      "limitations": "資料著重室內空氣品質與翻修建議，沒有量化特定閣樓在不同氣候下的結露機率。"
+    },
+    {
+      "source_id": "S02",
+      "title": "Getting Started: Seal and Insulate DIY Guide",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/getting-started",
+      "source_type": "官方技術資料",
+      "supports": "將廚房、浴室或乾衣機濕空氣排入閣樓，是應注意的濕氣問題；潮濕保溫材及霉腐木構件可能表示閣樓受潮。",
+      "limitations": "這是檢查與改善指南，未對各種屋頂構造提供完整的結露計算。"
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "美國能源部 Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "source_type": "官方技術資料",
+      "supports": "濕氣可由空氣流動帶入建築構造；潮濕空氣遇到較冷表面時可能形成結露，空氣密封與水分管理是控制方法之一。",
+      "limitations": "屬於原理性說明，無法取代針對個別屋頂層次的熱濕分析。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "浴室排風扇把淋浴後的濕空氣抽走，並不代表這股空氣可以排到屋頂下方的閣樓。若風管在閣樓內開口，濕氣就被送進原本不應承受大量室內水氣的空間；在適合結露的條件下，這可能使屋頂構件與保溫材長期受潮。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moist-air-in-attic",
+      "text": "濕空氣為什麼會在閣樓造成問題？"
+    },
+    {
+      "type": "paragraph",
+      "text": "淋浴會把水蒸氣帶入室內空氣。當排風管把這股空氣送入寒冷閣樓，濕空氣接觸溫度較低的屋頂板、金屬釘件或木構件時，表面溫度若低於當時空氣的露點，就可能形成水滴。反覆或長時間的受潮會提高木材、紙面材料及灰塵累積處發霉或劣化的機會。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "美國環境保護署建議浴室排氣直接通往室外；ENERGY STAR 將濕氣排入閣樓列為應檢查的問題。結露本身則取決於表面溫度與空氣露點。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-only-the-duct-outlet",
+      "text": "問題不只在風管出口"
+    },
+    {
+      "type": "paragraph",
+      "text": "即使風管接近屋頂通風口，或出口附近看起來有氣流，也不等於排氣已可靠地排到室外。閣樓通風主要用於管理屋頂空間的熱與濕氣，不能當作浴室排氣管的替代出口。風管接頭鬆脫、破損、保溫不足或過長，也可能讓水氣在閣樓內逸散或在風管外壁結露。",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-check",
+      "text": "檢查時應注意什麼？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "確認排風管是否連續接到室外專用風帽，而不是停在閣樓、屋簷內或其他封閉空間。",
+        "檢查風管接頭是否固定、是否有裂縫或脫落，以及穿越寒冷空間的管段是否依設計妥善保溫。",
+        "留意保溫材潮濕、屋頂板水痕、霉味或木材變色；這些現象值得進一步查明水分來源。",
+        "若閣樓空間難以安全進入，或已出現腐朽、廣泛黴菌或電氣設備附近受潮，應交由合格專業人員評估。"
+      ],
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "上述項目是依官方室內空氣品質與閣樓檢查資料整理的觀察方向，不是對特定住宅的遠端診斷。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "改善重點通常是讓排風管完整、密封地終止於室外，並同步處理閣樓既有的漏水、空氣滲漏或受潮問題。不要只靠增加閣樓通風量來掩蓋排氣管接錯位置。",
+      "title": "避免把閣樓當成排氣出口",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    }
+  ],
+  "related_articles": [
+    "how-does-a-clothes-dryer-vent-affect-indoor-air",
+    "what-is-the-role-of-soffit-vents-in-attic-ventilation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-001",
+  "translation_of": "WHB-ZHTW-009-001",
+  "locale": "zh-TW"
+}

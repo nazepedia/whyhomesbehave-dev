@@ -1,0 +1,147 @@
+{
+  "robots": "inherit",
+  "seo_title": "地板下裸露土壤為什麼要蓋起來｜住宅現象研究室",
+  "meta_description": "說明 EPA 為何建議用塑膠覆蓋地板下的泥土以阻止地面水分，以及同頁的通風句子不能被當成完整設計。",
+  "h1": "地板下裸露的土壤為什麼要覆蓋？",
+  "dek": "土壤把水氣送進地板下的空氣。EPA 的做法是在泥土上加塑膠覆蓋，以阻止地面水分進來；同一句還寫地板下空間應保持通風良好。後者不是完整的現代設計說明。",
+  "answer_first": "EPA 寫，在地板下的泥土上加塑膠覆蓋，是為了阻止水分從地面進來，並同時說地板下空間要通風良好。覆蓋針對的是土壤這個來源。該頁沒有描述封閉、不通風的地板下空間，因此不能把這句話當成所有做法的全貌。",
+  "claim_ids": [
+    "CRCV-01",
+    "CRCV-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "CRCV-01",
+      "text": "在地板下空間的泥土上加塑膠覆蓋，是為了阻止水分從地面進入；EPA 同句要求地板下空間通風良好。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 住宅水分頁的控制清單如此寫。",
+      "limitations": "句子把覆蓋和通風放在一起，沒有討論不通風、被調節成室內環境的地板下空間，也沒有材料厚度或搭接方式。"
+    },
+    {
+      "claim_id": "CRCV-02",
+      "text": "潮濕的地板下空氣可以藉空氣滲入進入室內，也可以藉擴散進入建築。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech 把地板下空間與室內空氣之間的滲漏列為空氣夾帶水分的路徑，並把潮濕地板下空氣擴散進入建築列為蒸氣擴散的原因。",
+      "limitations": "這是路徑清單，沒有說覆蓋塑膠之後兩條路徑都消失，也沒有比較兩者的大小。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "塑膠覆蓋泥土是為阻止地面水分；同頁並寫地板下空間應通風良好。",
+      "limitations": "一般清單中的一句。沒有封閉式地板下空間的做法，不能把它讀成對該做法的評價。"
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "地板下空氣可經滲漏進入室內，潮濕地板下空氣也可經擴散進入建築。",
+      "limitations": "未量化，也未測試覆蓋層的效果。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "地板下若是裸土，土壤表面就是一個持續的水分來源。上面的房間未必看得到水灘，但地板下的空氣可以比室外或室內更濕，再沿著縫隙或透過材料往上。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-cover-is-aimed-at-the-ground",
+      "text": "覆蓋針對的是地面這個來源"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 的控制清單寫：在地板下空間的泥土上加塑膠覆蓋，以阻止水分從地面進來，並確定地板下空間通風良好。前半句是在土壤和空氣之間加一層，減少地面直接把水分送進那個空間。後半句是同一頁的配套句子，不是本文另外添加的。"
+    },
+    {
+      "type": "source_note",
+      "text": "塑膠覆蓋與「保持通風」出現在 EPA 同一條控制建議裡。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-that-air-can-leave-the-crawl-space",
+      "text": "地板下的濕空氣還有向上的路徑"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Tech 列出兩條不必先變成液態水的路徑：地板下空間和室內之間的滲漏，會把含水蒸氣的空氣送進室內；潮濕的地板下空氣也會以擴散方式進入建築。覆蓋土壤是針對來源的一個做法。它沒有被這份教材寫成「因此兩條路徑都不再存在」。"
+    },
+    {
+      "type": "table",
+      "caption": "這句 EPA 建議實際含有的和沒有的。",
+      "headers": [
+        "句子裡有的",
+        "可以理解成",
+        "不能延伸成"
+      ],
+      "rows": [
+        [
+          "塑膠覆蓋泥土",
+          "為了減少地面水分進入地板下空間。",
+          "某種厚度、接縫膠帶或取代排水。"
+        ],
+        [
+          "同時保持通風良好",
+          "該頁把通風和覆蓋寫在一起。",
+          "評價不通風的調節式地板下空間。"
+        ],
+        [
+          "其他資料中的向上路徑",
+          "濕空氣仍可能滲漏或擴散到樓上。",
+          "覆蓋之後問題一定結束。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "地板下空氣可經滲漏進入室內，潮濕地板下空氣也可經擴散進入建築。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要把一篇一般清單當成地板下工程",
+      "text": "既有的地面排水、室外坡度和是否已經有覆蓋，都會改變這句話的意義。EPA 頁面沒有提供檢查步驟。另一篇談的是防潮層在做什麼；這一篇只說明裸土為什麼會被點名。"
+    }
+  ],
+  "related_articles": [
+    "what-does-a-crawl-space-vapor-retarder-do",
+    "why-can-a-crawl-space-make-a-house-damp",
+    "how-can-crawl-space-air-reach-the-rooms-above"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "COVER-CRAWL-SOIL",
+  "locale": "zh-TW",
+  "slug": "why-should-bare-crawl-space-soil-be-covered",
+  "translation_of": "COVER-CRAWL-SOIL",
+  "topic_id": "moisture"
+}

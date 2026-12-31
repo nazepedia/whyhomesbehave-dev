@@ -1,0 +1,182 @@
+{
+  "robots": "inherit",
+  "seo_title": "混凝土地坪為什麼會向上釋出水氣｜住宅現象研究室",
+  "meta_description": "說明液態水與水蒸氣為什麼可能穿過混凝土板向上，以及毛細作用如何讓水在孔隙中逆重力移動。",
+  "h1": "混凝土地坪為什麼會有水氣往上走？",
+  "dek": "樓板不是絕對的蓋子。EPA 寫，液態水和水蒸氣都可能從混凝土板向上來。毛細作用則讓水沿著孔隙往上吸，方向可以對抗重力。",
+  "answer_first": "混凝土板的孔隙和裂縫可以讓下面的液態水或水蒸氣上來。EPA 在討論地下室地板時同時提到這兩種形態。毛細作用另外說明：多孔材料可以把水往上吸，不一定要有看得見的水流。",
+  "claim_ids": [
+    "SLAB-01",
+    "SLAB-02",
+    "SLAB-03"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ",
+    "VT-EXT-MOISTURE-2020",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "SLAB-01",
+      "text": "混凝土板上的地毯可能遇到兩種水分：液態水或水蒸氣從板中上來，以及室內空氣中的水分凝在較冷的板上。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPA 裝修頁在地下室地板段寫，水可以以液態水及／或水蒸氣的形式從板中上來；並另寫沒有下方隔熱的板常常比空氣冷，空氣中的水分可以凝在較冷的板上。",
+      "limitations": "兩種機制被放在同一節，但是不同路徑。頁面沒有提供如何在現場區分它們的測試。"
+    },
+    {
+      "claim_id": "SLAB-02",
+      "text": "毛細作用可以把水沿著混凝土板的孔隙或裂縫向上吸；在適當條件下，水也可以逆著重力進入縫隙。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech 將「水沿混凝土板孔隙或裂縫向上被吸」列為毛細作用的常見原因，並寫在流量、表面張力等條件配合時，水能向上進入建築縫隙。",
+      "limitations": "這是機制說明，不是某一塊板的含水率，也沒有說每塊混凝土都在漏水。"
+    },
+    {
+      "claim_id": "SLAB-03",
+      "text": "水會沿著多孔材料（例如混凝土板）或微小縫隙被吸上去。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "2006 年能源部手冊在控制水分的步驟中，把這句和雨水、濕空氣、蒸氣擴散並列。",
+      "limitations": "手冊是消費者簡介，混凝土板只是多孔材料的例子，沒有施工細節。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2026-12-31",
+      "supports": "地下室混凝土板可能有液態水或水蒸氣向上，且板面較冷時室內空氣中的水也會凝結。",
+      "limitations": "裝修頁的地板警告，不是樓板防潮設計圖，也沒有現場區分兩種水的方法。"
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "毛細作用使水沿混凝土孔隙或裂縫向上；條件許可時水可逆重力移動。",
+      "limitations": "一般說明。教材提到施工階段以封孔、加大縫隙或板下緩阻層處理，那些不是本文的改造步驟。"
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "水會芯吸通過多孔材料，混凝土板是所舉例子。",
+      "limitations": "2006 年簡介中的一句，沒有量測方法。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "地下室或地面層的混凝土摸起來沒有一灘水，地板仍可能長期偏濕。上來的可以是液態水，也可以是水蒸氣；另外，板上若比空氣冷，房間裡的水氣也會在表面凝結。三件事看起來都是「地板濕」。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-paths-through-the-slab",
+      "text": "板本身可以讓兩種形態的水上來"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 討論地下室不要在未處理水分時鋪地毯，第一個問題寫：水可能以液態水及／或水蒸氣的形式從混凝土板上來，使地毯持續受潮。句子裡的「及／或」是故意的：看得見的滲水和看不見的水蒸氣都在頁面的範圍裡，而且頁面說這不只是地毯才有的問題。"
+    },
+    {
+      "type": "source_note",
+      "text": "液態水與水蒸氣都可能從板中上來，出自 EPA 地下室地板段。",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "capillary-can-move-up",
+      "text": "毛細不是從上往下漏"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Tech 把毛細作用定義成水（通常是雨水或地下水）在多孔材料或細縫中被吸著走。例子包括混凝土板的孔隙或裂縫把水向上吸。同一節更直接地說：水不一定只往低處流；條件合適時可以向上進入縫隙。能源部 2006 年手冊用較短的句子重複同一個例子：水會芯吸通過混凝土板這類多孔材料。"
+    },
+    {
+      "type": "source_note",
+      "text": "向上芯吸的說明見 Virginia Tech；混凝土板作為多孔材料的例子亦見 2006 年能源部手冊。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020",
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "do-not-mix-it-with-surface-condensation",
+      "text": "板上的冷凝是第三種水"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 緊接著寫了另一個問題：尤其沒有下方隔熱的混凝土板，常常比地下室空氣冷；地毯還可能讓板更冷。這時空氣中的水分會凝在較冷的板上。那是房間空氣的水，不是從土壤穿過板上來的水。兩種都可以使地毯濕，來源方向相反。"
+    },
+    {
+      "type": "table",
+      "caption": "地板上的水，方向可能不同。",
+      "headers": [
+        "來源",
+        "水從哪裡來",
+        "頁面有沒有給分辨方法"
+      ],
+      "rows": [
+        [
+          "板下液態水或水蒸氣",
+          "自板下向上。",
+          "沒有。只指出可能性。"
+        ],
+        [
+          "毛細芯吸",
+          "沿孔隙或細縫，可以向上。",
+          "沒有現場測試步驟。"
+        ],
+        [
+          "表面冷凝",
+          "來自較暖空氣，凝在較冷的板上。",
+          "沒有。需要和前兩者分開想，而不是用觸感一次判定。"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "這篇不判斷某一塊地板該不該鋪",
+      "text": "EPA 的地毯警告是在說未處理水分之前不要製造一個難乾的層。它沒有核准或禁止某一種地材。本文也不提供防潮層施工。"
+    }
+  ],
+  "related_articles": [
+    "why-can-an-uninsulated-slab-collect-condensation",
+    "why-can-carpet-make-a-basement-slab-colder-and-wetter",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "SLAB-WATER-VAPOR",
+  "locale": "zh-TW",
+  "slug": "why-can-water-vapor-come-up-through-a-concrete-slab",
+  "translation_of": "SLAB-WATER-VAPOR",
+  "topic_id": "moisture"
+}

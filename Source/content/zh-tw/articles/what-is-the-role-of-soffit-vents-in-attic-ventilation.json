@@ -1,0 +1,216 @@
+{
+  "slug": "what-is-the-role-of-soffit-vents-in-attic-ventilation",
+  "topic_id": "heat-airflow",
+  "seo_title": "屋簷通風口在閣樓通風中扮演什麼角色？",
+  "meta_description": "屋簷通風口通常是通風式閣樓的低位進氣口，需與高位排氣口及椽間導流通道配合。了解擋風板、阻塞與屋頂設計差異。",
+  "h1": "屋簷通風口在閣樓通風中扮演什麼角色？",
+  "dek": "它通常負責讓室外空氣從屋頂低處進入，再沿設計好的路徑流向高處出口。",
+  "answer_first": "在通風式閣樓中，屋簷通風口通常提供低處進氣，並與屋脊或其他高位排氣口形成通風路徑。若進氣口被保溫材堵住、沒有導流通道，或屋頂本身採用非通風式設計，實際效果就會不同。屋簷通風口必須與整個屋頂構造一起評估。",
+  "risk_level": "GREEN",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "在採用通風式閣樓的屋頂中，屋簷通風口通常提供低處進氣，並與屋脊或其他高位排氣口配合形成通風路徑。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C02",
+      "text": "屋簷進氣若被保溫材或雜物阻塞，氣流可能不足；擋風板可引導空氣沿屋頂板下方通過，並避免進氣直接吹散簷口保溫材。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C03",
+      "text": "閣樓通風不是所有屋頂都適用的單一方案；部分屋頂可依設計採用密閉式構造，不能在未判斷構造前任意加開通風口。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Wind Dams",
+      "publisher": "美國能源部 Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/wind-dams",
+      "source_type": "官方技術資料",
+      "supports": "屋簷通風口是通風閣樓的進氣位置之一；擋風板可把進入的空氣導向屋頂板下方，並避免氣流吹散簷口保溫材。",
+      "limitations": "文章主要說明擋風板功能，不規定所有屋頂必須採用相同通風面積。"
+    },
+    {
+      "source_id": "S02",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "source_type": "官方技術資料",
+      "supports": "閣樓風扇會由屋簷或山牆等通風口引入室外空氣；若屋簷通風口阻塞且閣樓與室內未妥善密封，可能把室內空調空氣抽入閣樓。",
+      "limitations": "頁面主要討論通風與風扇操作，不適用於所有密閉式屋頂設計。"
+    },
+    {
+      "source_id": "S03",
+      "title": "ETW: Building Profile: New - Albuquerque",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/profiles/etw-hot-dry-mixed-dry-climate-profile-albuquerque",
+      "source_type": "建築科學專業資料",
+      "supports": "屋簷進氣與屋脊排氣配合，可形成由低處進、高處出的閣樓通風路徑；各出口型式須配合整體設計。",
+      "limitations": "該資料以特定氣候區案例為背景，不能當作所有地區的法規規範。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "屋簷通風口位於屋頂下緣，對採用通風式閣樓的住宅而言，常扮演室外空氣的低位入口。空氣再沿屋頂斜面附近移動，從屋脊或其他高位排氣口離開。屋簷進氣口本身不是完整的通風系統，而是整條氣流路徑的一部分。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "low-intake-high-exhaust",
+      "text": "低處進氣、高處排氣的作用"
+    },
+    {
+      "type": "paragraph",
+      "text": "當低位進氣與高位排氣互相配合時，風力與溫差可能促進閣樓空氣交換，協助管理屋頂下方的熱與水氣。若只有屋簷進氣卻缺乏適當出口，或高位出口與進氣配置不協調，空氣流動未必會依預期通過整個屋頂空間。",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S03",
+        "S01",
+        "S02"
+      ],
+      "text": "通風路徑的實際效能受風向、屋頂幾何、開口淨面積與設計方式影響；來源提供的是一般性建築科學原則。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-baffles-matter",
+      "text": "為什麼需要擋風板？"
+    },
+    {
+      "type": "paragraph",
+      "text": "簷口常同時有保溫材與通風入口。如果保溫材伸進進氣路徑，便可能堵住通風口；若進入的風直接吹過保溫材，也可能使保溫層局部失去原本的厚度與性能。擋風板或通風導流板會在屋簷處保留空氣通道，把氣流引向屋頂板下方，並減少簷口保溫材被吹散的機會。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ventilation-is-a-system",
+      "text": "通風口不是越多越好"
+    },
+    {
+      "type": "paragraph",
+      "text": "開口面積與位置須配合屋頂設計、當地建築規範及其他通風口。若閣樓天花板的空氣屏障不連續，某些排氣設備可能從住宅內部抽取已調節的空氣，而不是只從室外通風口補氣。另一方面，部分屋頂採用專門設計的非通風式構造；這類屋頂不應任意增加屋簷通風口。",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "list",
+      "items": [
+        "確認屋簷進氣口沒有被保溫材、灰塵、昆蟲巢或施工材料遮住。",
+        "確認每個需要通風的椽間空腔有連續氣流通道，並設置合適導流板。",
+        "檢查高位排氣口是否與低位進氣口配套，而不是只增加單一位置的開口。",
+        "先辨認屋頂屬於通風式或非通風式構造，再決定是否需要新增開口。"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "屋簷通風口的角色是提供設計好的進氣路徑，不是單獨保證閣樓乾燥。屋頂漏水、天花板空氣滲漏及室內排氣管錯接等問題，仍須分別處理。",
+      "title": "通風不能取代其他防潮措施",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-bathroom-fan-that-vents-into-the-attic-cause-problems",
+    "why-can-a-closed-crawl-space-still-have-moisture-issues"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-008",
+  "translation_of": "WHB-ZHTW-009-008",
+  "locale": "zh-TW"
+}

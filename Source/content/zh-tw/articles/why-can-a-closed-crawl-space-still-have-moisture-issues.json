@@ -1,0 +1,225 @@
+{
+  "slug": "why-can-a-closed-crawl-space-still-have-moisture-issues",
+  "topic_id": "moisture",
+  "seo_title": "封閉式地板下空間為什麼仍可能有濕氣問題？",
+  "meta_description": "封住通風口不會消除土壤水氣、地下水或管線滲漏。了解封閉式地板下空間仍受潮的來源，以及地面防潮、排水與濕度管理。",
+  "h1": "為什麼封閉式地板下空間仍可能有濕氣問題？",
+  "dek": "封閉只改變空氣交換方式；地面、基礎與管線仍可能持續提供水分。",
+  "answer_first": "封閉式地板下空間仍可能潮濕，因為封住對外通風口並不會阻止土壤水氣、雨水、地下水或管線漏水進入。若地面防潮層不連續、排水不良，或封閉後沒有依設計進行保溫與溫濕度管理，水分仍可能累積。",
+  "risk_level": "YELLOW",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "封閉地板下空間只減少與室外直接交換空氣的路徑，並不會自動阻止土壤水氣、地下水、雨水或管線漏水進入。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C02",
+      "text": "若地面防潮層不連續、接縫未密封或未妥善接到牆與柱，土壤水氣仍可能進入空間。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C03",
+      "text": "封閉式地板下空間仍需要排水、空氣密封、保溫及適當的溫濕度管理；僅封住通風口未必足以控制濕氣。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Crawlspace: Capillary Break at Crawlspace Floors",
+      "publisher": "美國能源部 Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/crawlspace-capillary-break-crawlspace-floors",
+      "source_type": "官方技術資料",
+      "supports": "土壤水氣可進入地板下空間；地面應使用連續、接縫密封並向牆與柱延伸的防潮層，且仍須管理地表水與排水。",
+      "limitations": "資料說明地面水氣控制，不能代替現場排水或滲漏診斷。"
+    },
+    {
+      "source_id": "S02",
+      "title": "Info-512: Crawlspace Insulation",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/information-sheets/crawlspace-insulation",
+      "source_type": "建築科學專業資料",
+      "supports": "封閉式地板下空間仍須控制地面水氣、密封、保溫並以室內空氣調節溫濕度，才能降低黴菌與材料劣化風險。",
+      "limitations": "專業機構提出的設計取向，實際施工須依當地法規與住宅條件決定。"
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "美國能源部 Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "source_type": "官方技術資料",
+      "supports": "建築中的水分可能來自液態水、毛細作用、空氣攜濕及水蒸氣擴散，控制時須分別處理。",
+      "limitations": "原理性資料，不針對單一封閉式地板下空間作測量。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "封閉式地板下空間的『封閉』，通常是指減少或取消對外通風口，並不是把所有水分來源都消除。土壤仍可能釋放水蒸氣，雨水或地下水也可能從基礎周圍進入；若地面防潮層、排水或管線處理不完整，空間仍可能潮濕。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-sources",
+      "text": "封閉後仍可能存在的水分來源"
+    },
+    {
+      "type": "list",
+      "items": [
+        "土壤水氣穿過裸露地面或防潮層接縫。",
+        "地勢排水不良、屋簷落水或地下水造成液態水滲入。",
+        "給排水管、冷凝水管或設備排水發生滲漏。",
+        "室外潮濕空氣經未密封的穿孔、門蓋或基礎裂縫進入。"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ground-vapor-control",
+      "text": "地面防潮層為什麼重要？"
+    },
+    {
+      "type": "paragraph",
+      "text": "地面防潮層的目的是減少土壤水氣蒸發進入地板下空間。若塑膠膜只平鋪在地面、接縫沒有封合，或管線穿孔周圍沒有密封，水氣便可能從這些位置繞過防潮層。美國能源部的建築科學教育資料建議形成連續的地面覆蓋，並把邊緣延伸、固定及密封到牆面與柱體；液態水排水仍須另外處理。",
+      "claim_ids": [
+        "C02",
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidity-management",
+      "text": "封閉空間還需要溫濕度管理"
+    },
+    {
+      "type": "paragraph",
+      "text": "專業建築科學資料將封閉式地板下空間視為需要完整設計的空間：地面水氣要阻隔，牆體與空氣邊界要密封，並依設計方式進行保溫與溫濕度調節。若只封住外牆通風口，卻沒有處理地面水氣或沒有足夠的濕度控制，水分仍可能累積。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "inspection-sequence",
+      "text": "比較合理的檢查順序"
+    },
+    {
+      "type": "list",
+      "items": [
+        "先找液態水：檢查地勢坡度、落水管、周邊排水、基礎滲水與管線漏水。",
+        "再看地面防潮層是否連續、接縫是否密封、穿孔及牆柱交界是否處理完整。",
+        "確認封閉後的空間是否按設計保溫、密封及控制溫濕度。",
+        "若木材持續潮濕、出現黴菌或異味，應找出水分來源，而非單純增加除濕設備掩蓋問題。"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "封閉式地板下空間沒有一套適合所有氣候與房屋的單一步驟做法。若當地法規、洪水風險、土壤條件或設備配置特殊，應依完整設計評估，不宜只照搬『封住通風口就會乾燥』的簡化說法。",
+      "title": "封閉不等於自動除濕",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air",
+    "how-does-a-vapor-retarder-on-the-wrong-side-cause-problems"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-009",
+  "translation_of": "WHB-ZHTW-009-009",
+  "locale": "zh-TW"
+}

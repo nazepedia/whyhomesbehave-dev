@@ -1,0 +1,230 @@
+{
+  "content_id": "whb-zh-why-can-a-basement-ceiling-show-condensation",
+  "locale": "zh-TW",
+  "slug": "why-can-a-basement-ceiling-show-condensation",
+  "translation_of": "whb-zh-why-can-a-basement-ceiling-show-condensation",
+  "topic_id": "condensation",
+  "seo_title": "為什麼地下室天花板會結露？冷表面、濕空氣與露點",
+  "meta_description": "地下室天花板若比室內空氣冷，潮濕空氣接觸後可能低於露點而結露。水分也可能來自管線漏水或樓上空間，需區分來源。",
+  "h1": "為什麼地下室天花板會出現結露？",
+  "dek": "地下室天花板出現水珠，可能是地下室濕空氣遇到較冷的樓板底面、梁或管線而結露。若天花板附近存在冷橋、空調管道或未保溫構件，局部表面更可能低於露點；但漏水、冷凝水排水故障或上方水源也必須排查。",
+  "answer_first": "結露需要同時具備水氣與低於露點的冷表面。地下室的水分可能來自室外濕空氣、室內活動、地面水或管線；不能只因為濕痕出現在天花板，就推定一定是結露。",
+  "claim_ids": [
+    "C07-01",
+    "C07-02",
+    "C07-03",
+    "C07-04"
+  ],
+  "source_ids": [
+    "UMN_BASEMENT",
+    "ASHRAE16",
+    "DOE_INSUL",
+    "EPA_MOISTURE",
+    "EPA_BATH"
+  ],
+  "claims": [
+    {
+      "claim_id": "C07-01",
+      "text": "地下室濕氣來源可能包括雨水或地下水、室內活動所產生的水氣，以及外部暖濕空氣進入後在較冷表面凝結。",
+      "source_ids": [
+        "UMN_BASEMENT"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C07-02",
+      "text": "若地下室天花板、樓板底面、梁或管線表面低於周圍空氣露點，便可能發生表面結露。",
+      "source_ids": [
+        "ASHRAE16",
+        "DOE_INSUL"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C07-03",
+      "text": "暖濕外氣進入冷地下室時，可能在較冷的牆面、地面或構件表面凝結；因此在潮濕季節，直接引入室外空氣未必能使地下室乾燥。",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C07-04",
+      "text": "地下室天花板濕痕也可能與管線或上方空間的漏水有關，應檢視水痕出現時機、位置和周圍設施，而非僅依外觀判斷。",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "EPA_BATH"
+      ],
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "UMN_BASEMENT",
+      "title": "Moisture in basements: causes and solutions",
+      "publisher": "明尼蘇達大學推廣部（University of Minnesota Extension）",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-basements-causes-and-solutions",
+      "supports": "列出地下室水分的三類來源，並說明外部暖濕空氣可能在較冷的地下室表面結露。",
+      "limitations": "文章主要討論地下室牆面、地面與整體濕氣；並非專門研究每種地下室天花板構造。"
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "說明室內表面溫度低於接觸空氣露點時會結露。",
+      "limitations": "提供一般結露物理原理，不能單獨確認某處水痕的實際來源。"
+    },
+    {
+      "source_id": "DOE_INSUL",
+      "title": "Building America Best Practices Series: Volume 12. Energy Renovations—Insulation: A Guide for Contractors to Share With Homeowners",
+      "publisher": "美國能源部（U.S. Department of Energy）",
+      "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/insulation_guide.pdf#page=71",
+      "supports": "說明地下室接觸冷土壤而容易出現潮濕；地下室空氣若接觸低於露點的冷表面，包括樓板邊緣與樓板下的木構件，可能結露。",
+      "limitations": "指南以美國住宅地下室翻修與保溫為背景；實際材料組合與氣候區域會影響結果。"
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "美國環境保護署（U.S. EPA）",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "supports": "說明室外空氣露點較高時，通風可能增加而非降低室內濕氣負荷。",
+      "limitations": "通風效果需要依室內外露點與建築運作條件判斷。"
+    },
+    {
+      "source_id": "EPA_BATH",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "美國環境保護署（U.S. EPA）",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "supports": "說明建築潮濕空間可能需要檢查並修復水分來源，支持漏水與排水異常應列入排查。",
+      "limitations": "內容針對裝修與室內空氣品質，沒有提供地下室天花板滲漏的專用診斷流程。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-basement-moisture-comes-from",
+      "text": "地下室的水氣可能從哪裡來？"
+    },
+    {
+      "type": "paragraph",
+      "text": "地下室水分不一定只有地下水。明尼蘇達大學推廣部將地下室常見水分來源整理為液態水入侵、室內水氣來源，以及外部濕空氣進入後在較冷表面凝結。室內洗澡、烹飪、烘衣或除濕設備運作方式，都可能影響地下室的濕度環境。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-ceiling-surfaces",
+      "text": "為什麼天花板可能成為冷表面？"
+    },
+    {
+      "type": "paragraph",
+      "text": "地下室天花板通常由樓板底面、梁、管線與保溫層等構件組成。若樓上空間未供暖、室外低溫傳導至樓板，或冷氣管道與金屬構件缺乏適當保溫，天花板局部表面可能比地下室空氣冷。當這些表面低於周圍空氣露點時，便可能凝結水珠。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "DOE_INSUL"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "美國能源部的地下室保溫指南指出，地下室空氣中的水分可能在低於露點的牆面或樓板構件上結露。這個原理也適用於其他較冷的地下室表面，但實際是否發生仍要依天花板構造、表面溫度及室內濕度判斷。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_INSUL",
+        "ASHRAE16"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "season-and-ventilation",
+      "text": "季節與通風方式會改變結果"
+    },
+    {
+      "type": "paragraph",
+      "text": "在溫暖潮濕的季節，外氣露點可能高於地下室內部露點。這時把室外空氣直接引入較冷的地下室，不一定能乾燥空間，反而可能讓濕氣在冷表面凝結。通風能否除濕，應比較進入空氣與室內空氣的露點，而不是只看室外相對濕度。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "EPA_MOISTURE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-or-leak",
+      "text": "怎麼區分結露與漏水？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "觀察水珠是否大範圍出現在多個冷表面，並與潮濕天氣或室內高濕時段同步。",
+        "檢查濕痕是否集中在給排水管、空調排水管、浴室或廚房上方。",
+        "留意下雨後是否加重、是否有局部滴水或材料變色；這些情況需要排查外部或管線水源。",
+        "量測空氣露點與天花板表面溫度，確認是否具備結露條件，但不要把量測結果當成唯一診斷。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "ASHRAE16",
+        "EPA_BATH"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要只用加強通風作為固定解法",
+      "text": "在室外暖濕、地下室偏冷的時段，未經判斷就開窗可能增加濕氣。應依室內外露點、排水狀況與建築設計選擇除濕或受控通風方式。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "EPA_MOISTURE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "判斷重點"
+    },
+    {
+      "type": "paragraph",
+      "text": "地下室天花板結露常是濕空氣與冷表面相遇的結果，但地下室還可能有地面水、外牆滲水與管線漏水。應把露點比較、表面溫度、季節變化及上方管線位置一起納入檢查。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "DOE_INSUL",
+        "ASHRAE16"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-happens-when-warm-moist-air-hits-a-cold-surface",
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "how-does-air-sealing-affect-condensation-on-windows"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

@@ -1,0 +1,150 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Recommended Indoor Humidity Limits Drop in Cold Weather | Why Homes Behave",
+  "meta_description": "Explains the table on EPA’s page showing indoor relative humidity limits falling with outdoor temperature and its link to cold glass condensation, while preserving the page’s differing attribution notes.",
+  "h1": "Why Do Recommended Indoor Humidity Limits Drop as Outdoor Air Gets Colder?",
+  "dek": "EPA’s page publishes a table lowering indoor relative humidity limits as outdoor temperature falls, and notes that glass condenses water because it is cold. Because the page gives two different attributions for that table, this article preserves the difference as written.",
+  "answer_first": "The colder it is outdoors, the easier it is for windows and other surfaces to turn cold enough for condensation. EPA’s page therefore lists indoor relative humidity limits that fall with outdoor temperature: for example, 35% at about 20°F, 25% at about 0°F, and 15% at about -20°F. The body text describes these as ASHRAE recommendations, while the source line below the table cites Anne Field referencing an appliance manufacturers association. This article does not treat the table as a target setting for every home.",
+  "claim_ids": [
+    "RHCL-01",
+    "RHCL-02",
+    "RHCL-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "RHCL-01",
+      "text": "The indoor relative humidity limits published on EPA’s home moisture page decrease as the listed outdoor temperature drops: 35% at 20°F, 30% at 10°F, 25% at 0°F, 20% at -10°F, and 15% at -20°F.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "These paired figures are printed in the page’s table titled for ASHRAE-recommended maximum indoor humidity.",
+      "limitations": "The body text says ASHRAE recommends these limits, while the source line beneath the table credits Anne Field (Extension Specialist, Emeritus) and notes reference to the appliance manufacturers association. This article cannot resolve that attribution discrepancy from those two lines alone and does not treat the table as a target for any particular home."
+    },
+    {
+      "claim_id": "RHCL-02",
+      "text": "Excess moisture condenses on window glass because the glass is cold; when outdoor temperatures are very low, prolonged excess humidity is especially likely to damage walls.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "In the same section, EPA notes that cold glass causes condensation and that prolonged excess humidity during very cold outdoor temperatures can damage walls.",
+      "limitations": "No damage threshold or glass temperature is provided. This sentence cannot be used to conclude that wall interiors are already damaged."
+    },
+    {
+      "claim_id": "RHCL-03",
+      "text": "If excess moisture collects on windows and other cold surfaces, the page treats the humidistat setting as too high.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA states that excess moisture collecting on windows and other cold surfaces indicates the humidistat is set too high.",
+      "limitations": "This infers humidifier setting backward from surface water rather than a calibrated humidity standard, and does not account for window type."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "Publishes the table of indoor relative humidity limits falling with outdoor temperature, explains that cold glass causes condensation, and treats excess moisture on cold surfaces as a sign the humidistat is set too high.",
+      "limitations": "Institutional attribution for the table differs slightly between the body text and source line. Numbers are general published limits—not field measurements or medical advice. Units are Fahrenheit as printed on the page."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "The same 40% relative humidity may sit comfortably in the middle during mild weather, yet exceed what cold glass can handle in deep winter. EPA uses a table that steps down with outdoor temperature to illustrate that difference."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-table-on-the-page",
+      "text": "The table on the page is a reference chart, not a calculation"
+    },
+    {
+      "type": "paragraph",
+      "text": "The paired outdoor temperatures and maximum indoor relative humidity levels listed on the page are: 20°F to 35%, 10°F to 30%, 0°F to 25%, -10°F to 20%, and -20°F to 15%. The body text credits the American Society of Heating and Air Conditioning Engineers (as printed on the page) with recommending those maximums. The source line underneath credits Anne Field and references an appliance manufacturers association. Both lines appear on the page at the same time. This article relies only on the fact that EPA published the table—without ruling which organization was the original author."
+    },
+    {
+      "type": "source_note",
+      "text": "The numbers and both coexisting attribution notes come from this EPA page as accessed.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-the-limit-moves",
+      "text": "The limit drops because surfaces get colder"
+    },
+    {
+      "type": "paragraph",
+      "text": "The same section explains why water appears on glass: excess moisture condenses on window glass because the glass is cold. When outdoor temperatures are very low, prolonged excess humidity can especially damage walls. The table moves in the same direction as that explanation: the colder it gets outside, the lower the indoor percentage limit listed on the page. It does not mean the definition of relative humidity changes—it means the indoor percentage a cold surface can tolerate shrinks."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidistat-is-judged-by-the-surface",
+      "text": "The page judges the humidistat setting by water on cold surfaces"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA states that if excess moisture collects on windows and other cold surfaces, the humidistat is set too high. That is an observation-based rule: spot persistent surface moisture that should not be there, then consider whether humidification exceeds the page’s stated limit. A single hygrometer reading in the middle of the room cannot replace that check on its own."
+    },
+    {
+      "type": "table",
+      "caption": "How to read this table—and where to stop.",
+      "headers": [
+        "Fair reading",
+        "Unwarranted reading"
+      ],
+      "rows": [
+        [
+          "The colder it is outdoors, the lower the indoor relative humidity limit listed on this page.",
+          "Every home should be dialed to the exact number in the table."
+        ],
+        [
+          "The reasoning relates to cold glass condensing water.",
+          "Your own window’s glass temperature has already been calculated."
+        ],
+        [
+          "When excess moisture appears on cold surfaces, the page considers the humidistat setting too high.",
+          "Condensation cannot occur without a humidifier."
+        ],
+        [
+          "The body text and source line attribute the table differently.",
+          "This article has determined which organization is the original source."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do not convert the Fahrenheit chart into a medical or equipment mandate",
+      "text": "The page does not provide a Celsius version and does not claim these percentages fit all windows, all humidification setups, or all health needs. The remark about wall damage is a general caution, not an inspection finding."
+    }
+  ],
+  "related_articles": [
+    "why-does-colder-weather-lower-the-humidity-a-window-can-tolerate",
+    "why-can-a-humidifier-in-very-cold-weather-wet-the-windows",
+    "why-does-indoor-humidity-rise-during-winter"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "RH-LIMITS-FALL-WITH-COLD",
+  "locale": "en-US",
+  "slug": "why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder",
+  "translation_of": "RH-LIMITS-FALL-WITH-COLD",
+  "topic_id": "moisture"
+}

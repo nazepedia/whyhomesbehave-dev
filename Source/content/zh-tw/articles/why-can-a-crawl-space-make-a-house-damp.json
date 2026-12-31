@@ -1,0 +1,204 @@
+{
+  "robots": "inherit",
+  "seo_title": "地板下空間會讓房子變潮嗎？｜住宅現象研究室",
+  "meta_description": "開放的地板下空間會把濕空氣送到較涼的托樑，並讓空氣往上漏。能源部描述一種鋪膜、不通風的做法，但不是每戶都能直接改。",
+  "h1": "為什麼地板下空間會讓房子變潮？",
+  "dek": "房子底下的土壤是一個水分庫，上方的樓板又常常有縫。空氣不必等到淹水，也能把潮氣帶上樓。",
+  "answer_first": "通風的地板下空間同時面對室外空氣和土壤。Building America 說明熱與空氣會穿過樓板，另一種做法是用聚乙烯蓋住地面，並改在牆面隔熱，而不是在天花。美國環保署的水分指南把基礎納入水分控制。這些都不是在診斷你家。",
+  "claim_ids": [
+    "CRW-01",
+    "CRW-02",
+    "CRW-03"
+  ],
+  "source_ids": [
+    "BASC-CRAWL",
+    "BASC-FLOOR",
+    "EPA-GUIDE"
+  ],
+  "claims": [
+    {
+      "claim_id": "CRW-01",
+      "text": "牆面隔熱的不通風地板下空間，目的之一是減少濕空氣在托樑上結露。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-CRAWL"
+      ],
+      "supports": "Building America 指南寫出這個目的，並規定聚乙烯地面覆蓋。",
+      "limitations": "它不是對每一個通風地板下空間的改裝命令。"
+    },
+    {
+      "claim_id": "CRW-02",
+      "text": "地板下空間上方的樓板會經由構架和縫隙流失熱與空氣。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "樓板指南把構架傳導與漏氣列為兩條路徑。",
+      "limitations": "哪一條路徑在某一戶占多數，指南沒有判定。"
+    },
+    {
+      "claim_id": "CRW-03",
+      "text": "基礎水分是整棟建築水分控制的一部分，不是另外的興趣。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-GUIDE"
+      ],
+      "supports": "美國環保署指南的介紹包含基礎與基地排水。",
+      "limitations": "介紹頁沒有給出某個地板下空間的逐步修法。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BASC-CRAWL",
+      "title": "Unvented, Insulated Crawlspaces",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/unvented-insulated-crawlspaces",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "這份指南描述牆面隔熱的不通風地板下空間。這種做法可以讓風管所在的空間較穩定，減少潮濕空氣在托樑上結露，並保護樓板與管線不受寒冷影響。它要求在硬質泡棉之前，於地面並上翻到牆面鋪設聚乙烯防潮層，並寫明為 6 mil。這種設計不是在地板下空間的天花隔熱。必須先確認當地法規。",
+      "limitations": "這是一種必須符合法規的構造，不是每一個既有通風地板下空間都能直接改裝。地下水與當地規定可能使它不適用。"
+    },
+    {
+      "source_id": "BASC-FLOOR",
+      "title": "Floor Above Unconditioned Basement or Vented Crawlspace",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/floor-above-unconditioned-basement-or-vented-crawlspace",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "這份指南說明，未調節地下室或通風地板下空間上方的樓板，會經由構架傳導而失熱（熱橋），也會因漏氣而失熱。合板或 OSB 樓板襯板在接縫與貫穿處處理好之後，可以作為氣密層。在某些氣候，尤其管線或風管位於下方空間時，改為在地下室或地板下空間的牆面隔熱，可以把該空間納入熱邊界，而不只是在樓板隔熱。",
+      "limitations": "要在樓板還是下方牆面隔熱，取決於氣候、空間用途與設備位置。這不是對某一間偏冷房間的診斷。"
+    },
+    {
+      "source_id": "EPA-GUIDE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government building guidance",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國環保署出版這份指南，供設計、施工與維護人員在設計、建造與維護階段控制水分。頁面列出的範圍包括基地排水、基礎、牆體、屋頂與天花、給排水，以及空調系統。",
+      "limitations": "這是專業指南的介紹頁，單憑這一頁不能判定某一戶潮濕的原因。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "open-to-soil",
+      "text": "土壤和室外空氣都會碰到托樑"
+    },
+    {
+      "type": "paragraph",
+      "text": "傳統通風的地板下空間讓室外空氣從基礎通風口進來，土壤則裸露或只是鬆鬆蓋住。濕空氣碰到較涼的木材，和地下室牆的露點問題相同，只是發生在你走的地板下面。Building America 的不通風地板下空間指南說，牆面隔熱加上地面覆蓋，可以減少濕空氣在托樑上結露。"
+    },
+    {
+      "type": "source_note",
+      "text": "該指南把濕空氣造成的托樑結露，列為採用不通風做法的理由。",
+      "source_ids": [
+        "BASC-CRAWL"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "floor-leaks",
+      "text": "樓板常常是空氣通道，不是蓋子"
+    },
+    {
+      "type": "paragraph",
+      "text": "樓板指南說熱會經由構架傳導以及漏氣而流失。合板或 OSB 只有在貫穿處和接縫真的密封時，才能當氣密層。停在地板下空間的浴室風扇、水管和電線，會讓水分進入樑間，再從縫隙進入房間。"
+    },
+    {
+      "type": "source_note",
+      "text": "樓板漏氣與熱橋被並列說明。",
+      "source_ids": [
+        "BASC-FLOOR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "epa-scope",
+      "text": "基礎是被點名的水分主題"
+    },
+    {
+      "type": "paragraph",
+      "text": "美國環保署的水分控制指南涵蓋基地排水與基礎，以及牆、屋頂、給排水和空調。潮濕的地板下空間不只是室內濕度的故事。整地、天溝和地下水屬於基礎那個主題，雖然本文沒有轉載整本書。"
+    },
+    {
+      "type": "source_note",
+      "text": "美國環保署頁面把基礎列在指南主題中。",
+      "source_ids": [
+        "EPA-GUIDE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-recipe",
+      "text": "改變地板下空間必須看法規"
+    },
+    {
+      "type": "paragraph",
+      "text": "不通風指南要讀者先查當地法規，在硬質泡棉之前使用 6 mil 聚乙烯防潮層，並且在這種設計裡不要把地板下空間的天花當成隔熱層。它是一種構造。若房子有積水，或有燃燒設備從地板下空間抽空氣，需要的討論就和示意圖不同。"
+    },
+    {
+      "type": "table",
+      "caption": "兩種常被混在一起的地板下空間概念",
+      "headers": [
+        "概念",
+        "能源部指南描述的內容",
+        "它們沒說的"
+      ],
+      "rows": [
+        [
+          "靠通風",
+          "室外空氣流過通風的地板下空間",
+          "夏天的空氣一定比托樑更乾"
+        ],
+        [
+          "鋪膜並在牆面隔熱",
+          "6 mil 聚乙烯與牆面隔熱；天花不是隔熱層",
+          "每個既有房子這個週末都該改"
+        ],
+        [
+          "把樓板密封",
+          "縫補好時，樓板襯板可以是氣密層",
+          "新的除濕機可以取代地面覆蓋"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "看潮濕天氣時基礎通風口是否開著。",
+        "找找浴室或乾衣機風管是否停在地板下。",
+        "不要用一塊又薄又破的塑膠蓋住土壤就稱為防潮層。",
+        "封閉通風口或加泡棉之前先問當地法規。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要只憑一篇文章就封死地板下通風口",
+      "text": "不通風的構造取決於防潮層、牆面隔熱、排水與法規。只把通風口封起來，可能把水分關在裡面。"
+    }
+  ],
+  "related_articles": [
+    "what-does-a-crawl-space-vapor-retarder-do",
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "content_id": "CRAWL-SPACE-DAMP-HOUSE",
+  "locale": "zh-TW",
+  "slug": "why-can-a-crawl-space-make-a-house-damp",
+  "translation_of": "CRAWL-SPACE-DAMP-HOUSE",
+  "topic_id": "moisture"
+}

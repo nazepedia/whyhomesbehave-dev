@@ -1,0 +1,191 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Pipe Insulation Reduces Sweating | Why Homes Behave",
+  "meta_description": "EPA says cover cold-water pipes with insulation. The wrap keeps room air off a surface that is below the dew point.",
+  "h1": "Why Does Pipe Insulation Reduce Sweating?",
+  "dek": "The pipe sweats because it is cold. Insulation does not dry the room. It stops room air from touching that cold metal.",
+  "answer_first": "EPA lists covering cold-water pipes with insulation as a way to help prevent condensation. Sweat is dew: room air cooled to its dew point on the pipe, as the Weather Service defines that temperature. Insulation moves the surface room air can touch to a warmer outer face.",
+  "claim_ids": [
+    "PIP-01",
+    "PIP-02",
+    "PIP-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD",
+    "NWS-DEWPOINT"
+  ],
+  "claims": [
+    {
+      "claim_id": "PIP-01",
+      "text": "EPA recommends insulating cold-water pipes to help prevent condensation.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "The brief guide states it.",
+      "limitations": "No R-value is given."
+    },
+    {
+      "claim_id": "PIP-02",
+      "text": "Sweat stops when the touched surface stays above the dew point.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "Liquid forms at or below the dew point.",
+      "limitations": "Insulation only helps if it actually changes that surface."
+    },
+    {
+      "claim_id": "PIP-03",
+      "text": "Pipe wrap does not lower the room’s humidity by itself.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA lists humidity reduction separately from pipe insulation.",
+      "limitations": "A drier room can also stop sweating even on a bare pipe."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "EPA says to keep indoor relative humidity below 60 percent, ideally 30 to 50 percent; dry wet materials within 24–48 hours; treat condensation on windows, walls, or pipes as a sign to dry the surface and reduce the moisture source; run a bathroom fan or open a window when showering; exhaust or open windows when cooking or using a dishwasher; vent clothes dryers outdoors where possible; and use air conditioners or dehumidifiers when needed. It also says covering cold-water pipes with insulation helps prevent condensation, and that more air movement can help.",
+      "limitations": "This is general public guidance. It does not inspect a house, identify whether a stain is a leak, or give medical advice."
+    },
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The National Weather Service defines dew point as the temperature to which air must be cooled, at constant pressure, to reach 100 percent relative humidity. A higher dew point means more moisture in the air. Its example contrasts 30 degrees with a 30-degree dew point (100 percent relative humidity) and 80 degrees with a 60-degree dew point (50 percent relative humidity): the warmer case feels muggier because the dew point is higher.",
+      "limitations": "The page explains outdoor comfort. The definition can be applied to indoor air, but the page is not a home inspection guide and its numbers are outdoor examples, not indoor targets."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sweat",
+      "text": "Sweat is condensation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cold water keeps the pipe below the dew point of humid room air. Vapor becomes liquid on the metal and drips. Nothing is leaking from inside the pipe when the pattern matches this. The Weather Service definition is the whole mechanism."
+    },
+    {
+      "type": "source_note",
+      "text": "Dew point on a cold pipe is ordinary condensation.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "wrap",
+      "text": "What the wrap changes"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA’s instruction is to cover the cold pipe. The insulation’s outer surface is warmer than the bare metal because the cold is less able to reach the room air. If that outer face stays above the dew point, the air no longer dumps liquid there. Gaps, missing ends, and a soaked wrap undo the idea."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA names pipe insulation as condensation prevention.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-dehu",
+      "text": "It is not a dehumidifier"
+    },
+    {
+      "type": "paragraph",
+      "text": "The room still holds the same vapor. EPA’s humidity advice — below 60 percent, ideally 30 to 50 — still applies if many surfaces are wet. Insulation is local. A basement full of sweating ducts needs the air’s dew point considered too."
+    },
+    {
+      "type": "source_note",
+      "text": "Humidity control remains separate from the wrap.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "install",
+      "text": "Fit matters more than the brand"
+    },
+    {
+      "type": "paragraph",
+      "text": "This page does not name a thickness or a product. It says the cold surface has to be covered continuously enough that room air cannot reach metal that is below the dew point. A loose spiral with bare copper showing will still drip at the bare spots."
+    },
+    {
+      "type": "table",
+      "caption": "Bare pipe versus covered pipe",
+      "headers": [
+        "Condition",
+        "Surface the air touches",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Bare cold pipe",
+          "Metal below dew point",
+          "Sweat"
+        ],
+        [
+          "Continuous insulation",
+          "Warmer outer face",
+          "Less or no sweat if that face stays warmer"
+        ],
+        [
+          "Split or missing ends",
+          "Bare metal remains",
+          "Drips at the gaps"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Cover the full cold section, including bends you can reach.",
+        "Do not wrap a pipe that is already a pressurized leak; that is not sweat.",
+        "Lower room humidity if the outer face still wets.",
+        "Replace soaked insulation that has become the wet surface."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Hot-water pipes are a different case",
+      "text": "This article is about cold surfaces below the dew point. A hot pipe does not sweat for this reason."
+    }
+  ],
+  "related_articles": [
+    "why-do-cold-water-pipes-sweat",
+    "why-do-cold-surfaces-collect-water-first",
+    "what-is-the-difference-between-humidity-and-dew-point"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "PIPE-INSULATION-SWEAT",
+  "locale": "en-US",
+  "slug": "why-does-pipe-insulation-reduce-sweating",
+  "translation_of": "PIPE-INSULATION-SWEAT",
+  "topic_id": "condensation"
+}

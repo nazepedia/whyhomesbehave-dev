@@ -1,0 +1,217 @@
+{
+  "content_id": "what-is-the-role-of-a-whole-house-fan",
+  "locale": "zh-TW",
+  "slug": "what-is-the-role-of-a-whole-house-fan",
+  "translation_of": "what-is-the-role-of-a-whole-house-fan",
+  "topic_id": "heat-airflow",
+  "seo_title": "全屋風扇有什麼作用？夜間換氣降溫原理與限制",
+  "meta_description": "全屋風扇利用較涼的室外空氣替換室內熱空氣。了解其運作方式、適用氣候，以及高濕度與空氣品質的限制。",
+  "h1": "全屋風扇扮演什麼角色？",
+  "dek": "全屋風扇不是冷氣機，而是利用適合的室外空氣條件，把住宅中的熱空氣排出並帶入較涼空氣。",
+  "answer_first": "全屋風扇透過開啟的窗戶引入室外空氣，再把室內較熱的空氣排向閣樓或室外。當室外比室內涼爽、濕度適當且空氣品質良好時，它可協助排熱；在炎熱潮濕或室外空氣品質不佳時，效果可能有限甚至不適合使用。",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "全屋風扇通常把室外空氣由開啟的窗戶引入，並將較熱的室內空氣排出至閣樓或室外。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "CL02",
+      "text": "當室外空氣比室內涼爽且空氣品質與濕度條件合適時，全屋風扇可協助排熱與夜間冷卻。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "CL03",
+      "text": "在炎熱潮濕或室外空氣品質不佳時，增加室外通風不一定有利於室內舒適。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Whole House Fan: Technology Fact Sheet",
+      "publisher": "U.S. Department of Energy, Building America（歷史技術資料）",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/26291.pdf#page=1",
+      "source_type": "專業技術資料",
+      "supports": "全屋風扇透過開窗引入較涼的室外空氣，並把室內熱空氣排向閣樓或室外；當室外較涼時可用於降溫。",
+      "limitations": "資料較舊，實際設備型式、安裝規範與操作安全要求應以現行當地規定及產品文件為準。"
+    },
+    {
+      "source_id": "S02",
+      "title": "Natural Ventilation and Cooling",
+      "publisher": "Building Science Education, U.S. Department of Energy",
+      "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling",
+      "source_type": "專業技術資料",
+      "supports": "夜間通風適合夜間較涼且有風的氣候條件；應留意室外空氣品質、溫度與濕度。",
+      "limitations": "頁面討論自然通風及風扇輔助，不是所有全屋風扇機型的安裝標準。"
+    },
+    {
+      "source_id": "S03",
+      "title": "Home Cooling",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/home-cooling",
+      "source_type": "專業技術資料",
+      "supports": "通風在炎熱潮濕氣候中未必是有效的降溫策略；遮陽、隔熱與其他冷房措施須一併考慮。",
+      "limitations": "屬整體住宅冷房策略概述，實際效果依氣候與建築條件而異。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "全屋風扇（whole-house fan）是一種利用大量換氣來協助住宅降溫的設備。它通常把室外空氣從開啟的窗戶引入室內，再把室內較熱的空氣排到閣樓或室外。它的目的不是像冷氣機一樣透過冷媒循環製冷，而是利用室外空氣條件合適時，替換住宅內部較熱的空氣。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "美國能源部的全屋風扇技術資料與建築科學教育資料說明其引入室外空氣、排出室內熱空氣的工作方式。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-whole-house-fan-works",
+      "text": "全屋風扇如何運作？"
+    },
+    {
+      "type": "paragraph",
+      "text": "操作時，住戶通常會在適當位置開啟窗戶，讓較涼的室外空氣進入，再由風扇把室內空氣抽向閣樓或排氣路徑。這種換氣可以帶走部分熱空氣，也能讓牆面、地板和家具等室內熱容量較大的材料逐步降溫。若材料在夜間釋出白天累積的熱量，換氣便可能延長室內涼爽的時間。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "能源部資料指出夜間較涼的空氣可用來冷卻住宅及其熱容量；實際結果依室外氣候和住宅構造而異。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "when-it-helps",
+      "text": "什麼條件下比較有用？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "室外溫度低於室內溫度，能形成有效的排熱條件。",
+        "夜間氣溫下降幅度足夠，且住宅有合適的進風窗與排氣路徑。",
+        "室外濕度與空氣品質適合引入室內。",
+        "風扇容量、窗戶開口及閣樓排氣條件彼此配合。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "適用條件來自能源部對夜間通風、氣候與室外空氣品質的說明。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "when-it-may-not-help",
+      "text": "何時可能不適合使用？"
+    },
+    {
+      "type": "paragraph",
+      "text": "如果室外比室內更熱，風扇可能把更多熱量帶入住宅；如果室外空氣非常潮濕，通風也可能增加室內水氣負荷。空氣品質不佳時，例如有煙霧、粉塵或花粉問題，也不宜為了降溫而大量引入室外空氣。能源部指出，在炎熱潮濕氣候中，通風並非有效的主要冷房策略。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "能源部建築科學教育資料提醒室外空氣品質、濕度與溫度條件；能源部冷房指南指出炎熱潮濕氣候下通風效果有限。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "whole-house-fan-vs-ac",
+      "text": "全屋風扇和冷氣有何不同？"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "項目",
+        "全屋風扇",
+        "冷氣／熱泵冷房"
+      ],
+      "rows": [
+        [
+          "主要機制",
+          "以換氣替換室內空氣。",
+          "透過冷媒循環把室內熱量移到室外。"
+        ],
+        [
+          "室外條件",
+          "通常需要室外空氣較涼且品質適合。",
+          "可在室外較熱時運轉，但效能受設備與室外條件影響。"
+        ],
+        [
+          "濕度處理",
+          "通常會引入室外水氣，未必能除濕。",
+          "冷卻盤管運轉時可凝結並移除部分空氣水分。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "表格為兩種冷房策略的原理比較；各設備實際性能仍依規格與環境而異。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "安裝與操作安全不能忽略",
+      "text": "全屋風扇涉及閣樓排氣、窗戶開口、電氣與防火／防雨等設計條件。應依現行當地建築規範及產品安裝說明處理，不要把歷史技術資料當成現場施工指示。"
+    },
+    {
+      "type": "paragraph",
+      "text": "全屋風扇最適合被理解為「利用合適室外空氣條件的換氣降溫工具」，而不是冷氣機的直接替代品。它能否帶來舒適感，關鍵在於室外是否真的比室內涼爽，以及濕度、空氣品質和排氣路徑是否合適。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本文說明一般原理與適用條件；實際設備安裝須遵守所在地規範和製造商指引。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit",
+  "risk_level": "YELLOW"
+}

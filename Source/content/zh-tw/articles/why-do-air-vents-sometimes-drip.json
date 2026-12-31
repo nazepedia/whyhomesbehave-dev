@@ -1,0 +1,212 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼出風口有時會滴水？｜住宅現象研究室",
+  "meta_description": "偏冷的送風口可以低於房間的露點。在另外找到漏水之前，滴水是結露。",
+  "h1": "為什麼出風口有時會滴水？",
+  "dek": "格柵是金屬，又處在一股冷卻過的氣流裡。房間水氣可以在那裡變成液體，而風管接頭並沒有壞。",
+  "answer_first": "送風口滴水，是附近空氣在出風口或風管裡被冷卻到露點，這正是美國國家氣象局對那個溫度的定義。ENERGY STAR 把冷卻設備裡的冷盤管描述成刻意讓水氣凝結的表面。美國環保署把結露當成要擦乾並降低濕度的訊號，而不是漏水的證明。所以在有人指出液體從氣流以外進來之前，濕的出風口是冷表面問題。",
+  "claim_ids": [
+    "VNT-01",
+    "VNT-02",
+    "VNT-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "ESTAR-DEHU",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "VNT-01",
+      "text": "空氣冷卻到露點就會形成液體，包括在偏冷的出風口上。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "氣象局把露點定義為氣壓不變下的那個溫度。",
+      "limitations": "該頁用的是戶外例子，沒有畫風管。"
+    },
+    {
+      "claim_id": "VNT-02",
+      "text": "冷卻設備藉由在冷盤管上凝結水氣來除濕。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-DEHU"
+      ],
+      "supports": "ENERGY STAR 描述冷凍盤管，並說中央冷氣可以除濕。",
+      "limitations": "該頁沒有說每一塊天花污漬都來自那組盤管。"
+    },
+    {
+      "claim_id": "VNT-03",
+      "text": "濕的出風口是結露訊號，不是已被鑑定的漏水。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "美國環保署說要弄乾結露並降低來源，而且指南不能鑑定漏水。",
+      "limitations": "有些滴水確實是配管或排水故障。先弄乾不能代替把它們找出來。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國國家氣象局把露點定義為：在氣壓不變時，空氣必須冷卻到相對濕度達 100% 的溫度。露點越高，空氣中的水氣越多。頁面上的例子是溫度 30、露點 30 時相對濕度 100%，以及溫度 80、露點 60 時相對濕度 50%；後者感覺更悶，因為露點較高。",
+      "limitations": "該頁談的是戶外體感。定義可以套用到室內空氣，但它不是住宅檢查指南，例子中的數字也不是室內目標值。"
+    },
+    {
+      "source_id": "ESTAR-DEHU",
+      "title": "Dehumidifiers",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/products/dehumidifiers",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR 說明除濕機以冷凍蒸發器讓水氣凝結，並有風扇與集水方式。認證機種在移除同樣水氣時，可比相近的傳統機種少用約 20% 能源。它也建議運轉時關閉該空間的門窗，用浴室與廚房排風扇在來源處排走濕氣，並指出中央冷氣也能除濕。",
+      "limitations": "20% 是 ENERGY STAR 產品比較下的數字，不是預測某一戶每天會收集多少水。"
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國環保署建議室內相對濕度低於 60%，理想是 30% 到 50%；漏水或濺濕後於 24 到 48 小時內弄乾；窗、牆或管線出現結露時應擦乾表面並降低水氣來源；淋浴時開浴室排風扇或窗戶；煮飯或使用洗碗機時排氣或開窗；乾衣機盡可能排到室外；必要時使用冷氣或除濕機。該頁也說明為冷水管加裝保溫可幫助減少結露，並可在可行時增加空氣流動。",
+      "limitations": "這是給一般民眾的說明，不能代替房屋檢查，也不能判定污漬是否為漏水，或提供醫療建議。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-face",
+      "text": "出風口是暖房間裡的一個冷面"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷氣送出的空氣比房間冷。金屬格柵會接近那個溫度。氣象局說，露點是在氣壓不變時，空氣必須冷卻到相對濕度達 100%、液體得以形成的溫度。如果格柵等於或低於貼著它的空氣的露點，水滴就是預期結果。"
+    },
+    {
+      "type": "paragraph",
+      "text": "同一套定義也解釋冒汗的管子和冒汗的出風口。物件換了，物理沒有換。氣象局把較高的露點等同於空氣中較多的水氣，冷金屬就更容易濕。"
+    },
+    {
+      "type": "source_note",
+      "text": "露點是表面溫度的檢驗，不是漏水檢驗。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "coil",
+      "text": "盤管本來就會濕"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR 說除濕機用冷凍蒸發器讓水氣凝結，再用風扇與集水方式把水帶走。同一頁指出中央冷氣也能除濕。這是機器在盤管上做該做的事：水氣變成液體，應該從排水離開，而不是從天花滴下。"
+    },
+    {
+      "type": "paragraph",
+      "text": "如果排水或水盤帶不走這些水，液體可以流到離盤管很遠的地方才出現。那是盤管產生的凝結水沒有排走。這仍然不同於雨水從室外進入風管。"
+    },
+    {
+      "type": "source_note",
+      "text": "盤管上的凝結水是移除水分的步驟，本身不是故障。",
+      "source_ids": [
+        "ESTAR-DEHU"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-leak",
+      "text": "滴水不能鑑定風管漏水"
+    },
+    {
+      "type": "paragraph",
+      "text": "美國環保署說窗、牆或管線結露時，應擦乾表面並降低水氣來源。出風口是同一類裡的另一個冷表面。這份指引自己的限制是：它不能判定污漬是不是漏水。型態很重要：冷氣運轉時、在比房間冷的格柵上出現的水滴，符合結露。系統關掉還繼續滴，或污漬沿著屋頂線展開，就不符合。"
+    },
+    {
+      "type": "source_note",
+      "text": "美國環保署的濕度範圍和滴水的形狀是兩件事。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-changes",
+      "text": "先改變什麼，再把它稱為故障"
+    },
+    {
+      "type": "paragraph",
+      "text": "美國環保署說室內相對濕度應低於 60%，理想是 30% 到 50%，必要時使用冷氣或除濕機。ENERGY STAR 補充：正在被烘乾的空間應關上門窗，浴室和廚房風扇應在來源處排走濕氣。降低露點，冷格柵就比較抓不到水氣。這些頁面都沒有指定風管密封膠的品牌，也沒有規定坡度。"
+    },
+    {
+      "type": "table",
+      "caption": "滴水的出風口可能代表什麼",
+      "headers": [
+        "觀察",
+        "什麼時候符合結露",
+        "證明不了什麼"
+      ],
+      "rows": [
+        [
+          "冷氣運轉時冷格柵上的水滴",
+          "金屬等於或低於房間露點",
+          "接頭已經失效"
+        ],
+        [
+          "只有盤管運轉時有水",
+          "盤管正在按設計凝結",
+          "排水跟得上"
+        ],
+        [
+          "系統關掉仍有污漬",
+          "可能有另一條液體路徑",
+          "原因——本頁看不出來"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "記下滴水是否在冷氣停止後停止。",
+        "當天就把格柵和天花污漬弄乾；不要等診斷才開始弄乾。",
+        "如果很多冷表面都濕，而不只是出風口，就把房間關上並降低濕度。",
+        "不理會恆溫器、一直滴的水，要當成另一個問題。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "本頁看不到你家的風管",
+      "text": "閣樓裡脫開的風管、堵住的冷凝水管，以及普通的格柵冒汗，都可以把天花弄濕。露點檢驗解釋的是第三種。它不能排除前兩種。"
+    }
+  ],
+  "related_articles": [
+    "why-does-an-air-conditioner-remove-humidity",
+    "why-do-cold-surfaces-collect-water-first",
+    "how-is-condensation-different-from-a-water-leak"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "VENT-DRIP",
+  "locale": "zh-TW",
+  "slug": "why-do-air-vents-sometimes-drip",
+  "translation_of": "VENT-DRIP",
+  "topic_id": "condensation"
+}

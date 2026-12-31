@@ -1,0 +1,283 @@
+{
+  "content_id": "whb-b06-06",
+  "locale": "zh-TW",
+  "slug": "what-is-the-stack-effect-in-a-multi-story-house",
+  "translation_of": "whb-b06-06",
+  "topic_id": "heat-airflow",
+  "seo_title": "多層住宅中的煙囪效應是什麼？中性壓力面、滲風與安全解析｜住宅現象研究室",
+  "meta_description": "為什麼冬天一樓總感覺從門底灌進冷風、夏天樓上卻特別悶熱？本文解析多層住宅中由溫差浮力與高度驅動的煙囪效應、中性壓力面位置、反向煙囪效應及濕氣與燃燒安全考量。",
+  "h1": "多層住宅中的煙囪效應是什麼？",
+  "dek": "一棟樓層連通的多層住宅，只要室內外存在溫差，就如同一支溫和運作的直立煙囪；氣壓會隨樓層高度變化，並在外殼裂縫處同時拉進空氣與推出空氣。",
+  "answer_first": "多層住宅中的煙囪效應（stack effect，又稱浮力驅動氣流）是由於室內外空氣溫度不同造成密度差異，進而沿著建築垂直高度產生氣壓差。在室內比室外暖的冬季，較輕的暖空氣往上浮升並在屋頂與高層縫隙向外逸出（相對正壓），低層則形成相對負壓並從底層裂縫吸入冷空氣；在冷氣運轉、室內比室外涼的夏季，則可能出現方向相反但通常較弱的「反向煙囪效應」。實際強弱取決於室內外溫差、連通高度、上下開口面積分布與風壓干擾。",
+  "claim_ids": [
+    "clm-b06-06-01",
+    "clm-b06-06-02",
+    "clm-b06-06-03",
+    "clm-b06-06-04",
+    "clm-b06-06-05"
+  ],
+  "source_ids": [
+    "src-ashrae-fundamentals",
+    "src-nrcan-keeping-heat-in",
+    "src-nist-airflow",
+    "src-doe-energysaver-air-sealing",
+    "src-bsc-pressures-airflow",
+    "src-epa-iaq"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-06-01",
+      "statement": "煙囪效應是由室內外空氣密度（溫度）差異與建築垂直高度共同產生的浮力壓差；溫差越大、室內垂直連通高度越高，潛在驅動壓差就越大。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-nrcan-keeping-heat-in"
+      ]
+    },
+    {
+      "claim_id": "clm-b06-06-02",
+      "statement": "在正向（冬季供暖）煙囪效應下，建築高處通常相對室外呈正壓並排出暖空氣（exfiltration），低處相對呈負壓並吸入冷空氣（infiltration），兩者之間存在室內外壓差接近零的「中性壓力面」（neutral pressure plane）。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-nrcan-keeping-heat-in",
+        "src-ashrae-fundamentals",
+        "src-nist-airflow"
+      ]
+    },
+    {
+      "claim_id": "clm-b06-06-03",
+      "statement": "當室內比室外涼爽時（如夏季開冷氣），會發生方向相反的「反向煙囪效應」：高層相對負壓而可能吸入室外濕熱空氣，低層相對正壓並向外滲出冷空氣；其強弱通常視室內外溫差而異，在溫差較小時比嚴寒冬季緩和。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-bsc-pressures-airflow"
+      ]
+    },
+    {
+      "claim_id": "clm-b06-06-04",
+      "statement": "樓梯間、管道間、電梯井、閣樓檢修口與樓板穿孔會放大垂直連通性，並與外部風壓及排氣扇疊加；因此僅靠修補單一窗縫未必能明顯消除全屋的煙囪滲風。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in",
+        "src-nist-airflow"
+      ]
+    },
+    {
+      "claim_id": "clm-b06-06-05",
+      "statement": "煙囪效應可能將溫暖潮濕的室內空氣推入寒冷的屋頂或閣樓構造而造成冷凝與黴菌風險；同時在低層形成的負壓若與抽油煙機或排氣扇疊加，可能干擾開放式／大氣式燃燒設備（如某些瓦斯熱水器或壁爐）的排煙，產生一氧化碳回煙倒灌風險。",
+      "risk_level": "RED",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-nrcan-keeping-heat-in",
+        "src-bsc-pressures-airflow"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/",
+      "supports": "支持建築空氣滲透章節中，溫差浮力壓差、風壓疊加、中性壓力面及正向／反向煙囪效應的基礎物理公式與原則。",
+      "limitations": "屬理論與設計評估框架，實務房屋的滲漏路徑高度不均勻，須搭配實測或分區氣流分析判讀。"
+    },
+    {
+      "source_id": "src-nrcan-keeping-heat-in",
+      "title": "Keeping the Heat In — Building Envelope, Air Leakage, and Stack Effect Guide",
+      "organization": "加拿大自然資源部（Natural Resources Canada, NRCan）",
+      "source_type": "government",
+      "url": "https://natural-resources.canada.ca/",
+      "supports": "支持加拿大自然資源部對住宅煙囪效應、高低層正負壓分布、閣樓濕氣輸送與燃燒回煙風險的系統性科普說明。",
+      "limitations": "以寒冷氣候供暖季住宅為主要敘述背景；於溫暖濕熱氣候下，夏季反向效應與濕氣移入的重要性相對較高。"
+    },
+    {
+      "source_id": "src-nist-airflow",
+      "title": "NIST — Multizone Airflow and Interzonal Pressure Research",
+      "organization": "美國國家標準與技術研究院（National Institute of Standards and Technology, NIST）",
+      "source_type": "government",
+      "url": "https://www.nist.gov/",
+      "supports": "支持建築垂直連通空間（樓梯井、豎井）、孔口分布及風壓耦合對跨樓層壓差與氣流方向之模擬研究原則。",
+      "limitations": "數值模擬結果受邊界條件與開孔假設影響，僅用於理解物理趨勢，不直接代表個別房屋數值。"
+    },
+    {
+      "source_id": "src-doe-energysaver-air-sealing",
+      "title": "U.S. Department of Energy — Energy Saver: Air Sealing and Moisture/Ventilation Guidance",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "source_type": "government",
+      "url": "https://www.energy.gov/energysaver",
+      "supports": "支持將頂樓閣樓界面與地下室／底層邊樑孔隙列為阻斷煙囪效應關鍵漏氣路徑的實務原則。",
+      "limitations": "著重於一般氣密改善順序，涉及防潮與新風配置時須與整體住宅通風規劃並陳。"
+    },
+    {
+      "source_id": "src-bsc-pressures-airflow",
+      "title": "Building Science Corporation — Building Science Digests（建築氣壓、回風路徑、閣樓與圍護結構控制）",
+      "organization": "Building Science Corporation（專業建築物理研究機構）",
+      "source_type": "professional_organization",
+      "url": "https://buildingscience.com/",
+      "supports": "支持夏季反向煙囪效應、上下開口比例改變中性壓力面位置，以及建築外殼濕氣冷凝機制的專業分析。",
+      "limitations": "部分設計案例需視住宅是否有空調與機械排氣同步運轉而調整解讀。"
+    },
+    {
+      "source_id": "src-epa-iaq",
+      "title": "U.S. EPA — Indoor Air Quality (IAQ): Ventilation, Moisture Control, and Combustion Safety",
+      "organization": "美國環境保護署（U.S. Environmental Protection Agency, EPA）",
+      "source_type": "government",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "supports": "支持室內負壓干擾燃燒設備排氣（回煙／一氧化碳風險）與濕氣進入建築夾層衍生黴菌的健康安全指引。",
+      "limitations": "屬於風險教育與防範原則，遇到實際燃燒設備異常或異味時應立即由專業單位檢測。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "buoyancy-physics",
+      "text": "房子不一定有壁爐，但依然有「煙囪效應」"
+    },
+    {
+      "type": "paragraph",
+      "text": "很多人聽到「煙囪效應」，會以為只存在於有壁爐或工業煙囪的建物。其實只要一棟住宅有兩層以上且內部空氣能互相流通（例如透天厝、樓中樓或有地下室的房屋），再加上室內外有溫度差，建築本身就會產生由浮力驅動的氣壓梯度。空氣越暖，密度越小而越容易往上浮；空氣越冷，密度越大而越容易下沉。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在室內外壓差從底層一路漸變至頂層的過程中，通常會存在一個高度區間，該處的室內壓力剛好約等於室外壓力，建築物理上稱之為「中性壓力面」（neutral pressure plane）。它的實際高低並非固定在樓層正中央，而是會隨著低處與高處漏氣孔洞的相對面積、風向以及抽風機運轉而上下移動。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-nrcan-keeping-heat-in",
+        "src-nist-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-06-01",
+        "clm-b06-06-02"
+      ],
+      "text": "依據 ASHRAE Fundamentals、加拿大自然資源部與 NIST 多區域氣流研究原則，溫差造成的密度差與高度會建立垂直壓力梯度與中性壓力面。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "winter-vs-summer-stack",
+      "text": "冬天與夏天，流動方向其實會翻轉"
+    },
+    {
+      "type": "table",
+      "caption": "多層住宅正向煙囪效應與反向煙囪效應比較",
+      "headers": [
+        "比較項目",
+        "正向煙囪效應（常見於冬季供暖）",
+        "反向煙囪效應（常見於夏季冷房）"
+      ],
+      "rows": [
+        [
+          "室內外溫度關係",
+          "室內明顯比室外溫暖",
+          "室內比室外涼爽"
+        ],
+        [
+          "高層／頂樓壓力",
+          "相對正壓（暖空氣傾向從高處縫隙逸出）",
+          "相對負壓（傾向從高處或閣樓縫隙吸入熱濕空氣）"
+        ],
+        [
+          "低層／地下室壓力",
+          "相對負壓（冷空氣傾向從底層門縫、管線孔吸入）",
+          "相對正壓（較涼空氣傾向從低處縫隙滲出）"
+        ],
+        [
+          "常見相對強度",
+          "在嚴寒地區因室內外溫差很大，驅動力往往非常明顯",
+          "當室內外溫差較小時通常較弱，但仍會影響濕氣滲入與悶熱感"
+        ],
+        [
+          "常見體感線索",
+          "一樓腳邊常感覺冷風竄入，樓上卻偏熱",
+          "高層樓梯間與頂樓更容易積聚熱氣或潮濕空氣"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-bsc-pressures-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-06-03"
+      ],
+      "text": "依據 ASHRAE Fundamentals 與 Building Science Corporation 分析，夏季冷房時浮力方向會反轉，強度取決於實際溫差與高度。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pathways-and-wind",
+      "text": "垂直通道與外部風壓如何放大現象"
+    },
+    {
+      "type": "paragraph",
+      "text": "煙囪效應的「強弱」不只看溫差，也看室內上下層是否真的連通，以及上下外殼有沒有足夠的縫隙讓空氣進出。開放式挑高客廳、樓梯井、管道間、未密封的閣樓檢修口與樓板電線穿孔，都會讓這部浮力驅動泵浦運作得更順暢。"
+    },
+    {
+      "type": "paragraph",
+      "text": "此外，現實中的住宅很少處於無風狀態。強風吹向迎風面時會在牆面產生正壓、在背風面與屋頂產生負壓，這股風壓會和煙囪效應疊加或部分抵銷。因此同樣一棟房子，今天可能因為溫差加上特定風向而特別覺得一樓漏風，換個天氣卻緩和許多——也說明為何只貼單一窗戶密封條，常無法解決整棟透天厝的氣流交換。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in",
+        "src-nist-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-06-04"
+      ],
+      "text": "依據美國能源部氣密指引、加拿大自然資源部與 NIST 研究，建築頂部與底部的隱蔽孔隙以及風壓疊加是影響煙囪氣流強弱的關鍵條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-and-combustion-risks",
+      "text": "除了冷熱不均，還需要留意濕氣與燃燒排氣安全"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "建築濕氣與回煙安全提醒",
+      "text": "在寒冷氣候下，冬季煙囪效應持續將室內溫暖濕潤的空氣推向屋頂與閣樓，一旦碰到冰冷構材可能發生冷凝、受潮或黴菌問題（夏季反向效應則可能在特定條件下把高濕外氣拉入冷牆或天花板夾層）。另一方面，若低層原本就處於煙囪負壓狀態，又同時開啟強力抽油煙機或排氣扇，可能干擾非密閉式燃燒設備（例如大氣式瓦斯熱水器、鍋爐或壁爐）的正常排煙，造成廢氣與一氧化碳回煙風險。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "改善順序與專業評估",
+      "text": "建築物理實務通常建議優先從「頂部與底部」的非預期大漏洞（如閣樓蓋板氣密、管線井封堵與底層邊樑縫隙）著手理解氣密問題，同時確認住宅具備足夠且受控的新風換氣與燃燒設備補風條件。涉及瓦斯排氣安全或大範圍氣密施工時，應尋求專業檢測（如鼓風門測試與排煙安全評估）。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-nrcan-keeping-heat-in",
+        "src-bsc-pressures-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-06-05"
+      ],
+      "text": "依據美國 EPA、加拿大自然資源部與 Building Science Corporation 指南，煙囪效應帶動的跨界面空氣流動可能引起冷凝黴菌風險，低層負壓則需防範燃燒設備排氣回煙。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-house-feel-drafty-even-when-windows-are-closed",
+    "why-can-a-forced-air-system-create-uneven-temperatures",
+    "why-can-a-return-air-vent-location-matter",
+    "why-can-a-room-with-a-closed-door-overheat"
+  ],
+  "related_topic_ids": [
+    "building-envelope",
+    "ventilation-iaq",
+    "moisture-ventilation"
+  ],
+  "robots": "inherit"
+}

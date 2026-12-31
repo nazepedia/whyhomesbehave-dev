@@ -1,0 +1,285 @@
+{
+  "content_id": "whb-b06-07",
+  "locale": "zh-TW",
+  "slug": "why-can-a-return-air-vent-location-matter",
+  "translation_of": "whb-b06-07",
+  "topic_id": "heat-airflow",
+  "seo_title": "為什麼回風口位置很重要？氣流循環、壓差與空氣品質解析｜住宅現象研究室",
+  "meta_description": "許多人只注意冷氣出風口，卻忽略回風口放在哪裡。本文解析單一集中回風與獨立回風的差異、回風口高低與溫控器互動、關門壓差，以及哪些區域不宜設置回風口。",
+  "h1": "為什麼回風口位置很重要？",
+  "dek": "強制空氣系統不是「單向吹氣」，而是一條必須頭尾相連的循環迴路。回風口的位置會決定空氣如何流過每個房間、門關上後會不會產生壓差，甚至影響系統吸進什麼空氣。",
+  "answer_first": "回風口位置之所以重要，是因為它決定了強制空氣系統是否能順暢形成封閉循環。若只有單一集中回風口設在走道，當房門關閉且缺乏足夠轉移路徑時，各房間可能出現正壓、走道出現負壓，影響送風效率並加劇外殼滲風；此外，回風口若距離送風口太近可能導致氣流短路，若距離溫控器太近則可能造成感測誤差，若設在浴室、車庫或靠近污染源處更可能把濕氣與污染物抽進全屋。最適當的配置取決於空間隔間、氣候與空調系統類型。",
+  "claim_ids": [
+    "clm-b06-07-01",
+    "clm-b06-07-02",
+    "clm-b06-07-03",
+    "clm-b06-07-04",
+    "clm-b06-07-05"
+  ],
+  "source_ids": [
+    "src-ashrae-fundamentals",
+    "src-doe-energysaver-ducts",
+    "src-bsc-pressures-airflow",
+    "src-pnnl-basc",
+    "src-nist-airflow",
+    "src-ashrae-622"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-07-01",
+      "statement": "強制空氣空調透過送風口與回風口構成循環迴路，回風口必須能順暢吸回等量空氣，系統才能維持預期的風量與室壓平衡。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-ducts"
+      ]
+    },
+    {
+      "claim_id": "clm-b06-07-02",
+      "statement": "相較於各主要房間設有獨立回風或連通轉移路徑（如連通風口、跳接風管或適當門底間隙），僅設置單一集中回風口且在關門時阻力過大，較容易產生房間正壓與公共區負壓，並誘發額外滲風與溫度不均。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc",
+        "src-nist-airflow"
+      ]
+    },
+    {
+      "claim_id": "clm-b06-07-03",
+      "statement": "回風口的高低位置（貼近天花板或貼近地板）會與空氣分層和季節模式互動；但整體表現仍高度取決於送風口投射、房間混風效率以及回風口是否被家具或門板遮擋。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-ducts"
+      ]
+    },
+    {
+      "claim_id": "clm-b06-07-04",
+      "statement": "若送風口直接朝回風口吹送形成「氣流短路」，未與室溫充分混合的空氣便會提早被抽回主機，降低空間調節效率；若溫控器緊鄰回風口或受其強氣流影響，感測讀數可能偏離其他區域實際體感。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-pnnl-basc"
+      ]
+    },
+    {
+      "claim_id": "clm-b06-07-05",
+      "statement": "回風口若位於或過度鄰近濕氣、異味與污染物區域（如車庫、浴室、儲藏化學品空間，或影響開放式燃燒設備所在區之負壓條件），可能將潮氣、廢氣或污染物散布至全屋，並可能產生燃燒回煙安全風險。",
+      "risk_level": "RED",
+      "source_ids": [
+        "src-ashrae-622",
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/",
+      "supports": "支持室內空氣分配原理、迴路質量守恆、空氣分層與送回風氣流組織（含短路效應）之工程基礎。",
+      "limitations": "屬於理論與空間設計原則，對各異形房間仍需結合實際出風口型式與家具配置判定。"
+    },
+    {
+      "source_id": "src-doe-energysaver-ducts",
+      "title": "U.S. Department of Energy — Energy Saver: Forced-Air Distribution and Ductwork",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "source_type": "government",
+      "url": "https://www.energy.gov/energysaver",
+      "supports": "支持住宅回風口阻礙、集中回風限制與配風平衡對房間舒適及耗能影響的一般原則。",
+      "limitations": "未涵蓋特定建築法規對防火風門或住宅隔音設計之細部規範。"
+    },
+    {
+      "source_id": "src-bsc-pressures-airflow",
+      "title": "Building Science Corporation — Building Science Digests（建築氣壓、回風路徑、閣樓與圍護結構控制）",
+      "organization": "Building Science Corporation（專業建築物理研究機構）",
+      "source_type": "professional_organization",
+      "url": "https://buildingscience.com/",
+      "supports": "支持關門臥室回風受阻引發壓差、外殼非預期滲風，以及負壓對燃燒設備與污染物抽吸風險之建築科學研究。",
+      "limitations": "主要基於北美中央強制空氣系統實務經驗，引用至無風管分體空調住宅時需釐清系統差異。"
+    },
+    {
+      "source_id": "src-pnnl-basc",
+      "title": "Building America Solution Center — Residential Building Science Guides",
+      "organization": "太平洋西北國家實驗室（PNNL）／美國能源部 Building America 計畫",
+      "source_type": "research_lab",
+      "url": "https://basc.pnnl.gov/",
+      "supports": "支持各房獨立回風、轉移風口（transfer grille）、跳接風管（jump duct）與避免污染區設回風口的實務設計指南。",
+      "limitations": "不同方案在隔音、隱私、施工難度與濾網維護成本上各有取捨，需依住宅現況評估。"
+    },
+    {
+      "source_id": "src-nist-airflow",
+      "title": "NIST — Multizone Airflow and Interzonal Pressure Research",
+      "organization": "美國國家標準與技術研究院（National Institute of Standards and Technology, NIST）",
+      "source_type": "government",
+      "url": "https://www.nist.gov/",
+      "supports": "支持房間門開關狀態與跨區流動阻力如何改變住宅內分區壓差分布的模擬研究基礎。",
+      "limitations": "模擬屬原則性展示，具體壓差大小依賴各房間漏氣面積與風機總風量。"
+    },
+    {
+      "source_id": "src-ashrae-622",
+      "title": "ANSI/ASHRAE Standard 62.2 — Ventilation and Acceptable Indoor Air Quality in Residential Buildings",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/",
+      "supports": "支持住宅空氣品質管理中，避免將污染區與潮濕空間納入強制循環回風以及重視排氣壓差安全的標準原則。",
+      "limitations": "標準重心在於通風與室內空氣品質，並未強制規定所有住宅採用單一固定高度的回風口。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "closed-loop-principle",
+      "text": "空氣要能順利「送得進」，先決條件是「回得去」"
+    },
+    {
+      "type": "paragraph",
+      "text": "談到冷暖氣效果時，多數人會盯著天花板或牆上的送風口看風強不強，很少留意牆面或走道上那片看起來不起眼的回風百葉。事實上，強制空氣系統就像一套封閉的水循環：主機吹出多少空氣，就必須有等量的空氣被抽回處理。回風口不只是「吸進空氣的洞」，它決定了氣流穿過房間的路徑與全屋各區域的相對氣壓。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-ducts"
+      ],
+      "claim_ids": [
+        "clm-b06-07-01"
+      ],
+      "text": "依據 ASHRAE 空氣分配原則與美國能源部說明，送風與回風共同構成必須維持平衡的循環迴路。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "central-vs-distributed",
+      "text": "集中回風、轉移風口與獨立回風有何不同？"
+    },
+    {
+      "type": "paragraph",
+      "text": "許多住宅為了節省風管空間與施工成本，會在中央走道或客廳設置單一（或少數幾個）集中回風口。門都打開時，這種配置通常運作良好；但當家人習慣關上臥室門休息或工作，空氣便被迫擠過門底縫隙或牆面孔道才能回到走道，容易引發房間正壓與公共區負壓。"
+    },
+    {
+      "type": "table",
+      "caption": "常見住宅回風配置方式之條件比較",
+      "headers": [
+        "配置型式",
+        "優點",
+        "常見限制與注意事項",
+        "適用考量條件"
+      ],
+      "rows": [
+        [
+          "單一集中回風口（無額外轉移路徑）",
+          "風管系統簡單、建置與濾網維護較省事",
+          "關門且門縫偏小時易產生壓差、風切聲與溫差",
+          "開放式格局或平常少關房門之住宅較為有利"
+        ],
+        [
+          "集中回風＋連通風口／跳接風管",
+          "可在保留走道集中回風架構下減緩房間正壓",
+          "若直接穿牆可能降低隔音與遮光（跳接風管較能兼顧隔音）",
+          "適合想改善關門壓差但無法拉設獨立回風管的空間"
+        ],
+        [
+          "主要居室獨立回風口",
+          "關門時仍能維持相對平衡的送回風迴路",
+          "需更多風管空間、設計平衡較細緻，成本與難度較高",
+          "多隔間、重視隱私與關門安靜睡眠之住宅"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc",
+        "src-nist-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-07-02"
+      ],
+      "text": "依據 Building Science Corporation、PNNL Building America 與 NIST 多區域氣流研究，回風路徑設計直接影響關門壓差與全屋滲風行為。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "height-and-short-circuit",
+      "text": "高低位置、遮擋與氣流短路的影響"
+    },
+    {
+      "type": "paragraph",
+      "text": "回風口該裝在牆面高處還是低處，並沒有適用所有季節的唯一答案。從浮力物理看，暖空氣傾向往高處聚集、冷空氣傾向往低處沉降：夏季冷房時，高位回風有助於抽回積聚在天花板附近的較熱空氣；冬季暖房時，低位回風較有助於抽離地板附近較涼空氣。然而，在氣流混合良好且沒有家具阻擋的房間中，高低差異有時並不顯著；相反地，若大型書櫃、沙發或門片擋住回風百葉，無論高低都會明顯削弱循環效果。"
+    },
+    {
+      "type": "paragraph",
+      "text": "另一個容易被忽略的幾何關係是「氣流短路」：如果送風口與回風口距離太近且方向相對，剛吹出的冷氣或暖氣還來不及流過人們活動的區域，就被直接吸回主機。同樣地，若溫控器緊貼在大型回風口旁，或位於氣流被集中拉過的狹窄走廊，它讀到的溫度未必代表各個居室的真正感受。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-ducts"
+      ],
+      "claim_ids": [
+        "clm-b06-07-03"
+      ],
+      "text": "依據 ASHRAE Fundamentals 與美國能源部指引，回風口高度與季節空氣分層交互作用，且避免遮擋對維持循環風量至關重要。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-pnnl-basc"
+      ],
+      "claim_ids": [
+        "clm-b06-07-04"
+      ],
+      "text": "依據美國能源部與 PNNL 指南，送回風距離過近會引發氣流短路，降低室內混風與溫控代表性。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "locations-to-avoid",
+      "text": "哪些位置不適合設置回風口？"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "污染物與燃燒設備安全提醒",
+      "text": "回風口會持續施加負壓並將抽入的空氣送往主機，再分配到其他房間。因此，浴室、廁所、洗衣或化學品儲藏區、廚房油煙密集處與車庫等空間不宜設置回風口，以免濕氣、異味或有害污染物被擴散到全屋。同時，回風口或漏氣回風風管若設在裝有開放式／大氣式燃燒設備的機房或儲藏空間，其造成的負壓可能干擾排煙並帶來廢氣倒灌風險。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "小型設備與獨立空調的補充說明",
+      "text": "本文聚焦於共用風管的強制空氣系統；若住宅使用的是房間各自的無風管分離式冷氣，室內機本身即同時負責該房的回風與送風，因此重點便會轉向避免室內機吸入孔上方遮擋、保持足夠循環空間與避免冷氣出風直吹。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-622",
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc"
+      ],
+      "claim_ids": [
+        "clm-b06-07-05"
+      ],
+      "text": "依據 ASHRAE Standard 62.2、Building Science Corporation 與 PNNL 實務指南，避免將污染區、濕區或燃燒設備周圍納入強制回風範圍是維護空氣品質與排煙安全的關鍵原則。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-room-with-a-closed-door-overheat",
+    "why-can-a-forced-air-system-create-uneven-temperatures",
+    "what-is-the-stack-effect-in-a-multi-story-house",
+    "why-can-a-house-feel-drafty-even-when-windows-are-closed"
+  ],
+  "related_topic_ids": [
+    "hvac-distribution",
+    "ventilation-iaq",
+    "indoor-comfort"
+  ],
+  "robots": "inherit"
+}

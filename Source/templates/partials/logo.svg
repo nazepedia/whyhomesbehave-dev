@@ -1,0 +1,5 @@
+<svg class="brand-mark" viewBox="0 0 52 42" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <path d="M4 18.5 26 3 48 18.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10 17.2V38h32V17.2" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M21 24h5v5h-5zm7 0h5v5h-5zm-7 7h5v5h-5zm7 0h5v5h-5z" fill="currentColor"/>
+</svg>

@@ -1,0 +1,175 @@
+{
+  "content_id": "whb-moisture-zh-tw-008",
+  "locale": "zh-TW",
+  "slug": "what-role-does-soil-moisture-play-under-a-slab",
+  "translation_of": "whb-moisture-zh-tw-008",
+  "topic_id": "moisture",
+  "seo_title": "混凝土板下的土壤濕度扮演什麼角色？",
+  "meta_description": "混凝土板下的潮濕土壤可能透過水蒸氣擴散、毛細作用或裂縫滲漏影響室內。了解底板下防潮層、排水與結露的不同角色。",
+  "h1": "混凝土板下的土壤濕度扮演什麼角色？",
+  "dek": "混凝土板不是在所有條件下都能完全隔絕土壤水分，底層設計與水分控制會影響室內潮濕風險。",
+  "answer_first": "混凝土板下的土壤濕度會影響室內水分負荷。土壤中的水可能以水蒸氣形式穿過混凝土或接縫，也可能沿毛細孔隙移動；若有裂縫、穿孔或地下水壓，液態水也可能進入。板下的防潮層與排水層可降低不同類型的水分風險，但不能互相取代；表面結露也可能在沒有直接滲水時發生。",
+  "claim_ids": [
+    "WHB-MOI-008-C01",
+    "WHB-MOI-008-C02",
+    "WHB-MOI-008-C03",
+    "WHB-MOI-008-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-008-S01",
+    "WHB-MOI-008-S02",
+    "WHB-MOI-008-S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-008-C01",
+      "text": "地下室及地坪構造與土壤接觸時，水分可能由地下水、雨水、毛細作用或水蒸氣移動進入建築。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S01",
+        "WHB-MOI-008-S02"
+      ]
+    },
+    {
+      "claim_id": "WHB-MOI-008-C02",
+      "text": "水蒸氣可透過混凝土或構造中的缺陷移動，局部裂縫與穿孔也可能成為水分進入路徑。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S02"
+      ]
+    },
+    {
+      "claim_id": "WHB-MOI-008-C03",
+      "text": "底板下的碎石排水層、毛細斷開層及塑膠防潮層，分別協助管理排水、毛細水與水蒸氣風險。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S02",
+        "WHB-MOI-008-S03"
+      ]
+    },
+    {
+      "claim_id": "WHB-MOI-008-C04",
+      "text": "較冷的混凝土板可能使靠近表面的空氣或材料處於較高相對濕度環境，並在條件合適時發生結露。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S02"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-008-S01",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "supports": "說明建築物水分移動機制，包括液態水、毛細移動、空氣攜帶水分與水蒸氣擴散。",
+      "limitations": "說明一般機制，沒有針對單一混凝土板提供含水率或滲透量預測。"
+    },
+    {
+      "source_id": "WHB-MOI-008-S02",
+      "title": "BSI-125: Concrete Basement Foundations",
+      "publisher": "Building Science Corporation",
+      "url": "https://buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
+      "supports": "說明地下室地坪下的塑膠防潮層、碎石層、混凝土板水分傳輸，以及板面低溫和材料受潮的關係。",
+      "limitations": "文章是建築科學技術說明，實際構造性能取決於施工年代、材料、地下水位與接縫細節。"
+    },
+    {
+      "source_id": "WHB-MOI-008-S03",
+      "title": "Crawlspace: Capillary Break at Crawlspace Floors",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/crawlspace-capillary-break-crawlspace-floors",
+      "supports": "說明土壤水分可能以液態水或水蒸氣形式進入地板下空間，並介紹地面覆蓋層及排水管理。",
+      "limitations": "內容針對地板下空間，與不同形式的地坪底板細節並非完全相同。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "混凝土板下方的土壤不是與住宅水分環境無關的背景材料。土壤含水量、地下水位置、排水條件，以及板下是否設置防潮與排水層，都可能影響水分能否移向室內。即使板面看起來完整，也不能因此假設底下的水分完全不會影響室內。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S01",
+        "WHB-MOI-008-S02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-soil-moisture-moves",
+      "text": "土壤水分如何影響混凝土板？"
+    },
+    {
+      "type": "paragraph",
+      "text": "土壤中的水分可透過不同方式移動。液態水可能受重力或水壓影響而流向基礎；毛細作用可讓水沿著細小孔隙移動；水蒸氣則可能透過材料擴散。混凝土具有孔隙，板與牆的接縫、裂縫或穿管位置也可能成為局部傳濕路徑。這些機制的相對重要性，會隨土壤、地下水位、材料及施工細節改變。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S01",
+        "WHB-MOI-008-S02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "layers-under-concrete-slab",
+      "text": "板下不同層次處理不同問題"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**排水層：**碎石或專用排水材料可協助水分移動至設計的排水位置，減少水在板下滯留。",
+        "**毛細斷開層：**粒徑與材料配置可降低液態水沿細小孔隙向上移動的機會。",
+        "**水蒸氣控制層：**連續且妥善接合的防潮膜可限制土壤水蒸氣進入板體或室內。",
+        "**裂縫與穿孔處理：**接縫及穿透位置需要符合設計的密封與水分控制要求。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S02",
+        "WHB-MOI-008-S03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "slab-surface-condensation",
+      "text": "板面潮濕也可能是結露，而非直接滲水"
+    },
+    {
+      "type": "paragraph",
+      "text": "混凝土板在某些季節可能比室內空氣或上方材料更冷。若潮濕空氣接觸較冷的板面，或物品長時間緊貼板面而阻礙乾燥，就可能出現局部高濕或結露條件。因此，看到地面潮濕時，不能只憑外觀判定水分一定是從板下滲出；仍需比較空氣與表面溫度、濕度，以及潮濕是否隨降雨或季節改變。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S02"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "若混凝土地坪持續滲水或出現裂縫出水，應由具相關經驗的專業人員檢查。板下防潮層、排水系統與表面塗層各自處理不同問題，不能視為可任意互換。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S02",
+        "WHB-MOI-008-S03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-stay-damp-after-dehumidifying",
+    "why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

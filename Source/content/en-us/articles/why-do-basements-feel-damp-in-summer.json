@@ -1,0 +1,204 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Basements Feel Damp in Summer | Why Homes Behave",
+  "meta_description": "Cool basement surfaces sit nearer the dew point of humid summer air. EPA and CDC tie persistent dampness to mold risk, not to a single gadget.",
+  "h1": "Why Do Basements Feel Damp in Summer?",
+  "dek": "A basement is often the coolest large surface in the house. Humid outdoor air does not have to be at 100 percent relative humidity to leave water there.",
+  "answer_first": "Summer air can hold a high dew point. A basement in contact with the ground stays cooler, so that air is closer to saturation when it arrives. EPA treats condensation and high indoor humidity as moisture to reduce; CDC says mold follows moisture and humidity should stay at or below 50 percent.",
+  "claim_ids": [
+    "BSM-01",
+    "BSM-02",
+    "BSM-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "EPA-MOLD",
+    "CDC-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "BSM-01",
+      "text": "Humid air forms liquid when it is cooled to its dew point.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "The Weather Service defines dew point as that temperature at constant pressure.",
+      "limitations": "The page does not measure basements. Applying it there is the definition, not a site test."
+    },
+    {
+      "claim_id": "BSM-02",
+      "text": "Condensation and leaks are both moisture events EPA says to dry quickly.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA says dry wet materials within 24–48 hours and treat window, wall, or pipe condensation as a cue to reduce the source.",
+      "limitations": "Speed of drying is general guidance, not a guarantee mold cannot grow sooner on some materials."
+    },
+    {
+      "claim_id": "BSM-03",
+      "text": "Mold risk follows moisture, and CDC’s humidity ceiling is 50 percent.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "CDC-MOLD"
+      ],
+      "supports": "CDC says mold grows where there is moisture and to keep humidity no higher than 50 percent all day.",
+      "limitations": "CDC does not rank basement products or tell you which stain is active mold."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The National Weather Service defines dew point as the temperature to which air must be cooled, at constant pressure, to reach 100 percent relative humidity. A higher dew point means more moisture in the air. Its example contrasts 30 degrees with a 30-degree dew point (100 percent relative humidity) and 80 degrees with a 60-degree dew point (50 percent relative humidity): the warmer case feels muggier because the dew point is higher.",
+      "limitations": "The page explains outdoor comfort. The definition can be applied to indoor air, but the page is not a home inspection guide and its numbers are outdoor examples, not indoor targets."
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "EPA says to keep indoor relative humidity below 60 percent, ideally 30 to 50 percent; dry wet materials within 24–48 hours; treat condensation on windows, walls, or pipes as a sign to dry the surface and reduce the moisture source; run a bathroom fan or open a window when showering; exhaust or open windows when cooking or using a dishwasher; vent clothes dryers outdoors where possible; and use air conditioners or dehumidifiers when needed. It also says covering cold-water pipes with insulation helps prevent condensation, and that more air movement can help.",
+      "limitations": "This is general public guidance. It does not inspect a house, identify whether a stain is a leak, or give medical advice."
+    },
+    {
+      "source_id": "CDC-MOLD",
+      "title": "Mold",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "source_type": "Public-health guidance",
+      "url": "https://www.cdc.gov/mold-health/about/index.html",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "CDC states that mold grows where there is moisture, including around leaks or after flooding; that it can grow on paper, wood, drywall, carpet, and fabric; that indoor humidity should be kept as low as possible and no higher than 50 percent all day, with an air conditioner or dehumidifier if needed; and that mold cleanup also requires fixing the moisture problem. Wet materials should be dried within 24–48 hours after a flood.",
+      "limitations": "CDC describes health-related cleanup and prevention. It is not a diagnosis of one building or a repair specification."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cool-surfaces",
+      "text": "The basement is a cold surface in a humid season"
+    },
+    {
+      "type": "paragraph",
+      "text": "Outdoor air on a warm day often has a higher dew point than a winter day. Bring that air against concrete that the ground has kept cool, and the air next to the concrete is closer to the temperature where it would be saturated. The National Weather Service definition is what makes the surface, not the thermostat, the deciding object."
+    },
+    {
+      "type": "source_note",
+      "text": "The dew-point definition is what connects a cool wall to liquid water.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-only-leaks",
+      "text": "Damp does not automatically mean groundwater"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA lists both leaks and condensation as reasons surfaces get wet, and it says to dry wet materials within 24 to 48 hours. A basement can be wet from a pipe, from drainage outside, or from air condensing on a cool wall. Those are different paths. A musty afternoon after humid air was let in is not, by itself, a map of the foundation."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA asks households to act on the water and the source, without claiming one cause for every basement.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mold-link",
+      "text": "Why the feeling is treated as a moisture problem"
+    },
+    {
+      "type": "paragraph",
+      "text": "CDC says mold grows where moisture is available, including on wood, drywall, and stored fabric, and that indoor humidity should be kept no higher than 50 percent all day. A basement used for cardboard and furniture gives mold those materials if surfaces stay damp. The fix the agencies describe is to dry the space and stop the water, not only to mask the smell."
+    },
+    {
+      "type": "source_note",
+      "text": "CDC says cleanup without fixing moisture does not solve mold growth.",
+      "source_ids": [
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-helps",
+      "text": "What the guidance actually changes"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA suggests air conditioning or a dehumidifier when humidity is high, and more air movement when that does not bring in wetter air. On a humid afternoon, opening every basement window can feed the cool surfaces with high-dew-point air. The useful observation is whether the outdoor air is drier than the basement air, not whether the window is open."
+    },
+    {
+      "type": "table",
+      "caption": "Why a summer basement can feel wet",
+      "headers": [
+        "Condition",
+        "What the air and surfaces are doing",
+        "What it does not prove"
+      ],
+      "rows": [
+        [
+          "Humid air meets cool concrete",
+          "Air near the surface is closer to its dew point",
+          "That the foundation has failed"
+        ],
+        [
+          "A pipe or a roof leak",
+          "Liquid water arrives from a plumbing or drainage path",
+          "That every wet patch is condensation"
+        ],
+        [
+          "Stored boxes stay damp",
+          "Materials CDC names can then support mold",
+          "That the smell identifies the species of mold"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Compare basement temperature with outdoor dew point before airing the space out.",
+        "Dry wet belongings within 24–48 hours, as EPA and CDC both stress.",
+        "Do not store bare cardboard against exterior basement walls.",
+        "Use a dehumidifier with the space closed if the air itself stays humid."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "This page cannot tell a leak from condensation in your basement",
+      "text": "Stains, efflorescence, and a high water table need someone who can see the foundation. The science here only explains why cool surfaces and humid air are a pair."
+    }
+  ],
+  "related_articles": [
+    "why-is-my-house-so-humid",
+    "why-do-cold-water-pipes-sweat",
+    "can-condensation-lead-to-mold-growth"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "BASEMENT-DAMP-SUMMER",
+  "locale": "en-US",
+  "slug": "why-do-basements-feel-damp-in-summer",
+  "translation_of": "BASEMENT-DAMP-SUMMER",
+  "topic_id": "moisture"
+}

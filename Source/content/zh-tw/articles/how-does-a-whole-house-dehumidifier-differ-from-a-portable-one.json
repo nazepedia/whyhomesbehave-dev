@@ -1,0 +1,186 @@
+{
+  "content_id": "whb-moisture-zh-tw-006",
+  "locale": "zh-TW",
+  "slug": "how-does-a-whole-house-dehumidifier-differ-from-a-portable-one",
+  "translation_of": "whb-moisture-zh-tw-006",
+  "topic_id": "moisture",
+  "seo_title": "全屋除濕機與可攜式除濕機有什麼不同？",
+  "meta_description": "全屋除濕機通常透過風管處理多個空間，可攜式除濕機則直接處理單一房間或局部區域。比較覆蓋範圍、排水、安裝與濕度均勻度。",
+  "h1": "全屋除濕機與可攜式除濕機有什麼不同？",
+  "dek": "兩者的核心差別在空氣如何被收集與送回，以及設備是固定整合還是就地處理單一區域。",
+  "answer_first": "可攜式除濕機通常在放置的房間或局部區域吸入並處理空氣，不需要固定風管，位置也較容易移動；全屋除濕機則通常透過風管從住宅空間回風，再把處理後的空氣送往一個或多個區域。可攜式機型常使用水箱，也可能接排水管；全屋機型通常以固定排水管排出冷凝水。實際能否讓各房間濕度接近，仍取決於風管配置、室內門扇、回風路徑、容量與水氣負荷。",
+  "claim_ids": [
+    "WHB-MOI-006-C01",
+    "WHB-MOI-006-C02",
+    "WHB-MOI-006-C03",
+    "WHB-MOI-006-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-006-S01",
+    "WHB-MOI-006-S02"
+  ],
+  "risk_level": "GREEN",
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-006-C01",
+      "text": "可攜式除濕機通常在使用空間內獨立運作，而全屋除濕機通常透過風管將回風送入設備並把除濕後空氣送往一處或多處。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-006-S01",
+        "WHB-MOI-006-S02"
+      ]
+    },
+    {
+      "claim_id": "WHB-MOI-006-C02",
+      "text": "可攜式機型常以可拆卸水箱收集冷凝水，部分機型可接排水管；全屋機型通常需規劃固定排水管路。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-006-S01"
+      ]
+    },
+    {
+      "claim_id": "WHB-MOI-006-C03",
+      "text": "可攜式機型適合局部空間除濕，但在大型或多層住宅中，未必能像集中式風管系統一樣穩定處理所有區域。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-006-S02"
+      ]
+    },
+    {
+      "claim_id": "WHB-MOI-006-C04",
+      "text": "全屋除濕的實際效果仍受設備容量、風管及回風分布、住宅配置和水分負荷影響。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-006-S02"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-006-S01",
+      "title": "Dehumidifiers",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/dehumidifiers",
+      "supports": "說明可攜式除濕機通常用於單一房間或空間、全屋除濕機通常使用住宅風管處理多個位置，並比較水箱與排水配置。",
+      "limitations": "產品分類與一般使用情境不代表所有品牌或機型的設計相同，仍需核對製造商規格。"
+    },
+    {
+      "source_id": "WHB-MOI-006-S02",
+      "title": "Whole-House Dehumidification",
+      "publisher": "Pacific Northwest National Laboratory, Building America Solution Center",
+      "url": "https://basc.pnnl.gov/resource-guides/whole-house-dehumidification",
+      "supports": "說明獨立可攜式、獨立風管式及整合 HVAC 的除濕配置，以及可攜式設備在多層住宅中的分布限制和風管設計考量。",
+      "limitations": "資料以美國住宅與暖濕氣候設計為主，具體配置需依當地氣候、住宅系統與產品型錄判斷。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "全屋除濕機與可攜式除濕機都能移除空氣中的水分，但它們處理空氣的範圍和方式不同。可攜式設備通常放在需要除濕的房間；全屋設備則多半連接住宅風管，透過回風與送風把處理能力分配到不同空間。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-006-S01",
+        "WHB-MOI-006-S02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "coverage-and-air-distribution",
+      "text": "處理範圍與空氣分布"
+    },
+    {
+      "type": "table",
+      "columns": [
+        "比較項目",
+        "可攜式除濕機",
+        "全屋除濕機"
+      ],
+      "rows": [
+        [
+          "空氣處理",
+          "直接處理設備所在房間或局部區域",
+          "通常經風管回風並送往一處或多處"
+        ],
+        [
+          "移動與安裝",
+          "通常可移動，不需固定風管",
+          "多為固定安裝，需規劃風管或整合 HVAC"
+        ],
+        [
+          "適用情境",
+          "局部潮濕、單一房間或分區需求",
+          "希望處理多個房間或較大住宅範圍"
+        ],
+        [
+          "控制均勻度",
+          "受門扇、空間隔間及設備位置影響",
+          "受風管配置、回風路徑及容量影響"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-006-S01",
+        "WHB-MOI-006-S02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "drainage-and-maintenance",
+      "text": "排水方式與日常維護"
+    },
+    {
+      "type": "paragraph",
+      "text": "不少可攜式機型使用可拆卸水箱，水箱滿了就要倒水；部分機型可接軟管，將冷凝水導向地排或集水設備。全屋機型通常規劃固定排水管，安裝時要確認排水坡度、排放位置及是否需要冷凝水幫浦。兩種方式都需要依產品說明清潔濾網、檢查排水，不能因為是全屋設備就視為免維護。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-006-S01",
+        "WHB-MOI-006-S02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "choose-by-moisture-load",
+      "text": "全屋設備不代表每個角落都會一樣乾"
+    },
+    {
+      "type": "paragraph",
+      "text": "即使設備連接風管，房間之間的濕度仍可能不同。關門的房間、回風不足的區域、風管分配不均，或持續產生水氣的地下室與洗衣區，都可能形成局部差異。設備容量也必須與住宅面積、空間配置及實際水分負荷相配；因此，不能只看「全屋」名稱就推定一定能均勻控制每個房間。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-006-S02"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "比較設備時，除了標示除濕量，也要確認測試條件、適用空間、排水方式、風管需求、安裝成本與維護要求。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-006-S01",
+        "WHB-MOI-006-S02"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-stay-damp-after-dehumidifying",
+    "why-can-laundry-in-a-closed-room-raise-humidity-quickly",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

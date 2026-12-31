@@ -1,0 +1,185 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why a House Feels Drafty in Winter | Why Homes Behave",
+  "meta_description": "Stack effect strengthens in cold weather. Outdoor air enters low in the house while warm air leaves through high leaks such as the ceiling.",
+  "h1": "Why Does a House Feel Drafty in Winter?",
+  "dek": "The colder it is outside, the harder the house pulls outdoor air in at the bottom to replace warm air leaving at the top.",
+  "answer_first": "Building Science Corporation says stack effect in a heated building gets stronger as the outdoors gets colder and as the building gets taller. Air enters at the bottom and leaves at the top. A draft at a basement rim, a lower outlet, or a leaky band joist is that inlet air. The ceiling holes the Building America guide says to seal — hatch, fans, lights, plumbing — are exits that keep the inlet moving. These pages do not claim every draft is stack effect, and they do not give a leakage number for your house.",
+  "claim_ids": [
+    "DRF-01",
+    "DRF-02",
+    "DRF-03"
+  ],
+  "source_ids": [
+    "BSC-STACK",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "DRF-01",
+      "text": "Colder outdoor air strengthens stack effect, which pulls air in at the bottom.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BSC-STACK"
+      ],
+      "supports": "BSC states the temperature dependence and the inlet direction.",
+      "limitations": "It does not say every draft is stack-driven."
+    },
+    {
+      "claim_id": "DRF-02",
+      "text": "Unsealed ceiling holes are open exits at the top of the house.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "The guide lists hatch, fans, lights, and plumbing as holes to seal.",
+      "limitations": "Closing them is not a measured draft reduction for one address."
+    },
+    {
+      "claim_id": "DRF-03",
+      "text": "Leaving those exits open keeps the low-level inlet moving.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-STACK",
+        "BASC-ATTIC"
+      ],
+      "supports": "Stack effect needs a top exit and a bottom inlet; the ceiling holes are top exits.",
+      "limitations": "Wind and other fans can draft a house with the ceiling sealed."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BSC-STACK",
+      "title": "BSI-075: How Do Buildings Stack Up?",
+      "publisher": "Building Science Corporation",
+      "source_type": "Building-science article",
+      "url": "https://buildingscience.com/documents/insights/bsi-075-how-do-buildings-stack-up",
+      "published_at": "2014-02-14",
+      "accessed_at": "2026-12-30",
+      "supports": "Building Science Corporation explains that stack effect is named for the chimney effect. A heated building can behave like a chimney: the taller the building and the colder it is outdoors, the stronger the effect. In a heated building, air tends to leave at the top and enter at the bottom.",
+      "limitations": "The strength of the effect depends on height, the indoor-outdoor temperature difference, and where the leaks are. The article is not a measurement of a particular house."
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The Building America Solution Center says the ceiling air barrier in a vented attic should be continuous and in full contact with the insulation. Holes at the hatch, fans, recessed lights, electrical boxes, and plumbing stacks should be sealed. Baffles keep a ventilation channel at vented rafter bays. Batts that leave joists exposed are an example of thermal bridging. Materials that tear easily, such as kraft paper, should not be relied on as the air barrier.",
+      "limitations": "Required insulation levels vary by climate and adopted code. The guide does not set one R-value for every house, and it addresses vented-attic ceilings rather than insulated roof decks."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-day",
+      "text": "Cold days turn the effect up"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSC’s two amplifiers are height and outdoor cold. You cannot change the height on a Tuesday. You do feel the cold. A mild day may show little inflow. The same leaks on a night well below the indoor temperature pull harder, because the buoyancy difference is larger. That is why “it only drafts in January” can be a true description of stack effect rather than a new hole that appeared in January."
+    },
+    {
+      "type": "source_note",
+      "text": "The direction stays: in low, out high.",
+      "source_ids": [
+        "BSC-STACK"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where",
+      "text": "Where the draft is felt"
+    },
+    {
+      "type": "paragraph",
+      "text": "Inlet air is outdoors, so it is cold and it is felt at the bottom of the house: basement, first-floor floor line, lower windows, and any penetration that happens to be on the inlet side. Upstairs the same flow can feel like heat disappearing rather than a cold draft, because that is the exit of already-warm air. Complaints at the two floors are one loop."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exits",
+      "text": "High holes keep the loop running"
+    },
+    {
+      "type": "paragraph",
+      "text": "The attic air-sealing guide says to close the hatch, fan openings, recessed lights, electrical boxes, and plumbing stacks, and to keep a continuous air barrier in contact with the insulation. Those are top-of-house openings. Leaving them open gives stack effect the exit BSC describes. Batts and kraft paper do not substitute for that seal. Closing the exits does not add a number of degrees; it removes a path."
+    },
+    {
+      "type": "source_note",
+      "text": "The ceiling is the exit plane, not the place the cold draft is usually felt.",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-all",
+      "text": "Not every winter draft is this loop"
+    },
+    {
+      "type": "paragraph",
+      "text": "A window that does not latch, a dryer vent with a stuck flap, or a bath fan open to the wind can move air without stack effect. BSC does not inventory those, and it does not discuss wind pressure. If the draft is strongest on the coldest still nights and is paired with warmth leaving upstairs, the stack description fits. If it is strongest when the wind hits one wall, these two pages are the wrong explanation."
+    },
+    {
+      "type": "table",
+      "caption": "Winter draft, as stack effect",
+      "headers": [
+        "Where",
+        "Air",
+        "What the guides support"
+      ],
+      "rows": [
+        [
+          "Low in the house",
+          "Cold outdoor air entering",
+          "Fewer high exits reduce the pull"
+        ],
+        [
+          "Ceiling and attic",
+          "Warm air leaving",
+          "Seal the listed holes; do not rely on kraft paper"
+        ],
+        [
+          "Windy wall only",
+          "These pages do not explain it",
+          "Look somewhere other than stack effect"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Notice whether the draft tracks outdoor temperature more than wind.",
+        "Seal large ceiling openings as the exit side of the loop.",
+        "Do not cover soffit vents; they are attic ventilation, not the room draft.",
+        "Do not expect a tightness number from this explanation."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Drafts and humidity travel together",
+      "text": "The air leaving at the top can carry indoor moisture into a cold attic. Sealing the ceiling is both a comfort path and the moisture path described alongside these leaks."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-stack-effect-in-a-house",
+    "why-does-indoor-humidity-rise-during-winter",
+    "how-can-air-leaks-carry-moisture-into-an-attic"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "DRAFTY-WINTER",
+  "locale": "en-US",
+  "slug": "why-does-a-house-feel-drafty-in-winter",
+  "translation_of": "DRAFTY-WINTER",
+  "topic_id": "heat-airflow"
+}

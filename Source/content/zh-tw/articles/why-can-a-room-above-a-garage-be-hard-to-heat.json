@@ -1,0 +1,176 @@
+{
+  "content_id": "why-can-a-room-above-a-garage-be-hard-to-heat",
+  "locale": "zh-TW",
+  "slug": "why-can-a-room-above-a-garage-be-hard-to-heat",
+  "translation_of": "why-can-a-room-above-a-garage-be-hard-to-heat",
+  "topic_id": "heat-airflow",
+  "seo_title": "車庫上方的房間為何難供暖？樓板隔熱與熱旁通解析",
+  "meta_description": "車庫上方房間可能受到樓板隔熱不連續、空氣滲漏與車庫溫度影響。了解熱旁通及安全分隔的重要性。",
+  "h1": "為什麼車庫上方的房間比較難供暖？",
+  "dek": "車庫上方樓板是重要的熱邊界；隔熱空隙與未密封通道可能讓房間更容易受到車庫溫度影響。",
+  "answer_first": "車庫上方房間可能因樓板隔熱不連續、隔熱層與樓板底面分離，或車庫與居住空間之間的縫隙未密封，而增加熱量流失與空氣交換。外牆、窗戶、風管和房間熱負荷也會影響供暖結果，因此不能只憑房間位置判定原因。",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "車庫上方房間的樓板若隔熱不連續、壓縮或與樓板底面留有空隙，可能形成熱旁通並增加熱量損失。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "CL02",
+      "text": "車庫與居住空間之間的縫隙若未妥善密封，可能讓空氣經由樓板、樑腔或其他通道交換。",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "CL03",
+      "text": "車庫上方房間是否難以供暖，還取決於外牆、窗戶、地板構造、風管位置與室內熱負荷。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "ENERGY STAR Qualified Homes — Thermal Bypass Checklist",
+      "publisher": "ENERGY STAR / U.S. Environmental Protection Agency and U.S. Department of Energy",
+      "url": "https://www.energystar.gov/ia/partners/bldrs_lenders_raters/downloads/TBC_Guide_062507.pdf#page=49",
+      "source_type": "專業技術資料",
+      "supports": "車庫上方樓板的隔熱若未與樓板底面保持適當接觸、出現空隙或熱旁通，可能造成冬季地板偏冷、夏季地板偏熱。",
+      "limitations": "資料為較早期的施工檢查指南，細節應依現行建築規範與材料系統調整。"
+    },
+    {
+      "source_id": "S02",
+      "title": "Building America Best Practices Series, Vol. 10 — Air Sealing Guide",
+      "publisher": "U.S. Department of Energy / ENERGY STAR",
+      "url": "https://www.energystar.gov/sites/default/files/asset/document/DOE_Air%20Sealing%20Guide%20for%20Contractos.pdf#page=31",
+      "source_type": "專業技術資料",
+      "supports": "車庫與居住空間之間應做好空氣密封；樓板樑腔與通道可能需要封堵，以隔開車庫空氣與室內。",
+      "limitations": "文件是承包商指引，不代表住戶可自行拆開防火層或改動車庫構造。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "車庫通常不像室內客廳或臥室一樣受到持續空調控制。當臥室或書房位於車庫上方，兩者之間的樓板便可能成為住宅熱邊界的一部分。如果樓板隔熱不完整、存在空氣縫隙，或周邊構造沒有連續密封，房間就可能比其他位置更容易受到車庫溫度影響。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "ENERGY STAR 的施工檢查指南說明車庫上方樓板的隔熱熱旁通問題；DOE／ENERGY STAR 的空氣密封指南則要求隔開車庫與居住空間。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "floor-insulation-continuity",
+      "text": "樓板隔熱為什麼如此重要？"
+    },
+    {
+      "type": "paragraph",
+      "text": "隔熱材料能降低熱量穿過樓板的速度，但效果不只取決於材料標示的性能，也取決於安裝是否連續。ENERGY STAR 的檢查指南指出，車庫上方樓板的毯狀隔熱若下垂、與上方樓板底面分離，或出現空洞，可能讓熱量繞過隔熱層形成熱旁通。結果可能是冬季樓面偏冷、夏季樓面偏熱。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "ENERGY STAR 指南直接描述車庫上方樓板隔熱空隙與熱旁通的舒適影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-leakage-between-garage-and-room",
+      "text": "車庫與房間之間的空氣縫隙有何影響？"
+    },
+    {
+      "type": "paragraph",
+      "text": "熱量可以透過材料傳導，也可以隨空氣流動而移動。車庫與房間之間若存在未密封的樑腔、管線孔洞或其他連通處，空氣可能繞過隔熱層流動。這會削弱原本預期的熱邊界，也可能讓車庫中的空氣進入居住空間。"
+    },
+    {
+      "type": "paragraph",
+      "text": "DOE／ENERGY STAR 的空氣密封指南指出，車庫與居住空間應妥善隔開，包含檢查樓板樑腔及穿越處。這不只是熱舒適議題，也涉及避免車庫空氣進入室內的安全考量。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "DOE／ENERGY STAR 的承包商指引支持車庫與居住空間應密封分隔；具體構造須符合當地法規。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "other-possible-factors",
+      "text": "除了樓板，還有哪些因素可能使房間難以供暖？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "房間外牆或窗戶的隔熱與氣密性能較差。",
+        "房間位於建築外角，暴露於較多外部表面。",
+        "供暖風管經過車庫或非空調空間，且隔熱或密封不足。",
+        "房間面積、窗戶日射、使用設備與其他熱負荷不同。",
+        "房門關閉後，送風與回風路徑受到限制。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "上述因素是依熱邊界、隔熱與空氣密封原理整理的檢查方向；來源沒有將其列為每間車庫上方房間的必然成因。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-check-safely",
+      "text": "可以如何理解問題，而不破壞構造？"
+    },
+    {
+      "type": "paragraph",
+      "text": "住戶可以先記錄房間地板、室內空氣與其他房間的溫度差，並留意差異是否隨季節、風勢或供暖運轉改變。若需要檢查樓板內部隔熱、樑腔封堵或車庫與室內的分隔，應由熟悉當地防火及建築規範的專業人員處理。不要為了檢查而自行破壞車庫天花板的防火構造。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "車庫與居住空間的分隔具有安全意義",
+      "text": "車庫可能有車輛排氣與其他污染來源。改善舒適度時，不應以打開樓板孔洞或讓車庫空氣進入室內作為解決方法。"
+    },
+    {
+      "type": "paragraph",
+      "text": "車庫上方房間較難供暖，常見的建築物理線索包括樓板隔熱連續性和空氣密封，但仍需與外牆、窗戶、風管及房間負荷一起評估。若涉及車庫與室內的分隔，應優先維持安全的空氣與防火邊界。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "本文提供一般建築科學解釋，不構成對特定住宅的建築缺陷認定或施工指示。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit",
+  "risk_level": "YELLOW"
+}

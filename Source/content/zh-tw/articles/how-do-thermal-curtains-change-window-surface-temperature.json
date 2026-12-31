@@ -1,0 +1,231 @@
+{
+  "content_id": "whb-zh-how-do-thermal-curtains-change-window-surface-temperature",
+  "locale": "zh-TW",
+  "slug": "how-do-thermal-curtains-change-window-surface-temperature",
+  "translation_of": "whb-zh-how-do-thermal-curtains-change-window-surface-temperature",
+  "topic_id": "condensation",
+  "seo_title": "保溫窗簾如何影響窗戶表面溫度與結露？",
+  "meta_description": "保溫窗簾能減少室內熱量與窗戶之間的交換，但關閉後也可能使玻璃內側更冷、氣流更弱，增加特定條件下的結露風險。",
+  "h1": "保溫窗簾如何改變窗戶表面溫度？",
+  "dek": "保溫窗簾會改變室內空氣與窗戶之間的熱交換。窗簾關閉時，玻璃與室內暖空氣之間的熱量交換可能減少，窗戶內側表面溫度可能下降；若玻璃溫度低於室內露點，結露風險便可能增加。",
+  "answer_first": "保溫窗簾能減少部分熱損失，但不保證減少窗戶結露。窗簾與玻璃之間的空氣流動、窗戶隔熱性能、縫隙大小和室內濕度都會改變實際結果。",
+  "claim_ids": [
+    "C08-01",
+    "C08-02",
+    "C08-03",
+    "C08-04"
+  ],
+  "source_ids": [
+    "ASHRAE16",
+    "NWS_DEW",
+    "ENERGYSTAR"
+  ],
+  "claims": [
+    {
+      "claim_id": "C08-01",
+      "text": "ASHRAE 指出，關閉在窗戶前的窗簾與百葉可能進一步降低窗戶表面溫度；窗下熱源則可能提高表面溫度。",
+      "source_ids": [
+        "ASHRAE16"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C08-02",
+      "text": "當窗戶內側表面溫度低於室內空氣露點時，窗面可能結露；因此窗簾造成的表面溫度改變，會影響結露條件。",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C08-03",
+      "text": "ENERGY STAR 建議選擇允許空氣流過窗戶表面的窗飾，以降低窗戶結露風險。",
+      "source_ids": [
+        "ENERGYSTAR"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C08-04",
+      "text": "窗戶最低表面溫度會受窗型、邊框熱橋與局部對流影響，不能僅依窗簾是否標示保溫來推定結露結果。",
+      "source_ids": [
+        "ASHRAE16",
+        "ENERGYSTAR"
+      ],
+      "risk_level": "GREEN"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "明確指出關閉在窗戶前的窗簾與百葉會進一步降低窗面溫度，並說明窗戶局部最低表面溫度受熱橋與對流影響。",
+      "limitations": "章節基於窗戶與建築工程背景，並沒有比較市售各種保溫窗簾的效果或提供所有住宅通用的溫度差。"
+    },
+    {
+      "source_id": "NWS_DEW",
+      "title": "Dew Point vs. Humidity",
+      "publisher": "美國國家氣象局（National Weather Service）",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "supports": "提供露點定義，可用來說明玻璃表面溫度低於露點時的結露條件。",
+      "limitations": "氣象科普內容沒有測試窗簾或窗戶構造。"
+    },
+    {
+      "source_id": "ENERGYSTAR",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR（美國環境保護署與能源部共同推動的能源效率計畫）",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "指出窗戶內側表面低於室內露點會結露，並建議窗飾允許空氣流過窗面。",
+      "limitations": "產品指引以美國窗戶條件為主，未涵蓋所有窗簾材質、安裝距離或地方性氣候。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-curtains-change-heat-flow",
+      "text": "窗簾如何改變窗戶附近的熱交換？"
+    },
+    {
+      "type": "paragraph",
+      "text": "窗戶通常是住宅圍護結構中較容易出現低表面溫度的位置。當厚窗簾關閉時，室內暖空氣不容易直接流到玻璃表面，窗簾與玻璃之間形成較封閉的空氣層。ASHRAE 的空調手冊指出，關閉的窗簾與百葉可能進一步降低窗戶表面溫度。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-condensation-may-increase",
+      "text": "為什麼保溫窗簾可能讓結露增加？"
+    },
+    {
+      "type": "paragraph",
+      "text": "窗簾可以降低室內向窗戶傳遞的熱量，但同時也可能讓玻璃內側得不到足夠的室內熱量補充，表面溫度因此降低。如果玻璃溫度降到室內空氣露點以下，水蒸氣就可能在玻璃上凝結。這表示節能與避免結露並非永遠完全一致的目標。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR 的窗戶指引也建議選擇允許空氣流過窗戶表面的窗飾。這不是要求窗邊一定要有強風，而是提醒窗戶表面若被完全隔離，局部溫度條件可能與房間中央不同。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ENERGYSTAR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-affects-the-result",
+      "text": "實際效果取決於哪些條件？"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "條件",
+        "可能造成的影響",
+        "為什麼不能一概而論"
+      ],
+      "rows": [
+        [
+          "窗戶性能",
+          "高隔熱窗的內側表面通常較不容易變得很冷",
+          "玻璃層數、框材、間隔條與熱橋設計不同。"
+        ],
+        [
+          "窗簾與玻璃的距離",
+          "氣隙大小會改變空氣流動與熱交換",
+          "貼合程度、側邊與上方的縫隙都會影響結果。"
+        ],
+        [
+          "室內露點",
+          "露點越高，表面需要維持的溫度也越高",
+          "室內濕度與空氣溫度會共同改變露點。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW",
+        "ENERGYSTAR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "practical-use",
+      "text": "如何兼顧保溫與結露管理？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "在窗戶容易結露的夜間或清晨，適度讓窗簾離開玻璃，避免長時間完全封住窗面。",
+        "確保室內濕氣能透過合適的排風或換氣方式排出。",
+        "若窗戶反覆結露，檢查窗框、玻璃邊緣與窗台等局部冷點，不要只更換窗簾。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "ENERGYSTAR",
+        "NWS_DEW"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "保溫窗簾並非一定會造成結露",
+      "text": "若室內露點低、窗戶隔熱良好，或窗簾安裝方式仍允許適當空氣流動，結露未必會增加。應觀察實際玻璃表面溫度與室內濕度，而不是只看窗簾厚度。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "判斷重點"
+    },
+    {
+      "type": "paragraph",
+      "text": "保溫窗簾改變的是窗戶附近的熱交換與氣流環境。它可能降低熱損失，也可能讓玻璃內側更冷。是否結露，最終仍由玻璃表面溫度與室內露點的差異決定。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW",
+        "ENERGYSTAR"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-cold-wall-in-a-corner-show-mold",
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "what-is-the-relationship-between-relative-humidity-and-condensation-risk"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

@@ -1,0 +1,179 @@
+{
+  "content_id": "why-can-a-house-with-a-wood-stove-have-uneven-heating",
+  "locale": "zh-TW",
+  "slug": "why-can-a-house-with-a-wood-stove-have-uneven-heating",
+  "translation_of": "why-can-a-house-with-a-wood-stove-have-uneven-heating",
+  "topic_id": "heat-airflow",
+  "seo_title": "為什麼有柴火爐的房子供暖不均？｜住宅現象研究室",
+  "meta_description": "柴火爐附近很暖、其他房間卻偏冷，可能與輻射和對流方式、樓層格局、空氣循環及房屋保溫狀況有關。",
+  "h1": "為什麼有柴火爐的房子供暖不均？",
+  "dek": "柴火爐能提供局部熱源，但熱量如何到達其他房間，取決於傳熱方式、空氣路徑與建築外殼。",
+  "answer_first": "有柴火爐的住宅供暖不均，常見原因是熱量先集中在爐具周圍，暖空氣向上移動，而房間格局與外殼散熱又限制了熱量分布。",
+  "claim_ids": [
+    "C1-01",
+    "C1-02",
+    "C1-03"
+  ],
+  "source_ids": [
+    "S-WOOD-ASHRAE",
+    "S-WOOD-CMHC"
+  ],
+  "claims": [
+    {
+      "claim_id": "C1-01",
+      "text": "柴火爐不一定以相同方式加熱整個房間：輻射型爐具主要把熱以紅外線輻射傳給周圍表面；對流型爐具則讓室內空氣經過熱表面升溫，再形成空氣循環。",
+      "source_ids": [
+        "S-WOOD-ASHRAE"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C1-02",
+      "text": "暖空氣通常上升並在天花板附近流動，之後沿牆面下降；這種自然對流需要時間形成，因此房間高度、樓梯開口、門口上方的阻隔與空間格局都會影響熱量能否抵達其他房間。",
+      "source_ids": [
+        "S-WOOD-CMHC"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C1-03",
+      "text": "遠離爐具的房間若有較大的外殼熱損失，單靠自然對流帶來的熱量可能不足以抵銷散熱，因此即使爐具所在房間很熱，其他房間仍可能偏冷。",
+      "source_ids": [
+        "S-WOOD-CMHC"
+      ],
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-WOOD-ASHRAE",
+      "title": "Residential In-Space Heating Equipment",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/S20/IP/S20_Ch34/S20_ch34_ip.aspx",
+      "supports": "說明輻射型與對流型柴火爐的主要傳熱方式，以及對流型爐具如何加熱周圍空氣。",
+      "limitations": "內容屬於設備原理說明；個別爐具的實際熱量分布仍取決於型號、安裝位置、房間條件與操作方式。"
+    },
+    {
+      "source_id": "S-WOOD-CMHC",
+      "title": "A Guide to Residential Wood Heating",
+      "publisher": "Canada Mortgage and Housing Corporation（加拿大抵押貸款與住房公司）",
+      "url": "https://www.montana.edu/extension/forestry/resources/pdf/Guide2ResidentialWoodHeating.pdf",
+      "supports": "說明空間暖爐形成的暖空氣對流循環、熱空氣容易聚集在天花板附近，以及樓梯、門口和風扇對熱量移動的影響。",
+      "limitations": "指南出版於 2008 年，適合解釋基本物理與配置因素，不應取代現行當地法規、爐具製造商指示或專業安裝建議。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "有柴火爐，不代表全屋會像中央暖氣一樣均勻升溫。柴火爐通常先加熱爐具附近的空氣與表面，再依靠輻射、自然對流及房屋內部的空氣流動，把熱量帶往其他位置。房間之間的溫差，往往是熱源位置、空間配置與建築外殼保溫程度共同作用的結果。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-ASHRAE",
+        "S-WOOD-CMHC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "wood-stove-heating-modes",
+      "text": "柴火爐如何把熱傳到房間？"
+    },
+    {
+      "type": "paragraph",
+      "text": "不同爐型的傳熱方式並不完全相同。輻射型柴火爐的高溫外殼會向周圍表面放射熱能；對流型爐具則利用內外壁之間的空氣通道，讓較冷的室內空氣受熱後上升。前者較容易讓爐具周圍的人感受到明顯熱輻射，後者則較直接地推動室內空氣循環。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-ASHRAE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-heat-does-not-spread-evenly",
+      "text": "為什麼熱量不容易平均分布？"
+    },
+    {
+      "type": "paragraph",
+      "text": "暖空氣受熱後密度通常較低，會往上移動並在天花板附近形成暖空氣流。若有開放樓梯，部分熱量可能逐漸移往上層；但門楣、封閉走廊、隔間與狹窄開口，都可能限制空氣交換。這種自然循環形成得較慢，若爐具間歇運轉，分布效果也可能較不明顯。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-CMHC"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "此外，房間能否保溫也很重要。外牆、窗戶、地板或天花板若有較大的熱傳與漏風，遠端房間就會持續流失熱量。即使暖空氣能夠抵達，輸入的熱量仍可能追不上當地的熱損失，因此產生「爐邊很暖、其他房間很冷」的感受。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-CMHC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-changes-heat-distribution",
+      "text": "哪些條件會改變供暖分布？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "爐具位置與類型：輻射型或對流型的熱傳方式不同。",
+        "樓層與開口：樓梯、挑高空間及門口上方是否連通，會影響空氣交換。",
+        "外殼狀況：窗戶、外牆與地板的隔熱及氣密程度，會影響各房間散熱速度。",
+        "空氣循環：風扇可能協助混合空氣，但效果取決於風向、流量與空間是否有回流路徑。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-ASHRAE",
+        "S-WOOD-CMHC"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "不要自行把柴火爐套上罩體，再接入一般暖氣風管。燃燒設備的排煙、供氣與室內壓力關係涉及一氧化碳與回火風險；任何管道或風扇改造都應由熟悉燃燒設備的合格專業人員評估。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-CMHC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-wood-stove",
+      "text": "重點整理"
+    },
+    {
+      "type": "paragraph",
+      "text": "柴火爐供暖不均，通常不是單一原因。爐具主要以輻射還是對流傳熱、暖空氣有沒有通往其他房間的路徑，以及遠端房間是否容易散熱，都會影響結果。改善時應先理解整體空氣流動與外殼熱損失，不宜只把問題歸咎於爐具功率。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-ASHRAE",
+        "S-WOOD-CMHC"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-room-with-many-windows-feel-colder",
+    "what-is-the-combined-effect-of-air-sealing-and-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "risk_level": "YELLOW"
+}

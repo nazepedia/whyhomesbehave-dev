@@ -1,0 +1,190 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Does Cooking Raise Indoor Humidity? | Why Homes Behave",
+  "meta_description": "Boiling and frying add water vapor. A hood helps only when it exhausts outdoors, not when it merely filters and returns the air.",
+  "h1": "Why Does Cooking Raise Indoor Humidity?",
+  "dek": "Pots, pans, and dishwashers release water vapor into a small volume of air. What happens next depends on whether that vapor leaves the kitchen or spreads through the house.",
+  "answer_first": "Cooking adds water vapor, and ENERGY STAR notes humidity among cooking emissions. EPA lists an exhaust fan or an open window during cooking as a way to reduce indoor humidity. A hood that only recirculates air does not remove that vapor from the house.",
+  "claim_ids": [
+    "COOK-01",
+    "COOK-02",
+    "COOK-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD",
+    "ESTAR-IAQ"
+  ],
+  "claims": [
+    {
+      "claim_id": "COOK-01",
+      "text": "Cooking releases humidity into indoor air, along with other pollutants.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ],
+      "supports": "ENERGY STAR lists humidity among the emissions from cooking and cites DOE advice to use a vented hood whenever the oven or range is on.",
+      "limitations": "The amount depends on what is cooked, whether lids are used, and whether the hood actually exhausts outdoors."
+    },
+    {
+      "claim_id": "COOK-02",
+      "text": "Using an exhaust fan or opening a window while cooking is a listed way to reduce indoor humidity.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA lists exhaust fans or open windows during cooking and dishwashing among actions that help reduce humidity.",
+      "limitations": "Opening a window only helps when the outdoor air can actually carry moisture away. A recirculating hood does not do that."
+    },
+    {
+      "claim_id": "COOK-03",
+      "text": "A humid kitchen is not, by itself, proof that the whole house needs a larger dehumidifier.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD",
+        "ESTAR-IAQ"
+      ],
+      "supports": "Both sources focus first on exhausting moisture at the cooking source rather than treating every rise in humidity as a whole-house equipment problem.",
+      "limitations": "A persistent whole-house humidity problem can still exist alongside cooking. This article cannot separate the two without measurements."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "EPA says to keep indoor relative humidity below 60 percent, ideally 30 to 50 percent; dry wet materials within 24–48 hours; treat condensation on windows, walls, or pipes as a sign to dry the surface and reduce the moisture source; run a bathroom fan or open a window when showering; exhaust or open windows when cooking or using a dishwasher; vent clothes dryers outdoors where possible; and use air conditioners or dehumidifiers when needed. It also says covering cold-water pipes with insulation helps prevent condensation, and that more air movement can help.",
+      "limitations": "This is general public guidance. It does not inspect a house, identify whether a stain is a leak, or give medical advice."
+    },
+    {
+      "source_id": "ESTAR-IAQ",
+      "title": "Indoor Air Quality Features",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/newhomes/features-benefits/indoor-air-quality-features",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR says a whole-house fresh-air system delivers a consistent amount of outdoor air and dilutes indoor contaminants. Cooking emits humidity and other pollutants, and the U.S. Department of Energy recommends a vented range hood whenever an oven or range is used. Hot, humid air from baths and showers can raise indoor humidity and may lead to mold; bathroom exhaust should vent outdoors.",
+      "limitations": "The page describes features of ENERGY STAR certified homes. Many existing houses do not have these fans or a whole-house system, so the same result should not be assumed."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A covered pot can look calm while the air above the stove is taking on water. Boiling, simmering, and even a dishwasher rinse move liquid water into vapor. In a closed kitchen that vapor raises the amount of moisture in the air. The room can feel steamy, and nearby cold glass can collect droplets, before anyone changes a thermostat."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-cooking-adds",
+      "text": "What cooking adds to the air"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR groups humidity with the other material cooking sends into the air, and notes that gas cooking can also emit carbon monoxide and nitrogen dioxide. The moisture part is not limited to gas. Electric ranges and ovens release vapor from the food and from water in the pan. A long simmer adds vapor for as long as the lid is off and the water is hot."
+    },
+    {
+      "type": "source_note",
+      "text": "ENERGY STAR describes cooking emissions and the recommendation to use a vented hood whenever the range or oven is used.",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vented-versus-recirculating",
+      "text": "Vented air and recirculated air are not the same"
+    },
+    {
+      "type": "paragraph",
+      "text": "A hood removes moisture from the house only if its duct ends outdoors. If the fan pulls air through a filter and blows it back into the kitchen, odors may drop while the water vapor stays. EPA’s humidity advice is to exhaust or open a window while cooking or running a dishwasher, which is a different action from filtering the same air."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA lists exhaust or open windows during cooking and dishwashing as a way to help reduce humidity.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "What different kitchen actions do with water vapor",
+      "headers": [
+        "Action",
+        "Where the vapor goes",
+        "What it does not do"
+      ],
+      "rows": [
+        [
+          "Lid on a simmering pot",
+          "Less vapor escapes into the room.",
+          "It does not remove vapor already in the air."
+        ],
+        [
+          "Recirculating hood",
+          "Air returns to the kitchen after filtration.",
+          "It does not send water vapor outdoors."
+        ],
+        [
+          "Ducted hood or open window",
+          "Some moisture-laden air can leave.",
+          "It does not dry a separate damp basement by itself."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-the-house-notices",
+      "text": "Why the rest of the house sometimes notices"
+    },
+    {
+      "type": "paragraph",
+      "text": "A kitchen is rarely airtight against the hallway. Vapor moves with air through doorways. If the only fan is off, or if it dumps air into the room, the added moisture remains available to raise humidity in nearby rooms. That is why a cooking event and a wet window can show up together even when nobody ran a humidifier."
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Watch whether the hood has a duct to an outside wall or roof.",
+        "Run it while the range or oven is on, as DOE recommends through the ENERGY STAR page.",
+        "Keep the kitchen door open only if replacement air and exhaust are actually working.",
+        "Do not treat a single steamy meal as a measurement of the whole house."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-this-does-not-decide",
+      "text": "What a humid kitchen does not decide"
+    },
+    {
+      "type": "paragraph",
+      "text": "A steamy kitchen does not tell you the size of a dehumidifier, and it does not prove a hidden leak. It tells you a known moisture source was operating. If humidity stays high long after cooking stops, other sources — showers, drying laundry, or outdoor air — still have to be considered separately."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Not a diagnosis of the hood you own",
+      "text": "This page cannot see whether a hood duct is disconnected, too small, or exhausting into the attic. Those are installation questions for the house in front of you."
+    }
+  ],
+  "related_articles": [
+    "why-is-my-house-so-humid",
+    "how-does-ventilation-remove-indoor-moisture",
+    "why-should-a-clothes-dryer-vent-outdoors"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "COOK-INDOOR-HUMIDITY",
+  "locale": "en-US",
+  "slug": "why-does-cooking-raise-indoor-humidity",
+  "translation_of": "COOK-INDOOR-HUMIDITY",
+  "topic_id": "moisture"
+}

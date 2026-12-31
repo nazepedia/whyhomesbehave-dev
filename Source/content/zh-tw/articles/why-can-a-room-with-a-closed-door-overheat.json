@@ -1,0 +1,343 @@
+{
+  "content_id": "whb-b06-01",
+  "locale": "zh-TW",
+  "slug": "why-can-a-room-with-a-closed-door-overheat",
+  "translation_of": "whb-b06-01",
+  "topic_id": "heat-airflow",
+  "seo_title": "為什麼關上門的房間會過熱？氣流、壓力與熱負荷解析｜住宅現象研究室",
+  "meta_description": "關上房門後室內明顯升溫，通常不是單一因素所致。本文從房間空氣交換中斷、強制空氣系統回風路徑受阻、內部與日照得熱及溫控器位置差異，客觀說明條件如何影響溫度變化。",
+  "h1": "為什麼關上門的房間會過熱？",
+  "dek": "房門關上後，原本與走廊相連的氣流交換會大幅縮小；但室內是否真的過熱，取決於房間熱負荷、空調送回風配置、門縫與連通風口條件，以及溫控器量測的位置。",
+  "answer_first": "關上門的房間可能變得比其他空間更熱，通常是因為空氣混合與排熱路徑受阻，加上房內持續累積日照、電器或人體散熱；若住宅採用強制空氣空調且該房間缺乏足夠的回風路徑，送風與回風失衡也可能讓室溫偏高（供暖季則可能因持續送熱而過熱，冷房季則可能因冷空氣難以有效循環或回風受限而降溫不足）。實際溫差大小取決於門底間隙、風管配置、房間朝向、隔熱狀況與使用情境，並不能僅憑關門動作就做出單一判斷。",
+  "claim_ids": [
+    "clm-b06-01-01",
+    "clm-b06-01-02",
+    "clm-b06-01-03",
+    "clm-b06-01-04",
+    "clm-b06-01-05"
+  ],
+  "source_ids": [
+    "src-nist-airflow",
+    "src-ashrae-fundamentals",
+    "src-bsc-pressures-airflow",
+    "src-pnnl-basc",
+    "src-doe-energysaver-ducts",
+    "src-abri-building-physics",
+    "src-epa-iaq",
+    "src-ashrae-622"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-01-01",
+      "statement": "關閉房門會減少房間與相鄰區域之間的自然空氣混合與對流熱交換，使該空間更獨立地反映自身熱得失。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-nist-airflow",
+        "src-ashrae-fundamentals"
+      ]
+    },
+    {
+      "claim_id": "clm-b06-01-02",
+      "statement": "在強制空氣系統中，若房間有送風口卻缺乏獨立回風口或足夠的轉移風口（如門底間隙、連通風口或跳接風管），關門可能導致房內形成相對正壓、走廊形成相對負壓，進而限制送風量或引發不預期滲風。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc",
+        "src-doe-energysaver-ducts"
+      ]
+    },
+    {
+      "claim_id": "clm-b06-01-03",
+      "statement": "電腦設備、照明、人體散熱及窗戶日照得熱在封閉空間內更容易累積；當這些熱負荷高於房間透過圍護結構或空調移出的熱量時，室溫便會上升。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-abri-building-physics"
+      ]
+    },
+    {
+      "claim_id": "clm-b06-01-04",
+      "statement": "單一分區溫控器通常僅感測其所在位置（如客廳或走道）的溫度，因此無法反映已關門房間的實際溫度狀態，在冷房或暖房運轉下都可能造成過熱或降溫不足。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-pnnl-basc"
+      ]
+    },
+    {
+      "claim_id": "clm-b06-01-05",
+      "statement": "若易受高溫影響的族群（如嬰幼兒、年長者或具相關健康風險者）長時間停留於悶熱且通風不足的封閉房間，或住戶在未評估壓差與排氣安全的情況下封堵門縫或改變排氣設備，可能帶來熱舒適惡化或室內空氣與燃燒設備安全風險。",
+      "risk_level": "RED",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-ashrae-622"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-nist-airflow",
+      "title": "NIST — Multizone Airflow and Interzonal Pressure Research",
+      "organization": "美國國家標準與技術研究院（National Institute of Standards and Technology, NIST）",
+      "source_type": "government",
+      "url": "https://www.nist.gov/",
+      "supports": "支持分區氣流模型中，關門會提高房間與走廊之間的流動阻力，改變跨區域氣流交換與壓差分布之物理概念。",
+      "limitations": "屬建築多區域氣流與模擬原理說明，未針對單一特定戶型給出固定溫升數值；實際結果取決於門縫面積、外殼氣密性與外部風壓。"
+    },
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/",
+      "supports": "支持室內對流熱交換、內部熱負荷（設備、照明、人員）、太陽輻射得熱以及空間熱平衡的基本建築物理原則。",
+      "limitations": "屬於工程參考手冊之通用理論架構，實際住宅需配合當地氣候、圍護結構熱阻與使用時段評估，不可直接推導特定房屋之診斷結論。"
+    },
+    {
+      "source_id": "src-bsc-pressures-airflow",
+      "title": "Building Science Corporation — Building Science Digests（建築氣壓、回風路徑、閣樓與圍護結構控制）",
+      "organization": "Building Science Corporation（專業建築物理研究機構）",
+      "source_type": "professional_organization",
+      "url": "https://buildingscience.com/",
+      "supports": "支持關門臥室缺乏回風路徑時，強制空氣系統可能造成房內正壓、公共區負壓、送風受限以及跨外殼滲風的研究原則。",
+      "limitations": "相關分析多奠基於北美木構造與中央風管住宅經驗，對於台灣常見無風管分離式冷氣住宅並不直接適用其風管壓差機制，但隔間氣流受阻原則仍具參考價值。"
+    },
+    {
+      "source_id": "src-pnnl-basc",
+      "title": "Building America Solution Center — Residential Building Science Guides",
+      "organization": "太平洋西北國家實驗室（PNNL）／美國能源部 Building America 計畫",
+      "source_type": "research_lab",
+      "url": "https://basc.pnnl.gov/",
+      "supports": "支持轉移風口（transfer grille）、跳接風管（jump duct）、門底間隙與單一溫控器分區控制等實務設計概念。",
+      "limitations": "提供的是工程改善選項與原則性指引，並非保證所有住宅採取單一作法後皆能消除溫差；具體施作需考量隔音、隱私與防火需求。"
+    },
+    {
+      "source_id": "src-doe-energysaver-ducts",
+      "title": "U.S. Department of Energy — Energy Saver: Forced-Air Distribution and Ductwork",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "source_type": "government",
+      "url": "https://www.energy.gov/energysaver",
+      "supports": "支持強制空氣配風系統中，回風不足、風量不平衡與溫控器感測位置偏差可能導致各房間溫度不均。",
+      "limitations": "定位為一般住宅節能與配風概念指南，不取代現場風量量測或空調系統專業檢視。"
+    },
+    {
+      "source_id": "src-abri-building-physics",
+      "title": "內政部建築研究所 — 建築節能、外殼隔熱與通風相關研究與技術原則",
+      "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
+      "source_type": "government",
+      "url": "https://www.abri.gov.tw/",
+      "supports": "支持亞熱帶濕熱氣候下，西曬或大面積開窗日照得熱、外殼隔熱與通風對室內蓄熱的影響原則。",
+      "limitations": "主要針對區域性建築節能與外殼設計概念，並未直接規範個別住宅房門開啟或關閉的使用行為。"
+    },
+    {
+      "source_id": "src-epa-iaq",
+      "title": "U.S. EPA — Indoor Air Quality (IAQ): Ventilation, Moisture Control, and Combustion Safety",
+      "organization": "美國環境保護署（U.S. Environmental Protection Agency, EPA）",
+      "source_type": "government",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "supports": "支持室內通風不足、熱負荷累積、濕度與燃燒設備排氣壓力關聯之健康與安全意識原則。",
+      "limitations": "屬一般室內空氣品質指引，無法針對特定個人的健康耐受度或個別房屋設備狀況作出醫療或工程診斷。"
+    },
+    {
+      "source_id": "src-ashrae-622",
+      "title": "ANSI/ASHRAE Standard 62.2 — Ventilation and Acceptable Indoor Air Quality in Residential Buildings",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/",
+      "supports": "支持住宅通風設計與避免不當壓差干擾室內空氣品質及燃燒設備排氣的標準原則。",
+      "limitations": "標準內容聚焦於通風與空氣品質門檻，與夏季房間過熱問題的關聯屬於系統壓差與換氣配套層面，而非專門的空調冷房設計手冊。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-separation",
+      "text": "關門首先改變的，是房間與其他空間的空氣交換"
+    },
+    {
+      "type": "paragraph",
+      "text": "在日常住宅中，許多人會把「熱」歸因於牆壁隔熱不佳或冷氣不夠強，但房門一旦關上，房間便從開放式空氣體積的一部分，轉變為相對獨立的熱區域。此時，較暖的空氣較難藉著自然對流與較涼爽的客廳或走道進行混合，房間自身的得熱與散熱條件便會被放大。"
+    },
+    {
+      "type": "paragraph",
+      "text": "這並不表示只要關門就一定會過熱。若房間位於背陽側、沒有明顯熱源，或是裝有獨立運轉且設定合理的空調，關門有時反而有助於維持局部溫度穩定；換言之，結果取決於房門關閉後的「淨熱平衡」與「換氣路徑」。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-nist-airflow",
+        "src-ashrae-fundamentals"
+      ],
+      "claim_ids": [
+        "clm-b06-01-01"
+      ],
+      "text": "依據 NIST 多區域氣流研究原則與 ASHRAE 傳熱與空間熱平衡理論，關門會增加跨區域流動阻力並削弱自然空氣混合。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "hvac-pressure-return",
+      "text": "兩種常見空調配置下的不同熱行為"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "forced-air-case",
+      "text": "強制空氣（中央風管）系統：回風路徑與壓差"
+    },
+    {
+      "type": "paragraph",
+      "text": "在設有送風口但沒有獨立回風口的臥室或書房，系統送入的空氣必須經由門縫、門底間隙、連通風口或跳接風管回到回風口。門一關上，回風阻力便會上升；視系統風機特性與門縫大小而定，房內可能建立相對正壓，使實際送入該房間的風量下降，同時走道與其他區域形成相對負壓。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在不同季節下，這種失衡的表現並不相同：冬季供暖時，若持續送入熱風且回風與感測受阻，房間反而可能變得過熱；夏季冷房時，若送風量受正壓抑制，房間則容易因冷量不足而升溫。此外，壓差也可能促使未經處理的室外空氣從牆體或屋頂縫隙滲入住宅其他區域。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc",
+        "src-doe-energysaver-ducts"
+      ],
+      "claim_ids": [
+        "clm-b06-01-02"
+      ],
+      "text": "依據 Building Science Corporation、PNNL Building America 與美國能源部 Energy Saver 指南，封閉房間缺乏回風路徑可能產生房內正壓與配風失衡。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "split-system-case",
+      "text": "獨立冷氣或無空調房間：熱負荷與溫控盲區"
+    },
+    {
+      "type": "paragraph",
+      "text": "在以分離式冷氣為主的住宅中，通常不存在全屋共用回風風管；但若只有客廳開著冷氣，並指望冷空氣自行流入關門的臥室，對流路徑已被阻斷，房內便只能靠牆體與門板慢速傳導熱量。而在有全屋溫控器的住宅中，位於走道或客廳的溫控器只反映自身附近的空氣溫度，無法得知關門房間是否早已明顯偏熱。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-pnnl-basc"
+      ],
+      "claim_ids": [
+        "clm-b06-01-04"
+      ],
+      "text": "依據美國能源部與 PNNL 指南，單一分區溫控器的感測位置限制，會使系統運轉與封閉空間的實際需求脫鉤。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "internal-and-solar-gains",
+      "text": "小空間內的內部熱源與日照得熱更容易累積"
+    },
+    {
+      "type": "paragraph",
+      "text": "即使空調系統沒有明顯故障，只要關門房間持續存在熱源，溫度仍可能穩步上升。常見熱源包含桌上型電腦、顯示器、充電器與照明設備的散熱、人體本身釋放的顯熱與濕氣，以及透過西曬或南向玻璃窗進入室內的太陽輻射。如果這些得熱大於牆面傳導、門縫滲透與空調移出的熱量，室溫就會高於相鄰區域。"
+    },
+    {
+      "type": "table",
+      "caption": "關門房間可能出現過熱的常見機制與觀察線索",
+      "headers": [
+        "常見機制",
+        "物理作用方向",
+        "可觀察的環境線索",
+        "主要影響條件"
+      ],
+      "rows": [
+        [
+          "空氣混合中斷",
+          "暖空氣難以與較涼走道或客廳對流交換",
+          "開門後短時間內即感覺有溫熱空氣往外流出",
+          "房間容積、門扇開啟比例、鄰室溫差"
+        ],
+        [
+          "送回風失衡（風管系統）",
+          "正壓抑制送風或供暖持續輸入未達平衡",
+          "關門時風切聲變大、門板被輕微推緊或拉開",
+          "門底間隙、有無獨立回風口或連通風口"
+        ],
+        [
+          "內部與日照得熱",
+          "熱源持續在較小封閉體積內蓄熱",
+          "日落後或關機一段時間仍明顯較鄰室悶熱",
+          "窗戶朝向與遮陽、電子設備功率、人員密度"
+        ],
+        [
+          "溫控器感測位置偏差",
+          "系統依公共區域溫度決定啟停",
+          "走道體感舒適，但個別關門房間溫度明顯不同",
+          "分區數量、溫控器位置、風門平衡狀態"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-abri-building-physics"
+      ],
+      "claim_ids": [
+        "clm-b06-01-03"
+      ],
+      "text": "依據 ASHRAE 空間熱平衡原則與內政部建築研究所外殼熱負荷概念，太陽輻射與室內發熱設備在換氣受阻空間內較易形成局部溫升。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "結果取決於條件",
+      "text": "有些房間在關門後溫度幾乎沒有變化，這並不代表原理失效，而是該房間當時的熱負荷較低、門縫足以提供空氣交換，或有獨立空調與良好遮陽。判斷時應結合建築空調類型、季節模式與日照時段一起觀察，避免把所有溫差都歸因於單一原因。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "safety-and-practical-perspective",
+      "text": "調整門縫與換氣前應注意的安全與限制"
+    },
+    {
+      "type": "paragraph",
+      "text": "面對關門悶熱或過熱，有些人會想到加裝隔音條封死門縫、在未規劃補風的情況下持續使用排氣扇，或自行更動風管與門板結構。不同作法可能同時改變氣密性、隔音、防火區劃以及室內的壓差平衡，在動手調整前需要理解其連鎖影響。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "健康與設備壓差提醒",
+      "text": "若封閉房間內長時間停留嬰幼兒、年長者或對高溫敏感者，應留意室內溫度與空氣流通是否維持在安全範圍；同時，任何涉及燃燒設備周邊的排氣、補風或門縫封堵改動，均應留意負壓倒灌與室內空氣品質風險，必要時應由合格專業人員評估，不可僅憑體感進行判斷或結構改裝。"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "確認住宅空調類型：屬於中央風管系統、獨立分離式冷氣，還是單純依賴自然通風。",
+        "記錄溫差發生的時段與季節：是午後西曬時最明顯，還是冬季供暖運轉時才發生，抑或與電腦等設備開機時間重疊。",
+        "觀察是否存在明顯壓差徵兆：例如關門時門扇是否感覺受氣流推吸、門底是否有強烈氣流聲。",
+        "衡量隔音、隱私與氣流需求：在風管系統中，常見評估選項包括調整門底間隙、裝設兼顧隔音的轉移風口／跳接風管或增設獨立回風口，但需依房型條件與防火隔音規定評估。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-ashrae-622"
+      ],
+      "claim_ids": [
+        "clm-b06-01-05"
+      ],
+      "text": "依據美國 EPA 室內空氣品質指引與 ASHRAE 62.2 通風安全原則，涉及通風不足、易感族群熱風險或壓差影響燃燒設備排氣的情境皆需審慎評估。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-return-air-vent-location-matter",
+    "why-can-a-forced-air-system-create-uneven-temperatures",
+    "what-is-the-difference-between-conduction-convection-and-radiation-in-a-house",
+    "what-is-the-stack-effect-in-a-multi-story-house"
+  ],
+  "related_topic_ids": [
+    "hvac-distribution",
+    "indoor-comfort",
+    "ventilation-iaq"
+  ],
+  "robots": "inherit"
+}

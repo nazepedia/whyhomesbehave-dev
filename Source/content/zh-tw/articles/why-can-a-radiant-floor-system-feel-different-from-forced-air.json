@@ -1,0 +1,190 @@
+{
+  "content_id": "why-can-a-radiant-floor-system-feel-different-from-forced-air",
+  "locale": "zh-TW",
+  "slug": "why-can-a-radiant-floor-system-feel-different-from-forced-air",
+  "translation_of": "why-can-a-radiant-floor-system-feel-different-from-forced-air",
+  "topic_id": "heat-airflow",
+  "seo_title": "輻射地板與強制空氣供暖有何不同？解析室內暖感",
+  "meta_description": "了解輻射地板如何透過地板表面傳熱，以及強制空氣如何靠送風分布熱量；比較平均輻射溫度、氣流與地板構造對體感的影響。",
+  "h1": "為什麼輻射地板系統感覺和強制空氣不同？",
+  "dek": "兩種供暖方式把熱送進房間的路徑不同，因此室溫相近時，腳底暖感、空氣流動與表面溫度仍可能有差別。",
+  "answer_first": "輻射地板先加熱地板等室內表面，再以熱輻射和自然對流傳熱；強制空氣則利用風機把暖空氣送入房間。人體感受的不只是空氣溫度，也包括周圍表面的平均輻射溫度及氣流速度，所以兩種系統可能呈現不同的暖感。",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03",
+    "CL04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "輻射地板先加熱地板表面，再藉由輻射與表面附近的自然對流向房間傳熱；人不必只靠被加熱的空氣感受暖意。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "CL02",
+      "text": "強制空氣供暖主要透過風機與風管把處理過的空氣送入房間，因此氣流速度、送風位置與回風路徑會影響體感。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "CL03",
+      "text": "熱舒適不只由室溫決定，周圍地板、牆窗等表面的溫度也會影響平均輻射溫度與人體熱交換。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "CL04",
+      "text": "輻射地板的升溫反應可能受到地板材料、構造厚度、保溫、管線配置與控制方式影響，不能假設每套系統都有相同的反應速度。",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "CHAPTER 6. RADIANT HEATING AND COOLING",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/handbooks/S24/IP/s24_ch06/s24_ch06_ip.aspx",
+      "source_type": "專業技術資料",
+      "supports": "輻射系統透過受控地板、牆面或天花板表面與室內交換熱量；熱舒適同時受到空氣溫度與平均輻射溫度影響。",
+      "limitations": "章節涵蓋多種類型的建築輻射系統，不代表每一種住宅地板構造或控制方式都相同。"
+    },
+    {
+      "source_id": "S02",
+      "title": "CHAPTER 5. IN-ROOM TERMINAL SYSTEMS",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch05/S24_Ch05_si.aspx",
+      "source_type": "專業技術資料",
+      "supports": "輻射地板系統的用途、分區、地板下方隔熱與通風空氣仍需另外處理等設計考量。",
+      "limitations": "資料描述設計原則，不能單憑文章判定特定住宅系統效率或安裝品質。"
+    },
+    {
+      "source_id": "S03",
+      "title": "Radiant Heating",
+      "publisher": "U.S. Department of Energy, Energy Saver（存檔頁）",
+      "url": "https://webarchive-beta.loc.gov/playback-services/general/20240224010919mp_/https%3A/www.energy.gov/energysaver/radiant-heating",
+      "source_type": "專業技術資料",
+      "supports": "輻射供暖可直接加熱地板或牆／頂板，主要透過熱輻射將能量傳給人與物體；強制送風系統則以空氣輸送熱量。",
+      "limitations": "此頁為能源部舊版內容的存檔，適合用於基本原理，不應視為最新設備選型指引。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "輻射地板與強制空氣都能讓房間變暖，但它們把熱送進房間的方式不同。前者先讓地板成為較溫暖的表面，再與人體及房內其他表面交換熱量；後者則由風機推動暖空氣，透過送風口分布到室內。因此，即使溫度計讀數相近，腳底、皮膚感受到的溫度，以及是否察覺到風，都可能不同。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "輻射地板與強制空氣的熱傳途徑不同，是兩者體感差異的主要物理原因。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "radiant-floor-works-through-surfaces",
+      "text": "輻射地板為什麼會有不同的暖感？"
+    },
+    {
+      "type": "paragraph",
+      "text": "地板加熱系統通常把熱水管或電熱元件設置在地板構造內。地板表面升溫後，會向房內較冷的物體與人體放出長波熱輻射，同時也會加熱貼近地板的空氣。這種方式的特點是，熱量不必全部先變成暖空氣再送到人所在的位置。"
+    },
+    {
+      "type": "paragraph",
+      "text": "ASHRAE 將空氣溫度與平均輻射溫度一併納入熱舒適考量。當地板、外牆或窗戶表面明顯偏冷時，即使空氣已經暖起來，人仍可能感到冷；反過來說，較溫暖的地板表面可能改善腳部附近的熱感。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "ASHRAE 指出輻射面會改變室內表面溫度與平均輻射溫度；地板溫度亦是局部舒適的重要因素。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "forced-air-feels-different",
+      "text": "強制空氣系統的體感差異從哪裡來？"
+    },
+    {
+      "type": "paragraph",
+      "text": "強制空氣系統把熱量交給流動的空氣，再由送風口帶進房間。送風溫度、風量、風口方向、回風位置及風管是否漏風，都可能影響房間各處的溫度和風感。若送風直接吹向座位，住戶可能更容易察覺氣流；若空氣分布不均，則可能出現一處偏暖、另一處偏冷的情況。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "能源部對輻射供暖與強制送風的基本傳熱方式作出區分；ASHRAE 提供房間端設備與分區設計背景。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-changes-performance",
+      "text": "哪些條件會改變實際效果？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "地板上方的地毯、厚墊或家具可能增加熱阻，降低熱量進入房間的速度。",
+        "地板下方若鄰接車庫、爬行空間或室外，隔熱不足可能讓熱量向非供暖側流失。",
+        "地板蓄熱量、控制器設定與供水溫度，會影響系統升溫與降溫的時間尺度。",
+        "部分住宅會把輻射地板與機械通風或其他空調設備搭配使用；地板供暖本身不等於新鮮空氣供應。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "地板構造、下方隔熱、分區與通風需求均會影響輻射地板系統設計。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "閱讀體感差異時的重點",
+      "text": "不要只比較牆上溫控器的設定值。地板表面溫度、窗牆表面、空氣流速、濕度及個人活動量，可能共同決定「感覺暖不暖」。"
+    },
+    {
+      "type": "paragraph",
+      "text": "因此，輻射地板不一定在所有住宅中都比強制空氣更舒適或更省能源。較合理的比較方式，是確認建築熱損失、地板構造、設備控制與送風系統狀態，再觀察不同位置的表面溫度與空氣分布。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本篇對系統差異的總結以所列 ASHRAE 與能源部資料為基礎；不對任何個別住宅作故障診斷。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit",
+  "risk_level": "GREEN"
+}

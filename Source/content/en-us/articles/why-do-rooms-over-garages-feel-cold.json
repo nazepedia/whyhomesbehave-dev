@@ -1,0 +1,184 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Rooms over Garages Feel Cold | Why Homes Behave",
+  "meta_description": "A room over a garage is a floor over an unconditioned space. The floor guide’s two heat-loss paths are framing bridges and air leaks. The guide itself studied basements and crawlspaces, not garages.",
+  "h1": "Why Do Rooms over Garages Feel Cold?",
+  "dek": "The bedroom floor is also the garage ceiling. Below it is outdoor-temperature air, framing, and usually a list of unsealed holes.",
+  "answer_first": "The Building America floor guide says a floor over an unconditioned basement or a vented crawlspace loses heat by conduction through the framing, called thermal bridging, and by air leakage. A room over a garage is not that study. It is the same geometry: conditioned space on top, an unconditioned space below, with joists between. The attic guide adds a related rule that travels: an air barrier should be continuous and insulation should be in contact with it, and exposed framing is a bridge. Nothing here measures a garage or tells you to turn the garage into living space.",
+  "claim_ids": [
+    "GAR-01",
+    "GAR-02",
+    "GAR-03"
+  ],
+  "source_ids": [
+    "BASC-FLOOR",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "GAR-01",
+      "text": "Floors over unconditioned space lose heat through framing and through air leaks.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "The guide states both for basements and vented crawlspaces.",
+      "limitations": "A garage is not named."
+    },
+    {
+      "claim_id": "GAR-02",
+      "text": "A room over a garage has that same floor-over-cold-space geometry.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "The paths do not depend on the lower room being called a basement.",
+      "limitations": "The guide does not measure garages, and its wall-insulation option is not a garage design."
+    },
+    {
+      "claim_id": "GAR-03",
+      "text": "Insulation only works as a boundary when an air barrier is continuous and in contact with it.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "The attic guide states that assembly.",
+      "limitations": "It is a ceiling guide being applied to a similar plane, not a garage specification."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BASC-FLOOR",
+      "title": "Floor Above Unconditioned Basement or Vented Crawlspace",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/floor-above-unconditioned-basement-or-vented-crawlspace",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The guide says floors over unconditioned basements or vented crawlspaces lose heat by conduction through framing, called thermal bridging, and by air leakage. Plywood or OSB subflooring can act as an air barrier when seams and penetrations are addressed. In some climates, especially where ducts or plumbing are in the lower space, insulating the basement or crawlspace walls can bring that space inside the thermal envelope instead of insulating only the floor.",
+      "limitations": "Whether to insulate the floor or the lower walls depends on climate, how the space is used, and where equipment sits. The guide is not a diagnosis of one cold room."
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The Building America Solution Center says the ceiling air barrier in a vented attic should be continuous and in full contact with the insulation. Holes at the hatch, fans, recessed lights, electrical boxes, and plumbing stacks should be sealed. Baffles keep a ventilation channel at vented rafter bays. Batts that leave joists exposed are an example of thermal bridging. Materials that tear easily, such as kraft paper, should not be relied on as the air barrier.",
+      "limitations": "Required insulation levels vary by climate and adopted code. The guide does not set one R-value for every house, and it addresses vented-attic ceilings rather than insulated roof decks."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "geometry",
+      "text": "Same geometry, different room"
+    },
+    {
+      "type": "paragraph",
+      "text": "The floor guide’s subject is a basement or a vented crawlspace, not a place where cars are parked. The heat-loss sentence still describes the situation people mean by a cold room over a garage: the floor is exposed to a space that is not heated with the house, so the joists conduct, and leaks in the floor plane let cold air through. Calling the garage a “case study” would invent a test the page did not run."
+    },
+    {
+      "type": "source_note",
+      "text": "The two paths are bridging and leakage.",
+      "source_ids": [
+        "BASC-FLOOR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air",
+      "text": "The floor can be the air barrier"
+    },
+    {
+      "type": "paragraph",
+      "text": "The guide says plywood or OSB subflooring can act as an air barrier when seams and penetrations are sealed. Over a garage those penetrations are often wiring, plumbing, and the seam at the band. The attic guide’s version of the same idea is a continuous air barrier in full contact with the insulation, with hatches and other holes sealed. A batt stuffed between joists, with the garage visible through gaps, is insulation without that barrier."
+    },
+    {
+      "type": "source_note",
+      "text": "Contact matters: insulation that sags off the floor plane leaves an air space.",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-garage-walls",
+      "text": "Do not copy the basement-wall option onto a garage"
+    },
+    {
+      "type": "paragraph",
+      "text": "The floor guide says that in some climates, especially where ducts or plumbing are in the lower space, insulating the basement or crawlspace walls can bring that space inside the thermal envelope. A garage is not that lower space. It is opened to the outdoors, it stores vehicles, and these pages do not describe insulating it as living area. The transferable lesson is the floor plane: bridging plus leakage. The wall strategy stays with basements and crawlspaces."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "feel",
+      "text": "A cold floor is a clue, not a number"
+    },
+    {
+      "type": "paragraph",
+      "text": "People notice the room because feet and the bed are close to that floor. The guides do not convert that feeling into a temperature or an R-value. Climate and code still set insulation levels. A room can also be cold because of a supply vent, a leaky door to the garage stairs, or simply less sun. Those are outside these two pages."
+    },
+    {
+      "type": "table",
+      "caption": "What transfers from the guides",
+      "headers": [
+        "Guide sentence",
+        "Applies to the garage room as",
+        "Does not say"
+      ],
+      "rows": [
+        [
+          "Bridging through joists",
+          "A real heat path",
+          "How many degrees"
+        ],
+        [
+          "Air leakage at the floor",
+          "A second heat path",
+          "That the garage should be conditioned"
+        ],
+        [
+          "Insulate the lower walls sometimes",
+          "A basement or crawl option",
+          "A garage retrofit"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Treat the garage ceiling as a floor over unconditioned air, not as a studied garage.",
+        "Seal seams and penetrations if the subfloor is supposed to be the air barrier.",
+        "Keep insulation in contact with that plane.",
+        "Do not “fix” the room by closing garage vents or heating the garage from this page."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Analogy, not a case study",
+      "text": "The floor guide never mentions a garage. Using its two paths here is an interpretation of the geometry, and it stops there."
+    }
+  ],
+  "related_articles": [
+    "what-is-thermal-bridging-in-a-house",
+    "why-is-one-room-colder-than-the-rest-of-the-house",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "ROOM-OVER-GARAGE",
+  "locale": "en-US",
+  "slug": "why-do-rooms-over-garages-feel-cold",
+  "translation_of": "ROOM-OVER-GARAGE",
+  "topic_id": "heat-airflow"
+}

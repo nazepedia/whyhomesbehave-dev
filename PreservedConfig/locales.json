@@ -1,0 +1,34 @@
+{
+  "locales": [
+    {
+      "code": "en-US",
+      "html_lang": "en-US",
+      "og_locale": "en_US",
+      "path": "/",
+      "button": "EN",
+      "native_name": "English",
+      "enabled": true,
+      "primary": true
+    },
+    {
+      "code": "zh-TW",
+      "html_lang": "zh-Hant",
+      "og_locale": "zh_TW",
+      "path": "/zh-tw/",
+      "button": "繁體中文",
+      "native_name": "繁體中文",
+      "enabled": true,
+      "primary": false
+    },
+    {
+      "code": "ja",
+      "html_lang": "ja",
+      "og_locale": "ja_JP",
+      "path": "/ja/",
+      "button": "JA",
+      "native_name": "日本語",
+      "enabled": false,
+      "primary": false
+    }
+  ]
+}

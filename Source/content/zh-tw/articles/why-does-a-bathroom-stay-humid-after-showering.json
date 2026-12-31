@@ -1,0 +1,440 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼洗澡後浴室還是很潮濕？｜住宅現象研究室",
+  "meta_description": "了解淋浴後浴室仍然潮濕的原因，包括空氣與表面殘留水分、材料吸放濕、排風時間、實際風量及室外環境。",
+  "h1": "為什麼洗澡後，浴室還是這麼潮濕？",
+  "dek": "淋浴留下的不只有空氣中的水蒸氣。表面與布料仍會留水，材料也可能吸放水氣，而排風扇排出潮濕空氣的速度可能比預期慢。",
+  "answer_first": "洗澡後浴室仍然潮濕，是因為淋浴會在短時間內釋放大量水蒸氣，表面與布料上也會殘留液態水並繼續蒸發，而通風排出的速度可能比水氣釋放速度慢。部分建築材料還會先吸收水氣、之後再釋放。排風扇持續運轉確實有幫助，但前提是它能透過完整氣流路徑提供足夠風量，並將空氣排到室外。",
+  "claim_ids": [
+    "BATH-01",
+    "BATH-02",
+    "BATH-03",
+    "BATH-04",
+    "BATH-05",
+    "BATH-06",
+    "BATH-07"
+  ],
+  "source_ids": [
+    "ASHRAE-MOISTURE-2025",
+    "AIZAWA-BATHROOM-MOISTURE-2006",
+    "HVI-BATHROOM-VENTILATION",
+    "DOE-VENTILATION-GUIDELINE-2014",
+    "EPA-BIOLOGICAL-IAQ"
+  ],
+  "claims": [
+    {
+      "claim_id": "BATH-01",
+      "text": "淋浴會在短時間內形成集中的水氣負荷。ASHRAE 列出的參考值是 15 分鐘淋浴約產生 660 g 水蒸氣；另一項日本浴室實驗則在其測試條件下，報告洗浴相關水分約為 900–1,300 g。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ASHRAE-MOISTURE-2025",
+        "AIZAWA-BATHROOM-MOISTURE-2006"
+      ],
+      "supports": "ASHRAE 提供 15 分鐘淋浴的參考估計；早稻田大學的研究紀錄則報告其洗浴實驗中測得的水分範圍。",
+      "limitations": "這些數字來自不同來源背景，不應視為可直接互換的測量值，也不是每次淋浴都固定產生的水量。可取得的早稻田研究紀錄只有摘要，沒有完整實驗方法。"
+    },
+    {
+      "claim_id": "BATH-02",
+      "text": "淋浴停止後，浴室表面及布料上仍可能留有水分；自由水面與正在乾燥的濕布料，都可能在乾燥期間持續釋放水蒸氣。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ASHRAE-MOISTURE-2025",
+        "AIZAWA-BATHROOM-MOISTURE-2006"
+      ],
+      "supports": "ASHRAE 將自由水面及乾燥中的濕布料列為水蒸氣來源；早稻田大學的實驗則指出，測得的洗浴水分有相當一部分附著在表面。",
+      "limitations": "這些來源無法確定特定牆面、地板、毛巾或浴墊需要多久才會乾燥。表面材質、溫度、暴露面積及氣流都會影響乾燥速度。"
+    },
+    {
+      "claim_id": "BATH-03",
+      "text": "具吸濕性的建築材料可能在室內濕度升高時吸收水蒸氣，並在環境改變後再釋放部分水氣，因此會緩和並延後短時間內的濕度變化。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ASHRAE-MOISTURE-2025"
+      ],
+      "supports": "ASHRAE 說明材料的濕度緩衝作用：具吸濕性的材料會在相對濕度升高時吸附水蒸氣，並在相對濕度下降時釋放水氣，降低短期波動。",
+      "limitations": "這描述的是材料的水氣緩衝作用，不代表所有可見液態水都會被材料吸收，也不代表水氣因此永久離開浴室。"
+    },
+    {
+      "claim_id": "BATH-04",
+      "text": "淋浴結束後，浴室排風不應立即停止。HVI 建議浴室使用結束後繼續運轉 20 分鐘；美國能源部則介紹可延長風扇運轉的延遲關閉定時器及濕度控制。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "HVI-BATHROOM-VENTILATION",
+        "DOE-VENTILATION-GUIDELINE-2014"
+      ],
+      "supports": "HVI 明確建議浴室使用後繼續排風 20 分鐘。美國能源部說明排風應在使用後繼續運作，並介紹定時器、延遲關閉及濕度感測控制。",
+      "limitations": "20 分鐘是 HVI 的一般建議，不是適用所有浴室的法定要求，也不保證每間浴室都會在這段時間後完全乾燥。適當運轉時間取決於實際水氣負荷及有效排風量。"
+    },
+    {
+      "claim_id": "BATH-05",
+      "text": "當風管系統的壓力與阻力高於風扇額定測試條件時，實際排風量可能遠低於產品標示的額定風量。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-VENTILATION-GUIDELINE-2014"
+      ],
+      "supports": "美國能源部舉例指出，額定值為 0.1 英吋水柱壓力下 50 CFM 的舊型單速風扇，在 0.25 英吋水柱壓力下可能只提供約 23–31 CFM；額定 80 CFM 的風扇則可能只提供約 48–57 CFM。",
+      "limitations": "這些是 2014 年報告中的示例，不是對所有風扇的預測。實際風量取決於風扇型號、運轉工作點、風管配置、風門及安裝狀況。"
+    },
+    {
+      "claim_id": "BATH-06",
+      "text": "浴室要有效排氣，必須形成完整的氣流路徑：潮濕空氣要能流向排氣口，補充空氣也必須能進入浴室。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "HVI-BATHROOM-VENTILATION"
+      ],
+      "supports": "HVI 建議將排氣口設在淋浴區或浴缸上方或附近，並與送風位置錯開，使空氣能流經浴室；同時建議浴室門下方保留足夠間隙，讓補充空氣進入。",
+      "limitations": "這項指引無法判定特定浴室的氣流路徑或壓力平衡。門的構造、送風口位置及房間配置各不相同。"
+    },
+    {
+      "claim_id": "BATH-07",
+      "text": "浴室排出的空氣應直接送到室外；開窗是否有助乾燥則取決於環境，因為溫暖潮濕的室外空氣可能增加水分，而不是帶走水分。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-VENTILATION-GUIDELINE-2014",
+        "EPA-BIOLOGICAL-IAQ"
+      ],
+      "supports": "美國能源部指出，浴室排氣應直接排至室外，而不是閣樓或爬行空間。EPA 建議使用排氣至室外的浴室風扇，或在條件允許時開窗；並指出溫暖潮濕的室外空氣即使相對濕度百分比較低，仍可能帶入更多水分。",
+      "limitations": "這項一般原則無法判斷特定時間開啟某一扇窗是否有幫助，仍須同時考慮室內外溫度與水氣含量。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ASHRAE-MOISTURE-2025",
+      "title": "2025 ASHRAE Handbook—Fundamentals, Chapter 37: Moisture Management in Buildings",
+      "publisher": "ASHRAE",
+      "source_type": "Technical handbook chapter",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch37/F25_Ch37_si.aspx",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "手冊列出 15 分鐘淋浴約釋出 660 g 水蒸氣的參考估計；指出自由水面及濕布料在乾燥過程中仍是水氣來源；並說明具吸濕性的建築材料會吸收水蒸氣、之後再釋放，因而緩衝短時間的室內濕度變化。",
+      "limitations": "表列數值是參考估計，不是對每次淋浴或每間浴室的實測值。水氣釋出與乾燥速度會受到用水量、室內條件、表面積、材料、通風及時間影響。手冊無法預測特定浴室需要多久才能乾燥。"
+    },
+    {
+      "source_id": "AIZAWA-BATHROOM-MOISTURE-2006",
+      "title": "Thermal environment and moisture production in the bathroom",
+      "publisher": "Waseda University (research record for HB 2006 proceedings)",
+      "source_type": "Conference proceeding research record",
+      "url": "https://waseda.elsevierpure.com/en/publications/thermal-environment-and-moisture-production-in-the-bathroom/",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "研究摘要記載研究者實驗檢視洗浴、通風與浴室水氣的關係。摘要指出，在受測條件下，淋浴後浴室相對濕度會迅速達到 100%；並報告洗浴相關水分約為 900–1,300 g，其中約一半附著在表面，其餘部分由通風排出。",
+      "limitations": "目前可取得的校方紀錄提供摘要及書目資訊，未提供完整實驗方法與所有測量定義。這個數值範圍只適用於該研究的測試條件，不應視為一般淋浴的固定水量，也不能用來預測個別住宅的情況。"
+    },
+    {
+      "source_id": "HVI-BATHROOM-VENTILATION",
+      "title": "Bathroom Ventilation",
+      "publisher": "Home Ventilating Institute (HVI)",
+      "source_type": "Industry association ventilation guidance",
+      "url": "https://www.hvi.org/resources/publications/bathroom-ventilation/",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "HVI 建議將排氣口設在淋浴區或浴缸上方或附近、確保補充空氣能經由浴室門進入，並建議浴室使用完畢後讓排風扇繼續運轉 20 分鐘。",
+      "limitations": "這些是 HVI 的通風建議，不代表每間浴室都能在 20 分鐘後完全乾燥。所需風量及乾燥時間會受到浴室大小、設備、風扇效能、風管阻力、水氣負荷及氣候影響。"
+    },
+    {
+      "source_id": "DOE-VENTILATION-GUIDELINE-2014",
+      "title": "Measure Guideline: Selecting Ventilation Systems for Existing Homes",
+      "publisher": "U.S. Department of Energy, Building America",
+      "source_type": "Government technical report",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_ventilation_systems.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "報告說明浴室排風應在使用後持續運轉一段時間，並介紹延遲關閉定時器與濕度控制。報告也說明風管壓力、急彎、阻塞及逆止風門會降低實際風量；列出舊型風扇的實際風量可能遠低於額定值的例子；並指出浴室排氣應直接排至室外，而非排入閣樓或爬行空間。",
+      "limitations": "報告出版於 2014 年，其中風量數字是特定風扇及壓力假設下的示例，不代表目前所有型號的規格。這是風扇選用與既有住宅改善指引，並非對任何特定風扇或風管系統所做的檢查。"
+    },
+    {
+      "source_id": "EPA-BIOLOGICAL-IAQ",
+      "title": "Biological Contaminants and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "source_type": "Government indoor-air-quality guidance",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "EPA 建議淋浴期間及結束後使用排氣至室外的浴室風扇；若環境條件允許，也可開窗排出水氣。EPA 另指出，溫暖潮濕的室外空氣即使相對濕度百分比低於室內，仍可能帶入更多水分。",
+      "limitations": "這是一般室內空氣品質資訊。開窗是否能讓特定浴室變乾，取決於室內外環境；該頁面不會替個別建築進行評估，也沒有規定適用所有浴室的風扇運轉時間。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-shower-adds-a-short-moisture-load",
+      "text": "淋浴會在短時間內帶來大量水氣"
+    },
+    {
+      "type": "paragraph",
+      "text": "淋浴不只是讓浴室空氣變得溫暖，也會在相對狹小的空間中釋放水蒸氣，同時弄濕淋浴間、地板、玻璃、設備，有時也會弄濕毛巾或浴墊。水氣集中在單一活動發生，因此即使住宅其他地方感覺正常，浴室的環境也可能在短時間內明顯改變。"
+    },
+    {
+      "type": "paragraph",
+      "text": "2025 年版 ASHRAE 手冊列出的參考估計是：淋浴 15 分鐘約釋出 660 g 水蒸氣。這是有參考價值的估計，不代表每次淋浴都會產生相同水量；水溫、水流量、淋浴時間、浴室空間、通風及使用習慣都可能不同。這個數字有助於理解，為何短時間淋浴也可能讓浴室濕度明顯升高。"
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE 的水氣管理章節列出 15 分鐘淋浴約 660 g 的參考值；這是手冊估計，不是對每戶住宅的實測。",
+      "source_ids": [
+        "ASHRAE-MOISTURE-2025"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "另一項 2006 年日本浴室實驗，在其測試條件下報告洗浴相關水分約為 900–1,300 g。研究者指出，其中約一半附著在表面，其餘部分由通風排出。該研究也記錄，在受測條件下，淋浴後浴室相對濕度會迅速達到 100%。這些結果說明，水分不只以看不見的水蒸氣形式存在於室內空氣中。"
+    },
+    {
+      "type": "source_note",
+      "text": "早稻田大學的研究紀錄摘要說明了實驗中的水分範圍，以及水分附著於表面和經通風排出的比例。",
+      "source_ids": [
+        "AIZAWA-BATHROOM-MOISTURE-2006"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "兩項已發表的參考資料呈現了淋浴水氣負荷的量級，但兩者不是可直接互換的測量值。",
+      "headers": [
+        "來源",
+        "報告數值",
+        "如何理解"
+      ],
+      "rows": [
+        [
+          "2025 年版 ASHRAE 手冊",
+          "15 分鐘淋浴約 660 g",
+          "依特定活動時間列出的手冊參考估計。"
+        ],
+        [
+          "2006 年日本浴室實驗",
+          "洗浴相關水分約 900–1,300 g",
+          "該研究實驗條件下的結果；研究報告約一半水分附著在表面。"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-shower-stops-but-water-remains",
+      "text": "淋浴停止了，浴室裡卻還留有水分"
+    },
+    {
+      "type": "paragraph",
+      "text": "關掉水龍頭只代表主要的水氣來源停止，並不代表已經留下的水分也消失。磁磚、玻璃、浴缸、地板及設備表面可能還留著薄薄的水膜和水滴。濕毛巾與浴墊也會在乾燥過程中持續釋放水蒸氣。ASHRAE 將自由水面及乾燥中的濕布料列為室內水蒸氣的持續來源。"
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE 將自由水面及乾燥中的濕布料列為會持續釋放水蒸氣的來源。",
+      "source_ids": [
+        "ASHRAE-MOISTURE-2025"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "因此，乾燥其實包含兩件不同的事：排風扇可以把空氣中的水蒸氣帶走，但表面上的液態水仍須蒸發、排走或以其他方式移除。如果空氣已變得較乾，大片濕潤表面卻仍留有水分，部分水分就可能再次蒸發到空氣中。這也解釋了為何浴室恢復乾爽所需的時間，可能遠比淋浴本身長。"
+    },
+    {
+      "type": "source_note",
+      "text": "日本實驗指出洗浴水分有相當部分附著在表面；ASHRAE 則將水面列為水蒸氣來源。兩者共同支持「空氣中的水蒸氣」與「表面殘留水分」是不同環節的解釋。",
+      "source_ids": [
+        "AIZAWA-BATHROOM-MOISTURE-2006",
+        "ASHRAE-MOISTURE-2025"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "materials-can-buffer-moisture",
+      "text": "部分材料會隨時間吸收及釋放水氣"
+    },
+    {
+      "type": "paragraph",
+      "text": "水氣不只與空氣及可見水滴互動。具吸濕性的材料可能在相對濕度升高時吸收水蒸氣，周圍空氣變乾後再釋放部分水氣。ASHRAE 將此稱為材料的濕度緩衝作用：它會降低並延後短時間的濕度波動，而不是讓水分憑空消失。"
+    },
+    {
+      "type": "paragraph",
+      "text": "緩衝程度取決於材料本身及其表面所處的環境。這不能與漏水、積水或所有形式的液態水吸收混為一談。這裡要說明的是：濕度計的數值變化可能慢於淋浴活動本身，因為表面與材料也參與了水氣交換。"
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE 說明具吸濕性的材料會在相對濕度升高時吸附水蒸氣、相對濕度降低時再釋放，從而緩和短期變化。",
+      "source_ids": [
+        "ASHRAE-MOISTURE-2025"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-the-fan-should-keep-running",
+      "text": "為什麼淋浴結束後，排風扇還要繼續運轉？"
+    },
+    {
+      "type": "paragraph",
+      "text": "排風扇的作用，是將潮濕的浴室空氣排到室外。如果淋浴一結束就關掉風扇，空氣中剩餘的水蒸氣，以及濕表面繼續釋放的水氣，就少了被排出的機會。美國能源部的住宅通風指引指出，浴室排風理想上應在使用後繼續運轉一段時間，並介紹可延長運轉的延遲關閉定時器與濕度控制。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Home Ventilating Institute（HVI）建議浴室使用結束後，排風扇繼續運轉 20 分鐘。這應視為一般通風建議，而不是保證所有浴室都會在這段時間結束時完全乾燥。排風效能良好的小浴室與長時間淋浴的大浴室，若再加上濕浴墊及較弱的實際風量，乾燥表現可能大不相同。"
+    },
+    {
+      "type": "source_note",
+      "text": "美國能源部說明使用後持續排風、延遲關閉定時器及濕度控制；HVI 則提出使用後 20 分鐘的具體建議。",
+      "source_ids": [
+        "DOE-VENTILATION-GUIDELINE-2014",
+        "HVI-BATHROOM-VENTILATION"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "常見風扇控制方式實際改變的是什麼。",
+      "headers": [
+        "控制方式",
+        "它會改變什麼",
+        "它無法保證什麼"
+      ],
+      "rows": [
+        [
+          "手動開關",
+          "由使用者決定風扇運轉多久。",
+          "可能在水氣尚未排出前就被關掉。"
+        ],
+        [
+          "延遲關閉定時器",
+          "關燈或關閉開關後，風扇仍依預設時間繼續運轉。",
+          "預設時間不代表每個表面都已乾燥。"
+        ],
+        [
+          "濕度控制",
+          "感測器偵測到濕度高於設定值時，可以讓風扇持續運轉。",
+          "感測器位置、校準、門檻設定及實際風量仍會影響結果。"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-running-fan-may-deliver-less-air-than-expected",
+      "text": "風扇正在運轉，實際風量卻可能低於標示值"
+    },
+    {
+      "type": "paragraph",
+      "text": "產品標示的風量，不一定等於風扇安裝在實際風管後能送出的風量。風管長度、彎曲程度、直徑、阻塞、風門及漏風都會造成阻力。美國能源部的既有住宅通風指引指出，許多舊型單速風扇的額定風量，是在低於一般排氣風管實際可能出現的壓力條件下測得。"
+    },
+    {
+      "type": "paragraph",
+      "text": "該報告舉例：一台在 0.1 英吋水柱壓力下額定為每分鐘 50 立方英尺（CFM）的舊型風扇，在 0.25 英吋水柱壓力下可能只剩約 23–31 CFM；額定 80 CFM 的風扇，在相同較高壓力下可能只剩約 48–57 CFM。這些不是每種型號的預測，但說明了為何風扇聽起來有在運轉，實際帶走的空氣量卻可能遠低於產品標籤上的數字。"
+    },
+    {
+      "type": "source_note",
+      "text": "美國能源部提供了這些實際風量下降的例子，並說明風管壓力、急彎、阻塞及逆止風門如何影響實際排氣量。",
+      "source_ids": [
+        "DOE-VENTILATION-GUIDELINE-2014"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exhaust-needs-a-complete-air-path",
+      "text": "空氣必須能流到風扇，也必須真正離開建築物"
+    },
+    {
+      "type": "paragraph",
+      "text": "排氣口若能靠近水氣來源，通常更有利於在潮濕空氣擴散前將它排出。HVI 建議將排氣口設在淋浴區或浴缸上方或附近。風扇也需要補充空氣：當它排出室內空氣時，必須有空氣能從相鄰空間或送風口進入。HVI 指出，浴室門下方的間隙可以形成補充空氣路徑，也建議排氣口與送風位置錯開，讓氣流能經過整個浴室。"
+    },
+    {
+      "type": "source_note",
+      "text": "HVI 說明排氣位置、補充空氣的流動路徑，以及浴室門下方需要保留的空隙。",
+      "source_ids": [
+        "HVI-BATHROOM-VENTILATION"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "風管最後排到哪裡也同樣重要。美國能源部指出，浴室排氣應直接送到室外，而不是閣樓或爬行空間。如果潮濕空氣只是被排到建築物的其他區域，風扇雖然把水氣移出浴室，卻沒有真正將水氣排出建築物。"
+    },
+    {
+      "type": "source_note",
+      "text": "美國能源部明確指出，浴室排氣風管應通往室外，而非閣樓或爬行空間。",
+      "source_ids": [
+        "DOE-VENTILATION-GUIDELINE-2014"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "opening-a-window-depends-on-outdoor-air",
+      "text": "開窗不一定能讓浴室變得更乾"
+    },
+    {
+      "type": "paragraph",
+      "text": "如果室外空氣所含的水分比浴室空氣少，換氣就可能稀釋室內水氣。但只看相對濕度百分比並不足以比較兩者，因為溫度會改變相對濕度與實際含水量之間的關係。EPA 指出，溫暖潮濕的室外空氣即使相對濕度百分比低於室內，仍可能將更多水分帶進室內。"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 建議在淋浴期間及結束後，使用排氣至室外的浴室風扇；若環境條件允許，也可以開窗。這個條件很重要：室外溫度、水氣含量、空氣品質及天氣，都會影響當下開窗是否有幫助。"
+    },
+    {
+      "type": "source_note",
+      "text": "EPA 建議使用排氣至室外的浴室風扇，或在條件允許時開窗；並解釋溫暖潮濕的室外空氣也可能增加室內水氣。",
+      "source_ids": [
+        "EPA-BIOLOGICAL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-drying-time-varies",
+      "text": "為什麼不同浴室的乾燥速度不同？"
+    },
+    {
+      "type": "paragraph",
+      "text": "沒有一個乾燥時間適用於所有浴室。淋浴釋出的水氣只是其中一個因素。表面殘留水分的多寡、濕潤材料的面積、室溫、風扇實際排風量、風管配置、補充空氣路徑，以及室外環境，都會改變空氣與表面恢復到平常狀態的速度。"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "淋浴時間較長或水溫較高，可能形成比短時間淋浴更大的水氣負荷。",
+        "濕毛巾、浴墊及大面積濕潤表面，會在關水後繼續釋放水蒸氣。",
+        "風管受阻的風扇，實際排氣速度可能比額定數字所暗示的更慢。",
+        "補充空氣路徑不足，可能限制風扇帶動浴室空氣的能力。",
+        "溫暖潮濕的室外空氣未必有助於浴室乾燥。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-a-humidity-reading-can-and-cannot-tell-you",
+      "text": "濕度讀數能告訴你什麼，又不能告訴你什麼？"
+    },
+    {
+      "type": "paragraph",
+      "text": "濕度計可以顯示空氣是否隨時間變得較不潮濕；若同時記錄溫度及室外環境，觀察會更有意義。但它不會測量地板、磁磚、淋浴隔屏或毛巾上仍留下多少液態水，也無法確認風扇是否達到設計風量。相對濕度數字下降，能提供空氣狀態的線索，卻不能證明每個表面都已乾燥。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "浴室乾得慢，不能只靠遠端資訊判定原因",
+      "text": "持續潮濕可能涉及水氣負荷較大、表面仍有水分、通風不足或風管問題。這些一般原理無法識別隱藏的建築缺陷，也不能判定特定浴室的實際狀況。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-short-answer",
+      "text": "簡單總結"
+    },
+    {
+      "type": "paragraph",
+      "text": "洗澡後浴室仍然潮濕，是因為空氣中還有水蒸氣，而表面及布料上的液態水也會繼續蒸發。部分材料還會緩衝水氣，排風扇的實際排氣量也可能因風管阻力而低於預期。排風是否持續、補充空氣路徑是否完整，以及室外環境是否有利於乾燥，都會影響浴室恢復乾爽的速度。"
+    }
+  ],
+  "related_articles": [
+    "why-is-my-house-so-humid",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "BATHROOM-HUMIDITY-AFTER-SHOWER",
+  "locale": "zh-TW",
+  "slug": "why-does-a-bathroom-stay-humid-after-showering",
+  "translation_of": "BATHROOM-HUMIDITY-AFTER-SHOWER",
+  "topic_id": "moisture"
+}

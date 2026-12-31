@@ -1,0 +1,81 @@
+{
+  "id": "condensation",
+  "slug": "condensation",
+  "title": "Condensation on Windows, Pipes, and Cold Surfaces | Why Homes Behave",
+  "description": "Why liquid water appears on cold glass and pipes: dew point, surface temperature, and the conditions that change the result.",
+  "eyebrow": "Condensation",
+  "h1": "Why water shows up on cold surfaces",
+  "lead": "Condensation is not a leak by default. It is water leaving the air because a surface is colder than the dew point of the air touching it.",
+  "intro": [
+    "The dew point is a temperature, not a percentage. It is how cold that air must become, without adding or removing vapor, before it is saturated and starts to leave water on a surface. Relative humidity can stay at a moderate number while a window, a pipe, or a tile floor still gets wet, because those surfaces are colder than the air in the middle of the room.",
+    "The questions here are the ones that depend on that comparison: interior window glass, the difference between humidity and dew point, and cold pipes that “sweat.” The same rule covers other cold surfaces. It does not, by itself, tell you whether a particular wet spot is condensation or water from somewhere else."
+  ],
+  "scope_title": "What this topic is for",
+  "covers_title": "Included",
+  "covers": [
+    "How surface temperature and dew point decide whether water forms.",
+    "Why window glass is a common place to see it, including the effect of glazing and of blocking room air.",
+    "Why a cold water pipe can collect water from room air.",
+    "How to tell that pattern apart from moisture trapped between panes, without diagnosing one window."
+  ],
+  "excludes_title": "Not included",
+  "excludes": [
+    "Declaring that a specific window, wall, or pipe has failed.",
+    "Repair steps, glass specifications, or whether to replace a unit.",
+    "Health effects of dampness or mold."
+  ],
+  "questions_title": "Questions this topic answers",
+  "questions_intro": "The short answer is the rule. The paragraphs are the conditions that move glass temperature or dew point up and down.",
+  "questions": [
+    {
+      "anchor": "window-condensation",
+      "title": "Why do windows get condensation on the inside?",
+      "answer": "Water forms on the room side of the glass when that surface is colder than the dew point of the indoor air next to it. Indoor vapor, outdoor temperature, and the window itself all move that balance.",
+      "body": [
+        "Glass loses heat to the colder outdoors. A single pane has less resistance to that heat flow than a double or triple pane, so its indoor face usually runs colder in the same weather. Frames of conductive metal can run cold as well. The pattern is often strongest at night and on the coldest days, and on windows that face the weather rather than the sun.",
+        "The air in the room matters just as much. More indoor vapor raises the dew point, so the glass does not have to be as cold before water appears. Closed curtains, deep blinds, and furniture tight against the glass keep warm room air off the pane. The glass can then sit closer to the outdoor temperature and cross the dew point even when the rest of the room seems comfortable. Water on the indoor face is not the same observation as water trapped between two panes of a sealed unit. Between-pane mist or droplets often means the seal no longer keeps that gap dry. Seeing one of those patterns does not identify which part failed, and a page cannot make that call for a particular window."
+      ]
+    },
+    {
+      "anchor": "humidity-versus-dew-point",
+      "title": "What is the difference between humidity and dew point?",
+      "answer": "Relative humidity is how close air is to saturation at its current temperature. Dew point is the temperature at which that same air, with the same amount of vapor, would become saturated.",
+      "body": [
+        "Warm the air and the relative humidity falls, because warmer air can hold more vapor before it is saturated. Cool it and the relative humidity rises. The dew point barely changes unless vapor is added or removed. That is why two rooms can both read 50% relative humidity and still have different dew points: the warmer room holds more actual water.",
+        "Illustration, with the assumptions stated, not a reading from your house: air at about 20°C (68°F) and 50% relative humidity has a dew point near 9°C (49°F). Glass colder than that can collect water even though the room does not feel saturated. Raise the vapor in the room and the dew point rises with it, so a milder surface can start to sweat. Lower the vapor and the glass must be colder before water appears."
+      ]
+    },
+    {
+      "anchor": "cold-pipes",
+      "title": "Why do cold water pipes sweat?",
+      "answer": "A pipe carrying cold water can sit below the dew point of the room air. Water from that air condenses on the outside of the pipe. That is not, by itself, water escaping from inside the pipe.",
+      "body": [
+        "The pipe is cold because the water in it is cold, often in warm weather when the room air holds more vapor and the dew point is higher. Bare metal shows the water first. Insulation on the pipe works, when it works, by keeping room air off the cold surface, not by changing the dew point of the room.",
+        "A leak can also wet the outside of a pipe, a valve, or the ceiling under it. Condensation tends to track the cold surface and to vary with the room’s humidity and the water temperature. A leak can be steadier, or it can show up at a joint. Those tendencies are not a test. On a single pipe, this page cannot tell the two apart."
+      ]
+    }
+  ],
+  "table_title": "Which cold surface, and why",
+  "table_intro": "The rule does not change. What changes is why the surface got cold, and which observation is a different problem.",
+  "table_caption": "Comparing places condensation shows up. This is not a diagnosis for one house.",
+  "table_headers": ["Surface", "Why it can fall below the dew point", "A different pattern"],
+  "table_rows": [
+    ["Interior window glass", "Heat flows outdoors. Less-insulating glazing and colder weather make the indoor face colder.", "Water between panes is in the gap of a sealed unit, not on the room side."],
+    ["Glass behind closed coverings", "Room air cannot warm the pane, so the glass stays closer to the outdoor temperature.", "The center of the room can feel fine while that covered glass is wet."],
+    ["Cold water pipe", "The water inside keeps the metal cold while room air around it has a higher dew point.", "Water from a joint or a pinhole is leaving the pipe, not the air. A page cannot separate the two on site."],
+    ["Tile, a toilet tank, or a supply register", "Any surface held colder than the nearby dew point can collect the same film.", "A puddle with a trail from a fitting is a reason to look for liquid water, not only for humid air."]
+  ],
+  "selection_title": "Why these questions are grouped here",
+  "selection": [
+    "They share one comparison: surface temperature against dew point. The object changes; the physics does not.",
+    "Where the vapor comes from — people, showers, cooking, outdoor air — is the Moisture and humidity topic.",
+    "How air carries that vapor into a colder attic or a closed wall space is the Heat and airflow topic."
+  ],
+  "limits_title": "What this page cannot tell you",
+  "limits": [
+    "Wet glass does not prove a window should be replaced, and a dry window in mild weather does not prove the glass is a high-performing unit. Outdoor temperature, indoor vapor, coverings, and the glazing all move the result.",
+    "Sweating pipes and leaking pipes can look alike from a description. If water is damaging finishes or you cannot find an outside source on the cold surface, someone needs to look at the fitting."
+  ],
+  "related_title": "Related topics",
+  "related": ["moisture", "heat-airflow"]
+}

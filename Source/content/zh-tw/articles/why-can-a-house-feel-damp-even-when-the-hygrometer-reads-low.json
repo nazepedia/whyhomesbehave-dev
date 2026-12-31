@@ -1,0 +1,290 @@
+{
+  "content_id": "why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low",
+  "locale": "zh-TW",
+  "slug": "why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low",
+  "translation_of": "why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low",
+  "topic_id": "moisture",
+  "seo_title": "濕度計讀值不高，房子為何仍感覺潮濕？",
+  "meta_description": "濕度計只量測感測器附近空氣的相對濕度，不會測出牆體或地毯內部的水分；局部凝結與毛細吸水也可能不反映在單一讀值上。",
+  "h1": "濕度計顯示不高，為什麼房子還是感覺潮濕？",
+  "dek": "空氣 RH、材料含水量與冷表面結露是不同指標；體感與濕度計不一致時，應檢查位置與水分來源。",
+  "answer_first": "低 RH 讀值不代表所有材料乾燥。局部滲水、毛細吸水、冷表面凝結及溫度差異，都可能讓住宅仍出現潮濕感。",
+  "risk_level": "YELLOW",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "家用濕度計量測的是感測器所在位置附近空氣的相對濕度，不是牆體、地板、地毯或木材內部的含水量。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C02",
+      "text": "局部材料可能因漏水、毛細吸水或表面凝結而潮濕，即使房間中央的空氣相對濕度讀值不高。",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S04"
+      ],
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C03",
+      "text": "冷表面附近的局部空氣可能比房間中央更接近露點，因此單一位置的濕度讀值未必反映表面結露條件。",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C04",
+      "text": "潮濕感也可能混合了低溫、異味或材料表面狀態等感官線索，不能只靠體感或單一濕度讀值確定原因。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Moisture in basements: causes and solutions",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
+      "supports": "列出地下室毛細吸水、液態水、室內水氣與冷表面凝結等不同潮濕來源。",
+      "limitations": "以地下室為主，其他房間或牆體的潮濕原因需要另外檢查。"
+    },
+    {
+      "source_id": "S02",
+      "title": "Discussion on Humidity",
+      "publisher": "National Weather Service, Louisville",
+      "url": "https://www.weather.gov/lmk/humidity",
+      "supports": "解釋相對濕度會隨溫度而變化，且不能直接代表空氣的實際水氣含量。",
+      "limitations": "單一氣象站的概念說明不能取代住宅各房間或材料表面的實測。"
+    },
+    {
+      "source_id": "S03",
+      "title": "Biological Contaminants and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
+      "supports": "指出積水、受潮表面及長期無法乾燥的多孔材料可能支持黴菌等生物性污染物生長。",
+      "limitations": "資料關注室內生物性污染物與水分控制，並不提供濕度計校正或所有潮感的診斷流程。"
+    },
+    {
+      "source_id": "S04",
+      "title": "Should You Have the Air Ducts in Your Home Cleaned?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned",
+      "supports": "說明表面溫度低於周圍空氣露點時會凝結，表面結露與高相對濕度是材料受潮風險線索。",
+      "limitations": "來源以風管與空調系統為例，露點原理可延伸理解其他冷表面，但具體部位仍須現場判斷。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "濕度計顯示的相對濕度，是感測器周圍空氣在當下溫度下接近飽和的程度。它不會直接測量牆壁、木地板、地毯或家具內部含有多少水分。因此，讀值不高並不保證所有材料都乾燥，也不能單靠一個房間中央的數字排除局部受潮。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "NWS 定義相對濕度為空氣指標；EPA 的水分控制資料則指出，受潮材料本身也是黴菌生長的重要條件。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "local-moisture",
+      "text": "局部潮濕可能與整體空氣濕度不同步"
+    },
+    {
+      "type": "paragraph",
+      "text": "例如，牆腳可能因地下水沿混凝土細孔移動而潮濕；窗邊、管線附近或冷風管表面，也可能因漏水或凝結水而變濕。這些水分集中在特定材料或表面，不一定會立即讓整個房間的平均相對濕度大幅上升。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S04"
+      ],
+      "text": "明尼蘇達大學列出毛細吸水與冷表面凝結等地下室水分來源；EPA 說明受潮材料可支持生物性污染物生長。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "temperature-and-sensor-location",
+      "text": "溫度與量測位置也會影響讀值"
+    },
+    {
+      "type": "paragraph",
+      "text": "相對濕度會隨溫度變動。房間較暖的位置與冷牆附近，即使空氣含水量接近，RH 也可能不同。若濕度計放在遠離外牆、地板或風管的位置，顯示值便未必反映冷表面附近的局部條件。要理解結露風險，還需要比較表面溫度與周圍空氣露點。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "text": "NWS 說明 RH 受溫度影響；EPA 說明表面溫度低於周圍空氣露點時會凝結。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-damp-feeling-means",
+      "text": "「感覺潮濕」不一定是單一現象"
+    },
+    {
+      "type": "paragraph",
+      "text": "人對環境的感受可能同時受到低溫、表面黏冷、潮濕材料氣味與局部水氣影響。冷地板可能讓人覺得濕冷，但不一定有可見水；相反地，牆體內部含水或地毯底層受潮，也可能在空氣濕度計沒有明顯升高時存在。這些情況需要分別觀察，而不是直接把體感翻譯成一個 RH 數字。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "來源支持不同水分來源及 RH 的溫度依賴性；感官描述本身不是建築診斷結果。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "practical-checks",
+      "text": "比只看一個數字更有用的檢查方式"
+    },
+    {
+      "type": "list",
+      "items": [
+        "把濕度計放在不同房間及不同高度，記錄溫度與 RH 的同步變化。",
+        "留意牆腳、窗框、冷風管、地毯邊緣及家具背面是否有水痕、霉斑或異味。",
+        "在雨後、開窗後、淋浴後或空調運轉時重複觀察，確認是否有固定的時間關聯。",
+        "若懷疑材料內部受潮，使用適合該材料的含水檢測方式，或請專業人員檢查。"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "text": "此為依不同水分機制整理的觀察建議；濕度計放置與材料含水檢測應依設備說明及材料種類進行。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "若聞到持續霉味、看到黴菌、牆面起泡或木材變色，即使 RH 數字偏低也不宜忽略。應找出並修復水分來源，避免只靠除濕機掩蓋症狀。",
+      "claim_ids": [
+        "C02",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "EPA 建議修復水分問題並控制潮濕材料；濕度計讀值不能取代對材料本身的檢查。",
+      "claim_ids": [
+        "C02",
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "重點整理"
+    },
+    {
+      "type": "paragraph",
+      "text": "濕度計描述的是某個位置附近的空氣，不是整棟房子的每一種材料。局部漏水、毛細吸水及冷表面凝結，可能與房間中央 RH 不同步。若體感與讀值不一致，應增加量測位置與時間，並直接檢查可疑表面及材料。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "text": "資料來源支持本段所述的建築物理原理；實際結果仍會受材料、構造、氣候與使用條件影響。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "how-does-relative-humidity-change-with-temperature",
+    "why-can-a-basement-floor-feel-cold-and-damp",
+    "why-can-indoor-air-quality-and-humidity-be-linked"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

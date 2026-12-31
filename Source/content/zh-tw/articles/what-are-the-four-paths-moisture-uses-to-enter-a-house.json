@@ -1,0 +1,166 @@
+{
+  "robots": "inherit",
+  "seo_title": "水分進入住宅的四條路徑是什麼｜住宅現象研究室",
+  "meta_description": "用液態滲入、毛細、空氣夾帶與蒸氣擴散四條路徑說明水分如何進入住宅，並解釋為什麼液態水被列為最立即的一條。",
+  "h1": "水分進入房子的四條路徑是什麼？",
+  "dek": "Virginia Tech 把水分進入建築的方式分成液態水的大量滲入、毛細作用、空氣滲入，以及蒸氣擴散。其中液態水被稱為最重要，因為它立刻就能進入空腔。",
+  "answer_first": "延伸教材列出四條主要路徑：雨水等液態水從孔洞進入、水在孔隙中被毛細吸走、含水蒸氣的空氣從縫隙流入，以及水蒸氣穿過材料擴散。液態水被放在首位，是因為它能立即把水送進空腔，其他方式通常要更久才形成明顯問題。",
+  "claim_ids": [
+    "FMPH-01",
+    "FMPH-02",
+    "FMPH-03"
+  ],
+  "source_ids": [
+    "VT-EXT-MOISTURE-2020",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "FMPH-01",
+      "text": "水分進入建築的四種主要方式是：大量液態水輸送、毛細作用、空氣滲入，以及蒸氣擴散。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech 2020 年水分說明在「水分如何進入房子」中列出這四種，並說每一種都需要被控制。",
+      "limitations": "教材聲明僅為出版時的一般事實，不能代替專業設計。清單不是診斷順序。"
+    },
+    {
+      "claim_id": "FMPH-02",
+      "text": "大量液態水輸送被稱為四種之中最重要，因為液態水會立即進入建築空腔；其他方式通常需要更久才形成明顯問題。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "教材以此說明排序的理由，並將雨水經由孔洞、不良泛水與不良排水列為主要例子。",
+      "limitations": "「最重要」是針對液態水立即性和問題形成速度，不是說濕度無關。不能用它忽略緩慢的水氣。"
+    },
+    {
+      "claim_id": "FMPH-03",
+      "text": "能源部 2006 年手冊用對應的四種描述：縫隙中的水、孔洞中的濕空氣、多孔材料中的芯吸，以及可透材料中的蒸氣擴散。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "手冊在控制水分的步驟中並列這四種進入方式。",
+      "limitations": "消費者手冊，沒有新增第五種路徑的排除證明，也沒有檢查表。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "四條路徑的名稱、液態水最為立即的理由，以及擴散通常較慢的限定。",
+      "limitations": "一般推廣文件。後文的舒適範圍、黴菌與塵蟎敘述涉及生物與舒適，不在本篇轉成健康建議。"
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "以雨水縫隙、濕空氣孔洞、多孔材料芯吸、蒸氣擴散四種描述對應同一組機制。",
+      "limitations": "2006 年簡介。其中的修繕暗示不是本文的步驟。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "房子變濕很少只有一種物理。把水攤在地上的雨、沿著混凝土吸上去的水、從插座縫鑽進來的濕空氣、穿過石膏板的水蒸氣，不會在同一個位置、以同一種速度出現。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-four-names",
+      "text": "四個名稱"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Tech 寫，水分進入建築主要有四種方式：大量液態水輸送、毛細作用、空氣滲入、蒸氣擴散。能源部 2006 年手冊沒有用同樣的標題，但描述同一組：水從門窗縫滲入；濕空氣流過牆腔、閣樓樓板和地板下空間的孔洞；水芯吸通過混凝土板這類多孔材料或微小重疊縫；水蒸氣以擴散穿過木材或石膏板這類可透材料。"
+    },
+    {
+      "type": "source_note",
+      "text": "四條路徑的對照來自 Virginia Tech 的分類與能源部手冊的描述。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020",
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-liquid-water-is-listed-first",
+      "text": "液態水被放在前面，是因為它不用等"
+    },
+    {
+      "type": "paragraph",
+      "text": "教材說大量液態水輸送是四種裡最重要的，因為這些漏水路徑讓液態水立即進入建築空腔；其他方式通常要更長時間才形成明顯問題。例子是雨水通過孔洞、裂縫，來自不良的泛水、不足的排水，或門窗接縫不良的擋風與填縫。這不是說後三種可以忽略，而是說一條還在進水的裂縫，速度不同。"
+    },
+    {
+      "type": "table",
+      "caption": "四條路徑的水在哪裡、快不快。整理自上述兩份一般說明，不是檢查順序。",
+      "headers": [
+        "路徑",
+        "水的形態",
+        "教材給的時間尺度"
+      ],
+      "rows": [
+        [
+          "大量液態水",
+          "雨水等液態水穿過孔洞。",
+          "可立即進入空腔，因此被稱為最重要。"
+        ],
+        [
+          "毛細作用",
+          "液態水在孔隙和細縫中被吸著走，可以向上。",
+          "不需要一個開放的大洞。"
+        ],
+        [
+          "空氣滲入",
+          "水蒸氣坐在流動空氣裡。",
+          "進牆體時可遠大於擴散，見另一篇的倍數。"
+        ],
+        [
+          "蒸氣擴散",
+          "水蒸氣穿過可透材料。",
+          "通常較慢，除非蒸氣壓和熱量很高。"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "「室內濕度高，所以一定是四條都在發生。」濕度讀數不能指出路徑。",
+        "「沒有看見水灘，就沒有液態水。」水可以在空腔內，也可以先被材料吸住。",
+        "「先處理濕度就處理了雨水。」教材把立即的液態水排在前面，正是為了避免這個順序。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "這不是檢查房屋的四步驟",
+      "text": "兩份資料都是一般說明。它們沒有說看見一種跡象就對應某一條路徑，也沒有授權拆開構造。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-liquid-water-leak-outrank-humid-air",
+    "what-is-the-difference-between-vapor-diffusion-and-air-carried-moisture",
+    "how-is-condensation-different-from-a-water-leak"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "FOUR-MOISTURE-PATHS",
+  "locale": "zh-TW",
+  "slug": "what-are-the-four-paths-moisture-uses-to-enter-a-house",
+  "translation_of": "FOUR-MOISTURE-PATHS",
+  "topic_id": "moisture"
+}

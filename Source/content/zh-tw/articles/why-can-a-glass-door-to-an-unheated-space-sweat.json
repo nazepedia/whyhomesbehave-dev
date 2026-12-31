@@ -1,0 +1,219 @@
+{
+  "content_id": "whb-zh-why-can-a-glass-door-to-an-unheated-space-sweat",
+  "locale": "zh-TW",
+  "slug": "why-can-a-glass-door-to-an-unheated-space-sweat",
+  "translation_of": "whb-zh-why-can-a-glass-door-to-an-unheated-space-sweat",
+  "topic_id": "condensation",
+  "seo_title": "通往未供暖空間的玻璃門為什麼會冒汗？露點與冷表面",
+  "meta_description": "通往未供暖空間的玻璃門可能因另一側環境較冷而降低室內側玻璃溫度；當表面低於室內露點，就可能出現水珠。",
+  "h1": "為什麼通往未供暖空間的玻璃門會冒汗？",
+  "dek": "通往未供暖空間的玻璃門，可能比室內牆面更冷。當室內暖濕空氣接觸到低於露點的玻璃內側，便可能形成水珠。玻璃邊緣、門框與金屬五金也可能形成局部冷點，因此水珠常先出現在特定位置。",
+  "answer_first": "玻璃門是否冒汗，取決於門兩側溫差、玻璃與門框的隔熱性能、室內露點及局部氣流。看見水珠可能符合結露條件，但若水從門框接縫或上方流入，也需檢查密封與雨水侵入。",
+  "claim_ids": [
+    "C09-01",
+    "C09-02",
+    "C09-03",
+    "C09-04"
+  ],
+  "source_ids": [
+    "ASHRAE16",
+    "NWS_DEW",
+    "ENERGYSTAR",
+    "DOE_VENT",
+    "EPA_MOISTURE"
+  ],
+  "claims": [
+    {
+      "claim_id": "C09-01",
+      "text": "通往較冷空間的玻璃門，其室內側表面可能降到室內空氣露點以下，從而形成表面結露。",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C09-02",
+      "text": "玻璃邊緣、門框與缺乏熱斷橋的金屬框架可能形成局部較冷表面，導致結露集中在特定區域。",
+      "source_ids": [
+        "ASHRAE16"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C09-03",
+      "text": "門窗安裝、框體與開口間的保溫，以及空氣滲漏控制都會影響門窗周圍的熱與空氣條件。",
+      "source_ids": [
+        "ENERGYSTAR",
+        "DOE_VENT"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C09-04",
+      "text": "水珠可能由結露形成，也可能來自雨水或接縫滲漏；僅憑水珠外觀無法判定唯一來源。",
+      "source_ids": [
+        "EPA_MOISTURE",
+        "ENERGYSTAR"
+      ],
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "說明低於露點的窗戶表面會結露，並指出金屬窗框與其他高導熱構件可能形成局部冷點。",
+      "limitations": "章節以一般窗戶為例，沒有針對每一類通往儲藏室、車庫或玄關的玻璃門測試。"
+    },
+    {
+      "source_id": "NWS_DEW",
+      "title": "Dew Point vs. Humidity",
+      "publisher": "美國國家氣象局（National Weather Service）",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "supports": "提供露點的基本定義，用於說明玻璃表面低於露點時會有結露條件。",
+      "limitations": "沒有針對住宅玻璃門或門框提供性能數據。"
+    },
+    {
+      "source_id": "ENERGYSTAR",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR（美國環境保護署與能源部共同推動的能源效率計畫）",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "說明窗戶與門的安裝、窗框開口保溫、漏風及室內表面結露問題。",
+      "limitations": "美國產品選購與安裝指南，不是特定門型的現場檢查標準。"
+    },
+    {
+      "source_id": "DOE_VENT",
+      "title": "Consumer Guide to Home Ventilation",
+      "publisher": "美國能源部（U.S. Department of Energy）",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf#page=2",
+      "supports": "說明濕空氣透過未受控空氣路徑接觸冷表面可能造成結露，並提及密封建築氣流路徑的作用。",
+      "limitations": "指南討論住宅整體通風與氣密，未提供單一玻璃門的氣密測試數據。"
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "美國環境保護署（U.S. EPA）",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "supports": "列出空氣滲漏、結露與水分滲入等建築潮濕機制，支持需區分結露與液態水入侵。",
+      "limitations": "一般建築濕度指引，不能替代門框或外牆現場查漏。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-glass-gets-cold",
+      "text": "玻璃門為什麼容易變冷？"
+    },
+    {
+      "type": "paragraph",
+      "text": "未供暖的空間可能比客廳或臥室冷，玻璃門便成為兩個不同溫度環境之間的隔界。若玻璃與門框的隔熱能力有限，室內側表面溫度可能下降。當這個表面低於室內空氣露點，水蒸氣就可能在玻璃上形成細小水滴。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-edges-wet-first",
+      "text": "為什麼門邊或玻璃下緣可能先出現水珠？"
+    },
+    {
+      "type": "paragraph",
+      "text": "窗門框材、玻璃與框體的接合部，以及沒有熱斷橋的金屬件，可能比玻璃中央更冷。ASHRAE 指出，高導熱路徑會造成局部冷點，因此結露可能先出現在玻璃邊緣、框角或下緣，而不是均勻覆蓋整片玻璃。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-leaks-and-installation",
+      "text": "門縫與施工細節也有影響"
+    },
+    {
+      "type": "paragraph",
+      "text": "門框周圍若保溫不連續、密封不良或存在空氣滲漏，可能改變局部表面溫度與濕空氣流動。ENERGY STAR 的門窗指南將窗框開口間的保溫與安裝品質列為重要因素；美國能源部也指出，不受控濕空氣流動到冷表面可能造成結露。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ENERGYSTAR",
+        "DOE_VENT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-or-water-entry",
+      "text": "如何分辨結露與雨水滲入？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "若水珠在寒冷或室內濕度偏高時出現在玻璃室內側，且與露點條件相符，結露是可能原因之一。",
+        "若水痕在下雨、清洗門窗或外部灑水後出現，需檢查外側膠條、排水孔與門框接縫。",
+        "若水只從上方門框、牆體交界或某一固定接縫流下，不能只用結露解釋。",
+        "可量測室內空氣露點與玻璃表面溫度，但仍需結合水痕出現時機與外部環境判斷。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE",
+        "ENERGYSTAR"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要把所有玻璃門水珠都當成正常結露",
+      "text": "若水量很大、伴隨門框膨脹、牆面變色或雨後明顯加重，應檢查雨水侵入和接縫防水。結露與滲漏也可能同時存在。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE",
+        "ENERGYSTAR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "判斷重點"
+    },
+    {
+      "type": "paragraph",
+      "text": "玻璃門通往未供暖空間時，室內側玻璃可能因溫差而變冷。是否冒汗，仍要看局部表面溫度是否低於室內露點；門框冷橋、安裝間隙與雨水接縫則是需要另外檢查的因素。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW",
+        "ENERGYSTAR"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "what-happens-when-warm-moist-air-hits-a-cold-surface",
+    "how-do-thermal-curtains-change-window-surface-temperature"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

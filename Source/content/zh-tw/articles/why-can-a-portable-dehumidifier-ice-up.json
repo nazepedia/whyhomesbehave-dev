@@ -1,0 +1,217 @@
+{
+  "content_id": "why-can-a-portable-dehumidifier-ice-up",
+  "locale": "zh-TW",
+  "slug": "why-can-a-portable-dehumidifier-ice-up",
+  "translation_of": "why-can-a-portable-dehumidifier-ice-up",
+  "topic_id": "moisture",
+  "seo_title": "可攜式除濕機為什麼會結冰？盤管結霜原因",
+  "meta_description": "壓縮機式除濕機的盤管需要低溫運作；室溫過低、濾網髒污或進出風受阻，都可能使盤管結霜甚至結冰。",
+  "h1": "為什麼可攜式除濕機會結冰？",
+  "dek": "除濕機結冰不一定代表設備立即故障，但持續厚冰或反覆結冰需要依型號規格排查。",
+  "answer_first": "常見壓縮機式除濕機靠冷盤管凝結水分，盤管過冷或風量不足時可能結霜；室溫限制、防霜控制與處理方式應以各機型手冊為準。",
+  "risk_level": "YELLOW",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "常見壓縮機式除濕機利用低溫蒸發器盤管讓空氣中的水分凝結；當盤管溫度過低時，凝結水可能結霜或結冰。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C02",
+      "text": "環境溫度偏低、進出風受阻或濾網髒污造成風量不足，都可能增加盤管結霜或結冰的機會。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C03",
+      "text": "少量短暫霜層可能出現在特定正常運轉條件下，但持續厚冰或反覆結冰應依機型說明除霜並進一步排查。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Dehumidifier — Frost Buildup",
+      "publisher": "Frigidaire Owner Support",
+      "url": "https://owner.frigidaire.com/support-articles/article/1927768-dehumidifier-frost-buildup",
+      "supports": "指出壓縮機式除濕機蒸發器盤管接近冰點運作，低環境溫度可能促成結霜；空氣流量受阻或濾網髒污也可能加重結冰。",
+      "limitations": "頁面針對 Frigidaire 機種提供一般排查方向，溫度下限與除霜控制仍須以各型號說明書為準。"
+    },
+    {
+      "source_id": "S02",
+      "title": "Dehumidifiers",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/dehumidifiers",
+      "supports": "說明環境溫度偏低時，除濕機盤管可能結霜並降低除濕效能；部分機種有防霜感測與停機除霜功能。",
+      "limitations": "建議以產品型號的低溫運轉規格為準；不同機種的可用溫度範圍並不相同。"
+    },
+    {
+      "source_id": "S03",
+      "title": "Dehumidifier — Ideal Operating Conditions",
+      "publisher": "GE Appliances Support",
+      "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=54",
+      "supports": "說明低室溫可能造成蒸發器盤管結冰，並建議維持適當空氣循環及依機型說明使用。",
+      "limitations": "此為 GE 支援文章，文中數值不能直接套用到其他品牌或型號。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "多數家用壓縮機式除濕機會讓空氣通過冷卻盤管，使水氣凝結後流入水箱或排水管。盤管必須夠冷才能凝結水分，但如果盤管溫度進一步降到冰點以下，凝結水便可能結霜，嚴重時形成一層冰。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "Frigidaire 說明蒸發器盤管運轉時接近冰點；ENERGY STAR 說明低溫環境可能導致盤管結霜。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-coils-freeze",
+      "text": "哪些條件容易讓盤管結冰？"
+    },
+    {
+      "type": "paragraph",
+      "text": "第一個常見因素是室溫太低。地下室在冬季可能比一般房間冷，若機種並非為低溫環境設計，除濕能力可能下降，也更容易結霜。第二個因素是風量不足，例如濾網積塵、進風口被家具遮住，或機器周圍沒有足夠空間，會改變盤管的散熱與換熱狀態。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "來源皆提醒低室溫與通風／濾網狀況會影響結霜；實際觸發條件依機種設計而異。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "normal-frost-vs-problem",
+      "text": "薄霜與持續厚冰有何不同？"
+    },
+    {
+      "type": "paragraph",
+      "text": "某些機種在特定運轉階段可能短暫出現少量霜層，並透過感測器停止壓縮機、讓盤管回溫除霜。若盤管大面積覆冰、風量明顯下降，或除霜後很快再次結冰，就不宜視為正常現象。持續結冰可能使除濕效率降低，也可能導致融冰水溢出。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "Frigidaire 說明輕微結霜在特定條件下可能發生；ENERGY STAR 說明防霜控制及低溫結霜對效能的影響。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "safe-checks",
+      "text": "可以先做哪些安全檢查？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "依說明書關機，讓盤管自然完全除霜；不要用尖銳工具敲除冰層。",
+        "確認進風口、出風口沒有被窗簾、家具或灰塵阻塞。",
+        "依說明書清潔濾網，並確認機器四周有足夠空間。",
+        "查看機型標示的最低運轉溫度，不要把其他品牌的溫度數值直接套用。",
+        "若厚冰反覆出現、風扇或壓縮機異常，聯絡原廠或合格維修人員。"
+      ],
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "檢查步驟依原廠與 ENERGY STAR 的一般建議整理；應優先遵守手冊對除霜、清潔與維修的規定。",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "重點整理"
+    },
+    {
+      "type": "paragraph",
+      "text": "除濕機盤管結冰，通常與盤管過冷及空氣流量不足等條件有關。先確認室溫、濾網與進出風空間，再查閱特定型號的低溫運轉規格；若厚冰持續或反覆發生，應進一步維修檢查。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "資料來源支持本段所述的建築物理原理；實際結果仍會受材料、構造、氣候與使用條件影響。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "how-does-relative-humidity-change-with-temperature",
+    "why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low",
+    "what-is-the-role-of-ventilation-in-moisture-control"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

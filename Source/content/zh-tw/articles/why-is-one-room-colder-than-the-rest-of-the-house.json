@@ -1,0 +1,294 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼家裡有一個房間特別冷？｜住宅現象研究室",
+  "meta_description": "房間偏冷可能是散熱較多、分到的空調風量不足，或缺少良好的回風路徑。了解風管、房門、隔熱、窗戶與日照如何互相影響。",
+  "h1": "為什麼家裡有一個房間特別冷？",
+  "dek": "房間比住宅其他地方冷，並沒有唯一且必然的原因。建築外殼散熱、送風不足、風管漏風及回風受阻，都可能造成溫差。",
+  "answer_first": "房間溫度不平均，通常表示該房間的熱損失或熱增益，與送進去的暖氣或冷氣不相配。檢查建築外殼、風管狀況、送風量及回風路徑，有助於區分可能原因。",
+  "claim_ids": [
+    "ROOM-01",
+    "ROOM-02",
+    "ROOM-03",
+    "ROOM-04",
+    "ROOM-05",
+    "ROOM-06"
+  ],
+  "source_ids": [
+    "ROOM-ENERGYSTAR-PROBLEMS",
+    "ROOM-ENERGYSTAR-DUCTS",
+    "ROOM-ENERGYSTAR-DUCT-BENEFITS",
+    "ROOM-DOE-RETURNS",
+    "ROOM-DOE-DUCTS"
+  ],
+  "claims": [
+    {
+      "claim_id": "ROOM-01",
+      "text": "當某個房間比其他房間散失更多熱，或吸收更多熱時，就可能出現溫度不均。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ROOM-ENERGYSTAR-PROBLEMS"
+      ],
+      "supports": "ENERGY STAR 將隔熱程度與空氣滲漏列為溫度不均時可調查的項目。",
+      "limitations": "來源列出常見問題區域，但沒有量化特定房間的熱損失。"
+    },
+    {
+      "claim_id": "ROOM-02",
+      "text": "風管漏風會減少實際送達房間的調節空氣量。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ROOM-ENERGYSTAR-DUCTS",
+        "ROOM-DOE-DUCTS",
+        "ROOM-ENERGYSTAR-DUCT-BENEFITS"
+      ],
+      "supports": "ENERGY STAR 說明風管漏縫會造成空氣流失；DOE 指引則說明非空調空間中的風管需要密封與保溫。",
+      "limitations": "影響程度取決於漏點位置、風管壓力、系統設計，以及風管是否位於空調空間內。"
+    },
+    {
+      "claim_id": "ROOM-03",
+      "text": "房間需要讓送風回到空調主機的路徑；若回風路徑不足，關門就可能造成影響。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ROOM-DOE-RETURNS"
+      ],
+      "supports": "DOE Building Science Education 說明回風路徑有助於平衡房間壓力，並列出專用回風管、轉移格柵、跳接風管及門下縫隙等可能方式。",
+      "limitations": "這些是風管式系統的設計選項，適當做法取決於空調配置與當地規範。"
+    },
+    {
+      "claim_id": "ROOM-04",
+      "text": "若風管位於沒有空調的閣樓或地板下空間，空氣抵達房間前就可能先增加或失去熱量。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ROOM-DOE-DUCTS",
+        "ROOM-ENERGYSTAR-DUCTS"
+      ],
+      "supports": "DOE 說明保溫可減少非空調空間中風管的熱增益或熱損失；ENERGY STAR 則將閣樓與地板下空間的風管漏風列為檢查項目。",
+      "limitations": "影響程度取決於風管保溫、漏風、管線長度、送風溫度及周圍空間溫度。"
+    },
+    {
+      "claim_id": "ROOM-05",
+      "text": "窗戶、外牆、日照，以及閣樓或地板下空間的隔熱差異，也可能造成房間溫度不均。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ROOM-ENERGYSTAR-PROBLEMS"
+      ],
+      "supports": "ENERGY STAR 建議在房間過冷或過熱時，檢查閣樓與地板下空間的隔熱及漏風。",
+      "limitations": "這是初步檢查清單，沒有現場檢查就無法確定是哪個建築部件造成問題。"
+    },
+    {
+      "claim_id": "ROOM-06",
+      "text": "單一房間偏冷的現象，無法直接指出某個零件故障；多種熱流與氣流路徑可能同時作用。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ROOM-ENERGYSTAR-PROBLEMS",
+        "ROOM-DOE-RETURNS",
+        "ROOM-ENERGYSTAR-DUCTS"
+      ],
+      "supports": "引用指引列出多種可能因素，包括外殼隔熱、空氣滲漏、風管及回風路徑。",
+      "limitations": "這些因素清單不能取代逐房間負荷計算、風量測量或現場建築評估。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ROOM-ENERGYSTAR-PROBLEMS",
+      "title": "Identify the Problems You Want to Fix",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "將房間忽冷忽熱與溫度不均列為常見舒適度問題，並建議檢查閣樓隔熱、空氣滲漏及風管狀況。",
+      "limitations": "這是供屋主初步篩查的指南，只指出可調查的區域，不能診斷特定房間的實際原因。"
+    },
+    {
+      "source_id": "ROOM-ENERGYSTAR-DUCTS",
+      "title": "Duct Sealing",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/heating-cooling/duct-sealing",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "說明漏風或連接不良的風管可能讓調節過的空氣流失，使房間不易升溫或降溫。",
+      "limitations": "本頁描述的是常見強制送風系統，並提供一般性的風管損失估計；該估計不是每個家庭的實測值。"
+    },
+    {
+      "source_id": "ROOM-ENERGYSTAR-DUCT-BENEFITS",
+      "title": "Benefits of Duct Sealing",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/heating-cooling/duct-sealing/benefits",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "說明設計、密封及保溫良好的風管對舒適度的好處，包括改善房間過熱或過冷。",
+      "limitations": "本頁提供計畫指引，不代表只要密封風管就能解決所有舒適度問題。"
+    },
+    {
+      "source_id": "ROOM-DOE-RETURNS",
+      "title": "HVAC Ducted Returns",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Building-science guidance",
+      "url": "https://bsesc.energy.gov/energy-basics/hvac-ducted-returns",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "說明回風路徑有助於平衡房間之間的壓力，集中式回風口可能造成舒適度問題及房間溫差。",
+      "limitations": "本指引聚焦於有風管的強制送風系統。水暖、輻射式及無風管系統的空氣分配問題不同。"
+    },
+    {
+      "source_id": "ROOM-DOE-DUCTS",
+      "title": "HVAC Sealed and Insulated Metal Ducts",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Building-science guidance",
+      "url": "https://bsesc.energy.gov/energy-basics/hvac-sealed-and-insulated-metal-ducts",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "說明位於非空調空間的風管，透過密封及保溫可減少漏風、熱增益或熱損失，以及結露。",
+      "limitations": "本指引適用於非空調空間中的金屬風管，沒有提供適用所有風管材質與系統的通用修理方式。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "一間臥室總是比客廳冷，另一間房即使恆溫器設定相同，夏天仍可能過熱。這些情況並不少見，但不能直接對應某一種固定修理方式。房間可能散失更多熱、分到較少調節空氣，或缺少讓空氣返回空調設備的路徑。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "three-paths",
+      "text": "三種路徑可能造成房間溫差"
+    },
+    {
+      "type": "paragraph",
+      "text": "可以先把問題分成三條路徑。建築外殼決定熱量透過牆壁、天花板、地板、窗戶及空氣縫隙傳遞的速度；送風系統決定每個房間收到多少暖氣或冷氣；回風路徑則讓空氣離開房間並回到中央設備。任何一條路徑出現弱點，都可能影響舒適度。"
+    },
+    {
+      "type": "source_note",
+      "text": "ENERGY STAR 指出隔熱、空氣滲漏及風管狀況都值得檢查；DOE 則說明回風路徑是平衡風管系統的一部分。",
+      "source_ids": [
+        "ROOM-ENERGYSTAR-PROBLEMS",
+        "ROOM-ENERGYSTAR-DUCTS",
+        "ROOM-DOE-RETURNS"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "heat-loss-from-room",
+      "text": "房間可能比其他空間更快散熱"
+    },
+    {
+      "type": "paragraph",
+      "text": "有兩面外牆、大窗戶，或下方是寒冷地板下空間的角落臥室，散熱方式與四周都是空調空間的內側房間不同。若天花板上方是隔熱不足的閣樓，冬天也可能增加房間熱損失，夏天則增加熱增益。日照、遮蔭、迎風程度及空氣滲漏又會改變熱負荷。ENERGY STAR 將閣樓及地板下空間的隔熱與漏風，列為房間過冷或過熱時優先調查的項目。"
+    },
+    {
+      "type": "source_note",
+      "text": "ENERGY STAR 將閣樓或地板下空間的隔熱與漏風列為溫度不均時的常見檢查項目。",
+      "source_ids": [
+        "ROOM-ENERGYSTAR-PROBLEMS"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "supply-ducts",
+      "text": "房間可能沒有收到足夠的調節空氣"
+    },
+    {
+      "type": "paragraph",
+      "text": "在風管式系統中，漏縫、脫落接頭、被壓扁的軟管、關閉的風門，或保溫不良的管段，都可能減少實際送達房間的暖氣或冷氣。位於閣樓或地板下空間的風管，會暴露在空調範圍以外的溫度中。密封可減少非預期漏風；保溫則能減慢熱量穿過風管壁的交換。兩者都重要，不能互相取代。"
+    },
+    {
+      "type": "source_note",
+      "text": "ENERGY STAR 指出風管漏風會使房間難以升溫或降溫；DOE 則說明位於空調空間之外的風管為何需要密封與保溫。",
+      "source_ids": [
+        "ROOM-ENERGYSTAR-DUCTS",
+        "ROOM-ENERGYSTAR-DUCT-BENEFITS",
+        "ROOM-DOE-DUCTS"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "return-air-path",
+      "text": "房間也需要回風路徑"
+    },
+    {
+      "type": "paragraph",
+      "text": "送風口要能持續送入空氣，系統也必須有辦法把空氣帶回空調主機。若臥室關門後沒有專用回風口，空氣可能只能經由門下縫隙或轉移開口離開。如果路徑太狹窄，房間相對於住宅其他空間的壓力就可能改變，進而影響送風量。DOE 說明，依系統設計可使用專用回風管、轉移格柵、跳接風管或門下縫隙提供回風路徑。"
+    },
+    {
+      "type": "source_note",
+      "text": "DOE Building Science Education 說明，回風設計有助於平衡房間壓力，並減少風管式系統的舒適度問題。",
+      "source_ids": [
+        "ROOM-DOE-RETURNS"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "不同現象可能指向的檢查區域",
+      "headers": [
+        "現象",
+        "可以調查的區域",
+        "為什麼不能直接視為診斷"
+      ],
+      "rows": [
+        [
+          "主要在有風的日子偏冷",
+          "外牆漏風、窗戶密封、牆面與天花板接合處。",
+          "風可能同時影響多條滲漏路徑。"
+        ],
+        [
+          "關門時房間偏冷",
+          "回風路徑、空氣轉移開口、送風量。",
+          "不同系統的設計運轉方式可能不同。"
+        ],
+        [
+          "風管末端的房間偏冷",
+          "風管漏風、阻塞、風量平衡或保溫。",
+          "不能只因風管較長就認定設備故障。"
+        ],
+        [
+          "冬天一直偏冷、夏天卻偏暖",
+          "日照、遮蔭、隔熱、窗戶面積及冷暖房負荷。",
+          "季節性現象可能涉及多個構件。"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-check",
+      "text": "檢查房間時可以採取的順序"
+    },
+    {
+      "type": "list",
+      "style": "ordered",
+      "items": [
+        "在相同時間比較該房間與鄰近房間的溫度，門保持平常使用的狀態。",
+        "確認送風口有打開，且沒有被家具、窗簾或地毯遮住。",
+        "留意關門後溫度或氣流是否改變。",
+        "在安全可接觸的位置，檢查風管是否損壞或缺少保溫。",
+        "檢查窗戶、外牆表面、閣樓或地板下空間的隔熱，以及明顯的漏風處。",
+        "若問題持續，請合格專業人員測量房間風量，並評估系統平衡及建築熱負荷。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要把大量關閉送風口當成快速解決方式",
+      "text": "關閉其他房間的送風口可能改變風管壓力與系統風量。正確的平衡方式取決於設備及風管設計；逐房間評估會比自行猜測更可靠。"
+    }
+  ],
+  "related_articles": [
+    "why-is-the-attic-so-hot",
+    "why-does-an-air-conditioner-remove-humidity",
+    "how-can-air-leaks-carry-moisture-into-an-attic"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "HVAC-UNEQUAL-ROOM-TEMP",
+  "locale": "zh-TW",
+  "slug": "why-is-one-room-colder-than-the-rest-of-the-house",
+  "translation_of": "HVAC-UNEQUAL-ROOM-TEMP",
+  "topic_id": "heat-airflow"
+}

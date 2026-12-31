@@ -1,0 +1,194 @@
+{
+  "content_id": "what-role-does-air-movement-play-in-reducing-condensation",
+  "locale": "zh-TW",
+  "slug": "what-role-does-air-movement-play-in-reducing-condensation",
+  "translation_of": "what-role-does-air-movement-play-in-reducing-condensation",
+  "topic_id": "condensation",
+  "seo_title": "空氣流動如何影響窗戶結露？",
+  "meta_description": "讓室內暖空氣流過冷窗面，可能提高表面溫度並減少局部結露；但濕空氣流向冷表面也可能增加風險。",
+  "h1": "空氣流動在減少結露中扮演什麼角色？",
+  "dek": "空氣流動會改變窗面附近的熱交換與水氣補充，但不會自動除濕；氣流方向、來源濕度與表面溫度都很重要。",
+  "answer_first": "適當的室內氣流可讓暖空氣接觸窗面，降低部分結露機會；但若氣流帶來濕空氣，效果可能相反。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "空氣流動會影響窗面附近的熱交換與濕空氣補充；讓較暖的室內空氣流過冷窗面，可能提高內側表面溫度並降低局部結露機會。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C02",
+      "text": "厚窗簾、緊貼玻璃的遮蔽物或家具可能阻礙室內暖空氣接觸窗面，讓窗面附近形成較冷區域，增加局部結露風險。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C03",
+      "text": "空氣流動本身不會自動降低室內水氣含量；若送入潮濕室外空氣或把更多濕空氣帶到冷表面，效果可能相反。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C04",
+      "text": "減少結露仍需同時控制室內水氣來源、通風及表面溫度，不能只靠風扇或改變送風方向。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "支持選擇允許空氣流過窗面的窗簾或窗飾、管理室內濕度，並使用廚房與浴室排風設備降低窗戶結露風險。",
+      "limitations": "住戶措施建議，不是對所有窗戶幾何形狀的氣流量化測試。"
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "支持表面結露受空氣溫度、相對濕度、表面溫度與氣流速度共同影響。",
+      "limitations": "概論性說明，不能推導出所有送風方向與風速都能降低結露。"
+    },
+    {
+      "source_id": "S03",
+      "title": "Chapter 22. Humidifiers — Visible Condensation",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/S16/IP/S16_Ch22/s16_ch22_ip.aspx",
+      "supports": "支持表面結露由表面溫度低於接觸空氣露點所決定，圍護結構熱性能與環境條件會影響結露。",
+      "limitations": "討論可見結露的物理條件，不是住宅氣流分布或風口配置施工指南。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-window-surface",
+      "text": "空氣流動為什麼會改變窗面結露？"
+    },
+    {
+      "type": "paragraph",
+      "text": "結露的直接條件是表面溫度低於接觸空氣的露點，但窗面附近的空氣流動會影響熱量與水氣如何抵達表面。當室內較暖的空氣能流過冷窗面，可能把熱量帶到玻璃內側，提升表面溫度；同時也會改變窗面附近濕空氣的更新速度。因此，適當的室內氣流有時能降低局部結露機會。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "blocked-airflow",
+      "text": "窗簾和家具可能阻礙暖空氣接觸玻璃"
+    },
+    {
+      "type": "paragraph",
+      "text": "厚重窗簾、百葉窗、窗邊大型家具或緊貼窗面的遮擋物，可能減少室內暖空氣流過玻璃的機會。這會使窗面附近較難獲得室內熱量，某些情況下便更容易形成低溫區。ENERGY STAR 因此建議使用能讓空氣流過窗面的窗飾，並同時管理室內濕度。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-not-always-better",
+      "text": "氣流不是越強越好"
+    },
+    {
+      "type": "paragraph",
+      "text": "風扇或送風並不會直接把水蒸氣從室內移除。若氣流來自濕度較高的室外，或把潮濕空氣帶往低溫牆面、玻璃或管線，結露條件仍可能存在，甚至加重。氣流方向、空氣溫度、含濕量與表面溫度需要一起考慮。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-and-humidity",
+      "text": "空氣流動應與濕度控制配合"
+    },
+    {
+      "type": "paragraph",
+      "text": "較完整的做法，是確保窗邊沒有不必要的氣流阻隔，並透過廚房與浴室排風、適當通風及管理室內水氣來源降低露點。若窗面本身隔熱弱或存在熱橋，只增加空氣流動未必足以解決問題。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "空氣流動可能讓冷窗面變暖，也可能把濕空氣帶到冷表面。效果取決於氣流來源、溫度、含濕量，以及氣流是否經過結露表面。"
+    }
+  ],
+  "related_articles": [
+    "how-does-a-heat-recovery-ventilator-affect-condensation",
+    "why-can-a-window-sill-collect-water-from-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

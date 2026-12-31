@@ -1,0 +1,122 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why a Closed Interior Door Can Leave a Room Colder | Why Homes Behave",
+  "meta_description": "Explains how a closed interior door blocks air circulation that brings heat to cold surfaces — and why it cannot diagnose supply or return ducts.",
+  "h1": "Why Can a Closed Interior Door Leave a Room Colder?",
+  "dek": "EPA notes that circulation carries heat to cold surfaces and suggests opening doors between rooms. Shut the door, and warmer air stays on the other side. That alone is not a duct-balance diagnosis.",
+  "answer_first": "With an interior door shut, warmer air from adjacent rooms cannot easily flow in to warm cold surfaces. EPA treats opening doors as a way to boost circulation that brings heat to cold surfaces. That helps explain how a room with limited air exchange stays cooler, though it cannot tell you whether ductwork or vents have a problem.",
+  "claim_ids": [
+    "CDCR-01",
+    "CDCR-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "CDCR-01",
+      "text": "EPA lists opening doors between rooms as a way to increase circulation, which carries heat to cold surfaces.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "Verbatim premise from the home moisture page, with closets highlighted as a specific example.",
+      "limitations": "Focused on cold surfaces and moisture, not HVAC airflow sizing. It does not claim every closed door causes discomfort."
+    },
+    {
+      "claim_id": "CDCR-02",
+      "text": "Drafts from air leakage are a separate mechanism that can make a space feel cold, distinct from a closed interior door.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "The DOE brochure lists drafts as a consequence of air leaks.",
+      "limitations": "Used only to separate “cold outdoor air leaking in” from “warm indoor air blocked out,” not as a measurement."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "Opening doors increases circulation; circulation carries heat to cold surfaces.",
+      "limitations": "Moisture-control wording. Not duct-design guidance and gives no room-to-room temperature figures."
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Air leaks can cause drafts, cited as a separate source of feeling cold.",
+      "limitations": "Not quantified and does not describe an interior door as an air leak."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A room can run colder than the rest of the house for many reasons. One of the simpler ones is that the door stays shut: warmer air from adjoining spaces cannot get in, so surfaces near exterior walls miss the chance to warm up."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-guidance-is-about-delivering-heat",
+      "text": "The guidance focuses on delivering heat"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA suggests opening doors between rooms — especially closets that may be colder than the room — to improve circulation, explaining that circulation moves heat to cold surfaces. Keeping an interior door shut for long stretches interrupts that transfer. Because the page never mentions supply vents, return grilles, or duct pressure, it cannot be used to diagnose duct balancing."
+    },
+    {
+      "type": "source_note",
+      "text": "The wording on opening doors to deliver heat comes from EPA’s cold-surface guidance.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-draft-under-the-door-is-different",
+      "text": "A draft under the door is something else"
+    },
+    {
+      "type": "paragraph",
+      "text": "If a room feels chilly because air is blowing under a door or through a gap, that is closer to what the DOE brochure describes as drafts from air leakage: outdoor or unconditioned air reaching the space. One process keeps warm air out; the other lets cold air in. Both can feel cold, yet they work in opposite directions."
+    },
+    {
+      "type": "source_note",
+      "text": "Drafts from air leaks are cited as a distinct source of chill.",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do not blame a closed door for every temperature difference",
+      "text": "Sun exposure, exterior wall area, and blocked vents can all play a role at the same time. An existing article covers multiple reasons one room runs colder; this one isolates only the interior door and circulation."
+    }
+  ],
+  "related_articles": [
+    "why-is-one-room-colder-than-the-rest-of-the-house",
+    "why-can-a-closed-closet-stay-colder-than-the-room",
+    "why-can-moving-air-warm-a-cold-surface"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "condensation"
+  ],
+  "content_id": "CLOSED-DOOR-COLDER-ROOM",
+  "locale": "en-US",
+  "slug": "why-can-a-closed-interior-door-leave-a-colder-room",
+  "translation_of": "CLOSED-DOOR-COLDER-ROOM",
+  "topic_id": "heat-airflow"
+}

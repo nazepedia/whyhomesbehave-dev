@@ -1,0 +1,148 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why an Attic Penetration Can Let Air Bypass Insulation | Why Homes Behave",
+  "meta_description": "Explains how gaps around wires, ducts, lights, and attic accesses let air bypass insulation, and why DOE says those paths are sealed at the attic floor.",
+  "h1": "Why Can an Attic Penetration Let Air Bypass Insulation?",
+  "dek": "When insulation sits on an attic floor, air flowing past wiring holes, ducts, or an attic hatch never passes through it. DOE calls those hidden pathways bypasses.",
+  "answer_first": "If openings between the top floor and the attic are left unsealed, indoor air can slip past insulation around wires, pipes, light fixtures, ducts, and attic accesses. DOE’s 2006 booklet defines those hidden paths as bypasses and notes they are typically sealed at the attic floor. Its durable-attics guide specifically lists those penetrations for inspection.",
+  "claim_ids": [
+    "ATPB-01",
+    "ATPB-02"
+  ],
+  "source_ids": [
+    "DOE-DURABLE-ATTICS",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "ATPB-01",
+      "text": "Many homes lack sufficient air sealing between the top-floor ceiling and the attic; gaps around ducts, wiring, plumbing, light fixtures, and attic accesses should be checked.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ],
+      "supports": "Air-sealing steps in DOE’s Consumer Guide to Durable Attics.",
+      "limitations": "The list identifies inspection locations—not proof that every hole is leaking. The guide also recommends having a home performance contractor evaluate whether moisture is entering the attic."
+    },
+    {
+      "claim_id": "ATPB-02",
+      "text": "A bypass is a hidden chase, plenum, or other air space connecting the attic or crawl space to the house; DOE notes bypasses are usually sealed at the attic floor with caulk, rigid board, and spray foam.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "Definition of bypass and typical sealing location in the 2006 DOE booklet.",
+      "limitations": "Listed sealing materials are examples from the booklet, not construction instructions from this article. The booklet instructs consulting a professional engineer if structural damage appears."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-DURABLE-ATTICS",
+      "title": "Consumer Guide to Durable Attics (DOE/EE-2466)",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guide",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Durable%20Attics_081221.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "States many homes lack adequate air sealing between the top floor and attic, and advises checking ducts, wires, pipes, light fixtures, and attic accesses.",
+      "limitations": "Consumer guide (DOE/EE-2466). An inspection checklist is not an air-leakage test result."
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Defines bypasses and explains that they are typically sealed at the attic floor.",
+      "limitations": "Definition and material examples in a 2006 consumer booklet, not an installation permit or code manual."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Attic insulation resists heat transfer only when heat and air actually have to move through it. An opening down to the rooms below works like an open detour beside the material—air in that channel will not line up to squeeze through fiberglass."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-guide-lists-the-holes",
+      "text": "The Guide Names the Penetrations, Not Just the Flat Ceiling"
+    },
+    {
+      "type": "paragraph",
+      "text": "DOE’s durable-attics guide notes that many homes lack sufficient air sealing between the top floor and the attic. It directs attention to gaps around ducts, wiring, plumbing, light fixtures, and the attic access—the edges left behind wherever the ceiling was cut through. Warm, moist air coming from kitchens, baths, or laundry areas takes those exact edges."
+    },
+    {
+      "type": "source_note",
+      "text": "The list of penetration locations comes from DOE’s Consumer Guide to Durable Attics.",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "bypass-is-the-name-for-the-hidden-path",
+      "text": "DOE Calls Hidden Pathways Bypasses"
+    },
+    {
+      "type": "paragraph",
+      "text": "The 2006 booklet defines a bypass as a hidden chase, plenum, or other air space connecting the attic or crawl space to the house. It notes these paths are typically sealed at the attic floor. In other words, air must be stopped at the plane where the insulation sits—not by piling more insulation on top and hoping airflow stops on its own."
+    },
+    {
+      "type": "table",
+      "caption": "How attic penetrations interact with the insulation layer.",
+      "headers": [
+        "Location",
+        "How Air May Move",
+        "What You Cannot Conclude From This Alone"
+      ],
+      "rows": [
+        [
+          "Edges around wiring, pipes, and light fixtures",
+          "Moves past the insulation laid across the floor.",
+          "That a specific opening is actively leaking right now."
+        ],
+        [
+          "Attic access hatch",
+          "The cover itself can act as an unsealed gap in the ceiling plane.",
+          "Whether the hatch’s own insulation value is adequate."
+        ],
+        [
+          "Duct penetrations",
+          "Gaps around the outside of a duct create a separate pathway.",
+          "Airflow volume inside the duct itself."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "Definition of bypass and note that sealing typically occurs at the attic floor.",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "The Checklist Is Not a DIY Spray-Foam Mandate",
+      "text": "The booklet mentions caulk and spray foam as examples, while leaving structural safety to qualified professionals. This article explains why air can move past insulation without passing through it."
+    }
+  ],
+  "related_articles": [
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "why-does-heat-move-through-an-attic-floor",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "ATTIC-PENETRATION-BYPASS",
+  "locale": "en-US",
+  "slug": "why-can-an-attic-penetration-let-air-bypass-insulation",
+  "translation_of": "ATTIC-PENETRATION-BYPASS",
+  "topic_id": "heat-airflow"
+}

@@ -1,0 +1,386 @@
+{
+  "robots": "inherit",
+  "seo_title": "除濕機如何將空氣中的水分移除？｜住宅現象研究室",
+  "meta_description": "了解除濕機如何利用蒸發器盤管、冷凝及冷凝器再熱移除空氣中的水分，乾燥劑式機型有何不同，以及標示除濕能力代表什麼。",
+  "h1": "除濕機如何將空氣中的水分移除？",
+  "dek": "除濕機真正移除的是水分，而不是一個百分比：冷盤管會讓水蒸氣凝結成液態水，另一些機型則使用能吸引水分的材料。",
+  "answer_first": "常見的冷媒式除濕機會利用風扇與蒸氣壓縮式冷凍循環，將進入的室內空氣冷卻到露點以下。水蒸氣在低溫蒸發器盤管上凝結，流入水箱或排水管；較乾燥的空氣再流經溫熱的冷凝器後回到室內。因為冷凝器會重新加熱空氣，所以出風通常比進風溫暖，而不是更冷。另有一些除濕機使用乾燥劑及再生程序來移除水分。",
+  "claim_ids": [
+    "DEHUM-01",
+    "DEHUM-02",
+    "DEHUM-03",
+    "DEHUM-04",
+    "DEHUM-05",
+    "DEHUM-06"
+  ],
+  "source_ids": [
+    "DOE-CONSUMER-DEHUMIDIFIERS",
+    "IEA-ANNEX80-DEHUMIDIFICATION-2024",
+    "ASHRAE-MECHANICAL-DEHUMIDIFIERS-2016",
+    "ASHRAE-SORBENTS-DESICCANTS-2025",
+    "ENERGY-STAR-DEHUMIDIFIER-TESTING"
+  ],
+  "claims": [
+    {
+      "claim_id": "DEHUM-01",
+      "text": "一般獨立式電動除濕機包含冷卻蒸發器表面、含電動機的冷凍系統、循環風扇，以及收集或排出冷凝水的機制。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "DOE-CONSUMER-DEHUMIDIFIERS"
+      ],
+      "supports": "美國能源部在其除濕機法規定義中列出了這些基本組件。",
+      "limitations": "此處描述的是美國法規對適用消費型產品的定義，不涵蓋所有除濕技術或全球每一種設備配置。"
+    },
+    {
+      "claim_id": "DEHUM-02",
+      "text": "冷媒式除濕機會讓空氣流經低於空氣露點的蒸發器表面。水蒸氣因此在盤管上凝結成液滴，再流入水箱或排水管，從空氣中移除水分。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "IEA-ANNEX80-DEHUMIDIFICATION-2024",
+        "ASHRAE-MECHANICAL-DEHUMIDIFIERS-2016"
+      ],
+      "supports": "IEA Annex 80 報告說明蒸發器、露點門檻、冷凝水收集及氣流順序；ASHRAE 也說明機械式除濕機必須讓冷卻表面低於露點。",
+      "limitations": "這是常見冷凍式除濕流程。盤管配置、控制、除霜保護、水箱設計及排水方式會因機型而異。"
+    },
+    {
+      "claim_id": "DEHUM-03",
+      "text": "水分凝結後，許多冷媒式除濕機會讓較乾燥的空氣流經溫熱的冷凝器，再加熱後送回室內，因此出風可能比進風溫暖。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "IEA-ANNEX80-DEHUMIDIFICATION-2024",
+        "ASHRAE-MECHANICAL-DEHUMIDIFIERS-2016"
+      ],
+      "supports": "IEA 報告說明乾燥空氣會在冷凝器中重新加熱；ASHRAE 則解釋機械式除濕機通常回收高溫冷媒蒸氣的熱量來加熱處理後的空氣。",
+      "limitations": "再熱幅度取決於設備設計及運轉狀態。有些系統只部分再熱、不再熱，或採用其他熱回收配置。"
+    },
+    {
+      "claim_id": "DEHUM-04",
+      "text": "乾燥劑式除濕機利用能吸引水分的材料，透過吸附或吸收捕捉水蒸氣；之後必須經過再生程序，通常利用加熱氣流釋放已捕捉的水分。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ASHRAE-SORBENTS-DESICCANTS-2025",
+        "IEA-ANNEX80-DEHUMIDIFICATION-2024"
+      ],
+      "supports": "ASHRAE 區分吸附與吸收，並說明透過加熱進行再生；IEA 報告則解釋轉輪式乾燥劑系統中的加熱再生氣流。",
+      "limitations": "這是乾燥劑除濕的一般原理。家用與大型建築設備可能採用不同的內部氣流路徑及冷凝水處理方式。"
+    },
+    {
+      "claim_id": "DEHUM-05",
+      "text": "除濕機標示的除濕能力，是在指定測試條件下測得的 24 小時除水量，並不代表設備在任何房間每天都一定能收集到相同水量。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ENERGY-STAR-DEHUMIDIFIER-TESTING"
+      ],
+      "supports": "ENERGY STAR 將除濕能力定義為設備在測試條件下每天移除的水量，並說明 DOE 改變測試溫度後，標示能力也隨之改變。",
+      "limitations": "這裡描述的是美國 DOE 評級制度，無法直接預測特定住宅的實際除水量，也不一定適用於其他國家的評級方法。"
+    },
+    {
+      "claim_id": "DEHUM-06",
+      "text": "標示除濕能力與能源效率是不同指標：前者表示測試時移除了多少水，後者則將除水量與耗電量連結起來。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ENERGY-STAR-DEHUMIDIFIER-TESTING"
+      ],
+      "supports": "ENERGY STAR 將每日除水能力與每千瓦小時可移除的公升水量區分，並說明綜合能源因數（IEF）。",
+      "limitations": "只有在評級方法及產品類別相同時，效率數值才適合直接比較。效率數值本身無法預測舒適度、特定房間的乾燥時間或實際電費。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-CONSUMER-DEHUMIDIFIERS",
+      "title": "Consumer Dehumidifiers",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government technical guidance",
+      "url": "https://www.energy.gov/cmei/buildings/consumer-dehumidifiers",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "美國能源部將家用除濕機定義為具備冷卻蒸發器表面、含電動機的冷凍系統、循環風扇，以及收集或排出冷凝水機制的獨立電器；頁面也指出目前適用的 DOE 測試程序。",
+      "limitations": "這是美國法規及政府計畫中的產品描述，不代表全球所有市場的每種除濕技術，也不是個別產品的維修手冊或性能保證。"
+    },
+    {
+      "source_id": "IEA-ANNEX80-DEHUMIDIFICATION-2024",
+      "title": "Resilient Cooling of Buildings: Technology Profiles Report (Annex 80, May 2024)",
+      "publisher": "International Energy Agency, Energy in Buildings and Communities Programme",
+      "source_type": "International technical research report",
+      "url": "https://annex80.iea-ebc.org/Data/publications/International%20Energy%20Agency%20EBC%20Annex%2080%20-%20Resilient%20Cooling%20of%20Buildings%20%E2%80%93%20Technology%20Profiles%20Report.pdf#page=92",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "說明冷凍式除濕的冷卻再熱蒸氣壓縮循環：潮濕空氣經過低於露點的蒸發器表面，凝結水被收集，較乾燥的空氣再由冷凝器加熱。報告也說明乾燥劑吸濕及再生流程，並區分其他除濕技術。",
+      "limitations": "這是涵蓋多種規模建築系統的技術報告，不是對每一台家用可攜式除濕機進行的測試。其流程說明用於解釋一般原理；實際氣流路徑及冷凝水處理方式會因產品設計而異。"
+    },
+    {
+      "source_id": "ASHRAE-MECHANICAL-DEHUMIDIFIERS-2016",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment, Chapter 25: Mechanical Dehumidifiers and Related Components",
+      "publisher": "ASHRAE",
+      "source_type": "Technical handbook chapter",
+      "url": "https://handbook.ashrae.org/Handbooks/S16/IP/s16_ch25/s16_ch25_ip.aspx",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "指出機械式除濕機會讓空氣流經低於露點的冷卻表面以移除水分，並說明設備通常利用冷凍循環回收的熱量重新加熱空氣，也須讓冷卻盤管上的冷凝水順利排出。",
+      "limitations": "這是以機械式除濕系統為主的工程手冊章節。它描述的是常見系統安排，不能保證每台家用機型都採用相同的再熱方式或控制設計。"
+    },
+    {
+      "source_id": "ASHRAE-SORBENTS-DESICCANTS-2025",
+      "title": "2025 ASHRAE Handbook—Fundamentals, Chapter 32: Sorbents and Desiccants",
+      "publisher": "ASHRAE",
+      "source_type": "Technical handbook chapter",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch32/F25_Ch32_ip.aspx",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "將乾燥劑定義為對水分或水蒸氣具有高度親和力的材料，區分固體材料表面發生的吸附與材料整體發生的吸收，並說明通常須透過加熱及帶走水分的氣流，使捕捉到的水分脫附或再生。",
+      "limitations": "本章涵蓋多種乾燥劑材料及 HVAC 應用，包括工業系統。再生溫度、氣流安排及適用情境差異很大；一般原理不能直接當作特定家用產品的規格。"
+    },
+    {
+      "source_id": "ENERGY-STAR-DEHUMIDIFIER-TESTING",
+      "title": "Dehumidifier Testing and Capacity",
+      "publisher": "ENERGY STAR, U.S. Environmental Protection Agency",
+      "source_type": "Government product-rating guidance",
+      "url": "https://www.energystar.gov/products/dehumidifier_testing_and_capacity",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "說明除濕能力是設備在指定測試條件下 24 小時內移除的水量，能源效率則以每度電可移除多少公升水表示。頁面也說明 DOE 將可攜式機型的測試溫度改為 65°F，並解釋為何相較舊制 80°F 測試條件，標示能力數字會變低。",
+      "limitations": "本頁說明的是美國 DOE 評級制度，並非預測某台除濕機在特定房間每天實際收集多少水。實際除濕量仍受環境、產品設計、控制方式及運轉時間影響。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "除濕機不是讓水分憑空消失，也不是單純把濕度百分比降低。常見的冷媒式家用除濕機會讓室內空氣流經一組非常冷的盤管。當盤管表面溫度低於空氣的露點時，部分水蒸氣便會凝結成液態水。液態水排走後，離開機器的空氣所含水蒸氣就比進入時少。"
+    },
+    {
+      "type": "paragraph",
+      "text": "這個過程也說明了除濕機為什麼會有集水箱：它把空氣中的水分取出，並以冷凝水的形式收集起來。常見壓縮機式機型透過風扇和冷凍循環完成這件事；另有一些除濕機使用能吸附水分的材料，採取不同的工作循環。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "refrigerant-cycle",
+      "text": "冷媒式除濕機如何運作？"
+    },
+    {
+      "type": "paragraph",
+      "text": "常見的一類可攜式家用除濕機採用蒸氣壓縮式冷凍系統。風扇把室內空氣吸進機殼，再使空氣流經熱交換器。美國能源部對除濕機的定義列出幾個核心組件：冷卻蒸發器表面、含電動機的冷凍系統、循環風扇，以及收集或排出凝結水的機制。"
+    },
+    {
+      "type": "source_note",
+      "text": "美國能源部在除濕機的定義中列出蒸發器、冷凍系統及電動機、風扇，以及冷凝水收集或排出機制。",
+      "source_ids": [
+        "DOE-CONSUMER-DEHUMIDIFIERS"
+      ]
+    },
+    {
+      "type": "list",
+      "style": "ordered",
+      "items": [
+        "風扇將室內潮濕空氣吸入機器。空氣抵達盤管前，可能先經過濾網攔截灰塵。",
+        "空氣流經冷凍循環中的蒸發器。運轉時，蒸發器是冷卻的熱交換器，其表面溫度會低於進入空氣的露點。",
+        "水蒸氣在冷盤管表面凝結成液滴，再沿盤管流入集水箱，或經由排水管排出。",
+        "空氣中的水蒸氣減少後，會流經冷凍循環的冷凝器側。溫熱的冷凝器會重新加熱空氣，之後空氣才回到室內。"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "這個過程的關鍵門檻是露點，而不是某一個固定的相對濕度百分比。只要蒸發器表面比接觸它的空氣露點更冷，水蒸氣就可能凝結。如果盤管不夠冷，機器即使持續送風並改變空氣溫度，也可能無法移除多少水分。這與前一篇「濕度與露點有什麼不同？」所解釋的是同一個物理原理。"
+    },
+    {
+      "type": "source_note",
+      "text": "IEA Annex 80 技術報告說明冷卻再熱流程：蒸發器表面低於進氣露點，冷凝水被收集，較乾燥的空氣再由冷凝器加熱。ASHRAE 也說明機械式除濕機需要讓冷卻表面低於露點。",
+      "source_ids": [
+        "IEA-ANNEX80-DEHUMIDIFICATION-2024",
+        "ASHRAE-MECHANICAL-DEHUMIDIFIERS-2016"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "常見冷媒式除濕機的主要組件與作用。",
+      "headers": [
+        "組件",
+        "作用",
+        "空氣或水分的變化"
+      ],
+      "rows": [
+        [
+          "風扇與進氣口",
+          "讓室內空氣流經機器。",
+          "潮濕的室內空氣進入機殼。"
+        ],
+        [
+          "蒸發器盤管",
+          "在運轉條件允許時，將空氣冷卻至露點以下。",
+          "部分水蒸氣在盤管上凝結；空氣降溫並減少水分。"
+        ],
+        [
+          "集水箱或排水管",
+          "收集並排走液態冷凝水。",
+          "水分以液態水的形式離開空氣流。"
+        ],
+        [
+          "冷凝器盤管",
+          "將冷媒的熱量傳給經過處理的空氣。",
+          "較乾燥的空氣在回到室內前重新升溫。"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-outlet-air-is-warm",
+      "text": "為什麼除濕機吹出來的風是暖的？"
+    },
+    {
+      "type": "paragraph",
+      "text": "蒸發器會先冷卻進入的空氣，但一般冷媒式除濕機不會把這股冷空氣直接送回房間。水分凝結後，空氣會再流經溫熱的冷凝器。冷凝器將冷媒攜帶的熱量釋放出來，使經過處理的空氣重新升溫。因此，出風通常會比進風乾燥，也可能更溫暖。"
+    },
+    {
+      "type": "paragraph",
+      "text": "這也是為什麼室內除濕機不能當成冷氣使用。它的主要任務是移除水分，而不是冷卻房間。冷凍循環會把蒸發器側的熱量移到冷凝器側；設備消耗的電能最後也會以熱的形式留在室內。實際出風溫度取決於機器設計、風量、水氣負荷及運轉狀態，不是每台機器都會升高固定的溫度。"
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE 說明機械式除濕機通常會回收高溫冷媒蒸氣的熱量來重新加熱空氣；IEA 報告則描述較乾燥的空氣在回到室內前會由冷凝器加熱。",
+      "source_ids": [
+        "ASHRAE-MECHANICAL-DEHUMIDIFIERS-2016",
+        "IEA-ANNEX80-DEHUMIDIFICATION-2024"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-the-water-goes",
+      "text": "被移除的水分最後去了哪裡？"
+    },
+    {
+      "type": "paragraph",
+      "text": "蒸發器表面形成的水滴必須排出機器。在可攜式機型中，冷凝水通常會流入可拆卸的集水箱；有些機型也能透過排水軟管，將水排到合適的排水處。集水箱不是用來儲存水蒸氣，而是收集已經從空氣中凝結出來的液態水。"
+    },
+    {
+      "type": "paragraph",
+      "text": "因此，水箱中的水量代表設備運轉期間收集到多少冷凝水。它不是房間所有水分來源的完整測量，也不能單憑水箱水量判斷房間為什麼潮濕。潮濕地下室、淋浴、烹飪、室外空氣及濕潤建材都可能增加室內水分；除濕機只會在運轉期間移除進入機器氣流中的部分水分。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "desiccant-dehumidifiers",
+      "text": "有些除濕機使用乾燥劑，而不是冷盤管"
+    },
+    {
+      "type": "paragraph",
+      "text": "並不是每一台除濕機都依靠冷盤管。有些乾燥劑系統會使用對水蒸氣具有親和力的材料。固體乾燥劑會讓水分附著在材料表面；液體乾燥劑則由溶液吸收水分。這類過程統稱為吸著，而吸附與吸收的區別，在於水分被材料的哪個部分及以什麼方式留住。"
+    },
+    {
+      "type": "paragraph",
+      "text": "乾燥劑無法無限期地持續吸收水分。它必須經過再生：利用熱量及另一股氣流，或設備設計中的其他除水機制，將已捕捉的水分釋放出來，讓材料再次使用。大型轉輪式建築系統通常會讓乾燥劑在處理空氣區與加熱再生區之間循環。消費型產品可以採用不同的內部再生與集水方式，實際配置要看機型。"
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE 定義乾燥劑，並區分發生於材料表面的吸附與材料整體的吸收，也說明必須透過脫附移除已捕捉的水分。IEA 報告則說明轉輪式乾燥劑系統使用加熱再生氣流的方式。",
+      "source_ids": [
+        "ASHRAE-SORBENTS-DESICCANTS-2025",
+        "IEA-ANNEX80-DEHUMIDIFICATION-2024"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "兩種常見除濕方式的原理比較；此表比較的是機制，不是特定產品的性能。",
+      "headers": [
+        "方式",
+        "如何捕捉水分",
+        "如何讓過程持續"
+      ],
+      "rows": [
+        [
+          "冷媒式／冷凝式",
+          "將空氣冷卻到露點以下，讓水分在蒸發器盤管上凝結。",
+          "液態冷凝水流入水箱或排水處；冷凍循環持續冷卻及再加熱空氣。"
+        ],
+        [
+          "乾燥劑式",
+          "利用能吸引水分的材料，吸附或吸收水蒸氣。",
+          "乾燥劑需要再生，讓已捕捉的水分釋放並從系統中排除。"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rated-capacity",
+      "text": "為什麼標示的每日除濕量不是每天都能達到的保證？"
+    },
+    {
+      "type": "paragraph",
+      "text": "產品標示的除濕能力是一項測試結果，不是保證機器在任何住宅都能收集到相同水量。美國 DOE 的評級制度將除濕能力定義為設備在指定測試條件下，24 小時內移除的水量。測試環境的溫度及濕度很重要，因為它們會影響空氣中可供凝結的水分，以及設備的運轉狀態。"
+    },
+    {
+      "type": "paragraph",
+      "text": "例如，ENERGY STAR 說明，DOE 對可攜式除濕機的測試溫度改為 65°F，而不是舊制的 80°F。採用較低的測試溫度後，標示的除濕能力也比舊制低。這不代表每台產品突然變得比較沒有能力，而是不同測試方法下的標示數字，不能假設是在相同條件下測得，然後直接比較。"
+    },
+    {
+      "type": "source_note",
+      "text": "ENERGY STAR 將除濕能力定義為設備在測試條件下 24 小時內移除的水量，並說明 DOE 將可攜式機型的測試溫度改為 65°F，以及為何新制標示能力低於舊制 80°F 測試的數字。",
+      "source_ids": [
+        "ENERGY-STAR-DEHUMIDIFIER-TESTING"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "兩種常見除濕機標示指標各自代表什麼。",
+      "headers": [
+        "指標",
+        "代表什麼",
+        "單靠它無法告訴你的事"
+      ],
+      "rows": [
+        [
+          "除濕能力",
+          "在指定測試條件下，24 小時內移除的水量。",
+          "設備在不同房間、氣候或運轉時程下實際收集到多少水。"
+        ],
+        [
+          "能源效率指標",
+          "在適用的評級方法下，每單位耗電量可移除多少水。",
+          "特定房間需要多久才會乾燥，或家庭最後會支付多少電費。"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "除濕能力與能源效率回答的是不同問題。每日除濕能力較大，不代表設備一定比較省電；能源效率會把除水量與耗電量連結起來。要公平比較，應先確認產品使用相同的測試方法及類別，並閱讀製造商列出的操作限制。若不知道標示數字的測試條件，就很容易誤解它的意義。"
+    },
+    {
+      "type": "source_note",
+      "text": "ENERGY STAR 將每日除水能力與每千瓦小時可移除的公升水量這項效率指標分開說明，並介紹美國評級制度中的綜合能源因數（IEF）。",
+      "source_ids": [
+        "ENERGY-STAR-DEHUMIDIFIER-TESTING"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-the-cycle-means",
+      "text": "用一句話理解整個除濕循環"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷媒式除濕機讓室內空氣流經低於露點的盤管，排走凝結出來的水，再將較乾燥的空氣重新加熱後送回房間。乾燥劑式除濕機則先用親水材料捕捉水蒸氣，之後再讓材料恢復吸濕能力。兩種方式都能從空氣中移除水分，但採用的是不同物理過程。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "如何理解集水箱中的水量",
+      "text": "水箱收集的是設備運轉期間凝結並排出的水分。收集速度會受室內環境、設備設計及運轉時間影響，不應視為固定的每日產水量，也不能單憑水量判斷住宅潮濕的來源。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-is-my-house-so-humid",
+    "why-does-a-bathroom-stay-humid-after-showering"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "HOW-DEHUMIDIFIERS-WORK",
+  "locale": "zh-TW",
+  "slug": "how-does-a-dehumidifier-remove-water-from-air",
+  "translation_of": "HOW-DEHUMIDIFIERS-WORK",
+  "topic_id": "moisture"
+}

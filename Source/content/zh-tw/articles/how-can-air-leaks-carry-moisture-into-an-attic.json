@@ -1,0 +1,313 @@
+{
+  "robots": "inherit",
+  "seo_title": "空氣滲漏如何把水氣帶進閣樓？｜住宅現象研究室",
+  "meta_description": "溫暖的室內空氣可能經由天花板縫隙滲入寒冷閣樓，並把水氣一起帶上去。了解煙囪效應、壓力、空氣屏障、隔熱與通風如何互相影響。",
+  "h1": "空氣滲漏如何把水氣帶進閣樓？",
+  "dek": "空氣滲漏帶走的不只是熱量。冬天時，含有水蒸氣的溫暖室內空氣可能經由天花板縫隙流入寒冷閣樓，並在低溫材料上凝結。",
+  "answer_first": "空氣滲漏會隨著流動的空氣攜帶水蒸氣。冬天若室內空氣經由天花板穿孔流入寒冷閣樓，冷卻到露點以下時，水分便可能沉積在屋頂板或其他表面。連續的天花板空氣屏障、密封穿孔、排氣管正確排至室外，以及正常運作的閣樓通風設計，需要共同降低這種風險。",
+  "claim_ids": [
+    "AIR-01",
+    "AIR-02",
+    "AIR-03",
+    "AIR-04",
+    "AIR-05",
+    "AIR-06"
+  ],
+  "source_ids": [
+    "AIR-ASHRAE-ENVELOPE",
+    "AIR-DOE-ATTIC-SEAL",
+    "AIR-DOE-AIRBARRIER",
+    "AIR-DOE-MOISTURE-FLOW",
+    "AIR-ENERGYSTAR-VENT"
+  ],
+  "claims": [
+    {
+      "claim_id": "AIR-01",
+      "text": "空氣滲漏會隨流動空氣攜帶水蒸氣，這與水蒸氣穿過固體材料的擴散不同。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE",
+        "AIR-DOE-MOISTURE-FLOW"
+      ],
+      "supports": "ASHRAE 與 DOE 都將空氣流動攜帶的水氣，與水蒸氣穿過材料擴散區分開來。",
+      "limitations": "同一建築構造中可能同時發生兩種機制，其相對重要性取決於壓力、材料及氣候。"
+    },
+    {
+      "claim_id": "AIR-02",
+      "text": "煙囪效應、風壓及機械設備都可能造成壓力差，推動室內空氣穿過閣樓地板的縫隙。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE"
+      ],
+      "supports": "ASHRAE 說明風、機械系統及煙囪效應都是建築外殼壓力差的來源。",
+      "limitations": "實際氣流方向會隨高度、天候、風扇運作及漏風位置而改變。"
+    },
+    {
+      "claim_id": "AIR-03",
+      "text": "溫暖的室內空氣進入寒冷閣樓後，可能冷卻到露點以下，並在低溫屋頂板或木構件表面留下水分。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE",
+        "AIR-DOE-AIRBARRIER"
+      ],
+      "supports": "ASHRAE 說明空氣穿過外殼裂縫可能造成局部構造內結露；DOE 則指出典型通風式閣樓以天花板作為空氣屏障。",
+      "limitations": "是否結露取決於空氣含水量、表面溫度、持續時間及構造本身；本文不能診斷特定閣樓。"
+    },
+    {
+      "claim_id": "AIR-04",
+      "text": "閣樓檢修口、燈具、電線、天花板接縫及風管通道周圍的漏風，可能使天花板空氣屏障中斷。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-DOE-ATTIC-SEAL",
+        "AIR-DOE-AIRBARRIER"
+      ],
+      "supports": "DOE 列出天花板接縫與穿孔，包括電線、電箱、燈具、煙道及風管通道，都是應密封的位置。",
+      "limitations": "適當的密封材料取決於防火等級、熱曝露、電氣要求及當地建築規範。"
+    },
+    {
+      "claim_id": "AIR-05",
+      "text": "閣樓通風可以帶走部分水氣，但不應期待它能補償住宅大量的空氣滲漏。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-ENERGYSTAR-VENT",
+        "AIR-DOE-ATTIC-SEAL"
+      ],
+      "supports": "ENERGY STAR 說明通風可移除閣樓中的熱與水氣；DOE 則建議密封閣樓地板，以避免水氣問題。",
+      "limitations": "通風與氣密的配置取決於閣樓是設計成通風式還是非通風式。"
+    },
+    {
+      "claim_id": "AIR-06",
+      "text": "浴室或廚房的排氣風管應將空氣排到室外，而不是把水氣排進閣樓。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-DOE-ATTIC-SEAL",
+        "AIR-ENERGYSTAR-VENT"
+      ],
+      "supports": "DOE 閣樓指引將風管通道與穿孔列為應密封的部位；ENERGY STAR 則強調避免住宅下方的水氣進入閣樓。",
+      "limitations": "引用頁面主要討論閣樓邊界與通風；排氣末端仍必須符合風扇製造商要求及當地機械／建築規範。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "AIR-ASHRAE-ENVELOPE",
+      "title": "Chapter 25: Heat, Air, and Moisture Control in Building Assemblies—Fundamentals",
+      "publisher": "ASHRAE",
+      "source_type": "Engineering handbook chapter",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch25/F25_Ch25_ip.aspx",
+      "published_at": null,
+      "accessed_at": "2026-12-20",
+      "supports": "說明風壓、機械設備壓力及煙囪效應如何推動空氣穿過外殼縫隙，以及空氣滲漏如何攜帶水氣並造成局部構造內結露。",
+      "limitations": "這是一般建築外殼技術章節。實際氣流方向與大小取決於建築高度、天候、通風設備及漏風路徑。"
+    },
+    {
+      "source_id": "AIR-DOE-ATTIC-SEAL",
+      "title": "Air Sealing Existing Attics",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Building-science guidance",
+      "url": "https://bsesc.energy.gov/energy-basics/air-sealing-existing-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "建議在增加隔熱之前先密封閣樓地板穿孔，並說明氣密處理有助於避免閣樓水氣問題。",
+      "limitations": "本頁描述常見既有通風式閣樓細節。防火、燃燒設備與電氣間距仍需使用適當材料並由合格人員施工。"
+    },
+    {
+      "source_id": "AIR-DOE-AIRBARRIER",
+      "title": "Air Barriers in Ventilated Attics",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Building-science guidance",
+      "url": "https://bsesc.energy.gov/energy-basics/air-barriers-ventilated-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "說明通風式閣樓通常以天花板作為空氣屏障，並指出電線、燈具、風管及其他設備穿孔都應密封。",
+      "limitations": "這適用於隔熱層位於天花板平面的典型通風式閣樓；隔熱設在屋頂線上的閣樓或非通風式閣樓，控制邊界不同。"
+    },
+    {
+      "source_id": "AIR-DOE-MOISTURE-FLOW",
+      "title": "Building Enclosure: Building Science—Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Building-science guidance",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "將空氣攜帶水氣列為獨立的水氣傳輸路徑，並說明氣密、風管密封及壓力平衡是相關控制方式。",
+      "limitations": "這是入門指引，沒有計算空氣滲漏量，也不能預測特定閣樓表面是否結露。"
+    },
+    {
+      "source_id": "AIR-ENERGYSTAR-VENT",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "說明在通風式閣樓中，適當隔熱與氣密可阻止下方室內熱量及水氣進入，而通風則能帶走閣樓中的熱與水氣。",
+      "limitations": "這描述常見的通風式閣樓策略。通風量與細節取決於屋頂設計及氣候，通風不能補償天花板的大型漏風處。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "從閣樓檢修口看進去，閣樓可能看起來很乾燥，但屋頂板下方仍可能悄悄累積水分。一種可能路徑是下方居住空間的空氣滲漏。室內空氣含有水蒸氣；若壓力差推動這些空氣穿過天花板縫隙進入寒冷閣樓，空氣冷卻後便可能在較冷的材料上留下水分。因此，閣樓水氣管理不只是通風問題，住宅與閣樓之間的邊界也很重要。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-carries-moisture",
+      "text": "空氣滲漏會攜帶水氣"
+    },
+    {
+      "type": "paragraph",
+      "text": "水分可以透過多種方式在建築物中移動。液態水可能以雨水或管線漏水的形式進入；水分也可能透過毛細作用，或以水蒸氣擴散方式穿過多孔材料。空氣滲漏則不同：流動的空氣會把已混合在其中的水蒸氣一起帶走。當空氣穿過裂縫時，在某些條件下，它把水氣帶入牆體或閣樓空腔的速度可能比水蒸氣穿過完整材料的擴散更快。"
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE 與 DOE 區分空氣攜帶水氣與水蒸氣擴散，並將空氣滲漏列為水氣傳輸路徑。",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE",
+        "AIR-DOE-MOISTURE-FLOW"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-air-moves-up",
+      "text": "為什麼室內空氣可能往上流進閣樓"
+    },
+    {
+      "type": "paragraph",
+      "text": "寒冷天氣中，室內空氣通常比戶外溫暖。溫差可能造成煙囪效應：空氣壓力會隨高度改變，形成的壓力分布可能推動空氣從高處縫隙流出。風及排風扇等機械設備也會增加或改變壓力差。並非每棟房子、每個時刻的氣流方向都相同，但天花板平面通常是需要抵抗這些作用的邊界。"
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE 將風、機械系統及煙囪效應列為造成壓力差、推動空氣穿過建築外殼的力量。",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-in-cold-attic",
+      "text": "潮濕室內空氣進入寒冷閣樓後會發生什麼"
+    },
+    {
+      "type": "paragraph",
+      "text": "冬天時，屋頂板、釘子、木構件及其他閣樓表面可能變得很冷。如果溫暖的室內空氣向上滲漏，並冷卻到露點以下，水分就可能在這些表面凝結。更寒冷時，水氣可能先形成霜，之後再融化。反覆受潮可能影響木材與隔熱材，尤其是材料不容易乾燥的地方。風險取決於室內水氣、戶外天候、表面溫度、漏風大小及持續時間。"
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE 說明空氣穿過外殼漏縫可能造成局部結露；DOE 則指出通風式閣樓中天花板空氣屏障是重要邊界。",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE",
+        "AIR-DOE-AIRBARRIER"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "common-leak-locations",
+      "text": "常見的漏風位置"
+    },
+    {
+      "type": "paragraph",
+      "text": "閣樓地板會被許多設備與開口打斷。常見位置包括閣樓檢修口、嵌燈、天花板風扇、電箱、電線孔、管線穿孔、隔間牆頂板、煙道外圍及風管通道。有些開口很小，但數量很多；另一些則是風管通道或檢修口周圍的大縫隙。整體漏風路徑比單一開口看起來有多明顯更重要。"
+    },
+    {
+      "type": "source_note",
+      "text": "DOE 列出天花板接縫與設備穿孔，作為既有通風式閣樓加裝隔熱前應密封的位置。",
+      "source_ids": [
+        "AIR-DOE-ATTIC-SEAL",
+        "AIR-DOE-AIRBARRIER"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ventilation-is-not-enough",
+      "text": "為什麼只靠通風並不完整"
+    },
+    {
+      "type": "paragraph",
+      "text": "通風式閣樓的設計，是讓空氣與戶外交換。這些氣流可以帶走部分水氣與熱量，但不應期待它能處理無限制地從天花板漏進來的室內空氣。較好的策略是維持閣樓邊界連續、密封天花板穿孔、保持通風路徑暢通，並確認浴室與廚房排氣風管排至室外。這些措施需要互相配合，而不是彼此取代。"
+    },
+    {
+      "type": "source_note",
+      "text": "ENERGY STAR 說明閣樓通風的作用；DOE 則建議密封閣樓地板穿孔，以避免水氣問題。",
+      "source_ids": [
+        "AIR-ENERGYSTAR-VENT",
+        "AIR-DOE-ATTIC-SEAL"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "常見閣樓漏風點與應維持的控制層",
+      "headers": [
+        "位置",
+        "為什麼重要",
+        "一般控制原則"
+      ],
+      "rows": [
+        [
+          "閣樓檢修口",
+          "天花板平面上的大型開口。",
+          "使用符合構造、密合且有墊圈與隔熱的蓋板。"
+        ],
+        [
+          "燈具與電氣開口",
+          "許多小縫隙加起來可能形成大量漏風。",
+          "使用相容的氣密細節，並遵守電氣與防火間距。"
+        ],
+        [
+          "管線與電線孔",
+          "開口會把房間與閣樓空腔連在一起。",
+          "使用符合設備用途及法規的材料密封穿孔周圍。"
+        ],
+        [
+          "風管通道與排氣管",
+          "漏風可能把調節過或含水氣的空氣帶進閣樓。",
+          "密封天花板邊界，並確保排氣風管終端位於室外。"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-check",
+      "text": "增加閣樓隔熱前應檢查什麼"
+    },
+    {
+      "type": "list",
+      "style": "ordered",
+      "items": [
+        "從閣樓側檢查是否有可見水痕、類似黴菌的生長、鏽蝕或潮濕隔熱材。",
+        "確認閣樓設計是通風式還是非通風式。",
+        "檢查閣樓檢修口、牆頂板、電線與管線穿孔、燈具及風管通道。",
+        "確認浴室或廚房排氣管是否接妥，且終端確實排到室外。",
+        "確認簷口與屋頂通風路徑沒有被隔熱材料堵住。",
+        "靠近煙道、燃燒設備、電氣管線及防火構造的工程，應交由適當專業人員處理。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要為了阻止漏風而堵住閣樓通風口",
+      "text": "天花板空氣屏障與閣樓通風開口，是通風式閣樓中的不同部分。正確目標是阻止住宅空氣不受控制地漏入閣樓，同時保留設計好的戶外通風路徑。"
+    }
+  ],
+  "related_articles": [
+    "can-adding-insulation-make-moisture-problems-worse",
+    "why-is-the-attic-so-hot",
+    "why-is-my-house-so-humid",
+    "why-does-a-bathroom-stay-humid-after-showering"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow",
+    "condensation"
+  ],
+  "content_id": "MOIST-AIR-LEAKS-ATTIC",
+  "locale": "zh-TW",
+  "slug": "how-can-air-leaks-carry-moisture-into-an-attic",
+  "translation_of": "MOIST-AIR-LEAKS-ATTIC",
+  "topic_id": "moisture"
+}

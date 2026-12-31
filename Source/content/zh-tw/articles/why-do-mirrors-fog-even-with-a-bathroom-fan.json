@@ -1,0 +1,342 @@
+{
+  "content_id": "whb-cond-03-01",
+  "locale": "zh-TW",
+  "slug": "why-do-mirrors-fog-even-with-a-bathroom-fan",
+  "translation_of": "whb-cond-03-01",
+  "topic_id": "condensation",
+  "seo_title": "開了浴室排風扇，為什麼鏡子還是起霧？｜住宅現象研究室",
+  "meta_description": "說明開著排風扇浴室鏡面仍起霧的物理原因：局部水氣羽流與露點變化、鏡面熱容量、風管靜壓損失、補氣不足與運轉時間差異，結果取決於空間與氣候條件。",
+  "h1": "開了浴室排風扇，為什麼鏡子還是起霧？",
+  "dek": "排風扇的作用是逐步稀釋與排出濕氣，並非瞬間消除淋浴產生的蒸氣羽流；鏡面起霧的幅度與消散速度，取決於表面溫度、局部露點與實際有效排風量。",
+  "answer_first": "開了浴室排風扇鏡子仍會起霧，通常是因為淋浴瞬間在鏡面前方形成高露點的濕熱氣流，速度快於排風系統換氣的速度，加上鏡面玻璃升溫較慢而產生局部結露。至於霧氣會持續多久，則取決於風管靜壓損失、補氣路徑是否順暢、排風口位置、運轉時間以及引入空氣本身的濕度條件。",
+  "risk_level": "GREEN",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "statement": "當浴室鏡面周圍的局部空氣水氣分壓達到該鏡面溫度所對應的飽和狀態（即鏡面溫度低於或等於局部空氣露點溫度）時，水氣就會在鏡面凝結起霧，即使排風扇正在運轉也不例外。",
+      "source_ids": [
+        "S01"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle"
+    },
+    {
+      "claim_id": "C02",
+      "statement": "ANSI/ASHRAE Standard 62.2 對住宅浴室局部排氣量設有常見基準（間歇運轉 50 cfm 或連續運轉 20 cfm，實際法規要求仍取決於各地採用的標準版本），但其主要目的是稀釋與排除整體室內濕氣，未必能立即攔截淋浴當下直撲鏡面的高濃度熱水蒸氣羽流。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline"
+    },
+    {
+      "claim_id": "C03",
+      "statement": "排風扇的標示風量不等於實際安裝風量；較長的風管、過多彎頭、壓扁的軟管、積塵的格柵或開啟受阻的室外逆止閥，都會提高靜壓損失並顯著降低實際排風能力。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics"
+    },
+    {
+      "claim_id": "C04",
+      "statement": "若浴室缺乏足夠的補氣路徑（例如門下縫隙過小或密封過緊），排風扇難以形成有效的空氣交換；而排風扇位置若過於靠近門縫，則可能造成氣流短路，難以帶走淋浴區與鏡面前方的濕氣。",
+      "source_ids": [
+        "S03",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics"
+    },
+    {
+      "claim_id": "C05",
+      "statement": "U.S. EPA 建議將浴室等產濕空間的排氣直接排放至室外，並控制整體室內相對濕度低於 60%（理想範圍常建議為 30%–50%）；若潮濕表面能在 24–48 小時內充分乾燥，通常有助於抑制黴菌生長。",
+      "source_ids": [
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline"
+    },
+    {
+      "claim_id": "C06",
+      "statement": "淋浴結束後繼續讓排風扇運轉一段時間（常見建議約 20–30 分鐘，實際所需時間取決於風量、空間體積、外氣濕度與殘留積水狀況），通常比洗完立即關閉更有助於排出殘留水氣並讓鏡面回乾。",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "confidence": "moderate",
+      "claim_type": "practical_observation"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "支持濕空氣心理學原理，包含溫度、相對濕度、含濕量與露點溫度之計算關係（文章中露點數值係依標準海平面氣壓 101.325 kPa 簡化推算）。",
+      "limitations": "手冊提供的是熱力學與理想混合空氣條件；實際浴室內存在明顯溫濕度分層與瞬時蒸氣羽流，局部露點與氣流分布會隨時間與幾何配置變動。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "source_id": "S02",
+      "title": "ANSI/ASHRAE Standard 62.2 — Ventilation and Acceptable Indoor Air Quality in Residential Buildings",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/standards-and-guidelines",
+      "source_type": "standard",
+      "supports": "支持住宅浴室局部排氣設計基準（間歇運轉 50 cfm、連續運轉 20 cfm 等常見參考值），以及排風設備需克服風管靜壓並排向室外的原則。",
+      "limitations": "該標準為北美住宅通風架構，各地建築法規可能採用不同版本或風量計算方式；達標風量亦不代表淋浴當下鏡面完全不會起霧。",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "source_id": "S03",
+      "title": "Home Ventilating Institute (HVI) — Residential Ventilation & Exhaust Fan Guidance",
+      "publisher": "Home Ventilating Institute (HVI)",
+      "url": "https://www.hvi.org/",
+      "source_type": "technical_institution",
+      "supports": "支持排風扇額定風量與現場實測風量的差異說明、風管壓損與逆止閥影響、補氣與氣流短路概念，以及淋浴後延長運轉時間的建議原則。",
+      "limitations": "HVI 提供的是通用性設備性能與應用原則，不包含特定住宅的實測風量診斷，且延長運轉時間會依氣候濕度、坪數與設備效率而有不同效果。",
+      "claim_ids": [
+        "C02",
+        "C03",
+        "C04",
+        "C06"
+      ]
+    },
+    {
+      "source_id": "S04",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government",
+      "supports": "支持將浴室濕氣直接排往室外、維持室內相對濕度低於 60%（理想約 30%–50%），以及於 24–48 小時內乾燥受潮表面以降低黴菌風險之一般指導原則。",
+      "limitations": "EPA 指南為一般性預防與維護建議，未針對單一建築的排風扇型號或鏡面防霧塗層提供工程計算；在室外本來就高濕的氣候下，單靠一般通風難以長時間壓低相對濕度。",
+      "claim_ids": [
+        "C05",
+        "C06"
+      ]
+    },
+    {
+      "source_id": "S05",
+      "title": "Energy Saver: Ventilation",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/energysaver/ventilation",
+      "source_type": "government",
+      "supports": "支持局部點式排風（如浴室）在濕氣源頭移除水氣的角色，以及通風路徑與建築氣密條件之間的交互影響。",
+      "limitations": "DOE 網頁偏重能源效率與一般住宅系統概念，實際氣流路徑仍須視門縫尺寸、浴室格局與全戶換氣系統配置綜合判斷。",
+      "claim_ids": [
+        "C04"
+      ]
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-vs-mirror",
+      "text": "為什麼排風扇不能瞬間阻止結露：鏡面溫度與露點的競賽"
+    },
+    {
+      "type": "paragraph",
+      "text": "淋浴時，鏡面起霧本質上是一場局部「水氣累積速度」與「表面溫度條件」的競賽。當熱水持續產生水蒸氣，浴室內的局部空氣溫度與水氣含量會迅速上升；只要接觸鏡面的那層空氣其露點溫度高於鏡面玻璃本身的溫度，水氣就會在光滑表面凝結成微小水滴，造成起霧。"
+    },
+    {
+      "type": "paragraph",
+      "text": "排風扇的作用是透過抽排潮濕空氣、引入較乾燥的鄰室空氣來降低整體空間的露點溫度，但它需要時間完成空氣交換，並無法瞬間消除熱水剛噴出時的局部蒸氣羽流。尤其在冬季或冷氣運作後的室內，鏡面玻璃及背後的牆體通常帶有較大的熱容量（thermal mass），表面升溫速度明顯慢於周圍濕熱空氣，因此即使排風扇一直開著，起霧仍可能短暫發生。"
+    },
+    {
+      "type": "table",
+      "caption": "浴室常見空氣溫濕度組合與對應露點溫度（假設海平面標準氣壓 101.325 kPa、空氣均勻混合）",
+      "headers": [
+        "局部空氣溫度",
+        "相對濕度",
+        "對應露點溫度",
+        "含濕量（g/kg 乾空氣）",
+        "絕對濕度（g/m³）"
+      ],
+      "rows": [
+        [
+          "24 °C",
+          "60%",
+          "15.8 °C",
+          "11.2 g/kg",
+          "13.1 g/m³"
+        ],
+        [
+          "24 °C",
+          "70%",
+          "18.2 °C",
+          "13.1 g/kg",
+          "15.2 g/m³"
+        ],
+        [
+          "24 °C",
+          "80%",
+          "20.3 °C",
+          "15.0 g/kg",
+          "17.4 g/m³"
+        ],
+        [
+          "26 °C",
+          "70%",
+          "20.1 °C",
+          "14.8 g/kg",
+          "17.0 g/m³"
+        ],
+        [
+          "26 °C",
+          "80%",
+          "22.3 °C",
+          "17.0 g/kg",
+          "19.5 g/m³"
+        ],
+        [
+          "28 °C",
+          "80%",
+          "24.2 °C",
+          "19.1 g/kg",
+          "21.8 g/m³"
+        ],
+        [
+          "28 °C",
+          "90%",
+          "26.2 °C",
+          "21.6 g/kg",
+          "24.5 g/m³"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "從上表可以看出，當浴室局部空氣達 26 °C 且相對濕度升至 80% 時，露點溫度約為 22.3 °C。此時即使鏡面看起來不算冰冷，只要鏡面溫度低於 22.3 °C（例如貼近冷外牆或剛開啟空調的房間），水氣仍會凝結。實際住宅內的溫濕度會因水溫、淋浴時間、隔間面積與通風位置而出現明顯梯度，因此表中數值僅供理解相對趨勢。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "露點溫度、含濕量與絕對濕度為依據 ASHRAE 濕空氣基礎理論，於標準海平面氣壓下進行之簡化熱力學估算；實際浴室存在強烈局部羽流與空間分層。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-bottlenecks",
+      "text": "排風扇「有聲音」不等於「抽得走」：五個常見氣流變數"
+    },
+    {
+      "type": "paragraph",
+      "text": "許多人發現排風扇運轉聲很大，鏡子卻久久不退霧。這通常與單一故障無關，而是多種系統條件疊加的結果。在住宅通風實務上，排風設備的標示風量（如常見住宅浴室間歇排氣參考基準 50 cfm 或連續排氣 20 cfm，實際要求須依當地法規版本確認）是在標準實驗室靜壓條件下測得，安裝到建築物後可能因以下因素而打折："
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "風管阻力過高：過長的風管、過多彎頭、壓扁或下垂的軟管，以及積塵的面板與濾網，都會增加靜壓損失並降低實際風量。",
+        "排氣出口受阻：外牆百葉或室外逆止閥若卡住、堆積棉絮，或誤接進沒有通向室外的天花板夾層／閣樓，濕氣就無法順利排出室外。",
+        "補氣路徑不足：浴室若關閉門窗且門下縫隙過小、沒有通氣百葉，排風扇容易抽成微負壓而難以外排足夠體積的空氣。",
+        "氣流短路：若排風口裝設於緊貼浴室門上方的位置，抽走的可能多半是剛從門縫補進的較乾空氣，反而繞過淋浴區與鏡面前方的潮濕氣團。",
+        "運轉時間過短：許多人在關水後隨手關掉排風扇，但濕地板、浴簾與牆面仍在持續蒸發水氣，使空氣維持接近飽和狀態。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "claim_ids": [
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "text": "浴室排氣參考基準與氣流損失影響整理自 ANSI/ASHRAE Standard 62.2、HVI 與 U.S. DOE 通風相關資源；實際最低風量依當地法規版本而定。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "when-normal-vs-attention",
+      "text": "短暫起霧與需要留意的持續潮濕：差異取決於消散速度"
+    },
+    {
+      "type": "paragraph",
+      "text": "鏡面本身屬於無孔隙的玻璃材質，短暫起霧並不代表牆體或通風系統必然有問題。比較具參考價值的觀察指標是「停水後的乾燥速度」以及「其他多孔材料是否也長時間潮濕」。一般來說，在浴室排風正常排出室外、門縫保留適度補氣且外氣條件許可時，若排風扇於淋浴後繼續運轉約 20–30 分鐘，鏡面與周邊牆面通常會逐漸回乾；不過所需時間仍取決於浴室容積、外氣相對濕度、季節與排氣效率。"
+    },
+    {
+      "type": "paragraph",
+      "text": "相反地，若停水超過半小時以上鏡面與磁磚仍大片滴水、毛巾不易乾，或天花板矽利康與塗料邊緣頻繁出現暗色潮痕，就表示該空間的水氣移除速度可能長期落後於產生速度。U.S. EPA 建議盡可能將整體室內相對濕度維持在 60% 以下（理想範圍多為 30%–50%），並讓受潮表面與材質於 24–48 小時內乾透，以降低黴菌滋生風險。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "外氣濕度的現實限制",
+      "text": "若所在地區遇到梅雨季或高濕度天氣，引入浴室的補氣本身含濕量就偏高。此時排風扇仍然有助於帶走淋浴產生的額外水氣高峰，但不易將室內相對濕度降到比室外更低；若需要進一步乾燥，結果取決於除濕設備、冷氣運轉或表面材質管理等其他條件配合。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "確認排氣是否真的通向室外",
+      "text": "觀察時應避免只憑聲音判斷。若懷疑濕氣排入天花板夾層或閣樓而非室外，可能將原本可見的鏡面起霧問題轉化為隱藏在構造內的受潮風險；這類配管檢查建議由具備通風施工經驗的專業人員協助確認。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "claim_ids": [
+        "C05",
+        "C06"
+      ],
+      "text": "延長排風時間之一般參考與 60% 以下相對濕度、24–48 小時乾燥原則引自 HVI 與 U.S. EPA 室內防霉指南；實際成效視氣候與空間條件而異。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "practical-checks",
+      "text": "不拆裝就能觀察的基礎條件"
+    },
+    {
+      "type": "paragraph",
+      "text": "如果希望判斷自家浴室鏡面起霧屬於正常的瞬時現象，還是受限於通風條件，可以先從非侵入式的基本條件觀察起，例如淋浴結束後繼續開扇 20–30 分鐘的退霧速度、門縫是否留有適當空隙供補氣、排風口面板是否積灰，以及鏡面背後是否緊鄰無保溫的外牆。單一觀察結果無法取代專業風量測試（如風速或壓差量測），但有助於釐清是否需要進一步檢修風管或調整通風習慣。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-difference-between-surface-condensation-and-interstitial-condensation",
+    "why-can-a-closet-door-show-condensation",
+    "how-does-indoor-air-temperature-affect-window-condensation"
+  ],
+  "related_topic_ids": [
+    "ventilation",
+    "humidity",
+    "indoor-air-quality",
+    "mold-prevention"
+  ],
+  "robots": "inherit"
+}

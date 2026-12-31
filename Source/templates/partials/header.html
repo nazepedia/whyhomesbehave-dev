@@ -1,0 +1,24 @@
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg" aria-label="@@NAV_LABEL@@">
+    <div class="container-xl">
+      <a class="navbar-brand d-flex align-items-center gap-2 py-2 m-0" href="@@HOME_HREF@@" lang="@@HTML_LANG@@">
+        @@LOGO@@
+        <span class="brand-wordmark">@@BRAND_NAME@@</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNavigation" aria-controls="primaryNavigation" aria-expanded="false" aria-label="@@MENU_LABEL@@">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="primaryNavigation">
+        <ul class="navbar-nav ms-lg-auto align-items-lg-center gap-lg-2 py-2 py-lg-0">
+          @@NAV_ITEMS@@
+        </ul>
+        <div class="dropdown py-2 py-lg-0 ms-lg-2">
+          <button class="btn lang-toggle dropdown-toggle px-3 py-2" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="@@LANG_LABEL@@">@@LANG_BUTTON@@</button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            @@LANG_ITEMS@@
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>

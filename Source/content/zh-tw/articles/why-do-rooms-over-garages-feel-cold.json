@@ -1,0 +1,184 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼車庫上方的房間感覺冷？｜住宅現象研究室",
+  "meta_description": "車庫上方的房間是未調節空間上的樓板。樓板指南的兩條失熱路徑是構架熱橋和漏氣。指南本身研究的是地下室和地板下空間，不是車庫。",
+  "h1": "為什麼車庫上面的房間感覺冷？",
+  "dek": "臥室地板同時也是車庫天花。下面是接近室外溫度的空氣、構架，以及通常一串沒密封的洞。",
+  "answer_first": "Building America 的樓板指南說，未調節地下室或通風地板下空間上方的樓板，會經由構架傳導而失熱，稱為熱橋，也會因漏氣失熱。車庫上方的房間不是那份研究。它是同樣的幾何：上面是被調節的空間，下面是未調節的空間，中間是樑。閣樓指南補了一條可以帶走的規則：氣密層應連續，隔熱應與它貼合，裸露的構架是橋。這裡沒有任何內容測量過車庫，也沒有叫你把車庫變成居住空間。",
+  "claim_ids": [
+    "GAR-01",
+    "GAR-02",
+    "GAR-03"
+  ],
+  "source_ids": [
+    "BASC-FLOOR",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "GAR-01",
+      "text": "未調節空間上方的樓板，經由構架和漏氣失熱。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "指南針對地下室和通風地板下空間寫了這兩點。",
+      "limitations": "車庫沒有被點名。"
+    },
+    {
+      "claim_id": "GAR-02",
+      "text": "車庫上方的房間具有同樣的「冷空間上的樓板」幾何。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "這些路徑並不取決於下方房間被稱為地下室。",
+      "limitations": "指南沒有測量車庫，它的牆面隔熱選項也不是車庫設計。"
+    },
+    {
+      "claim_id": "GAR-03",
+      "text": "只有在氣密層連續並與隔熱貼合時，隔熱才算一道邊界。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "閣樓指南寫了這個構造。",
+      "limitations": "這是把天花指南用到相似的一面，不是車庫規範。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BASC-FLOOR",
+      "title": "Floor Above Unconditioned Basement or Vented Crawlspace",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/floor-above-unconditioned-basement-or-vented-crawlspace",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "這份指南說明，未調節地下室或通風地板下空間上方的樓板，會經由構架傳導而失熱（熱橋），也會因漏氣而失熱。合板或 OSB 樓板襯板在接縫與貫穿處處理好之後，可以作為氣密層。在某些氣候，尤其管線或風管位於下方空間時，改為在地下室或地板下空間的牆面隔熱，可以把該空間納入熱邊界，而不只是在樓板隔熱。",
+      "limitations": "要在樓板還是下方牆面隔熱，取決於氣候、空間用途與設備位置。這不是對某一間偏冷房間的診斷。"
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "Building America Solution Center 說明通風閣樓的天花氣密層應連續，並與隔熱材完整貼合。開口如檢修口、風扇、嵌燈、電箱與管道應密封。通風的椽間要裝擋板以保留通風通道。棉胎沒有鋪滿、露出樑木，是熱橋的一個例子。牛皮紙等容易撕裂的材料不應被當成氣密層。",
+      "limitations": "需要的隔熱程度隨氣候與採用的法規而不同。這份指南沒有給所有住宅一個統一的 R 值，談的是通風閣樓天花，而不是屋頂板內側隔熱。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "geometry",
+      "text": "幾何相同，房間不同"
+    },
+    {
+      "type": "paragraph",
+      "text": "樓板指南的對象是地下室或通風地板下空間，不是停車的地方。那句失熱的話仍然描述了人們說的「車庫上的冷房間」：樓板暴露在一個沒有跟著房子一起供暖的空間，所以樑在傳導，樓板面上的漏氣讓冷空氣通過。把車庫稱為「個案研究」會發明該頁沒有做過的測試。"
+    },
+    {
+      "type": "source_note",
+      "text": "兩條路徑是熱橋和漏氣。",
+      "source_ids": [
+        "BASC-FLOOR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air",
+      "text": "樓板可以是氣密層"
+    },
+    {
+      "type": "paragraph",
+      "text": "指南說合板或 OSB 樓板襯板在接縫和貫穿處密封後，可以作為氣密層。車庫上方的貫穿常常是電線、水管，以及邊樑處的接縫。閣樓指南對同一個想法的版本，是與隔熱完整貼合的連續氣密層，檢修口和其他洞要密封。卡在樑之間、從缺口還看得到車庫的棉胎，是沒有那層氣密的隔熱。"
+    },
+    {
+      "type": "source_note",
+      "text": "貼合很重要：從樓板面垂下來的隔熱會留下空氣層。",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-garage-walls",
+      "text": "不要把地下室牆的選項複製到車庫"
+    },
+    {
+      "type": "paragraph",
+      "text": "樓板指南說，在某些氣候，尤其管線或風管在下方空間時，可以在地下室或地板下空間的牆面隔熱，把該空間納入熱邊界。車庫不是那個下方空間。它對室外開啟，停放車輛，這些頁面沒有把它描述成居住面積來隔熱。可以轉移的教訓是樓板那一面：熱橋加上漏氣。牆面策略留在地下室和地板下空間。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "feel",
+      "text": "冷的地板是線索，不是數字"
+    },
+    {
+      "type": "paragraph",
+      "text": "人們注意到這個房間，是因為腳和床靠近那片地板。指南沒有把那種感覺換算成溫度或 R 值。氣候和法規仍然決定隔熱程度。房間冷也可能是因為送風口、通往車庫樓梯的漏風門，或只是日照較少。那些不在這兩個頁面裡。"
+    },
+    {
+      "type": "table",
+      "caption": "從指南轉移過來的內容",
+      "headers": [
+        "指南的句子",
+        "用在車庫上的房間時",
+        "它沒說的"
+      ],
+      "rows": [
+        [
+          "樑的熱橋",
+          "一條真實的熱路徑",
+          "幾度"
+        ],
+        [
+          "樓板漏氣",
+          "第二條熱路徑",
+          "車庫應該被空調"
+        ],
+        [
+          "有時隔熱下方牆面",
+          "地下室或地板下空間的選項",
+          "車庫改裝"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "把車庫天花當成未調節空氣上方的樓板，而不是一份車庫研究。",
+        "如果樓板襯板要當氣密層，就密封接縫和貫穿。",
+        "讓隔熱貼著那一面。",
+        "不要依本頁去關上車庫通風，或把車庫加熱來「修好」房間。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "這是類比，不是個案",
+      "text": "樓板指南從未提到車庫。在這裡用它的兩條路徑，是對幾何的詮釋，而且到此為止。"
+    }
+  ],
+  "related_articles": [
+    "what-is-thermal-bridging-in-a-house",
+    "why-is-one-room-colder-than-the-rest-of-the-house",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "ROOM-OVER-GARAGE",
+  "locale": "zh-TW",
+  "slug": "why-do-rooms-over-garages-feel-cold",
+  "translation_of": "ROOM-OVER-GARAGE",
+  "topic_id": "heat-airflow"
+}

@@ -1,0 +1,191 @@
+{
+  "robots": "inherit",
+  "seo_title": "What a Crawl Space Vapor Retarder Does | Why Homes Behave",
+  "meta_description": "A continuous polyethylene sheet slows water vapor from the soil. Building America specifies 6-mil in an unvented crawl space, before wall foam, and says to check local code.",
+  "h1": "What Does a Crawl Space Vapor Retarder Do?",
+  "dek": "Soil releases water vapor into the air under the floor. A sealed sheet is there to interrupt that path, not to decorate the dirt.",
+  "answer_first": "In the Building America unvented-crawl-space guide, a 6-mil polyethylene retarder covers the floor and turns up the walls before rigid foam is installed. It is meant to slow moisture and soil gas. EPA’s moisture guidance lists foundations as part of controlling water. A torn or partial sheet is not the assembly the guide describes.",
+  "claim_ids": [
+    "VAP-01",
+    "VAP-02",
+    "VAP-03"
+  ],
+  "source_ids": [
+    "BASC-CRAWL",
+    "EPA-GUIDE"
+  ],
+  "claims": [
+    {
+      "claim_id": "VAP-01",
+      "text": "The unvented detail uses 6-mil polyethylene on the floor and up the walls before foam.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-CRAWL"
+      ],
+      "supports": "The Building America guide states that sequence and thickness.",
+      "limitations": "Other assemblies exist; this claim is about the cited guide."
+    },
+    {
+      "claim_id": "VAP-02",
+      "text": "In that design the crawl-space ceiling is not the insulation layer.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-CRAWL"
+      ],
+      "supports": "The guide says no insulation is needed in the crawl-space ceiling for this approach.",
+      "limitations": "A vented crawl space with floor insulation is a different design."
+    },
+    {
+      "claim_id": "VAP-03",
+      "text": "Ground cover does not replace foundation drainage.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-GUIDE"
+      ],
+      "supports": "EPA’s guide scope includes both foundations and site drainage as moisture control.",
+      "limitations": "The overview page does not detail a sump design."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BASC-CRAWL",
+      "title": "Unvented, Insulated Crawlspaces",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/unvented-insulated-crawlspaces",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The guide describes an unvented crawlspace insulated on the walls. That approach can stabilize the space around ducts, reduce condensation on joists from humid air, and protect floors and pipes from cold. It calls for a polyethylene vapor retarder, specified as 6-mil, on the floor and up the walls before rigid foam. In that design the crawlspace ceiling is not the insulation layer. Local code has to be checked.",
+      "limitations": "This is one code-sensitive assembly, not a universal retrofit for every existing vented crawlspace. Ground water and local rules can rule it out."
+    },
+    {
+      "source_id": "EPA-GUIDE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government building guidance",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "EPA published this guidance so designers, builders, and maintainers can control moisture during design, construction, and upkeep. The scope named on the page includes site drainage, foundations, walls, roof and ceiling assemblies, plumbing, and HVAC.",
+      "limitations": "The page is an overview of a professional guide. It does not, by itself, establish the cause of dampness in one house."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-sheet",
+      "text": "What the sheet is asked to do"
+    },
+    {
+      "type": "paragraph",
+      "text": "The guide says to install 6-mil polyethylene on the floor and up the walls, lapped and sealed, before insulation. The sheet is a vapor retarder between damp soil and the air in the crawl space. In that design the crawl-space ceiling is not where the insulation goes. The retarder and the wall foam are a pair."
+    },
+    {
+      "type": "source_note",
+      "text": "Building America specifies 6-mil polyethylene and wall insulation together.",
+      "source_ids": [
+        "BASC-CRAWL"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-any-plastic",
+      "text": "Any plastic on the ground is not the detail"
+    },
+    {
+      "type": "paragraph",
+      "text": "A partial cover that stops short of the walls, or a sheet full of punctures, leaves soil air in contact with the crawl space. The guide’s language is complete coverage, turned up the walls, seams sealed. Calling a scrap “a vapor barrier” does not make it the retarder in the detail."
+    },
+    {
+      "type": "source_note",
+      "text": "The guide’s retarder is continuous, not a loose throw.",
+      "source_ids": [
+        "BASC-CRAWL"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "foundation-topic",
+      "text": "It sits inside a larger moisture strategy"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA’s moisture-control guidance includes foundations and site drainage, not only indoor humidity. A retarder does not fix a spring under the house or a gutter that dumps at the footing. Those liquid-water problems are outside what a sheet of polyethylene can solve, and they are inside the subject EPA names."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA places foundations and drainage in the moisture-control scope.",
+      "source_ids": [
+        "EPA-GUIDE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "code",
+      "text": "Local rules come first"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Building America guide tells readers to check with local authorities before installing the insulation, and the retarder is part of that assembly. This article does not grant permission to close vents or cover a wet crawl space."
+    },
+    {
+      "type": "table",
+      "caption": "Retarder versus things it is mistaken for",
+      "headers": [
+        "Object",
+        "Role in the cited guides",
+        "Not a substitute for"
+      ],
+      "rows": [
+        [
+          "6-mil sealed polyethylene",
+          "Slows vapor from soil in the unvented detail",
+          "Drainage or a sump"
+        ],
+        [
+          "Wall rigid foam",
+          "Insulation of that assembly",
+          "The ground cover"
+        ],
+        [
+          "A loose scrap of plastic",
+          "Not the specified retarder",
+          "Either of the above"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Look for coverage of the entire floor, not a path down the middle.",
+        "See whether the sheet turns up at piers and walls.",
+        "Do not install foam over bare soil and call the foam the retarder.",
+        "Check local code before converting a vented crawl space."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Standing water is not a vapor problem",
+      "text": "A retarder floated on a pond hides the pond. Liquid water needs drainage. The sheet is for vapor from soil that is not flooding."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-crawl-space-make-a-house-damp",
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "CRAWL-VAPOR-RETARDER",
+  "locale": "en-US",
+  "slug": "what-does-a-crawl-space-vapor-retarder-do",
+  "translation_of": "CRAWL-VAPOR-RETARDER",
+  "topic_id": "moisture"
+}

@@ -1,0 +1,185 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼熱會穿過閣樓樓板？｜住宅現象研究室",
+  "meta_description": "閣樓樓板就是房間的天花。隔熱抵抗熱穿過去。漏氣和裸露的樑是隔熱沒有關上的路徑。",
+  "h1": "為什麼熱會穿過閣樓的樓板？",
+  "dek": "夏天閣樓充滿過熱空氣。冬天房間是暖的那一側。無論哪一種，天花都是熱和空氣試著穿越的那一面。",
+  "answer_first": "ENERGY STAR 說通風閣樓的隔熱抵抗熱傳入室內，氣密則擋住來自房間的熱與潮濕空氣。Building America Solution Center 補上條件：氣密層應連續並與隔熱完整貼合，開口應該密封，露出樑木的棉胎是熱橋。熱會穿過那片樓板，是因為天花是熱閣樓或冷閣樓底下的邊界，而且缺口和木構架不等於一片連續的隔熱面。這裡沒有頁面為每一戶設定一個 R 值。",
+  "claim_ids": [
+    "ATF-01",
+    "ATF-02",
+    "ATF-03"
+  ],
+  "source_ids": [
+    "ESTAR-ATTIC",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "ATF-01",
+      "text": "隔熱抵抗閣樓熱進入室內，氣密擋住會把熱帶過去的空氣。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR 為通風閣樓寫了這兩個角色。",
+      "limitations": "它沒有給出單一 R 值或節能數字。"
+    },
+    {
+      "claim_id": "ATF-02",
+      "text": "裸露的樑和開著的天花洞，是繞過隔熱的路徑。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "指南把裸露樑稱為熱橋，並列出要密封的洞。",
+      "limitations": "它沒有測量這些路徑在某一間房加了幾度。"
+    },
+    {
+      "claim_id": "ATF-03",
+      "text": "氣密層或隔熱不完整時，熱就會穿過閣樓樓板。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ESTAR-ATTIC",
+        "BASC-ATTIC"
+      ],
+      "supports": "兩份指南把這兩層描述成閣樓熱底下的邊界。",
+      "limitations": "符合法規的天花仍然會傳遞一些熱。不完整不是唯一的情況。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-ATTIC",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR 說明：冬季讓室外空氣流過通風閣樓，有助於讓閣樓保持較冷，降低冰壩的可能；隔熱與氣密則擋住樓下的熱與潮濕空氣。夏季時，通風良好的閣樓可把過熱空氣送出並帶走水氣，隔熱則減慢熱傳入室內。 soffit 通風口不應用隔熱材蓋住。若進氣口被堵住，且閣樓與室內沒有做好氣密，閣樓風扇可能把已調節的空氣抽上去，讓冷氣更費力。",
+      "limitations": "這描述的是常見的通風閣樓。不通風或納入空調範圍的閣樓是另一種構造，不應直接套用通風閣樓的做法。"
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "Building America Solution Center 說明通風閣樓的天花氣密層應連續，並與隔熱材完整貼合。開口如檢修口、風扇、嵌燈、電箱與管道應密封。通風的椽間要裝擋板以保留通風通道。棉胎沒有鋪滿、露出樑木，是熱橋的一個例子。牛皮紙等容易撕裂的材料不應被當成氣密層。",
+      "limitations": "需要的隔熱程度隨氣候與採用的法規而不同。這份指南沒有給所有住宅一個統一的 R 值，談的是通風閣樓天花，而不是屋頂板內側隔熱。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "boundary",
+      "text": "閣樓樓板就是熱邊界"
+    },
+    {
+      "type": "paragraph",
+      "text": "夏天，ENERGY STAR 說通風閣樓會聚集過熱空氣，隔熱抵抗那些熱進入室內。冬天，同一層隔熱加上氣密，擋住房間的熱，閣樓才可以保持較冷。閣樓的「樓板」就是你住在下面的天花。熱會朝閣樓和房間有溫差的方向穿過去。"
+    },
+    {
+      "type": "source_note",
+      "text": "隔熱抵抗這次傳遞。來源沒有把它寫成絕對阻止。",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air",
+      "text": "空氣帶走隔熱根本沒碰到的熱"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR 把隔熱和氣密放在一起，是因為潮濕、被加熱的房間空氣可以經由天花漏氣進入閣樓。Solution Center 列出常見的洞：檢修口、浴室風扇、嵌燈、電箱和管道。走那些路徑的空氣不必慢慢傳導穿過隔熱。它到達另一側時已經是暖的。"
+    },
+    {
+      "type": "source_note",
+      "text": "氣密層必須連續，並且貼著隔熱。",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "bridges",
+      "text": "木樑是內建的橋"
+    },
+    {
+      "type": "paragraph",
+      "text": "同一份指南說，露出樑木的棉胎是熱橋的一個例子。木材是從閣樓側到天花側的實體路徑，每一個間隔重複一次。只填滿空腔，會留下一格一格較暖或較冷的線。容易撕裂的材料，例如牛皮紙面層，不應被當成應該和隔熱放在一起的氣密層。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "no-r",
+      "text": "這些頁面上沒有通用厚度"
+    },
+    {
+      "type": "paragraph",
+      "text": "Solution Center 說需要的隔熱程度隨氣候和法規而不同，它沒有為每一戶設定一個 R 值。ENERGY STAR 的通風頁同樣只告訴你隔熱做什麼——抵抗熱——而不是要買幾英寸。在開著的洞上，或在被堵住的屋簷進氣口上加厚度，就錯過了兩個頁面描述的構造。"
+    },
+    {
+      "type": "table",
+      "caption": "穿過閣樓樓板的路徑",
+      "headers": [
+        "路徑",
+        "什麼穿過去",
+        "指南要求什麼"
+      ],
+      "rows": [
+        [
+          "穿過隔熱",
+          "熱，被抵抗",
+          "讓隔熱保持連續"
+        ],
+        [
+          "穿過天花漏氣",
+          "暖且常常潮濕的空氣",
+          "密封檢修口、風扇、燈具、管道"
+        ],
+        [
+          "穿過裸露樑木",
+          "以傳導方式的熱",
+          "不要讓構架成為裸露的橋"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "在期待隔熱完成全部工作之前，先密封天花上的大洞。",
+        "讓隔熱貼著氣密層，不要懸空留缺口。",
+        "保持屋簷通道暢通；不要埋住進氣口。",
+        "不要把鄰居的厚度當成這些頁面的規定。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "通風閣樓，不是每一種屋頂",
+      "text": "兩個頁面描述的都是隔熱在天花上的通風閣樓。不通風的屋頂板是另一種構造，不應靠複製這些步驟來「修理」。"
+    }
+  ],
+  "related_articles": [
+    "why-is-the-attic-so-hot",
+    "why-seal-air-leaks-before-adding-insulation",
+    "what-is-thermal-bridging-in-a-house"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "HEAT-THROUGH-ATTIC-FLOOR",
+  "locale": "zh-TW",
+  "slug": "why-does-heat-move-through-an-attic-floor",
+  "translation_of": "HEAT-THROUGH-ATTIC-FLOOR",
+  "topic_id": "heat-airflow"
+}

@@ -1,0 +1,278 @@
+{
+  "content_id": "whb-what-is-the-role-of-air-sealing-in-heat-control",
+  "locale": "zh-TW",
+  "slug": "what-is-the-role-of-air-sealing-in-heat-control",
+  "translation_of": "whb-what-is-the-role-of-air-sealing-in-heat-control",
+  "topic_id": "heat-airflow",
+  "risk_level": "YELLOW",
+  "seo_title": "氣密在熱控制中扮演什麼角色？隔熱互補與換氣安全｜住宅現象研究室",
+  "meta_description": "說明住宅氣密層如何阻擋熱對流滲漏與水氣移動，比較氣密與隔熱的差異，並提醒強化氣密後搭配受控通風與燃氣設備安全評估的重要性。",
+  "h1": "氣密在熱控制中扮演什麼角色？",
+  "dek": "隔熱減緩熱量「穿過材料」，氣密則攔截熱量「跟著空氣溜過去」；兩者必須配合連續邊界與受控換氣，才能穩定控熱而不衍生新的濕氣或安全風險。",
+  "answer_first": "氣密在熱控制中的核心角色，是透過連續的空氣阻隔層（air barrier）減少非預期的空氣滲入與滲出，避免冷暖空氣與水氣直接從裂縫和貫穿孔進出住宅，同時防止氣流穿透透氣隔熱材而削弱隔熱效能。實際成效取決於建築壓差條件、氣密與隔熱邊界是否對齊；但氣密強化後也必須搭配規劃良好的受控通風，並留意自然排氣燃氣設備是否可能發生負壓逆流風險。",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "statement": "隔熱材主要減緩熱傳導與部分輻射，而氣密層則負責阻擋空氣對流滲漏；若缺乏氣密阻隔，空氣流動可能穿過透氣性隔熱材並大幅降低其實際熱阻。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "claim_id": "CLM-02",
+      "statement": "建築外殼的空氣滲漏不僅直接搬運顯熱（冷暖空氣），也會同時將水氣（潛熱）帶入或帶出室內及牆體結構內部，影響空調負荷與耐久性。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ]
+    },
+    {
+      "claim_id": "CLM-03",
+      "statement": "空氣滲漏的主要驅動力包含溫差浮力（煙囪效應）、室外風壓，以及排氣扇與不平衡風管等機械設備所產生的壓差。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "claim_id": "CLM-04",
+      "statement": "提高建築氣密性雖能減少不可控能量流失，但若未同步規劃適當的受控通風策略，可能導致室內濕氣、異味與空氣污染物較難排除。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "claim_id": "CLM-05",
+      "statement": "當氣密性提高且配合強力排風設備運作時，若室內存在自然排氣式燃燒設備（如某些瓦斯熱水器、鍋爐或壁爐），負壓交互作用可能引發廢氣逆流與一氧化碳危害風險，需由合格專業人員評估與確認。",
+      "risk_level": "RED",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "U.S. Department of Energy — Energy Saver",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "url": "https://www.energy.gov/energysaver",
+      "source_type": "government_agency",
+      "supports": "支持氣密與隔熱互相搭配以控制熱損失、常見漏氣位置說明，以及強化氣密後需兼顧換氣品質的基礎觀念。",
+      "limitations": "提供住宅層級的通識指南，無法直接取代實際住宅的鼓風門氣密測試（blower door test）或現場診斷。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-04"
+      ]
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "ENERGY STAR — Home Sealing, Insulation & Ducts Guidance",
+      "organization": "美國環保署／能源部（U.S. EPA / DOE ENERGY STAR）",
+      "url": "https://www.energystar.gov/",
+      "source_type": "government_agency",
+      "supports": "支持「氣密化與隔熱並重」原則、空氣滲漏夾帶濕氣的影響，以及氣密後配合通風與燃氣設備安全評估之建議。",
+      "limitations": "相關建議依循美國住宅建築規範與設備型態；在自然氣密條件不同或半開放陽台型態的住宅中需彈性套用。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-04",
+        "CLM-05"
+      ]
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Building America Solution Center",
+      "organization": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
+      "url": "https://basc.pnnl.gov/",
+      "source_type": "national_laboratory",
+      "supports": "支持連續空氣邊界與熱邊界對齊、透氣隔熱材遇氣流效能衰減的物理說明，以及燃氣設備負壓逆流（backdrafting）風險提醒。",
+      "limitations": "主要針對北美木構造與系統性空調住宅，對於磚造或鋼筋混凝土牆體貫穿孔與窗框接縫需結合在地建材工法解讀。",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-03",
+        "CLM-05"
+      ]
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "organization": "美國冷凍空調工程師學會（ASHRAE）",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_standard",
+      "supports": "支持煙囪效應、風壓與機械系統壓差如何共同驅動建築外殼空氣滲透（infiltration/exfiltration）的工程原理。",
+      "limitations": "實際滲漏量極度依賴裂縫幾何、風向遮蔽與設備同時運轉狀態，無法僅憑建築外觀準確推算。",
+      "claim_ids": [
+        "CLM-03"
+      ]
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-sealing-vs-insulation",
+      "text": "氣密與隔熱有什麼不同？就像「防風外套」與「羽絨內裡」"
+    },
+    {
+      "type": "paragraph",
+      "text": "討論住宅控熱時，人們常將「隔熱」與「氣密」混為一談，但它們攔截的是兩種不同的熱傳途徑。隔熱材料（thermal insulation）主要靠內部包覆的靜止空氣減慢熱傳導；氣密層（air barrier）則像防風層，用來封阻攜帶冷熱空氣的縫隙與貫穿孔。"
+    },
+    {
+      "type": "paragraph",
+      "text": "不少常見的隔熱棉（例如玻璃棉、岩棉或纖維素）本身具有透氣性，並不是優良的氣密層。想像冬天只穿寬鬆毛衣站在強風裡，風一樣會把身體的暖氣吹散；同理，如果建築外殼有大量縫隙讓空氣穿過隔熱層，原本標示不錯的隔熱效能也會打折扣。唯有讓氣密層與隔熱層緊密貼合、形成連續邊界，兩者才能互相發揮效果。"
+    },
+    {
+      "type": "table",
+      "caption": "隔熱（Thermal Barrier）與氣密（Air Barrier）的核心差異",
+      "headers": [
+        "比較項目",
+        "隔熱層（Thermal Barrier）",
+        "氣密層（Air Barrier）"
+      ],
+      "rows": [
+        [
+          "主要攔截對象",
+          "熱傳導（與部分輻射熱）",
+          "空氣對流滲漏（夾帶冷暖氣與水氣）"
+        ],
+        [
+          "常見材料特性",
+          "多孔蓬鬆纖維、發泡板、反射膜等",
+          "實心板材、連續薄膜、填縫劑、密封膠條、閉孔發泡"
+        ],
+        [
+          "缺乏另一方會怎樣",
+          "若無氣密，氣流穿透會使有效熱阻下降",
+          "若無隔熱，即使不漏氣仍會透過薄壁快速導熱"
+        ],
+        [
+          "額外影響",
+          "提高表面溫度、減少冷牆輻射不適",
+          "減少吹風感、阻止水氣與灰塵從裂縫進入牆體"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於氣密層與隔熱層分工及邊界連續性的概念，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-drives-air-leakage",
+      "text": "空氣為什麼會一直鑽？三大壓差來源"
+    },
+    {
+      "type": "paragraph",
+      "text": "光有縫隙不一定會大量交換空氣，真正推動氣流穿過縫隙的，是室內外的「壓力差」。常見驅動力有三種：第一是溫差造成的浮力（煙囪效應），冬季暖空氣往高處擠、低處吸進冷空氣；第二是風壓，強風在迎風面推入空氣並在背風面抽氣；第三則是機械設備造成的壓差，例如抽油煙機、浴室抽風扇或失衡的空調風管。"
+    },
+    {
+      "type": "paragraph",
+      "text": "住宅中常見的隱形漏氣熱點往往不只在門窗周邊，也包括管線穿過樓板或天花板的開孔、閣樓檢修口、嵌入式燈具外殼、牆面插座盒、以及外牆與樓板交接縫。每條縫隙單獨看似微不足道，但累積起來往往成為不可忽視的熱量與水氣通道。"
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於壓差驅動機制及常見住宅漏氣路徑的說明，參考以下來源。",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tight-and-ventilate-right",
+      "text": "強化氣密不是「把房子密封起來不換氣」"
+    },
+    {
+      "type": "paragraph",
+      "text": "氣密的目的並不是讓室內變得密不透風，而是把原本「不受控、不知從哪裡鑽進來、帶著灰塵與濕氣」的滲漏，轉換成「可以規劃、能過濾且知道換氣量」的受控通風（常被稱為「建得緊密、正確通風」的原則）。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在早期較漏氣的老房子裡，縫隙偶爾「順便」排掉了一些室內產生的濕氣與異味，但代價是冬季冷風吹、夏季冷氣外洩且過濾困難。然而，當我們透過換氣密窗或大規模填縫大幅提升氣密後，室內烹飪、淋浴、人體呼吸與建材釋出的濕氣和污染物便不會再靠舊縫隙消散；若缺乏足夠的開窗習慣規劃或機械換氣設備（例如適量的排氣扇或全熱交換系統），就可能出現濕度偏高、悶味或窗戶結露等新問題。"
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於氣密與受控通風必須配套執行的原則，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "成效取決於房屋現況與壓差條件",
+      "text": "同一套氣密改善在不同房子帶來的節能與舒適改變可能差很大：漏氣嚴重且位於強風或高溫差地區的建築，改善空間通常較大；若房子原本就相當緊密或常需要長時間開窗，氣密對熱負荷的影響比重便會相對降低。實務上常透過專業氣密測試（如鼓風門測試）輔助判斷，而非僅憑肉眼猜測。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "重要安全警示：燃燒設備與廢氣逆流風險",
+      "text": "如果屋內安裝了自然排氣式燃氣設備（如部分傳統瓦斯熱水器、鍋爐、壁爐或未獨立進氣的燃燒裝置），加強氣密又同時開啟強力排油煙機或浴室抽風扇，可能造成室內負壓並引發排煙管「廢氣逆流」（backdrafting），帶來一氧化碳等嚴重安全風險。涉及此類設備的住宅，在進行氣密工程或加裝排風設備前，務必交由合格專業人員進行通風與燃氣安全評估，切勿自行封閉設備專用補氣或排氣開口。"
+    },
+    {
+      "type": "source_note",
+      "text": "關於負壓引發燃燒設備廢氣逆流風險及安全評估必要性之依據，參考以下來源。",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    {
+      "slug": "why-can-a-closed-attic-hatch-cause-heat-problems",
+      "title": "為什麼閣樓檢修口沒關好會造成熱問題？",
+      "topic_id": "heat-airflow"
+    },
+    {
+      "slug": "why-can-a-house-with-good-insulation-still-feel-cold",
+      "title": "為什麼隔熱良好的房子還是感覺冷？",
+      "topic_id": "heat-airflow"
+    },
+    {
+      "slug": "how-does-wind-affect-heat-loss-from-a-house",
+      "title": "風如何影響住宅的熱損失？",
+      "topic_id": "heat-airflow"
+    },
+    {
+      "slug": "why-can-a-duct-in-an-unconditioned-space-lose-heat",
+      "title": "為什麼未調節空間的風管會損失熱量？",
+      "topic_id": "heat-airflow"
+    }
+  ],
+  "related_topic_ids": [
+    "building-envelope",
+    "hvac-ventilation",
+    "moisture-condensation",
+    "thermal-comfort"
+  ],
+  "robots": "inherit"
+}

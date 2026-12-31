@@ -1,0 +1,90 @@
+{
+  "id": "heat-airflow",
+  "slug": "heat-airflow",
+  "title": "Heat, Insulation, and Airflow | Why Homes Behave",
+  "description": "Why one room is colder, why an attic overheats, and how air movement can carry both heat and moisture.",
+  "eyebrow": "Heat and airflow",
+  "h1": "How heat travels through a house, and how air moves with it",
+  "lead": "Rooms are not one temperature because heat leaves through surfaces, arrives with the sun, and rides along with moving air. Moisture rides with that air too.",
+  "intro": [
+    "Heat moves three ways at once. Conduction carries it through solid materials, from the warm side of a wall toward the cold side. Radiation carries it across air, from the sun into a roof and from warm surfaces to cold ones. Convection carries it in moving air — a supply register, a draft, or the slow rise of warmer air toward the top of the house.",
+    "A room that will not match the others is usually more than one of those paths. The questions below separate them: a cold room, a hot attic, insulation that changes where moisture can condense, and leaks that carry indoor vapor into a colder space. None of them is a prescription for how much insulation to add or which fan to install."
+  ],
+  "scope_title": "What this topic is for",
+  "covers_title": "Included",
+  "covers": [
+    "Why one room can be colder without a single cause.",
+    "Why an attic can be much hotter than the outdoor air on a sunny day.",
+    "How insulation and air leakage change where temperatures fall, and therefore where vapor can condense.",
+    "How warm indoor air can carry moisture into a cold attic."
+  ],
+  "excludes_title": "Not included",
+  "excludes": [
+    "How much insulation, what R-value, or which product belongs in a particular roof or wall.",
+    "Duct design, equipment sizing, or electrical work.",
+    "A judgment that a specific room’s cause is the window, the duct, or the door."
+  ],
+  "questions_title": "Questions this topic answers",
+  "questions_intro": "Each short answer names a mechanism that can be true. In a real house, two or three of them often run together.",
+  "questions": [
+    {
+      "anchor": "cold-room",
+      "title": "Why is one room colder than the rest of the house?",
+      "answer": "That room can lose more heat, gain less sun, or receive less of the air moving through the house. Those are different causes, and they stack.",
+      "body": [
+        "Loss depends on what the room touches. More exterior wall, a larger or colder window, a floor over an open crawl space, or a ceiling under a vented attic gives heat more ways to leave. A room that gets little sun stays colder than one whose windows collect it. Air leakage on the windward side brings outdoor air in; on the sheltered side, indoor air may be leaving. Either one changes the room, but not in the same direction every hour.",
+        "The air the heating system moves is a separate path. A closed door, a supply that is weak compared with the return, or a thermostat in a different room can leave this room off the temperature the rest of the house has reached. In heating weather, warmer air also tends to rise. Upper floors often run warmer, and a lower room or a room at the end of a duct run can lag. Naming one of these from a description alone is a guess. The useful step is to notice which pattern fits: surface loss, sun, or moving air."
+      ]
+    },
+    {
+      "anchor": "hot-attic",
+      "title": "Why is the attic so hot?",
+      "answer": "The roof absorbs solar radiation, the roof deck gets hot, and the air under it heats up. Attic air can be much warmer than outdoor air on a sunny afternoon. Ventilating that air does not stop the roof itself from getting hot.",
+      "body": [
+        "Sunlight lands on the roof covering and is absorbed as heat. That heat conducts through the deck into the attic. With little shade, a dark roof, and a clear day, the deck and the air under it rise well above the outdoor temperature. Roof color, shade, and the outdoor air temperature change how far it goes. They do not change the direction: sun on a roof heats the attic.",
+        "Openings at the eaves and the ridge can let hotter attic air out and outdoor air in, which lowers the air temperature in the attic. The sun is still on the roof. Insulation on the attic floor slows conduction into the rooms below; it does not cool the attic. A room under a poorly insulated ceiling feels the attic. A room under a well insulated ceiling is more isolated from it. That is a difference in heat flow, not a promise about a particular house’s insulation."
+      ]
+    },
+    {
+      "anchor": "insulation-and-moisture",
+      "title": "Can adding insulation change a moisture problem?",
+      "answer": "Insulation slows heat flow, so it moves the place where a building assembly gets cold. If indoor vapor can still reach that colder place, condensation can show up where it did not show up before.",
+      "body": [
+        "In heating weather, a ceiling with little insulation lets heat into the attic and keeps more of the ceiling materials warm. Add insulation and the attic side of that assembly runs colder, closer to the outdoor air, while the rooms below stay warmer. That is the point of insulation. It also means a cold surface may now sit where vapor can find it.",
+        "Vapor gets there mostly in moving air, not by magic through the insulation fibers. Leaks at recessed lights, ceiling hatches, plumbing stacks, and the tops of walls can carry warm indoor air into the attic. If that air meets a cold roof deck, water can condense on the deck. The insulation did not create the vapor. It changed the temperatures, and the leak still provided the ride. Air sealing and insulation act on different paths. This page does not say which to do first in a particular roof."
+      ]
+    },
+    {
+      "anchor": "air-leaks",
+      "title": "How can air leaks carry moisture into an attic?",
+      "answer": "Warm indoor air holds water vapor. When that air leaks upward into a colder attic, it brings the vapor with it. If it touches a surface below its dew point, water condenses there.",
+      "body": [
+        "In heating weather the house is a chimney in slow motion. Warm air rises and leaves through upper leaks; cooler outdoor air enters lower down to replace it. Wind adds another push and pull. The flow is called the stack effect when the driver is the indoor-outdoor temperature difference. The air that leaves at the ceiling is the same air that was in the bathroom, the kitchen, or the hallway, so it carries whatever vapor those rooms hold.",
+        "A stained roof deck can also be a roof leak. Rainwater and condensation are different sources that can land on the same boards. Condensation from indoor air tends to follow cold surfaces and cold weather. A roof leak tends to follow rain and the path of the water. They can both be present. A description of stains cannot decide which one a particular attic has."
+      ]
+    }
+  ],
+  "table_title": "Same house, different paths",
+  "table_intro": "These rows keep one complaint and separate the path heat or vapor is using. A room can match more than one row.",
+  "table_caption": "Mechanisms that make rooms and attics differ. Not a finding for one address.",
+  "table_headers": ["What you notice", "A path that can produce it", "Why the next room can differ"],
+  "table_rows": [
+    ["One room stays colder in heating weather.", "More exterior surface, colder glass, less sun, or more outdoor air leaking in.", "A room with less exterior wall, more sun, or a stronger supply of warm air will not match it."],
+    ["Upstairs is warmer than downstairs.", "Warmer air rises. Upper leaks let it out; lower openings let outdoor air in.", "A closed door or a duct that stops short can override that pattern in a single room."],
+    ["The attic is far hotter than the outdoors on a sunny day.", "The roof absorbs solar radiation and heats the deck and the attic air.", "Shade, roof color, and how much of that heat the ceiling insulation slows all change the rooms below."],
+    ["Attic sheathing is damp in cold weather.", "Indoor air leaking upward can carry vapor onto a cold roof deck.", "A rain leak can wet the same boards. Weather and the shape of the wetting are clues, not a verdict."]
+  ],
+  "selection_title": "Why these questions are grouped here",
+  "selection": [
+    "They are temperature complaints that turn on heat flow and on air that moves because of temperature, wind, and fans.",
+    "The vapor those air streams carry is the moisture topic. The moment that vapor meets a cold surface is the condensation topic.",
+    "Questions that need a measurement of one house — duct pressure, a blower-door number, or a roof inspection — are outside this page on purpose."
+  ],
+  "limits_title": "What this page cannot tell you",
+  "limits": [
+    "Knowing the mechanisms does not rank them for a room you cannot see. Sun, leakage, and a weak supply can all be true on the same afternoon.",
+    "Nothing here is a construction detail, an insulation target, or a code interpretation. If a ceiling is collapsing, equipment is icing, or you smell combustion gases, that is outside an explanation and needs a qualified person on site."
+  ],
+  "related_title": "Related topics",
+  "related": ["moisture", "condensation"]
+}

@@ -1,0 +1,158 @@
+{
+  "content_id": "why-can-a-car-windshield-fog-from-the-inside",
+  "locale": "zh-TW",
+  "slug": "why-can-a-car-windshield-fog-from-the-inside",
+  "translation_of": "why-can-a-car-windshield-fog-from-the-inside",
+  "topic_id": "condensation",
+  "seo_title": "汽車擋風玻璃內側為什麼起霧？用露點理解住宅窗戶結露",
+  "meta_description": "汽車擋風玻璃內側起霧，通常與車內水氣及較冷玻璃表面有關。本文用露點原理類比住宅窗戶結露。",
+  "h1": "為什麼汽車擋風玻璃內側會起霧？（以住宅類比）",
+  "dek": "汽車擋風玻璃與住宅窗戶都可能因濕空氣接觸低於露點的冷表面而起霧；差別在於通風、玻璃構造與溫度條件。",
+  "answer_first": "當玻璃表面溫度低於附近空氣露點，水蒸氣便可能凝結。車內呼吸與濕物品會增加水氣；住宅窗戶也遵循同一原理，但構造與通風條件更複雜。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "GREEN",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "當擋風玻璃內側表面溫度低於附近車廂空氣的露點，水蒸氣便可能凝結成細小水滴，形成霧膜。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C02",
+      "text": "乘員呼吸、濕衣物或車內潮濕物品會增加車廂水氣；車內外溫度、天候、暖氣與空調也會改變結露條件。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C03",
+      "text": "住宅窗戶內側起霧遵循相同露點原理，但窗框、牆體熱橋、窗簾與住宅通風會讓表面溫度和水氣條件更複雜。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Car Windows Fogging Up",
+      "publisher": "University of Illinois Urbana-Champaign Physics Van",
+      "url": "https://van.physics.illinois.edu/ask/listing/2191",
+      "supports": "說明車窗內側或外側起霧的共同物理條件：玻璃表面溫度低於附近空氣露點時會凝結；也提及乘員、天候及暖氣／空調的影響。",
+      "limitations": "這是科普問答，不是車輛除霧系統的工程測試，也不能據此判斷特定車型故障。"
+    },
+    {
+      "source_id": "S02",
+      "title": "Chapter 22. Humidifiers — Visible Condensation",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/S16/IP/S16_Ch22/s16_ch22_ip.aspx",
+      "supports": "支持表面溫度低於接觸空氣露點時會形成可見結露，且熱性能與室內外條件影響結露風險。",
+      "limitations": "章節主要討論建築加濕與圍護結構；此處只引用其通用露點原理。"
+    },
+    {
+      "source_id": "S03",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "支持潮濕室內空氣接觸低於露點的窗戶內表面會結露，室內濕度和窗面空氣流動會影響風險。",
+      "limitations": "建議以住宅窗戶為對象；汽車玻璃的空間體積、通風及空調控制條件不同。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-first",
+      "text": "先看露點，而不是只看空氣有多濕"
+    },
+    {
+      "type": "paragraph",
+      "text": "汽車擋風玻璃內側起霧，通常是車廂空氣中的水蒸氣遇到較冷的玻璃後凝結。判斷關鍵不是只看相對濕度，而是比較玻璃表面溫度與玻璃附近空氣的露點：表面低於露點，就可能出現水滴。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sources-of-car-moisture",
+      "text": "車內水氣從哪裡來？"
+    },
+    {
+      "type": "paragraph",
+      "text": "乘員呼吸、雨水、濕衣物或濕傘都可能增加車內水氣。若車外較冷，擋風玻璃內側可能比車廂空氣冷；車內水氣越多，空氣露點通常越高，起霧條件就越容易達成。暖氣、空調與送風設定會同時改變玻璃溫度和車廂含濕量，因此不同天候和使用情境可能出現不同結果。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "home-window-analogy",
+      "text": "這個現象如何類比住宅窗戶？"
+    },
+    {
+      "type": "paragraph",
+      "text": "住宅窗戶也可能因室內濕空氣接觸低溫玻璃而結露。冬季室外溫度較低、室內水氣偏高，或窗戶隔熱性能較弱時，玻璃內表面更可能降到室內露點以下。住宅還有窗框、窗台、窗簾和牆角等因素，表面溫度不一定均勻。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "汽車起霧可幫助理解露點，但不能直接用汽車除霧設定推導住宅的通風或除濕需求；兩者的體積、氣密性與送風方式不同。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-single-pane-window-show-more-condensation",
+    "how-does-a-dehumidifier-affect-window-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

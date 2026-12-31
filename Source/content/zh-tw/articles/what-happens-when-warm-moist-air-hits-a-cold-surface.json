@@ -1,0 +1,210 @@
+{
+  "content_id": "whb-zh-what-happens-when-warm-moist-air-hits-a-cold-surface",
+  "locale": "zh-TW",
+  "slug": "what-happens-when-warm-moist-air-hits-a-cold-surface",
+  "translation_of": "whb-zh-what-happens-when-warm-moist-air-hits-a-cold-surface",
+  "topic_id": "condensation",
+  "seo_title": "溫暖潮濕空氣碰到冷表面會怎樣？結露原理說明",
+  "meta_description": "溫暖潮濕空氣接觸冷表面時，表面附近的空氣會降溫；若低於露點，水蒸氣便可能凝結成水滴，並使材料受潮。",
+  "h1": "溫暖潮濕空氣碰到冷表面時會發生什麼？",
+  "dek": "當溫暖潮濕的空氣接觸冷表面時，貼近表面的空氣會被冷卻。若降到露點以下，空氣中的一部分水蒸氣就會凝結成液態水，形成水珠或濕膜。這是窗戶、冷管線與建築構造內部結露的共同物理機制。",
+  "answer_first": "結露的關鍵不是表面看起來冷不冷，而是表面溫度是否低於接觸空氣的露點。若水氣在材料表面或構造內長期累積，便可能造成表面劣化、黴菌或其他潮濕問題。",
+  "claim_ids": [
+    "C06-01",
+    "C06-02",
+    "C06-03"
+  ],
+  "source_ids": [
+    "DOE_VENT",
+    "ASHRAE16",
+    "EPA_MOISTURE",
+    "EPA_MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "C06-01",
+      "text": "空氣中的水蒸氣接觸較冷表面時，表面附近空氣降溫；當表面溫度低於該空氣露點時，水蒸氣可能凝結成液態水。",
+      "source_ids": [
+        "DOE_VENT",
+        "ASHRAE16"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C06-02",
+      "text": "結露可能發生在窗戶、牆體、屋頂或管線等冷表面，也可能發生在建築構造內部而不易直接看見。",
+      "source_ids": [
+        "EPA_MOISTURE",
+        "ASHRAE16"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C06-03",
+      "text": "持續的潮濕或結露可能損害表面材料並增加黴菌生長機會，因此應同時降低水氣來源並處理冷表面條件。",
+      "source_ids": [
+        "EPA_MOLD",
+        "ASHRAE16"
+      ],
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE_VENT",
+      "title": "Consumer Guide to Home Ventilation",
+      "publisher": "美國能源部（U.S. Department of Energy）",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf#page=2",
+      "supports": "以濕空氣接觸冰冷飲料杯的例子說明，當濕空氣遇到較冷表面時，水分可能凝結成液體。",
+      "limitations": "家庭通風指南以概念解說為主，沒有提供不同材料的結露計算或風險預測。"
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "定義室內表面結露條件，並說明冷點、局部表面溫度及隱藏結露的風險。",
+      "limitations": "工程手冊內容較專業，特定牆體是否結露仍須依材料層次、溫濕度及施工細節分析。"
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "美國環境保護署（U.S. EPA）",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "supports": "說明露點、表面溫度、空氣滲漏與建築內部結露的關聯。",
+      "limitations": "資料以建築設計、施工和維護為主，並非針對單一住宅的現場診斷。"
+    },
+    {
+      "source_id": "EPA_MOLD",
+      "title": "Ten Things You Should Know about Mold",
+      "publisher": "美國環境保護署（U.S. EPA）",
+      "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
+      "supports": "說明控制濕氣、修復水源及避免冷表面結露有助降低室內黴菌問題。",
+      "limitations": "一般性黴菌管理指引，不代表所有結露都會導致黴菌或健康症狀。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "surface-cooling-and-dew-point",
+      "text": "第一步：表面附近的空氣被冷卻"
+    },
+    {
+      "type": "paragraph",
+      "text": "空氣中含有看不見的水蒸氣。當空氣流經較冷的玻璃、金屬管或外牆表面時，靠近表面的薄層空氣會降溫。只要水氣含量沒有同步降低，降溫就會使相對濕度上升；當局部空氣冷卻到露點，便達到飽和狀態。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "ASHRAE16"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-forms",
+      "text": "第二步：水蒸氣變成液態水"
+    },
+    {
+      "type": "paragraph",
+      "text": "若表面溫度低於接觸空氣的露點，水蒸氣會在表面凝結，形成小水滴或薄水膜。這種現象常見於冷飲杯外壁、冬季窗戶內側、冷水管外表面，也可能發生在牆體或屋頂的內部層次。ASHRAE 將表面低於露點視為可見結露的基本條件。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-hidden-condensation-matters",
+      "text": "看不見的結露也可能有影響"
+    },
+    {
+      "type": "paragraph",
+      "text": "水氣不一定只在室內可見表面凝結。若潮濕空氣經由縫隙進入牆體、天花板或屋頂構造，並接觸低於露點的材料，也可能在內部累積水分。這類情況不一定立刻形成室內水珠，卻可能讓木材、紙面板或保溫材料長期受潮。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE",
+        "ASHRAE16"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 指出，控制室內黴菌的重點是控制濕氣來源，並在出現潮濕或漏水時及早處理。持續濕潤的材料可能劣化，也會增加黴菌生長機會；但是否已形成黴菌，仍取決於材料、時間與環境條件。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "three-ways-to-reduce-risk",
+      "text": "降低結露風險的三個方向"
+    },
+    {
+      "type": "list",
+      "items": [
+        "降低不必要的水氣來源：使用排到室外的浴室與廚房排風設備，避免烘衣機濕氣排入室內。",
+        "提高過冷表面的溫度：改善適當位置的保溫、熱橋或冷管線保溫。",
+        "控制空氣路徑：減少濕空氣進入冷的建築構造，同時保留符合需求的受控通風。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOLD",
+        "DOE_VENT",
+        "EPA_MOISTURE"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "結露與漏水可能同時存在",
+      "text": "看到水珠或濕痕時，露點比較能協助確認是否具備結露條件，但不能取代對管線、屋頂、外牆與排水系統的檢查。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "判斷重點"
+    },
+    {
+      "type": "paragraph",
+      "text": "溫暖潮濕空氣遇到冷表面時，核心變化是局部空氣降溫並可能跨過露點。了解這個條件，便能把窗戶水珠、冷管線滴水與建築構造內的潮濕問題放在同一個物理框架下理解。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "why-can-a-basement-ceiling-show-condensation",
+    "what-is-the-relationship-between-relative-humidity-and-condensation-risk"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

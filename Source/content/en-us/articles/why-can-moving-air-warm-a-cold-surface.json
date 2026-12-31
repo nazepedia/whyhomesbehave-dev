@@ -1,0 +1,146 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Moving Air Can Sometimes Warm a Cold Surface | Why Homes Behave",
+  "meta_description": "Explains how indoor air circulation carries heat to cold surfaces and shifts condensation conditions—a different process from exhausting moisture outdoors.",
+  "h1": "Why Can Moving Air Sometimes Warm a Cold Surface?",
+  "dek": "Still air leaves a colder layer clinging to a cold surface. EPA notes that circulation carries heat to cold surfaces. That is heat transfer, not dehumidification.",
+  "answer_first": "When warm air from the middle of a room cannot reach a wall corner or pane of glass, that surface is left facing the colder temperature on the other side. EPA states that circulation carries heat to cold surfaces, citing fans, moving furniture away, and opening closet doors as examples that increase circulation. What moves is heat—not water being pulled out of the air.",
+  "claim_ids": [
+    "MAWS-01",
+    "MAWS-02",
+    "MAWS-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "EPA-MOLD-GUIDE-CH2",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "MAWS-01",
+      "text": "EPA states that air circulation carries heat to cold surfaces.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "The home moisture page gives this outcome in the sentence discussing open doors, fans, and moving furniture.",
+      "limitations": "No airspeed or temperature rise is given. It cannot claim that any fan eliminates condensation."
+    },
+    {
+      "claim_id": "MAWS-02",
+      "text": "Increasing air circulation is listed alongside insulation as a way to raise surface temperature.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ],
+      "supports": "The condensation-prevention statement in the remediation chapter.",
+      "limitations": "Framed for schools and commercial buildings, with no residential fan specifications."
+    },
+    {
+      "claim_id": "MAWS-03",
+      "text": "Reducing moisture and raising surface temperature are two separate directions for preventing condensation.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "The fact sheet places them side by side rather than equating air movement with dehumidification.",
+      "limitations": "Does not examine whether a fan simultaneously draws in humid outdoor air."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "Circulation carries heat to cold surfaces; fans, moving furniture away from corners, and opening cooler closet doors are examples that increase circulation.",
+      "limitations": "No performance data. Does not mean a fan exhausts moisture outdoors."
+    },
+    {
+      "source_id": "EPA-MOLD-GUIDE-CH2",
+      "title": "Mold Remediation in Schools and Commercial Buildings Guide: Chapter 2",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage (based on EPA 402-K-01-001, reprinted September 2008)",
+      "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-2",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Increasing air circulation is one method for raising surface temperature.",
+      "limitations": "Not a residential equipment standard."
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "The two directions for preventing condensation are distinct: lower relative humidity or raise surface temperature.",
+      "limitations": "Does not equate circulation with dehumidification."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Blowing air across a wet window sometimes reduces the water. That does not necessarily mean the breeze pushed water vapor out the window. When warmer room air reaches the glass again, the glass gains heat from that air and its surface temperature rises. Once it rises above the dew point, new condensation slows down."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-page-says-heat-not-drying",
+      "text": "The page talks about delivering heat"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA states directly that circulation carries heat to cold surfaces. Its examples for increasing circulation include opening doors, using fans, and moving furniture away from wall corners. The guide for schools and commercial buildings pairs increasing air circulation with insulation, describing both as ways to raise surface temperature. Neither page calls a household circulating fan a dehumidifier."
+    },
+    {
+      "type": "source_note",
+      "text": "“Circulation carries heat to cold surfaces” appears on EPA’s home page; circulation as a way to raise surface temperature appears in the remediation chapter.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME",
+        "EPA-MOLD-GUIDE-CH2"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "keep-the-two-directions-apart",
+      "text": "Delivering heat and removing water are two different directions"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Tech divides condensation prevention into lowering relative humidity or raising surface temperature. Moving indoor air around addresses the second direction. If that same fan pushes humid bathroom air into a colder room, water vapor may increase and the dew point may rise, making the first direction worse. The page offers no guarantee of the net result."
+    },
+    {
+      "type": "source_note",
+      "text": "The two directions for preventing condensation are distinct: lower relative humidity or raise surface temperature.",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do not substitute a circulating fan for outdoor exhaust",
+      "text": "Moving moisture out of a house relies on a duct exhausting outdoors, not stirring indoor air around. Circulation only affects whether a surface gets warmed."
+    }
+  ],
+  "related_articles": [
+    "why-does-still-air-near-a-cold-wall-stay-wet",
+    "why-can-a-closed-closet-stay-colder-than-the-room",
+    "why-does-a-bathroom-fan-clear-a-fogged-mirror"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "heat-airflow"
+  ],
+  "content_id": "MOVING-AIR-WARMS-SURFACE",
+  "locale": "en-US",
+  "slug": "why-can-moving-air-warm-a-cold-surface",
+  "translation_of": "MOVING-AIR-WARMS-SURFACE",
+  "topic_id": "condensation"
+}

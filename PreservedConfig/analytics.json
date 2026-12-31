@@ -1,0 +1,5 @@
+{
+  "_instructions": "只要把 Google Analytics 4 的評估 ID 貼到 measurement_id。格式是 G- 開頭，例如 G-AB12CD34EF。留空代表關閉，不會載入任何追蹤碼，也不必改其他檔案。若改用 Google Tag Manager，把容器 ID 貼到 container_id（GTM- 開頭）。兩欄都填時只使用 measurement_id。改完後重新執行建置器即可。",
+  "measurement_id": "G-13H45BZNE1",
+  "container_id": "GTM-TKQS3TM6"
+}

@@ -1,0 +1,184 @@
+{
+  "content_id": "why-can-an-open-stairwell-affect-temperature-distribution",
+  "locale": "zh-TW",
+  "slug": "why-can-an-open-stairwell-affect-temperature-distribution",
+  "translation_of": "why-can-an-open-stairwell-affect-temperature-distribution",
+  "topic_id": "heat-airflow",
+  "seo_title": "開放式樓梯間為何影響室內溫度？認識煙囪效應",
+  "meta_description": "開放樓梯形成上下連通的空氣路徑，室內外溫差可能引發煙囪效應，改變不同樓層的空氣與熱量分布。",
+  "h1": "為什麼開放式樓梯間會影響溫度分布？",
+  "dek": "樓梯間可能讓樓層之間的空氣交換更容易；室內外溫差與建築高度則會影響空氣流動方向。",
+  "answer_first": "開放式樓梯間把不同樓層連成垂直空間，讓空氣有機會上下交換。若室內外溫差造成煙囪效應，壓力差可能推動低處與高處的空氣流動，進而影響樓層溫度；但效果仍取決於住宅高度、氣密性、風力與設備運轉。",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "開放式樓梯間形成上下連通的垂直通道，可能讓不同樓層之間的空氣更容易交換。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "CL02",
+      "text": "室內外溫差會造成空氣密度與壓力隨高度改變，形成煙囪效應；其方向會隨季節溫差關係而改變。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "CL03",
+      "text": "樓梯間對住宅溫度分布的實際影響取決於樓層高度、門窗與外殼氣密性、風力及室內設備運轉。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "CHAPTER 4. TALL BUILDINGS",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch04/a23_ch04_si.aspx",
+      "source_type": "專業技術資料",
+      "supports": "煙囪效應與室內外溫差、垂直通道及高度有關；冬季空氣可能在較低處進入、較高處排出，夏季方向可能反轉。",
+      "limitations": "章節主要討論高層建築的豎井與垂直通道；一般住宅的效應通常較小且更受氣密與風況影響。"
+    },
+    {
+      "source_id": "S02",
+      "title": "CHAPTER 4. TALL BUILDINGS",
+      "publisher": "ASHRAE Handbook（另一版本）",
+      "url": "https://handbook.ashrae.org/Handbooks/A15/SI/a15_ch04/a15_ch04_si.aspx",
+      "source_type": "專業技術資料",
+      "supports": "垂直連通空間的壓力差與建築高度及室內外溫差相關；溫差方向改變時，流動方向可能逆轉。",
+      "limitations": "屬建築工程原理，不能在缺少住宅高度、氣密性及壓力資料時量化某棟房子的效應。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "開放式樓梯間讓一樓與二樓共享較大的垂直空間。當樓層之間缺少門或隔牆時，空氣不只在單一房間內流動，也可能沿樓梯間上下交換。若室內外存在明顯溫差，這條垂直路徑還可能參與建築物的煙囪效應，進而影響不同樓層的溫度與壓力分布。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "ASHRAE 將樓梯井等垂直通道列為煙囪效應相關空間，並說明壓力差與溫差及高度有關。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "stairwell-as-vertical-path",
+      "text": "樓梯間為什麼會成為空氣通道？"
+    },
+    {
+      "type": "paragraph",
+      "text": "樓梯間通常連接多個樓層，若上下空間保持開放，空氣便有機會在樓層之間移動。這種移動可能來自室內不同高度的溫度差、室內外壓力差、風力，或空調設備造成的壓力變化。樓梯間因此不只是一個通行空間，也可能成為住宅內部空氣分配的一部分。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "ASHRAE 的垂直通道與煙囪效應說明支持樓梯間可能影響樓層間空氣交換。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "stack-effect-seasonal-direction",
+      "text": "煙囪效應在冬季與夏季有何不同？"
+    },
+    {
+      "type": "paragraph",
+      "text": "冬季室內空氣通常比室外暖，密度較低，整棟建築可能出現較低處進氣、較高處排氣的壓力趨勢。夏季若室外比室內熱，這個方向可能反轉。ASHRAE 指出，煙囪效應的壓力差與垂直高度及室內外空氣密度差有關，因此較高的連通空間和較大的溫差可能使效應更明顯。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "季節方向與高度、溫差的關係有 ASHRAE 建築工程章節支持。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-room-temperatures-change",
+      "text": "這會如何改變各樓層的溫度？"
+    },
+    {
+      "type": "paragraph",
+      "text": "當暖空氣向上移動，二樓或樓梯上方可能比一樓更暖；但這不是每間住宅都必然發生的固定模式。若樓梯間鄰近冷屋頂、外牆或大面積玻璃，表面熱交換可能改變局部體感；若風向、排風設備或空調送回風造成不同壓力，空氣流向也可能與單純的冬季煙囪效應不同。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "本段將煙囪效應原理應用於住宅情境；來源未提供一般住宅各樓層溫差的固定數值。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "factors-that-change-stairwell-effect",
+      "text": "哪些條件會放大或減弱影響？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "樓梯間是否完全開放，或有門、隔屏及可關閉的分隔。",
+        "住宅高度與上下樓層之間的垂直連通程度。",
+        "外牆、屋頂、窗戶及樓板周邊的氣密性。",
+        "室內外溫差、風向與風速。",
+        "浴室排風、廚房抽油煙機、壁爐及空調設備造成的壓力變化。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "ASHRAE 資料說明高度、室內外密度差與壓力分布；其他住宅條件會改變實際流動路徑。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "不要把所有樓層溫差都歸因於樓梯間",
+      "text": "屋頂隔熱、窗戶日射、管線與風管配置、不同房間的熱負荷，也會造成樓層溫度差。若要確認原因，需同時觀察溫度、門窗狀態與設備運轉。"
+    },
+    {
+      "type": "paragraph",
+      "text": "開放式樓梯間提供了垂直空氣交換的可能性，但其影響大小並非只由樓梯是否開放決定。住宅高度、氣密性、季節、風力與設備運轉共同決定空氣到底往哪裡流，以及熱量在哪些位置累積。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "本文引用的煙囪效應資料主要針對高層建築；住宅應用屬物理原理的審慎延伸，不能據此直接量化特定房屋。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit",
+  "risk_level": "YELLOW"
+}

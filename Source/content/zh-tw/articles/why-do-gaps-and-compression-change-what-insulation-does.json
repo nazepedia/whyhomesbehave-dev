@@ -1,0 +1,159 @@
+{
+  "robots": "inherit",
+  "seo_title": "空隙和壓縮為什麼會改變隔熱效果｜住宅現象研究室",
+  "meta_description": "說明隔熱材的空隙與壓縮為何會降低效果並可能伴隨凝結，以及鬆填厚度不能單獨代表熱阻。",
+  "h1": "空隙和壓縮，為什麼會改變隔熱材料的作用？",
+  "dek": "能源部手冊寫：不要壓縮隔熱材，要完整覆蓋；空隙會降低效果，並可能造成凝結。鬆填材料的厚度也不能單獨代表熱阻。",
+  "answer_first": "隔熱要靠完整、未被壓扁的覆蓋來減慢熱流。2006 年能源部手冊寫，空隙會降低效果並可能造成凝結，且不應壓縮隔熱材。另頁提醒，鬆填材料的厚度不能單獨用來判定熱阻。",
+  "claim_ids": [
+    "GCIN-01",
+    "GCIN-02",
+    "GCIN-03"
+  ],
+  "source_ids": [
+    "DOE-HOUSE-SYSTEM-2006",
+    "DOE-ADD-INSULATION"
+  ],
+  "claims": [
+    {
+      "claim_id": "GCIN-01",
+      "text": "能源部 2006 年手冊寫：提供完整覆蓋、不要壓縮隔熱材；空隙會降低效果並可能造成凝結。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "手冊第三步「為舒適而隔熱」的安裝要求。",
+      "limitations": "沒有給出空隙比例和效果下降的公式，也沒有說每一處空隙都會凝結。"
+    },
+    {
+      "claim_id": "GCIN-02",
+      "text": "鬆填隔熱材的厚度不能作為判斷其熱阻的唯一因素，尤其在閣樓。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-ADD-INSULATION"
+      ],
+      "supports": "能源部「為既有住宅添加隔熱」頁的註記。",
+      "limitations": "頁面要讀者改查隔熱資料表以估計既有材料的熱阻，沒有在這頁附上該表。"
+    },
+    {
+      "claim_id": "GCIN-03",
+      "text": "該頁要求在添加隔熱之前先確定房子已適當氣密。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-ADD-INSULATION"
+      ],
+      "supports": "頁面開頭將能源評估與氣密放在加隔熱之前。",
+      "limitations": "沒有說隔熱完成後就不再需要氣密。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "完整覆蓋、勿壓縮；空隙降低效果並可能造成凝結。",
+      "limitations": "2006 年消費者手冊，無量化曲線。凝結是所列風險，不是預測。"
+    },
+    {
+      "source_id": "DOE-ADD-INSULATION",
+      "title": "Adding Insulation to an Existing Home",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guidance",
+      "url": "https://www.energy.gov/energysaver/adding-insulation-existing-home",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "鬆填厚度不能獨力代表熱阻；加隔熱前應先氣密。",
+      "limitations": "指引讀者去查熱阻資料，本身不是材料表，也不是施工手冊。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "隔熱材料上的標示熱阻，假設它以設計的厚度和密度鋪滿。被踩扁、被塞進一個太小的空腔，或中間留一道縫，現場就不再是那個標示。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "coverage-and-compression",
+      "text": "覆蓋與壓縮"
+    },
+    {
+      "type": "paragraph",
+      "text": "2006 年手冊在密封之後才談隔熱，並寫：完整覆蓋，不要壓縮。空隙會降低效果，並可能造成凝結。壓縮讓材料裡用來擋熱的靜止空氣變少；空隙則讓熱和空氣有一條沒被材料擋住的路。手冊沒有給出「壓到幾公分還剩多少」。"
+    },
+    {
+      "type": "source_note",
+      "text": "勿壓縮、空隙可能降低效果並凝結，出自 2006 年能源部手冊。",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "thickness-is-not-r-value",
+      "text": "厚度不是熱阻本身"
+    },
+    {
+      "type": "paragraph",
+      "text": "既有住宅加隔熱的頁面特別註明：厚度不能作為判斷鬆填材料熱阻的唯一因素，閣樓尤其如此。看得到多厚，仍要知道是哪一種材料，才能用能源部的隔熱資料估計熱阻。該頁同時把氣密放在加隔熱之前，因為空隙和漏氣不是靠把材料鋪厚就能自動消失。"
+    },
+    {
+      "type": "table",
+      "caption": "三種和標示值偏離的情況。",
+      "headers": [
+        "情況",
+        "資料說它改變什麼",
+        "資料沒說的"
+      ],
+      "rows": [
+        [
+          "被壓縮",
+          "不應壓縮；隱含偏離完整安裝。",
+          "剩餘熱阻的百分比。"
+        ],
+        [
+          "有空隙",
+          "效果下降，並可能凝結。",
+          "多大的縫才算。"
+        ],
+        [
+          "只量鬆填厚度",
+          "不能獨力得出熱阻。",
+          "代替材料種類。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "鬆填厚度不能獨力代表熱阻；加隔熱前應先氣密。",
+      "source_ids": [
+        "DOE-ADD-INSULATION"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "這不是閣樓施工說明",
+      "text": "手冊還提到安裝品質與規範熱阻，但沒有步驟。看到被壓扁的材料，不能用這篇算出該補多少。"
+    }
+  ],
+  "related_articles": [
+    "why-does-insulation-not-replace-air-sealing",
+    "can-adding-insulation-make-moisture-problems-worse",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "GAPS-COMPRESSION-INSULATION",
+  "locale": "zh-TW",
+  "slug": "why-do-gaps-and-compression-change-what-insulation-does",
+  "translation_of": "GAPS-COMPRESSION-INSULATION",
+  "topic_id": "heat-airflow"
+}

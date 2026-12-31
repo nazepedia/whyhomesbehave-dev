@@ -1,0 +1,281 @@
+{
+  "content_id": "whb-what-is-the-difference-between-a-vented-and-unvented-attic",
+  "locale": "zh-TW",
+  "slug": "what-is-the-difference-between-a-vented-and-unvented-attic",
+  "translation_of": "whb-what-is-the-difference-between-a-vented-and-unvented-attic",
+  "topic_id": "heat-airflow",
+  "risk_level": "YELLOW",
+  "seo_title": "通風閣樓與不通風閣樓有什麼不同？邊界與防潮比較｜住宅現象研究室",
+  "meta_description": "比較通風閣樓與不通風（調節）閣樓在熱與氣密邊界位置、風管環境、水氣冷凝管理及法規條件上的差異，說明為何不存在單一萬用設計。",
+  "h1": "通風閣樓與不通風閣樓有什麼不同？",
+  "dek": "兩者的根本差別不只是「有沒有通風口」，而是把住宅的熱與氣密邊界畫在天花板上，還是畫在屋頂斜板下方；哪種較適合，取決於氣候、風管位置與防潮施工條件。",
+  "answer_first": "通風閣樓將住宅的「熱與氣密邊界」放在天花板平面，讓閣樓本身與室外空氣連通，藉以在夏季排散熱氣、在冬季協助帶走微量濕氣；不通風閣樓（又稱調節或密封閣樓）則將邊界上移至屋頂斜板下方，封閉對外通風口，使閣樓內部溫濕度接近居住空間，特別常在風管或設備須置於閣樓時採用。兩者並無絕對優劣，但在水氣冷凝控制、法規隔熱比例要求與漏水檢視方式上差異顯著。",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "statement": "通風閣樓與不通風閣樓最核心的區別在於熱與氣密邊界位置：前者位於天花板平面（閣樓屬未調節空間），後者位於屋頂板下方（閣樓納入已調節外殼內）。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "claim_id": "CLM-02",
+      "statement": "設計得當的通風閣樓透過屋簷進氣口與屋脊／高處排氣口形成氣流路徑，可協助降低夏季閣樓高溫，並在寒冷地區減少冬季濕氣累積與冰壩（ice dam）風險。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ]
+    },
+    {
+      "claim_id": "CLM-03",
+      "statement": "不通風閣樓將空調風管與設備包覆於接近室內溫濕度的環境中，可顯著減輕未調節空間常見的風管傳導熱損與極端高溫暴露。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "claim_id": "CLM-04",
+      "statement": "由於缺乏室外空氣吹乾路徑，不通風閣樓依賴嚴格的氣密與冷凝面溫度控制；依據 IRC 等建築規範框架，不同氣候區需在屋頂板側配置相應條件的氣密隔熱層以防冬季水氣凝結。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ]
+    },
+    {
+      "claim_id": "CLM-05",
+      "statement": "將既有通風閣樓單純封堵通風口而未搭配經計算的屋頂隔熱、防潮與法規檢核，可能大幅提高屋面板冷凝、腐朽與黴菌風險。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "Building America Solution Center",
+      "organization": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
+      "url": "https://basc.pnnl.gov/",
+      "source_type": "national_laboratory",
+      "supports": "支持通風與不通風閣樓的邊界定義、屋簷／屋脊進排氣配置、風管位置考量、冷凝面控制與不可任意封堵通風口的建築實務原則。",
+      "limitations": "依據北美木造斜屋頂與氣候區系統撰寫，若套用於平屋頂混凝土構造或不同防水層系統，構造細節並不直接相同。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ]
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "U.S. Department of Energy — Energy Saver",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "url": "https://www.energy.gov/energysaver",
+      "source_type": "government_agency",
+      "supports": "支持閣樓隔熱與通風如何影響住宅冷暖氣負荷、以及閣樓內設備受溫差衝擊的基本觀念。",
+      "limitations": "屬於住宅教育通識資源，未細分特定氣候區各別工程比例計算與屋頂檢驗法規。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-03"
+      ]
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "International Residential Code (IRC) & IECC Building Envelope Framework",
+      "organization": "國際法規委員會（International Code Council, ICC）",
+      "url": "https://www.iccsafe.org/",
+      "source_type": "model_code",
+      "supports": "支持國際住宅規範（IRC）／國際節能規範（IECC）對於不通風閣樓組件之冷凝控制、氣候區分類與防火隔熱保護的法規架構。",
+      "limitations": "具體要求的隔熱 R 值比例、防火覆蓋層規定與版本條文會隨法規修訂版次及各地方政府採納情況而異，實作前應查核當地現行法規。",
+      "claim_ids": [
+        "CLM-04",
+        "CLM-05"
+      ]
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "organization": "美國冷凍空調工程師學會（ASHRAE）",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_standard",
+      "supports": "支持閣樓空氣交換與熱濕傳遞原理，包括浮力／風壓驅動屋頂通風及水氣接觸冷屋面板之結露熱力學機制。",
+      "limitations": "工程手冊偏向物理原則與模型分析，無法涵蓋單棟建築之屋面漏水歷史或施工瑕疵。",
+      "claim_ids": [
+        "CLM-02"
+      ]
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "boundary-location",
+      "text": "關鍵不在通風口數量，而是「熱邊界畫在哪裡」"
+    },
+    {
+      "type": "paragraph",
+      "text": "討論斜屋頂閣樓設計時，「通風閣樓」（vented attic）與「不通風閣樓」（unvented attic，亦常稱為密封或調節式閣樓）是最常見的兩種架構。要理解它們的差別，最簡單的方法是拿起紅筆在建築剖面圖上問一個問題：我們要把這棟房子的「保溫隔熱與氣密邊界」畫在哪一條線上？"
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "通風閣樓：紅線畫在「頂樓天花板平面」。居住區被保護在天花板以下，閣樓本身刻意透過屋簷進氣口與屋脊或高處排氣口與室外空氣連通，屬於未調節空間。",
+        "不通風閣樓：紅線往上移，貼齊「屋頂斜板／屋面板內側」。外殼不設對外通風口，整個閣樓空間被納入房屋的熱與氣密邊界之內，溫濕度環境較接近室內。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於兩種閣樓熱邊界與氣密邊界位置定義的說明，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "side-by-side-comparison",
+      "text": "通風閣樓與不通風閣樓的核心差異"
+    },
+    {
+      "type": "table",
+      "caption": "通風閣樓 vs. 不通風閣樓主要特徵比較",
+      "headers": [
+        "比較項目",
+        "通風閣樓（Vented）",
+        "不通風閣樓（Unvented / Conditioned）"
+      ],
+      "rows": [
+        [
+          "熱與氣密邊界",
+          "天花板平面",
+          "屋頂斜板／屋面板下方"
+        ],
+        [
+          "閣樓溫濕度環境",
+          "接近室外氣候（夏季高溫、冬季低溫）",
+          "接近室內調節條件（溫差較平緩）"
+        ],
+        [
+          "閣樓內的空調風管",
+          "暴露於極端溫差，熱損失與冷凝風險較高",
+          "位於熱邊界內，大幅降低管道溫差負荷"
+        ],
+        [
+          "濕氣排除策略",
+          "依靠連續室外進排氣氣流吹乾",
+          "依靠氣密不透氣隔熱層控制屋面板溫度與水氣擴散"
+        ],
+        [
+          "屋頂形狀適應性",
+          "適合構造單純、易形成連續進排氣的斜屋頂",
+          "在複雜多斜屋頂、難設計通風路徑時常具優勢"
+        ],
+        [
+          "常見管理考量",
+          "須做好天花板氣密（含燈具與檢修口），避免遮擋屋簷進氣",
+          "須遵守法規隔熱比例與防火覆蓋要求，並留意屋面漏水較難目視察覺"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "本對照表關於兩種系統性能差異、風管位置優勢與管理條件之整理，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-and-climate-rules",
+      "text": "為什麼不通風閣樓更講究水氣與法規條件？"
+    },
+    {
+      "type": "paragraph",
+      "text": "在通風閣樓中，只要進氣與排氣路徑暢通（例如屋簷下與屋脊上方都具備平衡且無阻礙的通風開口），夏季熱空氣可以自然或受風力帶走，寒冷地區冬天也較能排除少量從室內漏上來的濕氣，並維持屋面板冷卻以降低融雪再結冰形成「冰壩」的風險。"
+    },
+    {
+      "type": "paragraph",
+      "text": "一旦改為不通風閣樓，室外空氣再也不會進來協助吹乾屋面板內側。因此，它對建築物理設計的容錯率較低：如果溫暖潮濕的室內空氣透過透氣隔熱棉接觸到冬天冰冷的屋頂板，水氣就會在板材背面凝結。為此，諸如國際住宅規範（IRC）等建築法規框架要求依所在氣候區，在屋頂板冷凝面側配置足夠比例的氣密不透氣隔熱材料（例如閉孔噴塗發泡或外部剛性隔熱板），以維持冷凝面溫度高於室內露點，具體比例與防火覆蓋條件則隨法規版本與當地採納規範而異。"
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於通風除濕作用、冰壩風險與不通風閣樓冷凝控制法規架構的說明，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "沒有哪一種閣樓永遠比較好",
+      "text": "選擇通風或不通風閣樓，高度取決於當地氣候濕度、是否必須把空調設備與風管放在閣樓、屋頂幾何複雜度、屋頂防水維護方式、預算與當地建築規範。在設計良好且施工嚴謹的前提下，兩種系統都能維持穩定表現。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "切勿未經評估就自行封閉既有閣樓通風口",
+      "text": "部分屋主覺得夏季閣樓太熱或冬天太冷，便想自行把屋簷或屋脊通風口封起來。若既有通風閣樓並未在屋頂斜板側配置經工程計算與法規認可的氣密隔熱及水氣控制系統，單純封堵通風口極易導致水氣滯留、屋面板冷凝腐朽與發霉。此外，若改用噴塗發泡覆蓋屋頂內側，也需事前確認日後屋頂滲水偵測、防火覆蓋層（thermal/ignition barrier）與當地建築法規要求。"
+    },
+    {
+      "type": "source_note",
+      "text": "關於不可擅自封閉既有通風口及改建法規與防水檢修考量的提醒，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    {
+      "slug": "why-can-a-duct-in-an-unconditioned-space-lose-heat",
+      "title": "為什麼未調節空間的風管會損失熱量？",
+      "topic_id": "heat-airflow"
+    },
+    {
+      "slug": "why-can-a-closed-attic-hatch-cause-heat-problems",
+      "title": "為什麼閣樓檢修口沒關好會造成熱問題？",
+      "topic_id": "heat-airflow"
+    },
+    {
+      "slug": "why-can-an-upstairs-bedroom-be-hotter-at-night",
+      "title": "為什麼樓上臥室晚上比較熱？",
+      "topic_id": "heat-airflow"
+    }
+  ],
+  "related_topic_ids": [
+    "attics-roofs",
+    "moisture-condensation",
+    "building-envelope",
+    "hvac-ventilation"
+  ],
+  "robots": "inherit"
+}

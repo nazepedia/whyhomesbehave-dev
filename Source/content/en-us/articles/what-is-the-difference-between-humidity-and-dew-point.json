@@ -1,0 +1,412 @@
+{
+  "robots": "inherit",
+  "seo_title": "Humidity vs. Dew Point: Key Differences | Why Homes Behave",
+  "meta_description": "Learn how relative humidity, dew point and other humidity measures differ, including a worked cooling example and what each reading tells you about condensation.",
+  "h1": "What Is the Difference Between Humidity and Dew Point?",
+  "dek": "Relative humidity is a percentage; dew point is a temperature. They describe different aspects of moist air, and neither should be read without knowing the air temperature and, when precision matters, pressure.",
+  "answer_first": "Humidity is a broad term. In everyday use it often means relative humidity, a percentage that shows how close air is to saturation at its current temperature. Dew point is the temperature to which that air must be cooled, at the same pressure, to reach saturation. At comparable pressure, dew point is usually more useful for comparing the amount of water vapor in air at different temperatures, while relative humidity shows how close the air is to saturation under its current conditions.",
+  "claim_ids": [
+    "DEW-01",
+    "DEW-02",
+    "DEW-03",
+    "DEW-04",
+    "DEW-05",
+    "DEW-06"
+  ],
+  "source_ids": [
+    "ASHRAE-PSYCHROMETRICS-2025",
+    "NOAA-NESDIS-WHAT-IS-HUMIDITY-2025",
+    "NWS-HUMIDITY-GLOSSARY",
+    "MET-OFFICE-UNDERSTANDING-HUMIDITY",
+    "MET-OFFICE-DEW-POINT"
+  ],
+  "claims": [
+    {
+      "claim_id": "DEW-01",
+      "text": "“Humidity” is an umbrella term for water vapor in air; in everyday weather reporting it is often used as shorthand for relative humidity, but several distinct humidity measures exist.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-HUMIDITY-GLOSSARY",
+        "MET-OFFICE-UNDERSTANDING-HUMIDITY"
+      ],
+      "supports": "The National Weather Service glossary notes that humidity is popularly used synonymously with relative humidity, while the Met Office describes relative humidity, specific humidity, mixing ratio and dew point as different measures.",
+      "limitations": "These are general meteorological definitions. The exact quantity meant by “humidity” should still be stated when precision matters, especially in building-science or HVAC work."
+    },
+    {
+      "claim_id": "DEW-02",
+      "text": "Relative humidity is a percentage comparing the water-vapor pressure in a sample with the saturation vapor pressure at the same air temperature and pressure; it therefore depends on both moisture content and temperature.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ASHRAE-PSYCHROMETRICS-2025",
+        "NWS-HUMIDITY-GLOSSARY"
+      ],
+      "supports": "ASHRAE defines relative humidity from actual and saturation water-vapor partial pressures at the relevant temperature and pressure. The National Weather Service explains that saturation capacity depends on temperature, so relative humidity alone does not directly state the actual amount of atmospheric moisture.",
+      "limitations": "The percentage describes proximity to saturation, not the mass of water vapor in a room or the amount of moisture stored in building materials. Sensor readings also describe conditions only at the sensor location."
+    },
+    {
+      "claim_id": "DEW-03",
+      "text": "Dew-point temperature is the temperature at which a moist-air sample reaches saturation when cooled at the same pressure while retaining its humidity ratio; at a fixed pressure, a higher dew point generally indicates more water vapor in the air.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ASHRAE-PSYCHROMETRICS-2025",
+        "NOAA-NESDIS-WHAT-IS-HUMIDITY-2025",
+        "MET-OFFICE-UNDERSTANDING-HUMIDITY"
+      ],
+      "supports": "ASHRAE defines dew point using the same humidity ratio at the same total pressure. NOAA and the Met Office describe dew point as the saturation temperature and explain its relationship to the amount of moisture in air.",
+      "limitations": "Dew point is a temperature, not a mass or percentage. Comparisons of dew point as a moisture indicator assume broadly comparable air pressure; pressure must be considered when precise psychrometric comparisons are made across different elevations or conditions."
+    },
+    {
+      "claim_id": "DEW-04",
+      "text": "Humidity ratio, specific humidity and absolute humidity describe water vapor using mass-based quantities, whereas relative humidity is a saturation percentage and dew point is a temperature.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ASHRAE-PSYCHROMETRICS-2025",
+        "MET-OFFICE-UNDERSTANDING-HUMIDITY"
+      ],
+      "supports": "ASHRAE defines humidity ratio, specific humidity and absolute humidity by their respective mass relationships; the Met Office distinguishes specific humidity and mixing ratio from relative humidity and dew point.",
+      "limitations": "The measures use different denominators and units and are not interchangeable without the relevant temperature, pressure and air-state information. Terminology such as “mixing ratio” and “humidity ratio” can vary by discipline."
+    },
+    {
+      "claim_id": "DEW-05",
+      "text": "If moist air is heated or cooled without adding or removing water vapor and pressure remains constant, its humidity ratio and dew point remain approximately unchanged before condensation begins, while its relative humidity changes with temperature.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ASHRAE-PSYCHROMETRICS-2025",
+        "NOAA-NESDIS-WHAT-IS-HUMIDITY-2025"
+      ],
+      "supports": "ASHRAE describes sensible heating and cooling as processes in which humidity ratio remains unchanged. NOAA explains that the same moisture amount can correspond to higher relative humidity in cooler air and lower relative humidity in warmer air. The example table applies these relationships to a stated illustrative condition.",
+      "limitations": "This is an idealized sensible-heating or sensible-cooling example at constant pressure, before the air reaches saturation. Real rooms may exchange air, add or remove moisture, and have temperature gradients; once condensation occurs, vapor content changes."
+    },
+    {
+      "claim_id": "DEW-06",
+      "text": "Condensation can form on a surface when the surface cools to or below the dew-point temperature of the air immediately next to it.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "MET-OFFICE-DEW-POINT",
+        "ASHRAE-PSYCHROMETRICS-2025"
+      ],
+      "supports": "The Met Office describes dew formation when a surface becomes cooler than the dew point of the adjacent air; ASHRAE provides the psychrometric definition of dew point and saturation.",
+      "limitations": "This explains a physical condition, not a diagnosis of a particular window, wall or pipe. Actual condensation also depends on local surface temperature, nearby air conditions, material properties and duration."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ASHRAE-PSYCHROMETRICS-2025",
+      "title": "2025 ASHRAE Handbook—Fundamentals, Chapter 1: Psychrometrics",
+      "publisher": "ASHRAE",
+      "source_type": "Technical handbook chapter",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch01/F25_Ch01_si.aspx",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "Defines humidity ratio, specific humidity, absolute humidity, relative humidity and dew-point temperature; describes sensible heating and cooling with unchanged humidity ratio and the relationship among air temperature, vapor pressure and saturation.",
+      "limitations": "This is a technical handbook chapter. Its definitions and calculation relationships do not diagnose a particular home or replace measurements of local air and surface conditions."
+    },
+    {
+      "source_id": "NOAA-NESDIS-WHAT-IS-HUMIDITY-2025",
+      "title": "What Is Humidity?",
+      "publisher": "NOAA National Environmental Satellite, Data, and Information Service (NESDIS)",
+      "source_type": "Government educational explainer",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-humidity",
+      "published_at": "2025-08-28",
+      "accessed_at": "2026-12-20",
+      "supports": "Explains absolute and relative humidity, how temperature changes the relative-humidity percentage for the same moisture amount, and dew point as a saturation temperature.",
+      "limitations": "This is an educational explainer for general readers and students. It simplifies some psychrometric terminology and is not a detailed engineering reference for building calculations."
+    },
+    {
+      "source_id": "NWS-HUMIDITY-GLOSSARY",
+      "title": "National Weather Service Glossary: Humidity, Relative Humidity, and Specific Humidity",
+      "publisher": "NOAA National Weather Service",
+      "source_type": "Official meteorological glossary",
+      "url": "https://forecast.weather.gov/glossary.php?word=HUMIDITY",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "Defines humidity, relative humidity and specific humidity in the National Weather Service glossary; notes that the everyday term humidity is often used to mean relative humidity and that RH depends on temperature.",
+      "limitations": "This is a concise glossary entry. It does not provide a full technical treatment of psychrometrics, pressure effects or indoor-building diagnosis."
+    },
+    {
+      "source_id": "MET-OFFICE-UNDERSTANDING-HUMIDITY",
+      "title": "Understanding humidity",
+      "publisher": "UK Met Office",
+      "source_type": "National meteorological service explainer",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "Distinguishes relative humidity, specific humidity, mixing ratio and dew point; explains common humidity-measurement approaches including psychrometers and capacitive sensors.",
+      "limitations": "This is a general meteorological explainer. Its brief descriptions are intended for public understanding, not as a complete HVAC calculation standard or a diagnosis of a particular building."
+    },
+    {
+      "source_id": "MET-OFFICE-DEW-POINT",
+      "title": "Dew",
+      "publisher": "UK Met Office",
+      "source_type": "National meteorological service explainer",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/temperature/dew",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "Explains that dew can form when a surface cools below the dew point of adjacent air and describes dew point as dependent on air humidity and pressure.",
+      "limitations": "The page focuses on outdoor dew formation and general meteorology. The physical principle applies to surfaces more broadly, but it does not assess the temperatures or moisture conditions of an individual home."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "People often use “humidity” as if it were one simple reading. A weather app might show 80%, a room sensor might show 45%, and a forecast might report a dew point in degrees. These numbers are related, but they do not describe the same thing. The key is to ask whether a number describes how close air is to saturation, how much water vapor it contains, or the temperature at which condensation would begin."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidity-is-a-family-of-measures",
+      "text": "Humidity is a family of measures, not one number"
+    },
+    {
+      "type": "paragraph",
+      "text": "In everyday conversation, “humidity” usually means relative humidity. In technical work, however, the word can refer to several ways of describing water vapor in moist air. Relative humidity is a percentage. Humidity ratio and specific humidity are mass ratios. Absolute humidity is mass per volume. Dew point is a temperature."
+    },
+    {
+      "type": "paragraph",
+      "text": "Those differences matter. A percentage cannot be read as grams of water, and a temperature is not a direct mass measurement. Before comparing two readings, identify the quantity, its unit, the air temperature and—when precision matters—the air pressure."
+    },
+    {
+      "type": "source_note",
+      "text": "The National Weather Service notes that “humidity” is often used as shorthand for relative humidity; the Met Office distinguishes relative humidity, specific humidity, mixing ratio and dew point.",
+      "source_ids": [
+        "NWS-HUMIDITY-GLOSSARY",
+        "MET-OFFICE-UNDERSTANDING-HUMIDITY"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Common ways to describe water vapor in air",
+      "headers": [
+        "Measure",
+        "What it describes",
+        "Typical unit",
+        "Main point"
+      ],
+      "rows": [
+        [
+          "Relative humidity (RH)",
+          "Actual water-vapor pressure compared with saturation pressure at the current air temperature",
+          "%",
+          "Changes when temperature changes, even if no water vapor is added or removed."
+        ],
+        [
+          "Dew-point temperature",
+          "Temperature at which the air reaches saturation at the same pressure and humidity ratio",
+          "°C or °F",
+          "At a comparable pressure, a higher dew point generally means more water vapor."
+        ],
+        [
+          "Humidity ratio / mixing ratio",
+          "Mass of water vapor divided by mass of dry air",
+          "g/kg dry air",
+          "A mass ratio used in psychrometric and HVAC calculations."
+        ],
+        [
+          "Specific humidity",
+          "Mass of water vapor divided by total mass of moist air",
+          "g/kg moist air",
+          "Another mass-based measure, with a different denominator."
+        ],
+        [
+          "Absolute humidity",
+          "Mass of water vapor per unit volume of air",
+          "g/m³",
+          "Depends on volume and air density as well as vapor mass."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "ASHRAE defines humidity ratio as the mass of water vapor divided by the mass of dry air, specific humidity as the mass of vapor divided by the total mass of moist air, and absolute humidity as vapor mass per volume. In its psychrometric chapter, ASHRAE also uses “humidity ratio” for the mass ratio often called a mixing ratio in other explanations."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE provides the formal mass-based definitions; the Met Office also describes the distinction between specific humidity and mixing ratio.",
+      "source_ids": [
+        "ASHRAE-PSYCHROMETRICS-2025",
+        "MET-OFFICE-UNDERSTANDING-HUMIDITY"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-relative-humidity-measures",
+      "text": "What relative humidity actually measures"
+    },
+    {
+      "type": "paragraph",
+      "text": "Relative humidity compares the water vapor actually present with the amount associated with saturation at the same temperature and pressure. In ordinary atmospheric conditions, it can be understood as the actual water-vapor partial pressure divided by the saturation water-vapor pressure at the current air temperature, expressed as a percentage."
+    },
+    {
+      "type": "paragraph",
+      "text": "A reading of 50% RH does not mean that the air is “half full” in a simple container, nor does it tell you how many grams of water are in a room. It means the measured water-vapor pressure is about half the saturation pressure for that air temperature. Because saturation vapor pressure rises as temperature rises, the same vapor content can produce a lower RH in warmer air and a higher RH in cooler air."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE defines relative humidity from actual and saturation water-vapor pressures; the National Weather Service explains why the temperature dependence means RH alone does not directly state the amount of atmospheric moisture.",
+      "source_ids": [
+        "ASHRAE-PSYCHROMETRICS-2025",
+        "NWS-HUMIDITY-GLOSSARY"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-same-moisture-can-show-different-rh",
+      "text": "The same moisture can produce different RH readings"
+    },
+    {
+      "type": "paragraph",
+      "text": "Imagine a parcel of indoor air that is cooled without adding or removing water vapor. Before condensation begins, its humidity ratio stays approximately the same. Its dew point also stays approximately the same at constant pressure. But the cooler air is closer to saturation, so its relative humidity rises."
+    },
+    {
+      "type": "table",
+      "caption": "Illustrative cooling example at approximately 101.3 kPa, with no water vapor added or removed",
+      "headers": [
+        "Air temperature",
+        "Relative humidity",
+        "Dew point"
+      ],
+      "rows": [
+        [
+          "25°C",
+          "50%",
+          "about 13.9°C"
+        ],
+        [
+          "20°C",
+          "about 67.8%",
+          "about 13.9°C"
+        ],
+        [
+          "15°C",
+          "about 92.9%",
+          "about 13.9°C"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The values are rounded psychrometric estimates. The starting condition is 25°C and 50% RH; the air is then sensibly cooled at approximately constant pressure while its water-vapor content remains unchanged. The table stops before condensation begins. As the air approaches its dew point, RH approaches 100%. If cooling continues and liquid water forms, some vapor leaves the gas phase, so the original “unchanged moisture” assumption no longer applies."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE explains that sensible heating or cooling leaves humidity ratio unchanged and defines the relationship among relative humidity, vapor pressure and dew point; NOAA illustrates how the same moisture amount corresponds to different RH at different temperatures.",
+      "source_ids": [
+        "ASHRAE-PSYCHROMETRICS-2025",
+        "NOAA-NESDIS-WHAT-IS-HUMIDITY-2025"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "This is why two rooms can show the same relative humidity but contain different amounts of water vapor if their temperatures differ. It is also why a room’s RH reading can rise on a cold night even when nobody has showered, cooked or brought in additional moisture. Cooling alone can move the percentage upward."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-dew-point-tells-you",
+      "text": "What dew point tells you"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dew point is the temperature to which moist air must be cooled, at the same pressure and while retaining its humidity ratio, to reach saturation. At that point the air is at 100% relative humidity. If it is cooled further, water vapor can condense into liquid water or, under freezing conditions, deposit as ice."
+    },
+    {
+      "type": "paragraph",
+      "text": "At a similar air pressure, a higher dew point generally indicates more water vapor. Unlike RH, the dew-point value does not rise and fall merely because the same air is warmed or sensibly cooled. That makes dew point useful when comparing the moisture in air samples at different temperatures, provided their pressure conditions are reasonably comparable."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE defines dew point using the same humidity ratio at the same pressure; NOAA and the Met Office explain dew point as the temperature at which air reaches saturation.",
+      "source_ids": [
+        "ASHRAE-PSYCHROMETRICS-2025",
+        "NOAA-NESDIS-WHAT-IS-HUMIDITY-2025",
+        "MET-OFFICE-UNDERSTANDING-HUMIDITY"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Dew point is still not a mass unit. It is a temperature that is linked to water-vapor pressure and, at a fixed pressure, to the air’s moisture content. If you need a mass-based quantity for a building or HVAC calculation, humidity ratio or specific humidity may be the more direct measure. If air pressure differs substantially—for example, when comparing different elevations—pressure belongs in the comparison too."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-dew-point-matters-for-condensation",
+      "text": "Why dew point matters for condensation inside a home"
+    },
+    {
+      "type": "paragraph",
+      "text": "The air temperature is not the only temperature that matters in a room. Window glass, exterior wall corners, metal pipes and other surfaces can be colder than the surrounding room air. If a surface cools to or below the dew point of the air immediately next to it, water vapor can condense on that surface."
+    },
+    {
+      "type": "paragraph",
+      "text": "For example, if room air is 25°C with a dew point near 13.9°C, a window surface that falls below roughly 13.9°C may be at risk of condensation under those local conditions. This is a way to understand the physical relationship, not a remote diagnosis: actual surface temperature, local air movement, thermal bridges, humidity distribution and measurement accuracy all matter."
+    },
+    {
+      "type": "source_note",
+      "text": "The Met Office describes dew forming when a surface becomes cooler than the dew point of the adjacent air; ASHRAE supplies the underlying psychrometric definition of saturation and dew point.",
+      "source_ids": [
+        "MET-OFFICE-DEW-POINT",
+        "ASHRAE-PSYCHROMETRICS-2025"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "which-reading-should-you-use",
+      "text": "Which reading should you use at home?"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Use relative humidity together with air temperature when checking how close a room is to saturation. A percentage without its temperature is incomplete context.",
+        "Use dew point to compare the moisture content of air at different temperatures, as long as the air-pressure conditions are similar.",
+        "Compare a surface temperature with the dew point of nearby air when you are trying to understand the physical conditions that can lead to surface condensation.",
+        "Use humidity ratio or specific humidity when a mass-based moisture quantity is needed for a technical building-science or HVAC calculation."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Many household hygrometers display air temperature and relative humidity. Some devices also calculate and show dew point from those readings. If yours does not, the combination of temperature and RH still contains the information needed to estimate dew point; RH by itself does not."
+    },
+    {
+      "type": "source_note",
+      "text": "The Met Office describes psychrometers and electronic capacitive sensors that provide relative humidity or dew-point values; ASHRAE outlines how air temperature, pressure and humidity measures are related in psychrometric calculations.",
+      "source_ids": [
+        "MET-OFFICE-UNDERSTANDING-HUMIDITY",
+        "ASHRAE-PSYCHROMETRICS-2025"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "A humidity reading is not a moisture diagnosis",
+      "text": "Neither RH nor dew point identifies where water vapor came from, how much water is stored in walls or furnishings, or whether a hidden leak exists. Treat readings as measurements of the air at a particular place and time, not as a diagnosis of the whole building."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-main-difference",
+      "text": "The main difference, in one sentence"
+    },
+    {
+      "type": "paragraph",
+      "text": "Relative humidity tells you how close air is to saturation at its current temperature; dew point tells you the temperature at which that air would become saturated. They describe related but different properties, so the most useful choice depends on the question you are trying to answer."
+    }
+  ],
+  "related_articles": [
+    "why-is-my-house-so-humid",
+    "why-do-windows-get-condensation-on-the-inside",
+    "why-does-a-bathroom-stay-humid-after-showering"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "HUMIDITY-AND-DEW-POINT",
+  "locale": "en-US",
+  "slug": "what-is-the-difference-between-humidity-and-dew-point",
+  "translation_of": "HUMIDITY-AND-DEW-POINT",
+  "topic_id": "moisture"
+}

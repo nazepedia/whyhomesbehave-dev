@@ -1,0 +1,440 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Does a Bathroom Stay Humid After Showering? | Why Homes Behave",
+  "meta_description": "Learn why bathrooms stay humid after a shower: moisture left in the air and on surfaces, material buffering, fan runtime, real airflow and outdoor conditions.",
+  "h1": "Why Does a Bathroom Stay Humid After Showering?",
+  "dek": "A shower leaves more than vapor in the air. Water remains on surfaces and fabrics, materials can buffer moisture, and the exhaust fan may remove humid air more slowly than expected.",
+  "answer_first": "A bathroom can stay humid after a shower because the shower adds a concentrated burst of water vapor, liquid water remains on surfaces and textiles and continues evaporating, and ventilation may remove moisture more slowly than it is released. Some building materials also absorb and later release vapor. A fan that keeps running helps only when it delivers enough airflow through a complete path and exhausts outdoors.",
+  "claim_ids": [
+    "BATH-01",
+    "BATH-02",
+    "BATH-03",
+    "BATH-04",
+    "BATH-05",
+    "BATH-06",
+    "BATH-07"
+  ],
+  "source_ids": [
+    "ASHRAE-MOISTURE-2025",
+    "AIZAWA-BATHROOM-MOISTURE-2006",
+    "HVI-BATHROOM-VENTILATION",
+    "DOE-VENTILATION-GUIDELINE-2014",
+    "EPA-BIOLOGICAL-IAQ"
+  ],
+  "claims": [
+    {
+      "claim_id": "BATH-01",
+      "text": "Showering can create a concentrated moisture load in a short period. ASHRAE lists about 660 g of water vapor for a 15-minute shower, while a separate Japanese bathroom experiment reported 900–1,300 g associated with bathing under its tested conditions.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ASHRAE-MOISTURE-2025",
+        "AIZAWA-BATHROOM-MOISTURE-2006"
+      ],
+      "supports": "ASHRAE provides the 15-minute shower estimate, and the Waseda research record reports the range measured in its bathing experiments.",
+      "limitations": "The figures come from different source contexts and should not be treated as directly interchangeable or as a fixed quantity for every shower. The Waseda record available for review is an abstract, not the complete methods section."
+    },
+    {
+      "claim_id": "BATH-02",
+      "text": "When showering stops, some water remains on bathroom surfaces and textiles; free water surfaces and wet fabrics can continue releasing vapor while they dry.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ASHRAE-MOISTURE-2025",
+        "AIZAWA-BATHROOM-MOISTURE-2006"
+      ],
+      "supports": "ASHRAE identifies free water surfaces and drying wet fabrics as vapor sources. The Waseda experiment reports that a substantial share of the measured bathing moisture attached to surfaces.",
+      "limitations": "The sources do not establish how quickly a particular wall, floor, towel or bath mat will dry. Surface material, temperature, exposed area and airflow all affect drying."
+    },
+    {
+      "claim_id": "BATH-03",
+      "text": "Hygroscopic building materials can absorb water vapor when indoor humidity rises and release some of it later as conditions change, which can smooth and delay short-term humidity changes.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ASHRAE-MOISTURE-2025"
+      ],
+      "supports": "ASHRAE describes hygric buffering: hygroscopic materials adsorb vapor as relative humidity rises and release it when relative humidity falls, damping short-term fluctuations.",
+      "limitations": "This describes moisture buffering by materials; it does not mean that all visible liquid water is absorbed or that buffering permanently removes moisture from a bathroom."
+    },
+    {
+      "claim_id": "BATH-04",
+      "text": "Bathroom exhaust should continue after showering rather than stopping immediately when the water is turned off. HVI recommends 20 minutes after bathroom use, while DOE describes delay-off timers and humidity-based controls as ways to extend operation.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "HVI-BATHROOM-VENTILATION",
+        "DOE-VENTILATION-GUIDELINE-2014"
+      ],
+      "supports": "HVI explicitly recommends a 20-minute post-use fan period. DOE explains that exhaust ventilation should operate after use and discusses timer, delay-off and humidity-sensing controls.",
+      "limitations": "Twenty minutes is a general HVI recommendation, not a universal statutory requirement or a guarantee that every bathroom will be dry. The appropriate runtime depends on the actual moisture load and delivered airflow."
+    },
+    {
+      "claim_id": "BATH-05",
+      "text": "A fan’s delivered airflow can be much lower than its nominal rating when duct-system pressure and resistance are higher than the rating test conditions.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-VENTILATION-GUIDELINE-2014"
+      ],
+      "supports": "DOE gives examples of older single-speed fans rated at 50 CFM at 0.1 in. w.g. delivering about 23–31 CFM at 0.25 in. w.g., and 80 CFM fans delivering about 48–57 CFM under the latter condition.",
+      "limitations": "These are illustrative examples from a 2014 report, not predictions for every fan. Actual airflow depends on the fan model, operating point, duct layout, dampers and installation condition."
+    },
+    {
+      "claim_id": "BATH-06",
+      "text": "Effective bathroom exhaust requires an airflow path: moist air must reach the exhaust point and replacement air must be able to enter the room.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "HVI-BATHROOM-VENTILATION"
+      ],
+      "supports": "HVI recommends placing exhaust points over or near showers and tubs, locating them away from supply points to draw air through the room, and providing door undercut clearance for replacement air.",
+      "limitations": "The guidance does not determine the airflow path or pressure balance in a specific bathroom. Door construction, supply registers and room layout differ."
+    },
+    {
+      "claim_id": "BATH-07",
+      "text": "Exhausted bathroom air should be discharged outdoors; opening a window is conditional because warm, humid outdoor air can add moisture rather than remove it.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-VENTILATION-GUIDELINE-2014",
+        "EPA-BIOLOGICAL-IAQ"
+      ],
+      "supports": "DOE says bathroom exhaust should terminate outdoors rather than in an attic or crawlspace. EPA recommends an outdoor-vented bathroom fan or a window when conditions allow, and notes that warm humid outdoor air can add moisture even when its relative-humidity percentage is lower.",
+      "limitations": "This general principle does not establish whether opening a particular window will help at a particular time. Indoor and outdoor temperature and moisture content must be considered."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ASHRAE-MOISTURE-2025",
+      "title": "2025 ASHRAE Handbook—Fundamentals, Chapter 37: Moisture Management in Buildings",
+      "publisher": "ASHRAE",
+      "source_type": "Technical handbook chapter",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch37/F25_Ch37_si.aspx",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "The handbook tabulates an illustrative release of 660 g of water vapor for a 15-minute shower; identifies free water surfaces and wet fabrics as moisture sources while drying; and explains how hygroscopic building materials absorb and later release water vapor, buffering short-term indoor humidity changes.",
+      "limitations": "The table is a reference estimate, not a measurement of every shower or bathroom. Moisture release and drying depend on water use, room conditions, surface area, materials, ventilation and time. The handbook does not predict the drying time of a particular bathroom."
+    },
+    {
+      "source_id": "AIZAWA-BATHROOM-MOISTURE-2006",
+      "title": "Thermal environment and moisture production in the bathroom",
+      "publisher": "Waseda University (research record for HB 2006 proceedings)",
+      "source_type": "Conference proceeding research record",
+      "url": "https://waseda.elsevierpure.com/en/publications/thermal-environment-and-moisture-production-in-the-bathroom/",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "The research abstract reports experiments examining bathing, ventilation and bathroom moisture. It states that bathroom relative humidity rapidly reached 100% after shower use in the tested conditions, and reports 900–1,300 g of moisture associated with bathing, with about half attaching to surfaces and the remaining amount being removed by ventilation.",
+      "limitations": "The accessible university record provides the abstract and bibliographic details, not the full experimental methods or all measurement definitions. The reported range belongs to that study’s test conditions and must not be treated as a universal amount for an ordinary shower or as a prediction for an individual home."
+    },
+    {
+      "source_id": "HVI-BATHROOM-VENTILATION",
+      "title": "Bathroom Ventilation",
+      "publisher": "Home Ventilating Institute (HVI)",
+      "source_type": "Industry association ventilation guidance",
+      "url": "https://www.hvi.org/resources/publications/bathroom-ventilation/",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "HVI recommends locating exhaust points over or near showers and tubs, providing a path for replacement air through the bathroom door, and leaving the exhaust fan on for 20 minutes after bathroom use.",
+      "limitations": "These are HVI ventilation recommendations, not a guarantee that every bathroom will be dry after exactly 20 minutes. Required airflow and drying time vary with room size, fixtures, fan performance, duct resistance, moisture load and climate."
+    },
+    {
+      "source_id": "DOE-VENTILATION-GUIDELINE-2014",
+      "title": "Measure Guideline: Selecting Ventilation Systems for Existing Homes",
+      "publisher": "U.S. Department of Energy, Building America",
+      "source_type": "Government technical report",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_ventilation_systems.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "The report explains that bathroom exhaust should continue for a period after use and describes delay-off timers and humidity controls. It also explains how duct pressure, tight bends, obstructions and backdraft dampers can reduce delivered airflow; gives examples in which older fans deliver substantially less than their rated airflow; and says bathroom exhaust should terminate outdoors rather than in an attic or crawlspace.",
+      "limitations": "The report was published in 2014 and its airflow figures are examples for particular fan and pressure assumptions, not current specifications for every model. It is a selection and retrofit guideline, not an inspection of any specific fan or duct system."
+    },
+    {
+      "source_id": "EPA-BIOLOGICAL-IAQ",
+      "title": "Biological Contaminants and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "source_type": "Government indoor-air-quality guidance",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "EPA recommends using a bathroom fan that vents outdoors, or opening a window when conditions allow, during and after a shower. It also notes that warm, humid outdoor air can introduce additional moisture even when its relative-humidity percentage is lower than indoors.",
+      "limitations": "The guidance is general indoor-air-quality information. Whether opening a window dries a particular bathroom depends on outdoor and indoor conditions; the page does not assess an individual building or specify a universal bathroom-fan runtime."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-shower-adds-a-short-moisture-load",
+      "text": "A shower adds a large amount of moisture in a short time"
+    },
+    {
+      "type": "paragraph",
+      "text": "A shower does not simply make the air feel warmer. It introduces water vapor into a relatively small room while also wetting the shower enclosure, floor, glass, fixtures and sometimes towels or bath mats. The moisture load is concentrated around one activity, so the room can change quickly even if the rest of the home feels normal."
+    },
+    {
+      "type": "paragraph",
+      "text": "The 2025 ASHRAE Handbook lists about 660 grams of water-vapor release for a 15-minute shower. That figure is a useful reference, not a universal output for every shower: water temperature, flow, duration, enclosure, ventilation and user behavior differ. It helps explain why a short shower can create a noticeable humidity spike."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE’s moisture-management chapter lists an illustrative 660 g release for a 15-minute shower; the value is a handbook reference rather than a measurement of every home.",
+      "source_ids": [
+        "ASHRAE-MOISTURE-2025"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "A separate 2006 Japanese bathroom experiment reported 900–1,300 grams of moisture associated with bathing under its test conditions. The researchers reported that roughly half attached to surfaces, while the remaining amount was removed through ventilation. The study also reported that bathroom relative humidity rapidly reached 100% after shower use in the tested conditions. These findings show that moisture does not remain only as invisible vapor in the room air."
+    },
+    {
+      "type": "source_note",
+      "text": "The Waseda University research record summarizes the experimental range and the reported division between surface attachment and ventilation removal.",
+      "source_ids": [
+        "AIZAWA-BATHROOM-MOISTURE-2006"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Two published reference points illustrate the size of the moisture load, but they are not interchangeable measurements.",
+      "headers": [
+        "Source",
+        "Reported value",
+        "How to read it"
+      ],
+      "rows": [
+        [
+          "2025 ASHRAE Handbook",
+          "About 660 g for a 15-minute shower",
+          "A handbook estimate for a defined activity duration."
+        ],
+        [
+          "2006 Japanese bathroom experiment",
+          "About 900–1,300 g associated with bathing",
+          "A result reported for the study’s experimental conditions; about half was reported to attach to surfaces."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-shower-stops-but-water-remains",
+      "text": "The shower stops, but water remains in the room"
+    },
+    {
+      "type": "paragraph",
+      "text": "Turning off the water stops the main burst of moisture generation, but it does not remove the water already left behind. Thin films and droplets remain on tiles, glass, the tub, the floor and fixtures. Wet towels and bath mats can also keep releasing water vapor as they dry. ASHRAE identifies free water surfaces and drying wet fabrics as continuing sources of indoor vapor."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE lists free water surfaces and wet fabrics during drying among the sources that continue releasing water vapor indoors.",
+      "source_ids": [
+        "ASHRAE-MOISTURE-2025"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "This creates two different jobs for drying: the fan can remove water vapor from the air, while liquid water on surfaces still has to evaporate, drain away or be physically removed. If the room air becomes drier while a broad wet surface remains, some of that surface water can evaporate into the air again. The air may therefore take longer to settle than the shower itself lasted."
+    },
+    {
+      "type": "source_note",
+      "text": "The experimental study found substantial surface attachment during bathing, while ASHRAE identifies water surfaces as vapor sources; together they support the distinction between airborne vapor and water remaining on surfaces.",
+      "source_ids": [
+        "AIZAWA-BATHROOM-MOISTURE-2006",
+        "ASHRAE-MOISTURE-2025"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "materials-can-buffer-moisture",
+      "text": "Some materials absorb and release moisture over time"
+    },
+    {
+      "type": "paragraph",
+      "text": "Moisture does not interact only with the air and visible droplets. Hygroscopic materials can absorb water vapor when relative humidity rises and release some of it when the surrounding air becomes drier. ASHRAE describes this as hygric buffering: it reduces and shifts short-term humidity fluctuations rather than making the moisture disappear."
+    },
+    {
+      "type": "paragraph",
+      "text": "The amount of buffering depends on the material and the conditions at its surface. It should not be confused with a leak, standing water or every kind of liquid absorption. The practical point is narrower: a humidity reading can respond more slowly than the shower activity, because surfaces and materials participate in the moisture exchange."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE explains that hygroscopic materials adsorb vapor as relative humidity rises and release it as relative humidity falls, damping short-term changes.",
+      "source_ids": [
+        "ASHRAE-MOISTURE-2025"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-the-fan-should-keep-running",
+      "text": "Why the exhaust fan should keep running after the shower"
+    },
+    {
+      "type": "paragraph",
+      "text": "An exhaust fan is meant to carry humid bathroom air outdoors. If it switches off at the same moment the shower stops, the remaining vapor and moisture released from wet surfaces are left with less opportunity to be removed. The U.S. Department of Energy’s ventilation guidance says bathroom exhaust should ideally continue for a period after use and describes delay-off timers and humidity-based controls that can extend operation."
+    },
+    {
+      "type": "paragraph",
+      "text": "The Home Ventilating Institute recommends leaving the fan on for 20 minutes after bathroom use. Treat this as a general ventilation recommendation, not a promise that every bathroom will be dry at the end of that period. A small bathroom with a well-performing fan and a short shower may behave differently from a large bathroom with a long shower, a wet bath mat and weak airflow."
+    },
+    {
+      "type": "source_note",
+      "text": "DOE discusses post-use operation, delay-off timers and humidity controls; HVI gives a specific 20-minute post-use recommendation.",
+      "source_ids": [
+        "DOE-VENTILATION-GUIDELINE-2014",
+        "HVI-BATHROOM-VENTILATION"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "What the common fan-control approaches actually do.",
+      "headers": [
+        "Control",
+        "What it changes",
+        "What it does not guarantee"
+      ],
+      "rows": [
+        [
+          "Manual switch",
+          "The occupant decides how long the fan runs.",
+          "It may be switched off before the moisture load has cleared."
+        ],
+        [
+          "Delay-off timer",
+          "Keeps the fan operating for a preset period after the light or switch is turned off.",
+          "A preset period does not measure whether every surface is dry."
+        ],
+        [
+          "Humidity control",
+          "Can keep the fan running while the sensor detects humidity above its setting.",
+          "Sensor location, calibration, thresholds and airflow still matter."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-running-fan-may-deliver-less-air-than-expected",
+      "text": "A running fan may move less air than its rating suggests"
+    },
+    {
+      "type": "paragraph",
+      "text": "A fan’s advertised airflow is not always the airflow delivered through the installed duct. Duct length, bends, diameter, restrictions, dampers and leakage create resistance. In its existing-homes ventilation guide, DOE notes that many older single-speed fans are rated at a lower pressure than the pressure found in typical exhaust ducts."
+    },
+    {
+      "type": "paragraph",
+      "text": "The report gives an illustrative example: an older fan rated at 50 cubic feet per minute (CFM) at 0.1 inches of water gauge may deliver about 23–31 CFM at 0.25 inches of water gauge. An 80 CFM fan may deliver about 48–57 CFM at that higher pressure. These are not predictions for every model, but they show why a fan can sound as though it is running while moving substantially less air than its label suggests."
+    },
+    {
+      "type": "source_note",
+      "text": "DOE provides these example airflow reductions and explains how duct pressure, tight bends, obstructions and backdraft dampers affect delivered airflow.",
+      "source_ids": [
+        "DOE-VENTILATION-GUIDELINE-2014"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exhaust-needs-a-complete-air-path",
+      "text": "Exhaust works only when air can reach the fan and leave the building"
+    },
+    {
+      "type": "paragraph",
+      "text": "The exhaust point is most useful when it captures moisture near its source. HVI recommends locating it over or near the shower or tub. The fan also needs replacement air: as it removes room air, air must be able to enter from an adjacent space or a supply point. HVI notes that a gap under the bathroom door can provide this makeup-air path and recommends positioning exhaust away from the supply so air is drawn through the room."
+    },
+    {
+      "type": "source_note",
+      "text": "HVI describes exhaust location, the path for makeup air and the need for clearance beneath the bathroom door.",
+      "source_ids": [
+        "HVI-BATHROOM-VENTILATION"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The destination of the duct matters just as much. DOE says bathroom exhaust should terminate outdoors, not in an attic or crawlspace. If humid air is discharged into another part of the building, the fan has moved moisture out of the bathroom but has not actually removed it from the building envelope."
+    },
+    {
+      "type": "source_note",
+      "text": "DOE explicitly states that bathroom exhaust ducts should terminate outdoors rather than in an attic or crawlspace.",
+      "source_ids": [
+        "DOE-VENTILATION-GUIDELINE-2014"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "opening-a-window-depends-on-outdoor-air",
+      "text": "Opening a window does not always make the bathroom drier"
+    },
+    {
+      "type": "paragraph",
+      "text": "Outdoor air can help dilute indoor moisture when it contains less water vapor than the bathroom air. But the relative-humidity percentage alone is not enough to make that comparison, because temperature changes the relationship between relative humidity and actual water content. EPA notes that warm, humid outdoor air can bring additional moisture indoors even when its relative-humidity percentage is lower than indoors."
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA recommends a bathroom fan that vents outdoors, or opening a window when conditions allow, during and after a shower. The qualification matters: outdoor temperature, moisture content, air quality and weather all affect whether opening a window is useful at that moment."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA recommends outdoor-vented bathroom exhaust or a window when conditions permit, and explains why warm humid outdoor air can add moisture.",
+      "source_ids": [
+        "EPA-BIOLOGICAL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-drying-time-varies",
+      "text": "Why one bathroom dries faster than another"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is no single drying time that applies to every bathroom. The moisture released by the shower is only one part of the result. The amount of water left on surfaces, the area of wet materials, the room temperature, the fan’s delivered airflow, the duct route, the path for replacement air and outdoor conditions all change how quickly the air and surfaces return toward their usual state."
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "A longer or hotter shower can create a larger moisture load than a short shower.",
+        "Wet towels, bath mats and broad wet surfaces can continue releasing vapor after the water is off.",
+        "A fan with restricted duct airflow can remove moisture more slowly than its nominal rating implies.",
+        "A blocked or inadequate makeup-air path can limit how well the fan draws air through the room.",
+        "Warm, humid outdoor air may not provide useful drying when brought indoors."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-a-humidity-reading-can-and-cannot-tell-you",
+      "text": "What a humidity reading can—and cannot—tell you"
+    },
+    {
+      "type": "paragraph",
+      "text": "A hygrometer can show whether the air is becoming less humid over time, especially when its readings are considered alongside temperature and the conditions outside. It does not measure all the liquid water left on the floor, tile, shower screen or towels, and it cannot reveal whether a fan is delivering its designed airflow. A declining percentage is useful evidence about the air, but it does not prove that every surface is dry."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "A slow-drying bathroom is not a remote diagnosis",
+      "text": "Persistent dampness can have several causes, including a large moisture load, remaining surface water, insufficient ventilation or a duct problem. These general mechanisms cannot identify a hidden defect or determine the condition of a specific bathroom."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-short-answer",
+      "text": "The short answer"
+    },
+    {
+      "type": "paragraph",
+      "text": "A bathroom can stay humid after showering because water vapor remains in the air while liquid water on surfaces and textiles continues to evaporate. Materials can also buffer moisture, and an exhaust fan may remove air more slowly than expected if its actual airflow is restricted. Continued outdoor exhaust, a complete replacement-air path and conditions that favor drying all affect how quickly the room settles."
+    }
+  ],
+  "related_articles": [
+    "why-is-my-house-so-humid",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "BATHROOM-HUMIDITY-AFTER-SHOWER",
+  "locale": "en-US",
+  "slug": "why-does-a-bathroom-stay-humid-after-showering",
+  "translation_of": "BATHROOM-HUMIDITY-AFTER-SHOWER",
+  "topic_id": "moisture"
+}

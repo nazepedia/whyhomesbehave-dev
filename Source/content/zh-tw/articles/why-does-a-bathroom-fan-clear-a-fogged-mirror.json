@@ -1,0 +1,199 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼浴室風扇能清掉起霧的鏡子？｜住宅現象研究室",
+  "meta_description": "鏡子在露點起霧。風扇要能把水氣送到室外，玻璃才會回到露點以上而變清晰。",
+  "h1": "為什麼浴室風扇能讓起霧的鏡子變清晰？",
+  "dek": "風扇沒有在擦玻璃。它改變的是空氣，而且只有真正離開房子的排風，才會降低讓鏡子起霧的那個露點。",
+  "answer_first": "鏡子起霧，是淋浴水氣把露點抬高，直到玻璃冷到足以形成液體，這是氣象局的定義。美國環保署說淋浴時要開浴室風扇或窗戶，不要把水氣留在房間裡。ENERGY STAR 說浴室排風應接到室外，因為洗澡的熱濕空氣會提高室內濕度，並可能導致黴菌。只會循環的風扇，是把同一包水氣在玻璃旁邊攪動。兩個頁面都沒有規定必須開幾分鐘。",
+  "claim_ids": [
+    "FAN-01",
+    "FAN-02",
+    "FAN-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD",
+    "ESTAR-IAQ",
+    "NWS-DEWPOINT"
+  ],
+  "claims": [
+    {
+      "claim_id": "FAN-01",
+      "text": "鏡子起霧，是因為玻璃旁的空氣到達了露點。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "依照定義，液體在那個溫度形成。",
+      "limitations": "該頁沒有討論浴室。"
+    },
+    {
+      "claim_id": "FAN-02",
+      "text": "浴室風扇只有在把水氣排到室外時，才算處理了原因。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD",
+        "ESTAR-IAQ"
+      ],
+      "supports": "美國環保署說要開風扇或窗戶；ENERGY STAR 說排風應接到室外。",
+      "limitations": "兩個頁面都沒有證明你家那條管道有接上。"
+    },
+    {
+      "claim_id": "FAN-03",
+      "text": "這些來源裡沒有規定的運轉時間。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ],
+      "supports": "它們描述的是排走濕空氣，不是分鐘設定。",
+      "limitations": "運轉久一點仍然可能有用。這些頁面只是沒有為每一間浴室指定一個時長。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國環保署建議室內相對濕度低於 60%，理想是 30% 到 50%；漏水或濺濕後於 24 到 48 小時內弄乾；窗、牆或管線出現結露時應擦乾表面並降低水氣來源；淋浴時開浴室排風扇或窗戶；煮飯或使用洗碗機時排氣或開窗；乾衣機盡可能排到室外；必要時使用冷氣或除濕機。該頁也說明為冷水管加裝保溫可幫助減少結露，並可在可行時增加空氣流動。",
+      "limitations": "這是給一般民眾的說明，不能代替房屋檢查，也不能判定污漬是否為漏水，或提供醫療建議。"
+    },
+    {
+      "source_id": "ESTAR-IAQ",
+      "title": "Indoor Air Quality Features",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/newhomes/features-benefits/indoor-air-quality-features",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR 說明全屋新風系統會穩定送入室外空氣並稀釋室內污染物。烹飪會放出濕氣與其他污染物，美國能源部建議每次使用烤箱或爐具時使用排到室外的抽油煙機。洗澡的熱濕空氣會提高室內濕度，並可能導致黴菌；浴室排風應接到室外。",
+      "limitations": "該頁描述的是 ENERGY STAR 認證住宅的配備。許多既有住宅沒有這些風扇或全屋系統，不能假設結果相同。"
+    },
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國國家氣象局把露點定義為：在氣壓不變時，空氣必須冷卻到相對濕度達 100% 的溫度。露點越高，空氣中的水氣越多。頁面上的例子是溫度 30、露點 30 時相對濕度 100%，以及溫度 80、露點 60 時相對濕度 50%；後者感覺更悶，因為露點較高。",
+      "limitations": "該頁談的是戶外體感。定義可以套用到室內空氣，但它不是住宅檢查指南，例子中的數字也不是室內目標值。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "fog",
+      "text": "霧就是玻璃上的露"
+    },
+    {
+      "type": "paragraph",
+      "text": "淋浴增加水氣，所以那個小房間的露點上升。鏡子是一個方便的冷表面：它常常比充滿蒸氣的空氣冷，而且立刻把水膜顯示出來。氣象局的定義不要求房子其他地方感覺潮濕。它只要求玻璃旁的空氣達到飽和。"
+    },
+    {
+      "type": "source_note",
+      "text": "較高的露點代表有更多水氣可以凝結。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exhaust",
+      "text": "有用的風扇把空氣送到室外"
+    },
+    {
+      "type": "paragraph",
+      "text": "美國環保署的指示是淋浴時開浴室風扇或開窗。ENERGY STAR 對風扇更具體：浴室排風應接到室外，因為濕空氣若留在室內可能導致黴菌。排風降低房間露點的方式是移除水氣，不是摩擦鏡子。開著的窗戶在真正交換空氣時，是同一個想法。"
+    },
+    {
+      "type": "source_note",
+      "text": "接到室外是共同要求，不是格柵的品牌。",
+      "source_ids": [
+        "EPA-MOLD",
+        "ESTAR-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "recirc",
+      "text": "循環扇沒有處理原因"
+    },
+    {
+      "type": "paragraph",
+      "text": "對準鏡子吹的風扇可以抹開霧氣，或短暫暖一下表面，所以玻璃可能有一下子看起來比較清楚。水氣仍在房間裡。玻璃再次低於露點時，水膜就回來。ENERGY STAR 的黴菌警告針對的是沒有被排走的濕度。把它攪一攪並不符合那個描述。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "no-timer",
+      "text": "沒有頁面要求一段魔法運轉時間"
+    },
+    {
+      "type": "paragraph",
+      "text": "美國環保署和 ENERGY STAR 都沒有寫下保證鏡子變清晰的分鐘數。鏡子變清晰，是因為它的表面回到目前這包空氣的露點以上。很大的淋浴、很小的風扇，或把風排進閣樓而不是室外的風扇，都會改變需要的時間。本頁不會發明一個定時設定。"
+    },
+    {
+      "type": "table",
+      "caption": "風扇實際上在做什麼",
+      "headers": [
+        "風扇行為",
+        "水氣",
+        "鏡子"
+      ],
+      "rows": [
+        [
+          "排到室外",
+          "離開房間",
+          "露點可以下降；玻璃可以變清晰"
+        ],
+        [
+          "窗戶開向真正的室外空氣",
+          "若空氣在交換就會離開",
+          "和排風是同一個想法"
+        ],
+        [
+          "只在室內循環",
+          "留在室內",
+          "玻璃一冷，霧就可能回來"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "確認風扇管道的盡頭在室外，而不是閣樓或牆腔。",
+        "照美國環保署的描述，在淋浴時就運轉，不要等房間已經濕透。",
+        "只有在真正交換空氣、而且室外空氣不是更濕的問題時，才開窗。",
+        "不要引用這些頁面沒有給出的分鐘數。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "玻璃清晰不等於牆是乾的",
+      "text": "鏡子是你注意到的表面。磁磚縫和石膏板仍然需要水氣離開，這就是為什麼 ENERGY STAR 談的是黴菌，不是反射。"
+    }
+  ],
+  "related_articles": [
+    "why-do-mirrors-fog-after-a-shower",
+    "why-does-a-bathroom-stay-humid-after-showering",
+    "how-does-ventilation-remove-indoor-moisture"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "FAN-CLEARS-MIRROR",
+  "locale": "zh-TW",
+  "slug": "why-does-a-bathroom-fan-clear-a-fogged-mirror",
+  "translation_of": "FAN-CLEARS-MIRROR",
+  "topic_id": "condensation"
+}

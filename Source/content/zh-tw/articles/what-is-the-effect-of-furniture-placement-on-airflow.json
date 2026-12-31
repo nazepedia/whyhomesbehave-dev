@@ -1,0 +1,162 @@
+{
+  "content_id": "what-is-the-effect-of-furniture-placement-on-airflow",
+  "locale": "zh-TW",
+  "slug": "what-is-the-effect-of-furniture-placement-on-airflow",
+  "translation_of": "what-is-the-effect-of-furniture-placement-on-airflow",
+  "topic_id": "heat-airflow",
+  "seo_title": "家具擺放如何影響室內氣流？送風口與回風口解析",
+  "meta_description": "家具可能阻擋或偏轉空調送風，改變室內空氣混合與溫度分布。了解送風口、回風口、濾網與家具配置之間的關係。",
+  "h1": "家具擺放如何影響氣流？",
+  "dek": "沙發、床與高櫃可能改變送風和回風路徑；影響程度則取決於風口位置、家具形狀與空調系統設計。",
+  "answer_first": "家具若遮住送風口或回風口，可能干擾空氣進出房間的路徑；大型家具也可能偏轉氣流，改變局部混合與溫度分布。不過，氣流不均也可能與濾網、風管或設備設定有關，不能只憑家具位置判斷原因。",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "家具若遮住送風口或回風口，會干擾設計氣流路徑，改變房間內的送風與回風分布。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "CL02",
+      "text": "大型家具或高櫃可能形成氣流障礙，使空氣混合與溫度分布不同於原設計。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "CL03",
+      "text": "濾網積塵也可能限制系統氣流，因此家具位置並非室內氣流不均的唯一可能因素。",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "CHAPTER 58. ROOM AIR DISTRIBUTION",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/handbooks/A23/IP/A23_Ch58/a23_ch58_ip.aspx",
+      "source_type": "專業技術資料",
+      "supports": "送風擴散器與回風格柵的位置及運作會影響房間氣流；設備應避免被家具、建築構件或其他障礙物遮擋。",
+      "limitations": "章節討論房間空氣分布的工程原則，未提供適用所有家具擺位的固定距離。"
+    },
+    {
+      "source_id": "S02",
+      "title": "5 Tips to Help You Save on Energy Bills this Winter",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/articles/5-tips-help-you-save-energy-bills-winter",
+      "source_type": "專業技術資料",
+      "supports": "濾網積塵可能降低氣流，使系統運作更吃力；維護濾網是氣流管理的一部分。",
+      "limitations": "文章屬一般節能建議，濾網更換頻率仍應依設備說明、濾網種類與實際狀況調整。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "沙發、床、書櫃與大型收納櫃不只是室內配置的一部分，也可能改變空調送風在房間內的路徑。家具本身不會「消滅」空氣，但會阻擋、偏轉或減慢局部氣流，讓原本預期的混合方式改變。影響大小取決於家具與風口的相對位置、尺寸、房間幾何形狀及設備風量。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "ASHRAE 指出送風與回風終端設備的配置、運作及障礙物會影響房間空氣分布。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "supply-return-obstruction",
+      "text": "遮住送風口和回風口有何差別？"
+    },
+    {
+      "type": "paragraph",
+      "text": "送風口負責把處理過的空氣帶進房間；回風口則提供空氣返回設備或循環系統的路徑。若沙發、床頭櫃或厚窗簾堵住送風口，氣流可能無法按預期擴散；若大型家具擋住回風口，空氣返回路徑也可能受阻。兩種情況都可能使房間各處的風速與溫度分布偏離設計狀態。"
+    },
+    {
+      "type": "paragraph",
+      "text": "ASHRAE 的房間空氣分布指引特別提醒，送風擴散器與回風格柵不應被家具或其他障礙物遮擋。這並不代表每件家具都必須與風口保持相同距離；實際所需空間應以設備說明和現場氣流狀況為準。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "ASHRAE 的建議是保持送風與回風終端不受阻礙，並未規定一個適用所有住宅的通用間距。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "furniture-shapes-airflow",
+      "text": "家具如何改變房間裡的氣流？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "高背沙發或大型櫃體可能擋住低位送風，使氣流集中在家具前方或沿著家具邊緣流動。",
+        "床鋪若緊貼牆面並覆蓋地板送風口，可能減少送風直接進入房間的有效面積。",
+        "高櫃若位於送風口與回風口之間，可能改變空氣循環路徑，讓部分角落較難混合。",
+        "窗簾、裝飾罩或地毯也可能遮住風口；應確認它們沒有妨礙空氣通過。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "上述情況是依空氣終端設備受阻會改變流場的原理所作的住宅情境說明；具體影響需視位置與風量而定。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "other-causes-of-poor-airflow",
+      "text": "氣流不均一定是家具造成的嗎？"
+    },
+    {
+      "type": "paragraph",
+      "text": "不一定。濾網髒污、風管洩漏或受壓、風門設定、設備風機狀態，以及住宅本身的熱負荷差異，都可能影響各房間的風量。能源部指出，積塵濾網可能降低氣流並使系統更費力，因此在調整家具之前，也應把基本設備維護納入考量。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "能源部資料支持濾網狀態會影響氣流；此處不據此推斷任何特定住宅的故障原因。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "實用觀察方式",
+      "text": "先確認送風口與回風口沒有被家具、窗簾或物品直接覆蓋，再觀察門關閉與開啟時各房間的溫度變化。若仍有明顯差異，應由合格人員檢視風量與風管，而不是單靠反覆搬動家具判斷。"
+    },
+    {
+      "type": "paragraph",
+      "text": "家具配置的目標不是讓房間裡每個位置都感覺到強風，而是保留送風與回風所需的通道，讓空氣能按系統設計合理混合。家具布局、空調設備與房間用途最好一併考慮。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "本文的氣流說明與觀察方向根據所列 ASHRAE、能源部及教材來源整理；並非現場風量檢測。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit",
+  "risk_level": "GREEN"
+}

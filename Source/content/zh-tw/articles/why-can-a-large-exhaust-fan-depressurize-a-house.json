@@ -1,0 +1,188 @@
+{
+  "robots": "inherit",
+  "seo_title": "較大的排風扇為什麼可能造成房屋負壓｜住宅現象研究室",
+  "meta_description": "說明排風若缺少補氣，為什麼可能使房屋負壓，以及 EPA 為何把這件事和燃燒設備倒灌放在一起。本文不做安全判定。",
+  "h1": "較大的排風扇為什麼可能讓房子變成負壓？",
+  "dek": "排風把室內空氣送出去。若補進來的空氣沒有被安排，房子會從任何縫隙找空氣。EPA 把這件事和燃燒設備可能倒灌寫在一起。",
+  "answer_first": "排風扇把空氣送出室外時，若沒有相應的補氣，室內壓力會相對下降。EPA 寫，較大的風扇可能因此需要補氣，以避免房屋負壓過大，並可能使燃燒設備倒灌。這不是說每一台浴室風扇都不安全。",
+  "claim_ids": [
+    "EXDP-01",
+    "EXDP-02",
+    "EXDP-03"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ",
+    "DOE-BSESC-WIND-WASH",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "EXDP-01",
+      "text": "較大的風扇可能需要補氣，以避免房屋過度減壓，並可能導致燃燒設備倒灌。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPA 裝修頁在廚房排油煙機段落寫出此限制。",
+      "limitations": "沒有定義多大叫較大，也沒有說一般浴室間歇風扇一定會倒灌。本文不是燃燒安全檢測。"
+    },
+    {
+      "claim_id": "EXDP-02",
+      "text": "空氣可以因自然滲入進入房屋，驅動力包括風與溫差；也可以因暖通空調與通風等機械系統進入。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ],
+      "supports": "能源部建築科學教育頁寫，空氣經由自然滲入（風與溫差）以及機械滲入（供暖、供冷與通風系統）進入房屋。",
+      "limitations": "該頁在討論新建住宅的風洗與氣流擋層，不是既有住宅的壓力測試。它沒有量化排風扇造成的壓差。"
+    },
+    {
+      "claim_id": "EXDP-03",
+      "text": "房子需要有新鮮空氣的來源，並能把過多水分排出。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 住宅水分頁在談增加空氣循環之後寫：要確定房子有新鮮空氣來源，並能把過多水分排出。",
+      "limitations": "沒有指定這條來源必須是哪個開口，也沒有說不能使用排風。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2026-12-31",
+      "supports": "較大排風可能需要補氣，以避免過度減壓和燃燒設備倒灌。",
+      "limitations": "風險提示，沒有檢測步驟，也沒有說所有排風都危險。本文不指導改裝燃燒設備或補氣口。"
+    },
+    {
+      "source_id": "DOE-BSESC-WIND-WASH",
+      "title": "Soffit and Fascia are Installed: Reducing Wind Washing",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Government building science education page",
+      "url": "https://bsesc.energy.gov/energy-basics/soffit-and-fascia-are-installed-reducing-wind-washing",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "進入房屋的空氣可以來自風與溫差造成的自然滲入，或來自機械系統。",
+      "limitations": "新建住宅教育頁，沒有排風扇壓差數據。不能用來計算某一台風扇。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "住宅需要新鮮空氣來源，並需要能排出過多水分。",
+      "limitations": "原則性句子，不是通風量標準。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "排風扇的工作是把室內空氣送出去。送出去多少，就得有空氣從別處進來，否則室內相對室外會變成負壓。負壓本身不是一個形容詞，它決定補氣會從哪裡被吸進來。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exhaust-creates-a-deficit",
+      "text": "排走的空氣會找路回來"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 在討論廚房排油煙機時，於建議風量之後加了一句限制：較大的風扇可能需要提供補氣，以防止房屋減壓過度，並可能使燃燒設備倒灌。倒灌指的是燃燒廢氣不按設計的煙道離開，而回到室內。該頁把這個可能性掛在「較大」和「沒有補氣」上，不是掛在「有裝排風」上。"
+    },
+    {
+      "type": "source_note",
+      "text": "較大風扇、補氣與可能的倒灌，出自 EPA 裝修頁，是限制句而不是檢測結果。",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "replacement-air-uses-whatever-path-exists",
+      "text": "沒有安排的補氣，就走既有的縫"
+    },
+    {
+      "type": "paragraph",
+      "text": "能源部的建築科學教育頁把進入房屋的空氣分成兩類驅動力：自然滲入，由風和室內外溫差推動；以及機械滲入，由供暖、供冷和通風系統推動。排風屬於機械側。它若使室內壓力下降，補進來的空氣仍會沿風、溫差和剩餘縫隙能走的路徑進來，那些路徑不一定是你希望的新鮮空氣口。"
+    },
+    {
+      "type": "source_note",
+      "text": "自然滲入與機械滲入的區分，出自能源部建築科學教育頁對風洗與氣流的說明。",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-still-needs-an-exit",
+      "text": "水分要出去，空氣也要有計畫地進來"
+    },
+    {
+      "type": "paragraph",
+      "text": "這和「不要排風」不是同一句話。EPA 水分頁寫，房子應有新鮮空氣來源，並能把過多水分排出。排風是排出的那一側。缺的是被安排的進氣，而不是排風這個動作本身。"
+    },
+    {
+      "type": "table",
+      "caption": "排風、補氣和這篇不能下的結論。",
+      "headers": [
+        "觀察",
+        "物理上可能發生什麼",
+        "不能因此說的話"
+      ],
+      "rows": [
+        [
+          "大型排風在運轉",
+          "室內空氣被送出，壓力可能相對下降。",
+          "不能說這台風扇已經造成倒灌。"
+        ],
+        [
+          "沒有專門的補氣路徑",
+          "空氣會從剩餘縫隙進入。",
+          "不能指出是哪一條縫，也不能算出流量。"
+        ],
+        [
+          "房屋同時有燃燒設備",
+          "EPA 把倒灌列為過度減壓的可能後果。",
+          "不能代替一氧化碳警報、煙道檢查或專業測試。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "住宅需要新鮮空氣來源，並需要能排出過多水分。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "燃燒安全不在這篇的結論裡",
+      "text": "倒灌可能涉及一氧化碳和其他燃燒污染物。本文只解釋 EPA 為什麼把補氣寫進較大排風的句子，不判斷設備是否安全，也不提供改管步驟。"
+    }
+  ],
+  "related_articles": [
+    "why-should-a-range-hood-exhaust-to-the-outdoors",
+    "why-does-a-house-need-a-planned-fresh-air-path",
+    "what-is-the-stack-effect-in-a-house"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "EXHAUST-FAN-DEPRESSURIZE",
+  "locale": "zh-TW",
+  "slug": "why-can-a-large-exhaust-fan-depressurize-a-house",
+  "translation_of": "EXHAUST-FAN-DEPRESSURIZE",
+  "topic_id": "heat-airflow"
+}

@@ -1,0 +1,299 @@
+{
+  "content_id": "whb-cond-03-09",
+  "locale": "zh-TW",
+  "slug": "why-can-a-new-window-still-show-condensation",
+  "translation_of": "whb-cond-03-09",
+  "topic_id": "condensation",
+  "seo_title": "為什麼新窗戶還是會結露？｜住宅現象研究室",
+  "meta_description": "解析換裝新窗戶後仍結露（甚至初次結露）的五種常見條件：氣密性提升減少被動排濕、裝修建材乾燥期、產品規格差異、安裝熱橋與窗簾遮擋，以及室內濕源與氣候極值。",
+  "h1": "為什麼新窗戶還是會結露？",
+  "dek": "「新窗戶」能提高氣密與改善熱阻，卻無法替室內自動除濕；有時候氣密性變好反而減少了過去的非預期換氣，讓原本存在的室內濕氣第一次顯現出來。",
+  "answer_first": "新窗戶仍會結露，通常不代表窗戶必然有瑕疵，而往往取決於五類條件：高氣密新窗阻斷了舊窗縫的非預期換氣使濕氣累積、整修建材仍在釋放殘餘水分、新窗本身未必選用斷熱框與暖邊雙層規格、安裝周邊熱橋或窗簾遮擋了空氣流動，以及室內產濕活動或極端低溫條件。建議先確認水珠在室內側、室外側還是夾層內，再搭配溫濕度與氣流條件評估。",
+  "risk_level": "YELLOW",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "statement": "新換裝的高氣密窗戶會大幅減少過去透過老舊窗縫發生的非預期外氣滲入（在冬季乾冷地區，原本滲入的乾燥外氣會稀釋室內濕氣）；若未配合調整機械通風或除濕習慣，室內相對濕度與露點反而可能上升。",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics"
+    },
+    {
+      "claim_id": "C02",
+      "statement": "新建或整修後的住宅中，水泥砂漿、石膏板批土、塗料、填縫劑與新木作等建材仍會持續釋放殘餘施工水分，時間可能長達數週至數個月（甚至跨越第一個採暖或乾燥季），暫時墊高室內濕度負荷。",
+      "source_ids": [
+        "S03",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "practical_observation"
+    },
+    {
+      "claim_id": "C03",
+      "statement": "「新窗戶」本身不等於高抗結露規格；窗框材質與是否斷熱、玻璃層數、有無 Low-E 鍍膜、間隔條種類以及整窗 U 值與 NFRC 結露指標（CI／CR）都會大幅影響內表面溫度。",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline"
+    },
+    {
+      "claim_id": "C04",
+      "statement": "安裝周邊的保溫熱橋、深凹窗台、被遮擋的暖氣或空調出風口，以及同時換裝的厚重窗簾／百葉窗，都會讓新窗戶的局部表面溫度低於標準實驗室評估條件。",
+      "source_ids": [
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics"
+    },
+    {
+      "claim_id": "C05",
+      "statement": "室內產濕活動（如室內晾衣、煮飯或淋浴未外排、使用加濕器、大量植栽或水族箱）及極端低溫天氣，仍可能使新窗戶達到露點；U.S. EPA 一般建議將室內相對濕度控制於 60% 以下（理想範圍多為 30%–50%）。",
+      "source_ids": [
+        "S06",
+        "S03"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Energy Saver: Ventilation",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/energysaver/ventilation",
+      "source_type": "government",
+      "supports": "支持提高建築外殼氣密性（如更換老舊漏風窗）會減少非預期換氣量，因而需要留意機械通風與室內濕氣稀釋平衡的原理。",
+      "limitations": "DOE 網頁偏向系統通則說明；實際換氣需求須依住宅容積、居住人數、產濕量與氣候條件計算。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "source_id": "S02",
+      "title": "Energy Saver: Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/energysaver/windows-doors-and-skylights",
+      "source_type": "government",
+      "supports": "支持不同新窗戶規格（單／雙／三層玻璃、框材、斷熱條、Low-E 與間隔條）之間存在顯著熱性能與表面溫度差異。",
+      "limitations": "未針對單一地區或市場上的特定品牌系列提供產品比較數據。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "source_id": "S03",
+      "title": "Indoor Humidity and Window Condensation Guidance",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "url": "https://www.cmhc-schl.gc.ca/",
+      "source_type": "government",
+      "supports": "支持說明換裝高氣密新窗後因失去舊窗滲風反而首度出現結露的「氣密反差現象」、新建整修初期濕氣釋放，以及日常室內濕源管理。",
+      "limitations": "CMHC 指引以寒冷冬季住宅為主要情境；在夏季濕熱地區，高氣密化同時也需要配合除濕與冷氣潛熱處理。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04",
+        "C05"
+      ]
+    },
+    {
+      "source_id": "S04",
+      "title": "NFRC Energy Performance Ratings (U-Factor & Condensation Index / Condensation Resistance)",
+      "publisher": "National Fenestration Rating Council (NFRC)",
+      "url": "https://nfrc.org/",
+      "source_type": "technical_institution",
+      "supports": "支持解釋整窗 U 值與結露指標（CI／CR）的標準邊界定義，說明為何不同規格新窗表現不一且實驗室評分不包含現場安裝與窗簾效應。",
+      "limitations": "NFRC 屬北美評定架構；不同國家標章數值無法直接等號換算，且非任何高濕條件下之不結露保證。",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "source_id": "S05",
+      "title": "Keeping the Heat In / Windows and Moisture Control Resources",
+      "publisher": "Natural Resources Canada (NRCan)",
+      "url": "https://natural-resources.canada.ca/",
+      "source_type": "government",
+      "supports": "支持新建築乾燥期水氣釋放、氣密化後換氣管理以及窗邊安裝熱橋與空氣流通對結露風險的綜合影響說明。",
+      "limitations": "NRCan 資料以加拿大寒冷氣候經驗為主，但空氣氣密性與建材乾燥之物理原理具普遍適用性。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04"
+      ]
+    },
+    {
+      "source_id": "S06",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government",
+      "supports": "支持將室內相對濕度維持於 60% 以下（理想範圍多為 30%–50%），以及將產濕空間排氣導向室外的預防原則。",
+      "limitations": "為一般性室內防霉參考；遇極端低溫寒流時，即使室內相對濕度處於 40%–50%，部分窗框或玻璃下緣仍可能出現短暫結露。",
+      "claim_ids": [
+        "C05"
+      ]
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airtightness-paradox",
+      "text": "換新窗反而第一次看見結露？「氣密性反差」效應"
+    },
+    {
+      "type": "paragraph",
+      "text": "很多人花錢換上全新氣密窗後，原本期待結露徹底消失，結果寒流一來玻璃下緣卻仍然冒汗，甚至覺得「舊窗戶還不會這樣，是不是買到瑕疵品？」其實，這在建築物理裡相當常見——問題有時並不是新窗戶隔熱不夠好，而是它終於把以前「一直在漏風的縫隙」關緊了。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在冬季寒冷乾燥的地區，舊式漏風窗雖然耗能又吹冷風，但它無意中替屋子進行了全天候的自然換氣，把乾燥的冷外氣拉進室內、稀釋掉了洗澡、烹飪和呼吸產生的水氣。換成高氣密新窗後，這道被動的排濕口突然消失；如果屋內的排風扇、換氣系統或除濕習慣沒有跟著調整，整體室內露點就會往上攀升，直到重新碰到窗框或玻璃下緣。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "氣密性提升與非預期通風減少對室內濕度之影響整理自 U.S. DOE、CMHC 與 NRCan 建築外殼指引；實際濕度變化取決於當地室外含濕量與機械通風配置。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "five-causes-table",
+      "text": "新窗戶仍會結露的五類常見條件"
+    },
+    {
+      "type": "table",
+      "caption": "換裝新窗戶後仍可能出現結露的五類主要因素",
+      "headers": [
+        "條件類別",
+        "物理機制與常見例子",
+        "結露通常出現在哪裡？",
+        "隨時間或條件是否會改變？"
+      ],
+      "rows": [
+        [
+          "1. 氣密性大幅提升",
+          "舊窗漏風帶來的非預期排濕中斷，室內水氣更容易累積",
+          "多扇窗戶下緣同步出現薄霧或水珠",
+          "取決於後續是否建立穩定機械換氣或濕度控制"
+        ],
+        [
+          "2. 裝修與建材乾燥期",
+          "水泥砂漿、批土、油漆、填縫劑、新木作持續蒸發殘留水分",
+          "新裝修房間或整層同步偏高濕",
+          "多為暫時性，可能持續數週至數個月（視通風與季節而定）"
+        ],
+        [
+          "3. 產品規格差異",
+          "「新窗」仍可能是單層玻璃、無斷熱鋁框或傳統鋁質間隔條",
+          "金屬框與玻璃外圈率先出水",
+          "取決於窗框是否斷熱、玻璃層數與間隔條等級"
+        ],
+        [
+          "4. 安裝與微氣候條件",
+          "牆窗界面熱橋、深凹窗台、出風口被移開，或新裝了厚重遮光簾",
+          "特定某扇窗、角落或窗簾後方",
+          "往往與其他開闊處窗戶呈現明顯對比"
+        ],
+        [
+          "5. 氣候極值與濕氣負荷",
+          "強烈寒流驟降，疊加室內晾衣、加濕器、煮湯或淋浴未外排",
+          "低溫夜後隔天清晨尤為明顯",
+          "室內濕度若維持在 60% 以下（理想多為 30%–50%）通常可緩解"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "claim_ids": [
+        "C02",
+        "C03",
+        "C04",
+        "C05"
+      ],
+      "text": "五類常見因素綜合整理自 U.S. DOE、CMHC、NFRC、NRCan 與 U.S. EPA 資源；單一住戶可能同時具備兩項以上條件，並非單純產品優劣即可涵蓋。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "inside-vs-outside-new",
+      "text": "別漏看一個關鍵：水珠是長在「室內側」還是「室外側」？"
+    },
+    {
+      "type": "paragraph",
+      "text": "新換裝的高效雙層 Low-E 甚至三層玻璃，有時候會讓屋主驚呼「大清早整片白茫茫」，但走近一摸卻發現水珠長在屋外那一面。這並不是窗戶壞掉，反而是玻璃隔熱性能優異的常見副作用：室內熱量被有效擋在屋裡，外側那片玻璃在晴朗無風夜散熱後降到室外露點以下，便會暫時蒙上露水或輕霜，通常日出升溫後便會自然消散。"
+    },
+    {
+      "type": "paragraph",
+      "text": "相對地，如果水氣出現的位置是「兩片玻璃密封夾層之間」且擦不到，那就與室內濕度或氣密反差無關，而多半指向中空玻璃單元邊緣的氣密膠封異常，宜聯繫安裝廠商評估。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "when-to-check-installation",
+      "text": "怎麼分辨「濕度條件」與「安裝瑕疵」？"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "觀察對比比單看一扇窗更有資訊量",
+      "text": "如果屋內所有窗戶都只在特別濕冷的早晨於下緣出現少量水霧，且開窗換氣或開啟除濕機後迅速改善，通常較偏向整體室內濕度與氣候條件的影響。若只有單一扇新窗出現明顯冷風吹拂感、框縫局部濕透或牆窗交界處異常發冷，則值得留意該扇窗的密封條、排水孔或牆窗收邊發泡保溫狀況。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "避免誤把「氣密窗」當作「零濕氣系統」",
+      "text": "窗戶本身無法主動除濕或產生新風。任何高氣密住宅的結露風險管理，都需要把「圍護結構保溫」與「源頭排氣／適度換氣」放在一起評估；不同氣候區與居住習慣下的最適濕度範圍並不相同。"
+    }
+  ],
+  "related_articles": [
+    "how-does-double-glazing-change-condensation-risk",
+    "what-role-does-thermal-bridging-play-in-window-condensation",
+    "how-do-window-treatments-affect-condensation"
+  ],
+  "related_topic_ids": [
+    "windows",
+    "ventilation",
+    "humidity",
+    "building-envelope"
+  ],
+  "robots": "inherit"
+}

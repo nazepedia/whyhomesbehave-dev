@@ -1,0 +1,183 @@
+{
+  "slug": "why-can-a-window-air-conditioner-create-local-cold-spots",
+  "topic_id": "heat-airflow",
+  "seo_title": "窗型冷氣為什麼會讓房間出現局部冷區？",
+  "meta_description": "窗型冷氣的送風方向、安裝位置與房間氣流路徑，會影響冷空氣能否均勻分布。了解局部冷區形成原因與改善方法。",
+  "h1": "為什麼窗型冷氣會造成局部冷區？",
+  "dek": "冷氣吹出的空氣先到達出風方向上的區域；若房間混合不足，局部就可能比其他位置冷得多。",
+  "answer_first": "窗型冷氣的冷空氣從固定出風口送出。當出風方向集中、冷氣位於角落，或家具阻擋氣流時，冷空氣可能停留在局部，尚未均勻混合到整個房間，因此出風附近較冷、遠處仍偏暖。調整導風方向與增加空氣循環有時能改善差異。",
+  "risk_level": "GREEN",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "窗型冷氣的冷空氣從機體出風口送出；若送風方向集中在局部，出風附近可能比房間其他位置更冷。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C02",
+      "text": "機體位於房間角落或氣流被家具、窗簾與隔間阻擋時，冷空氣可能較難均勻到達房間深處。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C03",
+      "text": "適當調整導風方向，並用循環扇幫助混合空氣，可能改善房間不同位置的溫度差；效果要依房間佈局調整。",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Room Air Conditioners",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/room_air_conditioners",
+      "source_type": "官方技術資料",
+      "supports": "窗型／房間冷氣的安裝位置與送風方向會影響冷空氣分布；靠近房間角落時應考慮機型是否能把氣流導向需要的位置。",
+      "limitations": "產品選購指南，不提供每種房間幾何形狀的氣流模擬。"
+    },
+    {
+      "source_id": "S02",
+      "title": "Room Air Conditioners",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/room_air_conditioners",
+      "source_type": "官方技術資料",
+      "supports": "額外使用風扇可幫助把冷空氣散布到房間其他位置；冷氣安裝不當也可能漏氣並降低舒適度。",
+      "limitations": "建議為一般性做法，實際效果取決於房間大小、隔間、家具與風扇配置。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "窗型冷氣直接把冷卻後的空氣送進房間，而不是讓整個房間瞬間變成同一溫度。若冷氣出風口朝向沙發、床鋪或固定工作位置，附近的人可能先感到冷；房間另一端卻仍偏暖，形成局部冷區。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-path",
+      "text": "送風方向與房間氣流路徑"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷氣安裝在房間角落時，出風方向可能沿著一面牆集中前進，未必能自然覆蓋整個空間。家具、窗簾、隔屏或開放式家具配置也可能改變氣流路徑。這並不一定表示冷氣故障，而可能是冷空氣沒有充分與房間其他空氣混合。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "temperature-varies-by-location",
+      "text": "為什麼溫度計讀數不一定代表整個房間？"
+    },
+    {
+      "type": "paragraph",
+      "text": "房間內的溫度會隨位置、日照、外牆隔熱、家具遮擋及空氣循環而變化。靠近出風口或受冷風吹拂的位置，體感可能比遠離出風口的區域更冷。若只在單一位置讀取溫度，便可能忽略其他區域的差異；比較時應在相近高度、避開直吹位置測量。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "ENERGY STAR 提醒使用者考慮冷氣安裝位置與送風方向，並可用額外風扇協助空氣分布；不同測量位置的溫度差則是室內氣流分布的條件性結果。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "improve-air-distribution",
+      "text": "可以怎麼改善空氣分布？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "調整冷氣導風板，避免冷風長時間直接吹向固定座位或床鋪。",
+        "確認出風口前沒有被窗簾、櫃體或大型家具遮擋。",
+        "視房間形狀使用循環扇，讓冷空氣與較暖空氣混合；風扇不一定要直接對著人吹。",
+        "確認機體四周依製造商要求密封，避免安裝縫隙讓室外熱空氣持續滲入。"
+      ],
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "ENERGY STAR 建議注意安裝位置、導風方向、額外風扇與安裝縫隙；具體操作仍以設備手冊為準。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "若冷區伴隨結冰、異常噪音、漏水或冷氣長時間運轉卻無法穩定降溫，便不宜只用氣流分布解釋，應另行檢查濾網、排水、冷媒系統與設備狀態。",
+      "title": "局部冷區不等於設備一定故障",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-effect-of-a-kitchen-range-hood-on-house-pressure",
+    "how-does-air-leakage-at-electrical-outlets-affect-comfort"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-005",
+  "translation_of": "WHB-ZHTW-009-005",
+  "locale": "zh-TW"
+}

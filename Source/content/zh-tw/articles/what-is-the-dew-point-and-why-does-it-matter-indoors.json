@@ -1,0 +1,219 @@
+{
+  "content_id": "whb-zh-what-is-the-dew-point-and-why-does-it-matter-indoors",
+  "locale": "zh-TW",
+  "slug": "what-is-the-dew-point-and-why-does-it-matter-indoors",
+  "translation_of": "whb-zh-what-is-the-dew-point-and-why-does-it-matter-indoors",
+  "topic_id": "condensation",
+  "seo_title": "露點是什麼？室內結露、濕度與表面溫度的關係",
+  "meta_description": "露點是空氣在水氣含量不變時冷卻到飽和的溫度。了解露點能協助判斷窗戶、牆面與管線何時可能結露。",
+  "h1": "露點是什麼？為什麼對室內很重要？",
+  "dek": "露點是空氣在水氣含量與氣壓近似不變時，冷卻到相對濕度達 100% 的溫度。若室內某個表面低於接觸它的空氣露點，水蒸氣便可能在表面凝結。",
+  "answer_first": "相對濕度描述空氣距離同溫度下飽和狀態有多近；露點則更直接反映空氣中的水氣狀態。室內結露判斷時，應把空氣露點與窗、牆或管線的表面溫度一起看。",
+  "claim_ids": [
+    "C02-01",
+    "C02-02",
+    "C02-03",
+    "C02-04"
+  ],
+  "source_ids": [
+    "NWS_DEW",
+    "EPA_MOISTURE",
+    "ASHRAE16"
+  ],
+  "claims": [
+    {
+      "claim_id": "C02-01",
+      "text": "露點是空氣在水氣含量與氣壓近似不變的條件下，必須冷卻到達飽和時的溫度。",
+      "source_ids": [
+        "NWS_DEW"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C02-02",
+      "text": "相對濕度是實際水氣壓與同溫度下飽和水氣壓的比值，因此會隨空氣溫度改變；只看相對濕度不一定能比較不同溫度空氣的實際水氣量。",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C02-03",
+      "text": "當室內表面溫度低於接觸該表面的空氣露點時，表面可能發生結露。",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C02-04",
+      "text": "露點可與室內空氣溫度及表面溫度搭配，用來判斷窗戶、冷管線或外牆局部的結露條件。",
+      "source_ids": [
+        "EPA_MOISTURE",
+        "NWS_DEW"
+      ],
+      "risk_level": "GREEN"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS_DEW",
+      "title": "Dew Point vs. Humidity",
+      "publisher": "美國國家氣象局（National Weather Service）",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "supports": "說明露點的定義，以及露點與空氣實際水氣含量的關係，並解釋相對濕度受溫度影響。",
+      "limitations": "氣象說明著重大氣與天氣情境；室內建築表面的結露仍需考慮材料與局部表面溫度。"
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "美國環境保護署（U.S. EPA）",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "supports": "提供室內露點與結露判斷的心理濕圖說明，並說明空氣露點高於接觸表面溫度時會開始結露。",
+      "limitations": "文件主要面向建築設計、施工與維護，圖表範例不能直接當成每棟住宅的固定數值。"
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "確認室內表面低於接觸空氣的露點時會形成表面結露。",
+      "limitations": "章節討論空調與建築圍護結構，並非一般家用濕度計的操作說明。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-definition",
+      "text": "露點代表什麼？"
+    },
+    {
+      "type": "paragraph",
+      "text": "可以把露點理解成「空氣在目前水氣狀態下，冷卻到開始飽和的溫度」。若不加入或移除水氣，空氣溫度逐漸下降時，相對濕度會逐漸升高；到達露點時，相對濕度約為 100%，再冷卻就可能有部分水蒸氣凝結成液態水。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-vs-rh",
+      "text": "露點與相對濕度有什麼不同？"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "指標",
+        "主要描述",
+        "會受到什麼影響"
+      ],
+      "rows": [
+        [
+          "露點",
+          "空氣在目前水氣狀態下達到飽和的溫度",
+          "水氣含量改變時會改變；在水氣含量不變時，不會只因單純升降溫而改變。"
+        ],
+        [
+          "相對濕度",
+          "目前水氣壓相對於同溫度下飽和水氣壓的百分比",
+          "水氣含量與空氣溫度都會影響。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "例如，同一團空氣被加熱而沒有增加水氣時，相對濕度通常會下降，但露點大致維持不變。反過來說，兩個房間即使顯示相同相對濕度，只要空氣溫度不同，實際水氣狀態與露點也可能不同。因此，單看相對濕度百分比容易忽略溫度條件。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-and-condensation",
+      "text": "露點如何幫助判斷結露？"
+    },
+    {
+      "type": "paragraph",
+      "text": "將室內空氣露點與窗玻璃、外牆、金屬管線等表面溫度比較，是理解結露的直接方法。只要表面低於接觸它的空氣露點，就具備形成表面結露的條件；表面高於露點則不會因這個機制形成液態水，但仍可能有漏水、毛細吸水或其他水分來源。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "若窗戶早晨出現水珠，可同時記錄房間溫度、相對濕度與玻璃內側表面溫度。",
+        "若金屬冷水管外壁有水珠，應比較管壁溫度與周圍空氣露點，並檢視保溫是否連續。",
+        "若牆面持續潮濕，即使露點比較顯示可能結露，也仍需排除管線漏水或外部水分侵入。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "露點不是結露的唯一診斷工具",
+      "text": "露點比較可說明空氣與表面之間是否具備結露條件，但不能單靠它判斷水分一定來自結露。實際建築問題還要檢查雨水、管線、地面水與材料內部含水。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "practical-summary",
+      "text": "實際應用"
+    },
+    {
+      "type": "paragraph",
+      "text": "想了解室內空氣的水氣狀態時，可把露點與相對濕度一起看；想判斷某個表面是否可能結露，則要把露點與該處表面溫度比較。這能比單看濕度百分比更完整地解釋窗戶、牆角與冷管線的水珠現象。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-the-relationship-between-relative-humidity-and-condensation-risk",
+    "what-happens-when-warm-moist-air-hits-a-cold-surface",
+    "why-can-a-glass-door-to-an-unheated-space-sweat"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

@@ -1,0 +1,344 @@
+{
+  "content_id": "whb-cond-03-06",
+  "locale": "zh-TW",
+  "slug": "how-does-double-glazing-change-condensation-risk",
+  "translation_of": "whb-cond-03-06",
+  "topic_id": "condensation",
+  "seo_title": "雙層玻璃如何改變結露風險？｜住宅現象研究室",
+  "meta_description": "說明雙層中空玻璃如何透過空氣／惰性氣體夾層與 Low-E 鍍膜拉高中心玻璃溫度、降低室內側結露風險，並區分邊緣熱橋、夾層密封失效與室外結露三種現象。",
+  "h1": "雙層玻璃如何改變結露風險？",
+  "dek": "封閉氣體層能顯著拉高室內側玻璃的溫度，卻不代表結露風險完全歸零；實際表現還取決於間隔條、窗框材質、室內濕度，以及水氣究竟凝結在哪一面。",
+  "answer_first": "雙層玻璃透過兩片玻璃間的乾燥空氣或惰性氣體夾層降低傳熱（搭配 Low-E 鍍膜效果更明顯），讓室內側玻璃表面保持較高溫度，因此通常能顯著降低中心玻璃的室內側結露風險。不過它無法完全消除結露：若窗框導熱高、使用鋁質間隔條、室內濕度過高，邊緣與框體仍可能出水；此外，中空夾層內部起霧通常源自密封失效，而室外側晨露則反而是高保溫玻璃常見的自然現象。",
+  "risk_level": "GREEN",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "statement": "雙層中空玻璃在兩片玻璃間封入乾燥空氣或低導熱惰性氣體（如氬氣、氪氣），可降低熱傳透係數（U 值），在相同室內外溫差下使室內側玻璃表面溫度明顯高於單層玻璃，從而降低中心玻璃的室內側結露風險。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle"
+    },
+    {
+      "claim_id": "C02",
+      "statement": "加入低輻射鍍膜（Low-E）與惰性氣體充填會比單純空氣夾層的雙層玻璃進一步抑制輻射與對流傳熱，提升室內側玻璃表面溫度。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics"
+    },
+    {
+      "claim_id": "C03",
+      "statement": "雙層玻璃降低結露風險的幅度取決於整窗系統；若採用無斷熱金屬框或高導熱鋁質間隔條，窗框與玻璃邊緣（edge-of-glass）仍可能因熱橋而比中心玻璃率先結露。",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics"
+    },
+    {
+      "claim_id": "C04",
+      "statement": "水氣若出現在雙層玻璃密封中空層的「內部夾層」且無法擦除，通常與室內濕度無關，而是邊緣氣密膠封失效（seal failure）使濕氣進入原本乾燥的夾層所致；這與正常的室內表面結露機制不同。",
+      "source_ids": [
+        "S01",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "practical_observation"
+    },
+    {
+      "claim_id": "C05",
+      "statement": "保溫性能較好的雙層 Low-E 或三層玻璃反而可能更容易在晴朗無風的早晨於「室外側」出現露水或霜層，因為從室內傳向外側玻璃的熱量大幅減少，外表面更容易因輻射冷卻低於室外露點溫度。",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle"
+    },
+    {
+      "claim_id": "C06",
+      "statement": "即便裝設高性能雙層玻璃，若室內相對濕度過高（U.S. EPA 一般建議維持低於 60%，理想約 30%–50%）或室外極冷、窗簾擋住空氣流通，室內側仍可能產生結露。",
+      "source_ids": [
+        "S05",
+        "S06"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Energy Saver: Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/energysaver/windows-doors-and-skylights",
+      "source_type": "government",
+      "supports": "支持雙層與三層中空玻璃構造、Low-E 鍍膜、氬氣／氪氣充填、暖邊間隔條以及中空密封失效造成夾層內霧氣之基礎說明。",
+      "limitations": "DOE 網頁以一般消費者選型與節能觀點為主，實際結露風險仍需結合特定產品 U 值、間隔條與安裝環境評估。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04"
+      ]
+    },
+    {
+      "source_id": "S02",
+      "title": "Windows & Daylighting Technical Resources (WINDOW / THERM)",
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL)",
+      "url": "https://windows.lbl.gov/",
+      "source_type": "national_lab",
+      "supports": "支持中心玻璃與邊緣玻璃熱傳差異、Low-E 抑制輻射傳熱機制，以及高隔熱玻璃外表面較冷可能出現室外結露的物理原理。",
+      "limitations": "示意 U 值為常見玻璃構造之典型參考數量級，實際商品依間隙寬度、鍍膜面次與氣體濃度有所差別。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C05"
+      ]
+    },
+    {
+      "source_id": "S03",
+      "title": "NFRC Energy Performance Ratings (U-Factor & Condensation Index / Condensation Resistance)",
+      "publisher": "National Fenestration Rating Council (NFRC)",
+      "url": "https://nfrc.org/",
+      "source_type": "technical_institution",
+      "supports": "支持以整窗 U 值與結露指標（CI／CR）綜合衡量玻璃、間隔條與窗框整體表現的評定概念。",
+      "limitations": "標準化測試數據不可直接視為高濕度或窗簾遮擋等非標準室內工況下之結露承諾。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "source_id": "S04",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "支持一維穩態表面溫度估算公式（以 Rsi = 0.13 m²·K/W 作垂直窗參考）與夜間長波輻射冷卻原理。",
+      "limitations": "表列一維估算忽略窗框熱橋、邊緣間隔條、太陽輻射及室外風速變化，僅供呈現不同玻璃配置的相對變化方向。",
+      "claim_ids": [
+        "C01",
+        "C05"
+      ]
+    },
+    {
+      "source_id": "S05",
+      "title": "Indoor Humidity and Window Condensation Guidance",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "url": "https://www.cmhc-schl.gc.ca/",
+      "source_type": "government",
+      "supports": "支持雙層玻璃邊緣先結露、密封失效形成夾層水霧之區別，以及高濕條件下新式雙層玻璃仍可能結露的住宅實務說明。",
+      "limitations": "CMHC 指引以寒冷冬季住宅為主，不同氣候帶出現室外晨露與室內結露的季節頻率各異。",
+      "claim_ids": [
+        "C03",
+        "C04",
+        "C06"
+      ]
+    },
+    {
+      "source_id": "S06",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government",
+      "supports": "支持控制室內相對濕度低於 60%（理想約 30%–50%）以減少冷表面結露與發霉風險的一般性原則。",
+      "limitations": "屬通用預防性指引，未針對不同玻璃構造與室外氣溫訂定單一允許濕度表。",
+      "claim_ids": [
+        "C06"
+      ]
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-igu-raises-temp",
+      "text": "為什麼多一層玻璃，室內表面就會變暖？"
+    },
+    {
+      "type": "paragraph",
+      "text": "雙層玻璃（亦稱中空複層玻璃，Insulating Glass Unit, IGU）真正用來隔熱的核心並不只是「第二片玻璃本身」，而是被密封在兩片玻璃之間的那層乾燥空氣或低導熱惰性氣體（如氬氣、氪氣）。由於靜止氣體的導熱能力遠低於實心玻璃，整體熱傳透係數（U 值）大幅降低，室內熱量外流變慢，室內側那片玻璃的表面溫度便能更貼近室溫。"
+    },
+    {
+      "type": "table",
+      "caption": "不同玻璃配置之中心玻璃內表面溫度簡化估算（假設室內 20 °C、Rsi = 0.13 m²·K/W，忽略窗框與間隔條邊緣效應）",
+      "headers": [
+        "玻璃配置（示意）",
+        "參考中心 U 值（W/m²·K）",
+        "室外 0 °C 時內表面估算",
+        "室外 −5 °C 時內表面估算",
+        "物理重點"
+      ],
+      "rows": [
+        [
+          "單層透明玻璃（無夾層）",
+          "約 5.8",
+          "4.9 °C",
+          "1.1 °C",
+          "參考基準：室內側表面溫度易大幅下降"
+        ],
+        [
+          "一般雙層玻璃（空氣夾層，無鍍膜）",
+          "約 2.8",
+          "12.7 °C",
+          "10.9 °C",
+          "熱阻顯著提升，可大幅拉高中心玻璃內表面溫度"
+        ],
+        [
+          "雙層 Low-E 低輻射鍍膜＋氬氣充填",
+          "約 1.6",
+          "15.8 °C",
+          "14.8 °C",
+          "進一步抑制輻射與對流傳熱，中心抗結露餘裕較高"
+        ],
+        [
+          "三層 Low-E＋惰性氣體充填",
+          "約 0.9",
+          "17.7 °C",
+          "17.1 °C",
+          "中心保溫更強，但邊框熱橋與室外結露機率相對需留意"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "舉例來說，當室內 20 °C 且相對濕度為 50% 時，露點溫度約為 9.3 °C。在室外 0 °C 的簡化情境下，單層玻璃內表面（約 4.9 °C）會遠低於露點而明顯結露；但一般雙層玻璃（約 12.7 °C）與雙層 Low-E 氬氣玻璃（約 15.8 °C）的中心表面則高於露點。不過一旦室內濕度升得更高、氣溫更低，或玻璃表面出現局部邊緣冷點，結露仍有可能發生。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "玻璃配置原理與穩態估算參考 U.S. DOE、LBNL 與 ASHRAE 基礎手冊；表列數值為典型中心玻璃 U 值之簡化示意，不含邊框、間隔條與動態日照／風速影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-risk-remains",
+      "text": "換成雙層玻璃後，風險並沒有歸零：邊緣與窗框仍是關鍵"
+    },
+    {
+      "type": "paragraph",
+      "text": "許多住戶發現雙層玻璃「中間都沒事，但四周一圈總有一條水珠」。這正是中心玻璃性能與整窗系統的落差：中空層周圍必須透過「間隔條（spacer）」將兩片玻璃黏合密封。若採用傳統高導熱鋁間隔條，或把雙層玻璃裝進沒有斷熱條的金屬窗框裡，熱量就會繞過氣體層從邊緣快速逃逸，使玻璃最外圍數公分（特別是下方）與窗框的溫度明顯低於玻璃中央。"
+    },
+    {
+      "type": "paragraph",
+      "text": "因此，評估抗結露能力時不能只看「雙層」兩個字，還要看是否搭配暖邊間隔條（warm-edge spacer）、窗框材質與斷熱構造，以及如 NFRC 整窗 U 值與結露指標（CI／CR）這類涵蓋整體斷面的評定資訊。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "玻璃邊緣熱橋、間隔條影響與整窗評定概念整理自 LBNL、NFRC 與 CMHC 資源；實際表面溫度因產品細部與安裝條件而異。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "three-locations",
+      "text": "水珠出現在哪一面？分辨三種完全不同的物理現象"
+    },
+    {
+      "type": "paragraph",
+      "text": "雙層玻璃出現水霧或水珠時，先確認水氣位於「哪一層表面」，能避免誤判現象成因："
+    },
+    {
+      "type": "table",
+      "caption": "雙層玻璃三種結露位置與成因對照",
+      "headers": [
+        "水氣位置",
+        "是否擦得到？",
+        "典型物理機制",
+        "風險與意義"
+      ],
+      "rows": [
+        [
+          "室內側表面（最常見）",
+          "可以",
+          "室內空氣露點高於室內側玻璃或邊緣溫度",
+          "與室內濕度（建議維持 60% 以下）、空氣循環與窗體保溫有關"
+        ],
+        [
+          "兩片玻璃「中空夾層內部」",
+          "無法擦拭",
+          "邊緣密封失效，濕氣滲入原本乾燥的氣體腔體",
+          "與室內日常濕度無關，常需檢視玻璃單元密封狀態"
+        ],
+        [
+          "室外側表面（清晨常見）",
+          "可以（於室外）",
+          "外層玻璃因夜間輻射冷卻低於室外空氣露點",
+          "在隔熱極佳的 Low-E 雙層／三層玻璃反而更常見，多半代表保溫良好且日出後會自然消散"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "「室外起霧」反而是高保溫玻璃常見的特徵",
+      "text": "若早晨發現雙層或三層玻璃的室外那一面蒙上一層薄露，這多半意味著室內熱量沒有穿透到外片玻璃，因此外片玻璃在晴朗無風夜降到室外露點以下。這屬於可逆的室外自然現象，通常不會造成室內潮濕問題，結果取決於天候、朝向與微氣候。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05",
+        "S06"
+      ],
+      "claim_ids": [
+        "C04",
+        "C05",
+        "C06"
+      ],
+      "text": "夾層密封失效、室外結露與室內濕度管理原則整理自 U.S. DOE、LBNL、CMHC 與 U.S. EPA；單憑照片有時難以確認是否夾層進水，需於現場判斷水珠所在面次。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-metal-window-frame-sweat-more-than-glass",
+    "why-can-a-new-window-still-show-condensation",
+    "what-role-does-thermal-bridging-play-in-window-condensation"
+  ],
+  "related_topic_ids": [
+    "windows",
+    "energy-efficiency",
+    "thermal-bridging",
+    "humidity"
+  ],
+  "robots": "inherit"
+}

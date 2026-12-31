@@ -1,0 +1,842 @@
+{
+  "https://why-homes-behave.pages.dev/": {
+    "hash": "96a457c30059f83ac0848a80f99a0ab753b0e9ddb22722f11cafbef2ae1b6574",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/about/": {
+    "hash": "b73592a3bb00f413708313f4d2188b3976cc35444f4589bc055bc63cacc215cb",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/can-adding-insulation-make-moisture-problems-worse/": {
+    "hash": "1f1b2af3b09429a5230c4f2de82505a381939e8dca82073a220fa715b48fd82d",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/can-condensation-lead-to-mold-growth/": {
+    "hash": "8fb643b7d869cfc2e3f92de88aab6400d0254ba42fb21e68732bd42db0e668d7",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/does-wiping-condensation-solve-a-wet-window/": {
+    "hash": "6c9c965c70273232d9d3c9670b10e8f71af501272f1c8013af69b9740b51f315",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/how-can-air-leaks-carry-moisture-into-an-attic/": {
+    "hash": "ccbeaaaa1191bc8e614cefc5e842241e70e84e84cfa1d647c613ed606f35bf4c",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/how-can-crawl-space-air-reach-the-rooms-above/": {
+    "hash": "97f792878743c3e064fedfa8470c73636c95985a98a9ba70eeeee1c8e486eb2b",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/how-do-everyday-activities-add-water-vapor/": {
+    "hash": "021f45f3d48fbb19c84cb5540424c9eb695d32a5e4f1e682f3aaea2292f7eb66",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/how-does-a-cool-roof-change-attic-heat/": {
+    "hash": "6c4a6a359e67e2434e745dd8391c260d45f086b8cfb69a221eb1759e527d6790",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/how-does-a-dehumidifier-remove-water-from-air/": {
+    "hash": "137cb6f186d5bcf5a439ff34dd3ce986312e1c8afd6a8cda3e7c83022f17d267",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/how-does-ventilation-remove-indoor-moisture/": {
+    "hash": "8741b165d1d6089384d8a08e17c89cf1c87b95a91dec7b41b207aef05bfdcd7f",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/how-is-condensation-different-from-a-water-leak/": {
+    "hash": "12a6d1cdbe4637901522a9003140f800d9512c9e80843fee8e07b309633cef1e",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/how-is-whole-house-ventilation-different-from-a-window/": {
+    "hash": "a5dba956bca2857d2e126187f017c93020a62a2b1317e75d56ffdf09a5be1056",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/what-are-the-four-paths-moisture-uses-to-enter-a-house/": {
+    "hash": "086f88462627fe5b26d674707e84b9fcbdf59499b033fe6b9b5145a85223ea87",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/what-does-a-crawl-space-vapor-retarder-do/": {
+    "hash": "67754d55d23fc094b4ae834b3fd383396def045c8d9f23f3edbccb462d259d26",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/what-does-a-vapor-retarder-do-that-an-air-barrier-does-not/": {
+    "hash": "8fb0318b29053add4d6af6bb9a8329360247db9030d1900e2e191b9f9c934fd3",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/what-does-an-air-barrier-do-in-a-house/": {
+    "hash": "c4f623e99afa14dd1dd64863af555e602178f160b27164a5ce50b91b5068c2a6",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/what-does-indoor-air-reaching-its-dew-point-mean/": {
+    "hash": "121d6a375af522244ab67277985c12352f8f391f72f12ab7916386ca1824dbb9",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/what-does-relative-humidity-actually-measure/": {
+    "hash": "e8813bc360c277b80d6d0f6f1998f80f2adc38b709f9c4040f1869906dae3f17",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/what-is-the-difference-between-humidity-and-dew-point/": {
+    "hash": "2d169dc85d9810cbaada4f8044c4844a44240bbb9147db8457bea3f94e15f0fe",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/what-is-the-difference-between-vapor-diffusion-and-air-carried-moisture/": {
+    "hash": "6b0dd8b6c5dce58790e327325439840037e34a12458275a796c896e29cebf213",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/what-is-the-stack-effect-in-a-house/": {
+    "hash": "69c6033792372defce05dff18bb750415275adcd4101200e1f96c838e129547e",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/what-is-thermal-bridging-in-a-house/": {
+    "hash": "597576f926c90193da79eb160b5aea8cf25d62d53829200d2a71bc7f32a2ef87",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/what-is-wind-washing-in-an-attic/": {
+    "hash": "77384ae18f3eca88bd5fa59daba43da0c8b993e22a8cb0386fc3611974175dca",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-an-attic-fan-can-raise-energy-use/": {
+    "hash": "f07540c48d746b0792d86490acecefb714d173e9f4d46526327cdd9d281db072",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-an-outdoor-dew-point-chart-is-not-an-indoor-target/": {
+    "hash": "b9cddb94fcd429f9e269e5bdd85ba64823e69e2a9ea352d161f1c3e8e832b8de",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-blocked-soffit-vents-cause-trouble/": {
+    "hash": "d237865f8235ef2c34c1bc020cb16f954ca546d5a91b590151924a18ed32f60a",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-a-closed-closet-stay-colder-than-the-room/": {
+    "hash": "9e173a59ac7a3d4c6bda853252b594ba6566e92b21786395e00e340455ad3a6c",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-a-closed-interior-door-leave-a-colder-room/": {
+    "hash": "ba260c94d9b855d0436c785f4f0cb2a8c793d3fcc27721a3d09d45b9b29907fe",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-a-crawl-space-make-a-house-damp/": {
+    "hash": "bbab7013fd2b554a5f56548e956cf7304902a65ceb2eeab4e7a769a3cd09761a",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-a-floor-over-an-unheated-space-feel-cold/": {
+    "hash": "2a46820d9035ad1482e4a7d7233bd88ff6f31431c562b269f8c507422d6839e9",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-a-humidifier-and-wet-windows-happen-together/": {
+    "hash": "658c1741d7b42a29f806a64a8affe7c31ecfe7b4bcb4ff9bc9d28b8b700a2128",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-a-humidifier-in-very-cold-weather-wet-the-windows/": {
+    "hash": "3babc077c79c9a961ee543bddaca101c865a986f477eb3c9c9fff2f5a4e1d65e",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-a-large-exhaust-fan-depressurize-a-house/": {
+    "hash": "6c73effca390f6f3b32cdee1d49953733e0a7cf33302aba1214a830a9c981bee",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-a-liquid-water-leak-outrank-humid-air/": {
+    "hash": "d86c16dd4ad0021b1d60359c9f71a2edaf88ebc76fc28cff62638617c1f759f5",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-a-short-cycling-air-conditioner-leave-humidity-behind/": {
+    "hash": "6a89fb84add440951936231e89da03a85066fc9771cbccf6cdc8f4012eb50e1b",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-a-tight-house-stay-humid/": {
+    "hash": "2c277c13b432b7a8370dfce327553433b354c61d3628b1fd4d01fbf200bce38f",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-an-attic-penetration-let-air-bypass-insulation/": {
+    "hash": "d2ef7ae93854fac0841a7d4ffc5a9ed22cc868d4a68eb35d8ea9bb2ea96f53f4",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-an-improperly-vented-appliance-add-water-vapor/": {
+    "hash": "0b4f570abb5d71771e453f4af0e2c5971c5ac150fb12461575b34990b1e0290e",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-an-interior-storm-window-differ-from-an-exterior-one/": {
+    "hash": "e4c1c868a00aebb694909e05b1a1fc86075c8cfce8b89b06825bb4494ed85515",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-an-interior-vapor-barrier-slow-inward-drying/": {
+    "hash": "acdd9b154491cae6d9d5c05410520bbb4249bcb4e52e8136e68156af561038f5",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-an-uninsulated-slab-collect-condensation/": {
+    "hash": "52e2438af5017e5b28c442bdd5266038f13b28a9c678a3ae5ba1b6ecdd6f0355",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-carpet-make-a-basement-slab-colder-and-wetter/": {
+    "hash": "0e77de28cb1f66c686f1000155dff00a087b8b77f24d73c213d4a359051fb0b3",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-cooling-air-push-water-vapor-into-liquid/": {
+    "hash": "3370d9169ff602874c4144b32528d5e561bde462434d7209d735dfc52201bab9",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-furniture-against-a-wall-hide-condensation/": {
+    "hash": "fb32259423c599a4dc0536bb334561451520c9437ab14cab8afb8a6973ec0d23",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-many-small-gaps-matter-as-much-as-a-visible-opening/": {
+    "hash": "77b5694b6633da2d9cf40d4e7bb27ce25e244e332be43e905913554ac1363185",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-moving-air-warm-a-cold-surface/": {
+    "hash": "17ad39b51c5bc3e784b3acad5b91ea6b1195d68ca5d21a991567659d55070cc6",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-porous-materials-wick-liquid-water/": {
+    "hash": "44ef971f643066ad7603ad59d68edb28d723783e5a82515d800a0e7c745a9883",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-summer-drive-water-vapor-inward/": {
+    "hash": "583006adb5ed697b64fd1d4174174180e035306d446bcb09bcfcfabc46e24561",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-the-outside-of-a-window-get-condensation/": {
+    "hash": "a5f1727074f2a98616212dc7baeaa3dfbef16f939af2e899858d6a191a792b6e",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-the-same-humidity-number-feel-different/": {
+    "hash": "f53be327f52f5883886a36b5c58155f6b4d87da8133b39ef85c095247f7bb621",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-ventilating-with-humid-outdoor-air-raise-indoor-moisture/": {
+    "hash": "fdcb00c0c0870b71275b38b52f0feae58aabc08b66b59aefc0081fbfcbda92df",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-water-vapor-come-up-through-a-concrete-slab/": {
+    "hash": "f8c34c40aaf82a619d39405a8177cb6fdbddeb1227ed5f33dde71fea8ccc411c",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-can-windows-be-wet-when-the-room-feels-dry/": {
+    "hash": "f8dd5d6bef740ba71833d99e87428792895d07de95653d4586e16fe9f3193ebd",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-air-vents-sometimes-drip/": {
+    "hash": "65ba23abbe06cfbc91dd6b4c5fedf7406e1cf0fdb46df10ddc7c56df16f08e4c",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-attic-baffles-sit-between-insulation-and-soffit-vents/": {
+    "hash": "d7d941597f170fc8032a4bf25d3782570f3e9bc9c97cf7634f0c71e9733d67da",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-basements-feel-damp-in-summer/": {
+    "hash": "cef4302678362f06be4c51ed9a72bae0161ef8cce5e70401eb3fda952360978d",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-closets-on-outside-walls-get-damp/": {
+    "hash": "b79bdc13673f6e858bcfec797deb714a0d581cff232f4e7743bf02a784d2d4c9",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-cold-surfaces-collect-water-first/": {
+    "hash": "663a49fd3954a898a963424437826abe1130e8e2aa1e8ced0b9bd75f430fd58a",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-cold-water-pipes-sweat/": {
+    "hash": "452db7dd80cb6f916a29569ff773fd16f9f5c40b8e4e4d51158b770305674a5e",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-gaps-and-compression-change-what-insulation-does/": {
+    "hash": "5046c61299c24d926d19494e2ca2532811d1d8c302c68dad9281f1c66112cacc",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-houseplants-count-as-an-indoor-moisture-source/": {
+    "hash": "2dfe610f889d268db2ea3a7e8658ec49b4f90cbe7c5ccba8bbd220cb2752eca5",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder/": {
+    "hash": "66d395292976229b53227a58123b39ccc06d631557a72223a8c5872b06d2c0e2",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-mirrors-fog-after-a-shower/": {
+    "hash": "93265d2766de92f97273adb0a97578ced00ec4829c2f0ed8587be61cfada52ae",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-rooms-over-garages-feel-cold/": {
+    "hash": "c651f612a4e7e1a29e987a196579b9d0b3bc0db74d57e930b0cab63cae3bf476",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-storm-windows-keep-interior-glass-warmer/": {
+    "hash": "1ab337f29dfe4db51a72721ecb70ca1e721230c08545395175c09c9f656b3ce6",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-wind-and-temperature-difference-drive-infiltration/": {
+    "hash": "745689734f4b4246f0234c94e3004221ca14e80c456b24700ff16ca41a649767",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-do-windows-get-condensation-on-the-inside/": {
+    "hash": "d36c55f033b9c159a9410766e94bb8e91ac5634a51964624f48e11ad1127bf89",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-a-bathroom-fan-clear-a-fogged-mirror/": {
+    "hash": "7d8a34482d406b9ac87eee4b468481817a8a5b75748186be5ac3d3d0e4b89d3a",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-a-bathroom-stay-humid-after-showering/": {
+    "hash": "971deff7a0126831ec9ae23fad45b836299b476de6d90766436372304278d365",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-a-house-feel-drafty-in-winter/": {
+    "hash": "d8aea21478124a416e682f6989c34e7b9c9f3e9b1e4a37fa85db76dae6926f97",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-a-house-need-a-planned-fresh-air-path/": {
+    "hash": "4fed25487a48d7046a973c8970825b6dad4665a0df462f7da70e0afc0b93f604",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-a-musty-smell-start-with-moisture/": {
+    "hash": "d65d388ed647d6bf8f0c6f32742b48d4c1c3510715851698e8966c3fa3cf42dc",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-a-tight-house-keep-shower-and-cooking-moisture-inside/": {
+    "hash": "511c310a574b1be545aaa35ee2e12b7a3a45e56e3926470e413757f00e872289",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-an-air-conditioner-remove-humidity/": {
+    "hash": "40a3ee50f5a999d39fdab70fe5d953836303f3049112db6e6b87ff059b548b18",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-caulking-around-a-window-change-interior-glass-temperature/": {
+    "hash": "0173ded965d1cbc679eb696f735bdf1d8760affcac0bf9813c70a165161d5282",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-colder-weather-lower-the-humidity-a-window-can-tolerate/": {
+    "hash": "717e63cb33a962b60e1649ee9c0d309c6bf2f16f6b2fdf2b0dbcacae9a0ec32b",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-cooking-raise-indoor-humidity/": {
+    "hash": "cdac83a237dde8a3dc07e8bb6855a6a7ed9c7fbafff5c2ceed489150dc863b30",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-drying-laundry-indoors-raise-humidity/": {
+    "hash": "91a5c8596d79798a4946ad639d7a7461bfe2873a872f5461909f4c2657f78af7",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-heat-move-through-an-attic-floor/": {
+    "hash": "da930da4da08bffeeb1a779e3d760ff44ea89b948ccd1db49a4517d10e98f59d",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-heating-the-same-air-lower-relative-humidity/": {
+    "hash": "f6ddb30cf711423157c7f8bcb2bf2a5a55ca8c25d9b494d61e9fa101c4840d08",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-indoor-humidity-rise-during-winter/": {
+    "hash": "0faf49a38ddd6e6f7698beabaf7530a983701d2b6e6184f38a0f77df3ecd892d",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-insulation-not-replace-air-sealing/": {
+    "hash": "66389e691d83fe07cdd05a9c25c2620db74aa8cf6915543a2761b7bf2234c50f",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-pipe-insulation-reduce-sweating/": {
+    "hash": "599148e9687e4192f8c1953b15922895468e4e7511e2493f6f04b496a927d69b",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-raising-surface-temperature-reduce-condensation/": {
+    "hash": "dd20710be0ace067b90d1cdc3537529cbba1951e201ccbcc20e4fab96e607d64",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-still-air-near-a-cold-wall-stay-wet/": {
+    "hash": "83506ec9d40a64ad542df33c5d34641020cf4c22538c77358999330b0b859fbf",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-sunlight-on-the-roof-heat-the-rooms/": {
+    "hash": "5b92a87460a5256d3e9efedb6b4346de66882f86dc364ad465e97b48923af244",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-the-same-moisture-issue-depend-on-climate/": {
+    "hash": "afd5eed43e4a3eb983c33a3e49d603abcb472b4c04b571021707423a452eb856",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-does-water-vapor-tend-to-move-toward-the-colder-side/": {
+    "hash": "e2fedf03b74738b3368883334c1f7c808e4080ba8467ea7be7333c3a721f46d1",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-is-bathroom-or-dryer-air-a-problem-in-an-attic/": {
+    "hash": "f497c97b4a0e0ac627ea5fcba18bf8d5778521d586b1884762351d17335b0996",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-is-my-house-so-humid/": {
+    "hash": "1af7b56df918af9f98ecb26ff969d411c795b7a4084c94016c39c19625896a5e",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-is-one-room-colder-than-the-rest-of-the-house/": {
+    "hash": "c9bdaacdff26e97462a0ff92cf6f12cee8bf74a1858f829dd3fc22d985081664",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-is-the-attic-so-hot/": {
+    "hash": "55e594bb17e2fc32c7b0465d1055652cbca3f23825d4334267f94b270c6ec3b0",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-is-the-upstairs-hotter-than-downstairs/": {
+    "hash": "46457ac432de4fd20a459909210133a29422adfae6d0ac4cb89f103d3d6ef960",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-is-window-condensation-a-clue-about-surface-temperature/": {
+    "hash": "cd2c443b507168f7d77d4e56deb5e22c4d7960f29cf7b2e52380fdf6d5247a28",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-might-a-more-efficient-window-show-less-condensation/": {
+    "hash": "a8d0369036726a63d854adaccd6972f57712f82db7edc734885ca2c017ce0c9c",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-must-bath-and-kitchen-fans-not-dump-air-into-the-attic/": {
+    "hash": "704712f2ee6e254664b306baf08bf7d8bc5da9af3f7afb94b2de080a8f267d67",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-seal-air-leaks-before-adding-insulation/": {
+    "hash": "c02d78278a106e04b105cea398539dcc8a4d620b8a81b84a193117ecb6dbb742",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-should-a-clothes-dryer-vent-outdoors/": {
+    "hash": "721acbe3d28c33fb13e33fc6a6e4b1f06d7b9f84bc6d9fe5d8ff649aaff8ed7d",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-should-a-range-hood-exhaust-to-the-outdoors/": {
+    "hash": "96742cd48296c68c52277742d454a5aaf72dddadc5d4c42c365c5da42371d508",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-should-a-vented-attic-stay-cold-in-winter/": {
+    "hash": "9295541b580836420c0573036769aa43bda835fcf48a408e996779b93e849a97",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/articles/why-should-bare-crawl-space-soil-be-covered/": {
+    "hash": "4dfb9f1094e2c8d391c7f36f69b8af602c84bd501a1972096a62c6735b767f70",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/condensation/": {
+    "hash": "2c9aa2c613e98ee6f1a06e900b026fd94179af75b551aaee814a30173d8669d4",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/heat-airflow/": {
+    "hash": "f4fcdf201428424e082bf5b72c5612877a680fc50bcc21346db6b8a444ec0998",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/moisture-humidity/": {
+    "hash": "68c5ba2a4a2ad42ad77c41e8b693c99946471d962fe2ccfa0a016868967a0f9f",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/": {
+    "hash": "9adc7373e30da08097a9ca2247927e11d9c4b6dac4d9cb92968af082fb1eaaba",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/about/": {
+    "hash": "173b240ed1a9dd013e58df2ff6fb208444c88eb269f53b3fbd06a5cef06f2417",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/can-adding-insulation-make-moisture-problems-worse/": {
+    "hash": "ad07d686b48c21085275012f567d3ea0f1344d3945ffa26aa1e9102fd7d42419",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/can-condensation-lead-to-mold-growth/": {
+    "hash": "aba43bdac8418a85745e2e15834e5051760197bbec0db3c5d6ef65a31a6f3a59",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/does-wiping-condensation-solve-a-wet-window/": {
+    "hash": "a01d15c87fc9eca39398f287fd0f7583ce5ce67baa7aff81011cbd5b3d24bc3c",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/how-can-air-leaks-carry-moisture-into-an-attic/": {
+    "hash": "4cb9e0597910925845b1b4b777ba6c894721510e460656d9df9cf5c89d41e3a0",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/how-can-crawl-space-air-reach-the-rooms-above/": {
+    "hash": "ce44367b676a01015971bc259c616b64c1836de3e3d79f2728f5d5848c17a3a6",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/how-do-everyday-activities-add-water-vapor/": {
+    "hash": "ac081f9757e12bfe0838a2a92fa6a087dd74469dc6170ad0d40baa4ed7fb8173",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/how-does-a-cool-roof-change-attic-heat/": {
+    "hash": "f649f082cad43b09066af1cbdf8dc462474804b22076a718c3f185c93987fb55",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/how-does-a-dehumidifier-remove-water-from-air/": {
+    "hash": "c305b43add655c859cf1ec952f40c942329cdbffca30d52993215880ec7073de",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/how-does-ventilation-remove-indoor-moisture/": {
+    "hash": "419a04dfd0686d9967bd9e548d60ebee1e36ae8014720991732bdecdc75c4a0d",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/how-is-condensation-different-from-a-water-leak/": {
+    "hash": "9fd16ee46c9b325e9cc999251ac7340dbf798686015f04439c87c3e177280736",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/how-is-whole-house-ventilation-different-from-a-window/": {
+    "hash": "c380ed647e679847685529fa68d1dfe9fc4ae94f771b2cd26dbec999e36ec77c",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/what-are-the-four-paths-moisture-uses-to-enter-a-house/": {
+    "hash": "f2d3a095148873b02dbe720b086e5c0db3fb48dd3c2e2a8186edfe5a23852892",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/what-does-a-crawl-space-vapor-retarder-do/": {
+    "hash": "bc02e83194dbf3565843e0286d08e9db658e13b5617ee053d5680dbde943027a",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/what-does-a-vapor-retarder-do-that-an-air-barrier-does-not/": {
+    "hash": "34b469b3fe80a1b0a2fc792c82d3bd1cbc13a507b97495822ee3ca319a54bf59",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/what-does-an-air-barrier-do-in-a-house/": {
+    "hash": "f09b46686972df7243d74bfe1f287f6a2ab3f3b7cfa4b2428fa54cd584b4bd58",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/what-does-indoor-air-reaching-its-dew-point-mean/": {
+    "hash": "d13b309b38c2327440ffde2f28f3c8c3fe3676e1527ea451825654dc234ef38f",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/what-does-relative-humidity-actually-measure/": {
+    "hash": "24aaab572441714d7915faf4861e8ab2ed535b749fda9bae91c2fb00a80a4695",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/what-is-the-difference-between-humidity-and-dew-point/": {
+    "hash": "ee073f49b8a6ae362a4fb3737e31a3f0703cd8103894ec20568d78ba0d98d7d9",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/what-is-the-difference-between-vapor-diffusion-and-air-carried-moisture/": {
+    "hash": "0e7a64c64fac7ee2125f103a83f734ff8d483c1e96923992784b44a1077aa660",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/what-is-the-stack-effect-in-a-house/": {
+    "hash": "ee141a93d9350191608a6a6bbd1b0a4288d32673b8f6ec4ca8c96fc6937de564",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/what-is-thermal-bridging-in-a-house/": {
+    "hash": "a1f098803ace248bbb8ae727ad7e168bb5479ac0a9042e1ff4677e28c282609b",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/what-is-wind-washing-in-an-attic/": {
+    "hash": "20d3485d6a1c5567ff8402618076f8a005a4c8cd033979f70591787000afc1fd",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-an-attic-fan-can-raise-energy-use/": {
+    "hash": "58a0ace4d315adcb01ca1e5719630d12e5f201638dfe124d4d53cf27d82bf94f",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-an-outdoor-dew-point-chart-is-not-an-indoor-target/": {
+    "hash": "c24729d93bf0ca7d5ba0443d2861cdba1455c690930815b790b6a00ade92c718",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-blocked-soffit-vents-cause-trouble/": {
+    "hash": "831363a978fabe42521161a13bc44892f9a388f69fec3e5cb9a1b1ad023df089",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-a-closed-closet-stay-colder-than-the-room/": {
+    "hash": "9c8edbcfbdaf35ad59fbad4e2d700c3a0b1429fb3537d62faa9afce3efe9728e",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-a-closed-interior-door-leave-a-colder-room/": {
+    "hash": "c25b164f9e1a10ef497695ab109face1eca92539032a888306382e5e055dd56b",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-a-crawl-space-make-a-house-damp/": {
+    "hash": "e9bca192db8a04eb5e26d207d6ffcda18019842fadb61143d94e0d80ede80710",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-a-floor-over-an-unheated-space-feel-cold/": {
+    "hash": "0674ae5778d271baed157842dc693553aff2d321f2158ad6716b272665f2a218",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-a-humidifier-and-wet-windows-happen-together/": {
+    "hash": "ad19df13d029d3b58d148305bd50024245f4ab7969a45b930f434cc158251c68",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-a-humidifier-in-very-cold-weather-wet-the-windows/": {
+    "hash": "a5394b79432ce4ec1047067e6de775bb372ad42778e1afcb1bbdbf38feea0570",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-a-large-exhaust-fan-depressurize-a-house/": {
+    "hash": "9b3686fec35d220860399299cc74361a8f6071e11d4e131b17931d944d856329",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-a-liquid-water-leak-outrank-humid-air/": {
+    "hash": "c33c892175db4e588cde4cc71aebbaa9ea22c28e1120cd0510347a122c6f3405",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-a-short-cycling-air-conditioner-leave-humidity-behind/": {
+    "hash": "0d2cb6d5edc234041a14c1d908b4f8aea356c8ab17214bcc193adf6282361058",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-a-tight-house-stay-humid/": {
+    "hash": "5ec59326938b6c5cec457ea0cb4bb0c0f4a9422784f8ca0d5ca6305ac75c5f62",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-an-attic-penetration-let-air-bypass-insulation/": {
+    "hash": "b5753c29f02fd116b07bba841f287e4adae0e89c25af6e7ee808d054f5b757d8",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-an-improperly-vented-appliance-add-water-vapor/": {
+    "hash": "0f08cc86b1fa49feaf77324f467798171071fc0126001ab9c869625e3fb584dc",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-an-interior-storm-window-differ-from-an-exterior-one/": {
+    "hash": "279818911c21331beb4d5a9c6322d577f22ee4150d750bc63b8924ae70982098",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-an-interior-vapor-barrier-slow-inward-drying/": {
+    "hash": "92148000523f6baba0d1f1831a911eee455b8b801ddd374968d0209e51f3631c",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-an-uninsulated-slab-collect-condensation/": {
+    "hash": "29f8a6af15c2b51884f6a6ee6c3d0ef502ab1711076fb4a0d5995e7439163e64",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-carpet-make-a-basement-slab-colder-and-wetter/": {
+    "hash": "10c25405d63ad229329f305ca632a1c582ab8d80d01410f5ed16e7f2c1f22c23",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-cooling-air-push-water-vapor-into-liquid/": {
+    "hash": "60a7619a8ee3caaa2eafdaf508b71cbb7aac85dca276eeb99732a9bd648dd4bc",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-furniture-against-a-wall-hide-condensation/": {
+    "hash": "b574cc3bf64ece6641604e6a78cc1c89decd8889b18a351c07aad5069113ac7d",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-many-small-gaps-matter-as-much-as-a-visible-opening/": {
+    "hash": "e7b892fe4ce65f5e0c4b3b25fc81fc244b4493fd4015cbbbcdb64b37fb4a61fb",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-moving-air-warm-a-cold-surface/": {
+    "hash": "af5370d3d420e31f70e942e396271b354e0bfbebf0ce9d6f1a4e6727b28058d9",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-porous-materials-wick-liquid-water/": {
+    "hash": "e7c3174c49c501b57eb6983f52c81e27f222112fa0b847491d02324186aadd74",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-summer-drive-water-vapor-inward/": {
+    "hash": "784b5e4eca504ad7ce0661f113a745d90d595ff836cf55e1974b5364845542bf",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-the-outside-of-a-window-get-condensation/": {
+    "hash": "cad140db8e57124dafe6179da09f37bd88fa15ce9b669a19d6ec15b675f43956",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-the-same-humidity-number-feel-different/": {
+    "hash": "259906104323652849de3ce20c2988e368b19d3f195a706a4fa71df9f8f8d90c",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-ventilating-with-humid-outdoor-air-raise-indoor-moisture/": {
+    "hash": "0b3a00e4c8d0c83c85efb4157bd1d8f81a2aa683919c80032807ee1083f929ec",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-water-vapor-come-up-through-a-concrete-slab/": {
+    "hash": "3720791716ddd76d58809c8ed2fbf49ce6db270e1abaefd7319ab0ae2d37e706",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-windows-be-wet-when-the-room-feels-dry/": {
+    "hash": "22078808c467e42aabdbb10ad2bc18eba7bf778c7e3c608b8eb491a81ee0fddf",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-air-vents-sometimes-drip/": {
+    "hash": "411780b821bdc7b1680de28833ac9658274e859a7f97095bc820fa69a9048d20",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-attic-baffles-sit-between-insulation-and-soffit-vents/": {
+    "hash": "d0c1ea11aa8e3a990f463b53d445ad6423839d34aab4022f7d37c3b7841440f7",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-basements-feel-damp-in-summer/": {
+    "hash": "85d376b129cc3c78ff81b4289d62e7206ed471bd439b6b5ab3e6613069a12c4e",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-closets-on-outside-walls-get-damp/": {
+    "hash": "56f0cedb88135c0601ee990924bf35a83089952f2b79234aa6c0bfd28dcedd8c",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-cold-surfaces-collect-water-first/": {
+    "hash": "d0aa06d1c0950bfeb1a45200e5840bdec8e7c8364a7ffaa3242920511fa1c11b",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-cold-water-pipes-sweat/": {
+    "hash": "77bba356567b6457d7a165104e7e04e6821cb0880efaedf929269db13a78c803",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-gaps-and-compression-change-what-insulation-does/": {
+    "hash": "5021017d96d02b2965730f14259749bf8b85ed744ba2dc787639ee002ad72513",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-houseplants-count-as-an-indoor-moisture-source/": {
+    "hash": "f2fc52eb8b0105441aa17841f4cb06163f335f4a24efa38f2dda6588ec4273ba",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder/": {
+    "hash": "a81949cb07736d6fe92bc0e904ad4885116cd8108fa80f7986f6231cda3d7dfb",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-mirrors-fog-after-a-shower/": {
+    "hash": "6e63c1bc60b3d0a3d08989538cd0dbe4f9e36873716e4e82fe4321194fbd1bbf",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-rooms-over-garages-feel-cold/": {
+    "hash": "f0b47259d69c722314968c47ec2eca93e5bcbb808fe68ea3d7e5055e92c5d95c",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-storm-windows-keep-interior-glass-warmer/": {
+    "hash": "2c67606e2cc0af57f68279e29faf1c67f4ad89c147d28c17be23fcc8d5539163",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-wind-and-temperature-difference-drive-infiltration/": {
+    "hash": "19415aaca6c592ad836356c1c74642f0bd8388006440bcf8709ee6ecb5f43d88",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-do-windows-get-condensation-on-the-inside/": {
+    "hash": "83b90812ec89f81e87eb6359d7ce7d9af196167446d48f18a748df40bafa5444",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-a-bathroom-fan-clear-a-fogged-mirror/": {
+    "hash": "ff7b5b2aebda972089e97580824a3a8faa46f80bcd0179c0c2408aab769c3778",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-a-bathroom-stay-humid-after-showering/": {
+    "hash": "7c057a9b413d68a31f8951ae41e6f27a3f6e4340e6b00f52d70729582acaeaa6",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-a-house-feel-drafty-in-winter/": {
+    "hash": "e068dc238b5bbf5d524201a4953e4f46864caca0d32b939a59277550840a1d95",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-a-house-need-a-planned-fresh-air-path/": {
+    "hash": "4f81e5e3a261a99bfa9bb54d7e4ac6e28d6d79856625d2847247d59cc800eed6",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-a-musty-smell-start-with-moisture/": {
+    "hash": "397cbb6b5890cf6e436ba541eede31fa1ac856d7ca610d19135d005e8a9ae9cf",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-a-tight-house-keep-shower-and-cooking-moisture-inside/": {
+    "hash": "f4407df6a7d6ffb3ae7705e06e9d715f83614aa1a1670bf6e79efcfb16839abe",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-an-air-conditioner-remove-humidity/": {
+    "hash": "25382872abcdc88cc6de72510f34f20ea1eaf1e9a4b4e10401b206645f8b3445",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-caulking-around-a-window-change-interior-glass-temperature/": {
+    "hash": "31b30dd23fc066ba0ed64ed9333c7f1340a399b358666d7c6659acfb0d3e5530",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-colder-weather-lower-the-humidity-a-window-can-tolerate/": {
+    "hash": "b441a70522c42a2930e730c3598d2f8a22e66e8d6804bc4006721ae8d76a1fd6",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-cooking-raise-indoor-humidity/": {
+    "hash": "208fc3b938bd86f0330c232d7540ea1ef5ac64a72f965327a9e9f7dd7564bf58",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-drying-laundry-indoors-raise-humidity/": {
+    "hash": "9ff4f0396faf8cc32c7ae2f1e0e3edd86eb98e8f787f1f9f7a6ad3e4dac00842",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-heat-move-through-an-attic-floor/": {
+    "hash": "3737018310bc490fba68c3b155018fdebf0c5e1791fd48f725867c3bbf27c0c8",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-heating-the-same-air-lower-relative-humidity/": {
+    "hash": "8c774a3ab250288a4e1eaec59ed66d89fc8315af6a521e50388fc99f5efb2edd",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-indoor-humidity-rise-during-winter/": {
+    "hash": "936f8df5e95765afb0d4a57dcf63725380961b3848cf546c087c47824aeee4db",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-insulation-not-replace-air-sealing/": {
+    "hash": "7fd72782cd25b93221b830a8b1a031d27397bd7cb993891cd7c46ac424eb0fa1",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-pipe-insulation-reduce-sweating/": {
+    "hash": "74d8bcf902a8fc65e9605e8bac33a0548b65ea2b7b36245bc007dbfeefe8d7b1",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-raising-surface-temperature-reduce-condensation/": {
+    "hash": "60a15bcc1dac5ae668c1eeb4b4e461fdcce6e34c09f01762842454e92ada055b",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-still-air-near-a-cold-wall-stay-wet/": {
+    "hash": "a03176f7aaab76768ef986ae24a0ad2f1f429229034e1c345f90231beca91ac7",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-sunlight-on-the-roof-heat-the-rooms/": {
+    "hash": "4c85ad082bbca5cb6169a0f2ea802560bd29bad4c0681e01d2798ce21353d2b9",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-the-same-moisture-issue-depend-on-climate/": {
+    "hash": "6a0709f6dad43a4d61e4d1b36bee6d8a91a0ace28bf5b9192d4fb1f2391ef7b1",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-does-water-vapor-tend-to-move-toward-the-colder-side/": {
+    "hash": "d87ad518ad38219ec01abe1ea442b00208197624a62b3ca48dfd179bb6003ebe",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-is-bathroom-or-dryer-air-a-problem-in-an-attic/": {
+    "hash": "2fc613b24c94baf7dc0e2aa1fc6d501fe5f5f14b5fe312b584fb94370325e042",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-is-my-house-so-humid/": {
+    "hash": "6b43b76f88a16a53e0f8f93f55628ec60eaac3e69e7dd9719d14ac3f3202b069",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-is-one-room-colder-than-the-rest-of-the-house/": {
+    "hash": "1b5169b04d4b728ba05fff177ad980a4d814ac6d4b452d89895fad55b40c78aa",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-is-the-attic-so-hot/": {
+    "hash": "67b7d5849efab2e240c1f259ae827ff86f8cef50c9f2f411c1651e9c5ffad76b",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-is-the-upstairs-hotter-than-downstairs/": {
+    "hash": "d6a0d8e36410b4838252ed93041b673054f4eea4e44fe85bf2e6168fb7f1bb10",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-is-window-condensation-a-clue-about-surface-temperature/": {
+    "hash": "151df74856656c95196b23cf09e4e463a7dae5b4e46cead712e3700da85d1c1f",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-might-a-more-efficient-window-show-less-condensation/": {
+    "hash": "35747830cd27b53c6176b59e1d500ac8a760ed3e7a500423094c326b41ad43ec",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-must-bath-and-kitchen-fans-not-dump-air-into-the-attic/": {
+    "hash": "2d8c93e10ca08fe1cf18e6df1c2eb0df7fc9fd09bee60e02a390be84f690e130",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-seal-air-leaks-before-adding-insulation/": {
+    "hash": "bcc97c38031fc0603e0a7f3f18a5388bbef06097255636024bdfe1dbf34cf3d7",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-should-a-clothes-dryer-vent-outdoors/": {
+    "hash": "e4a40c44e599af11aadfecc9d79dc680cc4c768a2746f4a41659f214f73cec59",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-should-a-range-hood-exhaust-to-the-outdoors/": {
+    "hash": "a40c0c4e3da9d5e0d19e0a4dd92e314cd45994bea4f9fee59e5527a50be1fef2",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-should-a-vented-attic-stay-cold-in-winter/": {
+    "hash": "42548145919305eb08bc47307b3d9ea4fdc43affb21d667fd0b3c9a7cce0aa9f",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/articles/why-should-bare-crawl-space-soil-be-covered/": {
+    "hash": "c97ebd71aba89416b219562d06de0df1e1fd0c964a717428e17a5033910b8994",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/condensation/": {
+    "hash": "a9fa03b4efbf3539d3159a2d1f4bd30a32ec80babd5e1742bde4604846471d64",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/heat-airflow/": {
+    "hash": "bef8e021dda54ea5b438e77b744e7842c261d6c1abfd86801796dd1b076a31ca",
+    "lastmod": "2026-12-31"
+  },
+  "https://why-homes-behave.pages.dev/zh-tw/moisture-humidity/": {
+    "hash": "70473a75bb421ab81d05041a8009e34106b1ab3e9cc97e7a7a4776090ed47c41",
+    "lastmod": "2026-12-31"
+  }
+}

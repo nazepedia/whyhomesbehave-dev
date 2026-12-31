@@ -1,0 +1,48 @@
+{
+  "en-US": [
+    {
+      "id": "moisture",
+      "slug": "moisture-humidity",
+      "label": "Moisture & Humidity"
+    },
+    {
+      "id": "condensation",
+      "slug": "condensation",
+      "label": "Condensation"
+    },
+    {
+      "id": "heat-airflow",
+      "slug": "heat-airflow",
+      "label": "Heat & Airflow"
+    }
+  ],
+  "zh-TW": [
+    {
+      "id": "moisture",
+      "slug": "moisture-humidity",
+      "label": "濕度與水氣"
+    },
+    {
+      "id": "condensation",
+      "slug": "condensation",
+      "label": "結露"
+    },
+    {
+      "id": "heat-airflow",
+      "slug": "heat-airflow",
+      "label": "熱與氣流"
+    }
+  ],
+  "footer": {
+    "en-US": {
+      "id": "about",
+      "slug": "about",
+      "label": "About"
+    },
+    "zh-TW": {
+      "id": "about",
+      "slug": "about",
+      "label": "關於本站"
+    }
+  }
+}

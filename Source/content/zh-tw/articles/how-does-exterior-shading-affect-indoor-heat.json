@@ -1,0 +1,180 @@
+{
+  "content_id": "how-does-exterior-shading-affect-indoor-heat",
+  "locale": "zh-TW",
+  "slug": "how-does-exterior-shading-affect-indoor-heat",
+  "translation_of": "how-does-exterior-shading-affect-indoor-heat",
+  "topic_id": "heat-airflow",
+  "seo_title": "外部遮陽如何降低室內熱量？窗戶日射與 SHGC 解析",
+  "meta_description": "外部遮陽可在日射穿過玻璃前攔截部分太陽能量。了解 SHGC、窗戶方位、季節與遮陽設計如何影響室內熱負荷。",
+  "h1": "外部遮陽如何影響室內熱量？",
+  "dek": "外遮陽能在日射進入玻璃前先擋掉部分太陽能量，但效果取決於窗戶方位、太陽角度與玻璃性能。",
+  "answer_first": "外部遮陽板或遮陽屏可在太陽輻射穿過窗戶之前攔截部分能量，降低室內的太陽熱得熱。其效果會受到窗戶方位、太陽角度、遮陽形狀、玻璃的 SHGC 與季節影響，並非所有住宅都適用相同設計。",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "外部遮陽可在太陽輻射穿過窗戶前攔截部分日射，因而降低窗戶造成的不希望太陽熱得熱。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "CL02",
+      "text": "SHGC 是描述窗戶太陽熱得熱能力的指標；較低的 SHGC 通常代表較少太陽熱透過窗戶。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "CL03",
+      "text": "遮陽效果取決於窗戶方位、太陽高度、遮陽裝置幾何形狀、季節與氣候。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Purchasing Energy-Efficient Residential Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
+      "source_type": "專業技術資料",
+      "supports": "太陽熱得熱係數（SHGC）表示透過窗戶進入室內的太陽熱量比例；外部遮陽板與遮陽屏可降低不希望的太陽熱得熱。",
+      "limitations": "頁面主要介紹窗戶選購指標，並未提供每一種遮陽裝置在所有方位的固定節能幅度。"
+    },
+    {
+      "source_id": "S02",
+      "title": "Home Cooling",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/home-cooling",
+      "source_type": "專業技術資料",
+      "supports": "遮陽、通風、隔熱與高效率窗戶可共同降低住宅冷房需求。",
+      "limitations": "屬整體冷房策略，具體效果取決於氣候、建築方位和設備。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "夏季室內變熱，不一定全是室外高溫透過牆壁傳入；太陽光穿過窗戶，也可能讓室內地板、家具與牆面吸收能量，再逐步釋放到室內。外部遮陽的核心作用，是在日射穿過玻璃之前先擋掉一部分太陽能量，降低室內的太陽熱得熱。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "能源部窗戶指南說明 SHGC 與外部遮陽對太陽熱得熱的影響；住宅冷房指南也將遮陽列為整體策略。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "solar-heat-gain-through-windows",
+      "text": "太陽熱如何經由窗戶進入室內？"
+    },
+    {
+      "type": "paragraph",
+      "text": "窗戶除了透光，也會讓部分太陽輻射能量進入住宅。美國能源部以太陽熱得熱係數（Solar Heat Gain Coefficient，SHGC）描述窗戶讓太陽熱進入室內的能力；在其他條件相近時，較低的 SHGC 通常代表較少太陽熱得熱。窗戶的玻璃組成、塗層、窗框與遮陽方式都會影響整體表現。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "能源部窗戶選購資料提供 SHGC 的定義與方向性解讀。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-exterior-shading-helps",
+      "text": "外部遮陽與室內窗簾有何差別？"
+    },
+    {
+      "type": "paragraph",
+      "text": "外部遮陽板、外遮陽屏或其他室外遮陽設施，可以在日射穿過玻璃之前攔截部分太陽能量；室內窗簾或百葉則是在太陽能量已進入窗戶後，才阻擋光線或調整室內輻射與對流。兩者都可能有幫助，但外部遮陽通常更直接地降低窗戶的太陽熱得熱。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "能源部明確列出外部遮陽板與遮陽屏可用於降低不希望的太陽熱得熱。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "orientation-and-season",
+      "text": "窗戶方位與季節為什麼重要？"
+    },
+    {
+      "type": "paragraph",
+      "text": "太陽在天空中的高度和方位會隨時刻、季節與地理位置改變。水平遮陽板可能更容易擋住高角度日射，而低角度日照可能從側面進入；因此東、西向窗戶與南向窗戶的遮陽需求不一定相同。遮陽也可能在冬季阻擋原本希望利用的日射，所以設計時需要同時考慮夏季過熱與冬季日照需求。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "能源部資料支持窗戶熱得熱、遮陽與整體冷房策略；方位與季節的幾何解釋屬太陽位置的一般物理原理，沒有在來源中量化。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "other-factors",
+      "text": "遮陽不是唯一的室內熱控制方式"
+    },
+    {
+      "type": "list",
+      "items": [
+        "窗戶的 SHGC、玻璃面積及氣密性能。",
+        "屋頂與外牆的隔熱能力。",
+        "室內照明、烹調與電器產生的熱量。",
+        "通風時段與室外溫度、濕度及空氣品質。",
+        "遮陽裝置是否覆蓋到實際受日照的玻璃區域。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "能源部冷房指南將遮陽、隔熱、窗戶與通風視為整體策略；實際貢獻比例需要依建築評估。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "遮陽的目標是控制日射，不是完全遮光",
+      "text": "遮陽方案需在降低熱得熱、保留採光、視野、冬季日照及外觀之間取捨。不同方位與氣候不宜直接套用同一種遮陽尺寸。"
+    },
+    {
+      "type": "paragraph",
+      "text": "外部遮陽透過減少進入窗戶的太陽能量，降低房間在日照時段的熱負荷。但它的效益取決於窗戶方位、太陽角度、遮陽幾何、玻璃性能及當地氣候，應與隔熱、通風和其他冷房方式一併考量。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "本文不提供固定節能百分比；來源未支持跨住宅、跨氣候通用的單一數值。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit",
+  "risk_level": "GREEN"
+}

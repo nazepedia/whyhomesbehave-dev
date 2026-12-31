@@ -1,0 +1,171 @@
+{
+  "robots": "inherit",
+  "seo_title": "廚房油煙機為什麼要排到室外｜住宅現象研究室",
+  "meta_description": "說明烹飪水分與燃燒產物為什麼應由油煙機直接排到室外，以及 100 cfm 這個引用不能當成每間廚房的規格。",
+  "h1": "廚房油煙機為什麼應該排到室外？",
+  "dek": "烹飪同時加入水氣，爐具還可能有燃燒產物。EPA 寫排油煙機應直接排到室外，並引用典型爐具約 100 cfm 的建議；這個數字不是每一間廚房的設計值。",
+  "answer_first": "EPA 寫，烹飪會產生大量水分，排油煙機應捕捉燃燒產物並直接排到室外，而不是留在室內或送進閣樓。頁面引述對典型爐具的建議風量是 100 cfm，同時提醒更大的風扇可能需要補氣。",
+  "claim_ids": [
+    "RGHD-01",
+    "RGHD-02",
+    "RGHD-03",
+    "RGHD-04"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "RGHD-01",
+      "text": "烹飪會產生大量水分與氣味，因此廚房需要通風。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPA 裝修頁的廚房通風段如此寫。",
+      "limitations": "沒有量化一頓飯產生多少水，也沒有比較各種爐具。"
+    },
+    {
+      "claim_id": "RGHD-02",
+      "text": "排油煙機應用來捕捉燃燒產物，並把它們直接排到室外；EPA 頁面引述 ASHRAE 與 HVI 對典型爐具的建議為 100 cfm。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "頁面寫排油煙機應直接外排燃燒產物，並寫對典型爐具，ASHRAE 與 HVI 建議 100 cfm。",
+      "limitations": "100 cfm 是該頁對「典型爐具」的引述，不是本文重新查核的標準原文，也不能套到較大爐具、島型爐或所有管線長度。頁面寫的是 ASHRAE，沒有在這句附標準的年分與章節。"
+    },
+    {
+      "claim_id": "RGHD-03",
+      "text": "浴室與廚房排風應把水分排到室外，不要排進閣樓。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 住宅水分頁將廚浴排風的終點寫成室外，並明確排除閣樓。",
+      "limitations": "沒有描述如何辨認一條既有管路的終點。"
+    },
+    {
+      "claim_id": "RGHD-04",
+      "text": "較大的風扇可能需要補氣，以避免房屋負壓過大，並可能導致燃燒設備倒灌。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPA 在同一廚房通風段，緊接在 100 cfm 之後寫出這個限制。",
+      "limitations": "這不是安全檢測，也沒有說每一台油煙機都會倒灌。本文不指導如何加裝補氣。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2026-12-31",
+      "supports": "烹飪產生大量水分；排油煙機應把燃燒產物直接排到室外；頁面引述典型爐具 100 cfm；較大風扇可能需要補氣，以避免過度減壓和燃燒設備倒灌。",
+      "limitations": "裝修指引裡的通風說明。100 cfm 是頁面引述，不是為特定廚房計算的結果。倒灌一句是風險提示，不是檢測報告。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "廚房排風應把水分排到室外而不是閣樓。",
+      "limitations": "沒有風量，也沒有說循環式濾網油煙機能代替外排。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "油煙機有時只把空氣吸進去、濾一濾，再送回廚房。對水分和燃燒產物來說，那不是把它們送出房子。EPA 對排油煙機的描述是：捕捉，然後直接排到室外。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cooking-adds-vapor",
+      "text": "先有水分，不完全是氣味問題"
+    },
+    {
+      "type": "paragraph",
+      "text": "裝修頁寫得直接：廚房烹飪會產生大量水分和氣味，所以需要通風。水分頁則把廚房排風和浴室排風放在一起，要求排到室外，不要排進閣樓。兩句加起來，終點比機器是否有聲音更重要。"
+    },
+    {
+      "type": "source_note",
+      "text": "烹飪的水分，以及不要把廚浴排風送進閣樓，分別見 EPA 裝修頁與住宅水分頁。",
+      "source_ids": [
+        "EPA-REMODEL-IAQ",
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-the-100-cfm-sentence-is",
+      "text": "100 cfm 是引用，不是你家的答案"
+    },
+    {
+      "type": "paragraph",
+      "text": "同一頁寫：對典型爐具，ASHRAE 與家庭通風機構 HVI 建議 100 cfm，並說油煙機應正確選配尺寸。下一句立刻限制：較大的風扇可能要提供補氣，以免房屋負壓過大，可能使燃燒設備倒灌。所以這個數字不能被摘成「愈大愈好」，也不能被摘成「每家都是 100」。"
+    },
+    {
+      "type": "source_note",
+      "text": "100 cfm 的引述與較大風扇需要補氣的限制，都在 EPA 裝修頁的廚房通風段。",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "油煙機相關句子各自的邊界。",
+      "headers": [
+        "句子",
+        "能用來理解什麼",
+        "不能用來做什麼"
+      ],
+      "rows": [
+        [
+          "應直接排到室外",
+          "循環回廚房不等於頁面所說的排風。",
+          "不能遠端確定你的管路接去哪裡。"
+        ],
+        [
+          "典型爐具 100 cfm",
+          "頁面引用的是典型情況的建議值。",
+          "不能代替管路長度、爐具大小或補氣的設計。"
+        ],
+        [
+          "較大風扇可能需要補氣",
+          "風量提高後，房屋壓力可能成為另一個問題。",
+          "不能判定現有熱水器或爐具是否會倒灌。"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "本文不選機型，也不處理燃燒安全",
+      "text": "倒灌涉及燃燒設備是否把廢氣送回室內，那超出這篇的範圍。這裡只保留 EPA 把補氣和過大排風放在一起的原因，避免把 100 cfm 看成唯一安全數字。"
+    }
+  ],
+  "related_articles": [
+    "why-does-cooking-raise-indoor-humidity",
+    "why-can-a-large-exhaust-fan-depressurize-a-house",
+    "why-must-bath-and-kitchen-fans-not-dump-air-into-the-attic"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "content_id": "RANGE-HOOD-OUTDOORS",
+  "locale": "zh-TW",
+  "slug": "why-should-a-range-hood-exhaust-to-the-outdoors",
+  "translation_of": "RANGE-HOOD-OUTDOORS",
+  "topic_id": "moisture"
+}

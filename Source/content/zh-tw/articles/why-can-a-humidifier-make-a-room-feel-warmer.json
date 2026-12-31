@@ -1,0 +1,177 @@
+{
+  "content_id": "whb-moisture-zh-tw-005",
+  "locale": "zh-TW",
+  "slug": "why-can-a-humidifier-make-a-room-feel-warmer",
+  "translation_of": "whb-moisture-zh-tw-005",
+  "topic_id": "moisture",
+  "seo_title": "為什麼使用加濕器有時會讓房間感覺比較暖？",
+  "meta_description": "加濕器主要增加空氣中的水氣，不代表室溫必然升高。濕度會影響皮膚蒸發散熱，但體感變化取決於室溫、氣流與個人狀態。",
+  "h1": "為什麼使用加濕器有時會讓房間感覺比較暖？",
+  "dek": "濕度可能改變人體蒸發散熱的效率，但體感變暖並不等於空氣溫度真的升高。",
+  "answer_first": "加濕器有時讓房間感覺比較暖，可能是因為相對濕度提高後，皮膚表面的水分較不容易蒸發，人體透過蒸發帶走熱量的效率因而降低；在偏暖的環境中，這種差異較容易被感受到。不過，ASHRAE 指出在有效溫度低於約 25°C 時，相對濕度對熱舒適的影響通常較小。加濕本身不應被當成室溫升高的證據，應以溫度計另行確認。",
+  "claim_ids": [
+    "WHB-MOI-005-C01",
+    "WHB-MOI-005-C02",
+    "WHB-MOI-005-C03"
+  ],
+  "source_ids": [
+    "WHB-MOI-005-S01",
+    "WHB-MOI-005-S02",
+    "WHB-MOI-005-S03",
+    "WHB-MOI-005-S04"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-005-C01",
+      "text": "相對濕度是熱舒適的環境變數之一，但其影響程度會隨溫度等條件改變。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-005-S01"
+      ]
+    },
+    {
+      "claim_id": "WHB-MOI-005-C02",
+      "text": "在較暖的環境中，較高濕度會減少汗液蒸發帶走熱量的能力，使人體較容易感到悶熱；在較低溫度下濕度的熱舒適影響通常較小。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-005-S01",
+        "WHB-MOI-005-S02"
+      ]
+    },
+    {
+      "claim_id": "WHB-MOI-005-C03",
+      "text": "加濕器種類不同，部分機型以加熱方式產生蒸汽；濕度讀值增加本身並不能證明室內乾球溫度已上升。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-005-S03",
+        "WHB-MOI-005-S04"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-005-S01",
+      "title": "Chapter 25. Heat, Air, and Moisture Control in Building Assemblies—Fundamentals",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch25/F25_Ch25_ip.aspx",
+      "supports": "說明熱舒適受相對濕度等環境因素影響，並指出在有效溫度低於約 77°F 時相對濕度影響較小，較暖時其重要性增加。",
+      "limitations": "章節提供一般熱舒適及建築物理原理，個人感受仍受衣著、活動量、氣流、輻射溫度與生理差異影響。"
+    },
+    {
+      "source_id": "WHB-MOI-005-S02",
+      "title": "Models for the indices of thermal comfort",
+      "publisher": "Journal of Medicine and Life（PubMed Central 收錄）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5654073/",
+      "supports": "回顧熱舒適模型，說明高濕度會限制皮膚汗液蒸發，並降低蒸發散熱能力。",
+      "limitations": "為熱舒適模型回顧，並非專門測試住宅加濕器使用者體感的實驗。"
+    },
+    {
+      "source_id": "WHB-MOI-005-S03",
+      "title": "Use and Care of Home Humidifiers",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers",
+      "supports": "區分冷霧、蒸發式及蒸汽式加濕器，指出蒸汽式機型透過加熱水產生蒸汽。",
+      "limitations": "著重加濕器類型與使用維護，沒有量化各機型對整個房間溫度的影響。"
+    },
+    {
+      "source_id": "WHB-MOI-005-S04",
+      "title": "ASHRAE Terminology - relative humidity",
+      "publisher": "ASHRAE",
+      "url": "https://terminology.ashrae.org/?entry=relative+humidity+%28rh%2C+RH%29",
+      "supports": "定義相對濕度為水蒸氣狀態相對於同溫度飽和狀態的比值，說明濕度讀值與溫度概念不同。",
+      "limitations": "提供術語定義，不是人體熱感或加濕器性能測試資料。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "開啟加濕器後，有些人會覺得空氣沒那麼乾冷，甚至感到稍微暖和；但這種感覺不一定代表室內溫度真的升高。溫度與濕度是不同的環境量，而人體的冷熱感還受到皮膚蒸發散熱、氣流、衣著及活動量等因素影響。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-005-S01",
+        "WHB-MOI-005-S04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidity-and-evaporative-cooling",
+      "text": "濕度如何影響人體散熱？"
+    },
+    {
+      "type": "paragraph",
+      "text": "人體在較暖的環境中，會透過汗液蒸發將熱量帶離皮膚。當周圍空氣較潮濕時，皮膚水分蒸發的條件變差，蒸發散熱能力可能下降，因此人會更容易覺得悶或熱。這種感受在溫度較高時較明顯；若室溫偏低，濕度對整體熱舒適的影響通常相對有限。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-005-S01",
+        "WHB-MOI-005-S02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-not-actual-room-warming",
+      "text": "體感變暖，不等於室溫升高"
+    },
+    {
+      "type": "paragraph",
+      "text": "加濕器的主要功能是把水分帶入空氣。相對濕度讀值會隨溫度與水蒸氣含量共同改變，因此不能單憑濕度計上升，就推斷空氣溫度也上升。若使用蒸汽式機型，設備會先加熱水產生蒸汽；不同型式的熱輸出與安裝位置也可能造成局部差異，但房間溫度是否改變仍應以溫度計測量。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-005-S03",
+        "WHB-MOI-005-S04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "conditions-that-change-the-sensation",
+      "text": "為什麼每個房間、每個人感受不同？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**室溫：**溫度較高時，人體更依賴蒸發散熱，濕度的影響可能較容易察覺。",
+        "**空氣流動：**風扇、空調出風及門窗氣流都會改變皮膚周圍的熱與水氣交換。",
+        "**衣著與活動量：**穿著厚薄、身體產熱及個人出汗情況，會改變同一濕度下的感受。",
+        "**加濕器型式：**冷霧、蒸發式與蒸汽式設備的工作方式不同，不能假設它們對局部溫度有相同影響。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-005-S01",
+        "WHB-MOI-005-S02",
+        "WHB-MOI-005-S03"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "若要確認房間是否真的變暖，請在相同位置、相近時間測量乾球溫度；體感描述與相對濕度讀值都不能取代溫度測量。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-005-S01",
+        "WHB-MOI-005-S04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity",
+    "how-do-houseplants-affect-indoor-humidity",
+    "why-can-an-unvented-bathroom-stay-humid-longer"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

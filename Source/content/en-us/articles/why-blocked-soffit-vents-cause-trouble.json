@@ -1,0 +1,184 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Blocked Soffit Vents Cause Trouble | Why Homes Behave",
+  "meta_description": "Soffit vents are the attic’s outdoor intake. Covering them with insulation stops the airflow ENERGY STAR describes and can let an attic fan pull room air instead.",
+  "h1": "Why Do Blocked Soffit Vents Cause Trouble?",
+  "dek": "A vented attic is supposed to breathe at the eaves. Insulation that looks tidy can be the thing that pinched that breath off.",
+  "answer_first": "ENERGY STAR says not to cover soffit vents with insulation. Those openings are how outdoor air enters a vented attic so winter airflow can keep the attic cold, and so summer airflow can move super-heated air out. The Building America guide says to install baffles that keep a channel open at vented rafter bays. If the soffits are blocked and the ceiling is leaky, an attic fan can pull conditioned air up from the house instead of outdoor air. Blocking the intake is not a way to “seal” the attic.",
+  "claim_ids": [
+    "SOF-01",
+    "SOF-02",
+    "SOF-03"
+  ],
+  "source_ids": [
+    "ESTAR-ATTIC",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "SOF-01",
+      "text": "Soffit vents should not be covered with insulation.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR states that directly.",
+      "limitations": "The page is about vented attics, not unvented roof decks."
+    },
+    {
+      "claim_id": "SOF-02",
+      "text": "Baffles keep a ventilation channel open where insulation meets a vented bay.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "The ceiling guide calls for those baffles.",
+      "limitations": "A baffle is not an air seal for the rooms."
+    },
+    {
+      "claim_id": "SOF-03",
+      "text": "Blocked soffits plus a leaky ceiling let an attic fan pull conditioned air.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR describes that case and the extra work it gives cooling equipment.",
+      "limitations": "A fan with open soffits and a sealed ceiling is outside that warning."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-ATTIC",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR explains that winter airflow through a vented attic helps keep the attic cold, which reduces ice-dam potential, while insulation and air sealing block heat and moist air from the rooms below. In summer, natural airflow in a well-vented attic moves super-heated air out and removes moisture, and insulation resists heat transfer into the house. Soffit vents should not be covered with insulation. If soffits are blocked and the attic is not sealed from the house, an attic fan can pull conditioned air upward and make cooling equipment work harder.",
+      "limitations": "This describes a common vented attic. An unvented or conditioned attic uses a different assembly and should not be altered by copying vented-attic steps."
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The Building America Solution Center says the ceiling air barrier in a vented attic should be continuous and in full contact with the insulation. Holes at the hatch, fans, recessed lights, electrical boxes, and plumbing stacks should be sealed. Baffles keep a ventilation channel at vented rafter bays. Batts that leave joists exposed are an example of thermal bridging. Materials that tear easily, such as kraft paper, should not be relied on as the air barrier.",
+      "limitations": "Required insulation levels vary by climate and adopted code. The guide does not set one R-value for every house, and it addresses vented-attic ceilings rather than insulated roof decks."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "intake",
+      "text": "The soffit is the intake, not a leak"
+    },
+    {
+      "type": "paragraph",
+      "text": "On a vented attic, outdoor air is supposed to come in low at the eaves and leave high at the ridge or other exhaust. ENERGY STAR’s warning is specific: do not cover those soffit vents with insulation. From the attic, a careful insulation job and a careless one can look similar. The difference is whether the vent still opens to the outdoors."
+    },
+    {
+      "type": "source_note",
+      "text": "Covering the intake is the failure the page names.",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "seasons",
+      "text": "Both seasons use that intake"
+    },
+    {
+      "type": "paragraph",
+      "text": "In winter, airflow through the vented attic helps keep it cold, which reduces ice-dam potential, while insulation and air sealing — not stuffed vents — block heat from the rooms. In summer, the same path moves super-heated air out and removes moisture. Block the eaves and both of those descriptions lose their outdoor air. The attic then shares more air with the house or simply sits stagnant."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "baffles",
+      "text": "Baffles exist so insulation can stop short of the vent"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Solution Center says baffles keep a ventilation channel at vented rafter bays. That is the piece that lets you add ceiling insulation without performing the mistake ENERGY STAR names. A baffle is a spacer, not a seal against the room. It holds the insulation back so the soffit stays a wind path. Skipping it and pushing batts all the way to the eaves is how intakes disappear."
+    },
+    {
+      "type": "source_note",
+      "text": "The channel is for outdoor air, above the ceiling air barrier.",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "fan",
+      "text": "A blocked soffit changes what a fan pulls"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR says that if soffits are blocked and the attic is not sealed from the house, an attic fan can pull conditioned air upward and make cooling equipment work harder. The fan did not fail as a motor. It pulled from the only remaining openings, which were the ceiling leaks. The repair the page implies is to open the outdoor intake and to seal the ceiling, not to add a stronger fan on top of a blocked eave."
+    },
+    {
+      "type": "table",
+      "caption": "Blocked soffits",
+      "headers": [
+        "Season or device",
+        "With open soffits",
+        "With soffits buried"
+      ],
+      "rows": [
+        [
+          "Winter",
+          "Outdoor air helps keep the attic cold",
+          "Attic shares heat with the rooms more easily"
+        ],
+        [
+          "Summer",
+          "Super-heated air has an exit path fed by the eaves",
+          "Hot air stagnates or is replaced by room air"
+        ],
+        [
+          "Attic fan",
+          "Can move outdoor air through",
+          "Can pull conditioned air up"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Find the soffit vents from outside and from the attic before adding more insulation.",
+        "Add baffles so new insulation stops short of the vent.",
+        "Seal ceiling leaks so the attic and the rooms are not one air volume.",
+        "Do not answer a hot attic only by installing a fan over blocked eaves."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do not close soffits to warm a vented attic",
+      "text": "ENERGY STAR’s winter picture is a cold vented attic. Blocking the intake to keep heat in fights that description and is not a repair from these pages."
+    }
+  ],
+  "related_articles": [
+    "why-an-attic-fan-can-raise-energy-use",
+    "why-should-a-vented-attic-stay-cold-in-winter",
+    "why-is-the-attic-so-hot"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "BLOCKED-SOFFIT-VENTS",
+  "locale": "en-US",
+  "slug": "why-blocked-soffit-vents-cause-trouble",
+  "translation_of": "BLOCKED-SOFFIT-VENTS",
+  "topic_id": "heat-airflow"
+}

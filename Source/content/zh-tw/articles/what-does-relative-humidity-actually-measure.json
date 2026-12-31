@@ -1,0 +1,192 @@
+{
+  "robots": "inherit",
+  "seo_title": "相對濕度實際量到什麼？｜住宅現象研究室",
+  "meta_description": "相對濕度是空氣在目前溫度下有多「滿」。露點才比較接近水氣本身。美國環保署的室內範圍是低於 60%，理想 30% 到 50%。",
+  "h1": "相對濕度實際量到的是什麼？",
+  "dek": "濕度計的百分比不是房間裡的水量。它是這包空氣在目前溫度下，距離「滿」還有多近。",
+  "answer_first": "相對濕度比較的是空氣中的水分，以及該溫度下空氣最多能容納多少。到了露點，這個比值是 100%。美國環保署的室內建議仍然用相對濕度表示：低於 60%，理想是 30% 到 50%。",
+  "claim_ids": [
+    "RHM-01",
+    "RHM-02",
+    "RHM-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "RHM-01",
+      "text": "在氣壓不變時，空氣冷卻到露點，相對濕度就達到 100%。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "美國國家氣象局把露點定義為這個冷卻溫度。",
+      "limitations": "這是一般定義，沒有說住宅應該維持多少相對濕度。"
+    },
+    {
+      "claim_id": "RHM-02",
+      "text": "即使相對濕度不是 100%，較高的露點仍代表空氣中水氣較多。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "氣象局說露點越高水氣越多，並舉出溫度 80、相對濕度 50% 的例子，比寒冷而飽和的情況更悶。",
+      "limitations": "這些數字是該頁的戶外例子，不是室內目標。"
+    },
+    {
+      "claim_id": "RHM-03",
+      "text": "美國環保署的室內建議是相對濕度範圍，不是露點範圍。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "美國環保署說室內相對濕度宜低於 60%，理想是 30% 到 50%。",
+      "limitations": "房間中央的儀表不能描述房內每一個冷表面。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國國家氣象局把露點定義為：在氣壓不變時，空氣必須冷卻到相對濕度達 100% 的溫度。露點越高，空氣中的水氣越多。頁面上的例子是溫度 30、露點 30 時相對濕度 100%，以及溫度 80、露點 60 時相對濕度 50%；後者感覺更悶，因為露點較高。",
+      "limitations": "該頁談的是戶外體感。定義可以套用到室內空氣，但它不是住宅檢查指南，例子中的數字也不是室內目標值。"
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國環保署建議室內相對濕度低於 60%，理想是 30% 到 50%；漏水或濺濕後於 24 到 48 小時內弄乾；窗、牆或管線出現結露時應擦乾表面並降低水氣來源；淋浴時開浴室排風扇或窗戶；煮飯或使用洗碗機時排氣或開窗；乾衣機盡可能排到室外；必要時使用冷氣或除濕機。該頁也說明為冷水管加裝保溫可幫助減少結露，並可在可行時增加空氣流動。",
+      "limitations": "這是給一般民眾的說明，不能代替房屋檢查，也不能判定污漬是否為漏水，或提供醫療建議。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-ratio",
+      "text": "它是比值，不是水量"
+    },
+    {
+      "type": "paragraph",
+      "text": "房間可以含有同樣的水氣，加熱或冷卻之後百分比卻不同。空氣變暖時，能容納的水氣變多，所以即使沒有人把水移走，百分比也會下降。變冷則相反。"
+    },
+    {
+      "type": "source_note",
+      "text": "氣象局把這個百分比和露點分開：水氣變多時，露點會上升。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-anchor",
+      "text": "露點是「滿」的溫度版本"
+    },
+    {
+      "type": "paragraph",
+      "text": "露點是在氣壓不變時，空氣必須冷卻到相對濕度會達到 100% 的溫度。再冷下去，水氣就變成液體。所以玻璃可以是濕的，而離玻璃較遠的濕度計仍顯示中等百分比。"
+    },
+    {
+      "type": "source_note",
+      "text": "同一個定義說明結露看的是表面溫度，不只是牆上的數字。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "epa-range",
+      "text": "為什麼建議仍然用百分比"
+    },
+    {
+      "type": "paragraph",
+      "text": "美國環保署請住戶把室內相對濕度保持在 60% 以下，理想是 30% 到 50%，並可用不貴的濕度計測量。疾病管制與預防中心的公開頁更緊：全天不高於 50%。兩頁都同意長期偏高比偏低更不利；它們不是保證 49% 就能避免每一個潮濕表面。"
+    },
+    {
+      "type": "source_note",
+      "text": "美國環保署直接寫出室內相對濕度範圍。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-to-read",
+      "text": "怎麼讀你已經有的儀表"
+    },
+    {
+      "type": "paragraph",
+      "text": "在你在意的房間讀，不要只在走廊讀。把它和玻璃、磁磚或管線是否潮濕放在一起看。如果百分比普通但表面仍然濕，那個表面比空氣的露點更冷。如果百分比長期偏高又沒有明顯來源，先看淋浴、煮飯、晾衣或室外空氣，再考慮買設備。"
+    },
+    {
+      "type": "table",
+      "caption": "一個濕度讀數能回答的兩個不同問題",
+      "headers": [
+        "問題",
+        "比較有用的線索",
+        "容易誤導的地方"
+      ],
+      "rows": [
+        [
+          "空氣現在有多滿？",
+          "目前溫度下的相對濕度",
+          "把一月的 40% 和七月的 40% 當成同樣的水量。"
+        ],
+        [
+          "實際上有多少水？",
+          "露點",
+          "以為百分比較低就一定比較乾。"
+        ],
+        [
+          "是否落在公開的室內範圍？",
+          "低於 60%，理想 30% 到 50%",
+          "以為這個範圍能診斷污漬或氣味。"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "讀相對濕度時一併記下溫度。",
+        "不要把夏冬的百分比當成水量來比較。",
+        "把環保署的範圍當作家戶目標，而不是醫療或法律界線。",
+        "表面如果是濕的，要看它有多冷，不要只看百分比。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "氣象局的例子是戶外",
+      "text": "露點頁上 30 度與 80 度的例子是戶外體感說明。它們示範概念，不是建議的室內設定。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-can-the-same-humidity-number-feel-different",
+    "why-is-my-house-so-humid"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "RELATIVE-HUMIDITY-MEASURE",
+  "locale": "zh-TW",
+  "slug": "what-does-relative-humidity-actually-measure",
+  "translation_of": "RELATIVE-HUMIDITY-MEASURE",
+  "topic_id": "moisture"
+}

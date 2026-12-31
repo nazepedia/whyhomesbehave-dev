@@ -1,0 +1,191 @@
+{
+  "content_id": "why-can-a-window-sill-collect-water-from-condensation",
+  "locale": "zh-TW",
+  "slug": "why-can-a-window-sill-collect-water-from-condensation",
+  "translation_of": "why-can-a-window-sill-collect-water-from-condensation",
+  "topic_id": "condensation",
+  "seo_title": "窗台為什麼會積水？認識窗戶結露與排水路徑",
+  "meta_description": "窗台積水可能來自玻璃或窗框結露後的水滴流下，也可能與雨水滲入或排水受阻有關，需依出現條件判斷。",
+  "h1": "為什麼窗台會積到結露水？",
+  "dek": "窗台水跡常是玻璃或窗框結露後向下流動的結果，但窗框漏水、外牆滲水與排水孔堵塞也可能造成相似現象。",
+  "answer_first": "窗戶表面低於室內空氣露點時會結露；水滴可能沿玻璃流到窗台，但窗台積水不能單憑外觀判定為結露。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "當玻璃、窗框或周邊構件的室內表面溫度低於室內空氣露點時，水蒸氣可能在表面凝結成水滴。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C02",
+      "text": "凝結水滴可能沿玻璃向下流動並在窗框下緣或窗台聚集；實際流向取決於表面形狀、坡度、接縫與排水設計。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C03",
+      "text": "窗台有水不一定代表結露，也可能涉及雨水滲入、窗框接縫失效或排水孔阻塞；僅憑水跡位置不能確定水源。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C04",
+      "text": "長時間停留的水分可能使周邊材料持續潮濕，因此應擦乾可見水分並確認水氣或進水來源。",
+      "source_ids": [
+        "S03"
+      ],
+      "risk_level": "GREEN"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "支持窗戶內表面低於室內空氣露點時會結露，並建議管理室內濕度及保持窗面空氣流動。",
+      "limitations": "一般住宅窗戶指引，未描述每種窗台排水槽或安裝細節。"
+    },
+    {
+      "source_id": "S02",
+      "title": "Purchasing Energy-Efficient Residential Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
+      "supports": "支持窗戶結露抵抗能力與產品熱性能有關，較高結露抵抗值可降低寒冷條件下內表面結露機會。",
+      "limitations": "偏重產品選購與能源性能，不能單憑結露判定窗戶是否漏水。"
+    },
+    {
+      "source_id": "S03",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "supports": "支持窗戶、牆面或管線上的冷凝水應及時擦乾並降低水氣來源。",
+      "limitations": "一般室內潮濕與黴菌預防資料，不是窗台滲漏檢測手冊。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-runoff",
+      "text": "結露水為什麼會流到窗台？"
+    },
+    {
+      "type": "paragraph",
+      "text": "當室內濕空氣接觸低於露點的玻璃、窗框或金屬邊緣時，水蒸氣會在表面凝結。起初可能只是薄霧或細小水滴；水滴增加並合併後，便可能沿玻璃向下流，最後停留在窗框下緣或窗台。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "frame-and-drainage",
+      "text": "窗框與排水設計也會影響積水"
+    },
+    {
+      "type": "paragraph",
+      "text": "窗台是否積水，也受到窗框形狀、表面坡度、接縫、窗扇構造與排水路徑影響。有些窗戶會把少量水導入排水槽再排向室外；若排水路徑受阻或構件安裝不當，水便可能停留在可見位置。不同構造即使面對相似室內濕度，也可能呈現不同結果。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-or-leak",
+      "text": "如何區分結露與雨水滲入？"
+    },
+    {
+      "type": "paragraph",
+      "text": "結露常與低溫天候、室內濕度及玻璃表面溫度有關；雨水滲入則可能在降雨、風向或外牆受雨後出現。窗台積水本身不足以判定來源，還要觀察水跡是否沿玻璃形成、是否只在特定天候發生，以及窗框外側和牆面是否也有濕痕。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-dry-sill",
+      "text": "為什麼需要及早處理？"
+    },
+    {
+      "type": "paragraph",
+      "text": "可見水分若長時間停留，可能讓木質窗台、石膏板、塗層或窗框接縫持續潮濕。擦乾水分只是暫時處理表面，還應檢視室內水氣、窗戶表面溫度，以及外部防雨和排水路徑。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "若水在降雨時反覆出現、牆面也同時潮濕，或擦乾後仍從接縫持續滲出，不宜直接歸因於結露；應進一步檢查外部防水與窗框排水構造。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-single-pane-window-show-more-condensation",
+    "how-does-a-dehumidifier-affect-window-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

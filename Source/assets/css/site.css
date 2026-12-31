@@ -1,0 +1,320 @@
+/*
+ * Why Homes Behave / 住宅現象研究室
+ * Brand tokens and the few details Bootstrap 5.3.9 does not cover.
+ * Spacing, grid, nav, and buttons stay on Bootstrap utilities.
+ */
+:root {
+  --whb-navy: #172b3a;
+  --whb-teal: #2a7f78;
+  --whb-teal-ink: #145e58;
+  --whb-warm: #f3f5f3;
+  --whb-mist: #eaf2f2;
+  --whb-amber: #d98a3a;
+  --whb-body: #23313a;
+  --whb-border: #d6e0e2;
+  --bs-body-color: var(--whb-body);
+  --bs-body-bg: var(--whb-warm);
+  --bs-primary: #1f6a64;
+  --bs-primary-rgb: 31, 106, 100;
+  --bs-secondary-rgb: 86, 99, 107;
+  --bs-secondary-color: #56636b;
+  --bs-secondary-color-rgb: 86, 99, 107;
+  --bs-link-color: var(--whb-teal-ink);
+  --bs-link-hover-color: var(--whb-navy);
+  --bs-border-color: var(--whb-border);
+  --bs-font-sans-serif: system-ui, -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", "WenQuanYi Zen Hei", sans-serif;
+  --bs-body-font-family: var(--bs-font-sans-serif);
+  --bs-body-font-size: 1.0625rem;
+  --bs-body-line-height: 1.7;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--bs-font-sans-serif);
+  background: var(--whb-warm);
+  color: var(--whb-body);
+}
+
+h1, h2, h3, .navbar-brand {
+  color: var(--whb-navy);
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.75rem;
+  z-index: 2000;
+  transform: translateY(-150%);
+  background: #fff;
+  color: var(--whb-navy);
+  border: 2px solid var(--whb-teal);
+  padding: 0.5rem 0.75rem;
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid var(--whb-border);
+}
+
+.brand-mark {
+  width: 2.25rem;
+  height: 1.85rem;
+  flex: 0 0 auto;
+  color: var(--whb-teal);
+}
+
+.brand-wordmark {
+  color: var(--whb-navy);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.navbar .nav-link {
+  color: var(--whb-navy);
+  font-weight: 600;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: var(--whb-teal-ink);
+}
+
+.lang-toggle {
+  color: var(--whb-navy);
+  background: #fff;
+  border-color: var(--whb-border);
+}
+
+.lang-toggle:hover,
+.lang-toggle:focus {
+  color: var(--whb-navy);
+  background: var(--whb-mist);
+  border-color: var(--whb-teal);
+}
+
+.hero-title {
+  font-size: clamp(2rem, 4.4vw, 3.15rem);
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.eyebrow {
+  color: var(--whb-teal-ink);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.eyebrow-rule {
+  height: 1px;
+  max-width: 12rem;
+  background: #8db8b4;
+}
+
+.hero-cta {
+  color: var(--whb-teal-ink);
+  font-weight: 700;
+}
+
+.hero-cta:hover,
+.hero-cta:focus {
+  color: var(--whb-navy);
+}
+
+.accent-card {
+  border: 1px solid var(--whb-border);
+  border-left: 4px solid var(--whb-teal);
+  border-radius: 0.25rem;
+}
+
+.fact-label {
+  color: var(--whb-teal-ink);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.topic-band,
+.method-band {
+  background: var(--whb-mist);
+}
+
+.topic-icon,
+.method-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  color: var(--whb-teal);
+  flex: 0 0 auto;
+}
+
+.method-icon.is-amber {
+  color: var(--whb-amber);
+}
+
+.category-label {
+  display: inline-block;
+  width: fit-content;
+  background: #d7ebe8;
+  color: #123c38;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.2rem;
+}
+
+.question-card {
+  background: #fff;
+  border: 1px solid var(--whb-border);
+  border-radius: 0.25rem;
+}
+
+.question-card:hover {
+  border-color: #8fbfbb;
+}
+
+.site-footer {
+  background: var(--whb-navy);
+  color: #f4f7f8;
+}
+
+.site-footer .brand-mark {
+  color: #d7efed;
+}
+
+.site-footer .brand-wordmark,
+.site-footer h2,
+.site-footer h3 {
+  color: #fff;
+}
+
+.footer-tagline {
+  color: #fff;
+}
+
+.footer-copy,
+.site-footer .footer-copy {
+  color: #d5e0e4;
+}
+
+.footer-links a {
+  color: #e7f0f2;
+  text-underline-offset: 0.18em;
+}
+
+.footer-links a:hover,
+.footer-links a:focus {
+  color: #fff;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(226, 234, 236, 0.28);
+  color: #c5d2d7;
+}
+
+.crypto-address {
+  color: #e7f0f2;
+  overflow-wrap: anywhere;
+}
+
+.navbar .nav-link.active {
+  color: var(--whb-teal-ink);
+}
+
+.topic-title-link {
+  color: var(--whb-navy);
+}
+
+.topic-title-link:hover,
+.topic-title-link:focus {
+  color: var(--whb-teal-ink);
+}
+
+.answer-panel {
+  background: var(--whb-mist);
+  border: 1px solid var(--whb-border);
+  border-radius: 0.25rem;
+}
+
+.limit-note {
+  background: #fff;
+  border: 1px solid var(--whb-border);
+  border-left: 4px solid var(--whb-amber);
+}
+
+.breadcrumb-item a {
+  color: var(--whb-teal-ink);
+}
+
+.site-table th {
+  color: var(--whb-navy);
+}
+
+:focus-visible {
+  outline: 3px solid var(--whb-teal-ink);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.article-content > p {
+  margin-bottom: 1.25rem;
+}
+
+.article-content h2,
+.article-content h3 {
+  scroll-margin-top: 1.5rem;
+}
+
+.article-toc summary {
+  color: var(--whb-navy);
+  cursor: pointer;
+}
+
+.source-number {
+  display: inline-block;
+  margin-right: 0.25rem;
+  color: var(--whb-teal-ink);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.article-toc a,
+.article-sidebar a,
+.source-reference {
+  color: var(--whb-teal-ink);
+  text-underline-offset: 0.18em;
+}
+
+.article-toc a:hover,
+.article-sidebar a:hover,
+.source-reference:hover {
+  color: var(--whb-navy);
+}
+
+.article-sidebar {
+  position: static;
+}
+
+@media (min-width: 992px) {
+  .article-sidebar {
+    position: sticky;
+    top: 1.5rem;
+  }
+}

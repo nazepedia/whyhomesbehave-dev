@@ -1,0 +1,282 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Do Cold Water Pipes Sweat? | Why Homes Behave",
+  "meta_description": "Cold-water pipes can collect droplets even when they are not leaking. Learn how dew point, pipe temperature, insulation, and vapor-sealed joints prevent condensation.",
+  "h1": "Why Do Cold Water Pipes Sweat?",
+  "dek": "A cold-water pipe sweats when its outside surface is colder than the dew point of the surrounding air. The water on the pipe may be condensation from room air, not a leak from inside the plumbing.",
+  "answer_first": "When humid air touches a pipe whose surface temperature is below the air dew point, water vapor condenses on the pipe. Continuous pipe insulation with properly sealed vapor-control joints helps keep the outer surface warm and prevents humid air from reaching the cold pipe.",
+  "claim_ids": [
+    "PIPE-01",
+    "PIPE-02",
+    "PIPE-03",
+    "PIPE-04",
+    "PIPE-05",
+    "PIPE-06"
+  ],
+  "source_ids": [
+    "PIPE-ASHRAE-MECH-INSULATION",
+    "PIPE-EPA-MOISTURE",
+    "PIPE-DOE-EXTERIOR-WALLS",
+    "PIPE-ASHRAE-ENVELOPE"
+  ],
+  "claims": [
+    {
+      "claim_id": "PIPE-01",
+      "text": "Cold-water pipes collect condensation when their outer surface is below the dew point of the surrounding air.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "PIPE-ASHRAE-ENVELOPE",
+        "PIPE-EPA-MOISTURE"
+      ],
+      "supports": "ASHRAE describes condensation at surfaces below the dew point, and EPA identifies condensation on cold-water lines as a moisture concern.",
+      "limitations": "The dew point is determined by the local air temperature and moisture content at the pipe, which may differ from a room-average reading."
+    },
+    {
+      "claim_id": "PIPE-02",
+      "text": "The droplets on a cold pipe can come from room air rather than from a plumbing leak.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "PIPE-EPA-MOISTURE",
+        "PIPE-ASHRAE-ENVELOPE"
+      ],
+      "supports": "EPA and ASHRAE describe surface condensation as water vapor from surrounding air becoming liquid on a cold surface.",
+      "limitations": "A leak can occur at the same time as condensation. The water source must be distinguished by inspection and evidence, not appearance alone."
+    },
+    {
+      "claim_id": "PIPE-03",
+      "text": "Insulation can reduce pipe sweating by slowing heat flow and keeping humid room air away from the cold pipe surface.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "PIPE-ASHRAE-MECH-INSULATION",
+        "PIPE-DOE-EXTERIOR-WALLS"
+      ],
+      "supports": "ASHRAE discusses insulation used to control surface condensation; DOE recommends insulating cold-water pipes where condensation is a factor.",
+      "limitations": "The insulation must be suitable for the pipe temperature, ambient dew point, and installation conditions. A thin or unsuitable sleeve may not be sufficient."
+    },
+    {
+      "claim_id": "PIPE-04",
+      "text": "The vapor-control layer around cold-pipe insulation must be continuous; open seams and unsealed fittings can allow moisture to reach the cold surface.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "PIPE-ASHRAE-MECH-INSULATION",
+        "PIPE-EPA-MOISTURE"
+      ],
+      "supports": "ASHRAE emphasizes continuous vapor retarders and sealed joints, seams, fittings, and terminations; EPA also calls for sealed insulation and vapor-control details.",
+      "limitations": "Exact vapor permeance and construction details depend on temperature, humidity, material, and applicable standards."
+    },
+    {
+      "claim_id": "PIPE-05",
+      "text": "Pipe bends, valves, hangers, and wall penetrations are common places where insulation and vapor seals can become discontinuous.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "PIPE-ASHRAE-MECH-INSULATION",
+        "PIPE-EPA-MOISTURE"
+      ],
+      "supports": "ASHRAE describes sealing fittings, penetrations, terminations, and vapor stops as part of a complete insulation system.",
+      "limitations": "The degree of risk depends on the installation and surrounding conditions. Not every visible joint will necessarily condense."
+    },
+    {
+      "claim_id": "PIPE-06",
+      "text": "If water remains after pipe insulation is added, possible causes include an unsealed joint, wet insulation, a leak, or water arriving from another surface.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "PIPE-ASHRAE-MECH-INSULATION",
+        "PIPE-EPA-MOISTURE"
+      ],
+      "supports": "ASHRAE describes moisture entry through vapor diffusion, air leakage, or surface water, while EPA discusses plumbing leaks and condensation as separate moisture sources.",
+      "limitations": "This is a differential list, not a remote diagnosis. Persistent water or concealed damage should be inspected by a qualified plumber or building professional."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "PIPE-ASHRAE-MECH-INSULATION",
+      "title": "Chapter 23: Insulation for Mechanical Systems",
+      "publisher": "ASHRAE",
+      "source_type": "Engineering handbook chapter",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_Ch23/f25_Ch23_si.aspx",
+      "published_at": null,
+      "accessed_at": "2026-12-20",
+      "supports": "Explains below-ambient pipe insulation, surface-condensation control, vapor movement toward cold surfaces, and the need for a continuous vapor-retarder system with sealed joints and fittings.",
+      "limitations": "The chapter focuses on mechanical piping and engineered insulation systems, including chilled-water and commercial applications. Its detailed specifications are not a do-it-yourself thickness schedule for every domestic water pipe."
+    },
+    {
+      "source_id": "PIPE-EPA-MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government technical guidance",
+      "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100HF07.TXT",
+      "published_at": null,
+      "accessed_at": "2026-12-20",
+      "supports": "Identifies condensation on cold-water and chilled-water lines as a building moisture concern and recommends insulation, vapor control, and sealed joints designed for expected dew-point conditions.",
+      "limitations": "This is a broad building-design guide. Its details are intended for designers and facility teams, not a diagnosis of a particular residential pipe."
+    },
+    {
+      "source_id": "PIPE-DOE-EXTERIOR-WALLS",
+      "title": "Pipes in Exterior Walls",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Building-science guidance",
+      "url": "https://bsesc.energy.gov/energy-basics/pipes-exterior-walls",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "Recommends insulating cold-water supply pipes where condensation is a factor and controlling cold-air movement around pipes located in exterior walls.",
+      "limitations": "This short guidance focuses on pipes in exterior walls. It does not provide a complete design for every pipe location, climate, or insulation product."
+    },
+    {
+      "source_id": "PIPE-ASHRAE-ENVELOPE",
+      "title": "Chapter 25: Heat, Air, and Moisture Control in Building Assemblies—Fundamentals",
+      "publisher": "ASHRAE",
+      "source_type": "Engineering handbook chapter",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch25/F25_Ch25_ip.aspx",
+      "published_at": null,
+      "accessed_at": "2026-12-20",
+      "supports": "Explains dew-point surface condensation and the coupled movement of heat, air, and moisture through building assemblies.",
+      "limitations": "This is a broad building-envelope chapter rather than a plumbing-specific installation manual."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Cold-water pipes can look as if they are sweating on a humid day. Small droplets gather on the outside, run down the pipe, and may wet a cabinet, ceiling, or floor. The pipe may not be leaking at all. The water can come from the room air, just as droplets form on a cold drink glass."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-pipes-sweat",
+      "text": "Why a pipe can become wet"
+    },
+    {
+      "type": "paragraph",
+      "text": "A pipe carrying cold water can become colder than the air around it. When humid air touches the cold surface, the thin layer of air next to the pipe cools. If the pipe surface is below the dew point, some water vapor changes into liquid water on the outside. The droplets are condensation from the surrounding air, not water passing through the pipe wall."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE explains surface condensation below the dew point; EPA identifies condensation on cold-water lines as a building moisture issue.",
+      "source_ids": [
+        "PIPE-ASHRAE-ENVELOPE",
+        "PIPE-EPA-MOISTURE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-conditions",
+      "text": "The dew point matters more than the word “cold”"
+    },
+    {
+      "type": "paragraph",
+      "text": "A cold pipe does not sweat in every room or at every time. The risk rises when the pipe temperature falls below the dew point of the air around it. Warmer, moisture-laden air has a higher dew point; a colder pipe is then more likely to collect water. A pipe in a dry, air-conditioned room may remain dry even if it carries cold water, while the same pipe in a warm, humid basement can become wet."
+    },
+    {
+      "type": "source_note",
+      "text": "The EPA guidance recommends designing cold-water-line insulation and vapor controls for the expected dew point of the surrounding space.",
+      "source_ids": [
+        "PIPE-ASHRAE-ENVELOPE",
+        "PIPE-EPA-MOISTURE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-insulation-helps",
+      "text": "How insulation prevents sweating"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pipe insulation slows heat moving from the room toward the cold water. The outer surface of the insulation is warmer than the bare pipe, reducing the chance that room air will reach a surface below its dew point. The insulation also separates the humid air from the cold pipe. For the system to work, the material must be appropriate for the operating temperature and surrounding conditions."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE covers insulation for below-ambient piping, and DOE recommends insulating cold-water pipes where condensation is a concern.",
+      "source_ids": [
+        "PIPE-ASHRAE-MECH-INSULATION",
+        "PIPE-DOE-EXTERIOR-WALLS"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-seams-matter",
+      "text": "Why seams and fittings matter"
+    },
+    {
+      "type": "paragraph",
+      "text": "Wrapping a pipe in insulation is not enough if the outer vapor-control layer is broken. Water vapor can move through gaps and reach the cold pipe or the inside of the insulation. Elbows, valves, tees, hangers, wall penetrations, and the ends of insulation sections need special attention. A small unsealed gap can become the coldest exposed point and allow moisture to collect there."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE and EPA both emphasize continuity of insulation and vapor-control details around joints, fittings, and penetrations.",
+      "source_ids": [
+        "PIPE-ASHRAE-MECH-INSULATION",
+        "PIPE-EPA-MOISTURE"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Condensation or a plumbing leak?",
+      "headers": [
+        "Observation",
+        "May be consistent with condensation",
+        "Why it is not conclusive"
+      ],
+      "rows": [
+        [
+          "Droplets form over a broad pipe surface",
+          "Condensation may form where the surface is below dew point.",
+          "A leak may spread along the pipe before dripping."
+        ],
+        [
+          "Water appears mainly on humid days",
+          "Higher surrounding dew point can increase condensation risk.",
+          "Leaks may also become more visible after temperature or use changes."
+        ],
+        [
+          "Water appears at one joint or fitting",
+          "A damaged vapor seal or insulation gap can be involved.",
+          "A plumbing joint can also leak internally."
+        ],
+        [
+          "Water continues when the pipe is warm or dry",
+          "Condensation becomes less likely if the surface is above dew point.",
+          "A leak or another source should be considered."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-check",
+      "text": "What to check before choosing a repair"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Check whether the droplets appear only when cold water has recently flowed.",
+        "Compare the pipe surface with the room temperature and dew point, if you have a suitable contact thermometer and humidity meter.",
+        "Inspect the full insulation run, especially bends, valves, joints, hangers, and wall openings.",
+        "Look for water stains, corrosion, or damp materials that continue when the pipe is no longer cold.",
+        "If water persists, if the pipe is concealed, or if damage is developing, arrange a plumbing inspection."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do not seal a wet pipe inside new insulation",
+      "text": "The pipe and insulation system should be assessed before being covered. Trapping existing water or concealing an active leak can make later damage harder to find. The correct material and vapor-seal details depend on the pipe temperature and surrounding climate."
+    }
+  ],
+  "related_articles": [
+    "why-do-windows-get-condensation-on-the-inside",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-is-my-house-so-humid"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "COND-COLD-WATER-PIPE-SWEAT",
+  "locale": "en-US",
+  "slug": "why-do-cold-water-pipes-sweat",
+  "translation_of": "COND-COLD-WATER-PIPE-SWEAT",
+  "topic_id": "condensation"
+}

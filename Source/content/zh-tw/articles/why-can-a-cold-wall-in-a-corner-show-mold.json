@@ -1,0 +1,213 @@
+{
+  "content_id": "whb-zh-why-can-a-cold-wall-in-a-corner-show-mold",
+  "locale": "zh-TW",
+  "slug": "why-can-a-cold-wall-in-a-corner-show-mold",
+  "translation_of": "whb-zh-why-can-a-cold-wall-in-a-corner-show-mold",
+  "topic_id": "condensation",
+  "seo_title": "為什麼牆角冷牆面容易出現黴菌？冷橋與表面濕度說明",
+  "meta_description": "牆角若因熱橋、保溫不連續或氣流不足而比室內其他表面冷，表面相對濕度可能升高，長期潮濕便增加黴菌生長機會。",
+  "h1": "為什麼牆角冷牆面容易出現黴菌？",
+  "dek": "牆角容易出現黴菌，常見原因之一是局部表面偏冷。當室內水氣接觸冷牆面，表面可能結露；即使沒有明顯水珠，表面長期處於高濕狀態，也可能讓黴菌有利生長。實際原因仍須排除漏水與外牆滲水。",
+  "answer_first": "關鍵通常不是牆角這個位置本身，而是該處的表面溫度、空氣流動與水分來源。熱橋、保溫不連續、家具貼牆或換氣不足都可能促成局部潮濕，但黴斑不能單憑外觀確診為結露。",
+  "claim_ids": [
+    "C03-01",
+    "C03-02",
+    "C03-03",
+    "C03-04"
+  ],
+  "source_ids": [
+    "ASHRAE16",
+    "EPA_MOLD",
+    "EPA_MOISTURE"
+  ],
+  "claims": [
+    {
+      "claim_id": "C03-01",
+      "text": "建築構造中的高導熱路徑或熱橋可能形成局部冷點，使特定表面溫度低於周圍表面。",
+      "source_ids": [
+        "ASHRAE16"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C03-02",
+      "text": "當冷表面低於接觸空氣的露點時會發生結露；長期潮濕會增加建材表面黴菌生長的機會。",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOLD"
+      ],
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C03-03",
+      "text": "控制室內黴菌的核心是控制水分來源，包含修復漏水、降低過高室內濕度，以及將浴室等濕氣來源排到室外。",
+      "source_ids": [
+        "EPA_MOLD"
+      ],
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C03-04",
+      "text": "冷牆面出現黴菌不等於一定是結露；外部滲水或管線漏水也可能提供水分，需依位置與發生條件分別檢查。",
+      "source_ids": [
+        "EPA_MOLD",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "說明局部熱橋會造成表面冷點，以及表面低於空氣露點時可能結露；亦指出結露可能造成表面劣化與黴菌問題。",
+      "limitations": "內容以建築圍護結構與空調工程為背景；沒有針對每一種住宅牆角構造提供通用診斷方法。"
+    },
+    {
+      "source_id": "EPA_MOLD",
+      "title": "Ten Things You Should Know about Mold",
+      "publisher": "美國環境保護署（U.S. EPA）",
+      "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
+      "supports": "說明黴菌控制應以控制水分為主，並建議修復水源、降低室內濕度、排除浴室等濕氣。",
+      "limitations": "一般性環境健康指引，不用來辨識特定牆體的漏水路徑或黴菌種類。"
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "美國環境保護署（U.S. EPA）",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "supports": "列出結露、空氣滲漏及建築內水分問題的機制，可支持「結露不是唯一水分來源」的判斷框架。",
+      "limitations": "文件提供的是建築物理與維護原則，實際原因仍需現場檢查。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-corners-get-cold",
+      "text": "為什麼牆角可能比其他牆面冷？"
+    },
+    {
+      "type": "paragraph",
+      "text": "牆角、梁柱交界、樓板邊緣與窗框周圍，可能存在保溫層不連續或熱量較容易傳遞的路徑。ASHRAE 將這類高導熱路徑列為局部冷點的來源之一。若牆角同時位於外牆交界，室內側表面溫度便可能低於同一房間其他牆面。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "家具緊貼外牆、厚窗簾遮住牆面，或角落空氣流動較弱，也可能讓表面不容易從室內取得熱量。這些條件不一定每次都造成問題，但可能放大原本就存在的低表面溫度。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-moisture-encourages-mold",
+      "text": "冷表面如何形成潮濕環境？"
+    },
+    {
+      "type": "paragraph",
+      "text": "當室內空氣接觸比露點更冷的牆面時，水蒸氣可能凝結成水。即使肉眼還看不到水珠，冷表面附近的相對濕度也可能比房間中央更高；若表面反覆潮濕、乾燥時間不足，黴菌便可能取得生長所需的水分。EPA 強調，控制黴菌的重點是控制水分，而不是試圖消除室內所有孢子。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "other-moisture-sources",
+      "text": "不能忽略其他水分來源"
+    },
+    {
+      "type": "list",
+      "items": [
+        "雨水可能由外牆裂縫、窗框接縫或屋頂交界進入。",
+        "給排水管線或冷凝水排水管可能在牆內或牆後漏水。",
+        "房間長期濕度偏高、浴室濕氣未排出，也可能增加冷表面的受潮機會。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOLD",
+        "EPA_MOISTURE"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "黴斑外觀不能單獨判斷原因",
+      "text": "若黴斑在下雨後變濕、集中於管線附近、伴隨牆面鼓起或材料變色，應優先排查滲水與漏水。若只在寒冷季節或高濕時出現，結露可能性值得檢查，但仍不能只憑季節作結論。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOLD",
+        "EPA_MOISTURE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-can-help",
+      "text": "哪些做法有助於降低風險？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "維持濕氣來源的排出，例如使用排到室外的浴室排風設備。",
+        "確認外牆、窗框、屋頂與管線沒有持續漏水。",
+        "檢查局部保溫與氣密是否連續；必要時請建築專業人員評估熱橋。",
+        "避免大型家具長期緊貼容易受冷的外牆，並讓空氣能適度流動。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOLD",
+        "ASHRAE16"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "判斷重點"
+    },
+    {
+      "type": "paragraph",
+      "text": "牆角黴菌常與「表面偏冷」和「水分長期存在」同時有關。處理時應同時看熱橋、室內濕度、空氣流動及外部漏水，不宜只擦除可見黴斑而忽略水分來源。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOLD",
+        "EPA_MOISTURE"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "how-does-air-sealing-affect-condensation-on-windows",
+    "what-is-the-relationship-between-relative-humidity-and-condensation-risk"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

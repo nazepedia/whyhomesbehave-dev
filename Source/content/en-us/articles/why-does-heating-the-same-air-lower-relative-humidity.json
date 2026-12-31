@@ -1,0 +1,220 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Heating the Same Air Lowers Relative Humidity | Why Homes Behave",
+  "meta_description": "Explains why relative humidity drops when air is warmed without removing water: warmer air holds more vapor, while dew point tracks moisture amount.",
+  "h1": "Why Does Heating the Same Air Lower Relative Humidity?",
+  "dek": "Relative humidity compares how much water vapor is present against the maximum possible at that temperature. As temperature rises, the denominator grows and the percentage drops; dew point tracks the actual amount of moisture more closely.",
+  "answer_first": "When the same parcel of air is heated without adding or removing water, it can generally hold more water vapor, so relative humidity falls. Cooling has the opposite effect: the air moves closer to saturation, and if cooled to the dew point, water can condense out. Heating does not destroy the water.",
+  "claim_ids": [
+    "HSAR-01",
+    "HSAR-02",
+    "HSAR-03",
+    "HSAR-04"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT-RH",
+    "VT-EXT-MOISTURE-2020",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "HSAR-01",
+      "text": "Relative humidity is the percentage of water vapor present in the air compared with the maximum possible at saturation for that temperature; warm air can hold more water vapor than cold air.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT-RH",
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "The National Weather Service defines relative humidity against the maximum water vapor that can exist at the current temperature and notes that warm air can hold more vapor than cold air. Virginia Tech extension guidance similarly states that air temperature determines how much water vapor air can hold, with warm air holding more than cool air.",
+      "limitations": "Both sources are general explanations, not measurements of a specific room. Both use the teaching phrase “hold” and do not provide a per-degree conversion table for a residential thermostat."
+    },
+    {
+      "claim_id": "HSAR-02",
+      "text": "With the same amount of water vapor, cold air has a higher relative humidity and warm air has a lower relative humidity.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT-RH"
+      ],
+      "supports": "The National Weather Service explicitly states that for the same moisture content, cooler air yields a higher relative humidity and warmer air yields a lower relative humidity.",
+      "limitations": "Numerical examples on that page illustrate outdoor comfort, not indoor setpoints. Temperatures like 30 or 80 on that page cannot be treated as targets for a home."
+    },
+    {
+      "claim_id": "HSAR-03",
+      "text": "Dew point is the temperature to which air must be cooled at constant pressure to reach 100% relative humidity; cooling further causes water vapor to leave the air as liquid.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT-RH"
+      ],
+      "supports": "The National Weather Service defines dew point this way and notes that further cooling turns water vapor into liquid, outdoors typically as fog or precipitation.",
+      "limitations": "The page’s liquid examples are outdoor fog or precipitation. Indoors, the common result is a water film on a cold surface, not indoor rain on a window."
+    },
+    {
+      "claim_id": "HSAR-04",
+      "text": "The amount of moisture air can hold drops as temperature falls, so in cold weather moisture can condense on cold surfaces such as the inside of windows.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA states that how much moisture air can hold depends on temperature; as temperature drops, it can hold less, so moisture condenses on cold surfaces like interior window glass in cold weather.",
+      "limitations": "This is a general mechanism from EPA’s home moisture page, not a diagnosis of any specific window, and it provides no formula for glass temperature."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT-RH",
+      "title": "Dew Point vs Humidity",
+      "publisher": "National Weather Service",
+      "source_type": "Government weather explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Definition of relative humidity, why warm air can hold more vapor, inverse movement of relative humidity for warm vs. cold air at equal moisture content, and the constant-pressure definition of dew point at 100% relative humidity.",
+      "limitations": "This is an outdoor weather explainer from the National Weather Service. It directs readers to use dew point to judge outdoor mugginess and includes summer outdoor comfort bands; those bands are not indoor humidity targets, and its example temperatures are not residential design conditions."
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Air temperature determines how much water vapor air can hold, with warm air holding more than cool air; beyond saturation, excess vapor condenses into liquid. Relative humidity compares current vapor to the capacity at that temperature.",
+      "limitations": "A 2020 general fact sheet from Virginia Tech Cooperative Extension that states upfront it cannot substitute for professional design. It provides no saturation curve or allowable indoor humidity for any specific address."
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "Indoor air holds less moisture as temperature falls, explaining why water appears on cold surfaces such as the inside of windows in cold weather.",
+      "limitations": "A general residential moisture-control page, not a window inspection report. It does not measure a pane of glass and does not say heating alone solves condensation."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "When a hygrometer reading drops, it is often read as “the house got drier.” If you only warmed the same parcel of air, the amount of water vapor may barely have changed; what changed is how far that air sits from saturation."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-the-percentage-compares",
+      "text": "The Percentage Compares Two Things"
+    },
+    {
+      "type": "paragraph",
+      "text": "Relative humidity is not the weight of water in the air. As the National Weather Service explains, it compares current water vapor to the maximum that can exist as gas at that temperature, expressed as a percentage. Virginia Tech’s residential moisture guide puts it the same way: warm air can hold more water vapor than cool air."
+    },
+    {
+      "type": "paragraph",
+      "text": "Heating raises that upper ceiling. If the numerator has not increased, the percentage drops. Cooling lowers the ceiling, pushing the same vapor closer to 100%. Beyond saturation, the excess vapor no longer stays in gas form."
+    },
+    {
+      "type": "source_note",
+      "text": "That warm air can hold more vapor and that relative humidity moves inversely with temperature for the same moisture content is a shared definition from the National Weather Service and Virginia Tech extension guidance, not a calibration result for any particular hygrometer.",
+      "source_ids": [
+        "NWS-DEWPOINT-RH",
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-keeps-the-amount",
+      "text": "Dew Point Stays Closer to “How Much Water”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dew point is a different temperature. The Weather Service defines it as the temperature to which air must be cooled, at constant pressure, to reach 100% relative humidity. A higher dew point means more water vapor in the air. Relative humidity shifts with air temperature, so looking at the percentage alone makes it easy to misread “cold air” as “lots of moisture” or “warmed air” as “water was removed.”"
+    },
+    {
+      "type": "source_note",
+      "text": "The constant-pressure definition of dew point and the shift of vapor to liquid upon further cooling come from the National Weather Service explainer, which cites fog or precipitation as the outdoor liquid forms.",
+      "source_ids": [
+        "NWS-DEWPOINT-RH"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-changes-indoors",
+      "text": "The Same Temperature Rule Applies to Windows"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA states the same idea in residential terms: how much moisture air can hold depends on temperature, and as temperature drops, air holds less, so in cold weather water condenses on cold surfaces such as the inside of windows. When a room is warmed, the air sits farther from saturation and the relative humidity reading can drop; if the glass is still colder than the dew point of nearby air, water can still form on it."
+    },
+    {
+      "type": "table",
+      "caption": "What each figure indicates when the same parcel of air is heated or cooled. These are not measurements of your home.",
+      "headers": [
+        "Condition Changed",
+        "How Relative Humidity Usually Moves",
+        "What You Cannot Conclude From That Alone"
+      ],
+      "rows": [
+        [
+          "Heated only, with no water added or removed",
+          "The percentage falls because the air can hold more water vapor at the higher temperature.",
+          "You cannot conclude moisture sources are gone or that windows will stay dry."
+        ],
+        [
+          "Cooled only, with moisture amount unchanged",
+          "The percentage rises as the air moves closer to saturation.",
+          "You cannot conclude someone added water to the room."
+        ],
+        [
+          "A surface cools below the dew point",
+          "Water vapor contacting that surface can turn into liquid water.",
+          "You cannot equate this surface film to a roof leak or burst pipe."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "easy-misreadings",
+      "text": "Common Misreadings"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "“The hygrometer dropped after heating, so the dehumidifier must be working.” Heating by itself lowers relative humidity even if no water left the house.",
+        "“50% relative humidity means the same amount of water at every temperature.” 50% only means halfway to saturation; at different temperatures, the actual vapor content differs.",
+        "“Warmer air means no condensation.” Condensation compares surface temperature to dew point, not whether the center of the room feels comfortable."
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "Indoor air holds less moisture as temperature falls, which EPA uses to explain why water appears on cold surfaces such as interior window glass in cold weather.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "This Page Does Not Set Heating or Humidity Targets",
+      "text": "Temperature examples and summer outdoor comfort bands on the Weather Service page cannot be borrowed as indoor targets. EPA also does not treat turning up the thermostat as moisture control. Knowing whether a room’s moisture content actually changed requires readings tied to the same spot and a known temperature, not just a percentage swinging on its own."
+    }
+  ],
+  "related_articles": [
+    "what-does-relative-humidity-actually-measure",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-an-outdoor-dew-point-chart-is-not-an-indoor-target"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "HEAT-SAME-AIR-LOWERS-RH",
+  "locale": "en-US",
+  "slug": "why-does-heating-the-same-air-lower-relative-humidity",
+  "translation_of": "HEAT-SAME-AIR-LOWERS-RH",
+  "topic_id": "moisture"
+}

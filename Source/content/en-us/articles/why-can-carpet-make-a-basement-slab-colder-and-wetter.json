@@ -1,0 +1,122 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Carpet Can Make a Basement Slab Colder and Wetter | Why Homes Behave",
+  "meta_description": "Explains how carpet separates concrete from room air, potentially making the slab colder and trapping condensation in the carpet, while keeping ground moisture beneath the slab distinct.",
+  "h1": "Why Can Carpet Make a Basement Slab Colder and Wetter?",
+  "dek": "Carpet separates concrete from room air. EPA notes that this can make the slab colder, allowing moisture from the air to condense on it while keeping the carpet in direct contact with that water.",
+  "answer_first": "A concrete slab without insulation underneath is often colder than the room air. EPA notes that carpet can make the slab colder still because it insulates the slab from the room; moisture in the air then condenses on the colder concrete and wets the carpet. That does not even include the separate pathway of moisture coming up from beneath the slab.",
+  "claim_ids": [
+    "CCSB-01",
+    "CCSB-02"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "CCSB-01",
+      "text": "Carpet may make a concrete slab colder by insulating it from the room air; moisture in the air can then condense more easily on the slab and dampen the carpet.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPA’s basement flooring section explicitly describes this chain of events.",
+      "limitations": "The wording is “may.” It does not happen with every carpet or in every climate, and it is not a rule banning a specific flooring material."
+    },
+    {
+      "claim_id": "CCSB-02",
+      "text": "The home moisture page separately states that carpet over concrete absorbs moisture and recommends washable area rugs; in certain climates, installing wall-to-wall carpet over concrete may require a plastic vapor retarder over the slab with an insulated subfloor.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "The carpeting paragraph on EPA’s home moisture page.",
+      "limitations": "“Certain climates” and “may require” are the page’s own terms. This article does not turn that sentence into installation instructions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2026-12-31",
+      "supports": "Carpet can make a slab colder so condensation dampens the carpet; moisture rising from beneath the slab is a separate issue.",
+      "limitations": "No carpet types or test data are provided. This does not constitute flooring recommendations."
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "Carpet on concrete absorbs moisture; certain climates may require a vapor retarder and subfloor, and the page favors washable area rugs.",
+      "limitations": "Conditional statement rather than a standard detail. Cannot be used to inspect or certify existing flooring."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Carpet may feel soft underfoot, but that does not mean the concrete below is as warm as the room. When carpet blocks room air from reaching the slab, the concrete stays closer to the temperature beneath it. Once the slab drops low enough, condensation happens underneath the carpet—precisely where it is hardest to dry."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "insulation-works-both-ways",
+      "text": "Which side insulation protects depends on what it separates"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA states that a slab without insulation underneath is often colder than the air, and carpet can make that difference more pronounced because it lets the slab stay colder. Moisture from the air then condenses on the concrete, wetting the carpet. Here, “insulation” is not a list of benefits—it is simply a layer keeping the room’s warmth away from the slab."
+    },
+    {
+      "type": "source_note",
+      "text": "That carpet can make a slab colder and lead to condensation dampening the carpet comes from EPA’s remodeling page.",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-other-page-talks-about-absorption",
+      "text": "The other page focuses on carpet holding water"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA’s home moisture page approaches the issue from absorption: carpet on concrete can absorb moisture and become a place for biological contaminants to grow. It recommends area rugs that can be picked up and washed. It adds that in certain climates, installing carpet over concrete may require a plastic vapor barrier on the concrete covered by an insulated subfloor to avoid moisture problems. Both qualifiers—“certain climates” and “may”—appear in the text. This sits right beside condensation: one issue is a slab that is too cold, the other is a material that holds water, and moisture may also still be rising from beneath the slab."
+    },
+    {
+      "type": "source_note",
+      "text": "Carpet on concrete absorbs moisture; certain climates may require a vapor barrier and subfloor, and the page favors washable area rugs.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do not read this article as a flooring retrofit guide",
+      "text": "The source pages give no steps, thicknesses, or pass/fail criteria. They only explain why carpet can both leave a slab colder and keep condensed water trapped in a spot that dries slowly."
+    }
+  ],
+  "related_articles": [
+    "why-can-an-uninsulated-slab-collect-condensation",
+    "why-can-water-vapor-come-up-through-a-concrete-slab",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "CARPET-COLDER-SLAB",
+  "locale": "en-US",
+  "slug": "why-can-carpet-make-a-basement-slab-colder-and-wetter",
+  "translation_of": "CARPET-COLDER-SLAB",
+  "topic_id": "condensation"
+}

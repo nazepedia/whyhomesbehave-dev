@@ -1,0 +1,185 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼通風閣樓冬天應該保持冷？｜住宅現象研究室",
+  "meta_description": "ENERGY STAR 說冬天的氣流讓通風閣樓保持較冷，並降低冰壩的可能。熱應該留在天花隔熱的下方，而不是閣樓裡。",
+  "h1": "為什麼通風閣樓在冬天應該是冷的？",
+  "dek": "冷的閣樓代表天花在做事。靠堵住通風口或漏出房間空氣來暖閣樓，是失敗，不是目標。",
+  "answer_first": "ENERGY STAR 說，冬天讓氣流通過通風閣樓，有助於讓閣樓保持較冷，從而降低冰壩的可能；隔熱和氣密則擋住樓下房間的熱與潮濕空氣。Building America 指南說天花氣密層應連續並與隔熱貼合，並用擋板保留通風通道。冬天一個暖的通風閣樓，通常代表房間的熱正逃進去。這些頁面不是不通風閣樓的說明書，它們也沒有說要關上通風口。",
+  "claim_ids": [
+    "CAW-01",
+    "CAW-02",
+    "CAW-03"
+  ],
+  "source_ids": [
+    "ESTAR-ATTIC",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "CAW-01",
+      "text": "冬天的氣流是為了讓通風閣樓保持較冷，並降低冰壩的可能。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR 寫了那個目的。",
+      "limitations": "它沒有保證任何房子都沒有冰壩。"
+    },
+    {
+      "claim_id": "CAW-02",
+      "text": "連續的天花氣密層和打開的擋板，讓房間空氣和閣樓通風分開。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "指南同時要求密封和通道。",
+      "limitations": "它沒有為每種氣候設定一個隔熱程度。"
+    },
+    {
+      "claim_id": "CAW-03",
+      "text": "冬天一個暖的通風閣樓，是房間的熱到達了那裡的跡象。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "當那些熱被擋住、室外空氣流過時，你得到的就是冷閣樓。",
+      "limitations": "屋頂上的太陽，或閣樓裡的設備，也可以讓它變暖。該頁沒有列出每一個熱源。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-ATTIC",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR 說明：冬季讓室外空氣流過通風閣樓，有助於讓閣樓保持較冷，降低冰壩的可能；隔熱與氣密則擋住樓下的熱與潮濕空氣。夏季時，通風良好的閣樓可把過熱空氣送出並帶走水氣，隔熱則減慢熱傳入室內。 soffit 通風口不應用隔熱材蓋住。若進氣口被堵住，且閣樓與室內沒有做好氣密，閣樓風扇可能把已調節的空氣抽上去，讓冷氣更費力。",
+      "limitations": "這描述的是常見的通風閣樓。不通風或納入空調範圍的閣樓是另一種構造，不應直接套用通風閣樓的做法。"
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "Building America Solution Center 說明通風閣樓的天花氣密層應連續，並與隔熱材完整貼合。開口如檢修口、風扇、嵌燈、電箱與管道應密封。通風的椽間要裝擋板以保留通風通道。棉胎沒有鋪滿、露出樑木，是熱橋的一個例子。牛皮紙等容易撕裂的材料不應被當成氣密層。",
+      "limitations": "需要的隔熱程度隨氣候與採用的法規而不同。這份指南沒有給所有住宅一個統一的 R 值，談的是通風閣樓天花，而不是屋頂板內側隔熱。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-on-purpose",
+      "text": "冷是冬天預期的結果"
+    },
+    {
+      "type": "paragraph",
+      "text": "通風頁面故意把兩個季節對照。夏天的氣流把過熱空氣送出。冬天的氣流讓閣樓更接近室外，屋頂板才保持冷。在那個描述裡，冷的屋頂板就是降低冰壩可能的原因：雪比較不會從下方融化，再在屋簷重新結冰。原本會把雪融化的熱，應該留在房間裡、隔熱的下方。"
+    },
+    {
+      "type": "source_note",
+      "text": "降低冰壩可能的是冷閣樓，不是被加熱的閣樓。",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-heat",
+      "text": "熱留在天花下面"
+    },
+    {
+      "type": "paragraph",
+      "text": "隔熱抵抗熱離開房間。氣密擋住否則會經由天花漏氣流進閣樓的濕暖空氣。如果任一層失效，閣樓就會從下方變暖。人們有時會注意到某個房間上方的雪是裸地，或檢修口邊緣摸起來是暖的。閣樓溫度是天花的一份報告。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "keep-the-channel",
+      "text": "通道必須保持打開"
+    },
+    {
+      "type": "paragraph",
+      "text": "通風椽間的擋板讓冬天的氣流不被隔熱掐斷。Solution Center 把那些擋板和密封的天花放在一起：室外空氣應該穿過閣樓，房間空氣不應該。為了「留住熱」而關上屋簷進氣口，拿掉的是 ENERGY STAR 歸給冷閣樓的那個機制。它不會造出更好的天花。"
+    },
+    {
+      "type": "source_note",
+      "text": "擋板保護通道。它們不是額外的隔熱。",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "unvented",
+      "text": "不要把這套複製到不通風閣樓"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR 在這個主題上的限制是構造本身。不通風、在屋頂板隔熱的閣樓，設計上是讓閣樓位於熱邊界之內。為了讓那個閣樓「和室外一樣冷」而切開通風口，會毁掉另一種設計。如果你不知道自己是哪一種構造，看得見的問題是隔熱在哪裡：在天花上，還是在屋頂板下方。這些頁面跟著天花走。"
+    },
+    {
+      "type": "table",
+      "caption": "冬天的通風閣樓",
+      "headers": [
+        "跡象",
+        "與什麼一致",
+        "不是去做的理由"
+      ],
+      "rows": [
+        [
+          "閣樓接近室外溫度",
+          "天花隔熱和氣密有守住",
+          "給閣樓加熱"
+        ],
+        [
+          "閣樓暖、上方的雪在化",
+          "房間的熱正往上逃",
+          "堵住屋簷進氣口"
+        ],
+        [
+          "隔熱埋進屋簷",
+          "冬天的通道沒了",
+          "把那稱為更緊密的房子"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "冷天時，預期通風閣樓感覺接近室外。",
+        "密封天花漏氣，讓房間的熱和水分留在下面。",
+        "保持擋板和屋簷進氣口暢通。",
+        "不要給一座建成不通風的閣樓加通風口。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "冷閣樓，暖房間",
+      "text": "目標不是一間冷的臥室。目標是隔熱的屋頂那一側是冷的，這正是這兩個頁面描述的。"
+    }
+  ],
+  "related_articles": [
+    "why-blocked-soffit-vents-cause-trouble",
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "can-adding-insulation-make-moisture-problems-worse"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "COLD-ATTIC-WINTER",
+  "locale": "zh-TW",
+  "slug": "why-should-a-vented-attic-stay-cold-in-winter",
+  "translation_of": "COLD-ATTIC-WINTER",
+  "topic_id": "heat-airflow"
+}
