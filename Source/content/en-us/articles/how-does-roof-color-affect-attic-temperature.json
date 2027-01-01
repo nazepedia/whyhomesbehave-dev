@@ -1,0 +1,307 @@
+{
+  "content_id": "whb-b06-04",
+  "locale": "en-US",
+  "slug": "how-does-roof-color-affect-attic-temperature",
+  "translation_of": "whb-b06-04",
+  "topic_id": "heat-airflow",
+  "seo_title": "How Does Roof Color Affect Attic Temperature? Reflectance, Emittance, and Insulation",
+  "meta_description": "Does a light-colored roof always make an attic much cooler? Learn why solar reflectance and thermal emittance matter more than visible color, and how roof aging, attic insulation, ventilation, and climate change the actual difference.",
+  "h1": "How Does Roof Color Affect Attic Temperature?",
+  "dek": "Roof color changes how much solar energy a roof absorbs, but the path from a cooler roof surface to a cooler attic and living space also depends on thermal emittance, dirt and aging, attic insulation, ventilation, and seasonal climate conditions.",
+  "answer_first": "In general, light-colored or highly solar-reflective roofing materials reflect more solar energy and absorb less heat. Their surface temperatures are therefore usually lower than those of dark, heat-absorbing materials, which tends to reduce daytime attic temperatures. However, visible color is not the only important factor. Near-infrared reflectance, thermal emittance, and long-term aging or soiling also matter. How much roof-surface cooling reduces heat entering the attic and occupied rooms depends on ceiling insulation resistance, attic ventilation, radiant-barrier placement, whether HVAC ducts are in the attic, and whether the local climate is primarily cooling- or heating-dominated.",
+  "claim_ids": [
+    "clm-b06-04-01",
+    "clm-b06-04-02",
+    "clm-b06-04-03",
+    "clm-b06-04-04",
+    "clm-b06-04-05"
+  ],
+  "source_ids": [
+    "src-crrc",
+    "src-lbnl-heat-island",
+    "src-doe-energysaver-cool-roofs",
+    "src-ornl-envelope",
+    "src-fsec-attics",
+    "src-abri-building-physics"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-04-01",
+      "statement": "The key radiative properties governing how much a roof warms in sunlight are solar reflectance (albedo) and thermal emittance. Together they affect surface temperature. Cool-roof ratings often combine these properties into a Solar Reflectance Index (SRI).",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-crrc",
+        "src-lbnl-heat-island",
+        "src-doe-energysaver-cool-roofs"
+      ],
+      "text": "The key radiative properties governing how much a roof warms in sunlight are solar reflectance (albedo) and thermal emittance. Together they affect surface temperature. Cool-roof ratings often combine these properties into a Solar Reflectance Index (SRI).",
+      "supports": "The Cool Roof Rating Council (CRRC), in What Is a Cool Roof?, supports the definitions of solar reflectance, thermal emittance, and Solar Reflectance Index (SRI), as well as the effects of aging and contamination on reflectance. Lawrence Berkeley National Laboratory's Heat Island Group, in Cool Roofs, provides research on how the solar spectrum, including visible and near-infrared radiation, affects roof-surface absorption and cool-roof performance. The U.S. Department of Energy's Consumer Guide to Cool Roofs explains how cool roofs interact with climate, insulation, and potential winter heating penalties.",
+      "limitations": "CRRC ratings are measured for surface materials under standardized test conditions and cannot, by themselves, predict annual cooling-energy savings or indoor-temperature reductions in a particular home. Urban surroundings and shade from neighboring buildings affect actual solar exposure, so the performance of an individual building depends on its site. The DOE guide is general decision-support material; products and coatings must also comply with local building codes, appearance requirements, and compatibility requirements for the waterproofing assembly. These sources provide general principles and technical guidance and cannot replace measurements at a specific building."
+    },
+    {
+      "claim_id": "clm-b06-04-02",
+      "statement": "Solar radiation includes a substantial amount of near-infrared energy in addition to visible light. Some specially formulated dark- or medium-colored roofing materials can therefore absorb less heat than conventional products of a similar visible color if they reflect more near-infrared radiation.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-lbnl-heat-island",
+        "src-crrc"
+      ],
+      "text": "Solar radiation includes a substantial amount of near-infrared energy in addition to visible light. Some specially formulated dark- or medium-colored roofing materials can therefore absorb less heat than conventional products of a similar visible color if they reflect more near-infrared radiation.",
+      "supports": "Lawrence Berkeley National Laboratory's Heat Island Group, in Cool Roofs, supports the scientific basis for the effects of visible and near-infrared solar radiation on roof-surface absorption and cool-roof performance. CRRC, in What Is a Cool Roof?, supports the definitions of solar reflectance, thermal emittance, and SRI, as well as the effects of aging and contamination on reflective performance.",
+      "limitations": "Urban surroundings and shade from neighboring buildings affect actual solar exposure, so the performance of an individual building depends on its site. CRRC ratings are measured for surface materials under standardized test conditions and cannot, by themselves, predict annual cooling-energy savings or indoor-temperature reductions in a particular home. These sources provide general principles and technical guidance and cannot replace measurements at a specific building."
+    },
+    {
+      "claim_id": "clm-b06-04-03",
+      "statement": "Dust, leaves, algae growth, and weathering can reduce a roof's solar reflectance over time. As a result, the practical heat-rejection advantage of a light-colored roof may diminish with age.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-crrc",
+        "src-lbnl-heat-island"
+      ],
+      "text": "Dust, leaves, algae growth, and weathering can reduce a roof's solar reflectance over time. As a result, the practical heat-rejection advantage of a light-colored roof may diminish with age.",
+      "supports": "CRRC, in What Is a Cool Roof?, supports the definitions of solar reflectance, thermal emittance, and SRI, and explains how aging and contamination affect reflective performance. Lawrence Berkeley National Laboratory's Heat Island Group, in Cool Roofs, provides research on the solar spectrum, roof-surface absorption, and cool-roof performance.",
+      "limitations": "CRRC ratings are measured for surface materials under standardized test conditions and cannot, by themselves, predict annual cooling-energy savings or indoor-temperature reductions in a particular home. Urban surroundings and shade from neighboring buildings affect actual solar exposure, so the performance of an individual building depends on its site. These sources provide general principles and technical guidance and cannot replace measurements at a specific building."
+    },
+    {
+      "claim_id": "clm-b06-04-04",
+      "statement": "The effect of a cooler roof surface on attic and occupied-space temperatures depends heavily on the construction below the roof. Reflectance differences are generally more noticeable in homes with thin or missing ceiling insulation, restricted attic ventilation, or HVAC ducts in the attic. If the existing insulation is continuous and substantial, changing roof color alone is likely to have a smaller effect on indoor temperature.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-cool-roofs",
+        "src-ornl-envelope",
+        "src-fsec-attics",
+        "src-abri-building-physics"
+      ],
+      "text": "The effect of a cooler roof surface on attic and occupied-space temperatures depends heavily on the construction below the roof. Reflectance differences are generally more noticeable in homes with thin or missing ceiling insulation, restricted attic ventilation, or HVAC ducts in the attic. If the existing insulation is continuous and substantial, changing roof color alone is likely to have a smaller effect on indoor temperature.",
+      "supports": "The U.S. Department of Energy's Consumer Guide to Cool Roofs supports evaluating cool roofs in relation to climate, insulation, and potential winter heating penalties. Oak Ridge National Laboratory's A Web-Based Simulation Tool on the Performance of Different Roofing Systems supports the principle that heat flow varies with combinations of roof components, reflectance, and attic-insulation thickness. The Florida Solar Energy Center (FSEC) at the University of Central Florida studied the effects of photovoltaic attic ventilator fans on attic thermal conditions and ventilation, providing an example of research into how attic ventilation changes the thermal environment. Taiwan's Architecture and Building Research Institute (ABRI), in its full-scale study of roof-insulation strategies, supports the application of roof insulation, reflective coatings, and shading to reduce top-floor heat loads in Taiwan's subtropical high-solar-exposure environment.",
+      "limitations": "The DOE guide is general decision-support material; products and coatings must also comply with local building codes, appearance requirements, and compatibility requirements for the waterproofing assembly. Much of ORNL's test material is based on North American climates and standard roof assemblies; for common Taiwanese metal-sheet roofs, insulated roof tiles, or tiled pitched roofs, it provides a reference to physical principles rather than a direct product comparison. The FSEC study focuses on attic ventilator fans and specific test conditions, not roof color or solar-reflectance products. ABRI's material explains regional building-envelope principles and does not guarantee the performance of a particular coating brand. These sources provide general principles and technical guidance and cannot replace measurements at a specific building."
+    },
+    {
+      "claim_id": "clm-b06-04-05",
+      "statement": "In climates with substantial winter heating demand, a highly reflective cool roof may slightly reduce passive solar heat gain during winter. Some cold and humid roof assemblies also require attention to dew-point and condensation behavior and to how quickly the assembly can dry. Roof performance should therefore be evaluated across the full annual climate cycle.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-cool-roofs",
+        "src-ornl-envelope"
+      ],
+      "text": "In climates with substantial winter heating demand, a highly reflective cool roof may slightly reduce passive solar heat gain during winter. Some cold and humid roof assemblies also require attention to dew-point and condensation behavior and to how quickly the assembly can dry. Roof performance should therefore be evaluated across the full annual climate cycle.",
+      "supports": "The U.S. Department of Energy's Consumer Guide to Cool Roofs supports evaluating cool roofs in relation to climate, insulation, and potential winter heating penalties. Oak Ridge National Laboratory's A Web-Based Simulation Tool on the Performance of Different Roofing Systems supports the principle that heat flow varies with combinations of roof components, reflectance, and attic-insulation thickness.",
+      "limitations": "The DOE guide is general decision-support material; products and coatings must also comply with local building codes, appearance requirements, and compatibility requirements for the waterproofing assembly. Much of ORNL's test material is based on North American climates and standard roof assemblies; for common Taiwanese metal-sheet roofs, insulated roof tiles, or tiled pitched roofs, it provides a reference to physical principles rather than a direct product comparison. These sources provide general principles and technical guidance and cannot replace measurements at a specific building."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-crrc",
+      "title": "What Is a Cool Roof?",
+      "organization": "Cool Roof Rating Council (CRRC)",
+      "source_type": "professional_organization",
+      "url": "https://coolroofs.org/resources/what-is-a-cool-roof",
+      "supports": "Supports the definitions of solar reflectance, thermal emittance, and Solar Reflectance Index (SRI), as well as the principles describing how aging and contamination affect reflective performance.",
+      "limitations": "Ratings are measured for surface materials under standardized test conditions and cannot, by themselves, predict annual cooling-energy savings or indoor-temperature reductions in a particular home.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Cool Roof Rating Council (CRRC)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-lbnl-heat-island",
+      "title": "Cool Roofs",
+      "organization": "Lawrence Berkeley National Laboratory (LBNL), Heat Island Group",
+      "source_type": "research_lab",
+      "url": "https://heatisland.lbl.gov/coolscience/cool-roofs",
+      "supports": "Supports the scientific basis for how the solar spectrum, including visible and near-infrared radiation, affects roof-surface absorption, cool-roof performance, and urban heat-island effects.",
+      "limitations": "Urban surroundings and shade from nearby buildings affect actual solar exposure. Performance at an individual building depends on its surroundings.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL), Heat Island Group",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-doe-energysaver-cool-roofs",
+      "title": "Consumer Guide to Cool Roofs",
+      "organization": "U.S. Department of Energy (DOE)",
+      "source_type": "government",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-CoolRoofs_080921.pdf#page=1",
+      "supports": "Supports the principles for evaluating how cool roofs and roof color interact with climate, insulation, and possible winter heating penalties in residential buildings.",
+      "limitations": "This is general decision-support guidance. Specific materials and coatings must comply with local building codes, appearance requirements, and compatibility requirements for the waterproofing assembly.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-ornl-envelope",
+      "title": "A Web-Based Simulation Tool on the Performance of Different Roofing Systems",
+      "organization": "Oak Ridge National Laboratory (ORNL)",
+      "source_type": "research_lab",
+      "url": "https://impact.ornl.gov/en/publications/a-web-based-simulation-tool-on-the-performance-of-different-roofi/",
+      "supports": "Supports research principles describing how heat flow changes with different combinations of roof components, reflectance, and attic-insulation thickness.",
+      "limitations": "Most test data are based on North American climates and standard roof assemblies. For common Taiwanese metal-sheet roofs, insulated roof tiles, or tiled pitched roofs, the material is a reference to physical principles rather than a direct comparison.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Oak Ridge National Laboratory (ORNL)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-fsec-attics",
+      "title": "Performance Assessment of Photovoltaic Attic Ventilator Fans",
+      "organization": "Florida Solar Energy Center (FSEC), University of Central Florida",
+      "source_type": "university",
+      "url": "https://fsec.ucf.edu/en/publications/html/FSEC-GP-171-00/index.htm",
+      "supports": "The study evaluates the effects of photovoltaic attic ventilator fans on attic thermal conditions and ventilation and serves as an example of research into how attic ventilation changes the thermal environment.",
+      "limitations": "The study focuses on ventilator fans and specific test conditions, not a product comparison of roof colors or solar reflectance.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Florida Solar Energy Center (FSEC), University of Central Florida",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-abri-building-physics",
+      "title": "Full-Scale Energy-Saving Study of Roof Insulation Strategies",
+      "organization": "Architecture and Building Research Institute (ABRI), Taiwan",
+      "source_type": "government",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39334",
+      "supports": "Supports the application of roof insulation, reflective coatings, and shading to reduce top-floor heat loads in Taiwan's subtropical environment with high solar exposure.",
+      "limitations": "This material explains regional building-envelope principles and does not guarantee the performance of a particular coating brand.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Architecture and Building Research Institute (ABRI), Taiwan",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "color-vs-radiative-properties",
+      "text": "Visible Color Tells Only Part of the Story"
+    },
+    {
+      "type": "paragraph",
+      "text": "Wearing light-colored clothing often feels cooler in the sun than wearing dark clothing. A roof follows a similar physical principle. For a building envelope, however, two radiative properties provide a more precise description. The first is solar reflectance, which measures how much incoming solar radiation is reflected rather than absorbed. The second is thermal emittance, which describes how effectively a surface releases absorbed heat as infrared radiation. Professional rating organizations such as CRRC often combine these properties into a Solar Reflectance Index (SRI) to compare how cool roofing materials remain in sunlight."
+    },
+    {
+      "type": "paragraph",
+      "text": "Solar energy is not limited to the part of the spectrum visible to the eye; it also contains a substantial amount of near-infrared radiation. This is why so-called cool-color or cool-roof products are available in dark shades. They can retain a dark gray, tile-red, or brown appearance while reflecting more invisible near-infrared energy, so their actual temperature rise in sunlight may be lower than that of conventional materials with a similar visible color. Conversely, bare shiny metal may look bright, but if its thermal emittance is low, it may release absorbed heat less effectively through infrared radiation. Its surface-temperature behavior can therefore differ from that of a white coating with high emittance."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-crrc",
+        "src-lbnl-heat-island",
+        "src-doe-energysaver-cool-roofs"
+      ],
+      "claim_ids": [
+        "clm-b06-04-01",
+        "clm-b06-04-02"
+      ],
+      "text": "CRRC, the Heat Island Group at Lawrence Berkeley National Laboratory, and U.S. Department of Energy guidance explain that solar reflectance, including in the near-infrared range, and thermal emittance jointly govern how much a roof warms in sunlight."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "roof-aging-factor",
+      "text": "Performance Can Change Between Installation and Several Years of Use"
+    },
+    {
+      "type": "paragraph",
+      "text": "Roofs remain exposed to rain, airborne dust, bird droppings, soot, and microorganisms. In wet and rainy climates, light-colored roofs and white waterproofing coatings may be particularly prone to collecting dirt or supporting algae growth. These contaminants absorb more solar energy and can reduce the roof's actual solar reflectance over time. This is one reason rating systems distinguish between initial values and values after aging. Judging a roof's long-term performance from the pristine appearance of a new sample may overestimate the difference that will remain after years of exposure."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-crrc",
+        "src-lbnl-heat-island"
+      ],
+      "claim_ids": [
+        "clm-b06-04-03"
+      ],
+      "text": "CRRC and LBNL materials explain that long-term contamination and weathering can reduce the actual solar reflectance of roofing materials."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "from-roof-to-indoor",
+      "text": "The Filters Between a Cooler Roof Surface and a Cooler Attic or Room"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even if the surface temperature of a white, highly reflective roof is clearly lower than that of a dark roof at midsummer noon, it does not follow that the living room below will cool by the same proportion. As the difference in heat moves downward, it passes through several important filters:"
+    },
+    {
+      "type": "table",
+      "caption": "Conditions that affect whether roof-color differences are noticeable in the attic and living space",
+      "headers": [
+        "Construction or environmental condition",
+        "Roof-color differences are more likely to be noticeable",
+        "Roof-color differences are more likely to be diluted"
+      ],
+      "rows": [
+        [
+          "Ceiling or roof insulation",
+          "A building with thin, missing, or highly interrupted insulation and many thermal bridges.",
+          "A complete, continuous, and high-R-value insulation layer."
+        ],
+        [
+          "Attic ventilation and shading",
+          "Poor ventilation combined with direct sunlight on an unshaded roof throughout the day.",
+          "Shade from large trees or neighboring buildings, effective ventilation, or an air space beneath a double roof."
+        ],
+        [
+          "HVAC equipment and duct location",
+          "Air-conditioning ducts run directly through an unconditioned attic.",
+          "Ducts and the air handler are located within the conditioned space, or the home uses a ductless system."
+        ],
+        [
+          "Underside of the roof and assembly",
+          "A thin metal sheet or tightly fitted deck transfers heat directly into the attic.",
+          "A raised tile roof has an air gap beneath it, or a radiant barrier is installed with an appropriate air space."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-cool-roofs",
+        "src-ornl-envelope",
+        "src-fsec-attics",
+        "src-abri-building-physics"
+      ],
+      "claim_ids": [
+        "clm-b06-04-04"
+      ],
+      "text": "U.S. Department of Energy, Oak Ridge National Laboratory, the Florida Solar Energy Center, and Taiwan's Architecture and Building Research Institute provide principles showing that the actual effects of roof color on attic and indoor conditions depend heavily on insulation, ventilation, shading, and duct placement."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "climate-tradeoffs",
+      "text": "Seasonal Trade-Offs in Different Climates"
+    },
+    {
+      "type": "paragraph",
+      "text": "In subtropical or tropical climates with long, hot summers and cooling demand through much of the year, such as many lowland cities in Taiwan, higher solar reflectance and thermal emittance will generally align with the annual thermal load. In high-latitude regions with cold winters and substantial heating demand, a dark roof may provide a small amount of passive solar heat gain on sunny winter days. Replacing it with a highly reflective cool roof may reduce summer heat but can also create a modest winter heating penalty. Some cold and humid roof assemblies also require attention to condensation and frost behavior, as well as how quickly the assembly can dry when roof temperatures are lower."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Do Not Overlook Existing Building Conditions",
+      "text": "Roof color and reflective coatings are often discussed when addressing attic overheating, but they usually work alongside other measures: adding insulation, improving shading and ventilation, and sealing air leaks. Changing roof color alone cannot repair thermal bridges or openings in the ceiling, and it cannot replace sound waterproofing and moisture-control design."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-cool-roofs",
+        "src-ornl-envelope"
+      ],
+      "claim_ids": [
+        "clm-b06-04-05"
+      ],
+      "text": "The U.S. Department of Energy's cool-roof guide and Oak Ridge National Laboratory research principles support evaluating cool-roof benefits in light of the local balance between heating and cooling seasons and the moisture-control requirements of the roof assembly."
+    }
+  ],
+  "related_articles": [
+    "why-can-an-attic-stay-hot-even-after-sunset",
+    "what-is-the-difference-between-conduction-convection-and-radiation-in-a-house",
+    "how-does-insulation-in-a-wall-change-heat-flow",
+    "what-is-thermal-mass-and-how-does-it-affect-a-house"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}
