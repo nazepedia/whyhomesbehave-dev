@@ -83,12 +83,12 @@
     {
       "source_id": "S02",
       "title": "Building Materials with High Moisture Content Not Enclosed",
-      "publisher": "U.S. Department of Energy, Building America Solution Center / PNNL",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
       "url": "https://basc.pnnl.gov/resource-guides/building-materials-high-moisture-content-not-enclosed",
       "supports": "支持木材可能在運抵或施工期間受潮，混凝土、水泥、濕式保溫及塗佈材料需依施工要求乾燥後再封閉牆體。",
       "limitations": "施工材料管理指引，不代表每一棟新屋都必然有過量含水。",
       "accessed_at": "2027-01-01",
-      "source_type": "government",
+      "source_type": "national_lab",
       "published_at": ""
     },
     {
