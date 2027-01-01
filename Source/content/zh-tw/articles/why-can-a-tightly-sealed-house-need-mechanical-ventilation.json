@@ -27,7 +27,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "EPA 說明氣密改善可能減少污染物被稀釋的機會；另一篇 EPA 指引也指出室外空氣可經自然通風、滲入或機械方式進入建築。",
+      "limitations": "資料說明空氣進入住宅的常見途徑，並未為個別房屋計算必要換氣量或判定其氣密程度。"
     },
     {
       "claim_id": "CL02",
@@ -35,7 +37,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "EPA 指出，氣密化後若沒有適當室內空氣品質措施，污染物及濕氣問題可能累積；這支持將日常污染物與水氣來源和換氣能力一併考慮。",
+      "limitations": "來源討論的是一般住宅改造與室內空氣品質風險，沒有量測本文所指住家的污染物濃度或濕度。"
     },
     {
       "claim_id": "CL03",
@@ -43,7 +47,9 @@
       "source_ids": [
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "DOE Building Science Education 的全屋通風資料列出排氣式、送氣式、平衡式及能量回收通風等類型，說明機械設備可控制室外空氣供給與室內空氣排出。",
+      "limitations": "資料為系統概述，沒有給出所有住宅通用的設計風量；風量與設備選型應按住宅設計及適用規範計算。"
     }
   ],
   "sources": [
@@ -52,30 +58,33 @@
       "title": "Energy, Weatherization and Indoor Air Quality",
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality",
-      "source_type": "專業技術資料",
+      "source_type": "government_agency",
       "supports": "氣密與隔熱改善若沒有維持適當通風，室內污染物及水氣可能累積；通風有助稀釋污染物與管理濕氣。",
       "limitations": "EPA 頁面提供一般室內空氣品質資訊，不為個別家庭指定通風量或設備型式。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
       "title": "HVAC Whole-House Ventilation",
       "publisher": "Building Science Education, U.S. Department of Energy",
       "url": "https://bsesc.energy.gov/energy-basics/hvac-whole-house-ventilation-0",
-      "source_type": "專業技術資料",
+      "source_type": "government_agency",
       "supports": "全屋機械通風可透過排氣、送氣、平衡式或能量回收方式，引入室外空氣並排出室內空氣。",
       "limitations": "頁面屬通風系統概述，具體風量應依住宅規模、設計與所在地法規計算。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
       "title": "How does outdoor air enter a building?",
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/how-does-outdoor-air-enter-building",
-      "source_type": "專業技術資料",
+      "source_type": "government_agency",
       "supports": "室外空氣可透過自然通風、縫隙滲入或機械方式進出；多數一般住宅強制送風系統不一定會主動引入新鮮室外空氣。",
       "limitations": "頁面屬美國住宅環境背景，其他國家的住宅通風規範及設備配置可能不同。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -164,7 +173,8 @@
           "在換氣過程中回收部分熱量；部分系統亦可處理水氣交換。",
           "設備類型、氣候、濾網與熱交換核心維護。"
         ]
-      ]
+      ],
+      "caption": "住宅常見全屋機械通風系統的類型與運作方式"
     },
     {
       "type": "source_note",
@@ -213,6 +223,5 @@
   ],
   "related_articles": [],
   "related_topic_ids": [],
-  "robots": "inherit",
-  "risk_level": "YELLOW"
+  "robots": "inherit"
 }
