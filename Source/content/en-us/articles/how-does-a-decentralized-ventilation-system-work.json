@@ -1,0 +1,222 @@
+{
+  "content_id": "how-does-a-decentralized-ventilation-system-work",
+  "locale": "en-US",
+  "slug": "how-does-a-decentralized-ventilation-system-work",
+  "translation_of": "how-does-a-decentralized-ventilation-system-work",
+  "topic_id": "heat-airflow",
+  "seo_title": "How Does a Decentralized Ventilation System Work? | Why Homes Behave",
+  "meta_description": "Decentralized ventilation supplies outdoor air to, and exhausts indoor air from, individual rooms or local areas. Some models also recover energy through a heat-exchange core.",
+  "h1": "How Does a Decentralized Ventilation System Work?",
+  "dek": "Decentralized ventilation places air-supply and exhaust functions in local units rather than necessarily relying on central ductwork throughout the home.",
+  "answer_first": "A decentralized ventilation system uses room-level or local units to supply and exhaust air. Some ductless heat-recovery models alternate between exhaust and supply cycles, using a heat-storage core to transfer some heat to incoming outdoor air.",
+  "claim_ids": [
+    "C8-01",
+    "C8-02",
+    "C8-03"
+  ],
+  "source_ids": [
+    "S-VENT-ASHRAE-RECOVERY",
+    "S-VENT-ASHRAE-LOCAL"
+  ],
+  "claims": [
+    {
+      "claim_id": "C8-01",
+      "text": "Decentralized ventilation places supply or exhaust equipment in individual rooms, residential units, or local areas instead of relying entirely on one central duct system.",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited source, Ventilation and Infiltration, covers the building-physics, airflow, or residential-equipment principles relevant to this claim and supports this general explanation.",
+      "limitations": "The source provides general technical principles or guidance. It does not include an inspection or numerical simulation of an individual home. Actual results must be evaluated in light of the building, equipment, local climate, and operating conditions."
+    },
+    {
+      "claim_id": "C8-02",
+      "text": "Some ductless decentralized heat-recovery units use a heat-storage core and alternate between exhaust and supply cycles. During exhaust, the core stores heat; during supply, it transfers some of that stored heat to incoming outdoor air.",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited source, Air-to-Air Energy Recovery Equipment, covers the building-physics, airflow, or residential-equipment principles relevant to this claim and supports this general explanation.",
+      "limitations": "The source describes a general equipment arrangement. It does not include an inspection or numerical simulation of an individual home. Actual results must be evaluated in light of the building, equipment, local climate, and operating conditions."
+    },
+    {
+      "claim_id": "C8-03",
+      "text": "Decentralized HRV and ERV units can recover some energy while supplying outdoor air and exhausting indoor air. ERV designs may also transfer water vapor or latent heat, depending on the type of equipment.",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL",
+        "S-VENT-ASHRAE-RECOVERY"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited sources, Ventilation and Infiltration and Air-to-Air Energy Recovery Equipment, cover the building-physics, airflow, or residential-equipment principles relevant to this claim and support this general explanation.",
+      "limitations": "The sources provide general technical principles or guidance. They do not include an inspection or numerical simulation of an individual home. Actual results must be evaluated in light of the building, equipment, local climate, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-VENT-ASHRAE-RECOVERY",
+      "title": "Air-to-Air Energy Recovery Equipment",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx",
+      "supports": "Explains that some ductless, room-based decentralized ventilation units use a single heat-storage core to store and release heat through alternating exhaust and supply cycles, with multiple units operating in coordination.",
+      "limitations": "The chapter describes one type of equipment arrangement. Commercial decentralized ventilation systems may use different cores, fans, and control architectures.",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-VENT-ASHRAE-LOCAL",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 16: Ventilation and Infiltration",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx",
+      "supports": "Explains that decentralized ventilation can directly supply outdoor air to, or exhaust indoor air from, individual homes or spaces. HRV and ERV configurations can also recover some sensible heat and, depending on the design, latent heat.",
+      "limitations": "The chapter covers multiple residential and multifamily configurations. Actual equipment performance depends on the model, installation, controls, and maintenance.",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A decentralized ventilation system distributes the functions of supplying fresh air and exhausting stale air among multiple local units or rooms in a home, instead of relying entirely on a central plant and ductwork throughout the building. This arrangement is often used in homes or apartments where renovation space is limited or where adding large ducts would be difficult. There is more than one type of decentralized system."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY",
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "The explanation that decentralized ventilation distributes fresh-air supply and indoor-air exhaust among local units is based on Air-to-Air Energy Recovery Equipment and Ventilation and Infiltration. These sources provide general technical principles and guidance; actual performance depends on the building, climate, and construction details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "decentralized-ventilation-layout",
+      "text": "What Is a Decentralized Ventilation Layout?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some systems use separate units for supply and exhaust. Others integrate a fan and heat-exchange core into a ductless unit installed through an exterior wall of a room. ASHRAE describes decentralized ventilation as an approach that can supply outdoor air directly to individual spaces or exhaust indoor air from them. Some designs combine supply and exhaust equipment within the same residential unit."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "The explanation of systems that use separate supply and exhaust units or integrate a fan and heat-exchange core into a local unit is based on Ventilation and Infiltration. The source provides general technical principles and guidance; actual performance depends on the building, climate, and construction details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-single-room-heat-recovery-works",
+      "text": "How Does a Single-Room Heat-Recovery Unit Work?"
+    },
+    {
+      "type": "paragraph",
+      "text": "One common type of ductless, single-room unit uses a ceramic or honeycomb core that can store heat. The unit first exhausts indoor air, allowing the core to absorb some of the heat carried by the outgoing air. It then reverses the airflow, drawing outdoor air through the warmed core and into the room. The incoming air receives some of the stored heat. Multiple units usually need to operate in a coordinated or alternating pattern so that the overall supply and exhaust flow remains balanced."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY"
+      ],
+      "text": "The description of a common ductless, single-room unit with a heat-storage ceramic or honeycomb core is based on Air-to-Air Energy Recovery Equipment. The source provides general technical principles and guidance; actual performance depends on the building, climate, and construction details."
+    },
+    {
+      "type": "paragraph",
+      "text": "Other decentralized HRV or ERV units supply outdoor air and exhaust indoor air at the same time, allowing the two airstreams to exchange some energy in a heat exchanger. An HRV primarily recovers sensible heat. An ERV may also transfer some water vapor or latent heat. The heat-recovery capacity, filters, and control method must be assessed from the specifications of the particular unit."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "The description of decentralized HRV and ERV units that simultaneously supply outdoor air and exhaust indoor air is based on Ventilation and Infiltration. The source provides general technical principles and guidance; actual performance depends on the building, climate, and construction details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "advantages-and-design-considerations",
+      "text": "Advantages and Design Limitations"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Aspect",
+        "Potential advantage",
+        "Conditions to evaluate"
+      ],
+      "rows": [
+        [
+          "Installation",
+          "Can avoid some large-duct construction and may suit retrofits in existing buildings.",
+          "Requires suitable exterior-wall locations and electrical power, as well as attention to waterproofing, sound insulation, and maintenance access."
+        ],
+        [
+          "Ventilation",
+          "Can supply and exhaust air for specific rooms or residential units.",
+          "Multiple units need coordinated airflow to avoid an imbalance between supply and exhaust in different rooms."
+        ],
+        [
+          "Energy recovery",
+          "Models with heat recovery can reduce some of the heat loss associated with ventilation.",
+          "Recovery efficiency varies with the equipment, airflow rate, outdoor conditions, filters, and installation quality."
+        ],
+        [
+          "Maintenance",
+          "The equipment locations are distributed and can be serviced locally.",
+          "Multiple units also mean multiple filters, fans, and wall openings that require periodic inspection."
+        ]
+      ],
+      "caption": "Installation, ventilation, energy recovery, and maintenance considerations for decentralized ventilation systems"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY",
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "The discussion of advantages and design limitations is based on Air-to-Air Energy Recovery Equipment and Ventilation and Infiltration. These sources provide general technical principles and guidance; actual performance depends on the building, climate, and construction details."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "Decentralized ventilation does not automatically guarantee enough fresh air in every room. The system must be planned around room use, occupancy, return-air paths through door gaps, and equipment airflow. The overall balance between supply and exhaust should also be checked.",
+      "title": "Decentralized Does Not Automatically Mean Every Room Gets Enough Fresh Air"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "The explanation of the design considerations is based on Ventilation and Infiltration. The source provides general technical principles and guidance; actual performance depends on the building, climate, and construction details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-decentralized-ventilation",
+      "text": "Key Takeaways"
+    },
+    {
+      "type": "paragraph",
+      "text": "Decentralized ventilation uses local units to provide supply air, exhaust air, or heat recovery, and can reduce the need for ductwork in some renovation projects. Its actual performance still depends on equipment type, paired or coordinated controls, airflow balance, exterior-wall installation, and maintenance. The presence of a fresh-air unit alone does not prove that ventilation is adequate."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY",
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "The summary of how decentralized ventilation uses local units for supply, exhaust, or heat recovery is based on Air-to-Air Energy Recovery Equipment and Ventilation and Infiltration. These sources provide general technical principles and guidance; actual performance depends on the building, climate, and construction details."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-role-of-a-fresh-air-intake-in-a-house",
+    "what-is-the-combined-effect-of-air-sealing-and-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "risk_level": "YELLOW"
+}
