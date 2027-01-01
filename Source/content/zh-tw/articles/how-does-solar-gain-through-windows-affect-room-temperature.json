@@ -26,49 +26,59 @@
   "claims": [
     {
       "claim_id": "CLM-01",
-      "statement": "窗戶日照得熱包含兩部分：直接穿透玻璃而被室內表面吸收的短波太陽輻射，以及被玻璃與窗框吸收後再以對流和長波輻射向室內釋放的熱能。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-04"
-      ]
+      ],
+      "text": "太陽短波輻射可穿過窗玻璃進入室內，並被地板、牆面與家具吸收；被吸收的能量轉為熱，構成窗戶日照得熱的一部分。",
+      "supports": "引用來源「Windows & Daylighting Group Resources、ASHRAE Handbook — Fundamentals」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "CLM-02",
-      "statement": "室內受曬表面釋出的長波紅外輻射較不易直接穿透一般玻璃回到室外，加上關閉窗戶會限制室內外空氣對流混合，因此陽光持續照射下室溫容易逐步升高。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-04"
-      ]
+      ],
+      "text": "部分太陽能量會先被玻璃吸收，使玻璃升溫，再透過室內外對流與長波熱輻射向兩側傳熱；各方向分配受玻璃與環境條件影響。",
+      "supports": "引用來源「Windows & Daylighting Group Resources、ASHRAE Handbook — Fundamentals」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "CLM-03",
-      "statement": "太陽得熱係數（SHGC，介於 0 至 1）衡量入射太陽輻射轉換為室內熱量的比例；U 值（U-factor）則衡量非日照條件下因溫差造成的熱傳導速率，兩者不可混為一談。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-02",
         "SRC-03"
-      ]
+      ],
+      "text": "SHGC 表示窗戶使太陽熱進入室內的比例，U-factor 則描述溫差造成的整窗熱傳；兩者代表不同性能面向，不能互相替代。",
+      "supports": "引用來源「Windows & Daylighting Group Resources、Fenestration Energy Performance Ratings (SHGC & U-Factor)、Types of Insulation」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "CLM-04",
-      "statement": "不同方位與季節的太陽高度角差異很大：較高角度的夏日正午陽光較易被水平屋簷遮蔽，而東西向低角度斜射陽光往往更難單靠水平遮陽阻擋。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-03",
         "SRC-04"
-      ]
+      ],
+      "text": "窗戶朝向、太陽高度角與遮陽位置會改變直射日光進入室內的時間與強度；外遮陽通常能在太陽能量穿過玻璃前攔截一部分日照。",
+      "supports": "引用來源「Types of Insulation、ASHRAE Handbook — Fundamentals」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "CLM-05",
-      "statement": "在多數設計條件下，設置於玻璃外側的外遮陽可在太陽能進入室內前攔截較高比例的熱能，通常比室內窗簾更能減少冷卻負荷，但實際效果視材質、顏色、通風與安裝角度而異。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-03"
-      ]
+      ],
+      "text": "日照得熱策略須配合氣候與季節；寒冷季節的被動式太陽能設計可利用窗戶得熱與熱質量，而炎熱時段則可能需要遮陽以控制過熱。",
+      "supports": "引用來源「Windows & Daylighting Group Resources、Types of Insulation」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     }
   ],
   "sources": [
@@ -86,7 +96,8 @@
         "CLM-03",
         "CLM-05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "SRC-02",
@@ -99,14 +110,15 @@
       "claim_ids": [
         "CLM-03"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "SRC-03",
-      "title": "U.S. Department of Energy — Energy Saver",
+      "title": "Types of Insulation",
       "organization": "美國能源部（U.S. Department of Energy, DOE）",
-      "url": "https://www.energy.gov/energysaver",
-      "source_type": "government_agency",
+      "url": "https://bsesc.energy.gov/energy-basics/types-insulation",
+      "source_type": "government",
       "supports": "支持窗戶方位、季節太陽高度角對得熱與遮陽設計的影響，以及被動式太陽能取捨與遮陽策略的一般住宅建議。",
       "limitations": "指南面向北美一般住宅，針對臺灣或亞熱帶低緯度夏季多方位強日照與冬季採暖需求較低的情境，需依在地氣候調整權重。",
       "claim_ids": [
@@ -114,14 +126,16 @@
         "CLM-04",
         "CLM-05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE), Building Science Education",
+      "published_at": ""
     },
     {
       "source_id": "SRC-04",
       "title": "ASHRAE Handbook — Fundamentals",
       "organization": "美國冷凍空調工程師學會（ASHRAE）",
-      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
-      "source_type": "professional_standard",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
+      "source_type": "professional_association",
       "supports": "支持開窗（fenestration）太陽輻射得熱、玻璃光學吸收透射與長波熱平衡，以及太陽幾何高度角對立面日照強度的計算原理。",
       "limitations": "手冊提供標準化工程計算模型，實務中周邊建物反光、樹木遮蔭動態變化與窗框陰影都會改變實際得熱。",
       "claim_ids": [
@@ -129,7 +143,9 @@
         "CLM-02",
         "CLM-04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     }
   ],
   "content_blocks": [
