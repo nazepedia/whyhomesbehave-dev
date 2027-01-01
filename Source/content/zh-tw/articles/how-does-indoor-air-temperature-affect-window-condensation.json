@@ -84,12 +84,12 @@
   "sources": [
     {
       "source_id": "S01",
-      "title": "ASHRAE Handbook — Fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 1: Psychrometrics",
       "publisher": "ASHRAE",
-      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch01/F25_Ch01_si.aspx",
       "source_type": "professional_association",
-      "supports": "支持飽和水氣壓與溫度之非線性關係、含濕量／相對濕度／露點之換算基礎（文章表列數值係依標準海平面氣壓 101.325 kPa 計算），以及一維穩態表面溫度估算原理。",
-      "limitations": "簡化穩態計算假設空氣均勻混合、固定 Rsi = 0.13 m²·K/W 且忽略窗框熱橋、日照與風速，實際表面溫度與安全餘裕隨窗型與空間流動條件改變。",
+      "supports": "ASHRAE 濕空氣心理學資料說明含濕量、相對濕度、露點與飽和水氣壓之關係，也涵蓋在含濕量維持不變時加熱或冷卻空氣的心理學變化，可支持本文對升溫、相對濕度與露點的條件性解釋。",
+      "limitations": "心理學資料提供標準狀態與理論關係，不能代替個別住宅的現場溫濕度測量；表面結露仍須同時考慮局部表面溫度與空氣狀態。",
       "claim_ids": [
         "C01",
         "C02",
@@ -145,12 +145,12 @@
     },
     {
       "source_id": "S05",
-      "title": "University of Minnesota Extension — Window Condensation and Home Moisture",
+      "title": "Controlling Moisture Problems in Your Home",
       "publisher": "University of Minnesota Extension",
-      "url": "https://extension.umn.edu/",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/controlling-moisture-problems-in-your-home",
       "source_type": "university",
-      "supports": "支持室內氣溫、濕度變化與玻璃表面溫度間之互動，以及冬季夜晚窗戶結露觀察的住宅科普教育背景。",
-      "limitations": "大學推廣資料以明尼蘇達州等寒冷地區冬季住宅為主，實際發生門檻須依當地室外低溫與窗型規格調整。",
+      "supports": "University of Minnesota Extension 指引涵蓋室內水氣來源、窗戶結露、相對濕度與通風／除濕管理，可支持本篇對室內濕氣與清晨結露條件的說明。",
+      "limitations": "此為一般住宅防潮教育資料，不提供本文各室溫設定下的玻璃表面溫度或露點數值計算。",
       "claim_ids": [
         "C03"
       ],
