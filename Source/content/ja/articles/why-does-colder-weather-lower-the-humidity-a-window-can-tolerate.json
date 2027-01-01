@@ -1,0 +1,103 @@
+{
+  "robots": "inherit",
+  "seo_title": "寒いほど窓が同じ湿度に耐えにくくなる理由｜住まいの現象研究室",
+  "meta_description": "屋外温度が下がると、同じ室内相対湿度でも冷たいガラスに結露しやすくなる理由と、EPAの表で上限が下がる理由を説明します。",
+  "h1": "寒くなるほど、窓が同じ湿度に耐えにくくなるのはなぜ？",
+  "dek": "屋外が寒いほど、ガラスは冷たい表面になりやすくなります。EPAの表では室内相対湿度の上限も下がり、窓の水滴はガラスが冷たいことによると説明されています。",
+  "answer_first": "同じ室内相対湿度でも、屋外がより寒いと、冷たいガラスが乾燥を保てる範囲を超えやすくなります。EPAのページの表では、比較的穏やかな20°Fで35%だった上限が、-20°Fでは15%まで下がっています。また、窓ガラスに水が付くのはガラスが冷たいからだと説明しています。",
+  "claim_ids": [
+    "CWWR-01",
+    "CWWR-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "CWWR-01",
+      "text": "窓ガラスの過剰な水分はガラスが冷たいことによるもので、屋外温度が非常に低いときに高湿度が長時間続くと、特に壁を傷める可能性があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAの窓と水分に関する節。",
+      "limitations": "損傷については一般的な警告であり、検査結果ではありません。温度や継続時間の明確な基準も示されていません。"
+    },
+    {
+      "claim_id": "CWWR-02",
+      "text": "ページに示された室内相対湿度の上限は、屋外温度が下がるにつれて低くなります。20°Fでは35%、0°Fでは25%、-20°Fでは15%です。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "完全な対応表には、10°Fで30%、-10°Fで20%も含まれています。",
+      "limitations": "本文と表の下の出典表記で機関の帰属が完全には一致していません。特定の窓についての計算値ではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "ガラスが冷たいと窓に水が付くこと、非常に低い屋外温度で高湿度が長く続くと壁を傷める可能性があること、屋外が冷えるほど表の上限が下がること。",
+      "limitations": "表の機関への帰属は完全には一致していません。数値はあなたの窓の温度モデルでも、健康上の推奨でもありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "相対湿度は変わっていないのに、寒い朝には窓が濡れていることがあります。変わったのはパーセントの定義ではなく、ガラスの冷たさかもしれません。ガラスが屋外の低温に近づくほど、室内空気の露点を下回りやすくなります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-glass-gets-colder-with-the-weather",
+      "text": "ガラスは天候に合わせて冷える"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは、窓ガラスに過剰な水分が凝結するのはガラスが冷たいからだと説明しています。屋外温度が非常に低い場合、高湿度が長く続くと壁を傷める可能性も特に高くなります。この二つの記述は「屋外がどれほど寒いか」と「室内の湿度がこの窓にとってどこまで許容されるか」を結び付けていますが、ガラス温度の計算式は示していません。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-table-moves-in-the-same-direction",
+      "text": "表の傾向も同じ説明を裏付けている"
+    },
+    {
+      "type": "paragraph",
+      "text": "同じページの上限は屋外温度が下がるにつれて低くなります。20°Fでは35%、10°Fでは30%、0°Fでは25%、-10°Fでは20%、-20°Fでは15%です。寒くなるほど、ページに示された室内相対湿度の上限は低くなります。本文ではこの表を学会の推奨と説明していますが、出典欄ではAnne Fieldによる家電製造業者協会への言及が示されています。この表を使う際は、出典の帰属にこの違いがあることも保持する必要があります。"
+    },
+    {
+      "type": "source_note",
+      "text": "ガラスが冷たいという説明と湿度上限の表は、いずれもEPAの住宅内水分に関するページにあります。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "この表は窓の性能証明ではありません",
+      "text": "穏やかな天候でガラスが乾いていても、設計上の低温時に結露しないことの証明にはなりません。反対に、厳寒時に水が付いても、それだけで窓の故障が証明されるわけではありません。室内の水蒸気量やカーテンも結果を変えます。"
+    }
+  ],
+  "related_articles": [
+    "why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder",
+    "why-do-windows-get-condensation-on-the-inside",
+    "why-can-windows-be-wet-when-the-room-feels-dry"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "COLDER-WEATHER-WINDOW-RH",
+  "locale": "ja",
+  "slug": "why-does-colder-weather-lower-the-humidity-a-window-can-tolerate",
+  "translation_of": "COLDER-WEATHER-WINDOW-RH",
+  "topic_id": "condensation"
+}
