@@ -25,7 +25,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "ASHRAE 第 58 章指出，送風擴散器與回風格柵應保持不受家具、建築構件或其他障礙物阻擋；其位置與運作會影響房間的氣流分布。",
+      "limitations": "來源說明房間空氣分布的設計原則，沒有規定適用所有風口、家具和房間的統一淨空距離。"
     },
     {
       "claim_id": "CL02",
@@ -33,7 +35,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "ASHRAE 說明，家具、書架及隔間等障礙物可能干擾送風射流與室內混合，造成局部停滯或溫度分布不均。",
+      "limitations": "來源以不同空氣分布系統說明原理，無法僅憑家具尺寸推算個別房間的實際溫差。"
     },
     {
       "claim_id": "CL03",
@@ -41,29 +45,33 @@
       "source_ids": [
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "美國能源部指出，積塵濾網會限制氣流並增加暖房系統負擔，支持把濾網狀況列為排查氣流不足的另一項因素。",
+      "limitations": "該頁提供一般維護建議，不能單憑濾網外觀或家具位置判定特定住宅的氣流故障原因。"
     }
   ],
   "sources": [
     {
       "source_id": "S01",
       "title": "CHAPTER 58. ROOM AIR DISTRIBUTION",
-      "publisher": "ASHRAE Handbook",
+      "publisher": "ASHRAE",
       "url": "https://handbook.ashrae.org/handbooks/A23/IP/A23_Ch58/a23_ch58_ip.aspx",
-      "source_type": "專業技術資料",
+      "source_type": "professional_association",
       "supports": "送風擴散器與回風格柵的位置及運作會影響房間氣流；設備應避免被家具、建築構件或其他障礙物遮擋。",
       "limitations": "章節討論房間空氣分布的工程原則，未提供適用所有家具擺位的固定距離。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
       "title": "5 Tips to Help You Save on Energy Bills this Winter",
       "publisher": "U.S. Department of Energy",
       "url": "https://www.energy.gov/articles/5-tips-help-you-save-energy-bills-winter",
-      "source_type": "專業技術資料",
+      "source_type": "government_agency",
       "supports": "濾網積塵可能降低氣流，使系統運作更吃力；維護濾網是氣流管理的一部分。",
       "limitations": "文章屬一般節能建議，濾網更換頻率仍應依設備說明、濾網種類與實際狀況調整。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": "2023-12-07"
     }
   ],
   "content_blocks": [
@@ -112,7 +120,8 @@
         "床鋪若緊貼牆面並覆蓋地板送風口，可能減少送風直接進入房間的有效面積。",
         "高櫃若位於送風口與回風口之間，可能改變空氣循環路徑，讓部分角落較難混合。",
         "窗簾、裝飾罩或地毯也可能遮住風口；應確認它們沒有妨礙空氣通過。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -159,6 +168,5 @@
   ],
   "related_articles": [],
   "related_topic_ids": [],
-  "robots": "inherit",
-  "risk_level": "GREEN"
+  "robots": "inherit"
 }
