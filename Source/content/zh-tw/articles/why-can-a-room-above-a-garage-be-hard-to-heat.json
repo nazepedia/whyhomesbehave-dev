@@ -25,7 +25,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "ENERGY STAR 的 Thermal Bypass Checklist 將車庫上方樓板列為需檢查隔熱連續性與熱旁通的部位；隔熱未貼合、缺口或受壓縮都可能削弱熱阻。",
+      "limitations": "指南說明常見施工缺陷及檢查原則，沒有提供此住宅的樓板熱損失量或地板溫度預測。"
     },
     {
       "claim_id": "CL02",
@@ -33,7 +35,9 @@
       "source_ids": [
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "DOE／ENERGY STAR 的 Air Sealing Guide 說明，住宅外殼及樓板周圍的接縫、穿孔和樑腔通道需要適當密封，避免非預期空氣流動。",
+      "limitations": "指南屬一般施工指引，不能取代車庫與居住空間間防火、通風及污染物隔離等當地法規要求。"
     },
     {
       "claim_id": "CL03",
@@ -42,29 +46,33 @@
         "S01",
         "S02"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "兩份指南分別涵蓋隔熱熱旁通與空氣密封，支持將樓板、外牆、窗戶、風管及其他熱邊界條件一併納入排查。",
+      "limitations": "來源沒有針對本文所述房間作現場診斷，也未比較各因素對特定房間供暖負荷的相對比例。"
     }
   ],
   "sources": [
     {
       "source_id": "S01",
       "title": "ENERGY STAR Qualified Homes — Thermal Bypass Checklist",
-      "publisher": "ENERGY STAR / U.S. Environmental Protection Agency and U.S. Department of Energy",
+      "publisher": "ENERGY STAR",
       "url": "https://www.energystar.gov/ia/partners/bldrs_lenders_raters/downloads/TBC_Guide_062507.pdf#page=49",
-      "source_type": "專業技術資料",
+      "source_type": "government_program",
       "supports": "車庫上方樓板的隔熱若未與樓板底面保持適當接觸、出現空隙或熱旁通，可能造成冬季地板偏冷、夏季地板偏熱。",
       "limitations": "資料為較早期的施工檢查指南，細節應依現行建築規範與材料系統調整。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
       "title": "Building America Best Practices Series, Vol. 10 — Air Sealing Guide",
-      "publisher": "U.S. Department of Energy / ENERGY STAR",
+      "publisher": "U.S. Department of Energy",
       "url": "https://www.energystar.gov/sites/default/files/asset/document/DOE_Air%20Sealing%20Guide%20for%20Contractos.pdf#page=31",
-      "source_type": "專業技術資料",
+      "source_type": "government_agency",
       "supports": "車庫與居住空間之間應做好空氣密封；樓板樑腔與通道可能需要封堵，以隔開車庫空氣與室內。",
       "limitations": "文件是承包商指引，不代表住戶可自行拆開防火層或改動車庫構造。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -132,7 +140,8 @@
         "供暖風管經過車庫或非空調空間，且隔熱或密封不足。",
         "房間面積、窗戶日射、使用設備與其他熱負荷不同。",
         "房門關閉後，送風與回風路徑受到限制。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -173,6 +182,5 @@
   ],
   "related_articles": [],
   "related_topic_ids": [],
-  "robots": "inherit",
-  "risk_level": "YELLOW"
+  "robots": "inherit"
 }

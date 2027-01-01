@@ -94,8 +94,8 @@
       "publisher": "ASHRAE",
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_Ch23/f25_Ch23_si.aspx",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "Explains below-ambient pipe insulation, surface-condensation control, vapor movement toward cold surfaces, and the need for a continuous vapor-retarder system with sealed joints and fittings.",
       "limitations": "The chapter focuses on mechanical piping and engineered insulation systems, including chilled-water and commercial applications. Its detailed specifications are not a do-it-yourself thickness schedule for every domestic water pipe."
     },
@@ -105,8 +105,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "source_type": "Government technical guidance",
       "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100HF07.TXT",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "Identifies condensation on cold-water and chilled-water lines as a building moisture concern and recommends insulation, vapor control, and sealed joints designed for expected dew-point conditions.",
       "limitations": "This is a broad building-design guide. Its details are intended for designers and facility teams, not a diagnosis of a particular residential pipe."
     },
@@ -117,7 +117,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/pipes-exterior-walls",
       "published_at": "",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2027-01-01",
       "supports": "Recommends insulating cold-water supply pipes where condensation is a factor and controlling cold-air movement around pipes located in exterior walls.",
       "limitations": "This short guidance focuses on pipes in exterior walls. It does not provide a complete design for every pipe location, climate, or insulation product."
     },
@@ -127,8 +127,8 @@
       "publisher": "ASHRAE",
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch25/F25_Ch25_ip.aspx",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "Explains dew-point surface condensation and the coupled movement of heat, air, and moisture through building assemblies.",
       "limitations": "This is a broad building-envelope chapter rather than a plumbing-specific installation manual."
     }

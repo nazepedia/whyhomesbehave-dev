@@ -91,8 +91,8 @@
       "publisher": "ASHRAE",
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/Handbooks/S24/IP/s24_ch23/s24_ch23_ip.aspx",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "說明冷卻盤管可同時移除顯熱與潛熱；只有盤管表面低於進入空氣露點的部分，才會使水氣凝結。內容也討論盤管選型及運轉條件。",
       "limitations": "這是討論盤管性能的工程章節，不是診斷特定家用冷氣的操作手冊。實際除濕效果取決於盤管設計、風量、進氣條件及設備搭配。"
     },
@@ -102,8 +102,8 @@
       "publisher": "ASHRAE",
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch01/a23_ch01_si.aspx",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "介紹常見住宅空調系統，說明空氣通過蒸發器盤管時，冷氣通常會同時移除熱與水氣；在部分潮濕氣候或顯熱負荷較低的住宅中，可能仍需額外除濕。",
       "limitations": "本章涵蓋多種住宅系統，設計背景以美國住宅為主，不能用來預測所有分離式、窗型或可攜式冷氣的性能。"
     },
@@ -114,7 +114,7 @@
       "source_type": "Building-science guide",
       "url": "https://buildingscience.com/documents/guides-and-manuals/gm-system-sizing-pro/view",
       "published_at": "2006-12-19",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2027-01-01",
       "supports": "說明在潮濕氣候中，冷房能力過大的設備可能因短循環而降低除濕效果，因為室溫控制器可能在移除足夠水氣前就停止冷氣。",
       "limitations": "這是 2006 年的設計指南。其內容說明建築物理機制，不代表所有設備都適用某個固定超配百分比，也不能單憑此資料診斷特定系統。"
     },
@@ -124,8 +124,8 @@
       "publisher": "ASHRAE",
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/handbooks/A23/IP/a23_ch48/a23_ch48_ip.aspx",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "說明一般舒適性冷房常會附帶除濕，但若要直接控制濕度，必須有合適的感測與控制方式；實際移除水氣的程度取決於盤管條件。",
       "limitations": "本章討論控制系統原理，也涵蓋一般住宅以外的應用，並未訂出適合所有家庭的單一濕度設定值。"
     }

@@ -93,7 +93,7 @@
       "source_type": "University extension guidance",
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/controlling-moisture-problems-in-your-home",
       "published_at": "",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2027-01-01",
       "supports": "Lists common indoor moisture sources, winter condensation symptoms, and steps to identify and reduce moisture.",
       "limitations": "This is practical guidance from a cold-climate U.S. extension program. Recommendations and comfort targets should not be treated as universal code requirements for every climate or building."
     },
@@ -103,8 +103,8 @@
       "publisher": "Canadian Conservation Institute",
       "source_type": "Government technical guidance",
       "url": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity.html",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "Explains how heating cold outdoor air lowers relative humidity, and how cooling warm humid air raises relative humidity; it also describes condensation at cold surfaces.",
       "limitations": "The page is written for preservation of museum collections and materials, not as a household humidity standard. Its psychrometric explanation is general, but its numerical collection targets should not be applied to homes."
     },
@@ -114,8 +114,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "source_type": "Government technical guidance",
       "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100HF07.TXT",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "Describes moisture sources, ventilation, air movement, and the need to control liquid water and condensation in buildings.",
       "limitations": "This is a broad building-design and maintenance guide. It is not a diagnostic report for a specific house, and its examples should be interpreted in their stated climate and construction context."
     },
@@ -125,8 +125,8 @@
       "publisher": "ASHRAE",
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch01/a23_ch01_si.aspx",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "Discusses ventilation and humidity in residential systems, including how outdoor air can add moisture loads in hot-humid conditions and how over-humidification can cause condensation on cold surfaces.",
       "limitations": "The chapter covers multiple residential HVAC designs and is not a simple rule for setting one winter humidity percentage in all homes."
     }
