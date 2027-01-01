@@ -26,7 +26,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「CHAPTER 5. PLACES OF ASSEMBLY」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CL02",
@@ -35,7 +37,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「CHAPTER 5. PLACES OF ASSEMBLY」、「5 Tips to Help You Save on Energy Bills this Winter」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CL03",
@@ -43,7 +47,9 @@
       "source_ids": [
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「CHAPTER 9. THERMAL COMFORT」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -55,7 +61,8 @@
       "source_type": "專業技術資料",
       "supports": "高天花板空間可能出現熱分層；送風與回風高度、空氣混合情況及風扇使用會影響分層程度。",
       "limitations": "章節以集會空間為主，住宅的高度、風口配置與熱負荷不同，不能直接套用其所有設計結論。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -65,7 +72,8 @@
       "source_type": "專業技術資料",
       "supports": "冬季以低速反轉吊扇可協助把天花板附近的暖空氣帶回使用區；風扇本身不會提高房間空氣溫度。",
       "limitations": "建議需符合吊扇產品的旋轉方向與安全說明；實際效果因空間與風扇位置而異。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -75,7 +83,8 @@
       "source_type": "專業技術資料",
       "supports": "地板溫度和室內表面條件會影響局部舒適；舒適不能只由單一空氣溫度代表。",
       "limitations": "章節涵蓋多種熱舒適因素，不是住宅高天花板專題實測。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -144,7 +153,8 @@
         "屋頂與高窗的隔熱、氣密和日射遮蔽。",
         "房間高度、樓梯或挑空空間是否與其他樓層連通。",
         "空調設備的容量、控制方式與實際使用時段。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -194,6 +204,5 @@
   ],
   "related_articles": [],
   "related_topic_ids": [],
-  "robots": "inherit",
-  "risk_level": "GREEN"
+  "robots": "inherit"
 }
