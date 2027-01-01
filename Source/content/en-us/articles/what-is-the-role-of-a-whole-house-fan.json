@@ -1,0 +1,230 @@
+{
+  "content_id": "what-is-the-role-of-a-whole-house-fan",
+  "locale": "en-US",
+  "slug": "what-is-the-role-of-a-whole-house-fan",
+  "translation_of": "what-is-the-role-of-a-whole-house-fan",
+  "topic_id": "heat-airflow",
+  "seo_title": "What Does a Whole-House Fan Do? Nighttime Cooling Principles and Limitations",
+  "meta_description": "A whole-house fan replaces warm indoor air with cooler outdoor air. Learn how it works, which climates suit it, and the limitations posed by high humidity and air quality.",
+  "h1": "What Role Does a Whole-House Fan Play?",
+  "dek": "A whole-house fan is not an air conditioner. It uses favorable outdoor-air conditions to exhaust warm air from a home and draw in cooler air.",
+  "answer_first": "A whole-house fan draws outdoor air in through open windows and exhausts warmer indoor air into the attic or outdoors. It can help remove heat when outdoor air is cooler than indoor air, humidity is suitable, and air quality is good. In hot, humid weather or when outdoor air quality is poor, its effectiveness may be limited or it may be unsuitable.",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "A whole-house fan typically draws outdoor air through open windows and exhausts warmer indoor air into the attic or outdoors.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The sources “Whole House Fan: Technology Fact Sheet” and “Natural Ventilation and Cooling” address the principles and practical issues relevant to this claim and support this general explanation; support is limited to their actual content.",
+      "limitations": "The sources do not provide an on-site inspection or measurement of the specific home discussed here. Actual outcomes depend on building construction, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "CL02",
+      "text": "When outdoor air is cooler than indoor air and humidity and air-quality conditions are suitable, a whole-house fan can help exhaust heat and cool the home at night.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The sources “Whole House Fan: Technology Fact Sheet” and “Natural Ventilation and Cooling” address the principles and practical issues relevant to this claim and support this general explanation; support is limited to their actual content.",
+      "limitations": "The sources do not provide an on-site inspection or measurement of the specific home discussed here. Actual outcomes depend on building construction, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "CL03",
+      "text": "In hot, humid weather or when outdoor air quality is poor, increasing outdoor ventilation does not necessarily improve indoor comfort.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The sources “Natural Ventilation and Cooling” and “Home Cooling” address the principles and practical issues relevant to this claim and support this general explanation; support is limited to their actual content.",
+      "limitations": "The sources do not provide an on-site inspection or measurement of the specific home discussed here. Actual outcomes depend on building construction, materials, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Whole House Fan: Technology Fact Sheet",
+      "publisher": "U.S. Department of Energy, Building America (historical technical resource)",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/26291.pdf#page=1",
+      "source_type": "Technical resource",
+      "supports": "A whole-house fan draws cooler outdoor air through open windows and exhausts warm indoor air into the attic or outdoors; it can cool a home when outdoor air is cooler.",
+      "limitations": "The material is older; current local codes and product documentation should govern equipment type, installation requirements, and operating safety.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Natural Ventilation and Cooling",
+      "publisher": "Building Science Education, U.S. Department of Energy",
+      "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling",
+      "source_type": "Technical resource",
+      "supports": "Night ventilation is suited to climates with cooler, breezy nights. Outdoor air quality, temperature, and humidity should be considered.",
+      "limitations": "The page discusses natural ventilation and fan assistance; it is not an installation standard for every whole-house fan model.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Home Cooling",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/home-cooling",
+      "source_type": "Technical resource",
+      "supports": "Ventilation may not be an effective cooling strategy in hot, humid climates; shading, insulation, and other cooling measures should also be considered.",
+      "limitations": "This is an overview of whole-home cooling strategies; actual performance varies with climate and building conditions.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A whole-house fan is a device that helps cool a home through high-volume air exchange. It typically draws outdoor air indoors through open windows and exhausts warmer indoor air into the attic or outdoors. Rather than cooling through a refrigerant cycle like an air conditioner, it replaces warmer indoor air when outdoor conditions are favorable."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "U.S. Department of Energy whole-house fan technical material and building-science education resources describe how the system brings outdoor air in and exhausts warm indoor air."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-whole-house-fan-works",
+      "text": "How Does a Whole-House Fan Work?"
+    },
+    {
+      "type": "paragraph",
+      "text": "During operation, occupants typically open windows in suitable locations to let cooler outdoor air enter, while the fan draws indoor air toward the attic or an exhaust path. This air exchange removes some warm air and can gradually cool high-thermal-mass materials such as walls, floors, and furniture. If these materials release heat stored during the day at night, ventilation may help extend the period of indoor comfort."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "Department of Energy material notes that cooler nighttime air can be used to cool a home and its thermal mass; actual results vary with outdoor climate and building construction."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "when-it-helps",
+      "text": "When Is It Most Useful?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Outdoor temperature is below indoor temperature, creating conditions for effective heat removal.",
+        "Nighttime temperatures fall sufficiently, and the home has suitable intake windows and exhaust paths.",
+        "Outdoor humidity and air quality are suitable for bringing air indoors.",
+        "Fan capacity, window openings, and attic exhaust conditions are properly coordinated."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "The applicable conditions are based on Department of Energy guidance on night ventilation, climate, and outdoor air quality."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "when-it-may-not-help",
+      "text": "When Might It Be Unsuitable?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If outdoor air is hotter than indoor air, the fan may bring more heat into the home. If outdoor air is very humid, ventilation may also increase the indoor moisture load. When air quality is poor—for example, during smoke, dust, or high-pollen conditions—large amounts of outdoor air should not be introduced simply to cool the home. The Department of Energy notes that ventilation is not an effective primary cooling strategy in hot, humid climates."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "Department of Energy building-science resources emphasize outdoor air quality, humidity, and temperature conditions. Its home-cooling guidance notes that ventilation has limited effectiveness in hot, humid climates."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "whole-house-fan-vs-ac",
+      "text": "How Does a Whole-House Fan Differ from Air Conditioning?"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Feature",
+        "Whole-house fan",
+        "Air conditioner / heat-pump cooling"
+      ],
+      "rows": [
+        [
+          "Primary mechanism",
+          "Replaces indoor air through ventilation.",
+          "Transfers indoor heat outdoors through a refrigerant cycle."
+        ],
+        [
+          "Outdoor conditions",
+          "Generally requires outdoor air to be cooler and suitable in quality.",
+          "Can operate when outdoor air is hotter, although performance depends on equipment and outdoor conditions."
+        ],
+        [
+          "Humidity management",
+          "Usually introduces outdoor moisture and may not dehumidify.",
+          "The cooling coil can condense and remove some moisture from the air while operating."
+        ]
+      ],
+      "caption": "Comparison of Whole-House Fans and Air-Conditioner or Heat-Pump Cooling"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "The table compares the principles of two cooling strategies; actual equipment performance varies with specifications and environmental conditions."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Installation and Operating Safety Matter",
+      "text": "Whole-house fans involve design considerations for attic exhaust, window openings, electrical systems, and fire and weather protection. Follow current local building codes and product installation instructions; do not treat historical technical material as site-specific construction directions."
+    },
+    {
+      "type": "paragraph",
+      "text": "A whole-house fan is best understood as a ventilation-based cooling tool that relies on favorable outdoor-air conditions, not as a direct replacement for air conditioning. Its ability to improve comfort depends on whether outdoor air is actually cooler than indoor air and whether humidity, air quality, and exhaust paths are suitable."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "This article explains general principles and operating conditions. Actual equipment installation must comply with local codes and manufacturer instructions."
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}
