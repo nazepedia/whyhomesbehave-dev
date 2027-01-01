@@ -109,15 +109,15 @@
     },
     {
       "source_id": "src-ornl-envelope",
-      "title": "High-Thermal-Mass Construction",
+      "title": "Variables Influenced by Thermal Mass and Its Impact on Energy Performance in Buildings",
       "organization": "橡樹嶺國家實驗室（Oak Ridge National Laboratory, ORNL）",
       "source_type": "national_lab",
-      "url": "https://basc.pnnl.gov/resource-guides/high-thermal-mass-construction",
-      "supports": "此技術指引說明高熱質量材料的儲熱能力、溫度調節作用及外側隔熱等設計策略。",
-      "limitations": "該指引屬一般建築設計資料，並未量化本文特定住宅或氣候的實際節能幅度。",
+      "url": "https://www.ornl.gov/publication/variables-influenced-thermal-mass-and-its-impact-energy-performance-buildings",
+      "supports": "ORNL 研究分析建築熱質量對能源表現的影響，並討論隔熱程度、內部得熱、室外氣候、建築使用及空調控制等因素如何改變熱質量的效益。",
+      "limitations": "研究包含建築原型與能源分析，不能直接預測個別住宅的逐時室溫或節能幅度；成效取決於實際設計與操作條件。",
       "accessed_at": "2027-01-01",
       "published_at": "",
-      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE"
+      "publisher": "Oak Ridge National Laboratory (ORNL)"
     },
     {
       "source_id": "src-bsc-pressures-airflow",
@@ -133,15 +133,15 @@
     },
     {
       "source_id": "src-abri-building-physics",
-      "title": "Guide to Passive Solar Home Design",
+      "title": "屋頂綠化隔熱效能影響因子及組合最適化研究",
       "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
-      "source_type": "government",
-      "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf",
-      "supports": "DOE 被動式太陽能住宅指南說明太陽得熱、熱質量及熱量在住宅內的分配，作為日夜儲熱與被動設計的參考。",
-      "limitations": "該指南以被動式太陽能設計為背景，不能直接代表臺灣各地氣候或個別住宅的最佳設計。",
+      "source_type": "government_research",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39363",
+      "supports": "內政部建築研究所研究討論台灣氣候下屋頂吸收日射、蓄積熱量及夜間釋放熱能的現象，可支持本文對屋頂熱質量與延遲放熱的條件性說明。",
+      "limitations": "此研究聚焦於綠化屋頂與屋頂隔熱組合，不能推論所有牆體、地板或不同氣候住宅的熱質量效益。",
       "accessed_at": "2027-01-01",
       "published_at": "",
-      "publisher": "U.S. Department of Energy (DOE)"
+      "publisher": "內政部建築研究所（Architecture and Building Research Institute, Ministry of the Interior, Taiwan）"
     }
   ],
   "content_blocks": [
