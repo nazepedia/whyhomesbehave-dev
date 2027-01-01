@@ -88,7 +88,12 @@
       "limitations": "地下土壤溫度與熱傳模型高度仰賴當地氣候、土壤含水量與地下水位假設，無法直接推估某一特定住宅的地下室精確溫度。",
       "accessed_at": "2027-01-01",
       "publisher": "美國冷凍空調工程師學會（ASHRAE）",
-      "published_at": ""
+      "published_at": "",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-03"
+      ]
     },
     {
       "source_id": "SRC-02",
@@ -99,7 +104,12 @@
       "limitations": "以加拿大等高緯度寒冷氣候住宅為主，但關於地基熱緩衝與濕空氣接觸冷牆冷凝的物理原理仍具參考價值。",
       "accessed_at": "2027-01-01",
       "publisher": "加拿大自然資源部（Natural Resources Canada, NRCan）",
-      "published_at": ""
+      "published_at": "",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-03",
+        "CLM-04"
+      ]
     },
     {
       "source_id": "SRC-03",
@@ -110,7 +120,11 @@
       "limitations": "聚焦北美住宅地基設計（如混凝土牆與木構裝修），不同防水工法、排水系統與亞熱帶地下水位條件需額外審視。",
       "accessed_at": "2027-01-01",
       "publisher": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
-      "published_at": ""
+      "published_at": "",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-04"
+      ]
     },
     {
       "source_id": "SRC-04",
@@ -121,7 +135,10 @@
       "limitations": "各國與各地區地質背景及建築法規差異甚大，是否屬高氡氣風險區應參考在地環保或輻射監測機關資訊。",
       "accessed_at": "2027-01-01",
       "publisher": "美國環境保護署（U.S. Environmental Protection Agency, EPA）",
-      "published_at": ""
+      "published_at": "",
+      "claim_ids": [
+        "CLM-05"
+      ]
     }
   ],
   "content_blocks": [
