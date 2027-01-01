@@ -300,9 +300,7 @@
     "what-is-thermal-mass-and-how-does-it-affect-a-house"
   ],
   "related_topic_ids": [
-    "building-envelope",
-    "indoor-comfort",
-    "building-physics-basics"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }
