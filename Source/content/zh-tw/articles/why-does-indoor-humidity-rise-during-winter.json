@@ -93,7 +93,7 @@
       "source_type": "University extension guidance",
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/controlling-moisture-problems-in-your-home",
       "published_at": "",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2027-01-01",
       "supports": "列出常見室內水氣來源、冬季結露症狀，以及找出並降低水氣的方法。",
       "limitations": "這是美國寒冷氣候地區大學推廣單位的實務指引。建議與舒適度目標不應視為適用所有氣候或建築的通用法規要求。"
     },
@@ -103,8 +103,8 @@
       "publisher": "Canadian Conservation Institute",
       "source_type": "Government technical guidance",
       "url": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity.html",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "說明加熱寒冷戶外空氣會降低相對濕度，而冷卻溫暖潮濕的空氣會提高相對濕度；也說明低溫表面上的結露現象。",
       "limitations": "本頁主要討論博物館藏品與材料保存，不是住宅濕度標準。其濕度物理原理具有一般性，但藏品保存用的數值目標不能直接套用到住宅。"
     },
@@ -114,8 +114,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "source_type": "Government technical guidance",
       "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100HF07.TXT",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "說明建築物中的水氣來源、通風、空氣流動，以及控制液態水與結露的必要性。",
       "limitations": "這是廣泛的建築設計與維護指南，不是針對特定住宅的診斷報告；引用案例時應考慮文件所述的氣候與構造背景。"
     },
@@ -125,8 +125,8 @@
       "publisher": "ASHRAE",
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch01/a23_ch01_si.aspx",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "討論住宅系統中的通風與濕度，包括炎熱潮濕時戶外空氣可能增加水氣負荷，以及過度加濕可能使冰冷表面結露。",
       "limitations": "本章涵蓋多種住宅空調設計，不能簡化成所有住宅冬季都適用的單一濕度百分比。"
     }
