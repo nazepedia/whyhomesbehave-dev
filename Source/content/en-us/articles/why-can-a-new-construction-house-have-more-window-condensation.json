@@ -1,0 +1,217 @@
+{
+  "content_id": "why-can-a-new-construction-house-have-more-window-condensation",
+  "locale": "en-US",
+  "slug": "why-can-a-new-construction-house-have-more-window-condensation",
+  "translation_of": "why-can-a-new-construction-house-have-more-window-condensation",
+  "topic_id": "condensation",
+  "seo_title": "Why Can a Newly Built Home Have More Window Condensation?",
+  "meta_description": "Materials in a new home may continue drying and releasing moisture after construction. As indoor humidity rises, cold window surfaces may more readily reach condensation conditions; the outcome depends on construction and ventilation.",
+  "h1": "Why Can Window Condensation Be More Common in a Newly Built Home?",
+  "dek": "Concrete, wood, and wet-applied materials in a newly built home may still contain moisture. As they dry, they can add moisture to indoor air, although ventilation and construction management affect the result.",
+  "answer_first": "Moisture in materials during the early period after construction may increase indoor humidity and make condensation on cold windows more likely. However, drying, weather protection during construction, and ventilation vary, so this does not occur in every new home.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "Concrete, wood, wet-applied materials, or materials exposed to rain during construction may still contain moisture after completion and need time to dry.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited sources, “Moisture Control, Part of Indoor Air Quality Design Tools for Schools” and “Building Materials with High Moisture Content Not Enclosed,” cover building-physics, airflow, or residential-system principles relevant to this claim and support the general explanation here.",
+      "limitations": "The sources provide general technical principles or guidance and do not include on-site inspections or numerical simulations of an individual home. Actual results depend on the home's construction, equipment, local climate, and operating conditions."
+    },
+    {
+      "claim_id": "C02",
+      "text": "Moisture released as materials dry may increase indoor moisture content. If ventilation is insufficient, cold window surfaces may be more likely to fall below the indoor dew point and condense under certain weather conditions.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited sources, “Moisture Control, Part of Indoor Air Quality Design Tools for Schools” and “Heat Recovery Ventilators,” cover building-physics, airflow, or residential-system principles relevant to this claim and support the general explanation here.",
+      "limitations": "The sources provide general technical principles or guidance and do not include on-site inspections or numerical simulations of an individual home. Actual results depend on the home's construction, equipment, local climate, and operating conditions."
+    },
+    {
+      "claim_id": "C03",
+      "text": "The extent of condensation in a new home depends on the initial moisture content of materials, drying time before enclosure, weather protection during construction, home airtightness, ventilation rate, indoor activities, and outdoor weather.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The cited sources, “Moisture Control, Part of Indoor Air Quality Design Tools for Schools,” “Building Materials with High Moisture Content Not Enclosed,” and “Heat Recovery Ventilators,” cover building-physics, airflow, or residential-system principles relevant to this claim and support the general explanation here.",
+      "limitations": "The sources provide general technical principles or guidance and do not include on-site inspections or numerical simulations of an individual home. Actual results depend on the home's construction, equipment, local climate, and operating conditions."
+    },
+    {
+      "claim_id": "C04",
+      "text": "Appropriate ventilation can help remove moisture released by new building materials, but ventilation rates should be set according to the building design and equipment capacity. Window condensation alone is not enough to establish a construction-quality problem.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The cited sources, “Building Materials with High Moisture Content Not Enclosed” and “Heat Recovery Ventilators,” cover building-physics, airflow, or residential-system principles relevant to this claim and support the general explanation here.",
+      "limitations": "The sources provide general technical principles or guidance and do not include on-site inspections or numerical simulations of an individual home. Actual results depend on the home's construction, equipment, local climate, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Moisture Control, Part of Indoor Air Quality Design Tools for Schools",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/iaq-schools/moisture-control-part-indoor-air-quality-design-tools-schools",
+      "supports": "Supports the principle that new building materials such as fresh concrete, undried wood, and wet-applied materials may release moisture during the initial period, and that rain exposure or trapping moisture during construction creates moisture risks.",
+      "limitations": "The document focuses on school buildings. It is cited here only for general principles concerning moisture in new materials and wet construction; school-specific data are not applied to homes.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Materials with High Moisture Content Not Enclosed",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
+      "url": "https://basc.pnnl.gov/resource-guides/building-materials-high-moisture-content-not-enclosed",
+      "supports": "Supports the principles that wood may become wet during delivery or construction, and that concrete, cement, wet-applied insulation, and coatings should dry as required before wall assemblies are enclosed.",
+      "limitations": "This is guidance on construction-material management and does not mean that every new home necessarily contains excessive moisture.",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Heat Recovery Ventilators",
+      "publisher": "Natural Resources Canada",
+      "url": "https://prod-natural-resources.azure.cloud.nrcan-rncan.gc.ca/sites/nrcan/files/oee/files/pdf/publications/HRV_EN.pdf",
+      "supports": "Supports the principle that newly built homes may need continuous or increased ventilation during the first year to remove moisture and pollutants released by new materials.",
+      "limitations": "The guide is older; actual ventilation needs should be adjusted according to home design, equipment capacity, local codes, and humidity.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "built-in-moisture",
+      "text": "Why Might a Newly Built Home Be More Humid?"
+    },
+    {
+      "type": "paragraph",
+      "text": "When a home is completed, some materials may not yet have reached moisture equilibrium with the indoor environment. Concrete and cement-based materials need time to dry; wood may become wet during delivery or construction; and wet-applied insulation, coatings, or components exposed to rain may introduce additional moisture. If walls are enclosed too early, moisture inside the materials may take longer to escape.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "This section draws on “Moisture Control, Part of Indoor Air Quality Design Tools for Schools” and “Building Materials with High Moisture Content Not Enclosed” for the principle that some materials may not have reached moisture equilibrium when a building is completed. The sources provide general technical principles and practical guidance; actual conditions depend on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "drying-and-window-condensation",
+      "text": "Material Drying Can Affect Window Condensation"
+    },
+    {
+      "type": "paragraph",
+      "text": "As these materials dry, they may release moisture into indoor air. If moisture generation exceeds the rate at which ventilation and other moisture-removal pathways can remove it, indoor moisture content may rise. During cold weather, the interior surface of the glass may fall below the indoor dew point and develop more noticeable condensation.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "This section draws on “Moisture Control, Part of Indoor Air Quality Design Tools for Schools” and “Heat Recovery Ventilators” for the principle that drying materials may release moisture into indoor air. The sources provide general technical principles and practical guidance; actual conditions depend on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "new-home-conditions",
+      "text": "Why Does Condensation Not Occur in Every New Home?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The result depends on whether materials were dry before enclosure, whether they were protected from rain during construction, home airtightness, ventilation-system airflow and operation, indoor showering and cooking habits, and window thermal performance. A new home may have a higher initial moisture load, but not all window condensation should be attributed to the building “not being dry yet.”",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "This section draws on “Moisture Control, Part of Indoor Air Quality Design Tools for Schools,” “Building Materials with High Moisture Content Not Enclosed,” and “Heat Recovery Ventilators.” The sources provide general technical principles and practical guidance; actual conditions depend on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ventilation-and-observation",
+      "text": "Ventilation and What to Observe"
+    },
+    {
+      "type": "paragraph",
+      "text": "Natural Resources Canada's HRV guide notes that a newly built home may need continuous or increased ventilation during the first year to remove moisture and pollutants released by materials. Actual airflow should still match the home's design, equipment specifications, and site conditions. Window condensation can be a useful observation, but persistent musty odors, wall water marks, or damp materials still warrant checking for leaks or moisture trapped during construction.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "This section draws on “Building Materials with High Moisture Content Not Enclosed” and “Heat Recovery Ventilators.” These sources provide general technical principles and practical guidance; actual conditions depend on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "Condensation on windows in a new home may result from the combined effects of initial material drying and indoor moisture, but recurring standing water or damp walls should not automatically be treated as normal drying.",
+      "title": "Condensation on new-home windows may result from initial material drying and indoor moisture."
+    }
+  ],
+  "related_articles": [
+    "how-does-a-heat-recovery-ventilator-affect-condensation",
+    "how-does-a-dehumidifier-affect-window-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}
