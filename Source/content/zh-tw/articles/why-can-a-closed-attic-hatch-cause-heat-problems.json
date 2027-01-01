@@ -89,7 +89,13 @@
       "limitations": "聚焦北美常見輕型木構住宅閣樓檢修口細節，對於混凝土樓板天窗檢修孔或不同防火等級門蓋需搭配在地法規審視。",
       "accessed_at": "2027-01-01",
       "publisher": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
-      "published_at": ""
+      "published_at": "",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-04",
+        "CLM-05"
+      ]
     },
     {
       "source_id": "SRC-02",
@@ -100,7 +106,11 @@
       "limitations": "為一般科普與改善指導，未針對特定單一蓋板漏氣量做定量承諾，實際熱損幅度視溫差與整體外殼漏氣比例而定。",
       "accessed_at": "2027-01-01",
       "publisher": "美國能源部（U.S. Department of Energy, DOE）",
-      "published_at": ""
+      "published_at": "",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-03"
+      ]
     },
     {
       "source_id": "SRC-03",
@@ -111,7 +121,11 @@
       "limitations": "重點著眼美國住宅節能改造指南，不取代現場專業評估或消防防火分區要求。",
       "accessed_at": "2027-01-01",
       "publisher": "美國環保署／能源部（U.S. EPA / DOE ENERGY STAR）",
-      "published_at": ""
+      "published_at": "",
+      "claim_ids": [
+        "CLM-03",
+        "CLM-05"
+      ]
     },
     {
       "source_id": "SRC-04",
@@ -122,7 +136,11 @@
       "limitations": "原指南以寒冷氣候區冬季條件為核心背景，在亞熱帶高濕夏季時應轉而留意熱空氣與灰塵向下影響或冷凝位置差異。",
       "accessed_at": "2027-01-01",
       "publisher": "加拿大自然資源部（Natural Resources Canada, NRCan）",
-      "published_at": ""
+      "published_at": "",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-04"
+      ]
     }
   ],
   "content_blocks": [
