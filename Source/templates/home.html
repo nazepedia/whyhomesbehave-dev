@@ -1,29 +1,35 @@
-<section class="border-bottom">
-  <div class="container-xl py-5">
-    <div class="row align-items-start g-4 g-lg-5">
-      <div class="col-lg-7">
-        <div class="d-flex align-items-center gap-3 mb-3">
+<section class="home-hero-section border-bottom">
+  <div class="container-xl">
+    <div class="row align-items-center g-4 g-xl-5">
+      <div class="col-lg-7 home-hero-copy">
+        <div class="d-flex align-items-center gap-3 mb-4">
           <p class="eyebrow mb-0">@@EYEBROW@@</p>
           <span class="eyebrow-rule flex-grow-1" aria-hidden="true"></span>
         </div>
         <h1 class="hero-title fw-bold mb-3">@@H1@@</h1>
-        <p class="fs-5 mb-3">@@TAGLINE@@</p>
-        <p class="mb-4 col-xl-11">@@LEAD@@</p>
-        <a class="hero-cta text-decoration-underline link-offset-2" href="@@CTA_HREF@@">@@CTA@@ <span aria-hidden="true">→</span></a>
+        <p class="home-hero-tagline mb-3">@@TAGLINE@@</p>
+        <p class="home-hero-lead mb-4">@@LEAD@@</p>
+        <a class="hero-cta btn btn-primary btn-lg px-4 py-3" href="@@CTA_HREF@@">@@CTA@@ <span aria-hidden="true">→</span></a>
       </div>
       <div class="col-lg-5">
-        <aside class="accent-card bg-white p-4" aria-labelledby="hero-aside-title">
-          <h2 class="h5 fw-bold mb-3" id="hero-aside-title">@@ASIDE_TITLE@@</h2>
-          <p class="mb-3">@@ASIDE_BODY@@</p>
-          @@FACTS@@
-        </aside>
+        <div class="home-visual">
+          <aside class="accent-card home-insight-card" aria-labelledby="hero-aside-title">
+            <h2 class="h5 fw-bold mb-2" id="hero-aside-title">@@ASIDE_TITLE@@</h2>
+            <p class="mb-3">@@ASIDE_BODY@@</p>
+            @@FACTS@@
+          </aside>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="topic-band border-bottom py-4 py-lg-5" id="explore" aria-labelledby="pillars-title">
+<section class="topic-band home-pillars-section py-4 py-lg-5" id="explore" aria-labelledby="pillars-title">
   <div class="container-xl">
+    <div class="d-flex align-items-center gap-3 mb-4">
+      <p class="eyebrow mb-0">01 / Topics</p>
+      <span class="eyebrow-rule flex-grow-1" aria-hidden="true"></span>
+    </div>
     <h2 class="fw-bold mb-4" id="pillars-title">@@PILLARS_TITLE@@</h2>
     <div class="row g-3 g-lg-4">
       @@PILLARS@@
@@ -31,8 +37,12 @@
   </div>
 </section>
 
-<section class="py-5" aria-labelledby="questions-title">
+<section class="home-questions-section py-5" aria-labelledby="questions-title">
   <div class="container-xl">
+    <div class="d-flex align-items-center gap-3 mb-3">
+      <p class="eyebrow mb-0">02 / Field notes</p>
+      <span class="eyebrow-rule flex-grow-1" aria-hidden="true"></span>
+    </div>
     <h2 class="fw-bold mb-2" id="questions-title">@@QUESTIONS_TITLE@@</h2>
     <p class="mb-4 col-lg-8">@@QUESTIONS_INTRO@@</p>
     <div class="row g-3 g-lg-4">
