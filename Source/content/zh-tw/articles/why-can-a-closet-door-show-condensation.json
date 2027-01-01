@@ -9,7 +9,6 @@
   "h1": "為什麼衣櫥門上會出現結露？",
   "dek": "衣櫥門恰好隔開了兩個溫濕度與流動條件不同的微氣候區；結露究竟發生在門內側還是外側，取決於哪一側更冷、哪一側水氣更集中，以及是否有不吸水的鏡面或金屬五金。",
   "answer_first": "衣櫥門會出現結露，通常是因為門片隔絕了室內的熱與空氣流動，使衣櫥內部（特別是靠外牆或角落處）維持較低溫度，當櫥內或鄰室較潮濕的空氣接觸較冷的門板、鏡面拉門或金屬五金時便會達到露點出水。結露在內側多與冷外牆、空氣滯留及濕氣困在櫥內有關；在外側則常見於鄰近浴室濕氣飄散遇上冷門面，實際成因仍須視兩側溫濕條件判斷，並留意排除管線滲漏。",
-  "risk_level": "YELLOW",
   "claim_ids": [
     "C01",
     "C02",
@@ -26,43 +25,47 @@
   "claims": [
     {
       "claim_id": "C01",
-      "statement": "緊靠冷外牆、未空調車庫或建築角落的封閉衣櫥，由於門片阻隔室內暖空氣進入且缺乏空氣流通，內部溫度常顯著低於鄰室，使衣櫥內部表面（包含門片內側與後牆）較容易出現結露。",
       "source_ids": [
         "S01",
         "S02"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics"
+      "text": "緊靠冷外牆、未空調車庫或建築角落的封閉衣櫥，由於門片阻隔室內暖空氣進入且缺乏空氣流通，內部溫度常顯著低於鄰室，使衣櫥內部表面（包含門片內側與後牆）較容易出現結露。",
+      "risk_level": "YELLOW",
+      "supports": "來源 「Indoor Humidity and Window Condensation Guidance」、「Moisture Control Guidance for Building Design, Construction and Maintenance (EPA 402-F-13053)」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
-      "statement": "若衣櫥門隔開較冷的衣櫥內部與較暖且潮濕的臥室或套房浴室（例如剛洗完澡逸散的濕氣），門片本身或貼附於門面的鏡子、金屬五金與軌道等較冷表面，就可能在「面向房間的外側」出現局部結露。",
       "source_ids": [
         "S01",
         "S03"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics"
+      "text": "若衣櫥門隔開較冷的衣櫥內部與較暖且潮濕的臥室或套房浴室（例如剛洗完澡逸散的濕氣），門片本身或貼附於門面的鏡子、金屬五金與軌道等較冷表面，就可能在「面向房間的外側」出現局部結露。",
+      "risk_level": "YELLOW",
+      "supports": "來源 「Indoor Humidity and Window Condensation Guidance」、「ASHRAE Handbook — Fundamentals」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
-      "statement": "密閉且空氣停滯的衣櫥若同時收納尚未完全乾燥的衣物、毛巾、皮革或鞋類，這些內部濕氣源會抬高櫥內局部水氣濃度，使相對濕度與露點在有限空間中迅速上升。",
       "source_ids": [
         "S01",
         "S04"
       ],
-      "confidence": "high",
-      "claim_type": "practical_observation"
+      "text": "密閉且空氣停滯的衣櫥若同時收納尚未完全乾燥的衣物、毛巾、皮革或鞋類，這些內部濕氣源會抬高櫥內局部水氣濃度，使相對濕度與露點在有限空間中迅速上升。",
+      "risk_level": "YELLOW",
+      "supports": "來源 「Indoor Humidity and Window Condensation Guidance」、「A Brief Guide to Mold, Moisture and Your Home」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C04",
-      "statement": "由於衣櫥內部多為木材、布料、紙盒與皮革等多孔有機材質，若局部相對濕度長期偏高（U.S. EPA 建議整體室內維持低於 60%，理想約 30%–50%）且潮濕無法於 24–48 小時內散去，黴菌滋生風險會明顯上升。",
       "source_ids": [
         "S04",
         "S05"
       ],
-      "confidence": "high",
-      "claim_type": "standard_guideline"
+      "text": "由於衣櫥內部多為木材、布料、紙盒與皮革等多孔有機材質，若局部相對濕度長期偏高（U.S. EPA 建議整體室內維持低於 60%，理想約 30%–50%）且潮濕無法於 24–48 小時內散去，黴菌滋生風險會明顯上升。",
+      "risk_level": "YELLOW",
+      "supports": "來源 「A Brief Guide to Mold, Moisture and Your Home」、「WHO Guidelines for Indoor Air Quality: Dampness and Mould」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -79,7 +82,8 @@
         "C02",
         "C03"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -92,7 +96,8 @@
       "claim_ids": [
         "C01"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -105,7 +110,8 @@
       "claim_ids": [
         "C02"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S04",
@@ -119,7 +125,8 @@
         "C03",
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S05",
@@ -132,7 +139,8 @@
       "claim_ids": [
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
