@@ -3173,6 +3173,7 @@ def main() -> None:
                         "TABLE_INTRO": esc(topic["table_intro"]),
                         "TABLE_CAPTION": esc(topic["table_caption"]),
                         "TABLE": html_table(topic),
+                        "EDITORIAL_METHOD": "編輯方法" if code == "zh-TW" else "Editorial method",
                         "SELECTION_TITLE": esc(topic["selection_title"]),
                         "SELECTION": html_paragraphs(topic["selection"]),
                         "LIMITS_TITLE": esc(topic["limits_title"]),
