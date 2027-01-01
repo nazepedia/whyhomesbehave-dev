@@ -9,7 +9,6 @@
   "h1": "集水坑幫浦如何影響地下室濕度？",
   "dek": "幫浦是地下水管理設備，不是空氣除濕設備。密閉坑蓋、正確排水出口及其他水氣控制措施同樣重要。",
   "answer_first": "集水坑幫浦可降低基礎周圍液態水積聚，但不能取代空氣除濕或處理所有毛細、擴散與凝結問題；坑口密封及排水出口位置也會影響結果。",
-  "risk_level": "YELLOW",
   "claim_ids": [
     "C01",
     "C02",
@@ -28,7 +27,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Drain or Sump Pump Installed in Basements or Crawlspaces」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -37,7 +38,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Drain or Sump Pump Installed in Basements or Crawlspaces」、「Moisture in basements: causes and solutions」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -46,7 +49,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Sump Pump Cover Gasket」、「Moisture in basements: causes and solutions」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C04",
@@ -54,7 +59,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Drain or Sump Pump Installed in Basements or Crawlspaces」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -65,7 +72,9 @@
       "url": "https://basc.pnnl.gov/resource-guides/drain-or-sump-pump-installed-basements-or-crawlspaces",
       "supports": "說明集水坑與基礎排水管的作用是收集低處地下水並抽離，並要求排水出口導向遠離基礎的合法位置。",
       "limitations": "具體排水接管與排放規範須依所在地法規及場地條件確認。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -74,7 +83,9 @@
       "url": "https://basc.pnnl.gov/resource-guides/sump-pump-cover-gasket",
       "supports": "說明集水坑若開口或蓋子不密合，坑內積水可能蒸發並提高室內相對濕度；建議使用有墊片且固定的密閉蓋。",
       "limitations": "資料說明的是集水坑開口所帶來的風險，實際濕度變化取決於坑內水量、空氣流動與地下室體積。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -83,7 +94,9 @@
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
       "supports": "指出地下室負壓可能把潮濕空氣經裂縫或開放集水坑帶入室內，並建議集水坑設置密閉蓋。",
       "limitations": "內容是地下室常見現象說明，不能單憑濕度變化判斷集水坑是唯一水氣來源。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
     }
   ],
   "content_blocks": [
