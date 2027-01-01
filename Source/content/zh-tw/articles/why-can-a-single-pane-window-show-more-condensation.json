@@ -19,7 +19,6 @@
     "S02",
     "S03"
   ],
-  "risk_level": "GREEN",
   "claims": [
     {
       "claim_id": "C01",
@@ -28,7 +27,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」、「Understanding Indoor Condensation: Tips & Insights」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -37,7 +38,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Residential Windows, Doors, & Skylights」、「Understanding Indoor Condensation: Tips & Insights」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -46,7 +49,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Residential Windows, Doors, & Skylights」、「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -57,7 +62,9 @@
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "支持窗戶內表面低於室內空氣露點時會結露，且結露抵抗能力、室內濕度與窗面氣流都會影響結果。",
       "limitations": "一般住宅窗戶指引，未提供所有氣候下的實際表面溫度。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -66,7 +73,9 @@
       "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
       "supports": "支持窗戶 U-factor 與結露抵抗值可用來理解熱性能及寒冷天候內表面結露傾向。",
       "limitations": "產品規格比較不等於特定住宅現場預測，安裝、窗框與室內濕度仍影響結果。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -75,7 +84,9 @@
       "url": "https://fgiaonline.org/resources/homeowner-resources/understanding-indoor-condensation/",
       "supports": "支持窗戶表面低於周圍空氣露點、室內濕度與室外低溫是室內窗戶結露的相關條件。",
       "limitations": "住戶教育資料，並非特定產品的獨立性能測試。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -100,7 +111,8 @@
       ],
       "claim_ids": [
         "C01"
-      ]
+      ],
+      "text": "本段說明參照 Purchasing Energy-Efficient Residential Windows, Doors, and Skylights、Understanding Indoor Condensation: Tips & Insights；來源提供一般技術資訊，實際情況仍須依個別住宅條件判斷。"
     },
     {
       "type": "heading",
@@ -123,7 +135,8 @@
       ],
       "claim_ids": [
         "C02"
-      ]
+      ],
+      "text": "本段說明參照 Residential Windows, Doors, & Skylights、Understanding Indoor Condensation: Tips & Insights；來源提供一般技術資訊，實際情況仍須依個別住宅條件判斷。"
     },
     {
       "type": "heading",
@@ -146,12 +159,14 @@
       ],
       "claim_ids": [
         "C03"
-      ]
+      ],
+      "text": "本段說明參照 Residential Windows, Doors, & Skylights、Purchasing Energy-Efficient Residential Windows, Doors, and Skylights；來源提供一般技術資訊，實際情況仍須依個別住宅條件判斷。"
     },
     {
       "type": "callout",
       "tone": "note",
-      "text": "結露並非單靠玻璃層數決定。窗框材質、間隔條、安裝品質、遮蔽物、室內濕度及室外天候，都會影響實際表面溫度與結露情況。"
+      "text": "結露並非單靠玻璃層數決定。窗框材質、間隔條、安裝品質、遮蔽物、室內濕度及室外天候，都會影響實際表面溫度與結露情況。",
+      "title": "補充說明"
     }
   ],
   "related_articles": [
