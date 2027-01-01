@@ -1,0 +1,191 @@
+{
+  "robots": "inherit",
+  "seo_title": "床下空間の防湿層は何をするのか？｜住宅現象研究室",
+  "meta_description": "連続したポリエチレン膜は土壌からの水蒸気を抑えます。Building Americaは非通気型床下空間で6 milを指定し、壁面フォーム施工前の設置と地域の法規確認を求めています。",
+  "h1": "床下空間の防湿層は何をするのか？",
+  "dek": "土壌は床下空間の空気へ水蒸気を放出します。密閉された膜はその経路を断つためのもので、土を飾るためのものではありません。",
+  "answer_first": "Building Americaの非通気型床下空間ガイドでは、6 milのポリエチレン製防湿層で地面を覆い、壁面まで立ち上げてから硬質フォームを施工します。これは水分と土壌ガスの移動を抑えるためです。米国環境保護庁（EPA）の水分管理ガイドも、基礎を水分管理の一部として扱っています。破れた膜や一部だけを覆う膜は、ガイドが示す構成ではありません。",
+  "claim_ids": [
+    "VAP-01",
+    "VAP-02",
+    "VAP-03"
+  ],
+  "source_ids": [
+    "BASC-CRAWL",
+    "EPA-GUIDE"
+  ],
+  "claims": [
+    {
+      "claim_id": "VAP-01",
+      "text": "非通気型の詳細では、フォーム施工前に地面を覆い、壁面まで立ち上げた6 milポリエチレンを使用します。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-CRAWL"
+      ],
+      "supports": "Building Americaのガイドには、この施工順序と厚さが明記されています。",
+      "limitations": "ほかの構成方法もあります。この主張は引用したガイドの方式に限られます。"
+    },
+    {
+      "claim_id": "VAP-02",
+      "text": "この設計では、床下空間の天井は断熱層ではありません。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-CRAWL"
+      ],
+      "supports": "ガイドでは、この方式では床下空間の天井を断熱する必要がないと説明しています。",
+      "limitations": "床下床面を断熱する通気型床下空間は別の設計です。"
+    },
+    {
+      "claim_id": "VAP-03",
+      "text": "地面を覆うことは、基礎排水の代わりにはなりません。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-GUIDE"
+      ],
+      "supports": "EPAのガイドは、水分管理の対象として基礎と敷地排水の両方を挙げています。",
+      "limitations": "紹介ページには、排水ポンプ槽の設計詳細までは記載されていません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BASC-CRAWL",
+      "title": "非通気・断熱床下空間",
+      "publisher": "米国エネルギー省 Building America Solution Center",
+      "source_type": "建築科学ガイダンス",
+      "url": "https://basc.pnnl.gov/resource-guides/unvented-insulated-crawlspaces",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "このガイドは、壁面を断熱する非通気型床下空間を説明しています。この方式は、ダクトがある空間の温度を安定させ、湿った空気が床梁で結露するのを抑え、床や配管を寒さから守ることを目的とします。硬質フォームの前に、地面を覆って壁面まで立ち上げる6 milのポリエチレン防湿層を求めています。この設計では床下空間の天井を断熱しません。必ず地域の法規を確認する必要があります。",
+      "limitations": "これは法規への適合が必要な構成であり、既存の通気型床下空間すべてにそのまま適用できるわけではありません。地下水位や地域の規定により不適切な場合があります。"
+    },
+    {
+      "source_id": "EPA-GUIDE",
+      "title": "建物の設計・施工・維持管理における水分管理ガイダンス",
+      "publisher": "米国環境保護庁（EPA）",
+      "source_type": "政府機関の建築ガイダンス",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "EPAは、設計者・施工者・維持管理担当者が各段階で水分を管理するためのガイドを公開しています。対象には敷地排水、基礎、壁、屋根・天井、給排水設備、空調システムが含まれます。",
+      "limitations": "専門ガイダンスの紹介ページであり、このページだけで個別住宅の湿気の原因を特定することはできません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-sheet",
+      "text": "この膜に求められる役割"
+    },
+    {
+      "type": "paragraph",
+      "text": "ガイドでは、断熱材を施工する前に、地面を覆い、壁面まで立ち上げた6 milポリエチレンを重ね合わせて密封するよう求めています。この膜は、湿った土壌と床下空間の空気との間に設ける防湿層です。この設計では断熱材を床下空間の天井には設置しません。防湿層と壁面フォームは一体の構成です。"
+    },
+    {
+      "type": "source_note",
+      "text": "Building Americaは、6 milポリエチレンと壁面断熱を一体の仕様として示しています。",
+      "source_ids": [
+        "BASC-CRAWL"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-any-plastic",
+      "text": "どんなビニールシートでもよいわけではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "壁まで立ち上げていない部分的な覆いや、穴だらけの膜では、土壌の空気が床下空間に触れ続けます。ガイドが示すのは、全面を覆い、壁まで立ち上げ、継ぎ目を密封する方法です。小さな切れ端を「防湿層」と呼んでも、詳細図に示された防湿層にはなりません。"
+    },
+    {
+      "type": "source_note",
+      "text": "ガイドの防湿層は連続したものであり、適当に敷いた一枚のシートではありません。",
+      "source_ids": [
+        "BASC-CRAWL"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "foundation-topic",
+      "text": "より広い水分管理の一部"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAの水分管理ガイドは、室内湿度だけでなく基礎や敷地排水も対象にしています。防湿層だけでは、家の下から湧く水も、基礎際へ排水する雨どいも直せません。こうした液体水の問題はポリエチレン膜だけで解決できる範囲を超えていますが、EPAが挙げる管理対象に含まれています。"
+    },
+    {
+      "type": "source_note",
+      "text": "EPAは基礎と排水を水分管理の範囲に含めています。",
+      "source_ids": [
+        "EPA-GUIDE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "code",
+      "text": "地域の法規を優先する"
+    },
+    {
+      "type": "paragraph",
+      "text": "Building Americaのガイドは、断熱材を設置する前に、地域の所管当局へ確認するよう求めています。防湿層はその構成の一部です。この記事は、通気口を塞いだり、水がたまった床下空間を覆ったりすることを推奨するものではありません。"
+    },
+    {
+      "type": "table",
+      "caption": "防湿層と、混同されやすいもの",
+      "headers": [
+        "対象物",
+        "引用ガイドにおける役割",
+        "代替できないもの"
+      ],
+      "rows": [
+        [
+          "密封した6 milポリエチレン",
+          "非通気型の詳細で土壌水蒸気を抑える",
+          "排水設備や排水ポンプ槽"
+        ],
+        [
+          "壁面の硬質フォーム",
+          "その構成における断熱材",
+          "地面の被覆"
+        ],
+        [
+          "緩く敷いただけのビニール",
+          "指定された防湿層ではない",
+          "上記のいずれも"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "地面の中央の通路だけでなく、床下全体が覆われているか確認する。",
+        "膜が束石や壁際で立ち上がっているか確認する。",
+        "裸地にフォームを貼っただけで、防湿層と呼ばない。",
+        "通気型床下空間を改修する前に、地域の法規を確認する。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "水たまりは水蒸気の問題ではない",
+      "text": "水たまりの上に防湿層を浮かべても、水たまりを隠すだけです。液体の水には排水が必要です。この膜が対象とするのは、浸水していない土壌からの水蒸気です。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-crawl-space-make-a-house-damp",
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "CRAWL-VAPOR-RETARDER",
+  "locale": "ja",
+  "slug": "what-does-a-crawl-space-vapor-retarder-do",
+  "translation_of": "CRAWL-VAPOR-RETARDER",
+  "topic_id": "moisture"
+}
