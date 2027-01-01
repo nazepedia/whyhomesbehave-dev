@@ -1,0 +1,190 @@
+{
+  "content_id": "how-does-exterior-shading-affect-indoor-heat",
+  "locale": "ja",
+  "slug": "how-does-exterior-shading-affect-indoor-heat",
+  "translation_of": "how-does-exterior-shading-affect-indoor-heat",
+  "topic_id": "heat-airflow",
+  "seo_title": "外付け日よけは室内の暑さをどう変える？｜住まいの現象研究室",
+  "meta_description": "外付けの日よけは日射が窓ガラスに届く前に遮り、室内へ入る太陽熱を減らす場合があります。ガラス内側のカーテンとは作用する位置が異なります。",
+  "h1": "外付け日よけは室内の暑さをどう変える？",
+  "dek": "窓の外側で日射を遮ると、太陽熱がガラスや室内表面に吸収される前に減らせます。室内側のブラインドより効果的な場合がありますが、方位や日射角度に左右されます。",
+  "answer_first": "外付けの日よけは、太陽光が窓ガラスに届く前に遮るため、ガラスや室内の床・家具に吸収される日射熱を減らします。室内側のカーテンやブラインドは、日射がガラスを通過した後に熱を遮るため、熱の一部はすでに室内へ入っています。外付けのひさし、スクリーン、植栽などは窓の方位、太陽高度、季節によって効果が変わります。",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "外付けの日よけは日射がガラスへ届く前に遮り、窓から室内へ入る太陽熱を減らします。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "米国エネルギー省の窓・日射制御資料は、外付けのひさしや日よけが窓への日射を遮る方法を説明しています。",
+      "limitations": "すべての窓や気候で同じ冷房負荷削減が得られるわけではありません。"
+    },
+    {
+      "claim_id": "CL02",
+      "text": "室内側のカーテンやブラインドは、日射がガラスを通過した後に熱を遮るため、外付けの日よけとは熱制御の位置が異なります。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOEの窓まわりの覆いに関する資料は、室内側の窓覆いと外付け遮蔽の違いを説明しています。",
+      "limitations": "窓覆いの種類やガラス性能によって室内に残る熱の量は異なります。"
+    },
+    {
+      "claim_id": "CL03",
+      "text": "日よけの効果は窓の方位、太陽高度、季節、遮蔽範囲、ガラス特性によって変わります。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "建築エネルギー資料は日射取得が方位、季節、太陽角度によって変わると説明しています。",
+      "limitations": "個別住宅の冷房負荷や省エネ率は計算していません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Purchasing Energy-Efficient Residential Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
+      "source_type": "專業技術資料",
+      "supports": "外付け日よけが窓へ届く日射を遮る基本原理。",
+      "limitations": "一般的な省エネガイドであり特定建物の性能試験ではありません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Home Cooling",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/home-cooling",
+      "source_type": "專業技術資料",
+      "supports": "室内側の窓覆いが日射をガラス通過後に遮ること。",
+      "limitations": "製品ごとの遮蔽性能や設置寸法を指定しません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "太陽光が窓ガラスを通過すると、室内の床、壁、家具などに吸収されて熱になります。外付けの日よけはガラスに届く前に日射を遮るため、窓から入る太陽熱を減らすことができます。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "外付け遮蔽は日射が窓ガラスに届く前に働きます。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "solar-heat-gain-through-windows",
+      "text": "外側で遮ると日射熱が室内に入る前に減る"
+    },
+    {
+      "type": "paragraph",
+      "text": "室内側のカーテンやブラインドは、日射がガラスを通過した後に遮ります。そのため熱の一部はすでに室内へ入り、カーテンやガラスの温度を上げる場合があります。外側の日よけは日射の入口で遮る点が異なります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "室内側の窓覆いはガラス通過後の日射熱に作用します。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-exterior-shading-helps",
+      "text": "室内側のカーテンとは作用する場所が違う"
+    },
+    {
+      "type": "paragraph",
+      "text": "ひさしは太陽高度が高い夏の日差しを遮りやすく、冬の低い日差しを取り込みやすい設計も可能です。縦型スクリーンや植栽は方位や季節によって効果が変わります。日よけの大きさ、窓の方位、ガラスの性能も結果に関係します。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "窓方位、季節、太陽高度と遮蔽範囲が効果を左右します。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "orientation-and-season",
+      "text": "日よけの効果を変える条件"
+    },
+    {
+      "type": "paragraph",
+      "text": "外付けの日よけは窓から入る日射熱を減らす手段ですが、効果は設置条件と日射の向きによって変わります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "能源部資料支持窗戶熱得熱、遮陽與整體冷房策略；方位與季節的幾何解釋屬太陽位置的一般物理原理，沒有在來源中量化。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "other-factors",
+      "text": "要点"
+    },
+    {
+      "type": "list",
+      "items": [
+        "窗戶的 SHGC、玻璃面積及氣密性能。",
+        "屋頂與外牆的隔熱能力。",
+        "室內照明、烹調與電器產生的熱量。",
+        "通風時段與室外溫度、濕度及空氣品質。",
+        "遮陽裝置是否覆蓋到實際受日照的玻璃區域。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "能源部冷房指南將遮陽、隔熱、窗戶與通風視為整體策略；實際貢獻比例需要依建築評估。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "外付け日よけは方位と季節に合わせて考える",
+      "text": "一つのひさし寸法がすべての窓に適するわけではありません。窓の方位と太陽の動きを確認してください。"
+    },
+    {
+      "type": "paragraph",
+      "text": "外部遮陽透過減少進入窗戶的太陽能量，降低房間在日照時段的熱負荷。但它的效益取決於窗戶方位、太陽角度、遮陽幾何、玻璃性能及當地氣候，應與隔熱、通風和其他冷房方式一併考量。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "本文不提供固定節能百分比；來源未支持跨住宅、跨氣候通用的單一數值。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}
