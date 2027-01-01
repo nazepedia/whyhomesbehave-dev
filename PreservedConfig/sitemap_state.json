@@ -1,7 +1,7 @@
 {
   "https://why-homes-behave.pages.dev/": {
-    "hash": "96a457c30059f83ac0848a80f99a0ab753b0e9ddb22722f11cafbef2ae1b6574",
-    "lastmod": "2026-12-31"
+    "hash": "684205a303a088383247cd3d0c3e6d367b4f49282c9dd013646e1aa019d93c9d",
+    "lastmod": "2027-01-01"
   },
   "https://why-homes-behave.pages.dev/about/": {
     "hash": "b73592a3bb00f413708313f4d2188b3976cc35444f4589bc055bc63cacc215cb",
@@ -808,20 +808,20 @@
     "lastmod": "2026-12-31"
   },
   "https://why-homes-behave.pages.dev/condensation/": {
-    "hash": "ae46e4437558751b949aadd52f5cb6a3d3028a854a32d0b4a83ca8de8352a35a",
+    "hash": "cf993ee3e489ee9b202bc45827e7d1902831eb13bf4bbcb8291ebef6ad918bf2",
     "lastmod": "2027-01-01"
   },
   "https://why-homes-behave.pages.dev/heat-airflow/": {
-    "hash": "0c74c3d493450c1647d4dba61042248378af612822e1c8cae53544542208e5bc",
+    "hash": "f05cf2cd65a693401062d449c2fbf3b31d6ecdab4d749ee7e53b4df3b7d35d69",
     "lastmod": "2027-01-01"
   },
   "https://why-homes-behave.pages.dev/moisture-humidity/": {
-    "hash": "ae706c88160d48d035e90019c91e1ef9fd16d8f20f0dba13e3068b8c58042cab",
+    "hash": "e2b98aa6e2fd6a3cd5895557e831d85a72a596e70e3ad76887b46288f730dc8d",
     "lastmod": "2027-01-01"
   },
   "https://why-homes-behave.pages.dev/zh-tw/": {
-    "hash": "9adc7373e30da08097a9ca2247927e11d9c4b6dac4d9cb92968af082fb1eaaba",
-    "lastmod": "2026-12-31"
+    "hash": "2f46228d6efda9694cc8d137c3d70e1ae7733731a38da088bf217effb29e1458",
+    "lastmod": "2027-01-01"
   },
   "https://why-homes-behave.pages.dev/zh-tw/about/": {
     "hash": "173b240ed1a9dd013e58df2ff6fb208444c88eb269f53b3fbd06a5cef06f2417",
@@ -1628,15 +1628,15 @@
     "lastmod": "2026-12-31"
   },
   "https://why-homes-behave.pages.dev/zh-tw/condensation/": {
-    "hash": "1db73ac44994f3c7c13f5b07e0c3a9f25006bc4d794feac4ef560ebfa66361cc",
+    "hash": "a4f20c747f050cc954802e46e4ffc10f8a3ddd7cad913b697f7a1d4eb4399da3",
     "lastmod": "2027-01-01"
   },
   "https://why-homes-behave.pages.dev/zh-tw/heat-airflow/": {
-    "hash": "743952037777fea7faebba6f98e4cbbd99aa9b1e2b4ea9ec85e0cae06d0652f6",
+    "hash": "44109ebc0ca41c8b6b3af0b0ff4660bf8c42d74012c6b7eea21a70a3016f217a",
     "lastmod": "2027-01-01"
   },
   "https://why-homes-behave.pages.dev/zh-tw/moisture-humidity/": {
-    "hash": "edcd9e39a4394be555a297106fa9da265358162f75b8d83fcdae850161f72a39",
+    "hash": "a41dd579eed8f0339ecc0f2ebbdb56a8f129d229a0cffd7cee6a980cc8dc07f4",
     "lastmod": "2027-01-01"
   }
 }

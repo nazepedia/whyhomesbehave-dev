@@ -1,7 +1,0 @@
-建置失敗：共 1 個錯誤（2027-01-01 22:43:31）
-請一次修復下列所有錯誤。檔案路徑相對於專案根目錄，驗證規則定義在 Tool/build_site.py。
-請修正內容或設定本身，不要移除或放寬建置器的驗證。
-Deployment 未被更新。部分錯誤可能要等前面的錯誤修好後才檢查得到。
-
-## （建置 / 輸出頁面）
-[1] Deployment contains unexpected or development files: assets/images/home-hero.webp
