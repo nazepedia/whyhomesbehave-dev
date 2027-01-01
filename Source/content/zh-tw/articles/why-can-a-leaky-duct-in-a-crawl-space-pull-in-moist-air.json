@@ -6,7 +6,6 @@
   "h1": "為什麼地板下空間的漏風管會吸入潮濕空氣？",
   "dek": "關鍵不只是風管有沒有漏，而是漏點位於送風側還是回風側，以及風機運轉時周圍空間的壓力。",
   "answer_first": "若漏點位於回風側，風機運轉時可能把地板下空間的潮濕空氣、土壤氣體與其他污染物吸進回風管，再送入室內。送風側漏氣則通常把調節空氣漏到地板下空間，並可能使住宅降壓、從其他縫隙吸入潮濕室外空氣。",
-  "risk_level": "YELLOW",
   "claim_ids": [
     "C01",
     "C02",
@@ -25,7 +24,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「BSD-012: Moisture Control for New Residential Buildings」、「Info-803: Unsealed Conditioning Equipment Outside Conditioned Space」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -33,7 +34,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「BSD-012: Moisture Control for New Residential Buildings」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -41,7 +44,9 @@
       "source_ids": [
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「HVAC Sealed and Insulated Metal Ducts」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -53,7 +58,8 @@
       "source_type": "建築科學專業資料",
       "supports": "位於通風地板下空間的漏風回風管可能把土壤氣體、水氣與其他污染物吸入室內；送風管漏氣則可能使住宅降壓並促使潮濕室外空氣滲入。",
       "limitations": "文章提供建築科學原理與設計建議，並非對每棟住宅的現場測試結果。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -63,7 +69,8 @@
       "source_type": "建築科學專業資料",
       "supports": "未密封的回風系統若位於未空調地板下空間，可能吸入周圍空氣中的水氣與污染物，再經空調設備送入建築。",
       "limitations": "案例說明不能用來推定每個系統都會出現相同流量或污染程度。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -73,7 +80,8 @@
       "source_type": "官方技術資料",
       "supports": "位於未空調空間的風管應密封並保溫，以減少漏風、熱損失與管壁結露。",
       "limitations": "資料說明一般風管處理原則，未量化特定地板下空間的濕度負荷。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -172,7 +180,8 @@
         "C01",
         "C02",
         "C03"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
