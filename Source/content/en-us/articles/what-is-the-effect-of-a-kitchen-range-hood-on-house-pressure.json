@@ -1,0 +1,205 @@
+{
+  "slug": "what-is-the-effect-of-a-kitchen-range-hood-on-house-pressure",
+  "topic_id": "heat-airflow",
+  "seo_title": "How Does a Kitchen Range Hood Affect House Pressure?",
+  "meta_description": "A range hood that exhausts outdoors removes indoor air. If replacement air is insufficient, it can depressurize the home and, under certain conditions, cause backdrafting from combustion appliances.",
+  "h1": "How Does a Kitchen Range Hood Affect House Pressure?",
+  "dek": "Air exhausted by a range hood must be replaced. The home's airtightness, exhaust flow rate, and combustion appliances all affect the resulting pressure conditions.",
+  "answer_first": "A kitchen range hood vented outdoors removes air from the home. If replacement air is insufficient, the house may become depressurized and draw air in through gaps around doors and windows or other openings. If the pressure difference is strong enough to interfere with naturally drafted combustion appliances, it may cause flue backdrafting. High-capacity exhaust equipment and combustion appliances should therefore be evaluated together.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "A range hood that exhausts outdoors removes indoor air from the home. Without sufficient replacement air, indoor pressure may fall below outdoor pressure.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The sources “HVAC Kitchen Exhaust” and “RR-1401: Design Challenges of the NIST Net Zero Energy Residential Test Facility” address the principles and practical issues relevant to this claim and support this general explanation; support is limited to their actual content.",
+      "limitations": "The sources do not provide on-site inspections or measurements of the specific home discussed here. Actual outcomes depend on building construction, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C02",
+      "text": "Replacement air may enter through gaps around doors and windows, building penetrations, or a purpose-designed makeup-air system. Airtightness and other exhaust appliances operating at the same time affect the pressure response.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The sources “Best Practices for Indoor Air Quality when Remodeling Your Home” and “RR-1401: Design Challenges of the NIST Net Zero Energy Residential Test Facility” address the principles and practical issues relevant to this claim and support this general explanation.",
+      "limitations": "The sources do not provide on-site inspections or measurements of the specific home discussed here. Actual outcomes depend on building construction, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C03",
+      "text": "If depressurization is sufficient to affect a naturally drafted combustion appliance, its flue may backdraft and allow combustion products, including carbon monoxide, to enter the home.",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The source “Best Practices for Indoor Air Quality when Remodeling Your Home” addresses the principles and practical issues relevant to this claim and supports this general explanation.",
+      "limitations": "The sources do not provide on-site inspections or measurements of the specific home discussed here. Actual outcomes depend on building construction, materials, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "HVAC Kitchen Exhaust",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/hvac-kitchen-exhaust",
+      "source_type": "Government technical resource",
+      "supports": "Kitchen exhaust hoods should vent cooking-generated moisture, odors, grease particles, and pollutants associated with gas cooking appliances outdoors.",
+      "limitations": "The material focuses on range-hood functions and does not provide pressure calculations for different homes.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Best Practices for Indoor Air Quality when Remodeling Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/best-practices-indoor-air-quality-when-remodeling-your-home",
+      "source_type": "Government technical resource",
+      "supports": "Large exhaust flows can depressurize a home and draw air and combustion products from appliance flues back indoors. Kitchen range hoods are among the devices that can cause depressurization.",
+      "limitations": "The source explains the safety mechanism; individual risks still require on-site inspection and measurement.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "RR-1401: Design Challenges of the NIST Net Zero Energy Residential Test Facility",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/reports/rr-1401-design-challenges-nist-net-zero-energy-residential-test-facility/view",
+      "source_type": "Building-science technical resource",
+      "supports": "Exhaust appliances such as range hoods and clothes dryers can depressurize airtight homes; makeup air may be needed in some cases.",
+      "limitations": "The report discusses a specific high-performance home design and should not be treated as a makeup-air capacity specification for all buildings.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A kitchen range hood ducted outdoors removes a certain volume of indoor air every minute. That exhausted air must be replaced through another path. If replacement airflow is inadequate, indoor pressure may fall below outdoor pressure, creating negative pressure.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "The information in this section is based on the cited sources. Actual results depend on building construction, climate, and equipment conditions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-hood-changes-pressure",
+      "text": "How Does a Range Hood Change Indoor Pressure?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Makeup air may enter through gaps around doors and windows, wall penetrations, other vents, or a dedicated makeup-air system. Pressure changes deserve closer attention in tighter homes, with higher-capacity range hoods, or when bathroom fans and clothes dryers operate at the same time. However, not every range hood causes significant negative pressure. The outcome depends on airflow, duct resistance, envelope leakage, and available makeup-air paths.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "The information in this section is based on the cited sources. Actual results depend on building construction, climate, and equipment conditions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "combustion-safety",
+      "text": "Why Do Combustion Appliances Require Special Attention?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some water heaters, furnaces, and other combustion appliances rely on natural draft to carry flue gases outdoors. If house depressurization is strong enough to overcome that draft, exhaust gases may flow back indoors. The U.S. Environmental Protection Agency notes that exhaust devices such as bathroom fans, kitchen range hoods, and clothes dryers can contribute to house depressurization. Assessment should therefore consider combustion appliances in the same home, not just whether the range hood appears to capture cooking fumes.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "The information in this section is based on the cited sources. Actual results depend on building construction, climate, and equipment conditions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "factors-that-change-outcome",
+      "text": "What Factors Affect the Outcome?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The range hood's actual exhaust flow rate and the duct length, elbows, and resistance.",
+        "The home's airtightness and whether doors, windows, fireplaces, and other openings can provide makeup air.",
+        "Whether bathroom fans, clothes dryers, or other exhaust appliances are operating at the same time.",
+        "Whether the home contains naturally drafted combustion appliances and how their combustion air and flues are designed."
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "text": "The information in this section is based on the cited sources. Actual results depend on building construction, climate, and equipment conditions."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "If the home has naturally drafted combustion appliances or a high-capacity range hood, a qualified HVAC or combustion-safety professional should assess makeup-air design, indoor pressure, and possible backdrafting. Whether simply opening a window is sufficient cannot be determined without measurements.",
+      "title": "Makeup Air and Combustion Safety Must Be Evaluated Together",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "The information in this section is based on the cited sources. Actual results depend on building construction, climate, and equipment conditions."
+    }
+  ],
+  "related_articles": [
+    "how-does-a-clothes-dryer-vent-affect-indoor-air",
+    "why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-004",
+  "translation_of": "WHB-ZHTW-009-004",
+  "locale": "en-US"
+}
