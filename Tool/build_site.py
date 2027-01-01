@@ -1572,7 +1572,7 @@ def validate_deployment_tree(
             structured.append(value)
 
         route = route_for_html_file(relative)
-        is_home = relative.name == "index.html" and len(relative.parts) in (1, 2)
+        is_home = route == "/"
         is_article = "articles" in relative.parts and route is not None
         types = [item.get("@type") for item in structured]
         if route is None:
