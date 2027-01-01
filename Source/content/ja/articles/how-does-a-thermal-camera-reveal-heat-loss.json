@@ -1,0 +1,204 @@
+{
+  "content_id": "how-does-a-thermal-camera-reveal-heat-loss",
+  "locale": "ja",
+  "slug": "how-does-a-thermal-camera-reveal-heat-loss",
+  "translation_of": "how-does-a-thermal-camera-reveal-heat-loss",
+  "topic_id": "heat-airflow",
+  "seo_title": "サーモカメラは住宅の熱損失をどう可視化する？｜住まいの現象研究室",
+  "meta_description": "赤外線カメラは表面から放射される赤外線を画像化し、温度差の手掛かりを示します。ただし断熱欠損や漏気を単独で確定診断するものではありません。",
+  "h1": "サーモカメラは住宅の熱損失をどう見つける？",
+  "dek": "赤外線画像は壁や天井の表面温度の違いを示します。色の違いは熱の動きの手掛かりですが、その原因を直接示すものではありません。",
+  "answer_first": "サーモカメラは、表面から放射される赤外線を検出して見かけの表面温度分布を画像にします。断熱材の欠損、熱橋、空気漏れ、湿った材料などが温度パターンに現れる場合があります。ただし、反射、日射、風、表面材、室内外の温度差でも画像は変わるため、赤外線画像だけで原因を確定することはできません。",
+  "claim_ids": [
+    "C4-01",
+    "C4-02",
+    "C4-03"
+  ],
+  "source_ids": [
+    "S-THERM-DOE",
+    "S-THERM-NREL"
+  ],
+  "claims": [
+    {
+      "claim_id": "C4-01",
+      "text": "赤外線カメラは表面から放射される赤外線を検出し、見かけの表面温度分布を画像として表示します。",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "risk_level": "GREEN",
+      "supports": "米国エネルギー省および赤外線検査の技術資料は、サーモグラフィが表面温度差を可視化する方法であると説明しています。",
+      "limitations": "カメラは壁の内部温度や断熱材そのものを直接撮影しません。"
+    },
+    {
+      "claim_id": "C4-02",
+      "text": "温度パターンの異常は断熱欠損、熱橋、空気漏れ、湿潤などの可能性を示しますが、単独で原因を確定しません。",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "建築物の赤外線調査ガイドは、温度異常が複数の原因によって生じる可能性を説明しています。",
+      "limitations": "同じ色のパターンが必ず同じ原因を示すわけではありません。"
+    },
+    {
+      "claim_id": "C4-03",
+      "text": "正確な調査には十分な室内外温度差、反射や日射の管理、現場状況と他の検査情報が必要です。",
+      "source_ids": [
+        "S-THERM-NREL"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "赤外線検査の実務基準は、測定条件、反射、放射率、温度差などの考慮を求めています。",
+      "limitations": "この記事は特定建物の検査手順、機器校正、専門資格の代わりにはなりません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-THERM-DOE",
+      "title": "Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits",
+      "publisher": "美國能源部（DOE）／Building America 計畫",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/test_methods_and_protocols.pdf",
+      "supports": "赤外線カメラが物体表面の熱放射を検出し、温度分布を画像化する原理。",
+      "limitations": "一般的な技術説明であり、特定の建物の熱損失を測定したものではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-THERM-NREL",
+      "title": "Field Test Best Practices",
+      "publisher": "美國國家再生能源實驗室（NREL）",
+      "url": "https://www.nrel.gov/docs/fy23osti/82173.pdf",
+      "supports": "建物の赤外線画像を読む際に複数の要因を考慮し、他の検査と組み合わせる必要性。",
+      "limitations": "現場条件や機器設定によって結果が変わるため、画像だけで原因を断定できません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "サーモカメラは、壁の内部を透視する装置ではありません。表面から放射される赤外線を検出し、設定された放射率などをもとに表面温度を推定して画像化します。暖かい部分と冷たい部分の分布を視覚的に確認できるため、建物調査の手掛かりになります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "text": "赤外線サーモグラフィが表面温度を画像化する原理は技術資料に基づいています。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-thermal-imaging-works",
+      "text": "カメラが見るのは表面温度"
+    },
+    {
+      "type": "paragraph",
+      "text": "壁の一部が周囲より冷たく写っても、断熱材がないとは限りません。柱や梁の熱橋、空気漏れ、湿った材料、日陰、風、表面仕上げの違い、反射などでも温度パターンが変わります。暖かい部分も、必ずしも熱が室内へ漏れている場所とは限りません。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "text": "画像上の温度差には複数の原因があり、単独のパターンだけで結論を出すことはできません。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "conditions-and-limitations",
+      "text": "温度の違いには複数の原因がある"
+    },
+    {
+      "type": "paragraph",
+      "text": "調査では、室内外の温度差、日射の影響、風、表面の反射、機器の設定を考慮する必要があります。必要に応じて気密試験、含水率測定、現場目視などと組み合わせ、温度画像の解釈を確認します。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "text": "正式な建物診断には適切な測定条件、機器、訓練が必要です。"
+    },
+    {
+      "type": "paragraph",
+      "text": "赤外線画像は温度差を探す道具であり、断熱欠損や漏気の診断結果そのものではありません。原因を判断するには、測定条件とほかの証拠を合わせて考える必要があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-NREL"
+      ],
+      "text": "本段「玻璃尤其需要謹慎判讀。NREL 指出，玻璃在紅外線範圍具」的說明參照 Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-thermal-camera-cannot-prove",
+      "text": "測定条件が画像の信頼性を左右する"
+    },
+    {
+      "type": "list",
+      "items": [
+        "不能只憑熱像圖判定牆體的 R 值或整面牆的實際熱損失量。",
+        "不能把冷色區直接當成漏風點；熱橋、隔熱不足、陰影和反射也可能造成溫度異常。",
+        "不能把熱像儀當成漏水或含水率測量儀器；潮濕區域可能因蒸發冷卻而顯得較冷，但仍需其他儀器確認。",
+        "不能忽略拍攝時的室內外溫差、風況、日照與表面材質。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "text": "本段「熱像圖不能單獨證明什麼？」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits、Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "赤外線画像は調査の手掛かりです。反射や日射、熱橋、湿気などの影響を確認してから解釈してください。",
+      "title": "色だけで断熱の欠損を断定しない"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-DOE"
+      ],
+      "text": "本段「熱像圖不能單獨證明什麼？」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-thermal-camera",
+      "text": "要点"
+    },
+    {
+      "type": "paragraph",
+      "text": "熱像儀適合用來發現值得進一步調查的溫度異常，而不是直接給出住宅熱損失的完整數值。可靠判讀需要合適的溫差、正確的操作方式，並以現場檢查或其他測試交叉確認。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "text": "本段「熱像儀適合用來發現值得進一步調查的溫度異常，而不是直接給」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits、Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-room-with-many-windows-feel-colder",
+    "what-is-the-combined-effect-of-air-sealing-and-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "risk_level": "YELLOW"
+}

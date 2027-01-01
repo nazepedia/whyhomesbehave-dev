@@ -1,0 +1,255 @@
+{
+  "content_id": "how-does-a-sump-pump-affect-basement-moisture",
+  "locale": "ko",
+  "slug": "how-does-a-sump-pump-affect-basement-moisture",
+  "translation_of": "how-does-a-sump-pump-affect-basement-moisture",
+  "topic_id": "moisture",
+  "seo_title": "섬프 펌프는 지하실 습기에 어떤 영향을 줄까요?｜주택 현상 연구실",
+  "meta_description": "섬프 펌프는 집수 피트에 모인 지하수와 침투수를 배출하지만 실내 공기의 결로나 습도를 직접 제어하는 장치는 아닙니다.",
+  "h1": "섬프 펌프는 지하실 습기에 어떤 영향을 줄까요?",
+  "dek": "섬프 펌프는 지하수 유입과 배수를 관리하는 장치입니다. 실내 공기의 수증기를 제거하는 제습기와는 역할이 다릅니다.",
+  "answer_first": "섬프 펌프는 기초 주변에서 집수 피트로 들어온 물을 펌프로 실외 또는 적절한 배수 지점으로 보냅니다. 지하수나 침투수로 인한 물 고임을 줄이는 데 도움이 됩니다. 그러나 실내 공기의 상대습도나 차가운 바닥·벽의 결로를 직접 낮추지는 않습니다. 습기의 원인이 지하수인지 공기 중 수증기인지 구분해야 합니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "섬프 펌프는 집수 피트로 들어온 물을 배출해 지하실이나 바닥 밑 공간에 액체 물이 쌓이는 것을 줄입니다.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPA의 지하실 수분 관리 자료는 지하수와 지표수를 기초에서 멀리 보내는 배수 및 섬프 시스템을 설명합니다.",
+      "limitations": "특정 대지의 지하수위나 기초 누수 경로를 진단하지 않습니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "섬프 펌프는 공기 중 수증기를 제거하지 않으므로 실내 습도나 표면 결로를 직접 제어하지 않습니다.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "EPA는 표면 결로와 지하수·침수를 서로 다른 수분 경로로 다룹니다.",
+      "limitations": "공기 중 수분을 제거하는 제습 능력은 없습니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "배수 지점, 역류 방지, 정전 시 백업과 펌프 유지관리는 배수 시스템의 성능에 영향을 줍니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "주택 배수 및 섬프 시스템 기술 안내는 배수 지점, 체크 밸브, 펌프 유지관리와 정전 대책을 다룹니다.",
+      "limitations": "개별 주택의 배수 규정, 펌프 용량과 배수 지점의 적법성은 지역과 설계에 따라 다릅니다."
+    },
+    {
+      "claim_id": "C04",
+      "text": "배수 지점, 역류 방지, 정전 시 백업과 펌프 유지관리는 배수 시스템의 성능에 영향을 줍니다.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "주택 배수 및 섬프 시스템 기술 안내는 배수 지점, 체크 밸브, 펌프 유지관리와 정전 대책을 다룹니다.",
+      "limitations": "개별 주택의 배수 규정, 펌프 용량과 배수 지점의 적법성은 지역과 설계에 따라 다릅니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Drain or Sump Pump Installed in Basements or Crawlspaces",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/resource-guides/drain-or-sump-pump-installed-basements-or-crawlspaces",
+      "supports": "지하실 수분원에 지하수와 지표수가 포함되며 배수 및 섬프 시스템이 물을 모아 외부로 보내는 역할을 한다는 점.",
+      "limitations": "주택 수분 관리에 관한 일반 안내이며 특정 대지나 기초의 수리학적 평가가 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Sump Pump Cover Gasket",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/resource-guides/sump-pump-cover-gasket",
+      "supports": "실내 결로와 지하수·침수를 서로 다른 수분 이동 경로로 설명하는 점.",
+      "limitations": "습도계나 제습기를 이용한 실내 습도 관리 자료가 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Moisture in basements: causes and solutions",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
+      "supports": "섬프 펌프의 배수 지점, 역류 방지 밸브, 유지관리 및 정전 대비에 관한 일반 설명.",
+      "limitations": "제품별 설계 사양이나 지역 배수 규정을 대체하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "지하실 바닥에 물이 생기는 원인 중 하나는 땅이나 기초 주변에서 유입되는 액체 물입니다. 섬프 펌프는 낮은 위치에 설치한 집수 피트로 물을 모은 뒤 펌프로 배수 지점에 보내 지하실이나 바닥 밑 공간에 물이 고이는 것을 줄입니다.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "지하실 배수와 섬프 시스템의 역할은 EPA 주택 수분 관리 자료에 근거합니다.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-it-controls",
+      "text": "섬프 펌프가 제거하는 것은 액체 물입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "그러나 차가운 콘크리트 바닥에 공기 중 수증기가 응결하는 경우 섬프 펌프는 그 수증기를 제거하지 못합니다. 바닥 표면 온도가 실내 공기의 이슬점보다 낮으면 결로가 생깁니다. 지하수에 의한 침투와 공기 중 수분에 의한 결로는 겉으로 비슷해 보여도 원인이 다릅니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "결로는 공기 중 수증기와 표면 온도에 관한 현상으로 지하수 배수와는 다릅니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-it-does-not-control",
+      "text": "실내 습도와 결로는 별개의 수분 경로입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "물을 모으더라도 배수 지점이 막히거나 체크 밸브가 제대로 작동하지 않거나 정전으로 펌프가 멈추면 침수 위험은 남습니다. 설계에 따라 배수 지점의 적절성, 펌프 유지관리, 경보와 백업 전원을 확인해야 합니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "펌프와 배수 지점의 설계·유지관리는 제품 사양과 지역 규정을 따르세요.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sealed-sump-cover",
+      "text": "배수 시스템에서 확인할 조건"
+    },
+    {
+      "type": "paragraph",
+      "text": "섬프 펌프는 지하수와 침투수를 관리하는 데 도움이 되지만 실내 공기 제습이나 표면 결로 대책을 대신하지는 않습니다. 물이 어떤 경로로 들어오는지 구분하는 것이 중요합니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "PNNL 指出開放或不密合的集水坑可能增加室內相對濕度，並建議使用密閉、固定的蓋子。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "discharge-location",
+      "text": "핵심 정리"
+    },
+    {
+      "type": "paragraph",
+      "text": "如果排水管把水排在緊鄰房屋的土壤，水可能再度滲回基礎周圍，形成反覆循環。排水出口應依當地允許方式，導向雨水系統、乾井或其他遠離基礎的合適位置；不可自行假設所有地區都允許接入相同的排水系統。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "PNNL 指出排水出口應依當地許可導向雨水系統或遠離基礎的乾井，避免排水回流。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "重點整理"
+    },
+    {
+      "type": "paragraph",
+      "text": "集水坑幫浦能有效管理進入基礎排水系統的地下水，但它不是全方位除濕設備。排水路徑、密閉蓋與室內水氣控制同樣重要；若地下室仍然潮濕，應確認問題究竟是地下水、坑口蒸發、毛細作用還是表面凝結。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "資料來源支持本段所述的建築物理原理；實際結果仍會受材料、構造、氣候與使用條件影響。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-floor-feel-cold-and-damp",
+    "why-can-a-wet-basement-wall-dry-slowly",
+    "what-is-the-role-of-ventilation-in-moisture-control"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

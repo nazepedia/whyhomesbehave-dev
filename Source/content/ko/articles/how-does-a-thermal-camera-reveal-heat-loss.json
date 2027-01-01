@@ -1,0 +1,204 @@
+{
+  "content_id": "how-does-a-thermal-camera-reveal-heat-loss",
+  "locale": "ko",
+  "slug": "how-does-a-thermal-camera-reveal-heat-loss",
+  "translation_of": "how-does-a-thermal-camera-reveal-heat-loss",
+  "topic_id": "heat-airflow",
+  "seo_title": "열화상 카메라는 주택의 열 손실을 어떻게 보여 줄까요?｜주택 현상 연구실",
+  "meta_description": "적외선 카메라는 표면에서 방출되는 적외선을 영상화해 온도 차이를 보여 줍니다. 그러나 단열 결함이나 누기를 단독으로 확정 진단하지는 않습니다.",
+  "h1": "열화상 카메라는 주택의 열 손실을 어떻게 찾아낼까요?",
+  "dek": "적외선 영상은 벽과 천장 표면의 온도 차이를 보여 줍니다. 색상 차이는 열 흐름의 단서이지만 원인을 직접 보여 주지는 않습니다.",
+  "answer_first": "열화상 카메라는 표면에서 방출되는 적외선을 감지해 겉보기 표면 온도 분포를 영상으로 만듭니다. 단열재 누락, 열교, 공기 누출 또는 젖은 자재가 온도 패턴에 나타날 수 있습니다. 그러나 반사, 햇빛, 바람, 표면 재료와 실내외 온도 차이도 영상에 영향을 주므로 적외선 영상만으로 원인을 확정할 수는 없습니다.",
+  "claim_ids": [
+    "C4-01",
+    "C4-02",
+    "C4-03"
+  ],
+  "source_ids": [
+    "S-THERM-DOE",
+    "S-THERM-NREL"
+  ],
+  "claims": [
+    {
+      "claim_id": "C4-01",
+      "text": "적외선 카메라는 표면에서 방출되는 적외선을 감지해 겉보기 표면 온도 분포를 영상으로 표시합니다.",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "risk_level": "GREEN",
+      "supports": "미국 에너지부와 적외선 검사 기술 자료는 열화상 촬영이 표면 온도 차이를 시각화하는 방법이라고 설명합니다.",
+      "limitations": "카메라는 벽 내부 온도나 단열재 자체를 직접 촬영하지 않습니다."
+    },
+    {
+      "claim_id": "C4-02",
+      "text": "온도 패턴의 이상은 단열재 누락, 열교, 공기 누출 또는 습윤 가능성을 나타낼 수 있지만 원인을 단독으로 확정하지는 않습니다.",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "건축물 적외선 조사 지침은 온도 이상이 여러 원인으로 발생할 수 있다고 설명합니다.",
+      "limitations": "같은 색상 패턴이 항상 같은 원인을 나타내는 것은 아닙니다."
+    },
+    {
+      "claim_id": "C4-03",
+      "text": "정확한 조사를 위해서는 충분한 실내외 온도 차이, 반사와 일사 관리, 현장 조건 및 다른 검사 정보가 필요합니다.",
+      "source_ids": [
+        "S-THERM-NREL"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "적외선 검사 실무 기준은 측정 조건, 반사, 방사율과 온도 차이를 고려하도록 요구합니다.",
+      "limitations": "이 글은 특정 건물의 검사 절차, 장비 교정 또는 전문가 자격을 대신하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-THERM-DOE",
+      "title": "Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits",
+      "publisher": "美國能源部（DOE）／Building America 計畫",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/test_methods_and_protocols.pdf",
+      "supports": "적외선 카메라가 물체 표면의 열 복사를 감지하고 온도 분포를 영상화하는 원리.",
+      "limitations": "일반적인 기술 설명이며 특정 건물의 열 손실을 측정한 자료가 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-THERM-NREL",
+      "title": "Field Test Best Practices",
+      "publisher": "美國國家再生能源實驗室（NREL）",
+      "url": "https://www.nrel.gov/docs/fy23osti/82173.pdf",
+      "supports": "건물의 적외선 영상을 해석할 때 여러 요인을 고려하고 다른 검사와 함께 사용해야 하는 이유.",
+      "limitations": "현장 조건과 장비 설정에 따라 결과가 달라지므로 영상만으로 원인을 단정할 수 없습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "열화상 카메라는 벽 내부를 들여다보는 장치가 아닙니다. 표면에서 방출되는 적외선을 감지하고 설정한 방사율 등을 바탕으로 표면 온도를 추정해 영상으로 표시합니다. 따뜻한 부분과 차가운 부분의 분포를 눈으로 확인할 수 있어 건물 조사에 단서가 됩니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "text": "적외선 열화상 촬영이 표면 온도를 영상화하는 원리는 기술 자료에 근거합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-thermal-imaging-works",
+      "text": "카메라가 보는 것은 표면 온도입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "벽의 일부가 주변보다 차갑게 보이더라도 단열재가 없다는 뜻은 아닙니다. 기둥과 보의 열교, 공기 누출, 젖은 자재, 그늘, 바람, 표면 마감의 차이와 반사도 온도 패턴을 바꿀 수 있습니다. 따뜻하게 보이는 부분도 반드시 실내 열이 빠져나가는 위치는 아닙니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "text": "영상의 온도 차이에는 여러 원인이 있을 수 있으므로 하나의 패턴만으로 결론을 내려서는 안 됩니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "conditions-and-limitations",
+      "text": "온도 차이는 여러 원인으로 생깁니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "조사할 때는 실내외 온도 차, 일사 영향, 바람, 표면 반사와 장비 설정을 고려해야 합니다. 필요하면 기밀 시험, 함수율 측정과 현장 육안 점검 등을 함께 수행해 온도 영상의 해석을 확인합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "text": "정식 건물 진단에는 적절한 측정 조건, 장비와 훈련이 필요합니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "적외선 영상은 온도 차이를 찾는 도구이지 단열 결함이나 누기를 확정하는 진단 결과가 아닙니다. 원인을 판단하려면 측정 조건과 다른 증거를 함께 살펴야 합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-NREL"
+      ],
+      "text": "本段「玻璃尤其需要謹慎判讀。NREL 指出，玻璃在紅外線範圍具」的說明參照 Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-thermal-camera-cannot-prove",
+      "text": "측정 조건이 영상의 신뢰성을 좌우합니다"
+    },
+    {
+      "type": "list",
+      "items": [
+        "不能只憑熱像圖判定牆體的 R 值或整面牆的實際熱損失量。",
+        "不能把冷色區直接當成漏風點；熱橋、隔熱不足、陰影和反射也可能造成溫度異常。",
+        "不能把熱像儀當成漏水或含水率測量儀器；潮濕區域可能因蒸發冷卻而顯得較冷，但仍需其他儀器確認。",
+        "不能忽略拍攝時的室內外溫差、風況、日照與表面材質。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "text": "本段「熱像圖不能單獨證明什麼？」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits、Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "적외선 영상은 조사 단서입니다. 반사, 일사, 열교와 습기의 영향을 확인한 뒤 해석해야 합니다.",
+      "title": "색상만으로 단열 결함을 확정하지 마세요"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-DOE"
+      ],
+      "text": "本段「熱像圖不能單獨證明什麼？」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-thermal-camera",
+      "text": "핵심 정리"
+    },
+    {
+      "type": "paragraph",
+      "text": "熱像儀適合用來發現值得進一步調查的溫度異常，而不是直接給出住宅熱損失的完整數值。可靠判讀需要合適的溫差、正確的操作方式，並以現場檢查或其他測試交叉確認。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-THERM-DOE",
+        "S-THERM-NREL"
+      ],
+      "text": "本段「熱像儀適合用來發現值得進一步調查的溫度異常，而不是直接給」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits、Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-room-with-many-windows-feel-colder",
+    "what-is-the-combined-effect-of-air-sealing-and-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "risk_level": "YELLOW"
+}
