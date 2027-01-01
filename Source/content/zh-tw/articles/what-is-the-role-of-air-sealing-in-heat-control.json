@@ -269,32 +269,13 @@
     }
   ],
   "related_articles": [
-    {
-      "slug": "why-can-a-closed-attic-hatch-cause-heat-problems",
-      "title": "為什麼閣樓檢修口沒關好會造成熱問題？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "why-can-a-house-with-good-insulation-still-feel-cold",
-      "title": "為什麼隔熱良好的房子還是感覺冷？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "how-does-wind-affect-heat-loss-from-a-house",
-      "title": "風如何影響住宅的熱損失？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "why-can-a-duct-in-an-unconditioned-space-lose-heat",
-      "title": "為什麼未調節空間的風管會損失熱量？",
-      "topic_id": "heat-airflow"
-    }
+    "why-can-a-closed-attic-hatch-cause-heat-problems",
+    "why-can-a-house-with-good-insulation-still-feel-cold",
+    "how-does-wind-affect-heat-loss-from-a-house",
+    "why-can-a-duct-in-an-unconditioned-space-lose-heat"
   ],
   "related_topic_ids": [
-    "building-envelope",
-    "hvac-ventilation",
-    "moisture-condensation",
-    "thermal-comfort"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }
