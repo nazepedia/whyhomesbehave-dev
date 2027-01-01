@@ -71,7 +71,7 @@
     {
       "source_id": "NWS_DEW",
       "title": "Dew Point vs. Humidity",
-      "publisher": "美國國家氣象局（National Weather Service）",
+      "publisher": "U.S. National Weather Service",
       "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
       "supports": "說明相對濕度受到溫度影響，而露點更直接反映空氣中的水氣狀態。",
       "limitations": "氣象資料使用大氣情境作解釋；建築表面結露還需知道實際表面溫度。",
@@ -82,7 +82,7 @@
     {
       "source_id": "EPA_MOISTURE",
       "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
-      "publisher": "美國環境保護署（U.S. EPA）",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0",
       "supports": "提供相對濕度的物理定義、露點與相對濕度關係圖，以及空氣達到露點後接觸冷表面會結露的說明。",
       "limitations": "文件中的心理濕圖範例有特定氣壓與溫度條件，不宜直接套用為每個房間的固定門檻。",
@@ -104,7 +104,7 @@
     {
       "source_id": "ENERGYSTAR",
       "title": "Residential Windows, Doors, & Skylights",
-      "publisher": "ENERGY STAR（美國環境保護署與能源部共同推動的能源效率計畫）",
+      "publisher": "ENERGY STAR, the energy-efficiency program jointly administered by the U.S. Environmental Protection Agency and Department of Energy",
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "確認窗戶內側表面低於室內空氣露點時會結露，並指出室內濕度管理有助降低窗戶結露。",
       "limitations": "指南以窗戶作為示例，無法單獨決定牆體或其他材料的結露風險。",
@@ -115,7 +115,7 @@
     {
       "source_id": "EPA_MOLD",
       "title": "Ten Things You Should Know about Mold",
-      "publisher": "美國環境保護署（U.S. EPA）",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
       "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
       "supports": "建議把室內相對濕度控制在較低範圍，並利用排風、空調或除濕等方式降低黴菌生長所需的水分條件。",
       "limitations": "一般預防指引中的濕度建議並非適用於所有氣候、建築構造與表面溫度的保證值。",
