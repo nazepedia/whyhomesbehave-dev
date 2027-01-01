@@ -1,0 +1,212 @@
+{
+  "content_id": "whb-moisture-zh-tw-010",
+  "locale": "ko",
+  "slug": "how-does-cooking-with-a-lid-change-moisture-release",
+  "translation_of": "whb-moisture-zh-tw-010",
+  "topic_id": "moisture",
+  "seo_title": "냄비 뚜껑을 덮고 요리하면 실내 수분 방출이 어떻게 달라질까요?｜주택 현상 연구실",
+  "meta_description": "냄비 뚜껑은 증기의 일부를 냄비 안으로 돌려보내 실내로 나오는 수증기를 줄일 수 있습니다. 그러나 조리 중 환기는 여전히 중요합니다.",
+  "h1": "냄비 뚜껑을 덮으면 실내 수분 방출은 어떻게 달라질까요?",
+  "dek": "뚜껑은 증기의 일부를 냄비 안에 머물게 하고 응결된 물을 음식으로 돌려보냅니다. 실내로 나오는 수증기를 줄일 수 있지만 모든 조리 습기를 없애지는 않습니다.",
+  "answer_first": "냄비에 뚜껑을 덮으면 수증기 일부가 뚜껑 안쪽에서 응결해 냄비로 돌아오므로 뚜껑을 열어 둔 경우보다 실내로 방출되는 수분이 줄 수 있습니다. 그러나 뚜껑 틈으로 증기가 새거나 끓는 도중 뚜껑을 열면 수증기가 실내로 나옵니다. 조리 중에는 실외 배기형 레인지 후드나 적절한 환기를 계속 사용하는 것이 중요합니다.",
+  "claim_ids": [
+    "WHB-MOI-010-C01",
+    "WHB-MOI-010-C02",
+    "WHB-MOI-010-C03",
+    "WHB-MOI-010-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-010-S01",
+    "WHB-MOI-010-S02",
+    "WHB-MOI-010-S03",
+    "WHB-MOI-010-S04"
+  ],
+  "risk_level": "GREEN",
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-010-C01",
+      "text": "냄비 뚜껑은 증기를 냄비 안에 머물게 하고 뚜껑 안쪽에서 응결한 수분을 음식으로 돌려보낼 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-010-S01",
+        "WHB-MOI-010-S02"
+      ],
+      "supports": "열과 증발·응결의 기본 원리로 뚜껑 안쪽에 물방울이 생겨 냄비로 돌아오는 현상을 설명할 수 있습니다.",
+      "limitations": "뚜껑을 사용해 실내로 방출되는 수분이 몇 퍼센트 줄어드는지는 냄비와 요리 종류마다 달라 일반화할 수 없습니다."
+    },
+    {
+      "claim_id": "WHB-MOI-010-C02",
+      "text": "뚜껑을 덮어도 증기가 완전히 갇히지는 않으며 틈이나 뚜껑을 열 때 수증기가 실내로 방출됩니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-010-S03"
+      ],
+      "supports": "조리 중 증기 방출은 끓는 정도, 뚜껑 밀폐도와 여닫는 방식에 따라 달라집니다.",
+      "limitations": "증기 누출량은 조리 온도와 뚜껑 형태에 따라 달라집니다."
+    },
+    {
+      "claim_id": "WHB-MOI-010-C03",
+      "text": "조리 중 수증기와 다른 오염물질을 줄이려면 실외 배기형 레인지 후드와 환기가 계속 중요합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-010-S03"
+      ],
+      "supports": "ENERGY STAR와 미국 에너지부는 조리 중 실외 배기형 레인지 후드를 사용하도록 권고합니다.",
+      "limitations": "레인지 후드의 실제 배기량과 포집 성능은 설치 및 운전 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "WHB-MOI-010-C04",
+      "text": "조리 중 수증기와 다른 오염물질을 줄이려면 실외 배기형 레인지 후드와 환기가 계속 중요합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-010-S02",
+        "WHB-MOI-010-S04"
+      ],
+      "supports": "ENERGY STAR와 미국 에너지부는 조리 중 실외 배기형 레인지 후드를 사용하도록 권고합니다.",
+      "limitations": "레인지 후드의 실제 배기량과 포집 성능은 설치 및 운전 조건에 따라 달라집니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-010-S01",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "supports": "뚜껑 안쪽에서 수증기가 응결해 액체 물이 되고 냄비로 돌아오는 기본적인 열·수분 이동 원리.",
+      "limitations": "조리의 물리적 원리이며 특정 냄비나 조리법의 수분 방출량을 측정하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-010-S02",
+      "title": "HVAC Kitchen Exhaust",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/hvac-kitchen-exhaust",
+      "supports": "조리 중 실외 배기형 레인지 후드나 환기로 실내 습기를 배출하는 원칙.",
+      "limitations": "환기 안내는 개별 레인지 후드의 풍량이나 포집 효율을 측정한 자료가 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-010-S03",
+      "title": "Vegetable oil and Boiling Rate Speedup",
+      "publisher": "University of Illinois Urbana-Champaign, Physics Van",
+      "url": "https://van.physics.illinois.edu/ask/listing/1452",
+      "supports": "조리 중 실외 배기형 레인지 후드나 환기로 실내 습기를 배출하는 원칙.",
+      "limitations": "환기 안내는 개별 레인지 후드의 풍량이나 포집 효율을 측정한 자료가 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-010-S04",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "supports": "조리 중 실외 배기형 레인지 후드나 환기로 실내 습기를 배출하는 원칙.",
+      "limitations": "환기 안내는 개별 레인지 후드의 풍량이나 포집 효율을 측정한 자료가 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "냄비에서 물을 가열하면 일부가 수증기로 변합니다. 뚜껑을 덮으면 증기가 뚜껑 안쪽에 닿아 식으면서 물방울이 되어 냄비 안으로 돌아올 수 있습니다. 따라서 뚜껑을 열어 둔 냄비보다 실내로 방출되는 수증기가 줄 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-010-S01",
+        "WHB-MOI-010-S03"
+      ],
+      "text": "증기가 식어 응결하고 냄비로 돌아오는 원리는 열과 수분 이동의 기본 원리에 근거합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-lid-changes",
+      "text": "뚜껑은 증기의 일부를 냄비로 돌려보냅니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "뚜껑에는 틈이 있고 물이 세게 끓으면 증기가 밖으로 새어 나올 수 있습니다. 조리 중간에 뚜껑을 열면 모인 증기가 한꺼번에 실내로 나올 수도 있습니다. 음식 종류, 물의 양, 불 세기와 냄비 형태에 따라 방출량은 달라집니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-010-S03"
+      ],
+      "text": "조리 중 발생하는 습기와 오염물질을 실외로 배출하는 방법으로 환기가 권장됩니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-steam-still-escapes",
+      "text": "뚜껑을 덮어도 증기가 완전히 사라지지는 않습니다"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**鍋蓋與鍋緣的縫隙：**一般鍋蓋通常不是氣密封裝，蒸氣仍可能從邊緣逸出。",
+        "**沸騰強度：**加熱越強，鍋內蒸發與蒸氣產生的情況可能越明顯。",
+        "**掀蓋瞬間：**打開鍋蓋時，聚集在鍋內的濕熱空氣可能一次進入廚房。",
+        "**其他烹飪來源：**煎炒、洗碗及其他加熱活動也可能向室內釋放水氣。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-010-S01",
+        "WHB-MOI-010-S03",
+        "WHB-MOI-010-S04"
+      ],
+      "text": "本段依據「What are the main ways to control moisture in your home?」、「Vegetable oil and Boiling Rate Speedup」、「A Brief Guide to Mold, Moisture and Your Home」等來源整理；相關資料支持的範圍包括：指出煮沸或蒸煮食物會增加室內水分，烹飪及室內其他活動可能造成過量濕氣。；以鍋中沸水說明蒸發、加蓋後蒸氣不易直接逸散，以及水蒸氣在鍋蓋凝結並滴回液體的現象。；建議烹飪時使用排氣設備或開窗，並說明烹飪相關活動會增加室內水分。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "role-of-kitchen-exhaust",
+      "text": "조리 중 환기는 계속 필요합니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "뚜껑을 덮어도 조리 중 수증기, 기름 연기와 다른 오염물질을 모두 막을 수는 없습니다. 실외 배기형 레인지 후드를 사용하고 배기가 실외로 연결되어 있는지 확인하세요."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-010-S02",
+        "WHB-MOI-010-S04"
+      ],
+      "text": "本段依據「HVAC Kitchen Exhaust」、「A Brief Guide to Mold, Moisture and Your Home」等來源整理；相關資料支持的範圍包括：說明烹飪會產生水蒸氣，並指出直接排至室外的廚房排氣可移除水氣與烹飪污染物。；建議烹飪時使用排氣設備或開窗，並說明烹飪相關活動會增加室內水分。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "조리 중에는 증기뿐 아니라 기름 연기와 다른 오염물질도 발생하므로 적절한 배기를 함께 사용하세요.",
+      "title": "뚜껑을 덮어도 환기는 필요합니다"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-010-S02",
+        "WHB-MOI-010-S03"
+      ],
+      "text": "本段依據「HVAC Kitchen Exhaust」、「Vegetable oil and Boiling Rate Speedup」等來源整理；相關資料支持的範圍包括：說明烹飪會產生水蒸氣，並指出直接排至室外的廚房排氣可移除水氣與烹飪污染物。；以鍋中沸水說明蒸發、加蓋後蒸氣不易直接逸散，以及水蒸氣在鍋蓋凝結並滴回液體的現象。"
+    }
+  ],
+  "related_articles": [
+    "why-can-laundry-in-a-closed-room-raise-humidity-quickly",
+    "why-can-an-unvented-bathroom-stay-humid-longer",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

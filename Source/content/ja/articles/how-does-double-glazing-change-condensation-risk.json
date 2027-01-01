@@ -1,0 +1,377 @@
+{
+  "content_id": "whb-cond-03-06",
+  "locale": "ja",
+  "slug": "how-does-double-glazing-change-condensation-risk",
+  "translation_of": "whb-cond-03-06",
+  "topic_id": "condensation",
+  "seo_title": "複層ガラスは窓の結露リスクをどう変える？｜住まいの現象研究室",
+  "meta_description": "複層ガラスはガラス間の空気層やガス層によって熱移動を抑え、室内側の表面温度を高める場合があります。ただし結露を完全に防ぐものではありません。",
+  "h1": "複層ガラスは結露リスクをどう変える？",
+  "dek": "ガラスを二層にすると、一般に室内側ガラスの温度が単板ガラスより高くなりやすくなります。結露は減る場合がありますが、室内湿度や枠の熱橋も影響します。",
+  "answer_first": "複層ガラスは、二枚のガラスの間に空気層やアルゴンなどのガス層を設け、窓を通る熱移動を抑えます。寒い時期には室内側のガラス表面温度が単板ガラスより高くなりやすく、室内空気の露点を下回りにくくなるため、結露が減る場合があります。ただし高湿度、低い外気温、枠やスペーサーの熱橋、施工状態によっては結露が残ります。",
+  "risk_level": "GREEN",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "statement": "雙層中空玻璃在兩片玻璃間封入乾燥空氣或低導熱惰性氣體（如氬氣、氪氣），可降低熱傳透係數（U 值），在相同室內外溫差下使室內側玻璃表面溫度明顯高於單層玻璃，從而降低中心玻璃的室內側結露風險。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle",
+      "text": "複層ガラスはガラス間の空気層またはガス層によって熱移動を抑え、室内側表面温度を高く保つ場合があります。",
+      "supports": "ENERGY STARは複層・高性能窓の断熱性能を、空気層やガス層を含む窓構成と関連付けています。",
+      "limitations": "窓のU値や結露性能はガラス構成、枠材、スペーサー、設置品質によって異なります。",
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C02",
+      "statement": "加入低輻射鍍膜（Low-E）與惰性氣體充填會比單純空氣夾層的雙層玻璃進一步抑制輻射與對流傳熱，提升室內側玻璃表面溫度。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "室内側ガラスの温度が上がると露点を下回りにくくなり、表面結露のリスクが下がる場合があります。",
+      "supports": "ASHRAEと気象機関は結露が表面温度と露点の関係で決まると説明しています。",
+      "limitations": "複層ガラスでも高い室内湿度や極端な寒さでは結露する場合があります。",
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C03",
+      "statement": "雙層玻璃降低結露風險的幅度取決於整窗系統；若採用無斷熱金屬框或高導熱鋁質間隔條，窗框與玻璃邊緣（edge-of-glass）仍可能因熱橋而比中心玻璃率先結露。",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "窓枠、スペーサー、端部の熱橋や室内湿度が高い条件では、複層ガラスでも結露が生じる場合があります。",
+      "supports": "窓性能資料は枠材、スペーサー、ガラス端部の熱移動が局所表面温度に影響すると説明しています。",
+      "limitations": "この記事は特定製品の試験結果や個別住宅の窓温度を示していません。",
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C04",
+      "statement": "水氣若出現在雙層玻璃密封中空層的「內部夾層」且無法擦除，通常與室內濕度無關，而是邊緣氣密膠封失效（seal failure）使濕氣進入原本乾燥的夾層所致；這與正常的室內表面結露機制不同。",
+      "source_ids": [
+        "S01",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "practical_observation",
+      "text": "窓枠、スペーサー、端部の熱橋や室内湿度が高い条件では、複層ガラスでも結露が生じる場合があります。",
+      "supports": "窓性能資料は枠材、スペーサー、ガラス端部の熱移動が局所表面温度に影響すると説明しています。",
+      "limitations": "この記事は特定製品の試験結果や個別住宅の窓温度を示していません。",
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C05",
+      "statement": "保溫性能較好的雙層 Low-E 或三層玻璃反而可能更容易在晴朗無風的早晨於「室外側」出現露水或霜層，因為從室內傳向外側玻璃的熱量大幅減少，外表面更容易因輻射冷卻低於室外露點溫度。",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle",
+      "text": "窓枠、スペーサー、端部の熱橋や室内湿度が高い条件では、複層ガラスでも結露が生じる場合があります。",
+      "supports": "窓性能資料は枠材、スペーサー、ガラス端部の熱移動が局所表面温度に影響すると説明しています。",
+      "limitations": "この記事は特定製品の試験結果や個別住宅の窓温度を示していません。",
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C06",
+      "statement": "即便裝設高性能雙層玻璃，若室內相對濕度偏高（美國 EPA 建議將室內濕度控制在 30%–60% 以降低黴菌風險），或室外氣溫極低、窗簾妨礙玻璃表面空氣流通，室內側仍可能產生結露。",
+      "source_ids": [
+        "S05",
+        "S06"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline",
+      "text": "窓枠、スペーサー、端部の熱橋や室内湿度が高い条件では、複層ガラスでも結露が生じる場合があります。",
+      "supports": "窓性能資料は枠材、スペーサー、ガラス端部の熱移動が局所表面温度に影響すると説明しています。",
+      "limitations": "この記事は特定製品の試験結果や個別住宅の窓温度を示していません。",
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Energy Saver: Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/energysaver/windows-doors-and-skylights",
+      "source_type": "government",
+      "supports": "複層ガラスの空気層・ガス層が窓の熱移動を抑える仕組み。",
+      "limitations": "製品情報の一般説明であり個別製品の結露試験ではありません。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Windows & Daylighting: Software Tools — WINDOW and THERM",
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL)",
+      "url": "https://windows.lbl.gov/software-tools",
+      "source_type": "national_lab",
+      "supports": "表面温度が露点を下回ると結露する原理。",
+      "limitations": "一般的な結露原理であり特定窓の性能評価ではありません。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "NFRC Energy Performance Ratings (U-Factor & Condensation Index / Condensation Resistance)",
+      "publisher": "National Fenestration Rating Council (NFRC)",
+      "url": "https://nfrc.org/",
+      "source_type": "technical_institution",
+      "supports": "窓枠やガラス端部の熱橋と局所的な低温部に関する説明。",
+      "limitations": "枠やスペーサーの設計は製品ごとに異なり、すべての窓で同じ温度分布になるわけではありません。",
+      "claim_ids": [
+        "C03"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S04",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "窓枠やガラス端部の熱橋と局所的な低温部に関する説明。",
+      "limitations": "枠やスペーサーの設計は製品ごとに異なり、すべての窓で同じ温度分布になるわけではありません。",
+      "claim_ids": [
+        "C01",
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S05",
+      "title": "Moisture Problems in Windows",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "url": "https://assets.cmhc-schl.gc.ca/sf/project/archive/research/ca1_mh_88m57.pdf",
+      "source_type": "government",
+      "supports": "窓枠やガラス端部の熱橋と局所的な低温部に関する説明。",
+      "limitations": "枠やスペーサーの設計は製品ごとに異なり、すべての窓で同じ温度分布になるわけではありません。",
+      "claim_ids": [
+        "C03",
+        "C04",
+        "C06"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S06",
+      "title": "Ten Things You Should Know about Mold",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
+      "source_type": "government",
+      "supports": "窓枠やガラス端部の熱橋と局所的な低温部に関する説明。",
+      "limitations": "枠やスペーサーの設計は製品ごとに異なり、すべての窓で同じ温度分布になるわけではありません。",
+      "claim_ids": [
+        "C06"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-igu-raises-temp",
+      "text": "ガラス間の層が熱移動を抑える"
+    },
+    {
+      "type": "paragraph",
+      "text": "複層ガラスは、二枚のガラスの間に空気やガスを封入した空間を設けます。この層が熱移動を遅らせるため、単板ガラスより室内側の表面温度が高くなる場合があります。"
+    },
+    {
+      "type": "table",
+      "caption": "不同玻璃配置之中心玻璃內表面溫度簡化估算（假設室內 20 °C、Rsi = 0.13 m²·K/W，忽略窗框與間隔條邊緣效應）",
+      "headers": [
+        "玻璃配置（示意）",
+        "參考中心 U 值（W/m²·K）",
+        "室外 0 °C 時內表面估算",
+        "室外 −5 °C 時內表面估算",
+        "物理重點"
+      ],
+      "rows": [
+        [
+          "單層透明玻璃（無夾層）",
+          "約 5.8",
+          "4.9 °C",
+          "1.1 °C",
+          "參考基準：室內側表面溫度易大幅下降"
+        ],
+        [
+          "一般雙層玻璃（空氣夾層，無鍍膜）",
+          "約 2.8",
+          "12.7 °C",
+          "10.9 °C",
+          "熱阻顯著提升，可大幅拉高中心玻璃內表面溫度"
+        ],
+        [
+          "雙層 Low-E 低輻射鍍膜＋氬氣充填",
+          "約 1.6",
+          "15.8 °C",
+          "14.8 °C",
+          "進一步抑制輻射與對流傳熱，中心抗結露餘裕較高"
+        ],
+        [
+          "三層 Low-E＋惰性氣體充填",
+          "約 0.9",
+          "17.7 °C",
+          "17.1 °C",
+          "中心保溫更強，但邊框熱橋與室外結露機率相對需留意"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "結露はガラス表面温度が室内空気の露点を下回ると起こります。複層ガラスで室内側表面温度が上がれば、同じ室内湿度でも露点を下回りにくくなり、窓の結露が減る場合があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "複層ガラスの断熱性能はガラス間の層と窓全体の構成によって決まります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-risk-remains",
+      "text": "内側ガラスの温度と露点の関係"
+    },
+    {
+      "type": "paragraph",
+      "text": "窓枠やガラス端部、スペーサーは熱が伝わりやすい部分になることがあります。室内湿度が高い、外気温が非常に低い、カーテンで空気の流れが妨げられるなどの条件では、複層ガラスでも局所的に結露することがあります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "複層ガラスは結露の条件を改善する場合がありますが、結露を完全に防ぐ保証ではありません。窓構成、枠、施工状態、室内水蒸気量を合わせて考える必要があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "結露はガラス表面温度と室内空気の露点の比較で考えます。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "three-locations",
+      "text": "枠や端部に結露が残る場合"
+    },
+    {
+      "type": "paragraph",
+      "text": "雙層玻璃出現水霧或水珠時，先確認水氣位於「哪一層表面」，能避免誤判現象成因："
+    },
+    {
+      "type": "table",
+      "caption": "雙層玻璃三種結露位置與成因對照",
+      "headers": [
+        "水氣位置",
+        "是否擦得到？",
+        "典型物理機制",
+        "風險與意義"
+      ],
+      "rows": [
+        [
+          "室內側表面（最常見）",
+          "可以",
+          "室內空氣露點高於室內側玻璃或邊緣溫度",
+          "與室內濕度（建議維持 60% 以下）、空氣循環與窗體保溫有關"
+        ],
+        [
+          "兩片玻璃「中空夾層內部」",
+          "無法擦拭",
+          "邊緣密封失效，濕氣滲入原本乾燥的氣體腔體",
+          "與室內日常濕度無關，常需檢視玻璃單元密封狀態"
+        ],
+        [
+          "室外側表面（清晨常見）",
+          "可以（於室外）",
+          "外層玻璃因夜間輻射冷卻低於室外空氣露點",
+          "在隔熱極佳的 Low-E 雙層／三層玻璃反而更常見，多半代表保溫良好且日出後會自然消散"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "複層ガラスでも結露することはある",
+      "text": "室内の水蒸気量が多い場合や枠の一部が冷たい場合、複層ガラスの窓にも結露が生じる可能性があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05",
+        "S06"
+      ],
+      "claim_ids": [
+        "C04",
+        "C05",
+        "C06"
+      ],
+      "text": "枠や端部の局所温度はガラス中央部と異なる場合があります。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-metal-window-frame-sweat-more-than-glass",
+    "why-can-a-new-window-still-show-condensation",
+    "what-role-does-thermal-bridging-play-in-window-condensation"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "robots": "inherit"
+}

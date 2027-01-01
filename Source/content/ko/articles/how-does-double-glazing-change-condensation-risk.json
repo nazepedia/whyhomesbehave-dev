@@ -1,0 +1,377 @@
+{
+  "content_id": "whb-cond-03-06",
+  "locale": "ko",
+  "slug": "how-does-double-glazing-change-condensation-risk",
+  "translation_of": "whb-cond-03-06",
+  "topic_id": "condensation",
+  "seo_title": "복층유리는 창문 결로 위험을 어떻게 바꿀까요?｜주택 현상 연구실",
+  "meta_description": "복층유리는 유리 사이의 공기층이나 가스층으로 열 이동을 줄여 실내측 표면 온도를 높일 수 있습니다. 그러나 결로를 완전히 막지는 않습니다.",
+  "h1": "복층유리는 결로 위험을 어떻게 바꿀까요?",
+  "dek": "유리를 두 겹으로 만들면 일반적으로 실내측 유리 온도가 단판 유리보다 높게 유지되기 쉽습니다. 결로가 줄 수 있지만 실내 습도와 프레임 열교도 영향을 줍니다.",
+  "answer_first": "복층유리는 두 장의 유리 사이에 공기층이나 아르곤 같은 가스층을 두어 창을 통과하는 열 이동을 줄입니다. 추운 계절에는 실내측 유리 표면 온도가 단판 유리보다 높게 유지되기 쉬워 실내 공기의 이슬점 아래로 내려갈 가능성이 줄어 결로가 감소할 수 있습니다. 그러나 높은 실내 습도, 낮은 실외 온도, 프레임과 간격재의 열교 및 시공 상태에 따라 결로가 남을 수 있습니다.",
+  "risk_level": "GREEN",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "statement": "雙層中空玻璃在兩片玻璃間封入乾燥空氣或低導熱惰性氣體（如氬氣、氪氣），可降低熱傳透係數（U 值），在相同室內外溫差下使室內側玻璃表面溫度明顯高於單層玻璃，從而降低中心玻璃的室內側結露風險。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle",
+      "text": "복층유리는 유리 사이의 공기층 또는 가스층으로 열 이동을 줄여 실내측 표면 온도를 더 높게 유지할 수 있습니다.",
+      "supports": "ENERGY STAR는 복층 및 고성능 창의 단열 성능을 공기층이나 가스층을 포함한 창 구성과 연결해 설명합니다.",
+      "limitations": "창의 U값과 결로 성능은 유리 구성, 프레임, 간격재와 시공 품질에 따라 달라집니다.",
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C02",
+      "statement": "加入低輻射鍍膜（Low-E）與惰性氣體充填會比單純空氣夾層的雙層玻璃進一步抑制輻射與對流傳熱，提升室內側玻璃表面溫度。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "실내측 유리 온도가 올라가면 이슬점 아래로 내려갈 가능성이 줄어 표면 결로 위험이 낮아질 수 있습니다.",
+      "supports": "ASHRAE와 기상 기관은 결로가 표면 온도와 이슬점의 관계로 결정된다고 설명합니다.",
+      "limitations": "복층유리도 실내 습도가 높거나 매우 추운 날씨에는 결로가 생길 수 있습니다.",
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C03",
+      "statement": "雙層玻璃降低結露風險的幅度取決於整窗系統；若採用無斷熱金屬框或高導熱鋁質間隔條，窗框與玻璃邊緣（edge-of-glass）仍可能因熱橋而比中心玻璃率先結露。",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "창틀, 간격재, 가장자리 열교나 높은 실내 습도 조건에서는 복층유리에도 결로가 생길 수 있습니다.",
+      "supports": "창 성능 자료는 프레임, 간격재와 유리 가장자리의 열 이동이 국소 표면 온도에 영향을 준다고 설명합니다.",
+      "limitations": "이 글은 특정 제품의 시험 결과나 개별 주택의 유리 온도를 제시하지 않습니다.",
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C04",
+      "statement": "水氣若出現在雙層玻璃密封中空層的「內部夾層」且無法擦除，通常與室內濕度無關，而是邊緣氣密膠封失效（seal failure）使濕氣進入原本乾燥的夾層所致；這與正常的室內表面結露機制不同。",
+      "source_ids": [
+        "S01",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "practical_observation",
+      "text": "창틀, 간격재, 가장자리 열교나 높은 실내 습도 조건에서는 복층유리에도 결로가 생길 수 있습니다.",
+      "supports": "창 성능 자료는 프레임, 간격재와 유리 가장자리의 열 이동이 국소 표면 온도에 영향을 준다고 설명합니다.",
+      "limitations": "이 글은 특정 제품의 시험 결과나 개별 주택의 유리 온도를 제시하지 않습니다.",
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C05",
+      "statement": "保溫性能較好的雙層 Low-E 或三層玻璃反而可能更容易在晴朗無風的早晨於「室外側」出現露水或霜層，因為從室內傳向外側玻璃的熱量大幅減少，外表面更容易因輻射冷卻低於室外露點溫度。",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle",
+      "text": "창틀, 간격재, 가장자리 열교나 높은 실내 습도 조건에서는 복층유리에도 결로가 생길 수 있습니다.",
+      "supports": "창 성능 자료는 프레임, 간격재와 유리 가장자리의 열 이동이 국소 표면 온도에 영향을 준다고 설명합니다.",
+      "limitations": "이 글은 특정 제품의 시험 결과나 개별 주택의 유리 온도를 제시하지 않습니다.",
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C06",
+      "statement": "即便裝設高性能雙層玻璃，若室內相對濕度偏高（美國 EPA 建議將室內濕度控制在 30%–60% 以降低黴菌風險），或室外氣溫極低、窗簾妨礙玻璃表面空氣流通，室內側仍可能產生結露。",
+      "source_ids": [
+        "S05",
+        "S06"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline",
+      "text": "창틀, 간격재, 가장자리 열교나 높은 실내 습도 조건에서는 복층유리에도 결로가 생길 수 있습니다.",
+      "supports": "창 성능 자료는 프레임, 간격재와 유리 가장자리의 열 이동이 국소 표면 온도에 영향을 준다고 설명합니다.",
+      "limitations": "이 글은 특정 제품의 시험 결과나 개별 주택의 유리 온도를 제시하지 않습니다.",
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Energy Saver: Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/energysaver/windows-doors-and-skylights",
+      "source_type": "government",
+      "supports": "복층유리의 공기층과 가스층이 창의 열 이동을 줄이는 원리.",
+      "limitations": "제품 정보에 관한 일반 설명이며 개별 제품의 결로 시험 결과는 아닙니다.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Windows & Daylighting: Software Tools — WINDOW and THERM",
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL)",
+      "url": "https://windows.lbl.gov/software-tools",
+      "source_type": "national_lab",
+      "supports": "표면 온도가 이슬점보다 낮으면 결로가 생기는 원리.",
+      "limitations": "일반적인 결로 원리이며 특정 창의 성능 평가는 아닙니다.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "NFRC Energy Performance Ratings (U-Factor & Condensation Index / Condensation Resistance)",
+      "publisher": "National Fenestration Rating Council (NFRC)",
+      "url": "https://nfrc.org/",
+      "source_type": "technical_institution",
+      "supports": "창틀과 유리 가장자리의 열교 및 국소 저온부에 관한 설명.",
+      "limitations": "프레임과 간격재 설계는 제품마다 다르며 모든 창에서 같은 온도 분포가 나타나는 것은 아닙니다.",
+      "claim_ids": [
+        "C03"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S04",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "창틀과 유리 가장자리의 열교 및 국소 저온부에 관한 설명.",
+      "limitations": "프레임과 간격재 설계는 제품마다 다르며 모든 창에서 같은 온도 분포가 나타나는 것은 아닙니다.",
+      "claim_ids": [
+        "C01",
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S05",
+      "title": "Moisture Problems in Windows",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "url": "https://assets.cmhc-schl.gc.ca/sf/project/archive/research/ca1_mh_88m57.pdf",
+      "source_type": "government",
+      "supports": "창틀과 유리 가장자리의 열교 및 국소 저온부에 관한 설명.",
+      "limitations": "프레임과 간격재 설계는 제품마다 다르며 모든 창에서 같은 온도 분포가 나타나는 것은 아닙니다.",
+      "claim_ids": [
+        "C03",
+        "C04",
+        "C06"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S06",
+      "title": "Ten Things You Should Know about Mold",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
+      "source_type": "government",
+      "supports": "창틀과 유리 가장자리의 열교 및 국소 저온부에 관한 설명.",
+      "limitations": "프레임과 간격재 설계는 제품마다 다르며 모든 창에서 같은 온도 분포가 나타나는 것은 아닙니다.",
+      "claim_ids": [
+        "C06"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-igu-raises-temp",
+      "text": "유리 사이 층이 열 이동을 줄입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "복층유리는 두 장의 유리 사이에 공기나 가스가 들어 있는 공간을 둡니다. 이 층은 열 이동을 늦추므로 단판 유리보다 실내측 표면 온도가 높아질 수 있습니다."
+    },
+    {
+      "type": "table",
+      "caption": "不同玻璃配置之中心玻璃內表面溫度簡化估算（假設室內 20 °C、Rsi = 0.13 m²·K/W，忽略窗框與間隔條邊緣效應）",
+      "headers": [
+        "玻璃配置（示意）",
+        "參考中心 U 值（W/m²·K）",
+        "室外 0 °C 時內表面估算",
+        "室外 −5 °C 時內表面估算",
+        "物理重點"
+      ],
+      "rows": [
+        [
+          "單層透明玻璃（無夾層）",
+          "約 5.8",
+          "4.9 °C",
+          "1.1 °C",
+          "參考基準：室內側表面溫度易大幅下降"
+        ],
+        [
+          "一般雙層玻璃（空氣夾層，無鍍膜）",
+          "約 2.8",
+          "12.7 °C",
+          "10.9 °C",
+          "熱阻顯著提升，可大幅拉高中心玻璃內表面溫度"
+        ],
+        [
+          "雙層 Low-E 低輻射鍍膜＋氬氣充填",
+          "約 1.6",
+          "15.8 °C",
+          "14.8 °C",
+          "進一步抑制輻射與對流傳熱，中心抗結露餘裕較高"
+        ],
+        [
+          "三層 Low-E＋惰性氣體充填",
+          "約 0.9",
+          "17.7 °C",
+          "17.1 °C",
+          "中心保溫更強，但邊框熱橋與室外結露機率相對需留意"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "결로는 유리 표면 온도가 실내 공기의 이슬점보다 낮아질 때 생깁니다. 복층유리로 실내측 표면 온도가 올라가면 같은 실내 습도에서도 이슬점 아래로 내려갈 가능성이 줄어 창문 결로가 감소할 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "복층유리의 단열 성능은 유리 사이 층과 창 전체 구성에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-risk-remains",
+      "text": "안쪽 유리 온도와 이슬점의 관계"
+    },
+    {
+      "type": "paragraph",
+      "text": "창틀, 유리 가장자리와 간격재는 열이 더 잘 전달되는 부분이 될 수 있습니다. 실내 습도가 높거나 실외가 매우 춥거나 커튼이 공기 흐름을 막으면 복층유리에도 국소적인 결로가 생길 수 있습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "복층유리는 결로 조건을 개선할 수 있지만 결로를 완전히 막는 보장은 아닙니다. 창 구성, 프레임, 시공 상태와 실내 수증기량을 함께 고려해야 합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "결로는 유리 표면 온도와 실내 공기의 이슬점을 비교해 이해해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "three-locations",
+      "text": "프레임과 가장자리에 결로가 남는 경우"
+    },
+    {
+      "type": "paragraph",
+      "text": "雙層玻璃出現水霧或水珠時，先確認水氣位於「哪一層表面」，能避免誤判現象成因："
+    },
+    {
+      "type": "table",
+      "caption": "雙層玻璃三種結露位置與成因對照",
+      "headers": [
+        "水氣位置",
+        "是否擦得到？",
+        "典型物理機制",
+        "風險與意義"
+      ],
+      "rows": [
+        [
+          "室內側表面（最常見）",
+          "可以",
+          "室內空氣露點高於室內側玻璃或邊緣溫度",
+          "與室內濕度（建議維持 60% 以下）、空氣循環與窗體保溫有關"
+        ],
+        [
+          "兩片玻璃「中空夾層內部」",
+          "無法擦拭",
+          "邊緣密封失效，濕氣滲入原本乾燥的氣體腔體",
+          "與室內日常濕度無關，常需檢視玻璃單元密封狀態"
+        ],
+        [
+          "室外側表面（清晨常見）",
+          "可以（於室外）",
+          "外層玻璃因夜間輻射冷卻低於室外空氣露點",
+          "在隔熱極佳的 Low-E 雙層／三層玻璃反而更常見，多半代表保溫良好且日出後會自然消散"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "복층유리에도 결로가 생길 수 있습니다",
+      "text": "실내 수증기량이 많거나 프레임의 일부가 차가우면 복층유리 창에도 결로가 생길 수 있습니다。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05",
+        "S06"
+      ],
+      "claim_ids": [
+        "C04",
+        "C05",
+        "C06"
+      ],
+      "text": "프레임과 가장자리의 국소 온도는 유리 중앙부와 다를 수 있습니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-metal-window-frame-sweat-more-than-glass",
+    "why-can-a-new-window-still-show-condensation",
+    "what-role-does-thermal-bridging-play-in-window-condensation"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "robots": "inherit"
+}
