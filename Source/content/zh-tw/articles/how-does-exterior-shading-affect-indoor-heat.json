@@ -25,7 +25,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CL02",
@@ -33,7 +35,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CL03",
@@ -42,7 +46,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」、「Home Cooling」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -54,7 +60,8 @@
       "source_type": "專業技術資料",
       "supports": "太陽熱得熱係數（SHGC）表示透過窗戶進入室內的太陽熱量比例；外部遮陽板與遮陽屏可降低不希望的太陽熱得熱。",
       "limitations": "頁面主要介紹窗戶選購指標，並未提供每一種遮陽裝置在所有方位的固定節能幅度。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -64,7 +71,8 @@
       "source_type": "專業技術資料",
       "supports": "遮陽、通風、隔熱與高效率窗戶可共同降低住宅冷房需求。",
       "limitations": "屬整體冷房策略，具體效果取決於氣候、建築方位和設備。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -146,7 +154,8 @@
         "室內照明、烹調與電器產生的熱量。",
         "通風時段與室外溫度、濕度及空氣品質。",
         "遮陽裝置是否覆蓋到實際受日照的玻璃區域。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -177,6 +186,5 @@
   ],
   "related_articles": [],
   "related_topic_ids": [],
-  "robots": "inherit",
-  "risk_level": "GREEN"
+  "robots": "inherit"
 }
