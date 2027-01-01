@@ -788,6 +788,12 @@ section[aria-labelledby="topic-articles-title"] article p {
   font-size: 1.22rem;
 }
 
+/* Callout titles begin inside a padded panel; do not inherit article section spacing. */
+.article-content .answer-panel > h3,
+.article-content .limit-note > h3 {
+  margin-top: 0;
+}
+
 .article-content ul,
 .article-content ol {
   padding-left: 1.35rem;
