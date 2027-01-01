@@ -102,7 +102,7 @@
       "supports": "支持住宅常見隱蔽漏氣位置、氣密處理必須配合通風考量的實務指南。",
       "limitations": "列出的是通用住宅漏氣清單，實際老舊或鋼筋混凝土房屋的主要縫隙位置可能與北美木構屋不同。",
       "accessed_at": "2027-01-01",
-      "publisher": "美國能源部（U.S. Department of Energy, DOE）",
+      "publisher": "U.S. Department of Energy (DOE)",
       "published_at": ""
     },
     {
@@ -114,7 +114,7 @@
       "supports": "支持區分真實空氣滲漏、冷窗面下沉對流與氣密後通風／燃燒安全注意要點的系統性科普原則。",
       "limitations": "以寒冬環境舉例居多，但冷面下沉與壓差驅動滲風的物理原理於其他溫差情境亦適用。",
       "accessed_at": "2027-01-01",
-      "publisher": "加拿大自然資源部（Natural Resources Canada, NRCan）",
+      "publisher": "Natural Resources Canada (NRCan)",
       "published_at": ""
     },
     {
@@ -126,7 +126,7 @@
       "supports": "支持空氣滲透路徑、壓差來源與系統性評估漏氣位置的住戶指引。",
       "limitations": "不能取代鼓風門測試或紅外線熱像儀之專業現場檢驗。",
       "accessed_at": "2027-01-01",
-      "publisher": "美國環保署與能源部 ENERGY STAR 計畫",
+      "publisher": "U.S. Environmental Protection Agency / U.S. Department of Energy ENERGY STAR Program",
       "published_at": ""
     },
     {
@@ -138,7 +138,7 @@
       "supports": "支持冷表面自然對流邊界層下沉、輻射熱交換以及風壓／煙囪效應／機械排氣疊加之空氣滲透基礎理論。",
       "limitations": "屬通用工程物理框架，具體體感強度仍取決於玻璃隔熱性能、室內高度與人體距離。",
       "accessed_at": "2027-01-01",
-      "publisher": "ASHRAE（美國冷凍空調工程師學會）",
+      "publisher": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
       "published_at": ""
     },
     {
@@ -150,7 +150,7 @@
       "supports": "支持吹風不適（draft）、平均輻射溫度與輻射不對稱共同影響人體冷暖感受之標準定義。",
       "limitations": "著重一般室內人員熱舒適性評價，無法診斷特定建築漏水或結構缺陷。",
       "accessed_at": "2027-01-01",
-      "publisher": "ASHRAE（美國冷凍空調工程師學會）",
+      "publisher": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
       "published_at": ""
     },
     {
@@ -162,7 +162,7 @@
       "supports": "支持住宅氣密性提高時必須維持適當換氣、濕氣控制及燃燒設備補風與排煙安全的環境健康原則。",
       "limitations": "屬風險管理指導原則，不針對個別設備進行檢驗認證。",
       "accessed_at": "2027-01-01",
-      "publisher": "美國環境保護署（U.S. Environmental Protection Agency, EPA）",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
       "published_at": ""
     },
     {

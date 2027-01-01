@@ -70,7 +70,9 @@
       "url": "https://www.energy.gov/home-cooling",
       "source_type": "專業技術資料",
       "supports": "Explains that shading, ventilation, insulation, and efficient windows can work together to reduce residential cooling demand.",
-      "limitations": "This is an overview of whole-home cooling strategies. Specific results depend on climate, building orientation, and equipment."
+      "limitations": "This is an overview of whole-home cooling strategies. Specific results depend on climate, building orientation, and equipment.",
+      "published_at": "",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

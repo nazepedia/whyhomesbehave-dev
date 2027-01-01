@@ -88,7 +88,7 @@
       "supports": "支持風管在閣樓與地下空間產生熱損失與漏氣的一般物理概念，以及密封與隔熱對風管系統效率的重要性。",
       "limitations": "提供住宅層級原則說明，未針對特定屋齡或各別風管系統尺寸估算確定損耗百分比。",
       "accessed_at": "2027-01-01",
-      "publisher": "美國能源部（U.S. Department of Energy, DOE）",
+      "publisher": "U.S. Department of Energy (DOE)",
       "published_at": "",
       "claim_ids": [
         "CLM-01"
@@ -102,7 +102,7 @@
       "supports": "支持風管漏氣可能造成舒適度下降、能源浪費、壓差問題，以及抽入灰塵與潛在污染空氣的風險說明。",
       "limitations": "主要依據美國常見中央風管住宅型態，若是無風管分離式系統，則不適用相同管道漏氣模式（但仍需留意冷媒管保溫與結露）。",
       "accessed_at": "2027-01-01",
-      "publisher": "美國環保署／能源部（U.S. EPA / DOE ENERGY STAR）",
+      "publisher": "U.S. Environmental Protection Agency / U.S. Department of Energy (ENERGY STAR)",
       "published_at": "",
       "claim_ids": [
         "CLM-02",
@@ -118,7 +118,7 @@
       "supports": "支持送風漏氣與回風漏氣差異、不平衡壓差驅動額外滲漏、防潮層連續性與冷凝風險，以及將風管配置於已調節空間之設計概念。",
       "limitations": "涉及北美氣候區與建築規範建議，現場檢修與改造仍須結合當地法規與系統實際空間條件評估。",
       "accessed_at": "2027-01-01",
-      "publisher": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
+      "publisher": "Pacific Northwest National Laboratory / U.S. Department of Energy (PNNL / DOE)",
       "published_at": "",
       "claim_ids": [
         "CLM-02",
@@ -135,7 +135,7 @@
       "supports": "支持管道傳導熱傳與對流關係、空氣流動壓損與系統平衡壓差之工程理論基礎。",
       "limitations": "工程手冊偏向理想化與標準計算框架，實際老化膠帶、彎折軟管與施工缺漏須透過現場測試才能掌握。",
       "accessed_at": "2027-01-01",
-      "publisher": "美國冷凍空調工程師學會（ASHRAE）",
+      "publisher": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
       "published_at": "",
       "claim_ids": [
         "CLM-01",

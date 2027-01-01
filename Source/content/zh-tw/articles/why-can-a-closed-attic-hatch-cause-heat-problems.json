@@ -88,7 +88,7 @@
       "supports": "支持閣樓檢修口與摺疊樓梯作為主要熱邊界破口的構造解析，包括氣密條、壓扣固定、背板隔熱、冬季冷凝風險及燈具安全間距原則。",
       "limitations": "聚焦北美常見輕型木構住宅閣樓檢修口細節，對於混凝土樓板天窗檢修孔或不同防火等級門蓋需搭配在地法規審視。",
       "accessed_at": "2027-01-01",
-      "publisher": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
+      "publisher": "Pacific Northwest National Laboratory / U.S. Department of Energy (PNNL / DOE)",
       "published_at": "",
       "claim_ids": [
         "CLM-01",
@@ -105,7 +105,7 @@
       "supports": "支持閣樓開口漏氣對住宅上下層溫度與暖冷氣耗能的影響，以及氣密與隔熱必須覆蓋整個邊界的基本原則。",
       "limitations": "為一般科普與改善指導，未針對特定單一蓋板漏氣量做定量承諾，實際熱損幅度視溫差與整體外殼漏氣比例而定。",
       "accessed_at": "2027-01-01",
-      "publisher": "美國能源部（U.S. Department of Energy, DOE）",
+      "publisher": "U.S. Department of Energy (DOE)",
       "published_at": "",
       "claim_ids": [
         "CLM-01",
@@ -120,7 +120,7 @@
       "supports": "支持檢查並密封閣樓檢修口作為住宅「密封與隔熱」關鍵步驟之一，以及施工時注意安全與周邊設備清除障礙的原則。",
       "limitations": "重點著眼美國住宅節能改造指南，不取代現場專業評估或消防防火分區要求。",
       "accessed_at": "2027-01-01",
-      "publisher": "美國環保署／能源部（U.S. EPA / DOE ENERGY STAR）",
+      "publisher": "U.S. Environmental Protection Agency / U.S. Department of Energy (ENERGY STAR)",
       "published_at": "",
       "claim_ids": [
         "CLM-03",
@@ -135,7 +135,7 @@
       "supports": "支持天花板平面空氣滲漏在煙囪效應下造成不成比例的熱損失，以及暖濕空氣逸入冷閣樓引發結露與結霜的物理機制。",
       "limitations": "原指南以寒冷氣候區冬季條件為核心背景，在亞熱帶高濕夏季時應轉而留意熱空氣與灰塵向下影響或冷凝位置差異。",
       "accessed_at": "2027-01-01",
-      "publisher": "加拿大自然資源部（Natural Resources Canada, NRCan）",
+      "publisher": "Natural Resources Canada (NRCan)",
       "published_at": "",
       "claim_ids": [
         "CLM-02",

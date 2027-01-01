@@ -69,7 +69,7 @@
     {
       "source_id": "NWS_DEW",
       "title": "Dew Point vs. Humidity",
-      "publisher": "美國國家氣象局（National Weather Service）",
+      "publisher": "National Weather Service",
       "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
       "supports": "說明露點的定義，以及露點與空氣實際水氣含量的關係，並解釋相對濕度受溫度影響。",
       "limitations": "氣象說明著重大氣與天氣情境；室內建築表面的結露仍需考慮材料與局部表面溫度。",
@@ -80,7 +80,7 @@
     {
       "source_id": "EPA_MOISTURE",
       "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
-      "publisher": "美國環境保護署（U.S. EPA）",
+      "publisher": "U.S. Environmental Protection Agency (U.S. EPA)",
       "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
       "supports": "提供室內露點與結露判斷的心理濕圖說明，並說明空氣露點高於接觸表面溫度時會開始結露。",
       "limitations": "文件主要面向建築設計、施工與維護，圖表範例不能直接當成每棟住宅的固定數值。",
