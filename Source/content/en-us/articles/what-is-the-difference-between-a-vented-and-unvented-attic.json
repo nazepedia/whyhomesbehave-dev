@@ -32,7 +32,7 @@
         "SRC-02"
       ],
       "text": "A vented attic generally places the home's thermal and air-control boundaries at the attic floor or top-floor ceiling. An unvented attic moves those boundaries to the underside of the roof rafters or roof deck, bringing the attic inside the conditioned building enclosure.",
-      "supports": "引用來源「Air Sealing and Insulating Ceilings in Vented Attics、Types of Insulation」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "supports": "The cited resources, “Air Sealing and Insulating Ceilings in Vented Attics” and “Types of Insulation,” address the heat, air, and moisture principles relevant to this claim.",
       "limitations": "These sources provide general technical principles, not an inspection or simulation of an individual home. Actual performance depends on the assembly, climate, applicable codes, and operating conditions."
     },
     {
@@ -43,7 +43,7 @@
         "SRC-04"
       ],
       "text": "A vented attic uses designed outdoor-air intake and exhaust paths to reduce summer heat buildup and, in some climates, help remove moisture that enters the attic. Ventilation does not replace ceiling air-sealing.",
-      "supports": "引用來源「Air Sealing and Insulating Ceilings in Vented Attics、ASHRAE Handbook — Fundamentals」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "supports": "The cited resources, “Air Sealing and Insulating Ceilings in Vented Attics” and the “ASHRAE Handbook—Fundamentals,” address the building-science principles relevant to this claim.",
       "limitations": "These sources provide general technical principles, not an inspection or simulation of an individual home. Actual performance depends on the assembly, climate, applicable codes, and operating conditions."
     },
     {
@@ -54,7 +54,7 @@
         "SRC-02"
       ],
       "text": "An unvented attic requires a continuous air-control, insulation, and moisture-management strategy suited to the climate and roof assembly. The design must keep moisture-sensitive roof layers at suitable temperatures and limit humid-air entry.",
-      "supports": "引用來源「Air Sealing and Insulating Ceilings in Vented Attics、Types of Insulation」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "supports": "The cited resources, “Air Sealing and Insulating Ceilings in Vented Attics” and “Types of Insulation,” address the heat, air, and moisture principles relevant to this claim.",
       "limitations": "These sources provide general technical principles, not an inspection or simulation of an individual home. Actual performance depends on the assembly, climate, applicable codes, and operating conditions."
     },
     {
@@ -65,7 +65,7 @@
         "SRC-03"
       ],
       "text": "Whether an unvented roof assembly is permitted, and what insulation configuration it requires, may depend on the adopted residential code, climate zone, and material properties. Evaluate the complete roof assembly under the locally applicable code.",
-      "supports": "引用來源「Air Sealing and Insulating Ceilings in Vented Attics、2021 International Residential Code — Chapter 8: Roof-Ceiling Construction」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "supports": "The cited resources, “Air Sealing and Insulating Ceilings in Vented Attics” and the “2021 International Residential Code—Chapter 8: Roof-Ceiling Construction,” provide relevant building-science and code context for this claim.",
       "limitations": "These sources provide general technical principles, not an inspection or simulation of an individual home. Actual performance depends on the assembly, climate, applicable codes, and operating conditions."
     },
     {
@@ -76,7 +76,7 @@
         "SRC-03"
       ],
       "text": "Closing existing vents without first designing an appropriate roof thermal and moisture-control assembly can change ventilation and drying paths, increasing moisture-accumulation risk. Have a professional familiar with local codes assess the retrofit first.",
-      "supports": "引用來源「Air Sealing and Insulating Ceilings in Vented Attics、2021 International Residential Code — Chapter 8: Roof-Ceiling Construction」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "supports": "The cited resources, “Air Sealing and Insulating Ceilings in Vented Attics” and the “2021 International Residential Code—Chapter 8: Roof-Ceiling Construction,” provide relevant building-science and code context for this claim.",
       "limitations": "These sources provide general technical principles, not an inspection or simulation of an individual home. Actual performance depends on the assembly, climate, applicable codes, and operating conditions."
     }
   ],
@@ -84,7 +84,7 @@
     {
       "source_id": "SRC-01",
       "title": "Air Sealing and Insulating Ceilings in Vented Attics",
-      "organization": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
+      "organization": "Pacific Northwest National Laboratory / U.S. Department of Energy (PNNL / U.S. DOE)",
       "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
       "source_type": "national_lab",
       "supports": "Supports practical guidance on boundary placement, soffit and ridge ventilation, duct location, condensation-plane control, and why vents should not be blocked indiscriminately.",
@@ -103,7 +103,7 @@
     {
       "source_id": "SRC-02",
       "title": "Types of Insulation",
-      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "organization": "U.S. Department of Energy (DOE)",
       "url": "https://bsesc.energy.gov/energy-basics/types-insulation",
       "source_type": "government",
       "supports": "Supports basic explanations of how attic insulation and ventilation affect heating and cooling loads, and how temperature extremes affect equipment in attics.",
@@ -119,7 +119,7 @@
     {
       "source_id": "SRC-03",
       "title": "2021 International Residential Code — Chapter 8: Roof-Ceiling Construction",
-      "organization": "國際法規委員會（International Code Council, ICC）",
+      "organization": "International Code Council (ICC)",
       "url": "https://codes.iccsafe.org/content/IRC2021P2/chapter-8-roof-ceiling-construction",
       "source_type": "model_code",
       "supports": "Supports the IRC/IECC code framework for condensation control, climate zones, and fire protection in unvented attic assemblies.",
@@ -135,7 +135,7 @@
     {
       "source_id": "SRC-04",
       "title": "ASHRAE Handbook — Fundamentals, Chapter 25: Heat, Air, and Moisture Control in Building Assemblies",
-      "organization": "美國冷凍空調工程師學會（ASHRAE）",
+      "organization": "American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE)",
       "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch25/F25_Ch25_si.aspx",
       "source_type": "professional_association",
       "supports": "Supports attic air-exchange and heat-air-moisture principles, including buoyancy- and wind-driven ventilation and condensation when moisture reaches a cold roof deck.",
@@ -186,8 +186,8 @@
       "caption": "Main Features of Vented vs. Unvented Attics",
       "headers": [
         "Comparison",
-        "通風閣樓（Vented）",
-        "不通風閣樓（Unvented / Conditioned）"
+        "Vented attic",
+        "Unvented / conditioned attic"
       ],
       "rows": [
         [
