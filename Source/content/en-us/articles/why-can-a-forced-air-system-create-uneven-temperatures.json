@@ -1,0 +1,337 @@
+{
+  "content_id": "whb-b06-05",
+  "locale": "en-US",
+  "slug": "why-can-a-forced-air-system-create-uneven-temperatures",
+  "translation_of": "whb-b06-05",
+  "topic_id": "heat-airflow",
+  "seo_title": "Why Can a Forced-Air System Create Uneven Temperatures? Ducts, Loads, and Pressure Differences | Why Homes Behave",
+  "meta_description": "Why are upstairs rooms too hot, downstairs rooms too cold, or distant rooms uncomfortable even when central air conditioning or whole-house heating is running? This article explains duct friction and leakage, restricted return airflow, thermostat blind spots, differences in room loads, and the cascading effects of arbitrarily closing supply registers.",
+  "h1": "Why Can a Forced-Air System Create Uneven Temperatures?",
+  "dek": "Although a central forced-air system uses one air handler to serve the whole house, the actual heating or cooling delivered to each room rarely matches the heat each room gains or loses. The outcome depends on duct design, building-envelope conditions, pressure differences, and thermostat controls.",
+  "answer_first": "Uneven temperatures between rooms or floors in a forced-air system usually result from mismatches in three areas: airflow distribution, differences in thermal loads, and control sensing. Long ducts, kinks, compression, or leakage can reduce airflow to distant rooms; incomplete return-air pathways and pressure differences caused by closed doors affect actual air circulation; west-facing windows, roof heat gain on upper floors, and the stack effect can create especially high loads in certain areas; and a single thermostat cannot account for every room. Before airflow and static pressure are measured, it is unwise to assume that the heating or cooling equipment itself is simply too small.",
+  "claim_ids": [
+    "clm-b06-05-01",
+    "clm-b06-05-02",
+    "clm-b06-05-03",
+    "clm-b06-05-04",
+    "clm-b06-05-05"
+  ],
+  "source_ids": [
+    "src-ashrae-fundamentals",
+    "src-doe-energysaver-ducts",
+    "src-energystar-seal-insulate",
+    "src-pnnl-basc",
+    "src-bsc-pressures-airflow",
+    "src-ashrae-55"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-05-01",
+      "statement": "Airflow through ducts is affected by friction, bends, kinks in flexible ducts, dirty filters, and damper positions. As a result, rooms farther from the blower or served by branches with greater resistance may receive different airflow volumes from nearby rooms.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-ducts"
+      ],
+      "text": "Airflow through ducts is affected by friction, bends, kinks in flexible ducts, dirty filters, and damper positions. As a result, rooms farther from the blower or served by branches with greater resistance may receive different airflow volumes from nearby rooms.",
+      "supports": "The cited source is U.S. Department of Energy (DOE), “Energy Savers: Tips on Saving Money and Energy at Home—Ducts,” which supports residential air-distribution concepts involving duct leakage, obstructions, supply/return balance, equipment short cycling, and increased static pressure caused by arbitrarily closing registers.",
+      "limitations": "Limitations: The U.S. Department of Energy's “Energy Savers: Tips on Saving Money and Energy at Home—Ducts” is general educational and maintenance guidance for homeowners. It does not provide repair procedures or warranty determinations for a specific HVAC brand. General information cannot replace on-site measurements in a particular home."
+    },
+    {
+      "claim_id": "clm-b06-05-02",
+      "statement": "If duct joints leak while the ducts run through an unconditioned attic, ceiling cavity, or basement, conditioned air may escape before reaching the rooms, while unconditioned air is drawn into the system. This can worsen temperature differences in distant rooms and reduce efficiency.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-energystar-seal-insulate",
+        "src-pnnl-basc"
+      ],
+      "text": "If duct joints leak while the ducts run through an unconditioned attic, ceiling cavity, or basement, conditioned air may escape before reaching the rooms, while unconditioned air is drawn into the system. This can worsen temperature differences in distant rooms and reduce efficiency.",
+      "supports": "The cited sources include: U.S. Department of Energy (DOE), “Energy Savers: Tips on Saving Money and Energy at Home—Ducts,” which supports residential air-distribution concepts involving duct leakage, obstructions, supply/return balance, short cycling, and static-pressure increases caused by closing registers; ENERGY STAR, “Duct Sealing,” which supports practical principles for improving room-to-room comfort through duct sealing, insulation, and zoning adjustments; and Pacific Northwest National Laboratory (PNNL), Building America Solution Center, “Compact Air Distribution,” which provides building-science guidance on system static pressure, optimized duct layouts, multi-story load differences, and balancing.",
+      "limitations": "Limitations: The U.S. Department of Energy's “Energy Savers: Tips on Saving Money and Energy at Home—Ducts” is general homeowner education and maintenance guidance, not repair or warranty advice for a specific brand. The improvement from ENERGY STAR's “Duct Sealing” depends on existing duct-leak locations and the home's airtightness; identical comfort changes should not be expected in every house. Most examples in PNNL's Building America Solution Center, “Compact Air Distribution,” address North American central-duct homes. Concealed ducted split systems and energy-recovery ventilators may have different fan pressure capabilities. General guidance cannot replace on-site measurements in a specific home."
+    },
+    {
+      "claim_id": "clm-b06-05-03",
+      "statement": "Rooms do not have identical thermal loads. Examples include west-facing windows, roof heat gain on the top floor, ground contact on the lowest floor, and the stack effect between floors. Even with equal supply airflow, a room with a higher load may remain too warm or too cold, and a single thermostat reflects only the conditions at its own location.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc"
+      ],
+      "text": "Rooms do not have identical thermal loads. Examples include west-facing windows, roof heat gain on the top floor, ground contact on the lowest floor, and the stack effect between floors. Even with equal supply airflow, a room with a higher load may remain too warm or too cold, and a single thermostat reflects only the conditions at its own location.",
+      "supports": "The cited sources include: Building Science Corporation, “BSD-014: Air Flow Control in Buildings,” which supports analysis of missing return-air pathways, pressure differences caused by closed doors, duct-envelope leakage, and the effects of closing registers on static pressure; and Pacific Northwest National Laboratory (PNNL), Building America Solution Center, “Compact Air Distribution,” which provides building-science guidance on system static pressure, optimized duct layouts, multi-story thermal-load differences, and balancing.",
+      "limitations": "Limitations: Building Science Corporation's “BSD-014: Air Flow Control in Buildings” emphasizes the interaction of the system as a whole; a diagnosis should not be based on one supply register in isolation. Most examples in PNNL's Building America Solution Center, “Compact Air Distribution,” address North American central-duct homes; concealed ducted split systems and energy-recovery ventilators may have different fan pressure capabilities. General guidance cannot replace on-site measurements in a specific home."
+    },
+    {
+      "claim_id": "clm-b06-05-04",
+      "statement": "If a system is substantially oversized and frequently short-cycles, it may shut off before the air has mixed adequately or dehumidification is complete. Supply registers blocked by furniture or aimed in the wrong direction can also worsen localized hot or cold sensations and air stratification.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-ashrae-55",
+        "src-energystar-seal-insulate"
+      ],
+      "text": "If a system is substantially oversized and frequently short-cycles, it may shut off before the air has mixed adequately or dehumidification is complete. Supply registers blocked by furniture or aimed in the wrong direction can also worsen localized hot or cold sensations and air stratification.",
+      "supports": "The cited sources include: U.S. Department of Energy (DOE), “Energy Savers: Tips on Saving Money and Energy at Home—Ducts,” which supports residential air-distribution concepts involving duct leakage, obstructions, supply/return balance, short cycling, and static-pressure increases caused by closing registers; and ENERGY STAR, “Duct Sealing,” which supports practical principles for improving room-to-room comfort through duct sealing, insulation, and zoning adjustments.",
+      "limitations": "Limitations: The U.S. Department of Energy's “Energy Savers: Tips on Saving Money and Energy at Home—Ducts” is general homeowner education and maintenance guidance, not repair or warranty advice for a specific brand. The improvement from ENERGY STAR's “Duct Sealing” depends on existing duct-leak locations and the home's airtightness; identical comfort changes should not be expected in every house. General guidance cannot replace on-site measurements in a specific home."
+    },
+    {
+      "claim_id": "clm-b06-05-05",
+      "statement": "Closing many supply registers in unused rooms does not necessarily force more heating or cooling air into other rooms. Instead, it may increase duct static pressure, worsen leakage, reduce airflow across the coil, and affect equipment service life or safety controls in some systems.",
+      "risk_level": "RED",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc"
+      ],
+      "text": "Closing many supply registers in unused rooms does not necessarily force more heating or cooling air into other rooms. Instead, it may increase duct static pressure, worsen leakage, reduce airflow across the coil, and affect equipment service life or safety controls in some systems.",
+      "supports": "The cited sources include: U.S. Department of Energy (DOE), “Energy Savers: Tips on Saving Money and Energy at Home—Ducts,” which supports residential air-distribution concepts involving duct leakage, obstructions, supply/return balance, short cycling, and static-pressure increases caused by closing registers; Building Science Corporation, “BSD-014: Air Flow Control in Buildings,” which supports analysis of missing return-air pathways, pressure differences caused by closed doors, duct-envelope leakage, and the effects of closing registers on static pressure; and Pacific Northwest National Laboratory (PNNL), Building America Solution Center, “Compact Air Distribution,” which provides building-science guidance on system static pressure, optimized duct layouts, multi-story thermal-load differences, and balancing.",
+      "limitations": "Limitations: The U.S. Department of Energy's “Energy Savers: Tips on Saving Money and Energy at Home—Ducts” is general homeowner education and maintenance guidance, not repair or warranty advice for a specific brand. Building Science Corporation's “BSD-014: Air Flow Control in Buildings” emphasizes whole-system interactions; diagnosis should not be based on one supply register in isolation. Most examples in PNNL's Building America Solution Center, “Compact Air Distribution,” address North American central-duct homes; concealed ducted split systems and energy-recovery ventilators may have different fan pressure capabilities. General guidance cannot replace on-site measurements in a specific home."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "organization": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "supports": "Supports the engineering fundamentals of duct friction and pressure loss, room heating and cooling load calculations, and thermal and moisture balance among multiple spaces.",
+      "limitations": "This is a design and analysis framework. The actual cause of an issue in an existing home must still be confirmed through on-site measurements of air velocity, static pressure, or leakage.",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-doe-energysaver-ducts",
+      "title": "Energy Savers: Tips on Saving Money and Energy at Home — Ducts",
+      "organization": "U.S. Department of Energy (DOE)",
+      "source_type": "government",
+      "url": "https://www.energy.gov/sites/prod/files/2013/06/f2/energy_savers.pdf#page=15",
+      "supports": "Supports residential air-distribution concepts involving duct leakage, obstructions, supply/return balance, equipment short cycling, and increased static pressure caused by arbitrarily closing registers.",
+      "limitations": "This is general homeowner education and maintenance guidance and does not provide repair procedures or warranty determinations for a specific HVAC brand.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-energystar-seal-insulate",
+      "title": "Duct Sealing",
+      "organization": "U.S. Environmental Protection Agency / U.S. Department of Energy ENERGY STAR Program",
+      "source_type": "government",
+      "url": "https://www.energystar.gov/saveathome/heating-cooling/duct-sealing",
+      "supports": "Supports practical principles for improving room-to-room temperature balance through duct sealing, insulation, and zoning adjustments.",
+      "limitations": "The degree of improvement depends on the location of existing duct leaks and the home's airtightness; the same change in comfort should not be expected in every house.",
+      "accessed_at": "2027-01-01",
+      "publisher": "ENERGY STAR",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-pnnl-basc",
+      "title": "Compact Air Distribution",
+      "organization": "Pacific Northwest National Laboratory (PNNL) / U.S. Department of Energy Building America Program",
+      "source_type": "research_lab",
+      "url": "https://basc.pnnl.gov/resource-guides/compact-air-distribution",
+      "supports": "Provides building-science guidance on system static pressure, optimized duct layouts, multi-story thermal-load differences, and air balancing.",
+      "limitations": "Most design examples address North American central-duct homes. Concealed ducted split systems and energy-recovery ventilators may have different fan pressure capabilities.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), Building America Solution Center",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-bsc-pressures-airflow",
+      "title": "BSD-014: Air Flow Control in Buildings",
+      "organization": "Building Science Corporation (a professional building-science research organization)",
+      "source_type": "professional_organization",
+      "url": "https://buildingscience.com/documents/digests/bsd-014-air-flow-control-in-buildings",
+      "supports": "Supports analysis of missing return-air pathways, pressure differences caused by closed doors, duct-envelope leakage, and the effects of closing registers on static pressure.",
+      "limitations": "Emphasizes whole-system interactions; diagnosis should not be based on a single supply register in isolation.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Building Science Corporation",
+      "published_at": "2007-10-14"
+    },
+    {
+      "source_id": "src-ashrae-55",
+      "title": "ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy",
+      "organization": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy",
+      "supports": "Supports the standard framework in which indoor temperature stratification, draft sensation, air speed, and radiant temperature jointly affect whether occupants perceive uneven temperatures.",
+      "limitations": "The focus is human thermal comfort, not mechanical equipment troubleshooting.",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "supply-not-equal-comfort",
+      "text": "Why Can One HVAC Unit Produce Both Hot and Cold Rooms?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A forced-air system, including central ducted heating and cooling or a large concealed ducted air conditioner, heats or cools air at a central unit and distributes it to individual rooms through ducts. It may seem intuitive that turning on the system should cool or warm the entire house evenly. Physically, however, delivering air is only the first step. Each room's final temperature depends on how much airflow it actually receives, how much air returns to the unit, and how much heat it gains from the sun, roof, and windows."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "duct-and-airflow-factors",
+      "text": "Common Physical Bottlenecks in an Air-Distribution Network"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "friction-and-blockage",
+      "text": "Distance, Bends, Compressed Flexible Ducts, and Obstructions"
+    },
+    {
+      "type": "paragraph",
+      "text": "Like water, air tends to follow paths with less resistance. Long duct runs, multiple bends, or flexible ducts compressed by beams and structural members increase frictional pressure losses and can reduce airflow to distant rooms. Dirty filters, improperly adjusted dampers, or supply and return registers blocked by bed frames, curtains, or rugs can also change air throw and mixing within a room."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-ducts"
+      ],
+      "claim_ids": [
+        "clm-b06-05-01"
+      ],
+      "text": "According to ASHRAE Fundamentals and U.S. Department of Energy guidance, duct friction, bends, and component resistance change the actual airflow distribution among branches."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "duct-leakage",
+      "text": "Duct Leakage and Missing Insulation"
+    },
+    {
+      "type": "paragraph",
+      "text": "When ducts pass through unconditioned attics, ceiling cavities, or basements, poorly sealed joints or damaged insulation can cause heated or cooled air to escape before reaching its destination. The negative-pressure side may also draw untreated hot or cold air from the surrounding space into the system, reducing supply-air quality at distant registers and creating additional pressure-driven infiltration through the building."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-energystar-seal-insulate",
+        "src-pnnl-basc"
+      ],
+      "claim_ids": [
+        "clm-b06-05-02"
+      ],
+      "text": "According to U.S. Department of Energy, ENERGY STAR, and PNNL guidance, duct leakage in unconditioned spaces is one common cause of inadequate heating or cooling in distant rooms."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "loads-controls-and-sizing",
+      "text": "Beyond the Ducts: Room Loads, Thermostats, and Short Cycling"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even when a professional adjusts every supply register to its design airflow, indoor temperature differences may remain because the environmental loads in different spaces are inherently unequal. A room with large west-facing windows may gain substantial heat in the afternoon; a top floor receives roof radiation and stored heat released at night; and a multi-story home is affected by the stack effect, in which warm air tends to move upward and creates very different temperature distributions between floors in different seasons. If an entire home or floor shares only one thermostat, the system may shut off as soon as the hallway reaches its setpoint, while rooms with higher loads may still be outside the comfort range."
+    },
+    {
+      "type": "paragraph",
+      "text": "Equipment selection and operating cycles also matter. If the unit is substantially oversized for the actual load, it may quickly bring the air near the thermostat to the setpoint and then shut off—a condition known as short cycling—before the room has had enough time for complete air mixing and dehumidification. Under the thermal-comfort framework in ASHRAE Standard 55, high humidity, radiant effects near cold or hot windows, and uneven local air speeds can all make occupants more strongly perceive temperature differences."
+    },
+    {
+      "type": "table",
+      "caption": "Common Causes of Uneven Temperatures in Forced-Air Systems and What to Observe",
+      "headers": [
+        "Main Cause",
+        "Typical Room Symptoms",
+        "Conditions to Check First"
+      ],
+      "rows": [
+        [
+          "Duct resistance and leakage",
+          "Airflow is noticeably weaker in the room farthest from the unit or along branches with many bends",
+          "Whether flexible ducts are kinked or compressed, filters are dirty, or ducts run through a hot attic"
+        ],
+        [
+          "Return-air pathways and closed doors",
+          "The temperature difference between a room and the hallway increases noticeably when the door is closed",
+          "Whether the room has a dedicated return, transfer grille, or sufficient clearance beneath the door"
+        ],
+        [
+          "Thermal loads and floor-level differences",
+          "A west-facing room becomes hot in the afternoon; upper floors are stuffy in summer or warmer in winter",
+          "Window solar exposure and shading, roof insulation, and the degree of vertical connection through stairwells"
+        ],
+        [
+          "Thermostat location and short cycling",
+          "The area near the thermostat is comfortable, but the system cycles frequently while other areas remain warm and humid",
+          "Whether the thermostat is in direct sunlight or near a supply register, and whether the home has only one control zone"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc"
+      ],
+      "claim_ids": [
+        "clm-b06-05-03"
+      ],
+      "text": "According to ASHRAE, Building Science Corporation, and PNNL guidance, differences in room thermal loads, floor effects, and a single-thermostat layout can all cause uneven performance among areas."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-ashrae-55",
+        "src-energystar-seal-insulate"
+      ],
+      "claim_ids": [
+        "clm-b06-05-04"
+      ],
+      "text": "According to U.S. Department of Energy and ENERGY STAR guidance and ASHRAE Standard 55, equipment short cycling, blocked supply registers, and differences in radiant temperature and humidity all affect local thermal comfort."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "avoid-closing-vents",
+      "text": "Why Should You Avoid Arbitrarily Closing Registers in Unused Rooms?"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Static Pressure and Equipment Protection",
+      "text": "Many homeowners try closing supply registers in certain rooms, hoping to redirect the saved heating or cooling to other rooms. However, the duct network and coil in a forced-air system generally require stable total airflow. Closing many registers can raise duct static pressure, increase leakage at existing joints, reduce airflow across the heat-exchange coil, and in some systems cause coil icing, high-temperature safety trips, or increased blower energy use. Before adjusting balancing dampers or a zoning system, have a qualified HVAC technician measure static pressure and airflow."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Diagnosis Should Consider the Whole System",
+      "text": "There is often no single explanation for uneven temperatures in a forced-air system. A home may have minor duct leakage, restricted return air, and west-facing solar heat gain at the same time. A more careful approach is to determine whether the problem occurs in every season or is especially noticeable with afternoon sun or on winter nights, then decide whether to examine building-envelope insulation and shading, duct sealing, or air distribution and controls."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc"
+      ],
+      "claim_ids": [
+        "clm-b06-05-05"
+      ],
+      "text": "According to U.S. Department of Energy, Building Science Corporation, and PNNL guidance, arbitrarily closing multiple supply registers may raise system static pressure, increase air leakage, and interfere with normal heat exchange in the equipment."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-return-air-vent-location-matter",
+    "why-can-a-room-with-a-closed-door-overheat",
+    "what-is-the-stack-effect-in-a-multi-story-house",
+    "why-can-a-house-feel-drafty-even-when-windows-are-closed"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}
