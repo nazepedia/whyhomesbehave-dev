@@ -1,26 +1,14 @@
-建置失敗：共 15 個錯誤（2027-01-02 00:21:47）
+建置失敗：共 7 個錯誤（2027-01-02 01:02:15）
 請一次修復下列所有錯誤。檔案路徑相對於專案根目錄，驗證規則定義在 Tool/build_site.py。
 請修正內容或設定本身，不要移除或放寬建置器的驗證。
 Deployment 未被更新。部分錯誤可能要等前面的錯誤修好後才檢查得到。
 
-## Source/content/ja/articles/how-does-ventilation-remove-indoor-moisture.json
-[1] .content_blocks[13].title must be a non-empty string
-
-## Source/content/ko/articles/how-does-ventilation-remove-indoor-moisture.json
-[2] .content_blocks[13].title must be a non-empty string
-
 ## （建置 / 輸出頁面）
-[3] article WHB-ZHTW-009-006 source S01 field source_type differs in ja
-[4] article WHB-ZHTW-009-006 source S02 field source_type differs in ja
-[5] article WHB-ZHTW-009-006 source S03 field source_type differs in ja
-[6] article WHB-ZHTW-009-006 source S01 field source_type differs in ko
-[7] article WHB-ZHTW-009-006 source S02 field source_type differs in ko
-[8] article WHB-ZHTW-009-006 source S03 field source_type differs in ko
-[9] article how-does-a-heat-pump-interact-with-house-airflow source S01 field source_type differs in ja
-[10] article how-does-a-heat-pump-interact-with-house-airflow source S02 field source_type differs in ja
-[11] article how-does-a-heat-pump-interact-with-house-airflow source S03 field source_type differs in ja
-[12] article how-does-a-heat-pump-interact-with-house-airflow source S01 field source_type differs in ko
-[13] article how-does-a-heat-pump-interact-with-house-airflow source S02 field source_type differs in ko
-[14] article how-does-a-heat-pump-interact-with-house-airflow source S03 field source_type differs in ko
-[15] must contain exactly one WebSite JSON-LD object
-    影響頁面：about/index.html, condensation/index.html, heat-airflow/index.html, moisture-humidity/index.html
+[1] article WHB-ZHTW-009-006 source S01 field source_type differs in ja
+[2] article WHB-ZHTW-009-006 source S02 field source_type differs in ja
+[3] article WHB-ZHTW-009-006 source S03 field source_type differs in ja
+[4] article WHB-ZHTW-009-006 source S01 field source_type differs in ko
+[5] article WHB-ZHTW-009-006 source S02 field source_type differs in ko
+[6] article WHB-ZHTW-009-006 source S03 field source_type differs in ko
+[7] must contain exactly one BreadcrumbList JSON-LD object
+    影響頁面：ja/index.html, ko/index.html, zh-tw/index.html
