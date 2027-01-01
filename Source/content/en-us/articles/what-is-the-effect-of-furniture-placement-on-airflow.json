@@ -1,0 +1,172 @@
+{
+  "content_id": "what-is-the-effect-of-furniture-placement-on-airflow",
+  "locale": "en-US",
+  "slug": "what-is-the-effect-of-furniture-placement-on-airflow",
+  "translation_of": "what-is-the-effect-of-furniture-placement-on-airflow",
+  "topic_id": "heat-airflow",
+  "seo_title": "How Furniture Placement Affects Indoor Airflow: Supply and Return Vents Explained",
+  "meta_description": "Furniture can obstruct or deflect conditioned air, changing indoor air mixing and temperature distribution. Learn how supply vents, return grilles, filters, and furniture layout interact.",
+  "h1": "How Does Furniture Placement Affect Airflow?",
+  "dek": "Sofas, beds, and tall cabinets can alter supply and return airflow paths. The extent depends on vent locations, furniture shape, and HVAC system design.",
+  "answer_first": "Furniture that blocks a supply vent or return grille can interfere with the path air takes into and out of a room. Large pieces can also deflect airflow and change local mixing and temperature distribution. However, uneven airflow may also be related to filters, ducts, or equipment settings, so furniture position alone cannot establish the cause.",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "Furniture that blocks supply vents or return grilles interferes with the designed airflow paths and changes the distribution of supply and return air in a room.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE Chapter 58 states that supply air diffusers and return grilles should remain unobstructed by furniture, building elements, or other obstacles; their location and operation affect room air distribution.",
+      "limitations": "The source describes room-air-distribution design principles but does not specify one clearance distance that applies to every vent, piece of furniture, and room."
+    },
+    {
+      "claim_id": "CL02",
+      "text": "Large furniture or tall cabinets can obstruct airflow, making air mixing and temperature distribution differ from the original design.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE explains that obstacles such as furniture, bookcases, and partitions can disrupt supply-air jets and room mixing, creating local stagnation or uneven temperature distribution.",
+      "limitations": "The source explains principles across different air-distribution systems; actual temperature differences in a particular room cannot be calculated from furniture dimensions alone."
+    },
+    {
+      "claim_id": "CL03",
+      "text": "Dust buildup on filters can also restrict system airflow, so furniture placement is not the only possible cause of uneven indoor airflow.",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The U.S. Department of Energy notes that dirty filters restrict airflow and increase the burden on heating systems, supporting filter condition as another factor to check when airflow is inadequate.",
+      "limitations": "The page provides general maintenance advice; the cause of airflow problems in a specific home cannot be determined from filter appearance or furniture placement alone."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "CHAPTER 58. ROOM AIR DISTRIBUTION",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/handbooks/A23/IP/A23_Ch58/a23_ch58_ip.aspx",
+      "source_type": "professional_association",
+      "supports": "The location and operation of supply diffusers and return grilles affect room airflow. They should not be obstructed by furniture, building components, or other obstacles.",
+      "limitations": "The chapter discusses engineering principles for room air distribution and does not prescribe a fixed clearance for all furniture arrangements.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "5 Tips to Help You Save on Energy Bills this Winter",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/articles/5-tips-help-you-save-energy-bills-winter",
+      "source_type": "government_agency",
+      "supports": "Dusty filters can reduce airflow and make the system work harder; filter maintenance is part of airflow management.",
+      "limitations": "The article provides general energy-saving advice. Filter replacement frequency should be adjusted according to equipment instructions, filter type, and actual condition.",
+      "accessed_at": "2027-01-01",
+      "published_at": "2023-12-07"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Sofas, beds, bookcases, and large storage cabinets are not merely interior-design elements; they can also change the path of conditioned air through a room. Furniture does not make air disappear, but it can block, deflect, or slow local airflow and alter the intended mixing pattern. The effect depends on the furniture's position and size relative to vents, room geometry, and system airflow."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "ASHRAE notes that the placement and operation of supply and return terminals, as well as obstructions, affect room air distribution."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "supply-return-obstruction",
+      "text": "What Is the Difference Between Blocking a Supply Vent and a Return Grille?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Supply vents deliver conditioned air into a room, while return grilles provide a path for air to flow back to the equipment or circulation system. If a sofa, bedside table, or heavy curtain blocks a supply vent, air may not spread as intended. If large furniture blocks a return grille, the return-air path may also be restricted. Either situation can cause air speed and temperature distribution to depart from the design conditions."
+    },
+    {
+      "type": "paragraph",
+      "text": "ASHRAE room-air-distribution guidance specifically cautions against blocking supply diffusers and return grilles with furniture or other obstacles. This does not mean every piece of furniture must be kept the same distance from every vent; required clearance should follow equipment instructions and observed airflow conditions."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "ASHRAE recommends keeping supply and return terminals unobstructed; it does not specify a universal clearance for all homes."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "furniture-shapes-airflow",
+      "text": "How Can Furniture Change Airflow in a Room?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "A high-back sofa or large cabinet can block a low-level supply outlet, concentrating airflow in front of the furniture or directing it along its edges.",
+        "If a bed is placed tightly against a wall and covers a floor supply vent, it may reduce the effective area through which supply air enters the room.",
+        "A tall cabinet placed between a supply vent and return grille may alter the circulation path, making some corners harder to mix.",
+        "Curtains, decorative covers, and rugs can also cover vents; make sure they do not obstruct airflow."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "These examples apply the principle that obstructing air terminals changes the airflow field. The specific effect depends on location and airflow rate."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "other-causes-of-poor-airflow",
+      "text": "Is Uneven Airflow Always Caused by Furniture?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Not necessarily. Dirty filters, leaking or crushed ducts, damper settings, fan condition, and differences in a home's heating and cooling loads can all affect airflow to individual rooms. The Department of Energy notes that dirty filters can reduce airflow and make the system work harder, so basic equipment maintenance should be considered before rearranging furniture."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "Department of Energy material supports the point that filter condition affects airflow; it does not establish the cause of a fault in any particular home."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Practical Checks",
+      "text": "First check that supply vents and return grilles are not directly covered by furniture, curtains, or other objects. Then observe room-temperature differences with doors open and closed. If significant differences remain, have a qualified technician inspect airflow and ductwork rather than relying on repeated furniture rearrangement."
+    },
+    {
+      "type": "paragraph",
+      "text": "The goal of furniture placement is not to make strong drafts noticeable everywhere in a room. It is to preserve the paths needed for supply and return air so that air can mix as intended by the system. Furniture layout, HVAC equipment, and room use should be considered together."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The airflow explanations and suggested observations are based on the cited ASHRAE, Department of Energy, and educational sources; they are not a substitute for on-site airflow testing."
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}
