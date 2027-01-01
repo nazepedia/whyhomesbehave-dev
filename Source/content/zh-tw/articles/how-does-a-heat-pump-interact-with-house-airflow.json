@@ -26,7 +26,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Pump Up Your Savings with Heat Pumps」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CL02",
@@ -35,7 +37,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Pump Up Your Savings with Heat Pumps」、「Consumer Central Air Conditioners and Heat Pumps」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CL03",
@@ -44,7 +48,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Consumer Central Air Conditioners and Heat Pumps」、「5 Tips to Help You Save on Energy Bills this Winter」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -56,7 +62,8 @@
       "source_type": "專業技術資料",
       "supports": "熱泵在不同季節把熱量移入或移出住宅；空氣源熱泵與無風管 mini-split 是常見類型。",
       "limitations": "文章為一般性介紹，沒有涵蓋每一種機型的風量、安裝與控制細節。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -66,7 +73,8 @@
       "source_type": "政府機關網頁",
       "supports": "住宅中央冷氣與熱泵可採用風管或無風管配置；部分分離式 mini-split／multi-split 系統不透過傳統風管向多個房間分配空氣。",
       "limitations": "頁面主要介紹住宅中央冷氣與熱泵的產品分類，不提供個別住宅的送回風量、風管配置或安裝品質判定。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -76,7 +84,8 @@
       "source_type": "專業技術資料",
       "supports": "髒污濾網可能降低氣流並增加系統負擔。",
       "limitations": "文章不是熱泵專屬的完整維修手冊；濾網保養方式應遵循設備廠商說明。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -179,7 +188,8 @@
         "觀察不同房間的溫度是否隨門窗開關、日照或使用時段改變。",
         "依設備說明檢查濾網，不要自行改裝風管或封閉設計要求的風口。",
         "若伴隨異常噪音、結霜、頻繁停機或長期無法達到設定狀態，請由合格技術人員檢查。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "callout",
@@ -202,6 +212,5 @@
   ],
   "related_articles": [],
   "related_topic_ids": [],
-  "robots": "inherit",
-  "risk_level": "GREEN"
+  "robots": "inherit"
 }
