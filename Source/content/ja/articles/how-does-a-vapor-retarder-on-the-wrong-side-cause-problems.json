@@ -57,7 +57,7 @@
       "title": "Vapor Barriers",
       "publisher": "美國能源部 Building Science Education",
       "url": "https://bsesc.energy.gov/energy-basics/vapor-barriers",
-      "source_type": "官方技術資料",
+      "source_type": "公的な技術資料",
       "supports": "空気バリアと防湿層の異なる機能、および水蒸気拡散に関する説明。",
       "limitations": "一般的な建築科学の解説であり、特定住宅の壁体検査や施工仕様ではありません。",
       "accessed_at": "2027-01-01",
@@ -68,7 +68,7 @@
       "title": "Understanding Vapor Retarders for Basements",
       "publisher": "美國能源部 Building Science Education",
       "url": "https://bsesc.energy.gov/energy-basics/understanding-vapor-retarders-basements",
-      "source_type": "官方技術資料",
+      "source_type": "公的な技術資料",
       "supports": "気候と壁体構成に応じて防湿層を設計する考え方。",
       "limitations": "地域別の法規、製品認証、個別の壁体解析は含みません。",
       "accessed_at": "2027-01-01",
@@ -79,7 +79,7 @@
       "title": "Building Enclosure: Building Science - Intro Moisture Flow",
       "publisher": "美國能源部 Building Science Education",
       "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
-      "source_type": "官方技術資料",
+      "source_type": "公的な技術資料",
       "supports": "気候と壁体構成に応じて防湿層を設計する考え方。",
       "limitations": "地域別の法規、製品認証、個別の壁体解析は含みません。",
       "accessed_at": "2027-01-01",
@@ -158,10 +158,10 @@
     {
       "type": "list",
       "items": [
-        "當地氣候及全年室內外溫濕度，而不只是最冷的一天。",
-        "外牆外側的覆面、雨屏、外飾材及其透濕能力。",
-        "保溫層的位置、種類，以及牆體是否能向一側或兩側乾燥。",
-        "雨水、地面水、空氣滲漏等其他水分來源；水氣緩阻層無法取代防雨與空氣密封。"
+        "地域の気候と、最も寒い日だけでなく年間を通じた室内外の温度・湿度。",
+        "外壁の外側にある下地材、通気層、外装材と、それぞれの透湿性。",
+        "断熱材の位置と種類、壁体が片側または両側へ乾燥できるかどうか。",
+        "雨水、地面からの水分、空気漏れなど、ほかの水分源。防湿層は雨水対策や気密処理の代わりにはなりません。"
       ],
       "claim_ids": [
         "C01",
@@ -177,7 +177,7 @@
         "S02",
         "S03"
       ],
-      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+      "text": "この段落で確認できる情報は、記載した出典に基づいています。実際の結果は、建物の構造、気候、設備条件によって異なります。"
     },
     {
       "type": "callout",
@@ -197,7 +197,7 @@
         "S03",
         "S02"
       ],
-      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+      "text": "この段落で確認できる情報は、記載した出典に基づいています。実際の結果は、建物の構造、気候、設備条件によって異なります。"
     }
   ],
   "related_articles": [

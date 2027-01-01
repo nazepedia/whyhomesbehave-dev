@@ -134,21 +134,21 @@
       "source_ids": [
         "S-THERM-NREL"
       ],
-      "text": "本段「玻璃尤其需要謹慎判讀。NREL 指出，玻璃在紅外線範圍具」的說明參照 Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+      "text": "“유리는 특히 신중하게 판독해야 합니다. NREL은 유리가 적외선 영역에서 뚜렷한 반사 특성을 가진다고 지적합니다”라는 설명은 Field Test Best Practices를 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후와 시공 세부 사항에 따라 달라집니다."
     },
     {
       "type": "heading",
       "level": 2,
       "id": "what-thermal-camera-cannot-prove",
-      "text": "측정 조건이 영상의 신뢰성을 좌우합니다"
+      "text": "열화상만으로 무엇을 입증할 수 없을까요?"
     },
     {
       "type": "list",
       "items": [
-        "不能只憑熱像圖判定牆體的 R 值或整面牆的實際熱損失量。",
-        "不能把冷色區直接當成漏風點；熱橋、隔熱不足、陰影和反射也可能造成溫度異常。",
-        "不能把熱像儀當成漏水或含水率測量儀器；潮濕區域可能因蒸發冷卻而顯得較冷，但仍需其他儀器確認。",
-        "不能忽略拍攝時的室內外溫差、風況、日照與表面材質。"
+        "열화상만으로 벽의 R값이나 벽 전체의 실제 열손실량을 판단할 수 없습니다.",
+        "차갑게 보이는 영역을 곧바로 공기 누출 지점이라고 단정해서는 안 됩니다. 열교, 단열 부족, 그늘과 반사도 온도 이상을 만들 수 있습니다.",
+        "열화상 카메라는 누수 탐지기나 함수율 측정기가 아닙니다. 젖은 부분은 증발 냉각 때문에 더 차갑게 보일 수 있지만 다른 측정 장비로 확인해야 합니다.",
+        "촬영 당시의 실내외 온도 차, 바람, 일사량과 표면 재료를 무시해서는 안 됩니다."
       ],
       "style": "unordered"
     },
@@ -158,7 +158,7 @@
         "S-THERM-DOE",
         "S-THERM-NREL"
       ],
-      "text": "本段「熱像圖不能單獨證明什麼？」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits、Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+      "text": "“열화상만으로 무엇을 입증할 수 없는가?”에 대한 설명은 미국 에너지부의 주택 에너지 개보수와 관련된 환경·안전 위험 시험 방법 및 프로토콜과 NREL의 Field Test Best Practices를 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후와 시공 세부 사항에 따라 달라집니다."
     },
     {
       "type": "callout",
@@ -171,7 +171,7 @@
       "source_ids": [
         "S-THERM-DOE"
       ],
-      "text": "本段「熱像圖不能單獨證明什麼？」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+      "text": "“열화상만으로 무엇을 입증할 수 없는가?”에 대한 설명은 미국 에너지부의 주택 에너지 개보수와 관련된 환경·안전 위험 시험 방법 및 프로토콜을 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후와 시공 세부 사항에 따라 달라집니다."
     },
     {
       "type": "heading",
@@ -181,7 +181,7 @@
     },
     {
       "type": "paragraph",
-      "text": "熱像儀適合用來發現值得進一步調查的溫度異常，而不是直接給出住宅熱損失的完整數值。可靠判讀需要合適的溫差、正確的操作方式，並以現場檢查或其他測試交叉確認。"
+      "text": "열화상 카메라는 추가 조사가 필요한 온도 이상을 찾는 데 적합하지만 주택의 열손실을 완전한 수치로 직접 제공하지는 않습니다. 신뢰할 수 있는 판독을 위해서는 충분한 온도 차, 올바른 사용 방법, 현장 점검이나 다른 시험을 통한 교차 확인이 필요합니다."
     },
     {
       "type": "source_note",
@@ -189,7 +189,7 @@
         "S-THERM-DOE",
         "S-THERM-NREL"
       ],
-      "text": "本段「熱像儀適合用來發現值得進一步調查的溫度異常，而不是直接給」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits、Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+      "text": "이 문단의 설명은 미국 에너지부의 주택 에너지 개보수와 관련된 환경·안전 위험 시험 방법 및 프로토콜과 NREL의 Field Test Best Practices를 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후와 시공 세부 사항에 따라 달라집니다."
     }
   ],
   "related_articles": [

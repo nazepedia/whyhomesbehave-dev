@@ -57,7 +57,7 @@
       "title": "Vapor Barriers",
       "publisher": "美國能源部 Building Science Education",
       "url": "https://bsesc.energy.gov/energy-basics/vapor-barriers",
-      "source_type": "官方技術資料",
+      "source_type": "공식 기술 자료",
       "supports": "기밀층과 방습층의 서로 다른 기능 및 수증기 확산에 관한 설명.",
       "limitations": "일반적인 건축 과학 설명이며 특정 주택의 벽체 검사나 시공 사양이 아닙니다.",
       "accessed_at": "2027-01-01",
@@ -68,7 +68,7 @@
       "title": "Understanding Vapor Retarders for Basements",
       "publisher": "美國能源部 Building Science Education",
       "url": "https://bsesc.energy.gov/energy-basics/understanding-vapor-retarders-basements",
-      "source_type": "官方技術資料",
+      "source_type": "공식 기술 자료",
       "supports": "기후와 벽체 구성에 맞춰 방습층을 설계하는 원칙.",
       "limitations": "지역별 법규, 제품 인증 또는 개별 벽체 분석은 포함하지 않습니다.",
       "accessed_at": "2027-01-01",
@@ -79,7 +79,7 @@
       "title": "Building Enclosure: Building Science - Intro Moisture Flow",
       "publisher": "美國能源部 Building Science Education",
       "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
-      "source_type": "官方技術資料",
+      "source_type": "공식 기술 자료",
       "supports": "기후와 벽체 구성에 맞춰 방습층을 설계하는 원칙.",
       "limitations": "지역별 법규, 제품 인증 또는 개별 벽체 분석은 포함하지 않습니다.",
       "accessed_at": "2027-01-01",
@@ -158,10 +158,10 @@
     {
       "type": "list",
       "items": [
-        "當地氣候及全年室內外溫濕度，而不只是最冷的一天。",
-        "外牆外側的覆面、雨屏、外飾材及其透濕能力。",
-        "保溫層的位置、種類，以及牆體是否能向一側或兩側乾燥。",
-        "雨水、地面水、空氣滲漏等其他水分來源；水氣緩阻層無法取代防雨與空氣密封。"
+        "지역 기후와 가장 추운 하루뿐 아니라 연중 실내외 온도 및 습도.",
+        "외벽 바깥쪽의 바탕재, 레인스크린, 외장재와 각 재료의 투습 성능.",
+        "단열재의 위치와 종류, 벽체가 한쪽 또는 양쪽 방향으로 건조될 수 있는지 여부.",
+        "빗물, 지면 수분, 공기 누출 등 다른 수분 발생원. 방습층은 빗물 차단이나 기밀 시공을 대신하지 못합니다."
       ],
       "claim_ids": [
         "C01",
@@ -177,7 +177,7 @@
         "S02",
         "S03"
       ],
-      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+      "text": "이 문단에서 확인할 수 있는 정보는 기재된 출처에 근거합니다. 실제 결과는 건물 구조, 기후와 설비 조건에 따라 달라집니다."
     },
     {
       "type": "callout",
@@ -197,7 +197,7 @@
         "S03",
         "S02"
       ],
-      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+      "text": "이 문단에서 확인할 수 있는 정보는 기재된 출처에 근거합니다. 실제 결과는 건물 구조, 기후와 설비 조건에 따라 달라집니다."
     }
   ],
   "related_articles": [
