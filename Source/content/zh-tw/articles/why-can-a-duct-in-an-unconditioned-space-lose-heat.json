@@ -89,7 +89,10 @@
       "limitations": "提供住宅層級原則說明，未針對特定屋齡或各別風管系統尺寸估算確定損耗百分比。",
       "accessed_at": "2027-01-01",
       "publisher": "美國能源部（U.S. Department of Energy, DOE）",
-      "published_at": ""
+      "published_at": "",
+      "claim_ids": [
+        "CLM-01"
+      ]
     },
     {
       "source_id": "SRC-02",
@@ -100,7 +103,12 @@
       "limitations": "主要依據美國常見中央風管住宅型態，若是無風管分離式系統，則不適用相同管道漏氣模式（但仍需留意冷媒管保溫與結露）。",
       "accessed_at": "2027-01-01",
       "publisher": "美國環保署／能源部（U.S. EPA / DOE ENERGY STAR）",
-      "published_at": ""
+      "published_at": "",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-04",
+        "CLM-05"
+      ]
     },
     {
       "source_id": "SRC-03",
@@ -111,7 +119,13 @@
       "limitations": "涉及北美氣候區與建築規範建議，現場檢修與改造仍須結合當地法規與系統實際空間條件評估。",
       "accessed_at": "2027-01-01",
       "publisher": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
-      "published_at": ""
+      "published_at": "",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ]
     },
     {
       "source_id": "SRC-04",
@@ -122,7 +136,11 @@
       "limitations": "工程手冊偏向理想化與標準計算框架，實際老化膠帶、彎折軟管與施工缺漏須透過現場測試才能掌握。",
       "accessed_at": "2027-01-01",
       "publisher": "美國冷凍空調工程師學會（ASHRAE）",
-      "published_at": ""
+      "published_at": "",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-03"
+      ]
     }
   ],
   "content_blocks": [
