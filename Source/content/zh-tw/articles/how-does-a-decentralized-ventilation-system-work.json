@@ -55,7 +55,7 @@
     {
       "source_id": "S-VENT-ASHRAE-RECOVERY",
       "title": "Air-to-Air Energy Recovery Equipment",
-      "publisher": "ASHRAE Handbook",
+      "publisher": "ASHRAE",
       "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx",
       "supports": "說明無風管、房間式分散通風設備可使用單一蓄熱芯，透過交替排氣與送氣來儲存和釋放熱量，並由多台設備同步運作。",
       "limitations": "章節描述一類設備配置，市售分散式通風系統也可能採用不同核心、風機與控制架構。",
@@ -65,8 +65,8 @@
     },
     {
       "source_id": "S-VENT-ASHRAE-LOCAL",
-      "title": "Ventilation and Infiltration",
-      "publisher": "ASHRAE Handbook",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 16: Ventilation and Infiltration",
+      "publisher": "ASHRAE",
       "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx",
       "supports": "說明分散式通風可以直接為個別住宅或空間送入室外空氣、排出室內空氣；HRV/ERV 型式可同時回收部分熱能與潛熱。",
       "limitations": "章節涵蓋多種住宅與集合住宅配置，實際設備性能取決於型號、安裝、控制與維護。",
