@@ -3110,6 +3110,8 @@ def main() -> None:
                 home_template,
                 {
                     "EYEBROW": esc(home["eyebrow"]),
+                    "HOME_TOPICS_LABEL": esc(chrome["home_topics_label"]),
+                    "HOME_FIELD_NOTES_LABEL": esc(chrome["home_field_notes_label"]),
                     "H1": esc(home["h1"]),
                     "TAGLINE": esc(tagline),
                     "LEAD": esc(home["lead"]),
@@ -3231,6 +3233,10 @@ def main() -> None:
                     topic_template,
                     {
                         "BREADCRUMB": breadcrumb,
+                        "TOPIC_SCOPE_LABEL": esc(chrome["topic_scope_label"]),
+                        "TOPIC_QUESTIONS_LABEL": esc(chrome["topic_questions_label"]),
+                        "TOPIC_COMPARISON_LABEL": esc(chrome["topic_comparison_label"]),
+                        "TOPIC_EDITORIAL_METHOD_LABEL": esc(chrome["topic_editorial_method_label"]),
                         "EYEBROW": esc(topic["eyebrow"]),
                         "H1": esc(topic["h1"]),
                         "LEAD": esc(topic["lead"]),
@@ -3248,7 +3254,7 @@ def main() -> None:
                         "TABLE_INTRO": esc(topic["table_intro"]),
                         "TABLE_CAPTION": esc(topic["table_caption"]),
                         "TABLE": html_table(topic),
-                        "EDITORIAL_METHOD": "編輯方法" if code == "zh-TW" else "Editorial method",
+                        "EDITORIAL_METHOD": esc(chrome["topic_editorial_method_label"]),
                         "SELECTION_TITLE": esc(topic["selection_title"]),
                         "SELECTION": html_paragraphs(topic["selection"]),
                         "LIMITS_TITLE": esc(topic["limits_title"]),
