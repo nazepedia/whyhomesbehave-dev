@@ -25,9 +25,19 @@
       "html_lang": "ja",
       "og_locale": "ja_JP",
       "path": "/ja/",
-      "button": "JA",
+      "button": "日本語",
       "native_name": "日本語",
-      "enabled": false,
+      "enabled": true,
+      "primary": false
+    },
+    {
+      "code": "ko",
+      "html_lang": "ko",
+      "og_locale": "ko_KR",
+      "path": "/ko/",
+      "button": "한국어",
+      "native_name": "한국어",
+      "enabled": true,
       "primary": false
     }
   ]

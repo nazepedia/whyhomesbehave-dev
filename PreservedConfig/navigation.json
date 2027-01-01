@@ -33,6 +33,40 @@
       "label": "熱與氣流"
     }
   ],
+  "ja": [
+    {
+      "id": "moisture",
+      "slug": "moisture-humidity",
+      "label": "湿気と湿度"
+    },
+    {
+      "id": "condensation",
+      "slug": "condensation",
+      "label": "結露"
+    },
+    {
+      "id": "heat-airflow",
+      "slug": "heat-airflow",
+      "label": "熱と空気の流れ"
+    }
+  ],
+  "ko": [
+    {
+      "id": "moisture",
+      "slug": "moisture-humidity",
+      "label": "습기와 습도"
+    },
+    {
+      "id": "condensation",
+      "slug": "condensation",
+      "label": "결로"
+    },
+    {
+      "id": "heat-airflow",
+      "slug": "heat-airflow",
+      "label": "열과 공기 흐름"
+    }
+  ],
   "footer": {
     "en-US": {
       "id": "about",
@@ -43,6 +77,16 @@
       "id": "about",
       "slug": "about",
       "label": "關於本站"
+    },
+    "ja": {
+      "id": "about",
+      "slug": "about",
+      "label": "このサイトについて"
+    },
+    "ko": {
+      "id": "about",
+      "slug": "about",
+      "label": "사이트 소개"
     }
   }
 }
