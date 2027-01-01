@@ -815,13 +815,421 @@
     "hash": "f05cf2cd65a693401062d449c2fbf3b31d6ecdab4d749ee7e53b4df3b7d35d69",
     "lastmod": "2027-01-01"
   },
+  "https://why-homes-behave.pages.dev/ja/": {
+    "hash": "c3bd664bdb8dbeaa44dfa70e6c8b9db339b812afbd7afc5ab033a1a5936aed71",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/about/": {
+    "hash": "0617aeb6fdda0bacae2de94acb9ba35462a4513105f6e743f13b9cac278e8878",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/can-adding-insulation-make-moisture-problems-worse/": {
+    "hash": "e52a7318d039545db5801b7a3e5e564a76b34f2c3cb2e2f7d2c9a60c54b2aea2",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/can-condensation-lead-to-mold-growth/": {
+    "hash": "e30451eab7993722fb1b2e083327b23e4f0cc127b37200760ff13c228747ba44",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/does-wiping-condensation-solve-a-wet-window/": {
+    "hash": "66b46272045813f6104539baa69affab0a5ba4a36044bb5f6b6c401e979efff6",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-can-air-leaks-carry-moisture-into-an-attic/": {
+    "hash": "47f8f36e1bea3c296a23aff673fbefae33e4a94f9258d63f59cd947f31b49c33",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-can-crawl-space-air-reach-the-rooms-above/": {
+    "hash": "ae47f6a5b65e0a1ca30ea8fdd52d1a8827a764e859ccf17d0df536395ca05c25",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-do-everyday-activities-add-water-vapor/": {
+    "hash": "c33ce7cb8a02e16e94a1c3057bb894ac6d54ffa9d20624baf3178cf2c6358a05",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-do-houseplants-affect-indoor-humidity/": {
+    "hash": "8929df81228005d7b891f76992cc2de0790d3973de760b7dba58dde0c585f85b",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-do-thermal-curtains-change-window-surface-temperature/": {
+    "hash": "b5686495344b7cd06e84e25230a486cdd5b6b422ac5eb7a4ffca0e2a4a55006d",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-do-window-treatments-affect-condensation/": {
+    "hash": "f7152e8b21f966f73b6ce50d8e8c55819d8436eb49491784960fe97d92635629",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-a-ceiling-fan-change-perceived-temperature/": {
+    "hash": "3a3f2620a0ef1a43f932fbd8916f8582109795c2fcf06c4e6a22081465a39407",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-a-clothes-dryer-vent-affect-indoor-air/": {
+    "hash": "a09769932bd650a5cee4979b1688fa85c55293a4ed4d213dd16c9db7e8aeb55f",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-a-cool-roof-change-attic-heat/": {
+    "hash": "45006e4b645a5ebf9ba7aedea27ea7b9b507bcb1244bb9273e8e4d40add5237f",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-a-decentralized-ventilation-system-work/": {
+    "hash": "508cccb4c08dab95d893004163091fac7b503667b012e17e1840da504c65e60c",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-a-dehumidifier-affect-window-condensation/": {
+    "hash": "50daf1a3d18654a327972610165ab5fce75f6a8b72a161407bf607e14507af50",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-a-dehumidifier-remove-water-from-air/": {
+    "hash": "f5d2b09594130204b69b16ed7174ab6c103379d426dcabd61b8e8029252ccb48",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-a-heat-pump-interact-with-house-airflow/": {
+    "hash": "ea779aecc7e0f64fed36664455fe29b6ab3ba887c0d6ced1d135a877cefe8e85",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-a-heat-recovery-ventilator-affect-condensation/": {
+    "hash": "dba6382e8ba49942e8deccef1eace6e41f61f751761f6ed7663a6b27ae9c7da9",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-a-sump-pump-affect-basement-moisture/": {
+    "hash": "b1ccb1abc4d140ac518b1d9afcc3a030e202c15a301e3bc5719cb30fea552ff8",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-a-thermal-camera-reveal-heat-loss/": {
+    "hash": "b0d554f7fe27fc3eb73eca6d3f8e44ead8f3c032e3f391436b411865e0c6d114",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-a-vapor-retarder-on-the-wrong-side-cause-problems/": {
+    "hash": "6abff3a193fb0b9d071ed0554b645a6581947a3e788dafc6b2690726cb9981e2",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-a-whole-house-dehumidifier-differ-from-a-portable-one/": {
+    "hash": "f28f90212205dec2ece7badc06395364271de77afe0ee4fb141b611843e4735d",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-air-leakage-at-electrical-outlets-affect-comfort/": {
+    "hash": "b084e686b1577cb8172222808bd04530106efd6a50d2a7fe07822d155dd3d8b5",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-air-sealing-affect-condensation-on-windows/": {
+    "hash": "18901c09e351ef122e5259813d8c5b14f06ae26505c297e4896085660d830e91",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-cooking-with-a-lid-change-moisture-release/": {
+    "hash": "075086fc6634fb4c2d8db79e09ebd3612dd948ea56d0085c3ee6b492ab218eb5",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-double-glazing-change-condensation-risk/": {
+    "hash": "998a1dd4f34149c80ef036c23a027c5a0d98964be12bf914d2a0a151fdb64651",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-exterior-insulation-change-interior-condensation-risk/": {
+    "hash": "b615c9edc64431f3939d3a75831e1514b6af86d5599d4083da1eaa1f112ce088",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-exterior-shading-affect-indoor-heat/": {
+    "hash": "b210291cb7540d8feb987192da3aad7b7e03bf5edbf9a7d806526e0057740cac",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-indoor-air-temperature-affect-window-condensation/": {
+    "hash": "28257afebfb7043f856e5057093bfc67844de02cc5b904b79fc1811a6d340b81",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-insulation-in-a-wall-change-heat-flow/": {
+    "hash": "568262fc41cbf8cb427de2e05f460ecb0b90618633cb3b60f3a52a77047bd59d",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-relative-humidity-change-with-temperature/": {
+    "hash": "907d974a39451829a648e4d910b3ebbb442f94cc3f6c60156281fdca1b051349",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-ventilation-remove-indoor-moisture/": {
+    "hash": "098ba23c8990b9719e4fb92e04e96eb0228ee1c21210990f7576ccdb9bf5708e",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-does-wind-affect-heat-loss-from-a-house/": {
+    "hash": "443329cf2aa97349c472ebc8c3e7afb391c279b05d2e5cdefb3dcd9b25c17b54",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-is-condensation-different-from-a-water-leak/": {
+    "hash": "fb8d28d51bc8fd2c5fa2a9ab3bb732e98fd7a8db528cbb31de108d2f7cf9bfc6",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/how-is-whole-house-ventilation-different-from-a-window/": {
+    "hash": "099070be8a65ab4714a50e7148d7d760cfe47ca2835c40823104caf40b6764f0",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/what-is-wind-washing-in-an-attic/": {
+    "hash": "4f45146b3d872f3c7a1b8515f0ad4dac5016e0fec12c386c0543cfa387b4b42c",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/why-an-outdoor-dew-point-chart-is-not-an-indoor-target/": {
+    "hash": "63f5c653ec52ff90f40aef5f67aa599626fb6fc82782ee6f673caa0532175501",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/why-can-a-closed-closet-stay-colder-than-the-room/": {
+    "hash": "0adff8e967f6a85c4e1a6ff2d50a7d79b724b017ecb8d8045e041a8aaa9c7a30",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/why-can-a-closed-interior-door-leave-a-colder-room/": {
+    "hash": "062abd3246560eb5bcd8beaa609c369fd19d66166421cc3b13a80407f51b8592",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/why-can-an-improperly-vented-appliance-add-water-vapor/": {
+    "hash": "b194c02e228ecd8d1da0e97d573c70c67bacf72eebbc430e0f6e9a02d6a348a4",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/why-can-an-uninsulated-slab-collect-condensation/": {
+    "hash": "4488fce7a334985ebb56dfbaf9a6a0f0bd8548fea26122ea5cbe54fb797d50f4",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/why-can-summer-drive-water-vapor-inward/": {
+    "hash": "c79d6f54000155e9b4e696a4441f4e09ac7fd604366d00e3bbb3a0fcdb2e0b11",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/why-do-storm-windows-keep-interior-glass-warmer/": {
+    "hash": "6071693d4db07c1b198af6029ea37040acc9c48f7118cdf8a76d5b7a6383e5e3",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/why-does-caulking-around-a-window-change-interior-glass-temperature/": {
+    "hash": "3e0156c6db58b1229a148a37b62a99bceb4e96574d53d9d744ef149515a76e58",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/why-does-colder-weather-lower-the-humidity-a-window-can-tolerate/": {
+    "hash": "046202fb0c716671764132aac837c43f2fe87ace26211385d57f6df53c661fdd",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/why-does-raising-surface-temperature-reduce-condensation/": {
+    "hash": "b6229fd5810431bd1aa425d3f4516f2496d5d0b12a01c14ceb6c30ae18959dc8",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/articles/why-must-bath-and-kitchen-fans-not-dump-air-into-the-attic/": {
+    "hash": "8fc0cf979bb40c06cc7de13f918690da894ebf73dda315a5adf4baa655003103",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/condensation/": {
+    "hash": "26200562c62805204c624c5b1f4d04cd8e2a6b2c23c06861c9904b06dfc113d4",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/heat-airflow/": {
+    "hash": "f1c0d2659a1878418f1b550fbe360d9344386c5f01cda6efdca99dd8f9aec0f2",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ja/moisture-humidity/": {
+    "hash": "d34de0e0bdb8fcc8236ae3303dafd818b9a18bcac11d315d82f2790fb65039e6",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/": {
+    "hash": "d59060b4d574ec3f31346094feebee1237984c8a5fe01edf7602eed6d35ea176",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/about/": {
+    "hash": "1d5763374ba9507960705ffa3df54703f3b3fe4b615db1cd0feeda19e2b8b7d5",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/can-adding-insulation-make-moisture-problems-worse/": {
+    "hash": "294614405745f44cfc50b71612b62677d3f208e546737ed40669835650916ba7",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/can-condensation-lead-to-mold-growth/": {
+    "hash": "49aa1675f1ddd42bad2be18399a768218e13b98886a4e046d4e515dc55a9bb93",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/does-wiping-condensation-solve-a-wet-window/": {
+    "hash": "e60441a9bf70787ea81066486a52a1e24f294455755132c096a97a0e288da74c",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-can-air-leaks-carry-moisture-into-an-attic/": {
+    "hash": "20df5abe4feb13b03e217688e2347081f6a0c25194f9bc485d6c3774b9eba503",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-can-crawl-space-air-reach-the-rooms-above/": {
+    "hash": "34f91b8dc9d03a5cf1ac7c92988d11643b35b7c1b8616f97378d09c68eae984c",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-do-everyday-activities-add-water-vapor/": {
+    "hash": "50cc665e8ee030e05fd65e31aa17703b9a290365dce0ae85df28e61847539b37",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-do-houseplants-affect-indoor-humidity/": {
+    "hash": "45fe707adc8f7597ae70618ec1a50cd00a6d9b9ce4afd05625650cb63699cc6d",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-do-thermal-curtains-change-window-surface-temperature/": {
+    "hash": "5fd877c73e8c0d56b7fe81a4209f0803047ec23ce43e90471ca886758231c345",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-do-window-treatments-affect-condensation/": {
+    "hash": "293d66b985d4a05d9fb025babb3915b4412bae16f0c7848bb40ebce18284bc8e",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-a-ceiling-fan-change-perceived-temperature/": {
+    "hash": "ac33b5bc9880737a734cbea23c8b96a0f654742ce5cba97d987ebe2908595385",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-a-clothes-dryer-vent-affect-indoor-air/": {
+    "hash": "b4e6a452a6fdcc04ff3718c420d8879a810002445a0b32c55b1913b28560b9e6",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-a-cool-roof-change-attic-heat/": {
+    "hash": "15e2a88a9c2414251f6808a2176d43ef5e9340d91aca8c22a6bebfcbb79cbaf8",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-a-decentralized-ventilation-system-work/": {
+    "hash": "c2140d0def900cbafab6db9912dad2382839d5482eef12196f1b32c17e32685c",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-a-dehumidifier-affect-window-condensation/": {
+    "hash": "f95aa4a006f99dc1c041fa826a326e41f64f3ce0a5195e1affc26f98853725de",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-a-dehumidifier-remove-water-from-air/": {
+    "hash": "a81d0aaa15dca474c832cf6bac7bdaaa737955a2d9ebfa34610f79d4a73a73f6",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-a-heat-pump-interact-with-house-airflow/": {
+    "hash": "d974ba225744c36f5b1201f7a8f069ab204c6b24f6cd191bff6a57e1a605d595",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-a-heat-recovery-ventilator-affect-condensation/": {
+    "hash": "0f6fdbadfb63aace589b5f4da4dd8e7582ef32499b0dd21b273743487a76dd16",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-a-sump-pump-affect-basement-moisture/": {
+    "hash": "e593eddfc1f69da9117373ded338c4e6c733a8ed2eea55af28ea02daefe217ae",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-a-thermal-camera-reveal-heat-loss/": {
+    "hash": "d0dbfc7ec01ab21ce888d51636c04306b866b8a724607846406252286711dfc0",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-a-vapor-retarder-on-the-wrong-side-cause-problems/": {
+    "hash": "03f4cf76c87e2b170f8ba604972b7ffb80f1a6dc1620d7cda7617cfd22e00cd1",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-a-whole-house-dehumidifier-differ-from-a-portable-one/": {
+    "hash": "3f3f77eeee5806247ef629e4ad488569c0ac87f1a1b183f353ece586139afc10",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-air-leakage-at-electrical-outlets-affect-comfort/": {
+    "hash": "afe13c381f74715161e8233278d36b88a92c09f2f4178c61ec1225316b775c40",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-air-sealing-affect-condensation-on-windows/": {
+    "hash": "d544c1ae6dc93987a86c6e46d3ac2f46afd3f43516581457be055722ad611d84",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-cooking-with-a-lid-change-moisture-release/": {
+    "hash": "3fb52f6e524dae55e50109c59048defb67ac39223e2d424e5850de15c9a6aa5b",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-double-glazing-change-condensation-risk/": {
+    "hash": "264bb022c6805a5ee81f604d179603688858b6bd7a5c3a1e848a5f46808816d7",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-exterior-insulation-change-interior-condensation-risk/": {
+    "hash": "218168dbe5f68a2375f2f365a39f27daad7f0abe29239822e926914aef37a289",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-exterior-shading-affect-indoor-heat/": {
+    "hash": "9c0c88eed9d42b21f47f509ff25f0180d59b905587714e2eadc11bd59f539665",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-indoor-air-temperature-affect-window-condensation/": {
+    "hash": "9b641b6be9d80cd85ab9810c9cbbc5775431cb20dd6fc461519cf1b0ee15aa15",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-insulation-in-a-wall-change-heat-flow/": {
+    "hash": "b40a828d62ef7b0270cb677559815b267c4b29640c27fd1508b98bac7e3942f0",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-relative-humidity-change-with-temperature/": {
+    "hash": "3e9f60d8dac94d074fbafdd819f468f85a75295cac656005105062b8b1781338",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-ventilation-remove-indoor-moisture/": {
+    "hash": "3000eb8d40676340db58f947669931deac6bbb224dbd98703d6ec469b68a9fb0",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-does-wind-affect-heat-loss-from-a-house/": {
+    "hash": "82d56cd76a007d4b7186947294415a4f29e55ae4578e0647747d261e064ad940",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-is-condensation-different-from-a-water-leak/": {
+    "hash": "0b509c0708ea30928d61845f5a61ce8a5388709481bdc5994b46901af841fec1",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/how-is-whole-house-ventilation-different-from-a-window/": {
+    "hash": "84d08f59a8c6b34c4985e67781c1c5f9204d6d060567ec3eb244aece1e3709d9",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/what-is-wind-washing-in-an-attic/": {
+    "hash": "66370619b476f15dcdbf8d4bf9f7f0468225e1248bf6ecd8ac524fb41730c97b",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/why-an-outdoor-dew-point-chart-is-not-an-indoor-target/": {
+    "hash": "dc886b7d83b117af712f0f2e9b29c3ad72b455105b0cad83d3d43eeffec3f601",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/why-can-a-closed-closet-stay-colder-than-the-room/": {
+    "hash": "0791400746eed4c7b0e7bb56189ce25c3b7f56e74ae93fbc4cbf6c905ed9b346",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/why-can-a-closed-interior-door-leave-a-colder-room/": {
+    "hash": "91d2baaffe5b9ca8e94b6c792858d84842c79ec0c599af2d186390ba10bfdb98",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/why-can-an-improperly-vented-appliance-add-water-vapor/": {
+    "hash": "ca4039e17e4e32026f247ea18f6a2851c94cb5e2b2f229e3268800e145ec841b",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/why-can-an-uninsulated-slab-collect-condensation/": {
+    "hash": "527d393a58e372b2b6d9d536a5a83db11fdedbb313b0e6325ea878b2362106a9",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/why-can-summer-drive-water-vapor-inward/": {
+    "hash": "8d8a4e5f1002cf083e6d9d7b1ad3425aa4ff4dcf24140c84a8ccaff0c3fb737f",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/why-do-storm-windows-keep-interior-glass-warmer/": {
+    "hash": "12595f4e544b29f224c6aaa5b836255dd4360156edcc41f3511b1eb9d1536bac",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/why-does-caulking-around-a-window-change-interior-glass-temperature/": {
+    "hash": "a460e16a7911d9f3a6762bfbbb9841dc01cdd34ce487d9be645b618f8c94a670",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/why-does-colder-weather-lower-the-humidity-a-window-can-tolerate/": {
+    "hash": "7c4da2d7b5a505edca4350aa9ed62ebb1422bdf85ad603c76ae0fd69d34f2ecb",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/why-does-raising-surface-temperature-reduce-condensation/": {
+    "hash": "2daa246247c7494786eb6d7f7213d61363a31ba5385c12647e4f32f80e36a526",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/articles/why-must-bath-and-kitchen-fans-not-dump-air-into-the-attic/": {
+    "hash": "ad71f15e44d3a5e04c57c94f45b70df25b6d299504ef1e2fa0e2efaefbe017a8",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/condensation/": {
+    "hash": "6565548be4087e7438fa309ef4975859913e91f69ab579dc487c597dd0a7428c",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/heat-airflow/": {
+    "hash": "d49cb1e57d08b959acb9b631f3cbd6aab0571734ae463c1654288abd5f243e42",
+    "lastmod": "2027-01-02"
+  },
+  "https://why-homes-behave.pages.dev/ko/moisture-humidity/": {
+    "hash": "bc27b155d3f0f2548a225086bf05ad418b9247e339679fd063a0dc000d60d284",
+    "lastmod": "2027-01-02"
+  },
   "https://why-homes-behave.pages.dev/moisture-humidity/": {
     "hash": "e2b98aa6e2fd6a3cd5895557e831d85a72a596e70e3ad76887b46288f730dc8d",
     "lastmod": "2027-01-01"
   },
   "https://why-homes-behave.pages.dev/zh-tw/": {
-    "hash": "2f46228d6efda9694cc8d137c3d70e1ae7733731a38da088bf217effb29e1458",
-    "lastmod": "2027-01-01"
+    "hash": "e304868bbc8a1d3c81803f01d1f8680d25ca5d8d41960e3e48fff9040dd63107",
+    "lastmod": "2027-01-02"
   },
   "https://why-homes-behave.pages.dev/zh-tw/about/": {
     "hash": "173b240ed1a9dd013e58df2ff6fb208444c88eb269f53b3fbd06a5cef06f2417",
@@ -864,8 +1272,8 @@
     "lastmod": "2027-01-01"
   },
   "https://why-homes-behave.pages.dev/zh-tw/articles/how-does-a-ceiling-fan-change-perceived-temperature/": {
-    "hash": "dcf950d385c50abc84f760666c4fc4e5f8f9b7ceed86a5e195848f58401185e4",
-    "lastmod": "2027-01-01"
+    "hash": "9b0d81a33255309344776ca1f1055f6f955f9e3de48354368137fb55e7124d96",
+    "lastmod": "2027-01-02"
   },
   "https://why-homes-behave.pages.dev/zh-tw/articles/how-does-a-clothes-dryer-vent-affect-indoor-air/": {
     "hash": "e70d779692301403ad2b0297d1df1dc39829aaf02e3666ec8da68178c4bff345",
@@ -952,8 +1360,8 @@
     "lastmod": "2027-01-01"
   },
   "https://why-homes-behave.pages.dev/zh-tw/articles/how-does-solar-gain-through-windows-affect-room-temperature/": {
-    "hash": "79aa67f61e986e6a4d4042d3c8d86ae5c780483b06b2b4de1ece207b893e3077",
-    "lastmod": "2027-01-01"
+    "hash": "485f00748de5e7b1f6ca51bc4f4777c8aa4b2bed48d43b7503244f9863d3713e",
+    "lastmod": "2027-01-02"
   },
   "https://why-homes-behave.pages.dev/zh-tw/articles/how-does-ventilation-remove-indoor-moisture/": {
     "hash": "419a04dfd0686d9967bd9e548d60ebee1e36ae8014720991732bdecdc75c4a0d",
@@ -1232,8 +1640,8 @@
     "lastmod": "2027-01-01"
   },
   "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-a-house-with-good-insulation-still-feel-cold/": {
-    "hash": "5e229594552f3599022514f55f8faba898e0a21a74232750c60114b787a1de92",
-    "lastmod": "2027-01-01"
+    "hash": "5715ca5e7cf346b48072edc99c891a4e20d124d1876049ee84c99bc5648df6c9",
+    "lastmod": "2027-01-02"
   },
   "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-a-humidifier-and-wet-windows-happen-together/": {
     "hash": "ad19df13d029d3b58d148305bd50024245f4ab7969a45b930f434cc158251c68",
@@ -1372,8 +1780,8 @@
     "lastmod": "2027-01-01"
   },
   "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-an-upstairs-bedroom-be-hotter-at-night/": {
-    "hash": "f84d17ff5b431eba0a5048b92fb6d5aee71a6521a0312b19c3ef4928a49d8f1e",
-    "lastmod": "2027-01-01"
+    "hash": "d57708dd8a48672cafb57196da739d893c677f8292b8729cce8714551b68c8f9",
+    "lastmod": "2027-01-02"
   },
   "https://why-homes-behave.pages.dev/zh-tw/articles/why-can-carpet-make-a-basement-slab-colder-and-wetter/": {
     "hash": "10c25405d63ad229329f305ca632a1c582ab8d80d01410f5ed16e7f2c1f22c23",
@@ -1628,15 +2036,15 @@
     "lastmod": "2026-12-31"
   },
   "https://why-homes-behave.pages.dev/zh-tw/condensation/": {
-    "hash": "a4f20c747f050cc954802e46e4ffc10f8a3ddd7cad913b697f7a1d4eb4399da3",
-    "lastmod": "2027-01-01"
+    "hash": "9c3ff35c43654115c90291ff265d5fca82ca13d791303399c97a61d535ce66f9",
+    "lastmod": "2027-01-02"
   },
   "https://why-homes-behave.pages.dev/zh-tw/heat-airflow/": {
-    "hash": "44109ebc0ca41c8b6b3af0b0ff4660bf8c42d74012c6b7eea21a70a3016f217a",
-    "lastmod": "2027-01-01"
+    "hash": "a0fd03ce16911b35f9ebdffe41c1f0b5c9400c166c9e98dfbc01dac15027700c",
+    "lastmod": "2027-01-02"
   },
   "https://why-homes-behave.pages.dev/zh-tw/moisture-humidity/": {
-    "hash": "a41dd579eed8f0339ecc0f2ebbdb56a8f129d229a0cffd7cee6a980cc8dc07f4",
-    "lastmod": "2027-01-01"
+    "hash": "9ccd8e1c0d194c1d4bc8b826babbf49d371c9578c7c21cf1fe1a300e38edbeb5",
+    "lastmod": "2027-01-02"
   }
 }
