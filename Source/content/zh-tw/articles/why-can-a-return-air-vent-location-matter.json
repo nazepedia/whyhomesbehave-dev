@@ -310,9 +310,7 @@
     "why-can-a-house-feel-drafty-even-when-windows-are-closed"
   ],
   "related_topic_ids": [
-    "hvac-distribution",
-    "ventilation-iaq",
-    "indoor-comfort"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }
