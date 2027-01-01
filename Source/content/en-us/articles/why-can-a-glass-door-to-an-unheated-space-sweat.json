@@ -1,0 +1,249 @@
+{
+  "content_id": "whb-zh-why-can-a-glass-door-to-an-unheated-space-sweat",
+  "locale": "en-US",
+  "slug": "why-can-a-glass-door-to-an-unheated-space-sweat",
+  "translation_of": "whb-zh-why-can-a-glass-door-to-an-unheated-space-sweat",
+  "topic_id": "condensation",
+  "seo_title": "Why Does a Glass Door to an Unheated Space Sweat? Dew Point and Cold Surfaces",
+  "meta_description": "A glass door leading to an unheated space may have a colder interior-facing surface because the space on the other side is cooler. Droplets may form when the surface falls below the indoor dew point.",
+  "h1": "Why Does a Glass Door to an Unheated Space Sweat?",
+  "dek": "A glass door leading to an unheated space may be colder than interior walls. When warm, humid indoor air contacts the interior side of glass below the dew point, droplets may form. The glass edges, frame, and metal hardware may also create localized cold spots, so droplets often appear first in specific locations.",
+  "answer_first": "Whether a glass door sweats depends on the temperature difference between the two sides, the thermal performance of the glass and frame, the indoor dew point, and local airflow. Droplets may indicate condensation, but if water enters through frame joints or from above, seals and rainwater intrusion should also be checked.",
+  "claim_ids": [
+    "C09-01",
+    "C09-02",
+    "C09-03",
+    "C09-04"
+  ],
+  "source_ids": [
+    "ASHRAE16",
+    "NWS_DEW",
+    "ENERGYSTAR",
+    "DOE_VENT",
+    "EPA_MOISTURE"
+  ],
+  "claims": [
+    {
+      "claim_id": "C09-01",
+      "text": "The interior-facing surface of a glass door leading to a colder space may fall below the dew point of indoor air, resulting in surface condensation.",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited sources explain that window surfaces below the dew point can develop condensation and that metal frames and other highly conductive components may create localized cold spots. They also provide the basic definition of dew point, which explains why condensation can form when a glass surface falls below it.",
+      "limitations": "Source limitations: The chapter uses ordinary windows as examples and does not test every type of glass door leading to a storage room, garage, or entryway. It also does not provide performance data for residential glass doors or frames. This claim therefore applies only under the conditions described in the sources and is not necessarily true for every home or site."
+    },
+    {
+      "claim_id": "C09-02",
+      "text": "Glass edges, door frames, and metal frames without thermal breaks may create localized cold surfaces, causing condensation to concentrate in particular areas.",
+      "source_ids": [
+        "ASHRAE16"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited source explains that window surfaces below the dew point can develop condensation and that metal frames and other highly conductive components may create localized cold spots.",
+      "limitations": "Source limitation: The chapter uses ordinary windows as examples and does not test every type of glass door leading to a storage room, garage, or entryway. This claim therefore applies only under the conditions described in the source and is not necessarily true for every home or site."
+    },
+    {
+      "claim_id": "C09-03",
+      "text": "Door and window installation, insulation between the frame and opening, and control of air leakage all affect thermal and airflow conditions around doors and windows.",
+      "source_ids": [
+        "ENERGYSTAR",
+        "DOE_VENT"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited sources explain door and window installation, insulation around the frame opening, air leakage, and condensation on interior surfaces. They also explain that humid air contacting cold surfaces through uncontrolled airflow paths may cause condensation, and discuss the role of sealing those paths in the building enclosure.",
+      "limitations": "Source limitations: This is a U.S. product-selection and installation guide, not an on-site inspection standard for a specific door type. The guide discusses whole-house ventilation and airtightness and does not provide airtightness test data for an individual glass door. This claim therefore applies only under the conditions described in the sources and is not necessarily true for every home or site."
+    },
+    {
+      "claim_id": "C09-04",
+      "text": "Droplets may result from condensation, rainwater, or leakage through joints. Their appearance alone cannot establish a single cause.",
+      "source_ids": [
+        "EPA_MOISTURE",
+        "ENERGYSTAR"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The cited sources describe building moisture mechanisms such as air leakage, condensation, and water intrusion, supporting the need to distinguish condensation from liquid-water entry. They also explain door and window installation, insulation around frame openings, air leakage, and interior-surface condensation.",
+      "limitations": "Source limitations: General building-moisture guidance cannot replace an on-site leak inspection of the door frame or exterior wall. The U.S. product-selection and installation guide is not an on-site inspection standard for a specific door type. This claim therefore applies only under the conditions described in the sources and is not necessarily true for every home or site."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "Explains that window surfaces below the dew point can develop condensation and that metal frames and other highly conductive components may create localized cold spots.",
+      "limitations": "The chapter uses ordinary windows as examples and does not test every type of glass door leading to a storage room, garage, or entryway.",
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
+    },
+    {
+      "source_id": "NWS_DEW",
+      "title": "Dew Point vs. Humidity",
+      "publisher": "U.S. National Weather Service",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "supports": "Provides the basic definition of dew point, used to explain the conditions under which condensation forms when a glass surface falls below it.",
+      "limitations": "Does not provide performance data for residential glass doors or frames.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "ENERGYSTAR",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR (an energy-efficiency program jointly administered by the U.S. Environmental Protection Agency and Department of Energy)",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "Explains door and window installation, insulation around frame openings, air leakage, and condensation on interior surfaces.",
+      "limitations": "A U.S. product-selection and installation guide, not an on-site inspection standard for a specific door type.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
+    },
+    {
+      "source_id": "DOE_VENT",
+      "title": "Consumer Guide to Home Ventilation",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf#page=2",
+      "supports": "Explains that humid air moving through uncontrolled airflow paths may condense when it contacts cold surfaces, and discusses the role of sealing airflow paths in the building enclosure.",
+      "limitations": "The guide discusses whole-house ventilation and airtightness and does not provide airtightness test data for an individual glass door.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "supports": "Describes building moisture mechanisms such as air leakage, condensation, and water intrusion, supporting the need to distinguish condensation from liquid-water entry.",
+      "limitations": "General building-moisture guidance that cannot replace an on-site leak inspection of the door frame or exterior wall.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-glass-gets-cold",
+      "text": "Why Can a Glass Door Become Cold?"
+    },
+    {
+      "type": "paragraph",
+      "text": "An unheated space may be colder than a living room or bedroom, making the glass door a boundary between two environments at different temperatures. If the glass and frame provide limited insulation, the interior-facing surface may cool. When that surface falls below the indoor dew point, water vapor may form tiny droplets on the glass."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW"
+      ],
+      "text": "This section draws on the 2016 ASHRAE Handbook—HVAC Systems and Equipment, Chapter 22, “Humidifiers,” and “Dew Point vs. Humidity.” These sources explain that window surfaces below the dew point can develop condensation, that metal frames and other highly conductive components may create localized cold spots, and provide the basic dew-point definition used to explain condensation on glass."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-edges-wet-first",
+      "text": "Why Might Droplets Appear First at the Door Frame or Lower Edge of the Glass?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The door frame, the junction between the glass and frame, and metal components without thermal breaks may be colder than the center of the glass. ASHRAE notes that highly conductive paths can create localized cold spots. As a result, condensation may appear first at the glass edges, frame corners, or bottom edge instead of covering the entire pane uniformly."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16"
+      ],
+      "text": "This section draws on the 2016 ASHRAE Handbook—HVAC Systems and Equipment, Chapter 22, “Humidifiers.” The source explains that window surfaces below the dew point can develop condensation and that metal frames and other highly conductive components may create localized cold spots."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-leaks-and-installation",
+      "text": "Door Seals and Installation Details Also Matter"
+    },
+    {
+      "type": "paragraph",
+      "text": "Discontinuous insulation, poor sealing, or air leakage around the door frame can alter local surface temperatures and the movement of humid air. ENERGY STAR's door and window guidance identifies insulation around the frame opening and installation quality as important factors. The U.S. Department of Energy also notes that uncontrolled humid airflow toward a cold surface may cause condensation."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ENERGYSTAR",
+        "DOE_VENT"
+      ],
+      "text": "This section draws on “Residential Windows, Doors, & Skylights” and “Consumer Guide to Home Ventilation.” These sources discuss door and window installation, insulation around frame openings, air leakage, condensation on interior surfaces, and how humid air moving through uncontrolled airflow paths can condense on cold surfaces. They also explain the role of sealing airflow paths in the building enclosure."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-or-water-entry",
+      "text": "How Can You Distinguish Condensation from Rainwater Intrusion?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "If droplets appear on the indoor side of the glass during cold conditions or periods of high indoor humidity, and dew-point conditions are present, condensation is one possible cause.",
+        "If water marks appear after rain, window washing, or spraying water outdoors, inspect exterior weatherstripping, drainage openings, and frame joints.",
+        "If water runs down only from the top of the frame, the wall junction, or one specific joint, condensation alone may not explain it.",
+        "You can measure the indoor-air dew point and glass surface temperature, but these readings should still be considered alongside when the water marks appear and the outdoor conditions."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE",
+        "ENERGYSTAR"
+      ],
+      "text": "This section draws on the 2016 ASHRAE Handbook—HVAC Systems and Equipment, Chapter 22, “Humidifiers,” “Moisture Control Guidance for Building Design, Construction and Maintenance,” and “Residential Windows, Doors, & Skylights.” These sources explain condensation on window surfaces below the dew point, localized cold spots caused by conductive frames, building moisture mechanisms such as air leakage and water intrusion, and door and window installation, frame-opening insulation, air leakage, and interior-surface condensation."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do Not Assume All Droplets on a Glass Door Are Normal Condensation",
+      "text": "If there is a large amount of water, swelling of the frame, wall discoloration, or a clear worsening after rain, inspect for rainwater intrusion and failed joint waterproofing. Condensation and leakage may also occur at the same time."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE",
+        "ENERGYSTAR"
+      ],
+      "text": "This section draws on “Moisture Control Guidance for Building Design, Construction and Maintenance” and “Residential Windows, Doors, & Skylights.” These sources describe building moisture mechanisms such as air leakage, condensation, and water intrusion, supporting the need to distinguish condensation from liquid-water entry. They also discuss door and window installation, insulation around frame openings, air leakage, and condensation on interior surfaces."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "Key Takeaway"
+    },
+    {
+      "type": "paragraph",
+      "text": "When a glass door leads to an unheated space, the interior-facing glass may become cold because of the temperature difference. Whether it sweats depends on whether the local surface temperature falls below the indoor dew point. Thermal bridges in the frame, installation gaps, and rain-exposed joints should be inspected separately."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW",
+        "ENERGYSTAR"
+      ],
+      "text": "This section draws on the 2016 ASHRAE Handbook—HVAC Systems and Equipment, Chapter 22, “Humidifiers,” “Dew Point vs. Humidity,” and “Residential Windows, Doors, & Skylights.” These sources explain condensation on window surfaces below the dew point, localized cold spots caused by conductive metal frames, the basic dew-point definition, and the effects of door and window installation, insulation around frame openings, air leakage, and interior-surface condensation."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "what-happens-when-warm-moist-air-hits-a-cold-surface",
+    "how-do-thermal-curtains-change-window-surface-temperature"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}
