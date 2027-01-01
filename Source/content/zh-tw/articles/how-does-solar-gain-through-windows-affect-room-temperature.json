@@ -84,10 +84,10 @@
   "sources": [
     {
       "source_id": "SRC-01",
-      "title": "Windows & Daylighting Group Resources",
+      "title": "WINDOW and THERM Software Tools for Window Thermal and Solar Performance",
       "organization": "勞倫斯柏克萊國家實驗室（Lawrence Berkeley National Laboratory, LBNL）",
-      "url": "https://windows.lbl.gov/",
-      "source_type": "national_laboratory",
+      "url": "https://windows.lbl.gov/software-tools",
+      "source_type": "national_lab",
       "supports": "支持窗戶光熱物理機制、低輻射鍍膜（Low-E）對短波與長波輻射的調控原理，以及內外遮陽在阻熱上的差異。",
       "limitations": "研究背景以典型玻璃系統與實驗測試條件為主，實際室內溫度上升幅度仍受到牆體蓄熱、房間大小與通風狀況影響。",
       "claim_ids": [
@@ -97,37 +97,39 @@
         "CLM-05"
       ],
       "accessed_at": "2027-01-01",
-      "published_at": ""
+      "published_at": "",
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL)"
     },
     {
       "source_id": "SRC-02",
-      "title": "Fenestration Energy Performance Ratings (SHGC & U-Factor)",
+      "title": "Purchasing Energy-Efficient Residential Windows, Doors, and Skylights",
       "organization": "美國國家門窗評級委員會（National Fenestration Rating Council, NFRC）",
-      "url": "https://www.nfrc.org/",
-      "source_type": "rating_organization",
-      "supports": "支持 SHGC（太陽得熱係數）與 U 值（U-factor）的標準定義、評級意義與兩者在門窗選用上的區別。",
-      "limitations": "NFRC 指標主要用於北美市場門窗標準化比較；不同地區標章（如部分地區採用之遮蔽係數 SC 或 g 值）在測試邊界條件與數值表達上可能略有差異。",
+      "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
+      "source_type": "government",
+      "supports": "DOE 指引說明住宅窗戶的 U-factor、SHGC 與玻璃性能等選購指標，可作為比較窗戶熱傳與日照得熱的依據。",
+      "limitations": "此資料為一般採購與性能說明，未模擬本文住宅的實際方位、遮陽與全年日照條件。",
       "claim_ids": [
         "CLM-03"
       ],
       "accessed_at": "2027-01-01",
-      "published_at": ""
+      "published_at": "",
+      "publisher": "U.S. Department of Energy (DOE)"
     },
     {
       "source_id": "SRC-03",
-      "title": "Types of Insulation",
+      "title": "Guide to Passive Solar Home Design",
       "organization": "美國能源部（U.S. Department of Energy, DOE）",
-      "url": "https://bsesc.energy.gov/energy-basics/types-insulation",
+      "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf",
       "source_type": "government",
-      "supports": "支持窗戶方位、季節太陽高度角對得熱與遮陽設計的影響，以及被動式太陽能取捨與遮陽策略的一般住宅建議。",
-      "limitations": "指南面向北美一般住宅，針對臺灣或亞熱帶低緯度夏季多方位強日照與冬季採暖需求較低的情境，需依在地氣候調整權重。",
+      "supports": "DOE 被動式太陽能住宅指南說明太陽能量如何進入室內、被表面吸收並由熱質量儲存，以及遮陽與熱量分配的設計概念。",
+      "limitations": "指南著重被動式太陽能設計原理，沒有針對本文特定房屋的方位、玻璃規格或氣候提供個別計算。",
       "claim_ids": [
         "CLM-03",
         "CLM-04",
         "CLM-05"
       ],
       "accessed_at": "2027-01-01",
-      "publisher": "U.S. Department of Energy (DOE), Building Science Education",
+      "publisher": "U.S. Department of Energy (DOE)",
       "published_at": ""
     },
     {
@@ -161,7 +163,7 @@
     },
     {
       "type": "list",
-      "style": "bullet",
+      "style": "unordered",
       "items": [
         "直接穿透：一部分短波太陽能（含可見光與近紅外線）穿過玻璃，照射到地板、地毯、沙發與牆面上並被吸收轉換成熱能，這些被曬熱的物體再加熱周圍空氣。",
         "吸收後再放熱：另一部分能量先被玻璃本身或窗框吸收而升溫，接著再以對流與長波紅外輻射的方式，分別向室內與室外散熱。"
