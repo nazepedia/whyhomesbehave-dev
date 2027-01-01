@@ -23,17 +23,23 @@
     "S02",
     "S03",
     "S04",
-    "S05"
+    "S05",
+    "NWS_DEW"
   ],
   "claims": [
     {
       "claim_id": "C01",
       "statement": "當浴室鏡面周圍的局部空氣水氣分壓達到該鏡面溫度所對應的飽和狀態（即鏡面溫度低於或等於局部空氣露點溫度）時，水氣就會在鏡面凝結起霧，即使排風扇正在運轉也不例外。",
       "source_ids": [
-        "S01"
+        "S01",
+        "NWS_DEW"
       ],
       "confidence": "high",
-      "claim_type": "physical_principle"
+      "claim_type": "physical_principle",
+      "text": "當浴室鏡面周圍的局部空氣水氣分壓達到該鏡面溫度所對應的飽和狀態（即鏡面溫度低於或等於局部空氣露點溫度）時，水氣就會在鏡面凝結起霧，即使排風扇正在運轉也不例外。",
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：National Weather Service（Dew Point vs. Humidity）：National Weather Service 說明露點代表空氣水氣達到飽和時的溫度；當物體表面降至周圍空氣露點附近或以下，表面可能出現露水或凝結。",
+      "limitations": "適用限制包括：National Weather Service（Dew Point vs. Humidity）：該資料以氣象情境說明露點與濕度，未量測浴室鏡面附近的瞬時溫濕度梯度；實際起霧仍取決於鏡面溫度及局部蒸氣羽流。。來源提供的是通用原理或住宅通風指引，並非特定浴室的現場風量及溫濕度量測。"
     },
     {
       "claim_id": "C02",
@@ -43,7 +49,11 @@
         "S03"
       ],
       "confidence": "high",
-      "claim_type": "standard_guideline"
+      "claim_type": "standard_guideline",
+      "text": "ANSI/ASHRAE Standard 62.2 對住宅浴室局部排氣量設有常見基準（間歇運轉 50 cfm 或連續運轉 20 cfm，實際法規要求仍取決於各地採用的標準版本），但其主要目的是稀釋與排除整體室內濕氣，未必能立即攔截淋浴當下直撲鏡面的高濃度熱水蒸氣羽流。",
+      "risk_level": "YELLOW",
+      "supports": "引用來源提供的依據包括：Home Ventilating Institute (HVI)（Home Ventilating Institute (HVI) — Residential Ventilation & Exhaust Fan Guidance）：支持排風扇額定風量與現場實測風量的差異說明、風管壓損與逆止閥影響、補氣與氣流短路概念，以及淋浴後延長運轉時間的建議原則。",
+      "limitations": "適用限制包括：Home Ventilating Institute (HVI)（Home Ventilating Institute (HVI) — Residential Ventilation & Exhaust Fan Guidance）：HVI 提供的是通用性設備性能與應用原則，不包含特定住宅的實測風量診斷，且延長運轉時間會依氣候濕度、坪數與設備效率而有不同效果。。來源提供的是通用原理或住宅通風指引，並非特定浴室的現場風量及溫濕度量測。"
     },
     {
       "claim_id": "C03",
@@ -53,7 +63,11 @@
         "S03"
       ],
       "confidence": "high",
-      "claim_type": "building_physics"
+      "claim_type": "building_physics",
+      "text": "排風扇的標示風量不等於實際安裝風量；較長的風管、過多彎頭、壓扁的軟管、積塵的格柵或開啟受阻的室外逆止閥，都會提高靜壓損失並顯著降低實際排風能力。",
+      "risk_level": "YELLOW",
+      "supports": "引用來源提供的依據包括：Home Ventilating Institute (HVI)（Home Ventilating Institute (HVI) — Residential Ventilation & Exhaust Fan Guidance）：支持排風扇額定風量與現場實測風量的差異說明、風管壓損與逆止閥影響、補氣與氣流短路概念，以及淋浴後延長運轉時間的建議原則。",
+      "limitations": "適用限制包括：Home Ventilating Institute (HVI)（Home Ventilating Institute (HVI) — Residential Ventilation & Exhaust Fan Guidance）：HVI 提供的是通用性設備性能與應用原則，不包含特定住宅的實測風量診斷，且延長運轉時間會依氣候濕度、坪數與設備效率而有不同效果。。來源提供的是通用原理或住宅通風指引，並非特定浴室的現場風量及溫濕度量測。"
     },
     {
       "claim_id": "C04",
@@ -63,7 +77,11 @@
         "S05"
       ],
       "confidence": "high",
-      "claim_type": "building_physics"
+      "claim_type": "building_physics",
+      "text": "若浴室缺乏足夠的補氣路徑（例如門下縫隙過小或密封過緊），排風扇難以形成有效的空氣交換；而排風扇位置若過於靠近門縫，則可能造成氣流短路，難以帶走淋浴區與鏡面前方的濕氣。",
+      "risk_level": "YELLOW",
+      "supports": "引用來源提供的依據包括：Home Ventilating Institute (HVI)（Home Ventilating Institute (HVI) — Residential Ventilation & Exhaust Fan Guidance）：支持排風扇額定風量與現場實測風量的差異說明、風管壓損與逆止閥影響、補氣與氣流短路概念，以及淋浴後延長運轉時間的建議原則。；U.S. Department of Energy (DOE)（Energy Saver: Ventilation）：支持局部點式排風（如浴室）在濕氣源頭移除水氣的角色，以及通風路徑與建築氣密條件之間的交互影響。",
+      "limitations": "適用限制包括：Home Ventilating Institute (HVI)（Home Ventilating Institute (HVI) — Residential Ventilation & Exhaust Fan Guidance）：HVI 提供的是通用性設備性能與應用原則，不包含特定住宅的實測風量診斷，且延長運轉時間會依氣候濕度、坪數與設備效率而有不同效果。；U.S. Department of Energy (DOE)（Energy Saver: Ventilation）：DOE 網頁偏重能源效率與一般住宅系統概念，實際氣流路徑仍須視門縫尺寸、浴室格局與全戶換氣系統配置綜合判斷。。來源提供的是通用原理或住宅通風指引，並非特定浴室的現場風量及溫濕度量測。"
     },
     {
       "claim_id": "C05",
@@ -72,7 +90,11 @@
         "S04"
       ],
       "confidence": "high",
-      "claim_type": "standard_guideline"
+      "claim_type": "standard_guideline",
+      "text": "U.S. EPA 建議將浴室等產濕空間的排氣直接排放至室外，並控制整體室內相對濕度低於 60%（理想範圍常建議為 30%–50%）；若潮濕表面能在 24–48 小時內充分乾燥，通常有助於抑制黴菌生長。",
+      "risk_level": "YELLOW",
+      "supports": "引用來源提供的依據包括：U.S. Environmental Protection Agency (EPA)（A Brief Guide to Mold, Moisture and Your Home）：支持將浴室濕氣直接排往室外、維持室內相對濕度低於 60%（理想約 30%–50%），以及於 24–48 小時內乾燥受潮表面以降低黴菌風險之一般指導原則。",
+      "limitations": "適用限制包括：U.S. Environmental Protection Agency (EPA)（A Brief Guide to Mold, Moisture and Your Home）：EPA 指南為一般性預防與維護建議，未針對單一建築的排風扇型號或鏡面防霧塗層提供工程計算；在室外本來就高濕的氣候下，單靠一般通風難以長時間壓低相對濕度。。來源提供的是通用原理或住宅通風指引，並非特定浴室的現場風量及溫濕度量測。"
     },
     {
       "claim_id": "C06",
@@ -82,7 +104,11 @@
         "S04"
       ],
       "confidence": "moderate",
-      "claim_type": "practical_observation"
+      "claim_type": "practical_observation",
+      "text": "淋浴結束後繼續讓排風扇運轉一段時間（常見建議約 20–30 分鐘，實際所需時間取決於風量、空間體積、外氣濕度與殘留積水狀況），通常比洗完立即關閉更有助於排出殘留水氣並讓鏡面回乾。",
+      "risk_level": "YELLOW",
+      "supports": "引用來源提供的依據包括：Home Ventilating Institute (HVI)（Home Ventilating Institute (HVI) — Residential Ventilation & Exhaust Fan Guidance）：支持排風扇額定風量與現場實測風量的差異說明、風管壓損與逆止閥影響、補氣與氣流短路概念，以及淋浴後延長運轉時間的建議原則。；U.S. Environmental Protection Agency (EPA)（A Brief Guide to Mold, Moisture and Your Home）：支持將浴室濕氣直接排往室外、維持室內相對濕度低於 60%（理想約 30%–50%），以及於 24–48 小時內乾燥受潮表面以降低黴菌風險之一般指導原則。",
+      "limitations": "適用限制包括：Home Ventilating Institute (HVI)（Home Ventilating Institute (HVI) — Residential Ventilation & Exhaust Fan Guidance）：HVI 提供的是通用性設備性能與應用原則，不包含特定住宅的實測風量診斷，且延長運轉時間會依氣候濕度、坪數與設備效率而有不同效果。；U.S. Environmental Protection Agency (EPA)（A Brief Guide to Mold, Moisture and Your Home）：EPA 指南為一般性預防與維護建議，未針對單一建築的排風扇型號或鏡面防霧塗層提供工程計算；在室外本來就高濕的氣候下，單靠一般通風難以長時間壓低相對濕度。。來源提供的是通用原理或住宅通風指引，並非特定浴室的現場風量及溫濕度量測。"
     }
   ],
   "sources": [
@@ -97,7 +123,8 @@
       "claim_ids": [
         "C01"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -111,7 +138,8 @@
         "C02",
         "C03"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -127,7 +155,8 @@
         "C04",
         "C06"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S04",
@@ -141,7 +170,8 @@
         "C05",
         "C06"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S05",
@@ -154,7 +184,19 @@
       "claim_ids": [
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "NWS_DEW",
+      "title": "Dew Point vs. Humidity",
+      "publisher": "National Weather Service",
+      "source_type": "government",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "National Weather Service 說明露點代表空氣水氣達到飽和時的溫度；當物體表面降至周圍空氣露點附近或以下，表面可能出現露水或凝結。",
+      "limitations": "該資料以氣象情境說明露點與濕度，未量測浴室鏡面附近的瞬時溫濕度梯度；實際起霧仍取決於鏡面溫度及局部蒸氣羽流。"
     }
   ],
   "content_blocks": [
@@ -241,12 +283,13 @@
     {
       "type": "source_note",
       "source_ids": [
-        "S01"
+        "S01",
+        "NWS_DEW"
       ],
       "claim_ids": [
         "C01"
       ],
-      "text": "露點溫度、含濕量與絕對濕度為依據 ASHRAE 濕空氣基礎理論，於標準海平面氣壓下進行之簡化熱力學估算；實際浴室存在強烈局部羽流與空間分層。"
+      "text": "露點與濕度關係參照 National Weather Service 的說明：表面降至周圍空氣露點附近或以下時可能凝結；浴室鏡面是否起霧仍取決於局部水氣與表面溫度。"
     },
     {
       "type": "heading",

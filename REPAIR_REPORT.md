@@ -1,57 +1,74 @@
-# Schema Repair Report — Batch 2 — 2027-01-01
+# Article Schema Repair Report — Batch 2 — 2027-01-01
 
 ## Scope
 - Repository: `nazepedia/whyhomesbehave-dev`
 - Base branch: `master`
 - Repair branch: `ai/schema-repair-20270101-141500`
-- Current batch: 20 zh-TW article JSON files from `Tool/GITHUB_SCHEMA_REPAIR_PROMPT.md`
-- Repaired and article-level validated: **12**
-- Deferred as unresolved: **8**
-- The en-US counterpart files for the repaired articles were empty and were left unchanged.
+- Current prompt batch: 20 Traditional Chinese article JSON files.
+- Repaired and article-level validated: **20 / 20**.
+- The corresponding en-US article files were empty and were left unchanged.
 
 ## Repairs applied
-- Completed missing `publisher`, `source_type`, and `published_at` metadata.
-- Replaced generic institution homepages with directly relevant primary/technical source pages where identified.
-- Entered publication dates only when an exact date was verified; otherwise `published_at` is an empty string.
-- Set `accessed_at` to `2027-01-01`.
-- Added missing claim-level `supports` and `limitations` based on independently mapped sources.
-- Completed missing visible `source_note.text` fields, list styles, callout titles and table captions.
-- Normalized one legacy table from `columns` to the required `headers` field without changing its rows.
+- Completed required source publisher, source type, publication date and access date metadata.
+- Replaced generic institution homepages with relevant official, standards, technical or research pages where available.
+- Entered publication dates only where an exact date was verified; otherwise `published_at` remains an empty string.
+- Added missing claim-level `supports` and `limitations`.
+- Completed missing visible `source_note.text`, list styles, callout titles and table captions.
+- Added independently checked source records where the original source mapping did not independently support a claim:
+  - AHRI humidifier guidance for duct high-limit and airflow-proving controls.
+  - NISTIR 4821 for building-envelope junctions where air leakage, insulation discontinuities and thermal bridges can co-exist.
+  - Building Science Corporation BSD-011 for thermal bridges and local cold spots at building intersections.
+  - A peer-reviewed Indoor and Built Environment study for discomfort near cold vertical surfaces due to downdraft and radiant heat exchange.
+  - National Weather Service dew-point guidance for surface condensation conditions.
+- Preserved all pre-existing source IDs and claim IDs; added new source IDs only as additional references.
+- Revised the surface/interstitial condensation claim to distinguish air leakage from conductive thermal bridging and avoid claiming that ISO 13788 models airflow.
+- Revised the metal-frame article's unsupported exact conductivity values into a qualitative comparison. The article no longer presents unverified numeric conductivity figures.
+- Clarified that relative humidity can influence thermal comfort but does not itself prove the room dry-bulb temperature has increased.
 
 ## Validation
-All 12 repaired article files passed article-level checks for:
-- JSON parsing, article identity and required top-level fields.
-- Source IDs/order, claim IDs and source-to-claim mapping.
-- Required source and claim fields, HTTPS URLs and date formats.
-- Traditional Chinese source support/limitation text.
+All 20 article JSON files passed article-level checks for:
+- JSON parsing, locale and translation identity.
+- Source ID order, claim ID consistency and source-to-claim references.
+- Required source and claim fields; HTTPS source URLs and valid publication/access date formats.
+- Traditional Chinese source support and limitation descriptions.
 - Visible source notes for every declared source.
-- Paragraph, heading, list, table, callout and source-note schemas.
-- Unique heading IDs and at least one H2.
+- Supported paragraph, heading, list, table, callout and source-note block structures.
+- Unique heading IDs and at least one H2 heading per article.
 
-The full-site `Tool/build_site.py` build was **not executed**. Article-level validation is not a substitute for a full repository build.
+The full repository build using `Tool/build_site.py` was **not executed** in this environment. Article-level validation is not a substitute for a full-site build.
 
-## Repaired files
+## Articles included
+- `Source/content/zh-tw/articles/how-does-insulation-in-a-wall-change-heat-flow.json`
+- `Source/content/zh-tw/articles/what-is-the-relationship-between-relative-humidity-and-condensation-risk.json`
+- `Source/content/zh-tw/articles/why-can-a-basement-ceiling-show-condensation.json`
+- `Source/content/zh-tw/articles/why-can-a-room-with-a-closed-door-overheat.json`
+- `Source/content/zh-tw/articles/why-can-a-glass-door-to-an-unheated-space-sweat.json`
+- `Source/content/zh-tw/articles/how-does-air-sealing-affect-condensation-on-windows.json`
+- `Source/content/zh-tw/articles/how-does-double-glazing-change-condensation-risk.json`
+- `Source/content/zh-tw/articles/why-can-an-attic-stay-hot-even-after-sunset.json`
+- `Source/content/zh-tw/articles/how-does-cooking-with-a-lid-change-moisture-release.json`
+- `Source/content/zh-tw/articles/what-is-the-combined-effect-of-air-sealing-and-insulation.json`
 - `Source/content/zh-tw/articles/what-is-the-difference-between-absolute-humidity-and-relative-humidity.json`
 - `Source/content/zh-tw/articles/why-can-a-basement-stay-damp-after-dehumidifying.json`
 - `Source/content/zh-tw/articles/how-does-roof-color-affect-attic-temperature.json`
 - `Source/content/zh-tw/articles/what-happens-when-warm-moist-air-hits-a-cold-surface.json`
 - `Source/content/zh-tw/articles/what-is-the-dew-point-and-why-does-it-matter-indoors.json`
+- `Source/content/zh-tw/articles/why-can-a-cold-wall-in-a-corner-show-mold.json`
+- `Source/content/zh-tw/articles/why-do-mirrors-fog-even-with-a-bathroom-fan.json`
+- `Source/content/zh-tw/articles/what-is-the-effect-of-a-humidifier-on-a-forced-air-system.json`
 - `Source/content/zh-tw/articles/what-is-the-stack-effect-in-a-multi-story-house.json`
 - `Source/content/zh-tw/articles/why-can-a-forced-air-system-create-uneven-temperatures.json`
+- `Source/content/zh-tw/articles/why-can-a-house-feel-drafty-even-when-windows-are-closed.json`
 - `Source/content/zh-tw/articles/why-can-a-refrigerator-exterior-collect-condensation.json`
 - `Source/content/zh-tw/articles/why-can-a-return-air-vent-location-matter.json`
 - `Source/content/zh-tw/articles/why-can-a-shower-door-stay-wet-longer-than-expected.json`
+- `Source/content/zh-tw/articles/what-is-the-difference-between-surface-condensation-and-interstitial-condensation.json`
 - `Source/content/zh-tw/articles/what-role-does-soil-moisture-play-under-a-slab.json`
+- `Source/content/zh-tw/articles/what-role-does-thermal-bridging-play-in-window-condensation.json`
 - `Source/content/zh-tw/articles/why-can-a-house-in-a-humid-climate-need-different-strategies.json`
+- `Source/content/zh-tw/articles/why-can-a-humidifier-make-a-room-feel-warmer.json`
+- `Source/content/zh-tw/articles/why-can-a-metal-window-frame-sweat-more-than-glass.json`
 
-## Deferred — not modified
-1. `why-can-a-cold-wall-in-a-corner-show-mold.json` — Claim C03-01 currently maps only to ASHRAE16; no independently checked source in the current mapping supports the thermal-bridge/local-cold-spot claim.
-2. `why-do-mirrors-fog-even-with-a-bathroom-fan.json` — Claim C01 maps only to ASHRAE Handbook—Fundamentals; no independent source was available in the current mapping.
-3. `what-is-the-effect-of-a-humidifier-on-a-forced-air-system.json` — Claim C2-02 maps only to ASHRAE Handbook; the duct high-limit humidity control and airflow interlock detail lacks an independently checked mapped source.
-4. `why-can-a-house-feel-drafty-even-when-windows-are-closed.json` — Claim clm-b06-09-03 maps only to ASHRAE Handbook/Standard 55; the mapped sources do not independently establish the radiant-asymmetry/cold-downdraft claim.
-5. `what-is-the-difference-between-surface-condensation-and-interstitial-condensation.json` — Claim C04 asserts that air leakage and thermal bridges commonly co-occur and compound; that assertion is not supported by the mapped ISO 13788 simplified vapor-diffusion method.
-6. `why-can-a-humidifier-make-a-room-feel-warmer.json` — Claim WHB-MOI-005-C01 maps only to ASHRAE Handbook; no independently checked source was available in its current mapping.
-7. `what-role-does-thermal-bridging-play-in-window-condensation.json` — Claim C04 asserts combined occurrence of thermal bridging and air leakage; the mapped ISO 13788 method does not assess airflow, and the other mapped support was not independently checked.
-8. `why-can-a-metal-window-frame-sweat-more-than-glass.json` — Claim C01 gives a set of specific thermal-conductivity values for aluminum, glass, PVC and cork; the existing non-ASHRAE mapped citation does not independently verify that full set of values.
-
-These eight files are deliberately deferred rather than filling missing evidence with unsupported statements or guessed material values.
+## Branch policy
+- This batch remains in a pull request; `master` was not modified directly.
+- The PR has not been merged.
