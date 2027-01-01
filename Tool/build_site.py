@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Render the static site into Deployment.
 
-Phase 2.3–2.6: bilingual chrome, home and topic pages.
-Phase 2.7: validated bilingual article pages using structured JSON blocks.
-Phase 2.8: bilingual About page.
+Phase 2.3–2.6: localized chrome, home and topic pages.
+Phase 2.7: validated localized article pages using structured JSON blocks.
+Phase 2.8: localized About page.
 Phase 2.10: validated support settings with an AdSense visibility gate.
 Phase 3.1: project-relative JSON loading and no-argument terminal execution.
 Phase 3.2: bilingual static-output manifest and Deployment validation.
@@ -495,7 +495,7 @@ def indexable_url(base_url: str, robots: str, route: str) -> str:
 def seo_head_links(
     base_url: str, robots: str, locale_code: str, routes: dict[str, str] | None
 ) -> tuple[str, str, str]:
-    """Return SEO alternates for every available locale when the required EN/ZH pair exists."""
+    """Return SEO alternates for every available locale when the required English/Traditional Chinese base pair exists."""
     if not routes or not {"en-US", "zh-TW"}.issubset(routes) or locale_code not in routes:
         return "", "", ""
     own = indexable_url(base_url, robots, routes[locale_code])
@@ -1410,7 +1410,7 @@ def validate_deployment_tree(
     skipped: set[Path] | None = None,
     flagged: set[Path] | None = None,
 ) -> dict[str, int]:
-    """Validate bilingual static output and reject any unplanned deployment file.
+    """Validate all configured locale outputs and reject any unplanned deployment file.
 
     skipped pages were not built because of earlier errors, so links to them and
     the manifest-wide SEO checks are not reported again. flagged pages already
@@ -1455,7 +1455,7 @@ def validate_deployment_tree(
     english_paths = locale_paths.get("en-US", set())
     chinese_paths = locale_paths.get("zh-TW", set())
     if not partial and (not english_paths or not chinese_paths):
-        report("Deployment must contain the required en-US and zh-TW route sets")
+        report("Deployment must contain the required en-US and zh-TW base route sets; configured ja and ko routes are validated when present")
 
     def article_gap(path: Path) -> bool:
         return len(path.parts) >= 3 and path.parts[0] == "articles" and path.name == "index.html"
@@ -1518,7 +1518,7 @@ def validate_deployment_tree(
         if actual_footer_disclaimer is not None and actual_footer_disclaimer != expected_footer_disclaimer:
             report(f"{relative.as_posix()} footer disclaimer does not match {locale_code} chrome.json")
         if expected_report_markup is None or locale_code not in expected_report_markup or not report_url:
-            report("internal build error: the report-a-problem link is required for both locales")
+            report("internal build error: the report-a-problem link is required for every configured locale")
         report_markup = (expected_report_markup or {}).get(locale_code, "")
         if document.count(report_markup) != 1 or document.count(report_url) != 1:
             report(f"{relative.as_posix()} must contain exactly one report-a-problem footer link")
@@ -1642,7 +1642,7 @@ def validate_deployment_tree(
         name = relative.as_posix()
         route = route_for_html_file(relative)
         own = seo_url(base_url, route) if route is not None and base_url else ""
-        # On a partial build the language pairs are incomplete, so skip SEO pairing.
+        # On a partial build the locale route groups may be incomplete, so skip SEO pairing.
         urls = None if partial else next((group for group in expected_groups.values() if own in group.values()), None)
         canonical = [own] if urls else []
         alternates = (
@@ -1765,7 +1765,7 @@ def validate_deployment_tree(
     expected_locations = set()
     for group_route, localized_urls in expected_groups.items():
         if not {"en-US", "zh-TW"}.issubset(localized_urls):
-            report(f"sitemap required EN/ZH base pair is incomplete for {group_route}")
+            report(f"sitemap required en-US/zh-TW base pair is incomplete for {group_route}")
         expected_locations.update(localized_urls.values())
     url_elements = sitemap_root.findall(f"{{{SITEMAP_NS}}}url")
     actual_locations: list[str] = []
@@ -1926,7 +1926,7 @@ def write_sitemap(
 
         for group_route, localized_urls in sorted(groups.items()):
             if not {"en-US", "zh-TW"}.issubset(localized_urls):
-                die(f"cannot create sitemap: required EN/ZH base pair is incomplete for {group_route}")
+                die(f"cannot create sitemap: required en-US/zh-TW base pair is incomplete for {group_route}")
             for locale_code in [code for code in LOCALE_ORDER if code in localized_urls]:
                 element = ET.SubElement(root, f"{{{SITEMAP_NS}}}url")
                 ET.SubElement(element, f"{{{SITEMAP_NS}}}loc").text = localized_urls[locale_code]
