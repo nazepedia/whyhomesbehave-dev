@@ -1,4 +1,4 @@
-<section class="border-bottom">
+<section class="topic-hero-section border-bottom">
   <div class="container-xl py-4 py-lg-5">
     @@BREADCRUMB@@
     <div class="d-flex align-items-center gap-3 mb-3">
@@ -11,18 +11,22 @@
   </div>
 </section>
 
-<section class="topic-band border-bottom py-4 py-lg-5" aria-labelledby="scope-title">
+<section class="topic-band topic-scope-section border-bottom py-4 py-lg-5" aria-labelledby="scope-title">
   <div class="container-xl">
+    <div class="d-flex align-items-center gap-3 mb-3">
+      <p class="eyebrow mb-0">01 / Scope</p>
+      <span class="eyebrow-rule flex-grow-1" aria-hidden="true"></span>
+    </div>
     <h2 class="fw-bold mb-4" id="scope-title">@@SCOPE_TITLE@@</h2>
     <div class="row g-3 g-lg-4">
       <div class="col-md-6">
-        <div class="bg-white border rounded-1 p-4 h-100">
+        <div class="scope-card bg-white border rounded-1 p-4 h-100">
           <h3 class="h5 fw-bold mb-3">@@COVERS_TITLE@@</h3>
           @@COVERS@@
         </div>
       </div>
       <div class="col-md-6">
-        <div class="bg-white border rounded-1 p-4 h-100">
+        <div class="scope-card bg-white border rounded-1 p-4 h-100">
           <h3 class="h5 fw-bold mb-3">@@EXCLUDES_TITLE@@</h3>
           @@EXCLUDES@@
         </div>
@@ -31,8 +35,12 @@
   </div>
 </section>
 
-<section class="py-5" aria-labelledby="questions-title">
+<section class="topic-question-section py-5" aria-labelledby="questions-title">
   <div class="container-xl">
+    <div class="d-flex align-items-center gap-3 mb-3">
+      <p class="eyebrow mb-0">02 / Questions</p>
+      <span class="eyebrow-rule flex-grow-1" aria-hidden="true"></span>
+    </div>
     <h2 class="fw-bold mb-2" id="questions-title">@@QUESTIONS_TITLE@@</h2>
     <p class="mb-4 col-lg-8">@@QUESTIONS_INTRO@@</p>
     @@QUESTIONS@@
@@ -41,8 +49,12 @@
 
 @@TOPIC_ARTICLES_SECTION@@
 
-<section class="border-top py-5" aria-labelledby="table-title">
+<section class="topic-table-section border-top py-5" aria-labelledby="table-title">
   <div class="container-xl">
+    <div class="d-flex align-items-center gap-3 mb-3">
+      <p class="eyebrow mb-0">03 / Comparison</p>
+      <span class="eyebrow-rule flex-grow-1" aria-hidden="true"></span>
+    </div>
     <h2 class="fw-bold mb-2" id="table-title">@@TABLE_TITLE@@</h2>
     <p class="mb-4 col-lg-8">@@TABLE_INTRO@@</p>
     <div class="table-responsive bg-white border rounded-1">
@@ -54,10 +66,11 @@
   </div>
 </section>
 
-<section class="method-band border-top py-4 py-lg-5" aria-labelledby="selection-title">
+<section class="method-band topic-method-section border-top py-4 py-lg-5" aria-labelledby="selection-title">
   <div class="container-xl">
     <div class="row g-4 g-lg-5">
       <div class="col-lg-6">
+        <p class="eyebrow mb-3">04 / Editorial method</p>
         <h2 class="fw-bold mb-3" id="selection-title">@@SELECTION_TITLE@@</h2>
         @@SELECTION@@
       </div>
@@ -71,7 +84,7 @@
   </div>
 </section>
 
-<section class="py-5" aria-labelledby="related-title">
+<section class="topic-related-section py-5" aria-labelledby="related-title">
   <div class="container-xl">
     <h2 class="h4 fw-bold mb-3" id="related-title">@@RELATED_TITLE@@</h2>
     <ul class="list-unstyled row g-3 mb-0">@@RELATED@@</ul>
