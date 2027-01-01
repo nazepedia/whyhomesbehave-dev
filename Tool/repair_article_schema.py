@@ -35,7 +35,7 @@ GITHUB_REPO = "whyhomesbehave-dev"
 GITHUB_REPO_URL = f"https://github.com/{GITHUB_OWNER}/{GITHUB_REPO}"
 
 # 每次交給 AI 修復的文章上限。issue_list 仍會列出全部問題文章。
-MAX_ARTICLES_PER_BATCH = 10
+MAX_ARTICLES_PER_BATCH = 20
 
 # AI 可選擇建立新分支並 push，或產生可下載 ZIP。
 PREFER_GITHUB_BRANCH = True
