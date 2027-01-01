@@ -1,0 +1,286 @@
+{
+  "content_id": "whb-how-does-wind-affect-heat-loss-from-a-house",
+  "locale": "ja",
+  "slug": "how-does-wind-affect-heat-loss-from-a-house",
+  "translation_of": "whb-how-does-wind-affect-heat-loss-from-a-house",
+  "topic_id": "heat-airflow",
+  "risk_level": "GREEN",
+  "seo_title": "風は住宅の熱損失にどう影響する？",
+  "meta_description": "風圧による空気漏れ、外表面の対流熱伝達、断熱材の風洗いが住宅の熱損失に及ぼす影響を解説します。",
+  "h1": "風は住宅の熱損失にどう影響する？",
+  "dek": "風は建物の周囲に圧力差をつくり、隙間から空気を出入りさせます。外表面の熱交換や断熱材内部の風の流れも熱損失に関係します。",
+  "answer_first": "風は建物の風上側に正圧、側面や風下側に負圧を生じさせます。外皮に隙間があれば、この圧力差が冷たい外気を押し込み、暖かい室内空気を外へ引き出します。風は外壁・屋根表面の対流熱伝達を強め、断熱材の中を通ると風洗いによって性能を低下させることもあります。影響は風速だけでなく、建物形状、周辺の遮蔽、外皮の気密性にも左右されます。",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "風は風上、側面、風下に異なる外圧を生じさせ、外皮の隙間があれば圧力差によって冷気の侵入と暖気の流出を引き起こします。",
+      "supports": "ASHRAEは建物の換気・浸入に関する風圧と圧力差を説明しています。",
+      "limitations": "一般原理を示す資料であり、個別住宅の現場診断や性能保証ではありません。",
+      "statement": "風は風上、側面、風下に異なる外圧を生じさせ、外皮の隙間があれば圧力差によって冷気の侵入と暖気の流出を引き起こします。"
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "単純化した動圧は風速の二乗に比例しますが、実際の外壁圧力は圧力係数、風向、建物形状、周辺遮蔽、高さにも左右されます。",
+      "supports": "風洞データによる低層建築外皮の風圧係数評価は、建物形状や風向による圧力分布の違いを示しています。",
+      "limitations": "一般原理を示す資料であり、個別住宅の現場診断や性能保証ではありません。",
+      "statement": "単純化した動圧は風速の二乗に比例しますが、実際の外壁圧力は圧力係数、風向、建物形状、周辺遮蔽、高さにも左右されます。"
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "風は外壁や屋根表面の対流熱伝達を通常強めます。",
+      "supports": "カナダ天然資源省の住宅断熱ガイドは、空気漏れの制御と断熱層の連続性を扱っています。",
+      "limitations": "一般原理を示す資料であり、個別住宅の現場診断や性能保証ではありません。",
+      "statement": "風は外壁や屋根表面の対流熱伝達を通常強めます。"
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ],
+      "text": "風が透湿性断熱材や空洞を通過すると、繊維間の静止空気を運び去り、有効熱抵抗を低下させることがあります。",
+      "supports": "米国DOEの気密化ガイドは、外皮の隙間を塞ぐことによる空気漏れ低減を説明しています。",
+      "limitations": "一般原理を示す資料であり、個別住宅の現場診断や性能保証ではありません。",
+      "statement": "風が透湿性断熱材や空洞を通過すると、繊維間の静止空気を運び去り、有効熱抵抗を低下させることがあります。"
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "風寒指数は人体の皮膚冷却を表すもので、建物表面温度を示す指標ではありません。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "一般原理を示す資料であり、個別住宅の現場診断や性能保証ではありません。",
+      "statement": "風寒指数は人体の皮膚冷却を表すもので、建物表面温度を示す指標ではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 16: Ventilation and Infiltration",
+      "organization": "美國冷凍空調工程師學會（ASHRAE）",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx",
+      "source_type": "professional_association",
+      "supports": "ASHRAEは建物の換気・浸入に関する風圧と圧力差を説明しています。",
+      "limitations": "資料の対象範囲と個別条件には限界があります。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-03",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "Evaluation of Wind Pressure Coefficients on Low-Rise Building Enclosures Using Modern Wind Tunnel Data",
+      "organization": "美國國家標準暨技術研究院（National Institute of Standards and Technology, NIST）",
+      "url": "https://www.nist.gov/publications/evaluation-wind-pressure-coefficients-low-rise-building-enclosures-using-modern-wind",
+      "source_type": "national_institute",
+      "supports": "風洞データによる低層建築外皮の風圧係数評価は、建物形状や風向による圧力分布の違いを示しています。",
+      "limitations": "資料の対象範囲と個別条件には限界があります。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "2017-12-01",
+      "publisher": "National Institute of Standards and Technology (NIST)"
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control",
+      "organization": "加拿大自然資源部（Natural Resources Canada, NRCan）",
+      "url": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/pdf/housing/Chapter4_e.pdf",
+      "source_type": "government",
+      "supports": "カナダ天然資源省の住宅断熱ガイドは、空気漏れの制御と断熱層の連続性を扱っています。",
+      "limitations": "資料の対象範囲と個別条件には限界があります。",
+      "claim_ids": [
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Natural Resources Canada (NRCan)"
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "Consumer Guide to Air Sealing Your Home",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Air%20Sealing_080421.pdf",
+      "source_type": "government",
+      "supports": "米国DOEの気密化ガイドは、外皮の隙間を塞ぐことによる空気漏れ低減を説明しています。",
+      "limitations": "資料の対象範囲と個別条件には限界があります。",
+      "claim_ids": [
+        "CLM-04"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "wind-pressure-infiltration",
+      "text": "最も直接的な経路：風上側が押し、風下側が引く"
+    },
+    {
+      "type": "paragraph",
+      "text": "寒波の際に強風が吹くと、屋外の温度が前日と同じでも、室内が急に冷え、暖房が効きにくく感じることがあります。隙間のある住宅では、風が熱損失に及ぼす最も直接的で大きな要因の一つが、強制的な空気漏れです。"
+    },
+    {
+      "type": "paragraph",
+      "text": "風が建物の正面に当たると、空気の運動エネルギーが圧力に変わり、風上側に相対的な高圧（正圧）が生じます。気流が角や屋根を回り込むと、側面や風下側、屋根の一部には相対的な低圧（負圧）が生じます。この圧力差によって、窓枠、ドアの隙間、配管貫通部から冷たい外気が押し込まれ、反対側や高所の隙間から暖かい室内空気が引き出されます。冬は温度差による煙突効果も重なり、空気漏れがさらに変化します。"
+    },
+    {
+      "type": "source_note",
+      "text": "風圧分布と風による空気漏れの仕組みは、以下の資料に基づきます。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "wind-speed-squared-and-shielding",
+      "text": "なぜ風が少し強まるだけで熱損失が大きく感じられる？"
+    },
+    {
+      "type": "paragraph",
+      "text": "基礎流体力学とASHRAEの関係式では、建物表面の動風圧は概略 Pw = ½ × Cp × ρ × v² と表せます（ρは空気密度、vは風速、Cpは圧力係数）。重要なのは風速の二乗です。ほかの条件が同じなら風速が2倍になると、理論上の風圧は約4倍になります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "ただし、住宅へ実際に流入する空気量は気象観測所の風速だけでは決まりません。圧力係数と建物の開口・隙間の特性も関係します。遮るもののない海岸や高層階の風上側は、隣家や樹木に囲まれた低層住宅より大きな圧力を受けることがあります。同じ季節風でも、地域や同じ住宅内の部屋によって体感が異なる理由の一つです。"
+    },
+    {
+      "type": "source_note",
+      "text": "動風圧、風速の二乗との関係、地形や遮蔽が圧力係数に与える影響は、以下の資料に基づきます。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "convection-and-wind-washing",
+      "text": "空気漏れ以外の影響：表面対流と風洗い"
+    },
+    {
+      "type": "paragraph",
+      "text": "気密性の高い住宅でも、強風は別の経路で熱が逃げる速度を高めます。"
+    },
+    {
+      "type": "table",
+      "caption": "風が住宅の熱損失に及ぼす3つの主な物理的影響",
+      "headers": [
+        "物理機制",
+        "作用位置",
+        "對高氣密且隔熱良好住宅的影響",
+        "常見加重條件"
+      ],
+      "rows": [
+        [
+          "強迫空氣滲漏",
+          "門窗縫隙、穿牆管孔、天花與檢修口",
+          "氣密越差影響越劇烈；氣密越好越受控",
+          "迎背風雙面皆有縫隙、高風速、無遮蔽地形"
+        ],
+        [
+          "外表面對流加速",
+          "外牆、屋頂與玻璃窗的外表面空氣膜",
+          "對厚隔熱牆影響相對小；對單層玻璃等低熱阻部位較明顯",
+          "大面積低效能窗戶、強風長期直吹外立面"
+        ],
+        [
+          "隔熱層風洗（Wind Washing）",
+          "透氣隔熱棉內部或屋簷／牆體空腔",
+          "即使風沒吹進房間，仍會讓該區有效熱阻打折",
+          "屋簷進氣缺乏擋風板、纖維隔熱材裸露未受防風層保護"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "風洗いは見落とされがちです。傾斜屋根の屋根裏や軽量外壁の空洞に冷気が入り、繊維状断熱材の内部を流れると、繊維の間に閉じ込められていた静止した暖かい空気が運び去られます。その部分の実効断熱性能は、表示値より低くなる可能性があります。"
+    },
+    {
+      "type": "source_note",
+      "text": "外表面の対流熱抵抗と、風洗いによる透湿性断熱材の性能低下については、以下の資料を参照しています。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "厳密にはできません。天気予報の風寒温度は、強風によって人体の露出した皮膚から対流や蒸発で熱が奪われる速さを表します。乾燥した建物外皮は皮膚のように発汗しません。晴天夜間の長波放射冷却や雨水の蒸発など別の冷却要因がなければ、風は住宅の熱をより速く外へ運び、表面温度を外気温へ近づけるだけで、乾球外気温より低くするわけではありません。",
+      "text": "風寒指数を住宅にそのまま当てはめられる？"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "強い季節風や台風級の突風の際、窓際の明確な吹き込み、笛のような音、天井裏の異音、雨水の侵入がある場合、熱損失だけでなく、建具の気密材や防水納まりの劣化、外皮にかかる大きな圧力差を示している可能性があります。高所の外壁、屋根、構造部の点検は安全に配慮し、資格を持つ専門業者に依頼してください。",
+      "text": "強風と豪雨の際の実務上の注意"
+    },
+    {
+      "type": "source_note",
+      "text": "風寒指数の建築への適用限界と防風遮蔽の注意点は、以下の資料に基づきます。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03",
+        "SRC-04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-the-role-of-air-sealing-in-heat-control",
+    "why-can-a-house-with-good-insulation-still-feel-cold",
+    "why-can-a-closed-attic-hatch-cause-heat-problems"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}
