@@ -64,7 +64,8 @@
       "publisher": "美國能源部（U.S. Department of Energy）",
       "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf#page=2",
       "supports": "說明濕空氣接觸冷表面可能結露，並指出氣密後可能需要受控通風以避免污染物和濕氣累積。",
-      "limitations": "文件屬美國住宅通風指南；設備配置、法規與通風量須依所在地建築條件及規範評估。"
+      "limitations": "文件屬美國住宅通風指南；設備配置、法規與通風量須依所在地建築條件及規範評估。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "EPA_MOISTURE",
@@ -72,7 +73,8 @@
       "publisher": "美國環境保護署（U.S. EPA）",
       "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
       "supports": "說明通風除濕取決於室外與室內露點比較，並解釋排出淋浴或烹飪產生的高濕空氣可降低室內濕氣負荷。",
-      "limitations": "文件涵蓋多種建築用途；個別住宅的通風方案仍需考慮氣候、空調與壓力平衡。"
+      "limitations": "文件涵蓋多種建築用途；個別住宅的通風方案仍需考慮氣候、空調與壓力平衡。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "ENERGYSTAR",
@@ -80,7 +82,8 @@
       "publisher": "ENERGY STAR（美國環境保護署與能源部共同推動的能源效率計畫）",
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "說明窗戶內側表面低於室內露點時會結露，並提出窗框與粗糙開口間需適當保溫、窗飾應允許空氣流過窗面等建議。",
-      "limitations": "指南以美國產品選購與安裝為主，不能替代所在地的施工規範或現場檢查。"
+      "limitations": "指南以美國產品選購與安裝為主，不能替代所在地的施工規範或現場檢查。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "ASHRAE16",
@@ -88,7 +91,8 @@
       "publisher": "ASHRAE",
       "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
       "supports": "說明窗戶局部冷點與表面結露條件，支持結露取決於表面溫度與露點。",
-      "limitations": "資料並未評估本地住宅完成氣密改善前後的實際結露量。"
+      "limitations": "資料並未評估本地住宅完成氣密改善前後的實際結露量。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

@@ -53,7 +53,8 @@
       "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
       "source_type": "專業技術資料",
       "supports": "太陽熱得熱係數（SHGC）表示透過窗戶進入室內的太陽熱量比例；外部遮陽板與遮陽屏可降低不希望的太陽熱得熱。",
-      "limitations": "頁面主要介紹窗戶選購指標，並未提供每一種遮陽裝置在所有方位的固定節能幅度。"
+      "limitations": "頁面主要介紹窗戶選購指標，並未提供每一種遮陽裝置在所有方位的固定節能幅度。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -62,7 +63,8 @@
       "url": "https://www.energy.gov/home-cooling",
       "source_type": "專業技術資料",
       "supports": "遮陽、通風、隔熱與高效率窗戶可共同降低住宅冷房需求。",
-      "limitations": "屬整體冷房策略，具體效果取決於氣候、建築方位和設備。"
+      "limitations": "屬整體冷房策略，具體效果取決於氣候、建築方位和設備。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

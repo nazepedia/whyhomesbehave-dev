@@ -82,7 +82,8 @@
       "claim_ids": [
         "CLM-01",
         "CLM-02"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-02",
@@ -97,7 +98,8 @@
         "CLM-02",
         "CLM-04",
         "CLM-05"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-03",
@@ -109,7 +111,8 @@
       "limitations": "提供通識性節能與舒適原則，未針對單棟房屋提供定量診斷或具體施工報價。",
       "claim_ids": [
         "CLM-03"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-04",
@@ -123,7 +126,8 @@
         "CLM-03",
         "CLM-04",
         "CLM-05"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

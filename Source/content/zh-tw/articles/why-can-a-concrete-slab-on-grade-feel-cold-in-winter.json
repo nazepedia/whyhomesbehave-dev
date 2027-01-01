@@ -54,7 +54,8 @@
       "url": "https://bsesc.energy.gov/energy-basics/high-r-foundations",
       "source_type": "官方技術資料",
       "supports": "未保溫混凝土地坪板與較冷地面形成熱橋，會把室內熱量傳向土壤；地坪與基礎保溫有助改善能源表現。",
-      "limitations": "內容著重節能與基礎保溫，沒有量化不同地材的足底體感差異。"
+      "limitations": "內容著重節能與基礎保溫，沒有量化不同地材的足底體感差異。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -63,7 +64,8 @@
       "url": "https://bsesc.energy.gov/energy-basics/slab-edge-insulation-processrequirements",
       "source_type": "官方技術資料",
       "supports": "地坪板邊緣可向周圍土壤導熱；板邊保溫可減少熱橋，並降低與低表面溫度相關的濕氣問題。",
-      "limitations": "實際作法與保溫深度受所在地法規、基礎型式與施工條件影響。"
+      "limitations": "實際作法與保溫深度受所在地法規、基礎型式與施工條件影響。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -72,7 +74,8 @@
       "url": "https://bsesc.energy.gov/energy-basics/insulating-existing-slabs",
       "source_type": "官方技術資料",
       "supports": "既有未保溫地坪上增加保溫層與浮動地板可改善能源表現與舒適度。",
-      "limitations": "指南討論特定改造方式，未替每種地坪提供通用施工細節。"
+      "limitations": "指南討論特定改造方式，未替每種地坪提供通用施工細節。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

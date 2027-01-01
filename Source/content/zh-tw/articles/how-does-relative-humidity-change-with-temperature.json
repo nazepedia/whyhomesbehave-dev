@@ -65,7 +65,8 @@
       "publisher": "National Weather Service, Louisville",
       "url": "https://www.weather.gov/lmk/humidity",
       "supports": "說明相對濕度是實際水氣量相對於當前溫度下飽和水氣量的比例；相同水氣量下，冷空氣相對濕度較高、暖空氣較低。",
-      "limitations": "資料以氣象概念解說為主，並非住宅除濕設備選型或建築材料含水率指南。"
+      "limitations": "資料以氣象概念解說為主，並非住宅除濕設備選型或建築材料含水率指南。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -73,7 +74,8 @@
       "publisher": "NOAA National Environmental Satellite, Data, and Information Service",
       "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-humidity",
       "supports": "定義絕對濕度、相對濕度與露點，說明空氣溫度改變時相對濕度會隨飽和水氣量改變。",
-      "limitations": "教育性簡介未提供特定住宅量測誤差或控制設定的建議。"
+      "limitations": "教育性簡介未提供特定住宅量測誤差或控制設定的建議。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -81,7 +83,8 @@
       "publisher": "National Weather Service",
       "url": "https://forecast.weather.gov/glossary.php?word=relative+humidity",
       "supports": "指出相對濕度同時取決於水氣含量與溫度，不能單獨代表空氣中實際水氣總量。",
-      "limitations": "詞彙定義用於氣象語境；住宅局部微氣候還須考慮表面溫度與空氣交換。"
+      "limitations": "詞彙定義用於氣象語境；住宅局部微氣候還須考慮表面溫度與空氣交換。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

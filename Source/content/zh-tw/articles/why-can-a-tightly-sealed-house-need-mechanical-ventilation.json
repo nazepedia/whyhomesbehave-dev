@@ -54,7 +54,8 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality",
       "source_type": "專業技術資料",
       "supports": "氣密與隔熱改善若沒有維持適當通風，室內污染物及水氣可能累積；通風有助稀釋污染物與管理濕氣。",
-      "limitations": "EPA 頁面提供一般室內空氣品質資訊，不為個別家庭指定通風量或設備型式。"
+      "limitations": "EPA 頁面提供一般室內空氣品質資訊，不為個別家庭指定通風量或設備型式。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -63,7 +64,8 @@
       "url": "https://bsesc.energy.gov/energy-basics/hvac-whole-house-ventilation-0",
       "source_type": "專業技術資料",
       "supports": "全屋機械通風可透過排氣、送氣、平衡式或能量回收方式，引入室外空氣並排出室內空氣。",
-      "limitations": "頁面屬通風系統概述，具體風量應依住宅規模、設計與所在地法規計算。"
+      "limitations": "頁面屬通風系統概述，具體風量應依住宅規模、設計與所在地法規計算。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -72,7 +74,8 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/how-does-outdoor-air-enter-building",
       "source_type": "專業技術資料",
       "supports": "室外空氣可透過自然通風、縫隙滲入或機械方式進出；多數一般住宅強制送風系統不一定會主動引入新鮮室外空氣。",
-      "limitations": "頁面屬美國住宅環境背景，其他國家的住宅通風規範及設備配置可能不同。"
+      "limitations": "頁面屬美國住宅環境背景，其他國家的住宅通風規範及設備配置可能不同。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

@@ -81,7 +81,8 @@
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/",
       "supports": "支持室內空氣分配原理、迴路質量守恆、空氣分層與送回風氣流組織（含短路效應）之工程基礎。",
-      "limitations": "屬於理論與空間設計原則，對各異形房間仍需結合實際出風口型式與家具配置判定。"
+      "limitations": "屬於理論與空間設計原則，對各異形房間仍需結合實際出風口型式與家具配置判定。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-doe-energysaver-ducts",
@@ -90,7 +91,8 @@
       "source_type": "government",
       "url": "https://www.energy.gov/energysaver",
       "supports": "支持住宅回風口阻礙、集中回風限制與配風平衡對房間舒適及耗能影響的一般原則。",
-      "limitations": "未涵蓋特定建築法規對防火風門或住宅隔音設計之細部規範。"
+      "limitations": "未涵蓋特定建築法規對防火風門或住宅隔音設計之細部規範。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-bsc-pressures-airflow",
@@ -99,7 +101,8 @@
       "source_type": "professional_organization",
       "url": "https://buildingscience.com/",
       "supports": "支持關門臥室回風受阻引發壓差、外殼非預期滲風，以及負壓對燃燒設備與污染物抽吸風險之建築科學研究。",
-      "limitations": "主要基於北美中央強制空氣系統實務經驗，引用至無風管分體空調住宅時需釐清系統差異。"
+      "limitations": "主要基於北美中央強制空氣系統實務經驗，引用至無風管分體空調住宅時需釐清系統差異。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-pnnl-basc",
@@ -108,7 +111,8 @@
       "source_type": "research_lab",
       "url": "https://basc.pnnl.gov/",
       "supports": "支持各房獨立回風、轉移風口（transfer grille）、跳接風管（jump duct）與避免污染區設回風口的實務設計指南。",
-      "limitations": "不同方案在隔音、隱私、施工難度與濾網維護成本上各有取捨，需依住宅現況評估。"
+      "limitations": "不同方案在隔音、隱私、施工難度與濾網維護成本上各有取捨，需依住宅現況評估。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-nist-airflow",
@@ -117,7 +121,8 @@
       "source_type": "government",
       "url": "https://www.nist.gov/",
       "supports": "支持房間門開關狀態與跨區流動阻力如何改變住宅內分區壓差分布的模擬研究基礎。",
-      "limitations": "模擬屬原則性展示，具體壓差大小依賴各房間漏氣面積與風機總風量。"
+      "limitations": "模擬屬原則性展示，具體壓差大小依賴各房間漏氣面積與風機總風量。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-ashrae-622",
@@ -126,7 +131,8 @@
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/",
       "supports": "支持住宅空氣品質管理中，避免將污染區與潮濕空間納入強制循環回風以及重視排氣壓差安全的標準原則。",
-      "limitations": "標準重心在於通風與室內空氣品質，並未強制規定所有住宅採用單一固定高度的回風口。"
+      "limitations": "標準重心在於通風與室內空氣品質，並未強制規定所有住宅採用單一固定高度的回風口。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

@@ -56,7 +56,8 @@
       "publisher": "美國能源部（U.S. Department of Energy）",
       "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf#page=2",
       "supports": "以濕空氣接觸冰冷飲料杯的例子說明，當濕空氣遇到較冷表面時，水分可能凝結成液體。",
-      "limitations": "家庭通風指南以概念解說為主，沒有提供不同材料的結露計算或風險預測。"
+      "limitations": "家庭通風指南以概念解說為主，沒有提供不同材料的結露計算或風險預測。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "ASHRAE16",
@@ -64,7 +65,8 @@
       "publisher": "ASHRAE",
       "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
       "supports": "定義室內表面結露條件，並說明冷點、局部表面溫度及隱藏結露的風險。",
-      "limitations": "工程手冊內容較專業，特定牆體是否結露仍須依材料層次、溫濕度及施工細節分析。"
+      "limitations": "工程手冊內容較專業，特定牆體是否結露仍須依材料層次、溫濕度及施工細節分析。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "EPA_MOISTURE",
@@ -72,7 +74,8 @@
       "publisher": "美國環境保護署（U.S. EPA）",
       "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
       "supports": "說明露點、表面溫度、空氣滲漏與建築內部結露的關聯。",
-      "limitations": "資料以建築設計、施工和維護為主，並非針對單一住宅的現場診斷。"
+      "limitations": "資料以建築設計、施工和維護為主，並非針對單一住宅的現場診斷。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "EPA_MOLD",
@@ -80,7 +83,8 @@
       "publisher": "美國環境保護署（U.S. EPA）",
       "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
       "supports": "說明控制濕氣、修復水源及避免冷表面結露有助降低室內黴菌問題。",
-      "limitations": "一般性黴菌管理指引，不代表所有結露都會導致黴菌或健康症狀。"
+      "limitations": "一般性黴菌管理指引，不代表所有結露都會導致黴菌或健康症狀。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

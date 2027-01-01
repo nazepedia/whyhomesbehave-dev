@@ -51,7 +51,8 @@
       "url": "https://www.energystar.gov/products/room_air_conditioners",
       "source_type": "官方技術資料",
       "supports": "窗型／房間冷氣的安裝位置與送風方向會影響冷空氣分布；靠近房間角落時應考慮機型是否能把氣流導向需要的位置。",
-      "limitations": "產品選購指南，不提供每種房間幾何形狀的氣流模擬。"
+      "limitations": "產品選購指南，不提供每種房間幾何形狀的氣流模擬。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -60,7 +61,8 @@
       "url": "https://www.energystar.gov/products/room_air_conditioners",
       "source_type": "官方技術資料",
       "supports": "額外使用風扇可幫助把冷空氣散布到房間其他位置；冷氣安裝不當也可能漏氣並降低舒適度。",
-      "limitations": "建議為一般性做法，實際效果取決於房間大小、隔間、家具與風扇配置。"
+      "limitations": "建議為一般性做法，實際效果取決於房間大小、隔間、家具與風扇配置。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

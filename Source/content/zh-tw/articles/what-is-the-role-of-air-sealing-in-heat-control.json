@@ -82,7 +82,8 @@
       "claim_ids": [
         "CLM-01",
         "CLM-04"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-02",
@@ -97,7 +98,8 @@
         "CLM-02",
         "CLM-04",
         "CLM-05"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-03",
@@ -111,7 +113,8 @@
         "CLM-02",
         "CLM-03",
         "CLM-05"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-04",
@@ -123,7 +126,8 @@
       "limitations": "實際滲漏量極度依賴裂縫幾何、風向遮蔽與設備同時運轉狀態，無法僅憑建築外觀準確推算。",
       "claim_ids": [
         "CLM-03"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

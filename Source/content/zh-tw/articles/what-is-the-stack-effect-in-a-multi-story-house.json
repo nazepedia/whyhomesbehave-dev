@@ -82,7 +82,8 @@
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/",
       "supports": "支持建築空氣滲透章節中，溫差浮力壓差、風壓疊加、中性壓力面及正向／反向煙囪效應的基礎物理公式與原則。",
-      "limitations": "屬理論與設計評估框架，實務房屋的滲漏路徑高度不均勻，須搭配實測或分區氣流分析判讀。"
+      "limitations": "屬理論與設計評估框架，實務房屋的滲漏路徑高度不均勻，須搭配實測或分區氣流分析判讀。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-nrcan-keeping-heat-in",
@@ -91,7 +92,8 @@
       "source_type": "government",
       "url": "https://natural-resources.canada.ca/",
       "supports": "支持加拿大自然資源部對住宅煙囪效應、高低層正負壓分布、閣樓濕氣輸送與燃燒回煙風險的系統性科普說明。",
-      "limitations": "以寒冷氣候供暖季住宅為主要敘述背景；於溫暖濕熱氣候下，夏季反向效應與濕氣移入的重要性相對較高。"
+      "limitations": "以寒冷氣候供暖季住宅為主要敘述背景；於溫暖濕熱氣候下，夏季反向效應與濕氣移入的重要性相對較高。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-nist-airflow",
@@ -100,7 +102,8 @@
       "source_type": "government",
       "url": "https://www.nist.gov/",
       "supports": "支持建築垂直連通空間（樓梯井、豎井）、孔口分布及風壓耦合對跨樓層壓差與氣流方向之模擬研究原則。",
-      "limitations": "數值模擬結果受邊界條件與開孔假設影響，僅用於理解物理趨勢，不直接代表個別房屋數值。"
+      "limitations": "數值模擬結果受邊界條件與開孔假設影響，僅用於理解物理趨勢，不直接代表個別房屋數值。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-doe-energysaver-air-sealing",
@@ -109,7 +112,8 @@
       "source_type": "government",
       "url": "https://www.energy.gov/energysaver",
       "supports": "支持將頂樓閣樓界面與地下室／底層邊樑孔隙列為阻斷煙囪效應關鍵漏氣路徑的實務原則。",
-      "limitations": "著重於一般氣密改善順序，涉及防潮與新風配置時須與整體住宅通風規劃並陳。"
+      "limitations": "著重於一般氣密改善順序，涉及防潮與新風配置時須與整體住宅通風規劃並陳。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-bsc-pressures-airflow",
@@ -118,7 +122,8 @@
       "source_type": "professional_organization",
       "url": "https://buildingscience.com/",
       "supports": "支持夏季反向煙囪效應、上下開口比例改變中性壓力面位置，以及建築外殼濕氣冷凝機制的專業分析。",
-      "limitations": "部分設計案例需視住宅是否有空調與機械排氣同步運轉而調整解讀。"
+      "limitations": "部分設計案例需視住宅是否有空調與機械排氣同步運轉而調整解讀。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-epa-iaq",
@@ -127,7 +132,8 @@
       "source_type": "government",
       "url": "https://www.epa.gov/indoor-air-quality-iaq",
       "supports": "支持室內負壓干擾燃燒設備排氣（回煙／一氧化碳風險）與濕氣進入建築夾層衍生黴菌的健康安全指引。",
-      "limitations": "屬於風險教育與防範原則，遇到實際燃燒設備異常或異味時應立即由專業單位檢測。"
+      "limitations": "屬於風險教育與防範原則，遇到實際燃燒設備異常或異味時應立即由專業單位檢測。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

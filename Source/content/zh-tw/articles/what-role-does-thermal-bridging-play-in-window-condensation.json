@@ -91,7 +91,8 @@
         "C01",
         "C02",
         "C05"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -104,7 +105,8 @@
       "claim_ids": [
         "C01",
         "C04"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -117,7 +119,8 @@
       "claim_ids": [
         "C02",
         "C03"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S04",
@@ -130,7 +133,8 @@
       "claim_ids": [
         "C02",
         "C04"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S05",
@@ -142,7 +146,8 @@
       "limitations": "DOE 網頁偏重產品選型與節能原則，關於安裝對位深度的細部圖說仍需配合具體牆體構造查閱。",
       "claim_ids": [
         "C03"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S06",
@@ -154,7 +159,8 @@
       "limitations": "NFRC 屬北美評定體系，各地區標章與計算條件不盡相同，分數僅能用於產品間相對比較。",
       "claim_ids": [
         "C05"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

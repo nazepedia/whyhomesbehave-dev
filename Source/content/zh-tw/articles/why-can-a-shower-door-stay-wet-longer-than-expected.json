@@ -55,7 +55,8 @@
       "publisher": "賓州州立大學（Pennsylvania State University）",
       "url": "https://courses.ems.psu.edu/geog3/book/export/html/905",
       "supports": "說明蒸發速率受溫度、相對濕度、風與其他氣象條件影響，乾燥空氣與氣流通常有利於加快蒸發。",
-      "limitations": "教材以氣候與水文蒸發作介紹，沒有測量特定淋浴門玻璃的乾燥時間。"
+      "limitations": "教材以氣候與水文蒸發作介紹，沒有測量特定淋浴門玻璃的乾燥時間。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "EPA_BATH",
@@ -63,7 +64,8 @@
       "publisher": "美國環境保護署（U.S. EPA）",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
       "supports": "建議浴室排風應排到室外，並指出浴室通風對移除不必要濕氣的重要性。",
-      "limitations": "指引是一般住宅空氣品質與裝修建議，未規定不同浴室面積或玻璃材質的固定乾燥時長。"
+      "limitations": "指引是一般住宅空氣品質與裝修建議，未規定不同浴室面積或玻璃材質的固定乾燥時長。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "EPA_MOLD",
@@ -71,7 +73,8 @@
       "publisher": "美國環境保護署（U.S. EPA）",
       "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
       "supports": "建議將浴室等產生濕氣的來源通風到室外，以降低室內濕度和黴菌風險。",
-      "limitations": "一般性黴菌預防資料，不是針對淋浴門表面處理或清潔劑效果的研究。"
+      "limitations": "一般性黴菌預防資料，不是針對淋浴門表面處理或清潔劑效果的研究。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "ASHRAE16",
@@ -79,7 +82,8 @@
       "publisher": "ASHRAE",
       "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
       "supports": "提供結露的物理定義，可用來區分液態水殘留與空氣水蒸氣在冷表面的結露。",
-      "limitations": "資料主要討論建築表面結露，不研究淋浴後玻璃上的水滴附著特性。"
+      "limitations": "資料主要討論建築表面結露，不研究淋浴後玻璃上的水滴附著特性。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

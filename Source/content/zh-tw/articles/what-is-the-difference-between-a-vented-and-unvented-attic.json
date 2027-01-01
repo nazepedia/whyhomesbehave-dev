@@ -85,7 +85,8 @@
         "CLM-03",
         "CLM-04",
         "CLM-05"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-02",
@@ -98,7 +99,8 @@
       "claim_ids": [
         "CLM-01",
         "CLM-03"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-03",
@@ -111,7 +113,8 @@
       "claim_ids": [
         "CLM-04",
         "CLM-05"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-04",
@@ -123,7 +126,8 @@
       "limitations": "工程手冊偏向物理原則與模型分析，無法涵蓋單棟建築之屋面漏水歷史或施工瑕疵。",
       "claim_ids": [
         "CLM-02"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

@@ -66,7 +66,8 @@
       "publisher": "美國國家氣象局（National Weather Service）",
       "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
       "supports": "說明相對濕度受到溫度影響，而露點更直接反映空氣中的水氣狀態。",
-      "limitations": "氣象資料使用大氣情境作解釋；建築表面結露還需知道實際表面溫度。"
+      "limitations": "氣象資料使用大氣情境作解釋；建築表面結露還需知道實際表面溫度。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "EPA_MOISTURE",
@@ -74,7 +75,8 @@
       "publisher": "美國環境保護署（U.S. EPA）",
       "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
       "supports": "提供相對濕度的物理定義、露點與相對濕度關係圖，以及空氣達到露點後接觸冷表面會結露的說明。",
-      "limitations": "文件中的心理濕圖範例有特定氣壓與溫度條件，不宜直接套用為每個房間的固定門檻。"
+      "limitations": "文件中的心理濕圖範例有特定氣壓與溫度條件，不宜直接套用為每個房間的固定門檻。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "ASHRAE16",
@@ -82,7 +84,8 @@
       "publisher": "ASHRAE",
       "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
       "supports": "說明室內表面低於露點會結露，以及窗戶與局部熱橋造成表面溫度差異。",
-      "limitations": "章節不是一般家用濕度控制的法規或通用設定值。"
+      "limitations": "章節不是一般家用濕度控制的法規或通用設定值。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "ENERGYSTAR",
@@ -90,7 +93,8 @@
       "publisher": "ENERGY STAR（美國環境保護署與能源部共同推動的能源效率計畫）",
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "確認窗戶內側表面低於室內空氣露點時會結露，並指出室內濕度管理有助降低窗戶結露。",
-      "limitations": "指南以窗戶作為示例，無法單獨決定牆體或其他材料的結露風險。"
+      "limitations": "指南以窗戶作為示例，無法單獨決定牆體或其他材料的結露風險。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "EPA_MOLD",
@@ -98,7 +102,8 @@
       "publisher": "美國環境保護署（U.S. EPA）",
       "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
       "supports": "建議把室內相對濕度控制在較低範圍，並利用排風、空調或除濕等方式降低黴菌生長所需的水分條件。",
-      "limitations": "一般預防指引中的濕度建議並非適用於所有氣候、建築構造與表面溫度的保證值。"
+      "limitations": "一般預防指引中的濕度建議並非適用於所有氣候、建築構造與表面溫度的保證值。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

@@ -66,7 +66,8 @@
       "publisher": "Health Canada",
       "url": "https://www.canada.ca/en/health-canada/services/publications/healthy-living/ventilation-indoor-environment.html",
       "supports": "支持 HRV 排出室內空氣並回收熱量；冬季以較乾室外空氣稀釋室內水氣可降低相對濕度與窗戶結露，ERV 則會傳遞部分水氣。",
-      "limitations": "內容主要以加拿大住宅及氣候為背景；效果取決於所在地、通風量、設備調校與室內水氣負荷。"
+      "limitations": "內容主要以加拿大住宅及氣候為背景；效果取決於所在地、通風量、設備調校與室內水氣負荷。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -74,7 +75,8 @@
       "publisher": "City of Vancouver",
       "url": "https://vancouver.ca/files/cov/heat-recovery-ventilation-guide-for-houses.pdf",
       "supports": "說明 HRV 的換熱與排濕運作、ERV 的熱與水氣交換，以及通風量控制概念。",
-      "limitations": "指南偏向溫帶及寒冷氣候住宅；設備型式與當地規範可能不同。"
+      "limitations": "指南偏向溫帶及寒冷氣候住宅；設備型式與當地規範可能不同。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -82,7 +84,8 @@
       "publisher": "Natural Resources Canada",
       "url": "https://prod-natural-resources.azure.cloud.nrcan-rncan.gc.ca/sites/nrcan/files/oee/files/pdf/publications/HRV_EN.pdf",
       "supports": "支持新建住宅初期可能需要較持續的通風以排出材料水氣，並說明寒冷條件下熱交換核心可能結霜及需要排水。",
-      "limitations": "指南出版年代較早，除霜溫度與控制方式不可套用到所有新型機種。"
+      "limitations": "指南出版年代較早，除霜溫度與控制方式不可套用到所有新型機種。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

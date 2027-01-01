@@ -56,7 +56,8 @@
       "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/26291.pdf#page=1",
       "source_type": "專業技術資料",
       "supports": "全屋風扇透過開窗引入較涼的室外空氣，並把室內熱空氣排向閣樓或室外；當室外較涼時可用於降溫。",
-      "limitations": "資料較舊，實際設備型式、安裝規範與操作安全要求應以現行當地規定及產品文件為準。"
+      "limitations": "資料較舊，實際設備型式、安裝規範與操作安全要求應以現行當地規定及產品文件為準。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -65,7 +66,8 @@
       "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling",
       "source_type": "專業技術資料",
       "supports": "夜間通風適合夜間較涼且有風的氣候條件；應留意室外空氣品質、溫度與濕度。",
-      "limitations": "頁面討論自然通風及風扇輔助，不是所有全屋風扇機型的安裝標準。"
+      "limitations": "頁面討論自然通風及風扇輔助，不是所有全屋風扇機型的安裝標準。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -74,7 +76,8 @@
       "url": "https://www.energy.gov/home-cooling",
       "source_type": "專業技術資料",
       "supports": "通風在炎熱潮濕氣候中未必是有效的降溫策略；遮陽、隔熱與其他冷房措施須一併考慮。",
-      "limitations": "屬整體住宅冷房策略概述，實際效果依氣候與建築條件而異。"
+      "limitations": "屬整體住宅冷房策略概述，實際效果依氣候與建築條件而異。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

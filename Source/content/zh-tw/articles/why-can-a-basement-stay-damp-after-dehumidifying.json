@@ -64,7 +64,8 @@
       "publisher": "U.S. Department of Energy, Building Science Education",
       "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
       "supports": "說明建築水分移動的四種主要機制，包括液態水、毛細作用、空氣攜濕與水蒸氣擴散。",
-      "limitations": "提供一般建築物理原理，不能單憑此頁判定特定地下室的實際滲水位置或程度。"
+      "limitations": "提供一般建築物理原理，不能單憑此頁判定特定地下室的實際滲水位置或程度。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "WHB-MOI-001-S02",
@@ -72,7 +73,8 @@
       "publisher": "U.S. Department of Energy, Building Science Education",
       "url": "https://bsesc.energy.gov/energy-basics/water-resistant-material-water-managed-foundation",
       "supports": "列出地下室及基礎可能面對的雨水、地下水、潮濕空氣、水蒸氣與管線漏水等水分威脅。",
-      "limitations": "屬於建築構造概述；實際控制方式仍需依土壤、氣候、基礎形式及現場狀況設計。"
+      "limitations": "屬於建築構造概述；實際控制方式仍需依土壤、氣候、基礎形式及現場狀況設計。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "WHB-MOI-001-S03",
@@ -80,7 +82,8 @@
       "publisher": "U.S. Department of Energy, Building Science Education",
       "url": "https://bsesc.energy.gov/energy-basics/stormwater-gutters-downspouts",
       "supports": "說明屋頂逕流若未導離基礎，可能使周邊土壤飽水並增加水分滲入室內的風險。",
-      "limitations": "所列排水作法是一般建築管理原則，不代表適用於所有地形、排水法規或基地條件。"
+      "limitations": "所列排水作法是一般建築管理原則，不代表適用於所有地形、排水法規或基地條件。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "WHB-MOI-001-S04",
@@ -88,7 +91,8 @@
       "publisher": "Building Science Corporation",
       "url": "https://buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
       "supports": "說明地下室牆體與地坪的水分控制、混凝土與土壤接觸，以及暖濕室內空氣接觸冷基礎表面時的結露風險。",
-      "limitations": "文章著重特定地下室構造與設計原則，不能取代現場檢測、建築規範或工程師評估。"
+      "limitations": "文章著重特定地下室構造與設計原則，不能取代現場檢測、建築規範或工程師評估。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

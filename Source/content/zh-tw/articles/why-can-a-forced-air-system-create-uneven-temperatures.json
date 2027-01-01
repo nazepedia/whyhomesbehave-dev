@@ -83,7 +83,8 @@
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/",
       "supports": "支持風管流體摩擦壓損、房間冷暖負荷計算與多空間熱濕平衡之工程基礎。",
-      "limitations": "屬於設計與分析參考架構，個別既有住宅的實際異常原因仍需透過現場風速、靜壓或漏氣量測確認。"
+      "limitations": "屬於設計與分析參考架構，個別既有住宅的實際異常原因仍需透過現場風速、靜壓或漏氣量測確認。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-doe-energysaver-ducts",
@@ -92,7 +93,8 @@
       "source_type": "government",
       "url": "https://www.energy.gov/energysaver",
       "supports": "支持風管漏氣、阻礙、送回風平衡、設備短循環與隨意關閉風口提高靜壓等住宅配風概念。",
-      "limitations": "屬一般住戶科普與維護指南，不提供特定廠牌空調機器的維修步驟或保固判斷。"
+      "limitations": "屬一般住戶科普與維護指南，不提供特定廠牌空調機器的維修步驟或保固判斷。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-energystar-seal-insulate",
@@ -101,7 +103,8 @@
       "source_type": "government",
       "url": "https://www.energystar.gov/",
       "supports": "支持風管氣密修補、隔熱與分區調整在改善房間冷熱不均方面的實務原則。",
-      "limitations": "改善幅度取決於既有風管漏氣位置與住宅氣密狀態，並非每棟房屋皆會產生相同體感變化。"
+      "limitations": "改善幅度取決於既有風管漏氣位置與住宅氣密狀態，並非每棟房屋皆會產生相同體感變化。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-pnnl-basc",
@@ -110,7 +113,8 @@
       "source_type": "research_lab",
       "url": "https://basc.pnnl.gov/",
       "supports": "支持系統靜壓、風管配置最佳化、多樓層熱負荷差異與平衡調整的建築科學指南。",
-      "limitations": "多數設計示例針對北美中央風管住宅，若用於吊隱式風管機或全熱交換器系統，需留意設備風機壓頭差異。"
+      "limitations": "多數設計示例針對北美中央風管住宅，若用於吊隱式風管機或全熱交換器系統，需留意設備風機壓頭差異。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-bsc-pressures-airflow",
@@ -119,7 +123,8 @@
       "source_type": "professional_organization",
       "url": "https://buildingscience.com/",
       "supports": "支持回風路徑缺失、關門壓差、風管外殼滲漏及關閉風口對靜壓影響的分析原則。",
-      "limitations": "強調系統整體耦合關係，不可孤立地只看單一送風口做出診斷。"
+      "limitations": "強調系統整體耦合關係，不可孤立地只看單一送風口做出診斷。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-ashrae-55",
@@ -128,7 +133,8 @@
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/",
       "supports": "支持室內溫度分層、局部吹風感、空氣流速與放射溫度共同影響居住者是否覺得「溫度不均」的標準框架。",
-      "limitations": "評估焦點為人體熱舒適度，而非機械設備故障排查。"
+      "limitations": "評估焦點為人體熱舒適度，而非機械設備故障排查。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

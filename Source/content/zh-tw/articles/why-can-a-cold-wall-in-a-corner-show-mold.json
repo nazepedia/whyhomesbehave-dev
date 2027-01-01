@@ -63,7 +63,8 @@
       "publisher": "ASHRAE",
       "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
       "supports": "說明局部熱橋會造成表面冷點，以及表面低於空氣露點時可能結露；亦指出結露可能造成表面劣化與黴菌問題。",
-      "limitations": "內容以建築圍護結構與空調工程為背景；沒有針對每一種住宅牆角構造提供通用診斷方法。"
+      "limitations": "內容以建築圍護結構與空調工程為背景；沒有針對每一種住宅牆角構造提供通用診斷方法。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "EPA_MOLD",
@@ -71,7 +72,8 @@
       "publisher": "美國環境保護署（U.S. EPA）",
       "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
       "supports": "說明黴菌控制應以控制水分為主，並建議修復水源、降低室內濕度、排除浴室等濕氣。",
-      "limitations": "一般性環境健康指引，不用來辨識特定牆體的漏水路徑或黴菌種類。"
+      "limitations": "一般性環境健康指引，不用來辨識特定牆體的漏水路徑或黴菌種類。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "EPA_MOISTURE",
@@ -79,7 +81,8 @@
       "publisher": "美國環境保護署（U.S. EPA）",
       "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
       "supports": "列出結露、空氣滲漏及建築內水分問題的機制，可支持「結露不是唯一水分來源」的判斷框架。",
-      "limitations": "文件提供的是建築物理與維護原則，實際原因仍需現場檢查。"
+      "limitations": "文件提供的是建築物理與維護原則，實際原因仍需現場檢查。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

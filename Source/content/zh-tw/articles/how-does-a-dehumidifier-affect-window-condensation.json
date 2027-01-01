@@ -66,7 +66,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
       "supports": "支持室內相對濕度盡量低於 60%、理想約 30% 至 50%，並指出窗戶、牆面或管線結露可作為濕度偏高的線索。",
-      "limitations": "一般室內潮濕預防指引，不代表所有氣候及建築都應使用相同設定值。"
+      "limitations": "一般室內潮濕預防指引，不代表所有氣候及建築都應使用相同設定值。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -74,7 +75,8 @@
       "publisher": "Fenestration and Glazing Industry Alliance",
       "url": "https://fgiaonline.org/resources/homeowner-resources/understanding-indoor-condensation/",
       "supports": "支持室內濕度、低室內表面溫度與室外低溫共同影響窗戶結露；同一氣溫下較高相對濕度會提高露點。",
-      "limitations": "住戶教育資料，未提供除濕機在不同住宅中的實測節露效益。"
+      "limitations": "住戶教育資料，未提供除濕機在不同住宅中的實測節露效益。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -82,7 +84,8 @@
       "publisher": "ENERGY STAR",
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "支持窗戶內表面低於潮濕室內空氣露點時會結露，並建議管理室內濕度及使用排風設備。",
-      "limitations": "一般窗戶操作建議，不涵蓋除濕機選型與容量計算。"
+      "limitations": "一般窗戶操作建議，不涵蓋除濕機選型與容量計算。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

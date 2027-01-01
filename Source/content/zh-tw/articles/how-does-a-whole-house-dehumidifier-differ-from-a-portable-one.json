@@ -62,7 +62,8 @@
       "publisher": "ENERGY STAR",
       "url": "https://www.energystar.gov/products/dehumidifiers",
       "supports": "說明可攜式除濕機通常用於單一房間或空間、全屋除濕機通常使用住宅風管處理多個位置，並比較水箱與排水配置。",
-      "limitations": "產品分類與一般使用情境不代表所有品牌或機型的設計相同，仍需核對製造商規格。"
+      "limitations": "產品分類與一般使用情境不代表所有品牌或機型的設計相同，仍需核對製造商規格。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "WHB-MOI-006-S02",
@@ -70,7 +71,8 @@
       "publisher": "Pacific Northwest National Laboratory, Building America Solution Center",
       "url": "https://basc.pnnl.gov/resource-guides/whole-house-dehumidification",
       "supports": "說明獨立可攜式、獨立風管式及整合 HVAC 的除濕配置，以及可攜式設備在多層住宅中的分布限制和風管設計考量。",
-      "limitations": "資料以美國住宅與暖濕氣候設計為主，具體配置需依當地氣候、住宅系統與產品型錄判斷。"
+      "limitations": "資料以美國住宅與暖濕氣候設計為主，具體配置需依當地氣候、住宅系統與產品型錄判斷。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

@@ -64,7 +64,8 @@
       "publisher": "ENERGY STAR",
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "支持窗戶內表面低於室內空氣露點時會結露，並建議管理室內濕度及保持窗面空氣流動。",
-      "limitations": "一般住宅窗戶指引，未描述每種窗台排水槽或安裝細節。"
+      "limitations": "一般住宅窗戶指引，未描述每種窗台排水槽或安裝細節。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -72,7 +73,8 @@
       "publisher": "U.S. Department of Energy",
       "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
       "supports": "支持窗戶結露抵抗能力與產品熱性能有關，較高結露抵抗值可降低寒冷條件下內表面結露機會。",
-      "limitations": "偏重產品選購與能源性能，不能單憑結露判定窗戶是否漏水。"
+      "limitations": "偏重產品選購與能源性能，不能單憑結露判定窗戶是否漏水。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -80,7 +82,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
       "supports": "支持窗戶、牆面或管線上的冷凝水應及時擦乾並降低水氣來源。",
-      "limitations": "一般室內潮濕與黴菌預防資料，不是窗台滲漏檢測手冊。"
+      "limitations": "一般室內潮濕與黴菌預防資料，不是窗台滲漏檢測手冊。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

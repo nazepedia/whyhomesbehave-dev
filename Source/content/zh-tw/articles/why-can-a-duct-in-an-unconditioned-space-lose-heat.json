@@ -81,7 +81,8 @@
       "limitations": "提供住宅層級原則說明，未針對特定屋齡或各別風管系統尺寸估算確定損耗百分比。",
       "claim_ids": [
         "CLM-01"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-02",
@@ -95,7 +96,8 @@
         "CLM-02",
         "CLM-04",
         "CLM-05"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-03",
@@ -110,7 +112,8 @@
         "CLM-03",
         "CLM-04",
         "CLM-05"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-04",
@@ -123,7 +126,8 @@
       "claim_ids": [
         "CLM-01",
         "CLM-03"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

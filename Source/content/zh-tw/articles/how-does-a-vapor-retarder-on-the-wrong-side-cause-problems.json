@@ -54,7 +54,8 @@
       "url": "https://bsesc.energy.gov/energy-basics/vapor-barriers",
       "source_type": "官方技術資料",
       "supports": "水氣緩阻層的種類與位置須依氣候區及外牆構造決定；在部分氣候中，固定放在室內側可能阻礙牆體向室內乾燥。",
-      "limitations": "資料為概論，沒有涵蓋所有材料組合或每一氣候區的完整設計表。"
+      "limitations": "資料為概論，沒有涵蓋所有材料組合或每一氣候區的完整設計表。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -63,7 +64,8 @@
       "url": "https://bsesc.energy.gov/energy-basics/understanding-vapor-retarders-basements",
       "source_type": "官方技術資料",
       "supports": "地下牆與地板下空間的水氣緩阻層應避免將水氣困在構造內；低透濕材料放錯位置可能限制乾燥。",
-      "limitations": "主要討論地下室與地板下空間，不可直接套用到所有地上外牆。"
+      "limitations": "主要討論地下室與地板下空間，不可直接套用到所有地上外牆。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -72,7 +74,8 @@
       "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
       "source_type": "官方技術資料",
       "supports": "建築水分傳輸包括液態水、毛細作用、空氣攜濕與水蒸氣擴散；控制策略須處理不同水分路徑。",
-      "limitations": "原理性說明，不能代替特定牆體的熱濕模擬。"
+      "limitations": "原理性說明，不能代替特定牆體的熱濕模擬。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

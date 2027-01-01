@@ -65,7 +65,8 @@
       "publisher": "University of Minnesota Extension",
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
       "supports": "定義水氣擴散，並指出其受材料透氣性及水氣壓差影響；地下水側較潮時，水氣可能穿過混凝土牆與地坪往室內移動。",
-      "limitations": "說明的是一般地下室情境，並未提供個別混凝土配比或牆體構造的實測擴散量。"
+      "limitations": "說明的是一般地下室情境，並未提供個別混凝土配比或牆體構造的實測擴散量。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -73,7 +74,8 @@
       "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "說明水氣擴散由水氣壓差與材料水氣透過率共同決定，且多數材料只能減緩、不能完全阻止水氣擴散。",
-      "limitations": "內容為建築科學通則；材料的實際透濕性須依產品資料、厚度及施工狀態確認。"
+      "limitations": "內容為建築科學通則；材料的實際透濕性須依產品資料、厚度及施工狀態確認。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -81,7 +83,8 @@
       "publisher": "Building Science Corporation",
       "url": "https://buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
       "supports": "說明地下室基礎須控制地下水及毛細水，並為已進入構造的水氣保留適當乾燥路徑。",
-      "limitations": "文章討論的是地下室構造設計原則，不能據此推定所有混凝土牆都應採用相同內外側材料配置。"
+      "limitations": "文章討論的是地下室構造設計原則，不能據此推定所有混凝土牆都應採用相同內外側材料配置。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

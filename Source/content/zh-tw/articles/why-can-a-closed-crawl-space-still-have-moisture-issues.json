@@ -53,7 +53,8 @@
       "url": "https://bsesc.energy.gov/energy-basics/crawlspace-capillary-break-crawlspace-floors",
       "source_type": "官方技術資料",
       "supports": "土壤水氣可進入地板下空間；地面應使用連續、接縫密封並向牆與柱延伸的防潮層，且仍須管理地表水與排水。",
-      "limitations": "資料說明地面水氣控制，不能代替現場排水或滲漏診斷。"
+      "limitations": "資料說明地面水氣控制，不能代替現場排水或滲漏診斷。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -62,7 +63,8 @@
       "url": "https://www.buildingscience.com/documents/information-sheets/crawlspace-insulation",
       "source_type": "建築科學專業資料",
       "supports": "封閉式地板下空間仍須控制地面水氣、密封、保溫並以室內空氣調節溫濕度，才能降低黴菌與材料劣化風險。",
-      "limitations": "專業機構提出的設計取向，實際施工須依當地法規與住宅條件決定。"
+      "limitations": "專業機構提出的設計取向，實際施工須依當地法規與住宅條件決定。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -71,7 +73,8 @@
       "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
       "source_type": "官方技術資料",
       "supports": "建築中的水分可能來自液態水、毛細作用、空氣攜濕及水蒸氣擴散，控制時須分別處理。",
-      "limitations": "原理性資料，不針對單一封閉式地板下空間作測量。"
+      "limitations": "原理性資料，不針對單一封閉式地板下空間作測量。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

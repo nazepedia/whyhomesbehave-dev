@@ -66,7 +66,8 @@
       "publisher": "Building Science Corporation",
       "url": "https://www.buildingscience.com/documents/digests/bsd-controlling-cold-weather-condensation-using-insulation?searchterm=interstitial+condensation",
       "supports": "支持寒冷天候牆體內結露常與空氣滲漏有關，外保溫可提高敏感層溫度並降低部分結露風險。",
-      "limitations": "文章聚焦寒冷氣候與特定建築物理分析；不同氣候、材料與牆體配置仍需個別評估。"
+      "limitations": "文章聚焦寒冷氣候與特定建築物理分析；不同氣候、材料與牆體配置仍需個別評估。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -74,7 +75,8 @@
       "publisher": "U.S. Department of Energy, Building America Solution Center / PNNL",
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "支持水氣可透過空氣流動、蒸氣擴散、液態水及毛細作用移動；濕空氣遇到低於露點的表面可能凝結。",
-      "limitations": "概論性資料，未提供特定牆體完整熱濕計算或設計值。"
+      "limitations": "概論性資料，未提供特定牆體完整熱濕計算或設計值。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -82,7 +84,8 @@
       "publisher": "ASHRAE Handbook",
       "url": "https://handbook.ashrae.org/Handbooks/S16/IP/S16_Ch22/s16_ch22_ip.aspx",
       "supports": "支持建築圍護結構內部可能出現隱蔽結露，溫度、室內濕度、材料熱性能與水氣控制層會影響風險。",
-      "limitations": "章節主要討論加濕器與圍護結構，不是特定牆體設計規範。"
+      "limitations": "章節主要討論加濕器與圍護結構，不是特定牆體設計規範。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

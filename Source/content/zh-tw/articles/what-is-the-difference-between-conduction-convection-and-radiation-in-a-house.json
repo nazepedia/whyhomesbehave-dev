@@ -78,7 +78,8 @@
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/",
       "supports": "支持傳導、對流與輻射三種基本熱傳遞定律、熱橋概念及建築圍護結構複合熱傳模型。",
-      "limitations": "屬於基礎熱傳理論與工程參考架構，實際住宅計算還需納入接觸熱阻、濕氣耦合、太陽角度與動態熱儲能條件。"
+      "limitations": "屬於基礎熱傳理論與工程參考架構，實際住宅計算還需納入接觸熱阻、濕氣耦合、太陽角度與動態熱儲能條件。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-doe-energysaver-insulation",
@@ -87,7 +88,8 @@
       "source_type": "government",
       "url": "https://www.energy.gov/energysaver",
       "supports": "支持以一般住宅視角區分三種熱傳機制，以及說明多數隔熱材主要抑制傳導、對流，而輻射阻隔層針對輻射熱交換。",
-      "limitations": "屬科普與住宅選材導覽，未涵蓋複雜結構熱橋數值模擬或各國特定法規測試標準。"
+      "limitations": "屬科普與住宅選材導覽，未涵蓋複雜結構熱橋數值模擬或各國特定法規測試標準。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-ashrae-55",
@@ -96,7 +98,8 @@
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/",
       "supports": "支持平均輻射溫度、空氣溫度、空氣流速、濕度、衣著與代謝率共同決定人體熱舒適度的標準定義。",
-      "limitations": "標準針對多數一般室內活動人群之舒適條件，無法替代個人健康狀況判斷或特殊環境之職業安全評估。"
+      "limitations": "標準針對多數一般室內活動人群之舒適條件，無法替代個人健康狀況判斷或特殊環境之職業安全評估。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-ornl-envelope",
@@ -105,7 +108,8 @@
       "source_type": "research_lab",
       "url": "https://www.ornl.gov/",
       "supports": "支持屋頂、閣樓與牆體組件中三種熱傳機制交互作用的實測與研究背景。",
-      "limitations": "不同建築構造（木構、鋼構與鋼筋混凝土）中各機制的占比差異顯著，不可直接套用單一構造比例。"
+      "limitations": "不同建築構造（木構、鋼構與鋼筋混凝土）中各機制的占比差異顯著，不可直接套用單一構造比例。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-abri-building-physics",
@@ -114,7 +118,8 @@
       "source_type": "government",
       "url": "https://www.abri.gov.tw/",
       "supports": "支持亞熱帶建築外殼在日照輻射、通風對流與構造傳導上的綜合考量原則。",
-      "limitations": "著重於區域氣候之建築設計與外殼評估原則，非個別住宅材料採購建議。"
+      "limitations": "著重於區域氣候之建築設計與外殼評估原則，非個別住宅材料採購建議。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

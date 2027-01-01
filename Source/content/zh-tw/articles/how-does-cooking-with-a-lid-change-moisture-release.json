@@ -65,7 +65,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
       "supports": "指出煮沸或蒸煮食物會增加室內水分，烹飪及室內其他活動可能造成過量濕氣。",
-      "limitations": "以住宅潮濕控制為主，未比較不同鍋蓋設計的蒸氣逸散量。"
+      "limitations": "以住宅潮濕控制為主，未比較不同鍋蓋設計的蒸氣逸散量。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "WHB-MOI-010-S02",
@@ -73,7 +74,8 @@
       "publisher": "U.S. Department of Energy, Building Science Education",
       "url": "https://bsesc.energy.gov/energy-basics/hvac-kitchen-exhaust",
       "supports": "說明烹飪會產生水蒸氣，並指出直接排至室外的廚房排氣可移除水氣與烹飪污染物。",
-      "limitations": "頁面聚焦廚房排氣，不提供加蓋與未加蓋烹調的定量比較。"
+      "limitations": "頁面聚焦廚房排氣，不提供加蓋與未加蓋烹調的定量比較。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "WHB-MOI-010-S03",
@@ -81,7 +83,8 @@
       "publisher": "University of Illinois Urbana-Champaign, Physics Van",
       "url": "https://van.physics.illinois.edu/ask/listing/1452",
       "supports": "以鍋中沸水說明蒸發、加蓋後蒸氣不易直接逸散，以及水蒸氣在鍋蓋凝結並滴回液體的現象。",
-      "limitations": "屬於物理問答的定性說明，不是不同鍋具或鍋蓋密合程度的實驗測量。"
+      "limitations": "屬於物理問答的定性說明，不是不同鍋具或鍋蓋密合程度的實驗測量。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "WHB-MOI-010-S04",
@@ -89,7 +92,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
       "supports": "建議烹飪時使用排氣設備或開窗，並說明烹飪相關活動會增加室內水分。",
-      "limitations": "是一般住宅潮濕與霉菌預防指引，未訂定每種烹飪方式的專屬排氣量。"
+      "limitations": "是一般住宅潮濕與霉菌預防指引，未訂定每種烹飪方式的專屬排氣量。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

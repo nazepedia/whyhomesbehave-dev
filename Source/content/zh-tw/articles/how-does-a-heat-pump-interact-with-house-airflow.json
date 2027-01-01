@@ -55,7 +55,8 @@
       "url": "https://www.energy.gov/articles/pump-your-savings-heat-pumps",
       "source_type": "專業技術資料",
       "supports": "熱泵在不同季節把熱量移入或移出住宅；空氣源熱泵與無風管 mini-split 是常見類型。",
-      "limitations": "文章為一般性介紹，沒有涵蓋每一種機型的風量、安裝與控制細節。"
+      "limitations": "文章為一般性介紹，沒有涵蓋每一種機型的風量、安裝與控制細節。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -64,7 +65,8 @@
       "url": "https://www.energy.gov/cmei/buildings/consumer-central-air-conditioners-and-heat-pumps",
       "source_type": "政府機關網頁",
       "supports": "住宅中央冷氣與熱泵可採用風管或無風管配置；部分分離式 mini-split／multi-split 系統不透過傳統風管向多個房間分配空氣。",
-      "limitations": "頁面主要介紹住宅中央冷氣與熱泵的產品分類，不提供個別住宅的送回風量、風管配置或安裝品質判定。"
+      "limitations": "頁面主要介紹住宅中央冷氣與熱泵的產品分類，不提供個別住宅的送回風量、風管配置或安裝品質判定。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -73,7 +75,8 @@
       "url": "https://www.energy.gov/articles/5-tips-help-you-save-energy-bills-winter",
       "source_type": "專業技術資料",
       "supports": "髒污濾網可能降低氣流並增加系統負擔。",
-      "limitations": "文章不是熱泵專屬的完整維修手冊；濾網保養方式應遵循設備廠商說明。"
+      "limitations": "文章不是熱泵專屬的完整維修手冊；濾網保養方式應遵循設備廠商說明。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

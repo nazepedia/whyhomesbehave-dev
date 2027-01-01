@@ -52,7 +52,8 @@
       "url": "https://handbook.ashrae.org/handbooks/A23/IP/A23_Ch58/a23_ch58_ip.aspx",
       "source_type": "專業技術資料",
       "supports": "送風擴散器與回風格柵的位置及運作會影響房間氣流；設備應避免被家具、建築構件或其他障礙物遮擋。",
-      "limitations": "章節討論房間空氣分布的工程原則，未提供適用所有家具擺位的固定距離。"
+      "limitations": "章節討論房間空氣分布的工程原則，未提供適用所有家具擺位的固定距離。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -61,7 +62,8 @@
       "url": "https://www.energy.gov/articles/5-tips-help-you-save-energy-bills-winter",
       "source_type": "專業技術資料",
       "supports": "濾網積塵可能降低氣流，使系統運作更吃力；維護濾網是氣流管理的一部分。",
-      "limitations": "文章屬一般節能建議，濾網更換頻率仍應依設備說明、濾網種類與實際狀況調整。"
+      "limitations": "文章屬一般節能建議，濾網更換頻率仍應依設備說明、濾網種類與實際狀況調整。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

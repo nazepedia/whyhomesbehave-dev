@@ -54,7 +54,8 @@
       "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch05/A23_Ch05_si.aspx",
       "source_type": "專業技術資料",
       "supports": "高天花板空間可能出現熱分層；送風與回風高度、空氣混合情況及風扇使用會影響分層程度。",
-      "limitations": "章節以集會空間為主，住宅的高度、風口配置與熱負荷不同，不能直接套用其所有設計結論。"
+      "limitations": "章節以集會空間為主，住宅的高度、風口配置與熱負荷不同，不能直接套用其所有設計結論。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -63,7 +64,8 @@
       "url": "https://www.energy.gov/articles/5-tips-help-you-save-energy-bills-winter",
       "source_type": "專業技術資料",
       "supports": "冬季以低速反轉吊扇可協助把天花板附近的暖空氣帶回使用區；風扇本身不會提高房間空氣溫度。",
-      "limitations": "建議需符合吊扇產品的旋轉方向與安全說明；實際效果因空間與風扇位置而異。"
+      "limitations": "建議需符合吊扇產品的旋轉方向與安全說明；實際效果因空間與風扇位置而異。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -72,7 +74,8 @@
       "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx",
       "source_type": "專業技術資料",
       "supports": "地板溫度和室內表面條件會影響局部舒適；舒適不能只由單一空氣溫度代表。",
-      "limitations": "章節涵蓋多種熱舒適因素，不是住宅高天花板專題實測。"
+      "limitations": "章節涵蓋多種熱舒適因素，不是住宅高天花板專題實測。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

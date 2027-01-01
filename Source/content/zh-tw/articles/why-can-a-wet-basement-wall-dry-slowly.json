@@ -67,7 +67,8 @@
       "publisher": "Building Science Corporation",
       "url": "https://buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
       "supports": "說明地下室牆體若被內側隔熱與裝修層阻礙乾燥，可能累積水分；並指出冷基礎表面接觸潮濕室內空氣可造成凝結。",
-      "limitations": "文章討論特定地下室構造策略；不能把其中的材料建議直接套用到所有氣候、牆體或既有建築。"
+      "limitations": "文章討論特定地下室構造策略；不能把其中的材料建議直接套用到所有氣候、牆體或既有建築。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -75,7 +76,8 @@
       "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "說明混凝土與磚石孔隙可發生毛細吸水，並區分液態水、空氣攜濕與水氣擴散。",
-      "limitations": "內容為通用原理，不能單靠毛細作用解釋每一處牆面潮濕。"
+      "limitations": "內容為通用原理，不能單靠毛細作用解釋每一處牆面潮濕。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -83,7 +85,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
       "supports": "建議控制水分來源、盡快乾燥受潮材料，並指出濕潤且長期無法乾燥的多孔材料較容易出現黴菌生長。",
-      "limitations": "EPA 提供一般室內環境建議，不等於對特定牆體的含水量或黴菌狀況進行檢測。"
+      "limitations": "EPA 提供一般室內環境建議，不等於對特定牆體的含水量或黴菌狀況進行檢測。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S04",
@@ -91,7 +94,8 @@
       "publisher": "University of Minnesota Extension",
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
       "supports": "列出地下室雨水、地下水、室內水氣、毛細吸水及潮濕室外空氣凝結等來源。",
-      "limitations": "資料以明尼蘇達州住宅為背景，對其他地區僅能作為機制參考。"
+      "limitations": "資料以明尼蘇達州住宅為背景，對其他地區僅能作為機制參考。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

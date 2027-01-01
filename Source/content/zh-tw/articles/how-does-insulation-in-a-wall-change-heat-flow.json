@@ -86,7 +86,8 @@
       "source_type": "government",
       "url": "https://www.energy.gov/energysaver",
       "supports": "支持隔熱材提高熱阻（R 值）、困住靜止空氣抑制傳導與對流，以及強調隔熱不等同氣密的一般住宅原則。",
-      "limitations": "屬住宅選材與物理概念導覽，並未直接給出特定舊屋牆體可節省多少電費的保證數值。"
+      "limitations": "屬住宅選材與物理概念導覽，並未直接給出特定舊屋牆體可節省多少電費的保證數值。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-ashrae-fundamentals",
@@ -95,7 +96,8 @@
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/",
       "supports": "支持穩態與動態牆體熱傳、並聯熱路熱阻折減以及孔隙空氣層熱傳物理之基礎定義。",
-      "limitations": "屬於工程參考手冊理論架構，現場表現高度受施工精細度與濕度影響。"
+      "limitations": "屬於工程參考手冊理論架構，現場表現高度受施工精細度與濕度影響。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-ornl-envelope",
@@ -104,7 +106,8 @@
       "source_type": "research_lab",
       "url": "https://www.ornl.gov/",
       "supports": "支持牆體構造中熱橋、填裝空隙與壓縮現象如何拉低整體有效 R 值的建築外殼研究原則。",
-      "limitations": "不同牆體系統（輕鋼架、木構、混凝土與磚牆）的熱橋比例差異顯著，不可直接互相套用數值。"
+      "limitations": "不同牆體系統（輕鋼架、木構、混凝土與磚牆）的熱橋比例差異顯著，不可直接互相套用數值。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-pnnl-basc",
@@ -113,7 +116,8 @@
       "source_type": "research_lab",
       "url": "https://basc.pnnl.gov/",
       "supports": "支持連續外隔熱減緩熱橋、隔熱施工品質檢核（避免留縫與壓縮）以及氣密配合的實務指南。",
-      "limitations": "多數細部構造以北美住宅系統為基礎，在台灣鋼筋混凝土住宅應用時需配合外牆防水與耐候做法調整。"
+      "limitations": "多數細部構造以北美住宅系統為基礎，在台灣鋼筋混凝土住宅應用時需配合外牆防水與耐候做法調整。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-nrcan-keeping-heat-in",
@@ -122,7 +126,8 @@
       "source_type": "government",
       "url": "https://natural-resources.canada.ca/",
       "supports": "支持寒冷地區牆體隔熱、氣密防堵與防潮層誤置引起牆內冷凝風險的詳細科普原則。",
-      "limitations": "主要針對寒冷冬季供暖氣候，濕熱夏季空調為主地區的濕氣驅動方向可能正好相反。"
+      "limitations": "主要針對寒冷冬季供暖氣候，濕熱夏季空調為主地區的濕氣驅動方向可能正好相反。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-doe-energysaver-air-sealing",
@@ -131,7 +136,8 @@
       "source_type": "government",
       "url": "https://www.energy.gov/energysaver",
       "supports": "支持在補強隔熱前先辨識與處理空氣滲漏路徑，以避免氣流旁路繞過隔熱材的實務順序原則。",
-      "limitations": "屬一般性住宅維護指引，不含結構補強或專業氣密測試操作規程。"
+      "limitations": "屬一般性住宅維護指引，不含結構補強或專業氣密測試操作規程。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-bsc-pressures-airflow",
@@ -140,7 +146,8 @@
       "source_type": "professional_organization",
       "url": "https://buildingscience.com/",
       "supports": "支持牆體必須保有「向內或向外乾燥能力」、避免雙重不透氣隔氣層困住濕氣，以及區分內外隔熱對不同氣候濕氣影響的研究原則。",
-      "limitations": "具體材料組合需配合當地年溫濕度曲線與室內空調設定進行專業判斷。"
+      "limitations": "具體材料組合需配合當地年溫濕度曲線與室內空調設定進行專業判斷。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-abri-building-physics",
@@ -149,7 +156,8 @@
       "source_type": "government",
       "url": "https://www.abri.gov.tw/",
       "supports": "支持亞熱帶濕熱氣候下外牆隔熱、外遮陽與構造熱濕控制設計的基礎原則。",
-      "limitations": "屬區域氣候設計參考，並非單一產品施工標準。"
+      "limitations": "屬區域氣候設計參考，並非單一產品施工標準。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-epa-iaq",
@@ -158,7 +166,8 @@
       "source_type": "government",
       "url": "https://www.epa.gov/indoor-air-quality-iaq",
       "supports": "支持建築圍護結構受潮冷凝可能造成黴菌滋生並影響室內空氣品質之健康環境原則。",
-      "limitations": "不處理個人過敏或醫療診斷，僅供環境風險意識參考。"
+      "limitations": "不處理個人過敏或醫療診斷，僅供環境風險意識參考。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

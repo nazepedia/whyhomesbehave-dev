@@ -67,7 +67,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/iaq-schools/moisture-control-part-indoor-air-quality-design-tools-schools",
       "supports": "支持新建建築材料如新混凝土、未乾木材及濕式施工材料可能在初期釋放水分，施工期間受雨淋或濕氣封閉也會帶來含水風險。",
-      "limitations": "文件以學校建築為對象；此處只引用新建材料含水與施工潮濕的通用原理，不把學校數據套用到住宅。"
+      "limitations": "文件以學校建築為對象；此處只引用新建材料含水與施工潮濕的通用原理，不把學校數據套用到住宅。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -75,7 +76,8 @@
       "publisher": "U.S. Department of Energy, Building America Solution Center / PNNL",
       "url": "https://basc.pnnl.gov/resource-guides/building-materials-high-moisture-content-not-enclosed",
       "supports": "支持木材可能在運抵或施工期間受潮，混凝土、水泥、濕式保溫及塗佈材料需依施工要求乾燥後再封閉牆體。",
-      "limitations": "施工材料管理指引，不代表每一棟新屋都必然有過量含水。"
+      "limitations": "施工材料管理指引，不代表每一棟新屋都必然有過量含水。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -83,7 +85,8 @@
       "publisher": "Natural Resources Canada",
       "url": "https://prod-natural-resources.azure.cloud.nrcan-rncan.gc.ca/sites/nrcan/files/oee/files/pdf/publications/HRV_EN.pdf",
       "supports": "支持新建住宅第一年可能需要持續或較高通風，以排出新建材料釋放的水分與污染物。",
-      "limitations": "指南年代較早，實際通風需求須依住宅設計、設備容量、當地規範與濕度調整。"
+      "limitations": "指南年代較早，實際通風需求須依住宅設計、設備容量、當地規範與濕度調整。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

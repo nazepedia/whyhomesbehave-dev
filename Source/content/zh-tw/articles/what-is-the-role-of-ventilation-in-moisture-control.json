@@ -69,7 +69,8 @@
       "publisher": "U.S. Department of Energy",
       "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf",
       "supports": "說明通風是室內外空氣交換；廚房與浴室排氣應直接排到室外，並提及住戶活動會產生大量室內水氣。",
-      "limitations": "文件為美國住宅消費者指南，部分建議需依當地法規、氣候及住宅設備調整。"
+      "limitations": "文件為美國住宅消費者指南，部分建議需依當地法規、氣候及住宅設備調整。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -77,7 +78,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality",
       "supports": "指出通風有助降低室內污染物；在通風不足時，日常活動產生的水氣及污染物可能累積。",
-      "limitations": "頁面討論通風與室內空氣品質的關係，未提供特定房屋的換氣量設計值。"
+      "limitations": "頁面討論通風與室內空氣品質的關係，未提供特定房屋的換氣量設計值。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -85,7 +87,8 @@
       "publisher": "University of Minnesota Extension",
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
       "supports": "指出夏季潮濕室外空氣進入地下室後，可能在冷牆或地板表面凝結。",
-      "limitations": "以明尼蘇達州地下室為主；其他氣候區應依室外露點、室內表面溫度與季節判斷。"
+      "limitations": "以明尼蘇達州地下室為主；其他氣候區應依室外露點、室內表面溫度與季節判斷。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S04",
@@ -93,7 +96,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/improving-your-indoor-environment",
       "supports": "建議在室外空氣品質與天氣條件允許時通風，並在烹飪及淋浴時使用廚房與浴室排氣扇。",
-      "limitations": "一般建議不表示任何天氣下都應開窗；還需考慮室外污染、花粉、溫度及濕度。"
+      "limitations": "一般建議不表示任何天氣下都應開窗；還需考慮室外污染、花粉、溫度及濕度。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

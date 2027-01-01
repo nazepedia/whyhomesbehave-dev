@@ -65,7 +65,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
       "supports": "建議淋浴時及淋浴後使用排至室外的浴室風扇或在條件允許時開窗，以排出水氣。",
-      "limitations": "一般室內空氣品質指引，沒有為所有浴室指定同一個風量或運轉時間。"
+      "limitations": "一般室內空氣品質指引，沒有為所有浴室指定同一個風量或運轉時間。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "WHB-MOI-009-S02",
@@ -73,7 +74,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality",
       "supports": "指出淋浴、烹飪及室內晾衣會增加相對濕度，通風不足會使濕度維持偏高。",
-      "limitations": "以住宅整體通風與室內空氣品質為主，不提供浴室乾燥所需的固定時間。"
+      "limitations": "以住宅整體通風與室內空氣品質為主，不提供浴室乾燥所需的固定時間。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "WHB-MOI-009-S03",
@@ -81,7 +83,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
       "supports": "說明浴室風扇需排到室外，並指出風扇是否運轉及是否提供足夠排氣量都很重要。",
-      "limitations": "頁面包括裝修及通風建議，具體風量仍須依適用建築規範與浴室條件確認。"
+      "limitations": "頁面包括裝修及通風建議，具體風量仍須依適用建築規範與浴室條件確認。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

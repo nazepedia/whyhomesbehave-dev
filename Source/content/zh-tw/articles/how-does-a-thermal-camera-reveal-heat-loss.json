@@ -53,7 +53,8 @@
       "publisher": "美國能源部（DOE）／Building America 計畫",
       "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/test_methods_and_protocols.pdf",
       "supports": "說明紅外線相機顯示表面溫差、辨識熱橋與保溫層空隙的方式，並明確指出熱像儀不是濕度檢測器，判讀需要訓練與足夠溫差。",
-      "limitations": "報告出版於 2012 年；文中部分設備價格與技術背景可能已過時，但熱像儀的基本測量限制仍具有參考價值。"
+      "limitations": "報告出版於 2012 年；文中部分設備價格與技術背景可能已過時，但熱像儀的基本測量限制仍具有參考價值。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S-THERM-NREL",
@@ -61,7 +62,8 @@
       "publisher": "美國國家再生能源實驗室（NREL）",
       "url": "https://www.nrel.gov/docs/fy23osti/82173.pdf",
       "supports": "說明紅外線熱像儀可比較表面相對溫度，但若要取得準確絕對溫度，必須注意校正與材料表面特性；玻璃的紅外線反射會影響影像。",
-      "limitations": "現場檢測報告並非特定住宅的檢測結果；熱像圖仍須配合現場條件與其他測試判讀。"
+      "limitations": "現場檢測報告並非特定住宅的檢測結果；熱像圖仍須配合現場條件與其他測試判讀。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

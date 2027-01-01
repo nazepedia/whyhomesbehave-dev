@@ -66,7 +66,8 @@
       "publisher": "ASHRAE",
       "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
       "supports": "說明低於露點的窗戶表面會結露，並指出金屬窗框與其他高導熱構件可能形成局部冷點。",
-      "limitations": "章節以一般窗戶為例，沒有針對每一類通往儲藏室、車庫或玄關的玻璃門測試。"
+      "limitations": "章節以一般窗戶為例，沒有針對每一類通往儲藏室、車庫或玄關的玻璃門測試。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "NWS_DEW",
@@ -74,7 +75,8 @@
       "publisher": "美國國家氣象局（National Weather Service）",
       "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
       "supports": "提供露點的基本定義，用於說明玻璃表面低於露點時會有結露條件。",
-      "limitations": "沒有針對住宅玻璃門或門框提供性能數據。"
+      "limitations": "沒有針對住宅玻璃門或門框提供性能數據。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "ENERGYSTAR",
@@ -82,7 +84,8 @@
       "publisher": "ENERGY STAR（美國環境保護署與能源部共同推動的能源效率計畫）",
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "說明窗戶與門的安裝、窗框開口保溫、漏風及室內表面結露問題。",
-      "limitations": "美國產品選購與安裝指南，不是特定門型的現場檢查標準。"
+      "limitations": "美國產品選購與安裝指南，不是特定門型的現場檢查標準。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "DOE_VENT",
@@ -90,7 +93,8 @@
       "publisher": "美國能源部（U.S. Department of Energy）",
       "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf#page=2",
       "supports": "說明濕空氣透過未受控空氣路徑接觸冷表面可能造成結露，並提及密封建築氣流路徑的作用。",
-      "limitations": "指南討論住宅整體通風與氣密，未提供單一玻璃門的氣密測試數據。"
+      "limitations": "指南討論住宅整體通風與氣密，未提供單一玻璃門的氣密測試數據。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "EPA_MOISTURE",
@@ -98,7 +102,8 @@
       "publisher": "美國環境保護署（U.S. EPA）",
       "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
       "supports": "列出空氣滲漏、結露與水分滲入等建築潮濕機制，支持需區分結露與液態水入侵。",
-      "limitations": "一般建築濕度指引，不能替代門框或外牆現場查漏。"
+      "limitations": "一般建築濕度指引，不能替代門框或外牆現場查漏。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

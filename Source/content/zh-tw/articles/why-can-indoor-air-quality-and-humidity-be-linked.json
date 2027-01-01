@@ -64,7 +64,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
       "supports": "說明濕潤表面、積水及過高濕度可能支持黴菌等生物性污染物生長；提供室內相對濕度控制建議。",
-      "limitations": "濕度建議是一般預防指引，不代表落在建議區間即可排除所有黴菌或其他室內污染源。"
+      "limitations": "濕度建議是一般預防指引，不代表落在建議區間即可排除所有黴菌或其他室內污染源。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -72,7 +73,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality",
       "supports": "指出烹飪、淋浴與室內晾衣會增加水氣；通風不足可能讓濕度與污染物累積。",
-      "limitations": "資料討論住宅能源改善與室內空氣品質的關係，並未替個別住宅計算所需換氣量。"
+      "limitations": "資料討論住宅能源改善與室內空氣品質的關係，並未替個別住宅計算所需換氣量。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -80,7 +82,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/what-can-i-do-improve-indoor-air-quality-my-home",
       "supports": "將污染源控制、適當通風、空氣清淨／過濾及水分控制列為改善室內空氣品質的策略，並提供濕度建議。",
-      "limitations": "這是一般家庭指引；具體措施仍取決於污染源、住宅通風系統與室外空氣品質。"
+      "limitations": "這是一般家庭指引；具體措施仍取決於污染源、住宅通風系統與室外空氣品質。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

@@ -54,7 +54,8 @@
       "url": "https://bsesc.energy.gov/energy-basics/electrial-wiring-and-air-sealing",
       "source_type": "官方技術資料",
       "supports": "電線與電氣盒穿越牆、天花板及地板的孔隙可能讓空氣流動，帶來冬季冷風或夏季暖濕空氣，也可能帶入污染物；穿孔應使用相容且符合防火要求的材料密封。",
-      "limitations": "資料提供施工與密封原則，實際電氣工作須遵守當地法規並考慮電氣安全。"
+      "limitations": "資料提供施工與密封原則，實際電氣工作須遵守當地法規並考慮電氣安全。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -63,7 +64,8 @@
       "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
       "source_type": "官方技術資料",
       "supports": "空氣流動可攜帶水氣；控制潮濕室外空氣進入建築，需兼顧空氣密封與系統壓力平衡。",
-      "limitations": "原理性說明，不會指出某一插座盒的實際漏氣量。"
+      "limitations": "原理性說明，不會指出某一插座盒的實際漏氣量。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -72,7 +74,8 @@
       "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/getting-started",
       "source_type": "官方技術資料",
       "supports": "牆體、天花板及其他邊界的未密封開口可能形成顯著漏氣路徑，改善空氣密封有助降低冷暖空氣流失。",
-      "limitations": "指南並非專門針對所有電氣盒型式，不能取代電氣安全規範。"
+      "limitations": "指南並非專門針對所有電氣盒型式，不能取代電氣安全規範。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

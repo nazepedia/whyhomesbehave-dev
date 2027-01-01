@@ -82,7 +82,8 @@
       "source_type": "research_lab",
       "url": "https://www.ornl.gov/",
       "supports": "支持屋頂與閣樓組件的蓄熱釋熱機制、夜間長波輻射冷卻與隔熱層熱延遲行為之研究背景。",
-      "limitations": "研究結論隨屋頂材料、隔熱厚度與所在氣候帶變化顯著，不能將特定試驗屋的冷卻時長推廣至所有房屋。"
+      "limitations": "研究結論隨屋頂材料、隔熱厚度與所在氣候帶變化顯著，不能將特定試驗屋的冷卻時長推廣至所有房屋。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-fsec-attics",
@@ -91,7 +92,8 @@
       "source_type": "university",
       "url": "https://www.fsec.ucf.edu/",
       "supports": "支持濕熱氣候下閣樓高溫滯留、閣樓通風路徑以及未空調閣樓內風管熱得失交互影響的研究原則。",
-      "limitations": "主要以美國東南濕熱氣候之木構造住宅為研究背景，對於台灣鋼筋混凝土屋頂或密閉型非通風閣樓需搭配構造差異判讀。"
+      "limitations": "主要以美國東南濕熱氣候之木構造住宅為研究背景，對於台灣鋼筋混凝土屋頂或密閉型非通風閣樓需搭配構造差異判讀。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-ashrae-fundamentals",
@@ -100,7 +102,8 @@
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/",
       "supports": "支持固體熱容量、非穩態傳熱、夜間天空輻射交換與浮力通風之物理定義。",
-      "limitations": "屬於理論與計算方法框架，現場仍受雲量、微氣候風場、屋頂坡度與鄰棟遮蔭等多變量影響。"
+      "limitations": "屬於理論與計算方法框架，現場仍受雲量、微氣候風場、屋頂坡度與鄰棟遮蔭等多變量影響。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-pnnl-basc",
@@ -109,7 +112,8 @@
       "source_type": "research_lab",
       "url": "https://basc.pnnl.gov/",
       "supports": "支持通風型閣樓中屋簷進氣與屋脊排氣平衡配置，以及區分通風閣樓與非通風（封閉）閣樓之設計原則。",
-      "limitations": "屬設計與檢核原則，若既有多數孔道被保溫棉堵塞或採用不同結構系統，仍需現場逐項評估。"
+      "limitations": "屬設計與檢核原則，若既有多數孔道被保溫棉堵塞或採用不同結構系統，仍需現場逐項評估。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-bsc-pressures-airflow",
@@ -118,7 +122,8 @@
       "source_type": "professional_organization",
       "url": "https://buildingscience.com/",
       "supports": "支持不同氣候條件下通風型與封閉型閣樓的熱濕表現差異，以及不當改動通風口引發冷凝受潮之風險分析。",
-      "limitations": "部分案例來自北美溫寒與濕熱並存地區，引用時應先確認該屋頂究竟設計為通風或非通風構造。"
+      "limitations": "部分案例來自北美溫寒與濕熱並存地區，引用時應先確認該屋頂究竟設計為通風或非通風構造。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-abri-building-physics",
@@ -127,7 +132,8 @@
       "source_type": "government",
       "url": "https://www.abri.gov.tw/",
       "supports": "支持台灣及亞熱帶地區屋頂日照蓄熱、高熱質量混凝土構造延遲放熱對頂樓室內夜間悶熱的物理背景。",
-      "limitations": "提供的是建築物理與節能概念指引，並非個別房屋隔熱整修報價或施工規範。"
+      "limitations": "提供的是建築物理與節能概念指引，並非個別房屋隔熱整修報價或施工規範。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-epa-iaq",
@@ -136,7 +142,8 @@
       "source_type": "government",
       "url": "https://www.epa.gov/indoor-air-quality-iaq",
       "supports": "支持受潮建築組件可能滋生黴菌影響室內空氣品質，以及極端高溫暴露的風險意識原則。",
-      "limitations": "僅提供一般健康與環境風險原則，不可用於個人醫療判斷。"
+      "limitations": "僅提供一般健康與環境風險原則，不可用於個人醫療判斷。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

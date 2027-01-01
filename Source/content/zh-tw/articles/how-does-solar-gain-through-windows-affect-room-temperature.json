@@ -85,7 +85,8 @@
         "CLM-02",
         "CLM-03",
         "CLM-05"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-02",
@@ -97,7 +98,8 @@
       "limitations": "NFRC 指標主要用於北美市場門窗標準化比較；不同地區標章（如部分地區採用之遮蔽係數 SC 或 g 值）在測試邊界條件與數值表達上可能略有差異。",
       "claim_ids": [
         "CLM-03"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-03",
@@ -111,7 +113,8 @@
         "CLM-03",
         "CLM-04",
         "CLM-05"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "SRC-04",
@@ -125,7 +128,8 @@
         "CLM-01",
         "CLM-02",
         "CLM-04"
-      ]
+      ],
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

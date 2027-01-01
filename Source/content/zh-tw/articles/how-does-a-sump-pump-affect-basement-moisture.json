@@ -64,7 +64,8 @@
       "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
       "url": "https://basc.pnnl.gov/resource-guides/drain-or-sump-pump-installed-basements-or-crawlspaces",
       "supports": "說明集水坑與基礎排水管的作用是收集低處地下水並抽離，並要求排水出口導向遠離基礎的合法位置。",
-      "limitations": "具體排水接管與排放規範須依所在地法規及場地條件確認。"
+      "limitations": "具體排水接管與排放規範須依所在地法規及場地條件確認。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -72,7 +73,8 @@
       "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
       "url": "https://basc.pnnl.gov/resource-guides/sump-pump-cover-gasket",
       "supports": "說明集水坑若開口或蓋子不密合，坑內積水可能蒸發並提高室內相對濕度；建議使用有墊片且固定的密閉蓋。",
-      "limitations": "資料說明的是集水坑開口所帶來的風險，實際濕度變化取決於坑內水量、空氣流動與地下室體積。"
+      "limitations": "資料說明的是集水坑開口所帶來的風險，實際濕度變化取決於坑內水量、空氣流動與地下室體積。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -80,7 +82,8 @@
       "publisher": "University of Minnesota Extension",
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
       "supports": "指出地下室負壓可能把潮濕空氣經裂縫或開放集水坑帶入室內，並建議集水坑設置密閉蓋。",
-      "limitations": "內容是地下室常見現象說明，不能單憑濕度變化判斷集水坑是唯一水氣來源。"
+      "limitations": "內容是地下室常見現象說明，不能單憑濕度變化判斷集水坑是唯一水氣來源。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

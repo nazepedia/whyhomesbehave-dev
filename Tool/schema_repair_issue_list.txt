@@ -1,0 +1,1849 @@
+WhyHomesBehave 繁體中文文章問題檔案列表
+GitHub Repo：https://github.com/nazepedia/whyhomesbehave-dev
+掃描日期：2027-01-01
+有問題文章：105 篇
+
+001. Source/content/zh-tw/articles/how-does-insulation-in-a-wall-change-heat-flow.json（28 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[6].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[6].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[7].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[7].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[8].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[8].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+002. Source/content/zh-tw/articles/what-is-the-relationship-between-relative-humidity-and-condensation-risk.json（27 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[13].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[15].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[17].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[18].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[21].text：source_note 文字缺漏或不是非空字串。
+003. Source/content/zh-tw/articles/why-can-a-basement-ceiling-show-condensation.json（26 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[13].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[15].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[18].text：source_note 文字缺漏或不是非空字串。
+004. Source/content/zh-tw/articles/why-can-a-room-with-a-closed-door-overheat.json（26 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[6].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[6].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[7].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[7].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+005. Source/content/zh-tw/articles/why-can-a-glass-door-to-an-unheated-space-sweat.json（25 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[10].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[11].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[13].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[16].text：source_note 文字缺漏或不是非空字串。
+006. Source/content/zh-tw/articles/how-does-air-sealing-affect-condensation-on-windows.json（24 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[13].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[15].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[18].text：source_note 文字缺漏或不是非空字串。
+007. Source/content/zh-tw/articles/how-does-double-glazing-change-condensation-risk.json（24 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[5].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[5].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[5].limitations：Claim 證據限制說明缺漏或不是非空字串。
+008. Source/content/zh-tw/articles/why-can-an-attic-stay-hot-even-after-sunset.json（24 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[6].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[6].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+009. Source/content/zh-tw/articles/how-does-cooking-with-a-lid-change-moisture-release.json（23 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[6].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+010. Source/content/zh-tw/articles/what-is-the-combined-effect-of-air-sealing-and-insulation.json（23 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[13].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[14].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[15].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[18].text：source_note 文字缺漏或不是非空字串。
+011. Source/content/zh-tw/articles/what-is-the-difference-between-absolute-humidity-and-relative-humidity.json（23 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[13].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[14].text：source_note 文字缺漏或不是非空字串。
+012. Source/content/zh-tw/articles/why-can-a-basement-stay-damp-after-dehumidifying.json（23 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[6].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+013. Source/content/zh-tw/articles/why-can-a-cold-wall-in-a-corner-show-mold.json（23 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[14].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[15].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[18].text：source_note 文字缺漏或不是非空字串。
+014. Source/content/zh-tw/articles/why-do-mirrors-fog-even-with-a-bathroom-fan.json（23 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[5].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[5].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[5].limitations：Claim 證據限制說明缺漏或不是非空字串。
+015. Source/content/zh-tw/articles/how-does-roof-color-affect-attic-temperature.json（22 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+016. Source/content/zh-tw/articles/what-happens-when-warm-moist-air-hits-a-cold-surface.json（22 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[13].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[15].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[18].text：source_note 文字缺漏或不是非空字串。
+017. Source/content/zh-tw/articles/what-is-the-dew-point-and-why-does-it-matter-indoors.json（22 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[14].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[17].text：source_note 文字缺漏或不是非空字串。
+018. Source/content/zh-tw/articles/what-is-the-effect-of-a-humidifier-on-a-forced-air-system.json（22 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[13].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[14].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[15].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[16].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[19].text：source_note 文字缺漏或不是非空字串。
+019. Source/content/zh-tw/articles/what-is-the-stack-effect-in-a-multi-story-house.json（22 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+020. Source/content/zh-tw/articles/why-can-a-forced-air-system-create-uneven-temperatures.json（22 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+021. Source/content/zh-tw/articles/why-can-a-house-feel-drafty-even-when-windows-are-closed.json（22 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+022. Source/content/zh-tw/articles/why-can-a-refrigerator-exterior-collect-condensation.json（22 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[15].text：source_note 文字缺漏或不是非空字串。
+023. Source/content/zh-tw/articles/why-can-a-return-air-vent-location-matter.json（22 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+024. Source/content/zh-tw/articles/why-can-a-shower-door-stay-wet-longer-than-expected.json（22 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[14].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[17].text：source_note 文字缺漏或不是非空字串。
+025. Source/content/zh-tw/articles/what-is-the-difference-between-surface-condensation-and-interstitial-condensation.json（21 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+026. Source/content/zh-tw/articles/what-role-does-soil-moisture-play-under-a-slab.json（21 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[6].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+027. Source/content/zh-tw/articles/what-role-does-thermal-bridging-play-in-window-condensation.json（21 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+028. Source/content/zh-tw/articles/why-can-a-house-in-a-humid-climate-need-different-strategies.json（21 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[13].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[14].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[17].text：source_note 文字缺漏或不是非空字串。
+029. Source/content/zh-tw/articles/why-can-a-humidifier-make-a-room-feel-warmer.json（21 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+030. Source/content/zh-tw/articles/why-can-a-metal-window-frame-sweat-more-than-glass.json（21 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+031. Source/content/zh-tw/articles/why-can-a-new-window-still-show-condensation.json（21 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+032. Source/content/zh-tw/articles/why-can-a-room-with-many-windows-feel-colder.json（21 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[13].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[14].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[17].text：source_note 文字缺漏或不是非空字串。
+033. Source/content/zh-tw/articles/why-can-a-skylight-collect-more-condensation.json（21 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[5].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+034. Source/content/zh-tw/articles/why-can-an-unvented-bathroom-stay-humid-longer.json（21 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+035. Source/content/zh-tw/articles/how-does-indoor-air-temperature-affect-window-condensation.json（20 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+036. Source/content/zh-tw/articles/what-is-the-difference-between-conduction-convection-and-radiation-in-a-house.json（20 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+037. Source/content/zh-tw/articles/what-is-the-role-of-a-fresh-air-intake-in-a-house.json（20 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[13].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[14].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[15].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[16].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[19].text：source_note 文字缺漏或不是非空字串。
+038. Source/content/zh-tw/articles/what-is-thermal-mass-and-how-does-it-affect-a-house.json（20 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+039. Source/content/zh-tw/articles/how-does-a-dehumidifier-affect-window-condensation.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].title：callout title缺漏或不是非空字串。
+040. Source/content/zh-tw/articles/how-does-a-heat-recovery-ventilator-affect-condensation.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].title：callout title缺漏或不是非空字串。
+041. Source/content/zh-tw/articles/how-does-a-thermal-camera-reveal-heat-loss.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[13].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[14].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[17].text：source_note 文字缺漏或不是非空字串。
+042. Source/content/zh-tw/articles/how-does-exterior-insulation-change-interior-condensation-risk.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].title：callout title缺漏或不是非空字串。
+043. Source/content/zh-tw/articles/how-does-solar-gain-through-windows-affect-room-temperature.json（19 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].style：list.style 只能是 unordered 或 ordered。
+044. Source/content/zh-tw/articles/what-is-interstitial-condensation-in-a-wall.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].title：callout title缺漏或不是非空字串。
+045. Source/content/zh-tw/articles/what-is-the-difference-between-a-vented-and-unvented-attic.json（19 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].style：list.style 只能是 unordered 或 ordered。
+046. Source/content/zh-tw/articles/what-role-does-air-movement-play-in-reducing-condensation.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].title：callout title缺漏或不是非空字串。
+047. Source/content/zh-tw/articles/why-can-a-basement-with-carpet-feel-damper.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[13].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[14].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[17].text：source_note 文字缺漏或不是非空字串。
+048. Source/content/zh-tw/articles/why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].title：callout title缺漏或不是非空字串。
+049. Source/content/zh-tw/articles/why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[6].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+050. Source/content/zh-tw/articles/why-can-a-house-with-a-wood-stove-have-uneven-heating.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[13].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[14].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[17].text：source_note 文字缺漏或不是非空字串。
+051. Source/content/zh-tw/articles/why-can-a-house-with-good-insulation-still-feel-cold.json（19 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[5].style：list.style 只能是 unordered 或 ordered。
+052. Source/content/zh-tw/articles/why-can-a-leaky-roof-and-attic-moisture-be-confused.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[6].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[13].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[14].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[17].text：source_note 文字缺漏或不是非空字串。
+053. Source/content/zh-tw/articles/why-can-a-new-construction-house-have-more-window-condensation.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].title：callout title缺漏或不是非空字串。
+054. Source/content/zh-tw/articles/why-can-a-window-sill-collect-water-from-condensation.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].title：callout title缺漏或不是非空字串。
+055. Source/content/zh-tw/articles/why-can-an-upstairs-bedroom-be-hotter-at-night.json（19 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[14].style：list.style 只能是 unordered 或 ordered。
+056. Source/content/zh-tw/articles/why-can-laundry-in-a-closed-room-raise-humidity-quickly.json（19 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+057. Source/content/zh-tw/articles/how-does-a-decentralized-ventilation-system-work.json（18 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[13].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[14].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[17].text：source_note 文字缺漏或不是非空字串。
+058. Source/content/zh-tw/articles/how-does-a-whole-house-dehumidifier-differ-from-a-portable-one.json（18 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[1].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[4].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[7].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[10].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[11].title：callout title缺漏或不是非空字串。
+     - [error] content_blocks[12].text：source_note 文字缺漏或不是非空字串。
+059. Source/content/zh-tw/articles/how-does-wind-affect-heat-loss-from-a-house.json（18 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+060. Source/content/zh-tw/articles/what-is-the-role-of-air-sealing-in-heat-control.json（18 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+061. Source/content/zh-tw/articles/what-is-the-role-of-ventilation-in-moisture-control.json（18 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[12].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[14].title：callout title缺漏或不是非空字串。
+062. Source/content/zh-tw/articles/why-can-a-basement-stay-cool-in-summer.json（18 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+063. Source/content/zh-tw/articles/why-can-a-closed-attic-hatch-cause-heat-problems.json（18 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+064. Source/content/zh-tw/articles/why-can-a-duct-in-an-unconditioned-space-lose-heat.json（18 個問題）
+     - [error] sources[0].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].publisher：來源出版者缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[4].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[4].limitations：Claim 證據限制說明缺漏或不是非空字串。
+065. Source/content/zh-tw/articles/why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low.json（18 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[12].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[14].title：callout title缺漏或不是非空字串。
+066. Source/content/zh-tw/articles/why-can-a-wet-basement-wall-dry-slowly.json（18 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[12].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[14].title：callout title缺漏或不是非空字串。
+067. Source/content/zh-tw/articles/why-can-a-closet-door-show-condensation.json（17 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[4].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].risk_level：Claim risk_level缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+068. Source/content/zh-tw/articles/why-can-a-basement-floor-feel-cold-and-damp.json（16 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[11].title：callout title缺漏或不是非空字串。
+069. Source/content/zh-tw/articles/why-can-a-car-windshield-fog-from-the-inside.json（16 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].title：callout title缺漏或不是非空字串。
+070. Source/content/zh-tw/articles/why-can-a-single-pane-window-show-more-condensation.json（16 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[2].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[5].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[8].text：source_note 文字缺漏或不是非空字串。
+     - [error] content_blocks[9].title：callout title缺漏或不是非空字串。
+071. Source/content/zh-tw/articles/why-can-indoor-air-quality-and-humidity-be-linked.json（16 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[12].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[14].title：callout title缺漏或不是非空字串。
+072. Source/content/zh-tw/articles/how-does-relative-humidity-change-with-temperature.json（15 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[11].title：callout title缺漏或不是非空字串。
+073. Source/content/zh-tw/articles/what-is-vapor-diffusion-through-concrete.json（15 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[11].title：callout title缺漏或不是非空字串。
+074. Source/content/zh-tw/articles/how-does-a-sump-pump-affect-basement-moisture.json（14 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+075. Source/content/zh-tw/articles/what-happens-when-humid-air-meets-a-cold-duct.json（13 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[11].title：callout title缺漏或不是非空字串。
+076. Source/content/zh-tw/articles/why-can-a-portable-dehumidifier-ice-up.json（13 個問題）
+     - [error] sources[0].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].source_type：來源類型缺漏或不是非空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+077. Source/content/zh-tw/articles/why-can-a-radiant-floor-system-feel-different-from-forced-air.json（12 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[3].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[3].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[10].style：list.style 只能是 unordered 或 ordered。
+078. Source/content/zh-tw/articles/why-can-a-closed-crawl-space-still-have-moisture-issues.json（11 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[3].style：list.style 只能是 unordered 或 ordered。
+     - [error] content_blocks[12].style：list.style 只能是 unordered 或 ordered。
+079. Source/content/zh-tw/articles/how-does-a-heat-pump-interact-with-house-airflow.json（10 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[13].style：list.style 只能是 unordered 或 ordered。
+080. Source/content/zh-tw/articles/how-does-a-vapor-retarder-on-the-wrong-side-cause-problems.json（10 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+081. Source/content/zh-tw/articles/how-does-air-leakage-at-electrical-outlets-affect-comfort.json（10 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[12].style：list.style 只能是 unordered 或 ordered。
+082. Source/content/zh-tw/articles/what-is-the-effect-of-a-kitchen-range-hood-on-house-pressure.json（10 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+083. Source/content/zh-tw/articles/what-is-the-role-of-a-whole-house-fan.json（10 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[6].style：list.style 只能是 unordered 或 ordered。
+084. Source/content/zh-tw/articles/what-is-the-role-of-soffit-vents-in-attic-ventilation.json（10 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[11].style：list.style 只能是 unordered 或 ordered。
+085. Source/content/zh-tw/articles/why-can-a-bathroom-fan-that-vents-into-the-attic-cause-problems.json（10 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+086. Source/content/zh-tw/articles/why-can-a-concrete-slab-on-grade-feel-cold-in-winter.json（10 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+087. Source/content/zh-tw/articles/why-can-a-high-ceiling-room-feel-cooler-or-warmer.json（10 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[10].style：list.style 只能是 unordered 或 ordered。
+088. Source/content/zh-tw/articles/why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air.json（10 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+089. Source/content/zh-tw/articles/how-does-exterior-shading-affect-indoor-heat.json（9 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[12].style：list.style 只能是 unordered 或 ordered。
+090. Source/content/zh-tw/articles/what-is-the-difference-between-sensible-and-latent-heat-in-a-house.json（9 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+091. Source/content/zh-tw/articles/what-is-the-effect-of-furniture-placement-on-airflow.json（9 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[7].style：list.style 只能是 unordered 或 ordered。
+092. Source/content/zh-tw/articles/why-can-a-room-above-a-garage-be-hard-to-heat.json（9 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[10].style：list.style 只能是 unordered 或 ordered。
+093. Source/content/zh-tw/articles/why-can-a-tightly-sealed-house-need-mechanical-ventilation.json（9 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+094. Source/content/zh-tw/articles/why-can-a-window-air-conditioner-create-local-cold-spots.json（9 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+095. Source/content/zh-tw/articles/why-can-an-open-stairwell-affect-temperature-distribution.json（9 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[12].style：list.style 只能是 unordered 或 ordered。
+096. Source/content/zh-tw/articles/how-can-air-leaks-carry-moisture-into-an-attic.json（3 個問題）
+     - [error] 結構：sources 欄位必須是陣列
+     - [error] 結構：claims 欄位必須是陣列
+     - [error] 結構：content_blocks 欄位必須是陣列
+097. Source/content/zh-tw/articles/how-do-houseplants-affect-indoor-humidity.json（3 個問題）
+     - [error] 結構：sources 欄位必須是陣列
+     - [error] 結構：claims 欄位必須是陣列
+     - [error] 結構：content_blocks 欄位必須是陣列
+098. Source/content/zh-tw/articles/how-do-thermal-curtains-change-window-surface-temperature.json（3 個問題）
+     - [error] 結構：sources 欄位必須是陣列
+     - [error] 結構：claims 欄位必須是陣列
+     - [error] 結構：content_blocks 欄位必須是陣列
+099. Source/content/zh-tw/articles/how-do-window-treatments-affect-condensation.json（3 個問題）
+     - [error] 結構：sources 欄位必須是陣列
+     - [error] 結構：claims 欄位必須是陣列
+     - [error] 結構：content_blocks 欄位必須是陣列
+100. Source/content/zh-tw/articles/how-does-a-ceiling-fan-change-perceived-temperature.json（3 個問題）
+     - [error] 結構：sources 欄位必須是陣列
+     - [error] 結構：claims 欄位必須是陣列
+     - [error] 結構：content_blocks 欄位必須是陣列
+101. Source/content/zh-tw/articles/how-does-a-clothes-dryer-vent-affect-indoor-air.json（3 個問題）
+     - [error] 結構：sources 欄位必須是陣列
+     - [error] 結構：claims 欄位必須是陣列
+     - [error] 結構：content_blocks 欄位必須是陣列
+102. Source/content/zh-tw/articles/why-do-cold-water-pipes-sweat.json（3 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+103. Source/content/zh-tw/articles/why-does-an-air-conditioner-remove-humidity.json（3 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+104. Source/content/zh-tw/articles/why-does-indoor-humidity-rise-during-winter.json（3 個問題）
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+105. Source/content/zh-tw/articles/can-adding-insulation-make-moisture-problems-worse.json（1 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。

@@ -82,7 +82,8 @@
       "source_type": "professional_organization",
       "url": "https://coolroofs.org/",
       "supports": "支持太陽反射率、熱放射率、太陽反射指數（SRI）之定義，以及材料老化與污染對反射性能的影響原則。",
-      "limitations": "評級值是在標準試驗條件下針對表面材料測得，無法單獨代表某棟住宅整年度的冷房節電量或室溫下降度數。"
+      "limitations": "評級值是在標準試驗條件下針對表面材料測得，無法單獨代表某棟住宅整年度的冷房節電量或室溫下降度數。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-lbnl-heat-island",
@@ -91,7 +92,8 @@
       "source_type": "research_lab",
       "url": "https://heatisland.lbl.gov/",
       "supports": "支持太陽輻射光譜（含可見光與近紅外線）對屋面吸收率、冷屋頂與都市熱島效應之科學研究基礎。",
-      "limitations": "都市環境與建築群遮蔭會影響實地太陽輻射量，單棟建物表現須視周遭條件而定。"
+      "limitations": "都市環境與建築群遮蔭會影響實地太陽輻射量，單棟建物表現須視周遭條件而定。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-doe-energysaver-cool-roofs",
@@ -100,7 +102,8 @@
       "source_type": "government",
       "url": "https://www.energy.gov/energysaver",
       "supports": "支持冷屋頂與屋頂顏色如何與氣候、隔熱層與冬季採暖折抵產生互動之住宅評估原則。",
-      "limitations": "定位為一般決策參考指引，具體選材與塗料仍須符合當地建築法規、景觀規範與防水構造相容性。"
+      "limitations": "定位為一般決策參考指引，具體選材與塗料仍須符合當地建築法規、景觀規範與防水構造相容性。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-ornl-envelope",
@@ -109,7 +112,8 @@
       "source_type": "research_lab",
       "url": "https://www.ornl.gov/",
       "supports": "支持不同屋頂組件、反射率與閣樓隔熱厚度組合下之熱流變化研究原則。",
-      "limitations": "多數測試資料源自北美氣候與標準屋頂結構，對台灣常見鐵皮浪板、隔熱磚或磁磚斜屋頂僅作物理原理借鏡。"
+      "limitations": "多數測試資料源自北美氣候與標準屋頂結構，對台灣常見鐵皮浪板、隔熱磚或磁磚斜屋頂僅作物理原理借鏡。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-fsec-attics",
@@ -118,7 +122,8 @@
       "source_type": "university",
       "url": "https://www.fsec.ucf.edu/",
       "supports": "支持濕熱氣候中，屋面顏色、輻射阻隔層、閣樓通風及閣樓空調風管配置間的交互影響原則。",
-      "limitations": "不同屋面材質（金屬板、瓦片、瀝青瓦）背面放射與空氣間隙不同，表現不可一概而論。"
+      "limitations": "不同屋面材質（金屬板、瓦片、瀝青瓦）背面放射與空氣間隙不同，表現不可一概而論。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-abri-building-physics",
@@ -127,7 +132,8 @@
       "source_type": "government",
       "url": "https://www.abri.gov.tw/",
       "supports": "支持台灣亞熱帶高日照環境下，屋頂隔熱、反射塗料與遮陽在降低頂樓熱負荷上的應用原則。",
-      "limitations": "屬區域氣候建築外殼物理原則說明，不構成特定廠牌塗料之功效保證。"
+      "limitations": "屬區域氣候建築外殼物理原則說明，不構成特定廠牌塗料之功效保證。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

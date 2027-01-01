@@ -57,7 +57,8 @@
       "publisher": "Frigidaire Owner Support",
       "url": "https://owner.frigidaire.com/support-articles/article/1927768-dehumidifier-frost-buildup",
       "supports": "指出壓縮機式除濕機蒸發器盤管接近冰點運作，低環境溫度可能促成結霜；空氣流量受阻或濾網髒污也可能加重結冰。",
-      "limitations": "頁面針對 Frigidaire 機種提供一般排查方向，溫度下限與除霜控制仍須以各型號說明書為準。"
+      "limitations": "頁面針對 Frigidaire 機種提供一般排查方向，溫度下限與除霜控制仍須以各型號說明書為準。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -65,7 +66,8 @@
       "publisher": "ENERGY STAR",
       "url": "https://www.energystar.gov/products/dehumidifiers",
       "supports": "說明環境溫度偏低時，除濕機盤管可能結霜並降低除濕效能；部分機種有防霜感測與停機除霜功能。",
-      "limitations": "建議以產品型號的低溫運轉規格為準；不同機種的可用溫度範圍並不相同。"
+      "limitations": "建議以產品型號的低溫運轉規格為準；不同機種的可用溫度範圍並不相同。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -73,7 +75,8 @@
       "publisher": "GE Appliances Support",
       "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=54",
       "supports": "說明低室溫可能造成蒸發器盤管結冰，並建議維持適當空氣循環及依機型說明使用。",
-      "limitations": "此為 GE 支援文章，文中數值不能直接套用到其他品牌或型號。"
+      "limitations": "此為 GE 支援文章，文中數值不能直接套用到其他品牌或型號。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

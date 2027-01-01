@@ -55,7 +55,8 @@
       "publisher": "University of Illinois Urbana-Champaign Physics Van",
       "url": "https://van.physics.illinois.edu/ask/listing/2191",
       "supports": "說明車窗內側或外側起霧的共同物理條件：玻璃表面溫度低於附近空氣露點時會凝結；也提及乘員、天候及暖氣／空調的影響。",
-      "limitations": "這是科普問答，不是車輛除霧系統的工程測試，也不能據此判斷特定車型故障。"
+      "limitations": "這是科普問答，不是車輛除霧系統的工程測試，也不能據此判斷特定車型故障。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -63,7 +64,8 @@
       "publisher": "ASHRAE Handbook",
       "url": "https://handbook.ashrae.org/Handbooks/S16/IP/S16_Ch22/s16_ch22_ip.aspx",
       "supports": "支持表面溫度低於接觸空氣露點時會形成可見結露，且熱性能與室內外條件影響結露風險。",
-      "limitations": "章節主要討論建築加濕與圍護結構；此處只引用其通用露點原理。"
+      "limitations": "章節主要討論建築加濕與圍護結構；此處只引用其通用露點原理。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -71,7 +73,8 @@
       "publisher": "ENERGY STAR",
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "支持潮濕室內空氣接觸低於露點的窗戶內表面會結露，室內濕度和窗面空氣流動會影響風險。",
-      "limitations": "建議以住宅窗戶為對象；汽車玻璃的空間體積、通風及空調控制條件不同。"
+      "limitations": "建議以住宅窗戶為對象；汽車玻璃的空間體積、通風及空調控制條件不同。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

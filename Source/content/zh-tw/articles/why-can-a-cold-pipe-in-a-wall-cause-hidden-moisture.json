@@ -65,7 +65,8 @@
       "publisher": "U.S. Department of Energy, Building Science Education",
       "url": "https://bsesc.energy.gov/energy-basics/pipes-exterior-walls",
       "supports": "支持在可能發生結露時替冷水管加保溫；外牆管線需考慮管後保溫與空腔氣密，避免冷空氣繞流。",
-      "limitations": "主要談外牆管線設計與保溫，未提供所有管材、氣候及使用條件的結露計算。"
+      "limitations": "主要談外牆管線設計與保溫，未提供所有管材、氣候及使用條件的結露計算。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -73,7 +74,8 @@
       "publisher": "U.S. Department of Energy, Building America Solution Center / PNNL",
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "支持濕空氣可經由孔隙與縫隙流入建築構造，並在低於露點的表面凝結。",
-      "limitations": "概論性資料，沒有針對某一管線包覆系統或個案作診斷。"
+      "limitations": "概論性資料，沒有針對某一管線包覆系統或個案作診斷。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -81,7 +83,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
       "supports": "支持潮濕來源包括管線漏水與冷表面結露；未受控制的室內水分可促進不需要的生物性生長。",
-      "limitations": "側重室內空氣品質與潮濕管理，不能用來判定某處牆內管線是否結露。"
+      "limitations": "側重室內空氣品質與潮濕管理，不能用來判定某處牆內管線是否結露。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

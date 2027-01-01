@@ -66,7 +66,8 @@
       "publisher": "ENERGY STAR",
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "支持選擇允許空氣流過窗面的窗簾或窗飾、管理室內濕度，並使用廚房與浴室排風設備降低窗戶結露風險。",
-      "limitations": "住戶措施建議，不是對所有窗戶幾何形狀的氣流量化測試。"
+      "limitations": "住戶措施建議，不是對所有窗戶幾何形狀的氣流量化測試。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -74,7 +75,8 @@
       "publisher": "U.S. Department of Energy, Building America Solution Center / PNNL",
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "支持表面結露受空氣溫度、相對濕度、表面溫度與氣流速度共同影響。",
-      "limitations": "概論性說明，不能推導出所有送風方向與風速都能降低結露。"
+      "limitations": "概論性說明，不能推導出所有送風方向與風速都能降低結露。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -82,7 +84,8 @@
       "publisher": "ASHRAE Handbook",
       "url": "https://handbook.ashrae.org/Handbooks/S16/IP/S16_Ch22/s16_ch22_ip.aspx",
       "supports": "支持表面結露由表面溫度低於接觸空氣露點所決定，圍護結構熱性能與環境條件會影響結露。",
-      "limitations": "討論可見結露的物理條件，不是住宅氣流分布或風口配置施工指南。"
+      "limitations": "討論可見結露的物理條件，不是住宅氣流分布或風口配置施工指南。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

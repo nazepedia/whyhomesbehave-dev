@@ -80,7 +80,8 @@
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/",
       "supports": "支持熱容量、比熱、熱擴散率、非穩態傳熱中的熱延遲與衰減因子，以及高熱質量與隔熱熱阻差異之基礎理論。",
-      "limitations": "屬通用工程物理定義，實際住宅的溫度曲線仍受家具、地毯覆蓋率與空調啟停排程影響。"
+      "limitations": "屬通用工程物理定義，實際住宅的溫度曲線仍受家具、地毯覆蓋率與空調啟停排程影響。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-doe-energysaver-thermal-mass",
@@ -89,7 +90,8 @@
       "source_type": "government",
       "url": "https://www.energy.gov/energysaver",
       "supports": "支持熱質量不等於隔熱、晝夜溫差大與被動太陽能設計條件，以及熱質量需與適當隔熱位置和夜間排熱搭配的科普原則。",
-      "limitations": "主要基於北美不同氣候區之被動太陽能與建築節能指南，不可將高旱地帶的表現直接套用至高濕亞熱帶地區。"
+      "limitations": "主要基於北美不同氣候區之被動太陽能與建築節能指南，不可將高旱地帶的表現直接套用至高濕亞熱帶地區。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-ornl-envelope",
@@ -98,7 +100,8 @@
       "source_type": "research_lab",
       "url": "https://www.ornl.gov/",
       "supports": "支持牆體與屋頂組件中，熱質量配合外隔熱／內隔熱配置對動態熱負荷與尖峰平移的研究背景。",
-      "limitations": "效果幅度高度取決於當地氣候、空調運轉模式（連續 vs. 間歇）及材料表面接觸條件。"
+      "limitations": "效果幅度高度取決於當地氣候、空調運轉模式（連續 vs. 間歇）及材料表面接觸條件。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-bsc-pressures-airflow",
@@ -107,7 +110,8 @@
       "source_type": "professional_organization",
       "url": "https://buildingscience.com/",
       "supports": "支持隔熱位置與濕熱控制、日間遮陽及建築外殼熱容量如何影響不同氣候下之冷暖負荷與舒適感分析。",
-      "limitations": "強調系統整體配合，若夜間濕度過高而盲目大量引進室外空氣散熱，需留意潛熱與濕度累積問題。"
+      "limitations": "強調系統整體配合，若夜間濕度過高而盲目大量引進室外空氣散熱，需留意潛熱與濕度累積問題。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-abri-building-physics",
@@ -116,7 +120,8 @@
       "source_type": "government",
       "url": "https://www.abri.gov.tw/",
       "supports": "支持台灣亞熱帶濕熱氣候下，鋼筋混凝土外殼白晝蓄熱與夜間延遲放熱對室內熱環境的實際影響原則。",
-      "limitations": "屬區域氣候建築物理觀點，具體既有公寓改善策略仍需視朝向、西曬遮陽與使用習慣而定。"
+      "limitations": "屬區域氣候建築物理觀點，具體既有公寓改善策略仍需視朝向、西曬遮陽與使用習慣而定。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

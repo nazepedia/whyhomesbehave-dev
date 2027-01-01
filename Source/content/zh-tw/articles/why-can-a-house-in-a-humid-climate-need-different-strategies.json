@@ -54,7 +54,8 @@
       "publisher": "美國能源部（DOE）",
       "url": "https://www.energy.gov/cmei/buildings/advanced-hvac-humidity-control-hot-humid-climates-0",
       "supports": "說明炎熱潮濕氣候中，住宅顯熱冷房與除濕負荷可能不一致；空調能降低溫度，但未必能充分移除濕氣。",
-      "limitations": "專案頁面描述特定研究與系統控制策略，不能推定所有空調設備都能透過相同設定達到相同除濕效果。"
+      "limitations": "專案頁面描述特定研究與系統控制策略，不能推定所有空調設備都能透過相同設定達到相同除濕效果。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S-CLIMATE-DOE-SUPPLEMENT",
@@ -62,7 +63,8 @@
       "publisher": "美國能源部 Building America 計畫",
       "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/supplemental_humidity.pdf",
       "supports": "說明在炎熱潮濕氣候，室外空氣水分可能增加室內潛熱負荷；提高隔熱與氣密不會消除室內活動產生的濕氣。",
-      "limitations": "報告出版於 2008 年，適合作為濕氣負荷與通風原理參考，設備建議需依現行產品與當地氣候重新評估。"
+      "limitations": "報告出版於 2008 年，適合作為濕氣負荷與通風原理參考，設備建議需依現行產品與當地氣候重新評估。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S-CLIMATE-EPA",
@@ -70,7 +72,8 @@
       "publisher": "美國環境保護署（EPA）",
       "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
       "supports": "說明室內水分來源、修復漏水、通風、除濕與冷表面凝結等居家濕氣控制原則。",
-      "limitations": "提供一般居家濕氣管理原則，未針對特定住宅計算除濕容量或最佳通風量。"
+      "limitations": "提供一般居家濕氣管理原則，未針對特定住宅計算除濕容量或最佳通風量。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

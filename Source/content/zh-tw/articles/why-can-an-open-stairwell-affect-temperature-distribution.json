@@ -55,7 +55,8 @@
       "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch04/a23_ch04_si.aspx",
       "source_type": "專業技術資料",
       "supports": "煙囪效應與室內外溫差、垂直通道及高度有關；冬季空氣可能在較低處進入、較高處排出，夏季方向可能反轉。",
-      "limitations": "章節主要討論高層建築的豎井與垂直通道；一般住宅的效應通常較小且更受氣密與風況影響。"
+      "limitations": "章節主要討論高層建築的豎井與垂直通道；一般住宅的效應通常較小且更受氣密與風況影響。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -64,7 +65,8 @@
       "url": "https://handbook.ashrae.org/Handbooks/A15/SI/a15_ch04/a15_ch04_si.aspx",
       "source_type": "專業技術資料",
       "supports": "垂直連通空間的壓力差與建築高度及室內外溫差相關；溫差方向改變時，流動方向可能逆轉。",
-      "limitations": "屬建築工程原理，不能在缺少住宅高度、氣密性及壓力資料時量化某棟房子的效應。"
+      "limitations": "屬建築工程原理，不能在缺少住宅高度、氣密性及壓力資料時量化某棟房子的效應。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

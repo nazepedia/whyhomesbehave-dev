@@ -56,7 +56,8 @@
       "publisher": "ENERGY STAR",
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "支持窗戶內表面低於室內空氣露點時會結露，且結露抵抗能力、室內濕度與窗面氣流都會影響結果。",
-      "limitations": "一般住宅窗戶指引，未提供所有氣候下的實際表面溫度。"
+      "limitations": "一般住宅窗戶指引，未提供所有氣候下的實際表面溫度。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -64,7 +65,8 @@
       "publisher": "U.S. Department of Energy",
       "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
       "supports": "支持窗戶 U-factor 與結露抵抗值可用來理解熱性能及寒冷天候內表面結露傾向。",
-      "limitations": "產品規格比較不等於特定住宅現場預測，安裝、窗框與室內濕度仍影響結果。"
+      "limitations": "產品規格比較不等於特定住宅現場預測，安裝、窗框與室內濕度仍影響結果。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -72,7 +74,8 @@
       "publisher": "Fenestration and Glazing Industry Alliance",
       "url": "https://fgiaonline.org/resources/homeowner-resources/understanding-indoor-condensation/",
       "supports": "支持窗戶表面低於周圍空氣露點、室內濕度與室外低溫是室內窗戶結露的相關條件。",
-      "limitations": "住戶教育資料，並非特定產品的獨立性能測試。"
+      "limitations": "住戶教育資料，並非特定產品的獨立性能測試。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

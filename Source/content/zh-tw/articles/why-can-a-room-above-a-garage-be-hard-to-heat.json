@@ -53,7 +53,8 @@
       "url": "https://www.energystar.gov/ia/partners/bldrs_lenders_raters/downloads/TBC_Guide_062507.pdf#page=49",
       "source_type": "專業技術資料",
       "supports": "車庫上方樓板的隔熱若未與樓板底面保持適當接觸、出現空隙或熱旁通，可能造成冬季地板偏冷、夏季地板偏熱。",
-      "limitations": "資料為較早期的施工檢查指南，細節應依現行建築規範與材料系統調整。"
+      "limitations": "資料為較早期的施工檢查指南，細節應依現行建築規範與材料系統調整。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -62,7 +63,8 @@
       "url": "https://www.energystar.gov/sites/default/files/asset/document/DOE_Air%20Sealing%20Guide%20for%20Contractos.pdf#page=31",
       "source_type": "專業技術資料",
       "supports": "車庫與居住空間之間應做好空氣密封；樓板樑腔與通道可能需要封堵，以隔開車庫空氣與室內。",
-      "limitations": "文件是承包商指引，不代表住戶可自行拆開防火層或改動車庫構造。"
+      "limitations": "文件是承包商指引，不代表住戶可自行拆開防火層或改動車庫構造。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

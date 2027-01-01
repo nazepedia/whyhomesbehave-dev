@@ -82,7 +82,8 @@
       "source_type": "government",
       "url": "https://www.nist.gov/",
       "supports": "支持分區氣流模型中，關門會提高房間與走廊之間的流動阻力，改變跨區域氣流交換與壓差分布之物理概念。",
-      "limitations": "屬建築多區域氣流與模擬原理說明，未針對單一特定戶型給出固定溫升數值；實際結果取決於門縫面積、外殼氣密性與外部風壓。"
+      "limitations": "屬建築多區域氣流與模擬原理說明，未針對單一特定戶型給出固定溫升數值；實際結果取決於門縫面積、外殼氣密性與外部風壓。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-ashrae-fundamentals",
@@ -91,7 +92,8 @@
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/",
       "supports": "支持室內對流熱交換、內部熱負荷（設備、照明、人員）、太陽輻射得熱以及空間熱平衡的基本建築物理原則。",
-      "limitations": "屬於工程參考手冊之通用理論架構，實際住宅需配合當地氣候、圍護結構熱阻與使用時段評估，不可直接推導特定房屋之診斷結論。"
+      "limitations": "屬於工程參考手冊之通用理論架構，實際住宅需配合當地氣候、圍護結構熱阻與使用時段評估，不可直接推導特定房屋之診斷結論。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-bsc-pressures-airflow",
@@ -100,7 +102,8 @@
       "source_type": "professional_organization",
       "url": "https://buildingscience.com/",
       "supports": "支持關門臥室缺乏回風路徑時，強制空氣系統可能造成房內正壓、公共區負壓、送風受限以及跨外殼滲風的研究原則。",
-      "limitations": "相關分析多奠基於北美木構造與中央風管住宅經驗，對於台灣常見無風管分離式冷氣住宅並不直接適用其風管壓差機制，但隔間氣流受阻原則仍具參考價值。"
+      "limitations": "相關分析多奠基於北美木構造與中央風管住宅經驗，對於台灣常見無風管分離式冷氣住宅並不直接適用其風管壓差機制，但隔間氣流受阻原則仍具參考價值。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-pnnl-basc",
@@ -109,7 +112,8 @@
       "source_type": "research_lab",
       "url": "https://basc.pnnl.gov/",
       "supports": "支持轉移風口（transfer grille）、跳接風管（jump duct）、門底間隙與單一溫控器分區控制等實務設計概念。",
-      "limitations": "提供的是工程改善選項與原則性指引，並非保證所有住宅採取單一作法後皆能消除溫差；具體施作需考量隔音、隱私與防火需求。"
+      "limitations": "提供的是工程改善選項與原則性指引，並非保證所有住宅採取單一作法後皆能消除溫差；具體施作需考量隔音、隱私與防火需求。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-doe-energysaver-ducts",
@@ -118,7 +122,8 @@
       "source_type": "government",
       "url": "https://www.energy.gov/energysaver",
       "supports": "支持強制空氣配風系統中，回風不足、風量不平衡與溫控器感測位置偏差可能導致各房間溫度不均。",
-      "limitations": "定位為一般住宅節能與配風概念指南，不取代現場風量量測或空調系統專業檢視。"
+      "limitations": "定位為一般住宅節能與配風概念指南，不取代現場風量量測或空調系統專業檢視。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-abri-building-physics",
@@ -127,7 +132,8 @@
       "source_type": "government",
       "url": "https://www.abri.gov.tw/",
       "supports": "支持亞熱帶濕熱氣候下，西曬或大面積開窗日照得熱、外殼隔熱與通風對室內蓄熱的影響原則。",
-      "limitations": "主要針對區域性建築節能與外殼設計概念，並未直接規範個別住宅房門開啟或關閉的使用行為。"
+      "limitations": "主要針對區域性建築節能與外殼設計概念，並未直接規範個別住宅房門開啟或關閉的使用行為。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-epa-iaq",
@@ -136,7 +142,8 @@
       "source_type": "government",
       "url": "https://www.epa.gov/indoor-air-quality-iaq",
       "supports": "支持室內通風不足、熱負荷累積、濕度與燃燒設備排氣壓力關聯之健康與安全意識原則。",
-      "limitations": "屬一般室內空氣品質指引，無法針對特定個人的健康耐受度或個別房屋設備狀況作出醫療或工程診斷。"
+      "limitations": "屬一般室內空氣品質指引，無法針對特定個人的健康耐受度或個別房屋設備狀況作出醫療或工程診斷。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-ashrae-622",
@@ -145,7 +152,8 @@
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/",
       "supports": "支持住宅通風設計與避免不當壓差干擾室內空氣品質及燃燒設備排氣的標準原則。",
-      "limitations": "標準內容聚焦於通風與空氣品質門檻，與夏季房間過熱問題的關聯屬於系統壓差與換氣配套層面，而非專門的空調冷房設計手冊。"
+      "limitations": "標準內容聚焦於通風與空氣品質門檻，與夏季房間過熱問題的關聯屬於系統壓差與換氣配套層面，而非專門的空調冷房設計手冊。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

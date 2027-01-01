@@ -51,7 +51,8 @@
       "publisher": "ASHRAE Handbook",
       "url": "https://handbook.ashrae.org/Handbooks/S20/IP/S20_Ch34/S20_ch34_ip.aspx",
       "supports": "說明輻射型與對流型柴火爐的主要傳熱方式，以及對流型爐具如何加熱周圍空氣。",
-      "limitations": "內容屬於設備原理說明；個別爐具的實際熱量分布仍取決於型號、安裝位置、房間條件與操作方式。"
+      "limitations": "內容屬於設備原理說明；個別爐具的實際熱量分布仍取決於型號、安裝位置、房間條件與操作方式。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S-WOOD-CMHC",
@@ -59,7 +60,8 @@
       "publisher": "Canada Mortgage and Housing Corporation（加拿大抵押貸款與住房公司）",
       "url": "https://www.montana.edu/extension/forestry/resources/pdf/Guide2ResidentialWoodHeating.pdf",
       "supports": "說明空間暖爐形成的暖空氣對流循環、熱空氣容易聚集在天花板附近，以及樓梯、門口和風扇對熱量移動的影響。",
-      "limitations": "指南出版於 2008 年，適合解釋基本物理與配置因素，不應取代現行當地法規、爐具製造商指示或專業安裝建議。"
+      "limitations": "指南出版於 2008 年，適合解釋基本物理與配置因素，不應取代現行當地法規、爐具製造商指示或專業安裝建議。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

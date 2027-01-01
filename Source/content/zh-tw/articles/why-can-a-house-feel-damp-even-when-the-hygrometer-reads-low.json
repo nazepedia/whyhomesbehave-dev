@@ -69,7 +69,8 @@
       "publisher": "University of Minnesota Extension",
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
       "supports": "列出地下室毛細吸水、液態水、室內水氣與冷表面凝結等不同潮濕來源。",
-      "limitations": "以地下室為主，其他房間或牆體的潮濕原因需要另外檢查。"
+      "limitations": "以地下室為主，其他房間或牆體的潮濕原因需要另外檢查。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -77,7 +78,8 @@
       "publisher": "National Weather Service, Louisville",
       "url": "https://www.weather.gov/lmk/humidity",
       "supports": "解釋相對濕度會隨溫度而變化，且不能直接代表空氣的實際水氣含量。",
-      "limitations": "單一氣象站的概念說明不能取代住宅各房間或材料表面的實測。"
+      "limitations": "單一氣象站的概念說明不能取代住宅各房間或材料表面的實測。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -85,7 +87,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
       "supports": "指出積水、受潮表面及長期無法乾燥的多孔材料可能支持黴菌等生物性污染物生長。",
-      "limitations": "資料關注室內生物性污染物與水分控制，並不提供濕度計校正或所有潮感的診斷流程。"
+      "limitations": "資料關注室內生物性污染物與水分控制，並不提供濕度計校正或所有潮感的診斷流程。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S04",
@@ -93,7 +96,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned",
       "supports": "說明表面溫度低於周圍空氣露點時會凝結，表面結露與高相對濕度是材料受潮風險線索。",
-      "limitations": "來源以風管與空調系統為例，露點原理可延伸理解其他冷表面，但具體部位仍須現場判斷。"
+      "limitations": "來源以風管與空調系統為例，露點原理可延伸理解其他冷表面，但具體部位仍須現場判斷。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

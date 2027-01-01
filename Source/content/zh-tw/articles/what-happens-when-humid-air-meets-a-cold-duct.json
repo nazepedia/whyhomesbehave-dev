@@ -56,7 +56,8 @@
       "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
       "url": "https://basc.pnnl.gov/resource-guides/sufficient-cavity-space-flex-ducts",
       "supports": "說明溫暖潮濕空氣接觸輸送冷氣的低溫風管表面時可能凝結，未充分隔熱的風管可造成鏽蝕及周邊材料黴菌風險。",
-      "limitations": "文章以風管配置與安裝為主，未提供所有風管系統的通用露點或隔熱厚度數值。"
+      "limitations": "文章以風管配置與安裝為主，未提供所有風管系統的通用露點或隔熱厚度數值。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S02",
@@ -64,7 +65,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned",
       "supports": "定義當表面溫度低於周圍空氣露點時會發生凝結，並建議適當密封、隔熱風管及妥善排出冷卻盤管凝結水。",
-      "limitations": "資料主要討論住宅風管受潮及維護，不代表所有風管出水都源自同一位置或原因。"
+      "limitations": "資料主要討論住宅風管受潮及維護，不代表所有風管出水都源自同一位置或原因。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S03",
@@ -72,7 +74,8 @@
       "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "說明空氣可攜帶水氣，當潮濕空氣流經低於露點的表面時會凝結。",
-      "limitations": "提供一般水分傳輸原理，具體凝結量仍取決於空氣含濕量、表面溫度與氣流條件。"
+      "limitations": "提供一般水分傳輸原理，具體凝結量仍取決於空氣含濕量、表面溫度與氣流條件。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

@@ -54,7 +54,8 @@
       "publisher": "美國能源部（DOE）",
       "url": "https://www.energy.gov/sites/default/files/guide_to_durable_attics.pdf",
       "supports": "列出可能的屋頂進水跡象，並說明閣樓水分可能來自屋面滲漏、屋頂穿透部位、冰壩，以及室內水蒸氣進入閣樓等不同方向。",
-      "limitations": "指南是一般住宅維護資料；外觀跡象只能提示可能原因，不能單獨確診漏水位置或水分來源。"
+      "limitations": "指南是一般住宅維護資料；外觀跡象只能提示可能原因，不能單獨確診漏水位置或水分來源。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S-ATTIC-EPA",
@@ -62,7 +63,8 @@
       "publisher": "美國環境保護署（EPA）",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
       "supports": "說明寒冷氣候中，室內溫暖潮濕空氣可能經天花板縫隙進入寒冷閣樓並凝結；浴室、廚房和乾衣機排氣若排入閣樓也會增加濕氣。",
-      "limitations": "所列機制為常見風險，不表示每一處閣樓水痕都來自室內冷凝。"
+      "limitations": "所列機制為常見風險，不表示每一處閣樓水痕都來自室內冷凝。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [

@@ -53,7 +53,8 @@
       "publisher": "ASHRAE Handbook",
       "url": "https://handbook.ashrae.org/Handbooks/S24/IP/S24_Ch22/S24_Ch22_ip.aspx",
       "supports": "說明風管或空氣處理設備內的加濕方式，以及室內濕度控制、風管高限濕度控制和氣流證明等保護控制。",
-      "limitations": "屬於暖通空調工程參考資料；實際接線、容量、控制點與安裝方式須依設備設計及製造商資料確認。"
+      "limitations": "屬於暖通空調工程參考資料；實際接線、容量、控制點與安裝方式須依設備設計及製造商資料確認。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S-HUM-ENERGYSTAR",
@@ -61,7 +62,8 @@
       "publisher": "ENERGY STAR／美國環境保護署與能源部合作計畫",
       "url": "https://www.energystar.gov/sites/default/files/asset/document/ENERGY_STAR_Scoping_Report_Residential_Humidifiers.pdf",
       "supports": "說明全屋式加濕器通常安裝於強制暖風 HVAC 風管，並可利用系統風扇與既有風管把加濕空氣送往住宅。",
-      "limitations": "文件屬於產品範疇研究報告，不能當作所有品牌型號的安裝規格或維護週期保證。"
+      "limitations": "文件屬於產品範疇研究報告，不能當作所有品牌型號的安裝規格或維護週期保證。",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "S-HUM-EPA",
@@ -69,7 +71,8 @@
       "publisher": "美國環境保護署（EPA）",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers",
       "supports": "說明家用加濕器的清潔、濕度控制，以及室內相對濕度過高或窗戶、牆面出現冷凝時應降低加濕量。",
-      "limitations": "指引涵蓋多種類型家用加濕器；個別設備仍須遵守製造商的清潔與維護要求。"
+      "limitations": "指引涵蓋多種類型家用加濕器；個別設備仍須遵守製造商的清潔與維護要求。",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [
