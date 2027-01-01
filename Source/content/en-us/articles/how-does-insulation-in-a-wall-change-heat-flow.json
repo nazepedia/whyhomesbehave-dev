@@ -113,7 +113,10 @@
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
       "supports": "Supports the basic definitions and principles of steady-state and dynamic heat transfer through walls, reduction of thermal resistance in parallel heat-flow paths, and heat transfer through air spaces.",
-      "limitations": "This is an engineering reference framework. Field performance is strongly affected by installation quality and moisture conditions."
+      "limitations": "This is an engineering reference framework. Field performance is strongly affected by installation quality and moisture conditions.",
+      "publisher": "ASHRAE",
+      "published_at": "",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-ornl-envelope",
@@ -134,7 +137,10 @@
       "source_type": "research_lab",
       "url": "https://basc.pnnl.gov/resource-guides/reducing-thermal-bridging-mass-and-steel-framed-multifamily-buildings",
       "supports": "Supports practical guidance on using continuous exterior insulation to reduce thermal bridging, checking installation quality to avoid gaps and compression, and coordinating insulation with air sealing.",
-      "limitations": "Many construction details are based on North American residential systems. Application to reinforced-concrete homes in Taiwan requires adjustments for exterior waterproofing and weather protection."
+      "limitations": "Many construction details are based on North American residential systems. Application to reinforced-concrete homes in Taiwan requires adjustments for exterior waterproofing and weather protection.",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy Building America Solution Center",
+      "published_at": "",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-nrcan-keeping-heat-in",
@@ -143,7 +149,10 @@
       "source_type": "government",
       "url": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/pdf/housing/Chapter3_e.pdf#page=20",
       "supports": "Supports detailed guidance on wall insulation and air sealing in cold climates, including the risk of interstitial condensation when a vapor-control layer is placed incorrectly.",
-      "limitations": "The material primarily addresses cold, heating-dominated climates. In regions dominated by hot, humid summers and air conditioning, the direction of moisture drive may be reversed."
+      "limitations": "The material primarily addresses cold, heating-dominated climates. In regions dominated by hot, humid summers and air conditioning, the direction of moisture drive may be reversed.",
+      "publisher": "Natural Resources Canada (NRCan)",
+      "published_at": "",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-doe-energysaver-air-sealing",
@@ -176,7 +185,10 @@
       "source_type": "government",
       "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39216",
       "supports": "Supports basic principles for exterior-wall insulation, exterior shading, and hygrothermal design in subtropical hot-humid climates.",
-      "limitations": "This is a regional climate-design reference, not a construction standard for a single product."
+      "limitations": "This is a regional climate-design reference, not a construction standard for a single product.",
+      "publisher": "內政部建築研究所（ABRI）",
+      "published_at": "",
+      "accessed_at": "2027-01-01"
     },
     {
       "source_id": "src-epa-iaq",
@@ -185,7 +197,10 @@
       "source_type": "government",
       "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
       "supports": "Supports general environmental-health principles that moisture and condensation in building assemblies can contribute to mold growth and affect indoor air quality.",
-      "limitations": "This source does not provide personal allergy or medical diagnoses. It is intended for awareness of environmental risks."
+      "limitations": "This source does not provide personal allergy or medical diagnoses. It is intended for awareness of environmental risks.",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "published_at": "",
+      "accessed_at": "2027-01-01"
     }
   ],
   "content_blocks": [
