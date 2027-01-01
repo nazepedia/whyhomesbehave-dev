@@ -94,8 +94,8 @@
       "publisher": "ASHRAE",
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_Ch23/f25_Ch23_si.aspx",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "說明低於環境溫度的管線保溫、表面結露控制、水蒸氣往冷表面移動，以及需要連續的隔汽層並密封接縫與配件。",
       "limitations": "本章主要討論機械管線及工程保溫系統，包括冰水管與商業設施。其詳細規格不是適用所有家用水管的 DIY 保溫厚度表。"
     },
@@ -105,8 +105,8 @@
       "publisher": "U.S. Environmental Protection Agency",
       "source_type": "Government technical guidance",
       "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100HF07.TXT",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "將冷水管與冰水管結露列為建築水氣問題，並建議依預期露點條件設計保溫、防水氣控制及密封接縫。",
       "limitations": "這是廣泛的建築設計指南，細節主要供設計者及設施管理人員參考，不能用來直接診斷特定住宅水管。"
     },
@@ -117,7 +117,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/pipes-exterior-walls",
       "published_at": "",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2027-01-01",
       "supports": "建議在有結露風險時為冷水供水管保溫；若水管位於外牆，也應控制沿管線周圍流動的冷空氣。",
       "limitations": "這份簡短指引聚焦於外牆中的水管，並未提供適用所有位置、氣候或保溫產品的完整設計。"
     },
@@ -127,8 +127,8 @@
       "publisher": "ASHRAE",
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch25/F25_Ch25_ip.aspx",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "解釋露點造成的表面結露，以及熱、空氣與水氣在建築構造中的相互影響。",
       "limitations": "本章討論範圍是整體建築外殼，而非專門的水管施工手冊。"
     }
