@@ -1,0 +1,214 @@
+{
+  "slug": "how-does-a-vapor-retarder-on-the-wrong-side-cause-problems",
+  "topic_id": "moisture",
+  "seo_title": "防湿層を誤った側に設けると問題が起きるのはなぜ？｜住まいの現象研究室",
+  "meta_description": "防湿層は気候と壁体構成に合わせて配置する必要があります。誤った位置に低透湿層を設けると、構造内の水分が乾きにくくなる場合があります。",
+  "h1": "防湿層を誤った側に設けると何が起こる？",
+  "dek": "防湿層は水蒸気の拡散を遅らせますが、構造が乾く方向まで妨げる場合があります。適切な位置は気候、室内外の条件、壁体の層構成によって異なります。",
+  "answer_first": "防湿層を誤った側に設けると、壁や屋根の内部へ入った水分が乾燥しにくくなる場合があります。寒冷地では暖かい室内側に防湿層を設ける設計が一般的なことがありますが、暑湿気候や空調された建物では水蒸気の移動方向が異なる場合があります。すべての壁に同じ配置を適用することはできません。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "防湿層は水蒸気拡散を遅らせる層であり、空気漏れを止める空気バリアと同じ機能ではありません。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "米国エネルギー省の建築外皮資料は、水蒸気拡散と空気漏れを別の水分輸送経路として説明しています。",
+      "limitations": "製品や材料によっては空気制御と水蒸気制御の機能が重なる場合がありますが、すべてが同じではありません。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "防湿層の適切な位置と透湿性能は、気候、壁体構成、室内外の温度・湿度条件によって異なります。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "建築科学資料は気候区分と外壁仕上げに応じて防湿層の必要性・配置が異なると説明しています。",
+      "limitations": "特定の国や気候の法規・設計基準を一律に示すものではありません。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "低透湿層を両側に設けたり、乾燥方向を考慮せずに配置したりすると、構造内部に水分が閉じ込められる場合があります。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "建築外皮設計資料は、壁体が内外どちらの方向へ乾燥できるかを考慮する必要性を説明しています。",
+      "limitations": "特定の壁体の含水率や乾燥時間を計算したものではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Vapor Barriers",
+      "publisher": "美國能源部 Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/vapor-barriers",
+      "source_type": "官方技術資料",
+      "supports": "空気バリアと防湿層の異なる機能、および水蒸気拡散に関する説明。",
+      "limitations": "一般的な建築科学の解説であり、特定住宅の壁体検査や施工仕様ではありません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Understanding Vapor Retarders for Basements",
+      "publisher": "美國能源部 Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/understanding-vapor-retarders-basements",
+      "source_type": "官方技術資料",
+      "supports": "気候と壁体構成に応じて防湿層を設計する考え方。",
+      "limitations": "地域別の法規、製品認証、個別の壁体解析は含みません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "美國能源部 Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "source_type": "官方技術資料",
+      "supports": "気候と壁体構成に応じて防湿層を設計する考え方。",
+      "limitations": "地域別の法規、製品認証、個別の壁体解析は含みません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "防湿層は、材料を通って水蒸気が拡散する速度を遅らせるための層です。これは空気の流れを止める空気バリアや、液体の雨水を防ぐ排水層とは異なる機能です。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "防湿層と空気バリアは異なる役割を持ちます。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-trapped-in-assembly",
+      "text": "防湿層は水蒸気の移動を遅らせる"
+    },
+    {
+      "type": "paragraph",
+      "text": "寒冷地では室内が暖かく湿り、屋外が冷たく乾燥する時期があるため、室内側の水蒸気移動を抑える設計が用いられる場合があります。一方、暑く湿った気候では屋外から室内へ水蒸気が移動することがあり、同じ位置に防湿層を設けると乾燥を妨げる可能性があります。",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "text": "水蒸気の移動方向は季節や室内外の条件によって変わる場合があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "seasonal-vapor-drive",
+      "text": "適切な位置は気候と壁体構成によって変わる"
+    },
+    {
+      "type": "paragraph",
+      "text": "低透湿の層を壁体の両側に設けたり、既存の外装材や断熱材との関係を考えずに配置したりすると、施工中や漏水で入った水分が壁体内に残りやすくなる場合があります。材料が濡れたままになると、木材、断熱材、仕上げ材に影響する可能性があります。",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "特定住宅の壁体設計には現地条件と地域の基準の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "design-context",
+      "text": "水分が閉じ込められる可能性"
+    },
+    {
+      "type": "list",
+      "items": [
+        "當地氣候及全年室內外溫濕度，而不只是最冷的一天。",
+        "外牆外側的覆面、雨屏、外飾材及其透濕能力。",
+        "保溫層的位置、種類，以及牆體是否能向一側或兩側乾燥。",
+        "雨水、地面水、空氣滲漏等其他水分來源；水氣緩阻層無法取代防雨與空氣密封。"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "低透湿層を追加する前に、既存の壁体がどの方向へ乾燥できるかを確認してください。",
+      "title": "すべての壁に同じ防湿層配置は使えない",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-closed-crawl-space-still-have-moisture-issues",
+    "why-can-a-bathroom-fan-that-vents-into-the-attic-cause-problems"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-006",
+  "translation_of": "WHB-ZHTW-009-006",
+  "locale": "ja"
+}
