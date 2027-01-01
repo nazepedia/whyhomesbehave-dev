@@ -82,18 +82,18 @@
     {
       "source_id": "S02",
       "title": "Building Science Introduction — Moisture Flow",
-      "publisher": "U.S. Department of Energy, Building America Solution Center / PNNL",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "支持表面結露受空氣溫度、相對濕度、表面溫度與氣流速度共同影響。",
       "limitations": "概論性說明，不能推導出所有送風方向與風速都能降低結露。",
       "accessed_at": "2027-01-01",
-      "source_type": "government",
+      "source_type": "national_lab",
       "published_at": ""
     },
     {
       "source_id": "S03",
       "title": "Chapter 22. Humidifiers — Visible Condensation",
-      "publisher": "ASHRAE Handbook",
+      "publisher": "ASHRAE",
       "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch22/S24_Ch22_si.aspx",
       "supports": "支持表面結露由表面溫度低於接觸空氣露點所決定，圍護結構熱性能與環境條件會影響結露。",
       "limitations": "討論可見結露的物理條件，不是住宅氣流分布或風口配置施工指南。",
