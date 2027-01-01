@@ -81,12 +81,12 @@
     {
       "source_id": "S02",
       "title": "Building Science Introduction — Moisture Flow",
-      "publisher": "U.S. Department of Energy, Building America Solution Center / PNNL",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "支持濕空氣可經由孔隙與縫隙流入建築構造，並在低於露點的表面凝結。",
       "limitations": "概論性資料，沒有針對某一管線包覆系統或個案作診斷。",
       "accessed_at": "2027-01-01",
-      "source_type": "government",
+      "source_type": "national_lab",
       "published_at": ""
     },
     {
