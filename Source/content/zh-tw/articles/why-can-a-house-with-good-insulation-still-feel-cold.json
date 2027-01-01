@@ -85,10 +85,10 @@
       "source_id": "SRC-01",
       "title": "ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy",
       "organization": "美國冷凍空調工程師學會（ASHRAE）",
-      "url": "https://www.ashrae.org/technical-resources/standards-and-guidelines",
-      "source_type": "professional_standard",
-      "supports": "支持操作溫度、平均輻射溫度（MRT）、輻射不對稱、局部吹風不適（draft）與個人因素（衣著、代謝率）如何共同決定人體冷暖感受。",
-      "limitations": "熱舒適標準建立於一般健康成人群體統計與典型室內活動條件，不同年齡、體質與健康狀況的個人感受可能偏離標準區間。",
+      "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy",
+      "source_type": "standards_body",
+      "supports": "ASHRAE Standard 55 定義室內熱舒適評估所涉及的環境與個人參數，包括空氣溫度、平均輻射溫度、空氣速度、濕度、衣著及代謝率。",
+      "limitations": "標準規定熱環境評估方法與可接受條件，不代表每位住戶在相同室溫下必然有相同感受，也不能單獨診斷特定房屋的冷感來源。",
       "claim_ids": [
         "CLM-01",
         "CLM-02"
