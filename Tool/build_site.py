@@ -3154,7 +3154,7 @@ def main() -> None:
                     ),
                     *(
                         [breadcrumb_jsonld(
-                            [(chrome["home_label"], locale["path"])],
+                            [(home["h1"], locale["path"])],
                             base_url if indexable_url(base_url, robots, home_alternates[code]) else "",
                         )]
                         if locale["path"] != "/"
