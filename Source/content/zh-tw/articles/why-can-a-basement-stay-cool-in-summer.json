@@ -87,7 +87,7 @@
       "supports": "支持土壤熱傳導、熱質量阻尼與季節性溫度相位延遲原理，以及建築低處冷空氣分層與露點結露熱力學概念。",
       "limitations": "地下土壤溫度與熱傳模型高度仰賴當地氣候、土壤含水量與地下水位假設，無法直接推估某一特定住宅的地下室精確溫度。",
       "accessed_at": "2027-01-01",
-      "publisher": "美國冷凍空調工程師學會（ASHRAE）",
+      "publisher": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
       "published_at": "",
       "claim_ids": [
         "CLM-01",
@@ -103,7 +103,7 @@
       "supports": "支持地下室與地基熱環境特性、室內空氣降溫時相對濕度上升的關係，以及外牆與地坪保溫防潮的基本考量。",
       "limitations": "以加拿大等高緯度寒冷氣候住宅為主，但關於地基熱緩衝與濕空氣接觸冷牆冷凝的物理原理仍具參考價值。",
       "accessed_at": "2027-01-01",
-      "publisher": "加拿大自然資源部（Natural Resources Canada, NRCan）",
+      "publisher": "Natural Resources Canada (NRCan)",
       "published_at": "",
       "claim_ids": [
         "CLM-01",
@@ -119,7 +119,7 @@
       "supports": "支持地下室防潮、隔熱層配置位置與避免夏季潮濕外氣引發結露黴菌風險的建築實務原則。",
       "limitations": "聚焦北美住宅地基設計（如混凝土牆與木構裝修），不同防水工法、排水系統與亞熱帶地下水位條件需額外審視。",
       "accessed_at": "2027-01-01",
-      "publisher": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
+      "publisher": "Pacific Northwest National Laboratory / U.S. Department of Energy (PNNL / DOE)",
       "published_at": "",
       "claim_ids": [
         "CLM-02",
@@ -134,7 +134,7 @@
       "supports": "支持地下室及地面接觸空間在室內空氣品質方面對濕度黴菌管理與氡氣（radon）檢測認知的必要性。",
       "limitations": "各國與各地區地質背景及建築法規差異甚大，是否屬高氡氣風險區應參考在地環保或輻射監測機關資訊。",
       "accessed_at": "2027-01-01",
-      "publisher": "美國環境保護署（U.S. Environmental Protection Agency, EPA）",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
       "published_at": "",
       "claim_ids": [
         "CLM-05"
