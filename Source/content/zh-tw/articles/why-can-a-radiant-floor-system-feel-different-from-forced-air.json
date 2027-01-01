@@ -29,7 +29,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「CHAPTER 6. RADIANT HEATING AND COOLING」、「CHAPTER 5. IN-ROOM TERMINAL SYSTEMS」、「Radiant Heating」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CL02",
@@ -38,7 +40,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「CHAPTER 5. IN-ROOM TERMINAL SYSTEMS」、「Radiant Heating」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CL03",
@@ -46,7 +50,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「CHAPTER 6. RADIANT HEATING AND COOLING」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CL04",
@@ -54,7 +60,9 @@
       "source_ids": [
         "S02"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「CHAPTER 5. IN-ROOM TERMINAL SYSTEMS」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -66,7 +74,8 @@
       "source_type": "專業技術資料",
       "supports": "輻射系統透過受控地板、牆面或天花板表面與室內交換熱量；熱舒適同時受到空氣溫度與平均輻射溫度影響。",
       "limitations": "章節涵蓋多種類型的建築輻射系統，不代表每一種住宅地板構造或控制方式都相同。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -76,7 +85,8 @@
       "source_type": "專業技術資料",
       "supports": "輻射地板系統的用途、分區、地板下方隔熱與通風空氣仍需另外處理等設計考量。",
       "limitations": "資料描述設計原則，不能單憑文章判定特定住宅系統效率或安裝品質。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -86,7 +96,8 @@
       "source_type": "專業技術資料",
       "supports": "輻射供暖可直接加熱地板或牆／頂板，主要透過熱輻射將能量傳給人與物體；強制送風系統則以空氣輸送熱量。",
       "limitations": "此頁為能源部舊版內容的存檔，適合用於基本原理，不應視為最新設備選型指引。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -156,7 +167,8 @@
         "地板下方若鄰接車庫、爬行空間或室外，隔熱不足可能讓熱量向非供暖側流失。",
         "地板蓄熱量、控制器設定與供水溫度，會影響系統升溫與降溫的時間尺度。",
         "部分住宅會把輻射地板與機械通風或其他空調設備搭配使用；地板供暖本身不等於新鮮空氣供應。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -188,6 +200,5 @@
   ],
   "related_articles": [],
   "related_topic_ids": [],
-  "robots": "inherit",
-  "risk_level": "GREEN"
+  "robots": "inherit"
 }
