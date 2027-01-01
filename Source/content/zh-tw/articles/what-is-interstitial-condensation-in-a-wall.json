@@ -82,18 +82,18 @@
     {
       "source_id": "S02",
       "title": "Building Science Introduction — Moisture Flow",
-      "publisher": "U.S. Department of Energy, Building America Solution Center / PNNL",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "支持水氣可透過空氣流動、蒸氣擴散、液態水及毛細作用移動；濕空氣遇到低於露點的表面可能凝結。",
       "limitations": "概論性資料，未提供特定牆體完整熱濕計算或設計值。",
       "accessed_at": "2027-01-01",
-      "source_type": "government",
+      "source_type": "national_lab",
       "published_at": ""
     },
     {
       "source_id": "S03",
       "title": "Chapter 22. Humidifiers — Visible Condensation",
-      "publisher": "ASHRAE Handbook",
+      "publisher": "ASHRAE",
       "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch22/S24_Ch22_si.aspx",
       "supports": "支持建築圍護結構內部可能出現隱蔽結露，溫度、室內濕度、材料熱性能與水氣控制層會影響風險。",
       "limitations": "章節主要討論加濕器與圍護結構，不是特定牆體設計規範。",
