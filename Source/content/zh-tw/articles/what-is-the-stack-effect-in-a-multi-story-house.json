@@ -32,7 +32,10 @@
       "source_ids": [
         "src-ashrae-fundamentals",
         "src-nrcan-keeping-heat-in"
-      ]
+      ],
+      "text": "煙囪效應是由室內外空氣密度（溫度）差異與建築垂直高度共同產生的浮力壓差；溫差越大、室內垂直連通高度越高，潛在驅動壓差就越大。",
+      "supports": "引用來源提供的依據包括：Natural Resources Canada (NRCan)（Keeping the Heat In — Air Leakage and Stack Effect）：支持加拿大自然資源部對住宅煙囪效應、高低層正負壓分布、閣樓濕氣輸送與燃燒回煙風險的系統性科普說明。",
+      "limitations": "適用限制包括：Natural Resources Canada (NRCan)（Keeping the Heat In — Air Leakage and Stack Effect）：以寒冷氣候供暖季住宅為主要敘述背景；於溫暖濕熱氣候下，夏季反向效應與濕氣移入的重要性相對較高。。資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     },
     {
       "claim_id": "clm-b06-06-02",
@@ -42,7 +45,10 @@
         "src-nrcan-keeping-heat-in",
         "src-ashrae-fundamentals",
         "src-nist-airflow"
-      ]
+      ],
+      "text": "在正向（冬季供暖）煙囪效應下，建築高處通常相對室外呈正壓並排出暖空氣（exfiltration），低處相對呈負壓並吸入冷空氣（infiltration），兩者之間存在室內外壓差接近零的「中性壓力面」（neutral pressure plane）。",
+      "supports": "引用來源提供的依據包括：Natural Resources Canada (NRCan)（Keeping the Heat In — Air Leakage and Stack Effect）：支持加拿大自然資源部對住宅煙囪效應、高低層正負壓分布、閣樓濕氣輸送與燃燒回煙風險的系統性科普說明。；National Institute of Standards and Technology (NIST)（A Tool for Modeling Airflow & Contaminant Transport）：支持建築垂直連通空間（樓梯井、豎井）、孔口分布及風壓耦合對跨樓層壓差與氣流方向之模擬研究原則。",
+      "limitations": "適用限制包括：Natural Resources Canada (NRCan)（Keeping the Heat In — Air Leakage and Stack Effect）：以寒冷氣候供暖季住宅為主要敘述背景；於溫暖濕熱氣候下，夏季反向效應與濕氣移入的重要性相對較高。；National Institute of Standards and Technology (NIST)（A Tool for Modeling Airflow & Contaminant Transport）：數值模擬結果受邊界條件與開孔假設影響，僅用於理解物理趨勢，不直接代表個別房屋數值。。資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     },
     {
       "claim_id": "clm-b06-06-03",
@@ -51,7 +57,10 @@
       "source_ids": [
         "src-ashrae-fundamentals",
         "src-bsc-pressures-airflow"
-      ]
+      ],
+      "text": "當室內比室外涼爽時（如夏季開冷氣），會發生方向相反的「反向煙囪效應」：高層相對負壓而可能吸入室外濕熱空氣，低層相對正壓並向外滲出冷空氣；其強弱通常視室內外溫差而異，在溫差較小時比嚴寒冬季緩和。",
+      "supports": "引用來源提供的依據包括：Building Science Corporation（BSD-014: Air Flow Control in Buildings）：BSD-014 說明建築氣流壓差可由風壓、煙囪效應及機械設備共同驅動，並討論中性壓力面、冬夏氣流方向與排氣設備造成的負壓。",
+      "limitations": "適用限制包括：Building Science Corporation（BSD-014: Air Flow Control in Buildings）：文件提供一般建築氣流控制原理，不是個別住宅的壓差量測；實際結果仍取決於建築高度、漏氣位置、風向及設備運轉。。資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     },
     {
       "claim_id": "clm-b06-06-04",
@@ -61,7 +70,10 @@
         "src-doe-energysaver-air-sealing",
         "src-nrcan-keeping-heat-in",
         "src-nist-airflow"
-      ]
+      ],
+      "text": "樓梯間、管道間、電梯井、閣樓檢修口與樓板穿孔會放大垂直連通性，並與外部風壓及排氣扇疊加；因此僅靠修補單一窗縫未必能明顯消除全屋的煙囪滲風。",
+      "supports": "引用來源提供的依據包括：U.S. Department of Energy (DOE)（Guide to Air Sealing）：支持將頂樓閣樓界面與地下室／底層邊樑孔隙列為阻斷煙囪效應關鍵漏氣路徑的實務原則。；Natural Resources Canada (NRCan)（Keeping the Heat In — Air Leakage and Stack Effect）：支持加拿大自然資源部對住宅煙囪效應、高低層正負壓分布、閣樓濕氣輸送與燃燒回煙風險的系統性科普說明。；National Institute of Standards and Technology (NIST)（A Tool for Modeling Airflow & Contaminant Transport）：支持建築垂直連通空間（樓梯井、豎井）、孔口分布及風壓耦合對跨樓層壓差與氣流方向之模擬研究原則。",
+      "limitations": "適用限制包括：U.S. Department of Energy (DOE)（Guide to Air Sealing）：著重於一般氣密改善順序，涉及防潮與新風配置時須與整體住宅通風規劃並陳。；Natural Resources Canada (NRCan)（Keeping the Heat In — Air Leakage and Stack Effect）：以寒冷氣候供暖季住宅為主要敘述背景；於溫暖濕熱氣候下，夏季反向效應與濕氣移入的重要性相對較高。；National Institute of Standards and Technology (NIST)（A Tool for Modeling Airflow & Contaminant Transport）：數值模擬結果受邊界條件與開孔假設影響，僅用於理解物理趨勢，不直接代表個別房屋數值。。資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     },
     {
       "claim_id": "clm-b06-06-05",
@@ -71,69 +83,84 @@
         "src-epa-iaq",
         "src-nrcan-keeping-heat-in",
         "src-bsc-pressures-airflow"
-      ]
+      ],
+      "text": "煙囪效應可能將溫暖潮濕的室內空氣推入寒冷的屋頂或閣樓構造而造成冷凝與黴菌風險；同時在低層形成的負壓若與抽油煙機或排氣扇疊加，可能干擾開放式／大氣式燃燒設備（如某些瓦斯熱水器或壁爐）的排煙，產生一氧化碳回煙倒灌風險。",
+      "supports": "引用來源提供的依據包括：U.S. Environmental Protection Agency (EPA)（Best Practices for Indoor Air Quality when Remodeling Your Home）：支持室內負壓干擾燃燒設備排氣（回煙／一氧化碳風險）與濕氣進入建築夾層衍生黴菌的健康安全指引。；Natural Resources Canada (NRCan)（Keeping the Heat In — Air Leakage and Stack Effect）：支持加拿大自然資源部對住宅煙囪效應、高低層正負壓分布、閣樓濕氣輸送與燃燒回煙風險的系統性科普說明。；Building Science Corporation（BSD-014: Air Flow Control in Buildings）：BSD-014 說明建築氣流壓差可由風壓、煙囪效應及機械設備共同驅動，並討論中性壓力面、冬夏氣流方向與排氣設備造成的負壓。",
+      "limitations": "適用限制包括：U.S. Environmental Protection Agency (EPA)（Best Practices for Indoor Air Quality when Remodeling Your Home）：屬於風險教育與防範原則，遇到實際燃燒設備異常或異味時應立即由專業單位檢測。；Natural Resources Canada (NRCan)（Keeping the Heat In — Air Leakage and Stack Effect）：以寒冷氣候供暖季住宅為主要敘述背景；於溫暖濕熱氣候下，夏季反向效應與濕氣移入的重要性相對較高。；Building Science Corporation（BSD-014: Air Flow Control in Buildings）：文件提供一般建築氣流控制原理，不是個別住宅的壓差量測；實際結果仍取決於建築高度、漏氣位置、風向及設備運轉。。資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     }
   ],
   "sources": [
     {
       "source_id": "src-ashrae-fundamentals",
-      "title": "ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）",
+      "title": "ASHRAE Handbook — Fundamentals",
       "organization": "ASHRAE（美國冷凍空調工程師學會）",
       "source_type": "standards_body",
-      "url": "https://www.ashrae.org/",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
       "supports": "支持建築空氣滲透章節中，溫差浮力壓差、風壓疊加、中性壓力面及正向／反向煙囪效應的基礎物理公式與原則。",
       "limitations": "屬理論與設計評估框架，實務房屋的滲漏路徑高度不均勻，須搭配實測或分區氣流分析判讀。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     },
     {
       "source_id": "src-nrcan-keeping-heat-in",
-      "title": "Keeping the Heat In — Building Envelope, Air Leakage, and Stack Effect Guide",
+      "title": "Keeping the Heat In — Air Leakage and Stack Effect",
       "organization": "加拿大自然資源部（Natural Resources Canada, NRCan）",
       "source_type": "government",
-      "url": "https://natural-resources.canada.ca/",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html",
       "supports": "支持加拿大自然資源部對住宅煙囪效應、高低層正負壓分布、閣樓濕氣輸送與燃燒回煙風險的系統性科普說明。",
       "limitations": "以寒冷氣候供暖季住宅為主要敘述背景；於溫暖濕熱氣候下，夏季反向效應與濕氣移入的重要性相對較高。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Natural Resources Canada (NRCan)",
+      "published_at": ""
     },
     {
       "source_id": "src-nist-airflow",
-      "title": "NIST — Multizone Airflow and Interzonal Pressure Research",
+      "title": "A Tool for Modeling Airflow & Contaminant Transport",
       "organization": "美國國家標準與技術研究院（National Institute of Standards and Technology, NIST）",
       "source_type": "government",
-      "url": "https://www.nist.gov/",
+      "url": "https://www.nist.gov/publications/tool-modeling-airflow-contaminant-transport",
       "supports": "支持建築垂直連通空間（樓梯井、豎井）、孔口分布及風壓耦合對跨樓層壓差與氣流方向之模擬研究原則。",
       "limitations": "數值模擬結果受邊界條件與開孔假設影響，僅用於理解物理趨勢，不直接代表個別房屋數值。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "published_at": "2001-03-01"
     },
     {
       "source_id": "src-doe-energysaver-air-sealing",
-      "title": "U.S. Department of Energy — Energy Saver: Air Sealing and Moisture/Ventilation Guidance",
+      "title": "Guide to Air Sealing",
       "organization": "美國能源部（U.S. Department of Energy, DOE）",
       "source_type": "government",
-      "url": "https://www.energy.gov/energysaver",
+      "url": "https://www.energy.gov/sites/prod/files/guide_to_air_sealing.pdf#page=1",
       "supports": "支持將頂樓閣樓界面與地下室／底層邊樑孔隙列為阻斷煙囪效應關鍵漏氣路徑的實務原則。",
       "limitations": "著重於一般氣密改善順序，涉及防潮與新風配置時須與整體住宅通風規劃並陳。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
     },
     {
       "source_id": "src-bsc-pressures-airflow",
-      "title": "Building Science Corporation — Building Science Digests（建築氣壓、回風路徑、閣樓與圍護結構控制）",
+      "title": "BSD-014: Air Flow Control in Buildings",
       "organization": "Building Science Corporation（專業建築物理研究機構）",
       "source_type": "professional_organization",
-      "url": "https://buildingscience.com/",
-      "supports": "支持夏季反向煙囪效應、上下開口比例改變中性壓力面位置，以及建築外殼濕氣冷凝機制的專業分析。",
-      "limitations": "部分設計案例需視住宅是否有空調與機械排氣同步運轉而調整解讀。",
-      "accessed_at": "2027-01-01"
+      "url": "https://buildingscience.com/documents/digests/bsd-014-air-flow-control-in-buildings",
+      "supports": "BSD-014 說明建築氣流壓差可由風壓、煙囪效應及機械設備共同驅動，並討論中性壓力面、冬夏氣流方向與排氣設備造成的負壓。",
+      "limitations": "文件提供一般建築氣流控制原理，不是個別住宅的壓差量測；實際結果仍取決於建築高度、漏氣位置、風向及設備運轉。",
+      "accessed_at": "2027-01-01",
+      "publisher": "Building Science Corporation",
+      "published_at": "2007-10-14"
     },
     {
       "source_id": "src-epa-iaq",
-      "title": "U.S. EPA — Indoor Air Quality (IAQ): Ventilation, Moisture Control, and Combustion Safety",
+      "title": "Best Practices for Indoor Air Quality when Remodeling Your Home",
       "organization": "美國環境保護署（U.S. Environmental Protection Agency, EPA）",
       "source_type": "government",
-      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/best-practices-indoor-air-quality-when-remodeling-your-home",
       "supports": "支持室內負壓干擾燃燒設備排氣（回煙／一氧化碳風險）與濕氣進入建築夾層衍生黴菌的健康安全指引。",
       "limitations": "屬於風險教育與防範原則，遇到實際燃燒設備異常或異味時應立即由專業單位檢測。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "published_at": ""
     }
   ],
   "content_blocks": [

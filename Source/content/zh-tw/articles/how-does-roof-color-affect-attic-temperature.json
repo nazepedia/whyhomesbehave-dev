@@ -33,7 +33,10 @@
         "src-crrc",
         "src-lbnl-heat-island",
         "src-doe-energysaver-cool-roofs"
-      ]
+      ],
+      "text": "決定屋面日照升溫幅度的核心輻射性質為太陽反射率（albedo）與熱放射率（thermal emittance），兩者共同影響表面溫度表現；冷屋頂評級常用太陽反射指數（SRI）加以整合描述。",
+      "supports": "引用來源提供的依據包括：Cool Roof Rating Council (CRRC)（What Is a Cool Roof?）：支持太陽反射率、熱放射率、太陽反射指數（SRI）之定義，以及材料老化與污染對反射性能的影響原則。；Lawrence Berkeley National Laboratory (LBNL), Heat Island Group（Cool Roofs）：支持太陽輻射光譜（含可見光與近紅外線）對屋面吸收率、冷屋頂與都市熱島效應之科學研究基礎。；U.S. Department of Energy (DOE)（Consumer Guide to Cool Roofs）：支持冷屋頂與屋頂顏色如何與氣候、隔熱層與冬季採暖折抵產生互動之住宅評估原則。",
+      "limitations": "適用限制包括：Cool Roof Rating Council (CRRC)（What Is a Cool Roof?）：評級值是在標準試驗條件下針對表面材料測得，無法單獨代表某棟住宅整年度的冷房節電量或室溫下降度數。；Lawrence Berkeley National Laboratory (LBNL), Heat Island Group（Cool Roofs）：都市環境與建築群遮蔭會影響實地太陽輻射量，單棟建物表現須視周遭條件而定。；U.S. Department of Energy (DOE)（Consumer Guide to Cool Roofs）：定位為一般決策參考指引，具體選材與塗料仍須符合當地建築法規、景觀規範與防水構造相容性。。這些資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     },
     {
       "claim_id": "clm-b06-04-02",
@@ -42,7 +45,10 @@
       "source_ids": [
         "src-lbnl-heat-island",
         "src-crrc"
-      ]
+      ],
+      "text": "太陽輻射除了可見光外，還包含相當比例的近紅外線能量；因此部分特殊配方的深色或中色屋面材，若提高近紅外線反射能力，其吸熱程度可能低於同視覺色調的傳統材料。",
+      "supports": "引用來源提供的依據包括：Lawrence Berkeley National Laboratory (LBNL), Heat Island Group（Cool Roofs）：支持太陽輻射光譜（含可見光與近紅外線）對屋面吸收率、冷屋頂與都市熱島效應之科學研究基礎。；Cool Roof Rating Council (CRRC)（What Is a Cool Roof?）：支持太陽反射率、熱放射率、太陽反射指數（SRI）之定義，以及材料老化與污染對反射性能的影響原則。",
+      "limitations": "適用限制包括：Lawrence Berkeley National Laboratory (LBNL), Heat Island Group（Cool Roofs）：都市環境與建築群遮蔭會影響實地太陽輻射量，單棟建物表現須視周遭條件而定。；Cool Roof Rating Council (CRRC)（What Is a Cool Roof?）：評級值是在標準試驗條件下針對表面材料測得，無法單獨代表某棟住宅整年度的冷房節電量或室溫下降度數。。這些資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     },
     {
       "claim_id": "clm-b06-04-03",
@@ -51,7 +57,10 @@
       "source_ids": [
         "src-crrc",
         "src-lbnl-heat-island"
-      ]
+      ],
+      "text": "灰塵、落葉、藻類滋生與自然風化會隨時間降低屋頂表面反射率，使淺色屋頂的實際散熱優勢可能隨使用年限而縮減。",
+      "supports": "引用來源提供的依據包括：Cool Roof Rating Council (CRRC)（What Is a Cool Roof?）：支持太陽反射率、熱放射率、太陽反射指數（SRI）之定義，以及材料老化與污染對反射性能的影響原則。；Lawrence Berkeley National Laboratory (LBNL), Heat Island Group（Cool Roofs）：支持太陽輻射光譜（含可見光與近紅外線）對屋面吸收率、冷屋頂與都市熱島效應之科學研究基礎。",
+      "limitations": "適用限制包括：Cool Roof Rating Council (CRRC)（What Is a Cool Roof?）：評級值是在標準試驗條件下針對表面材料測得，無法單獨代表某棟住宅整年度的冷房節電量或室溫下降度數。；Lawrence Berkeley National Laboratory (LBNL), Heat Island Group（Cool Roofs）：都市環境與建築群遮蔭會影響實地太陽輻射量，單棟建物表現須視周遭條件而定。。這些資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     },
     {
       "claim_id": "clm-b06-04-04",
@@ -62,7 +71,10 @@
         "src-ornl-envelope",
         "src-fsec-attics",
         "src-abri-building-physics"
-      ]
+      ],
+      "text": "屋頂表面降溫對閣樓及居住空間的實際影響高度取決於屋頂以下構造：在天花板隔熱偏弱、閣樓通風受限或空調風管位於閣樓的住宅中，反射率差異通常較明顯；若既有隔熱層完整且厚實，單靠更換屋頂顏色對室內溫度的改變幅度會較小。",
+      "supports": "引用來源提供的依據包括：U.S. Department of Energy (DOE)（Consumer Guide to Cool Roofs）：支持冷屋頂與屋頂顏色如何與氣候、隔熱層與冬季採暖折抵產生互動之住宅評估原則。；Oak Ridge National Laboratory (ORNL)（A Web-Based Simulation Tool on the Performance of Different Roofing Systems）：支持不同屋頂組件、反射率與閣樓隔熱厚度組合下之熱流變化研究原則。；Florida Solar Energy Center (FSEC), University of Central Florida（Performance Assessment of Photovoltaic Attic Ventilator Fans）：該研究評估光伏閣樓通風扇對閣樓熱環境及通風表現的影響，可作為閣樓通風改變熱環境的研究例證。；內政部建築研究所（ABRI）（屋頂隔熱對策全尺度節能實證之研究）：支持台灣亞熱帶高日照環境下，屋頂隔熱、反射塗料與遮陽在降低頂樓熱負荷上的應用原則。",
+      "limitations": "適用限制包括：U.S. Department of Energy (DOE)（Consumer Guide to Cool Roofs）：定位為一般決策參考指引，具體選材與塗料仍須符合當地建築法規、景觀規範與防水構造相容性。；Oak Ridge National Laboratory (ORNL)（A Web-Based Simulation Tool on the Performance of Different Roofing Systems）：多數測試資料源自北美氣候與標準屋頂結構，對台灣常見鐵皮浪板、隔熱磚或磁磚斜屋頂僅作物理原理借鏡。；Florida Solar Energy Center (FSEC), University of Central Florida（Performance Assessment of Photovoltaic Attic Ventilator Fans）：研究聚焦通風扇及特定測試條件，並非屋頂顏色或太陽反射率的產品比較。；內政部建築研究所（ABRI）（屋頂隔熱對策全尺度節能實證之研究）：屬區域氣候建築外殼物理原則說明，不構成特定廠牌塗料之功效保證。。這些資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     },
     {
       "claim_id": "clm-b06-04-05",
@@ -71,69 +83,84 @@
       "source_ids": [
         "src-doe-energysaver-cool-roofs",
         "src-ornl-envelope"
-      ]
+      ],
+      "text": "在冬季供暖需求強烈的氣候區，高反射率冷屋頂可能略為減少冬季的被動日照得熱，且部分寒冷濕潤條件下的屋頂需留意露點與冷凝表現，評估時應兼顧全年氣候平衡。",
+      "supports": "引用來源提供的依據包括：U.S. Department of Energy (DOE)（Consumer Guide to Cool Roofs）：支持冷屋頂與屋頂顏色如何與氣候、隔熱層與冬季採暖折抵產生互動之住宅評估原則。；Oak Ridge National Laboratory (ORNL)（A Web-Based Simulation Tool on the Performance of Different Roofing Systems）：支持不同屋頂組件、反射率與閣樓隔熱厚度組合下之熱流變化研究原則。",
+      "limitations": "適用限制包括：U.S. Department of Energy (DOE)（Consumer Guide to Cool Roofs）：定位為一般決策參考指引，具體選材與塗料仍須符合當地建築法規、景觀規範與防水構造相容性。；Oak Ridge National Laboratory (ORNL)（A Web-Based Simulation Tool on the Performance of Different Roofing Systems）：多數測試資料源自北美氣候與標準屋頂結構，對台灣常見鐵皮浪板、隔熱磚或磁磚斜屋頂僅作物理原理借鏡。。這些資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     }
   ],
   "sources": [
     {
       "source_id": "src-crrc",
-      "title": "Cool Roof Rating Council — Radiative Properties (Solar Reflectance, Thermal Emittance, SRI)",
+      "title": "What Is a Cool Roof?",
       "organization": "Cool Roof Rating Council（CRRC，冷屋頂評級委員會）",
       "source_type": "professional_organization",
-      "url": "https://coolroofs.org/",
+      "url": "https://coolroofs.org/resources/what-is-a-cool-roof",
       "supports": "支持太陽反射率、熱放射率、太陽反射指數（SRI）之定義，以及材料老化與污染對反射性能的影響原則。",
       "limitations": "評級值是在標準試驗條件下針對表面材料測得，無法單獨代表某棟住宅整年度的冷房節電量或室溫下降度數。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Cool Roof Rating Council (CRRC)",
+      "published_at": ""
     },
     {
       "source_id": "src-lbnl-heat-island",
-      "title": "Heat Island Group — Cool Roofs and Surface Solar Reflectance Research",
+      "title": "Cool Roofs",
       "organization": "勞倫斯柏克萊國家實驗室（Lawrence Berkeley National Laboratory, LBNL）",
       "source_type": "research_lab",
-      "url": "https://heatisland.lbl.gov/",
+      "url": "https://heatisland.lbl.gov/coolscience/cool-roofs",
       "supports": "支持太陽輻射光譜（含可見光與近紅外線）對屋面吸收率、冷屋頂與都市熱島效應之科學研究基礎。",
       "limitations": "都市環境與建築群遮蔭會影響實地太陽輻射量，單棟建物表現須視周遭條件而定。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL), Heat Island Group",
+      "published_at": ""
     },
     {
       "source_id": "src-doe-energysaver-cool-roofs",
-      "title": "U.S. Department of Energy — Energy Saver: Cool Roofs and Radiant Barriers",
+      "title": "Consumer Guide to Cool Roofs",
       "organization": "美國能源部（U.S. Department of Energy, DOE）",
       "source_type": "government",
-      "url": "https://www.energy.gov/energysaver",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-CoolRoofs_080921.pdf#page=1",
       "supports": "支持冷屋頂與屋頂顏色如何與氣候、隔熱層與冬季採暖折抵產生互動之住宅評估原則。",
       "limitations": "定位為一般決策參考指引，具體選材與塗料仍須符合當地建築法規、景觀規範與防水構造相容性。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
     },
     {
       "source_id": "src-ornl-envelope",
-      "title": "Building Envelope Systems Research — Roof, Attic, and Wall Assembly Performance",
+      "title": "A Web-Based Simulation Tool on the Performance of Different Roofing Systems",
       "organization": "橡樹嶺國家實驗室（Oak Ridge National Laboratory, ORNL）",
       "source_type": "research_lab",
-      "url": "https://www.ornl.gov/",
+      "url": "https://impact.ornl.gov/en/publications/a-web-based-simulation-tool-on-the-performance-of-different-roofi/",
       "supports": "支持不同屋頂組件、反射率與閣樓隔熱厚度組合下之熱流變化研究原則。",
       "limitations": "多數測試資料源自北美氣候與標準屋頂結構，對台灣常見鐵皮浪板、隔熱磚或磁磚斜屋頂僅作物理原理借鏡。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Oak Ridge National Laboratory (ORNL)",
+      "published_at": ""
     },
     {
       "source_id": "src-fsec-attics",
-      "title": "Florida Solar Energy Center — Attic Thermal Performance and Ductwork in Hot-Humid Climates",
+      "title": "Performance Assessment of Photovoltaic Attic Ventilator Fans",
       "organization": "中佛羅里達大學佛羅里達太陽能中心（FSEC, University of Central Florida）",
       "source_type": "university",
-      "url": "https://www.fsec.ucf.edu/",
-      "supports": "支持濕熱氣候中，屋面顏色、輻射阻隔層、閣樓通風及閣樓空調風管配置間的交互影響原則。",
-      "limitations": "不同屋面材質（金屬板、瓦片、瀝青瓦）背面放射與空氣間隙不同，表現不可一概而論。",
-      "accessed_at": "2027-01-01"
+      "url": "https://fsec.ucf.edu/en/publications/html/FSEC-GP-171-00/index.htm",
+      "supports": "該研究評估光伏閣樓通風扇對閣樓熱環境及通風表現的影響，可作為閣樓通風改變熱環境的研究例證。",
+      "limitations": "研究聚焦通風扇及特定測試條件，並非屋頂顏色或太陽反射率的產品比較。",
+      "accessed_at": "2027-01-01",
+      "publisher": "Florida Solar Energy Center (FSEC), University of Central Florida",
+      "published_at": ""
     },
     {
       "source_id": "src-abri-building-physics",
-      "title": "內政部建築研究所 — 建築節能、外殼隔熱與通風相關研究與技術原則",
+      "title": "屋頂隔熱對策全尺度節能實證之研究",
       "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
       "source_type": "government",
-      "url": "https://www.abri.gov.tw/",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39334",
       "supports": "支持台灣亞熱帶高日照環境下，屋頂隔熱、反射塗料與遮陽在降低頂樓熱負荷上的應用原則。",
       "limitations": "屬區域氣候建築外殼物理原則說明，不構成特定廠牌塗料之功效保證。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "內政部建築研究所（ABRI）",
+      "published_at": ""
     }
   ],
   "content_blocks": [
