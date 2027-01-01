@@ -33,5 +33,11 @@
   "site_heading": "사이트",
   "report_problem": "문제 신고",
   "article_references_title": "참고 자료",
-  "topic_articles_title": "이 주제의 글"
+  "topic_articles_title": "이 주제의 글",
+  "home_topics_label": "주제",
+  "home_field_notes_label": "자주 묻는 질문",
+  "topic_scope_label": "범위",
+  "topic_questions_label": "자주 묻는 질문",
+  "topic_comparison_label": "비교",
+  "topic_editorial_method_label": "편집 방법"
 }

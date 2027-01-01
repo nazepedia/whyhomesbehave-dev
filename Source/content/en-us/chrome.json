@@ -33,5 +33,11 @@
   "site_heading": "Site",
   "report_problem": "Report a problem",
   "article_references_title": "References",
-  "topic_articles_title": "Articles in this topic"
+  "topic_articles_title": "Articles in this topic",
+  "home_topics_label": "Topics",
+  "home_field_notes_label": "Field notes",
+  "topic_scope_label": "Scope",
+  "topic_questions_label": "Questions",
+  "topic_comparison_label": "Comparison",
+  "topic_editorial_method_label": "Editorial method"
 }
