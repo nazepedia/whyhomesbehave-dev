@@ -29,7 +29,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Residential Windows, Doors, & Skylights、Building Science Introduction — Moisture Flow」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "C02",
@@ -38,7 +40,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Residential Windows, Doors, & Skylights、Building Science Introduction — Moisture Flow」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "C03",
@@ -47,7 +51,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Building Science Introduction — Moisture Flow、Chapter 22. Humidifiers — Visible Condensation」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "C04",
@@ -56,7 +62,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源「Residential Windows, Doors, & Skylights、Chapter 22. Humidifiers — Visible Condensation」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     }
   ],
   "sources": [
@@ -67,25 +75,31 @@
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "支持選擇允許空氣流過窗面的窗簾或窗飾、管理室內濕度，並使用廚房與浴室排風設備降低窗戶結露風險。",
       "limitations": "住戶措施建議，不是對所有窗戶幾何形狀的氣流量化測試。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
     },
     {
       "source_id": "S02",
       "title": "Building Science Introduction — Moisture Flow",
-      "publisher": "U.S. Department of Energy, Building America Solution Center / PNNL",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "支持表面結露受空氣溫度、相對濕度、表面溫度與氣流速度共同影響。",
       "limitations": "概論性說明，不能推導出所有送風方向與風速都能降低結露。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
     },
     {
       "source_id": "S03",
       "title": "Chapter 22. Humidifiers — Visible Condensation",
-      "publisher": "ASHRAE Handbook",
-      "url": "https://handbook.ashrae.org/Handbooks/S16/IP/S16_Ch22/s16_ch22_ip.aspx",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch22/S24_Ch22_si.aspx",
       "supports": "支持表面結露由表面溫度低於接觸空氣露點所決定，圍護結構熱性能與環境條件會影響結露。",
       "limitations": "討論可見結露的物理條件，不是住宅氣流分布或風口配置施工指南。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -111,7 +125,8 @@
       ],
       "claim_ids": [
         "C01"
-      ]
+      ],
+      "text": "本段「結露的直接條件是表面溫度低於接觸空氣的露點，但窗面附近的」的說明參照 Residential Windows, Doors, & Skylights、Building Science Introduction — Moisture Flow、Chapter 22. Humidifiers — Visible Condensation；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -134,7 +149,8 @@
       ],
       "claim_ids": [
         "C02"
-      ]
+      ],
+      "text": "本段「厚重窗簾、百葉窗、窗邊大型家具或緊貼窗面的遮擋物，可能減」的說明參照 Residential Windows, Doors, & Skylights、Building Science Introduction — Moisture Flow；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -157,7 +173,8 @@
       ],
       "claim_ids": [
         "C03"
-      ]
+      ],
+      "text": "本段「風扇或送風並不會直接把水蒸氣從室內移除。若氣流來自濕度較」的說明參照 Building Science Introduction — Moisture Flow、Chapter 22. Humidifiers — Visible Condensation；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -180,12 +197,14 @@
       ],
       "claim_ids": [
         "C04"
-      ]
+      ],
+      "text": "本段「較完整的做法，是確保窗邊沒有不必要的氣流阻隔，並透過廚房」的說明參照 Residential Windows, Doors, & Skylights、Chapter 22. Humidifiers — Visible Condensation；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "callout",
       "tone": "note",
-      "text": "空氣流動可能讓冷窗面變暖，也可能把濕空氣帶到冷表面。效果取決於氣流來源、溫度、含濕量，以及氣流是否經過結露表面。"
+      "text": "空氣流動可能讓冷窗面變暖，也可能把濕空氣帶到冷表面。效果取決於氣流來源、溫度、含濕量，以及氣流是否經過結露表面。",
+      "title": "空氣流動可能讓冷窗面變暖"
     }
   ],
   "related_articles": [

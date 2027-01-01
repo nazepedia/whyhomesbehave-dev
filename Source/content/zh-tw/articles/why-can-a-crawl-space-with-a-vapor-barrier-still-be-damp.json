@@ -27,7 +27,9 @@
       "risk_level": "GREEN",
       "source_ids": [
         "WHB-MOI-003-S01"
-      ]
+      ],
+      "supports": "引用來源「Crawlspace: Capillary Break at Crawlspace Floors」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "WHB-MOI-003-C02",
@@ -35,7 +37,9 @@
       "risk_level": "GREEN",
       "source_ids": [
         "WHB-MOI-003-S01"
-      ]
+      ],
+      "supports": "引用來源「Crawlspace: Capillary Break at Crawlspace Floors」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "WHB-MOI-003-C03",
@@ -44,7 +48,9 @@
       "source_ids": [
         "WHB-MOI-003-S01",
         "WHB-MOI-003-S02"
-      ]
+      ],
+      "supports": "引用來源「Crawlspace: Capillary Break at Crawlspace Floors、Building Enclosure: Building Science - Intro Moisture Flow」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "WHB-MOI-003-C04",
@@ -52,7 +58,9 @@
       "risk_level": "GREEN",
       "source_ids": [
         "WHB-MOI-003-S02"
-      ]
+      ],
+      "supports": "引用來源「Building Enclosure: Building Science - Intro Moisture Flow」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     }
   ],
   "sources": [
@@ -63,7 +71,9 @@
       "url": "https://bsesc.energy.gov/energy-basics/crawlspace-capillary-break-crawlspace-floors",
       "supports": "說明地面聚乙烯膜需要覆蓋地面、搭接並密封接縫，且需繞過管線並向牆面及柱體收邊；也指出液態水需另外透過基地排水管理。",
       "limitations": "頁面提供通用施工原則，材料厚度、搭接及固定方式仍須以所在地規範與設計文件為準。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "WHB-MOI-003-S02",
@@ -72,7 +82,9 @@
       "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
       "supports": "整理液態水、毛細作用、空氣攜濕與水蒸氣擴散等建築水分移動機制。",
       "limitations": "屬於原理說明，不能僅依此確定某一地板下空間的具體潮濕原因。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -85,7 +97,8 @@
       "source_ids": [
         "WHB-MOI-003-S01",
         "WHB-MOI-003-S02"
-      ]
+      ],
+      "text": "本段「地板下空間（crawl space）鋪設防潮膜，通常是為」的說明參照 Crawlspace: Capillary Break at Crawlspace Floors、Building Enclosure: Building Science - Intro Moisture Flow；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -101,7 +114,8 @@
       "type": "source_note",
       "source_ids": [
         "WHB-MOI-003-S01"
-      ]
+      ],
+      "text": "本段「地面防潮膜主要限制土壤中的水分以水蒸氣形式向上進入地板下」的說明參照 Crawlspace: Capillary Break at Crawlspace Floors；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -115,14 +129,16 @@
         "**接縫與穿孔：**膜材破損、接縫未封、管線周圍留縫，會使土壤水氣有機會繞過覆蓋層。",
         "**液態水流入：**地面積水、坡度朝向房屋或周邊排水不足，可能讓水從地面邊緣或基礎位置進入。",
         "**其他傳濕機制：**水分也可能隨空氣流動、沿材料孔隙移動，或以水蒸氣形式穿過建築構造；單一地面膜材不會自動處理所有路徑。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
       "source_ids": [
         "WHB-MOI-003-S01",
         "WHB-MOI-003-S02"
-      ]
+      ],
+      "text": "本段「防潮膜以外，還有哪些潮濕來源？」的說明參照 Crawlspace: Capillary Break at Crawlspace Floors、Building Enclosure: Building Science - Intro Moisture Flow；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -139,18 +155,21 @@
       "source_ids": [
         "WHB-MOI-003-S01",
         "WHB-MOI-003-S02"
-      ]
+      ],
+      "text": "本段「若膜面上方有水珠或積水，應先分辨是外部液態水流入、管線漏」的說明參照 Crawlspace: Capillary Break at Crawlspace Floors、Building Enclosure: Building Science - Intro Moisture Flow；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "callout",
       "tone": "caution",
-      "text": "地板下空間若有明顯積水、木構件長期潮濕或反覆出現異味，應安排現場檢查。防潮膜的補洞或加厚，未必能解決排水或基礎滲水問題。"
+      "text": "地板下空間若有明顯積水、木構件長期潮濕或反覆出現異味，應安排現場檢查。防潮膜的補洞或加厚，未必能解決排水或基礎滲水問題。",
+      "title": "地板下空間若有明顯積水、木構件長期潮"
     },
     {
       "type": "source_note",
       "source_ids": [
         "WHB-MOI-003-S01"
-      ]
+      ],
+      "text": "本段「若膜面上方有水珠或積水，應先分辨是外部液態水流入、管線漏」的說明參照 Crawlspace: Capillary Break at Crawlspace Floors；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     }
   ],
   "related_articles": [

@@ -26,7 +26,9 @@
         "S-THERM-DOE",
         "S-THERM-NREL"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源「Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits、Field Test Best Practices」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "C4-02",
@@ -35,7 +37,9 @@
         "S-THERM-DOE",
         "S-THERM-NREL"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits、Field Test Best Practices」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "C4-03",
@@ -43,7 +47,9 @@
       "source_ids": [
         "S-THERM-NREL"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Field Test Best Practices」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     }
   ],
   "sources": [
@@ -54,7 +60,9 @@
       "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/test_methods_and_protocols.pdf",
       "supports": "說明紅外線相機顯示表面溫差、辨識熱橋與保溫層空隙的方式，並明確指出熱像儀不是濕度檢測器，判讀需要訓練與足夠溫差。",
       "limitations": "報告出版於 2012 年；文中部分設備價格與技術背景可能已過時，但熱像儀的基本測量限制仍具有參考價值。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S-THERM-NREL",
@@ -63,7 +71,9 @@
       "url": "https://www.nrel.gov/docs/fy23osti/82173.pdf",
       "supports": "說明紅外線熱像儀可比較表面相對溫度，但若要取得準確絕對溫度，必須注意校正與材料表面特性；玻璃的紅外線反射會影響影像。",
       "limitations": "現場檢測報告並非特定住宅的檢測結果；熱像圖仍須配合現場條件與其他測試判讀。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -76,7 +86,8 @@
       "source_ids": [
         "S-THERM-DOE",
         "S-THERM-NREL"
-      ]
+      ],
+      "text": "本段「熱像儀能把肉眼看不見的表面溫度差呈現在影像中。當住宅內外」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits、Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -93,7 +104,8 @@
       "source_ids": [
         "S-THERM-DOE",
         "S-THERM-NREL"
-      ]
+      ],
+      "text": "本段「紅外線相機接收物體表面所發出的紅外線訊號，再依設定把溫度」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits、Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -110,7 +122,8 @@
       "source_ids": [
         "S-THERM-DOE",
         "S-THERM-NREL"
-      ]
+      ],
+      "text": "本段「熱像檢查需要有足夠的溫差，才能讓不同區域的表面溫度差異較」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits、Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "paragraph",
@@ -120,7 +133,8 @@
       "type": "source_note",
       "source_ids": [
         "S-THERM-NREL"
-      ]
+      ],
+      "text": "本段「玻璃尤其需要謹慎判讀。NREL 指出，玻璃在紅外線範圍具」的說明參照 Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -135,25 +149,29 @@
         "不能把冷色區直接當成漏風點；熱橋、隔熱不足、陰影和反射也可能造成溫度異常。",
         "不能把熱像儀當成漏水或含水率測量儀器；潮濕區域可能因蒸發冷卻而顯得較冷，但仍需其他儀器確認。",
         "不能忽略拍攝時的室內外溫差、風況、日照與表面材質。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
       "source_ids": [
         "S-THERM-DOE",
         "S-THERM-NREL"
-      ]
+      ],
+      "text": "本段「熱像圖不能單獨證明什麼？」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits、Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "callout",
       "tone": "note",
-      "text": "若要定位漏風，熱像檢查可與鼓風門測試、煙霧筆或其他建築診斷方法搭配；不同工具回答的是不同問題。"
+      "text": "若要定位漏風，熱像檢查可與鼓風門測試、煙霧筆或其他建築診斷方法搭配；不同工具回答的是不同問題。",
+      "title": "若要定位漏風"
     },
     {
       "type": "source_note",
       "source_ids": [
         "S-THERM-DOE"
-      ]
+      ],
+      "text": "本段「熱像圖不能單獨證明什麼？」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -170,7 +188,8 @@
       "source_ids": [
         "S-THERM-DOE",
         "S-THERM-NREL"
-      ]
+      ],
+      "text": "本段「熱像儀適合用來發現值得進一步調查的溫度異常，而不是直接給」的說明參照 Test Methods and Protocols for Environmental and Safety Hazards Associated with Home Energy Retrofits、Field Test Best Practices；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     }
   ],
   "related_articles": [

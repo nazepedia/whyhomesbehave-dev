@@ -28,55 +28,60 @@
   "claims": [
     {
       "claim_id": "C01",
-      "statement": "新換裝的高氣密窗戶會大幅減少過去透過老舊窗縫發生的非預期外氣滲入（在冬季乾冷地區，原本滲入的乾燥外氣會稀釋室內濕氣）；若未配合調整機械通風或除濕習慣，室內相對濕度與露點反而可能上升。",
       "source_ids": [
         "S01",
         "S03",
         "S05"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics"
+      "text": "更換氣密性較高的新窗後，原本由窗縫帶入的非預期換氣可能減少；若沒有以機械通風、排氣或其他方式維持適當換氣，室內水氣便可能較易累積，但實際變化取決於室外含濕量、居住活動與通風配置。",
+      "risk_level": "GREEN",
+      "supports": "引用來源「Energy Saver: Ventilation、Mould in Housing: Condensation on Windows and Moisture Management、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C02",
-      "statement": "新建或整修後的住宅中，水泥砂漿、石膏板批土、塗料、填縫劑與新木作等建材仍會持續釋放殘餘施工水分，時間可能長達數週至數個月（甚至跨越第一個採暖或乾燥季），暫時墊高室內濕度負荷。",
       "source_ids": [
         "S03",
         "S05"
       ],
-      "confidence": "high",
-      "claim_type": "practical_observation"
+      "text": "新建或翻修住宅中的水泥砂漿、批土、木材及其他濕式施工材料可能在完工後仍含有水分，並在乾燥期間逐步釋放到室內空氣；釋放量與時間取決於材料、施工含水量及乾燥條件。",
+      "risk_level": "GREEN",
+      "supports": "引用來源「Mould in Housing: Condensation on Windows and Moisture Management、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C03",
-      "statement": "「新窗戶」本身不等於高抗結露規格；窗框材質與是否斷熱、玻璃層數、有無 Low-E 鍍膜、間隔條種類以及整窗 U 值與 NFRC 結露指標（CI／CR）都會大幅影響內表面溫度。",
       "source_ids": [
         "S02",
         "S04"
       ],
-      "confidence": "high",
-      "claim_type": "standard_guideline"
+      "text": "新窗並非單一性能等級；玻璃層數、Low-E 鍍膜、填充氣體、間隔條及窗框是否設有斷熱構造，都會影響整窗熱傳與內表面溫度，因此仍可能在高濕或低溫條件下結露。",
+      "risk_level": "GREEN",
+      "supports": "引用來源「Energy Saver: Windows, Doors, and Skylights、Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C04",
-      "statement": "安裝周邊的保溫熱橋、深凹窗台、被遮擋的暖氣或空調出風口，以及同時換裝的厚重窗簾／百葉窗，都會讓新窗戶的局部表面溫度低於標準實驗室評估條件。",
       "source_ids": [
         "S03",
         "S04",
         "S05"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics"
+      "text": "窗框與牆體交界的保溫或氣密若不連續，可能形成局部低溫或漏風位置；厚重窗簾及家具也可能減少暖空氣接觸玻璃，使局部表面更冷。這些因素需分別檢查，不能把所有結露都歸因於窗戶本體。",
+      "risk_level": "GREEN",
+      "supports": "引用來源「Mould in Housing: Condensation on Windows and Moisture Management、Purchasing Energy-Efficient Residential Windows, Doors, and Skylights、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C05",
-      "statement": "室內產濕活動（如室內晾衣、煮飯或淋浴未外排、使用加濕器、大量植栽或水族箱）及極端低溫天氣，仍可能使新窗戶達到露點；U.S. EPA 一般建議將室內相對濕度控制於 60% 以下（理想範圍多為 30%–50%）。",
       "source_ids": [
         "S06",
         "S03"
       ],
-      "confidence": "high",
-      "claim_type": "standard_guideline"
+      "text": "室內淋浴、烹飪、晾衣及加濕等活動會增加水氣；降低濕源、適度排氣與控制室內濕度可降低一般潮濕與發霉風險，但不能保證所有窗型在任何天候下都不結露。",
+      "risk_level": "GREEN",
+      "supports": "引用來源「A Brief Guide to Mold, Moisture and Your Home、Mould in Housing: Condensation on Windows and Moisture Management」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     }
   ],
   "sources": [
@@ -91,7 +96,8 @@
       "claim_ids": [
         "C01"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -104,13 +110,14 @@
       "claim_ids": [
         "C03"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
-      "title": "Indoor Humidity and Window Condensation Guidance",
+      "title": "Mould in Housing: Condensation on Windows and Moisture Management",
       "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
-      "url": "https://www.cmhc-schl.gc.ca/",
+      "url": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/content/en/mould-information-for-occupants.pdf",
       "source_type": "government",
       "supports": "支持說明換裝高氣密新窗後因失去舊窗滲風反而首度出現結露的「氣密反差現象」、新建整修初期濕氣釋放，以及日常室內濕源管理。",
       "limitations": "CMHC 指引以寒冷冬季住宅為主要情境；在夏季濕熱地區，高氣密化同時也需要配合除濕與冷氣潛熱處理。",
@@ -120,27 +127,29 @@
         "C04",
         "C05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S04",
-      "title": "NFRC Energy Performance Ratings (U-Factor & Condensation Index / Condensation Resistance)",
+      "title": "Residential Product Certification",
       "publisher": "National Fenestration Rating Council (NFRC)",
-      "url": "https://nfrc.org/",
-      "source_type": "technical_institution",
-      "supports": "支持解釋整窗 U 值與結露指標（CI／CR）的標準邊界定義，說明為何不同規格新窗表現不一且實驗室評分不包含現場安裝與窗簾效應。",
-      "limitations": "NFRC 屬北美評定架構；不同國家標章數值無法直接等號換算，且非任何高濕條件下之不結露保證。",
+      "url": "https://nfrc.org/residential/",
+      "source_type": "rating_organization",
+      "supports": "NFRC 住宅產品認證說明窗戶、門及天窗的 U-factor、SHGC、可見光透射率、漏氣與結露指標等第三方性能評級，可支持對整窗性能標示的說明。",
+      "limitations": "NFRC 評級用於比較依標準測試或模擬所得的產品性能，不保證特定現場安裝條件下完全不結露，也不能診斷施工接縫問題。",
       "claim_ids": [
         "C03",
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S05",
-      "title": "Keeping the Heat In / Windows and Moisture Control Resources",
+      "title": "Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control",
       "publisher": "Natural Resources Canada (NRCan)",
-      "url": "https://natural-resources.canada.ca/",
+      "url": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/pdf/housing/Chapter4_e.pdf",
       "source_type": "government",
       "supports": "支持新建築乾燥期水氣釋放、氣密化後換氣管理以及窗邊安裝熱橋與空氣流通對結露風險的綜合影響說明。",
       "limitations": "NRCan 資料以加拿大寒冷氣候經驗為主，但空氣氣密性與建材乾燥之物理原理具普遍適用性。",
@@ -149,7 +158,8 @@
         "C02",
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S06",
@@ -162,7 +172,8 @@
       "claim_ids": [
         "C05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [

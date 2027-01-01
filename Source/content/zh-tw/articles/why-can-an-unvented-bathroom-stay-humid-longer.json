@@ -29,7 +29,9 @@
       "source_ids": [
         "WHB-MOI-009-S01",
         "WHB-MOI-009-S02"
-      ]
+      ],
+      "supports": "引用來源「Biological Contaminants and Indoor Air Quality、Energy, Weatherization and Indoor Air Quality」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "WHB-MOI-009-C02",
@@ -37,7 +39,9 @@
       "risk_level": "GREEN",
       "source_ids": [
         "WHB-MOI-009-S02"
-      ]
+      ],
+      "supports": "引用來源「Energy, Weatherization and Indoor Air Quality」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "WHB-MOI-009-C03",
@@ -46,16 +50,19 @@
       "source_ids": [
         "WHB-MOI-009-S01",
         "WHB-MOI-009-S03"
-      ]
+      ],
+      "supports": "引用來源「Biological Contaminants and Indoor Air Quality、Remodeling Your Home and Indoor Air Quality」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "WHB-MOI-009-C04",
       "text": "濕氣移除的效果會受到排風量、風管阻塞、空間換氣與室外空氣條件影響。",
       "risk_level": "GREEN",
       "source_ids": [
-        "WHB-MOI-009-S03",
         "WHB-MOI-009-S03"
-      ]
+      ],
+      "supports": "引用來源「Remodeling Your Home and Indoor Air Quality」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     }
   ],
   "sources": [
@@ -66,7 +73,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
       "supports": "建議淋浴時及淋浴後使用排至室外的浴室風扇或在條件允許時開窗，以排出水氣。",
       "limitations": "一般室內空氣品質指引，沒有為所有浴室指定同一個風量或運轉時間。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_institution",
+      "published_at": ""
     },
     {
       "source_id": "WHB-MOI-009-S02",
@@ -75,7 +84,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality",
       "supports": "指出淋浴、烹飪及室內晾衣會增加相對濕度，通風不足會使濕度維持偏高。",
       "limitations": "以住宅整體通風與室內空氣品質為主，不提供浴室乾燥所需的固定時間。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_institution",
+      "published_at": ""
     },
     {
       "source_id": "WHB-MOI-009-S03",
@@ -84,7 +95,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
       "supports": "說明浴室風扇需排到室外，並指出風扇是否運轉及是否提供足夠排氣量都很重要。",
       "limitations": "頁面包括裝修及通風建議，具體風量仍須依適用建築規範與浴室條件確認。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_institution",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -97,7 +110,8 @@
       "source_ids": [
         "WHB-MOI-009-S01",
         "WHB-MOI-009-S02"
-      ]
+      ],
+      "text": "本段「洗澡時，熱水會使部分水分蒸發到浴室空氣，鏡面起霧、牆面潮濕就是常見現」的說明參照 Biological Contaminants and Indoor Air Quality、Energy, Weatherization and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -114,7 +128,8 @@
       "source_ids": [
         "WHB-MOI-009-S01",
         "WHB-MOI-009-S02"
-      ]
+      ],
+      "text": "本段「水氣不會因為淋浴結束就消失。它可能隨門縫或窗戶的空氣交換逐漸離開，也」的說明參照 Biological Contaminants and Indoor Air Quality、Energy, Weatherization and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -131,7 +146,8 @@
       "source_ids": [
         "WHB-MOI-009-S01",
         "WHB-MOI-009-S03"
-      ]
+      ],
+      "text": "本段「浴室排風扇不是只讓空氣在天花板附近轉動，而是要把浴室空氣經風管排到室」的說明參照 Biological Contaminants and Indoor Air Quality、Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -146,25 +162,29 @@
         "**排風能力：**風扇實際風量、風管阻力及排氣出口位置都會影響排濕效果。",
         "**空間與門窗：**浴室大小、門縫補氣路徑及住宅整體換氣會影響空氣交換。",
         "**室外空氣條件：**開窗是否有利，還要看室外空氣的溫度與含濕量；潮濕天候下，外氣不一定能有效乾燥浴室。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
       "source_ids": [
         "WHB-MOI-009-S02",
         "WHB-MOI-009-S03"
-      ]
+      ],
+      "text": "本段「浴室乾得多快，取決於哪些條件？」的說明參照 Energy, Weatherization and Indoor Air Quality、Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "callout",
       "tone": "note",
-      "text": "判斷排風是否有效，不能只聽風扇有沒有聲音；也要確認空氣確實排到室外，並留意風管是否受阻。"
+      "text": "判斷排風是否有效，不能只聽風扇有沒有聲音；也要確認空氣確實排到室外，並留意風管是否受阻。",
+      "title": "判斷排風是否有效"
     },
     {
       "type": "source_note",
       "source_ids": [
         "WHB-MOI-009-S03"
-      ]
+      ],
+      "text": "本段「浴室乾得多快，取決於哪些條件？」的說明參照 Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     }
   ],
   "related_articles": [

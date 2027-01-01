@@ -28,61 +28,66 @@
   "claims": [
     {
       "claim_id": "C01",
-      "statement": "朝向天空的天窗玻璃直接暴露於夜間長波輻射冷卻之下；在晴朗無風的夜晚，外表面溫度可能降至低於室外氣溫，連帶拉低玻璃室內側表面溫度。",
       "source_ids": [
         "S01",
         "S02"
       ],
-      "confidence": "high",
-      "claim_type": "physical_principle"
+      "text": "天窗朝向天空的外表面在晴朗、少雲且風弱的夜晚，可能透過長波熱輻射向天空散熱，使玻璃表面溫度低於周圍室外空氣，並降低室內側玻璃溫度。",
+      "risk_level": "GREEN",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Energy Saver: Windows, Doors, and Skylights」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C02",
-      "statement": "在相同的雙層玻璃構造下，將中空玻璃傾斜或水平安裝時，冬季室內溫暖、室外寒冷的溫差會促進玻璃夾層內的自然對流，通常使中心玻璃熱傳透係數（U 值）高於垂直安裝時。",
       "source_ids": [
         "S01",
         "S03"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics"
+      "text": "中空玻璃的氣體夾層會因玻璃傾角及上下表面溫差形成自然對流；水平或斜置玻璃與垂直窗的熱傳條件不同，因此不能直接用垂直窗測得的性能數值代表相同玻璃安裝於天窗的表現。",
+      "risk_level": "GREEN",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、WINDOW and THERM Software Tools for Window Thermal and Solar Performance」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C03",
-      "statement": "室內較暖且含濕量較高的空氣因浮力上升，容易聚集於天花板與天窗井道（skylight well）內；若井道深而狹窄、缺乏空氣流動，玻璃周圍會形成低溫滯留層，提升結露風險。",
       "source_ids": [
         "S02",
         "S04"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics"
+      "text": "天窗框座與屋頂斜板交界處若保溫不連續，可能形成局部熱橋；天窗井道的深度、形狀及室內氣流也會影響框邊表面溫度與局部濕度。",
+      "risk_level": "GREEN",
+      "supports": "引用來源「Energy Saver: Windows, Doors, and Skylights、Keeping The Heat In — Section 5: Roofs and Attics」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C04",
-      "statement": "天窗安裝開口常會切斷屋頂保溫層，若天窗框座（curb）或井道邊緣保溫與氣密不足，容易產生額外熱橋與局部冷點。",
       "source_ids": [
         "S02",
         "S04"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics"
+      "text": "天窗玻璃或框邊凝結的水分可能沿斜面聚集成水滴並向下滴落；滴水位置會受傾角、框體形狀、排水構造及表面狀態影響，不能單憑滴水判定為結露或漏水。",
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Energy Saver: Windows, Doors, and Skylights、Keeping The Heat In — Section 5: Roofs and Attics」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C05",
-      "statement": "與垂直窗水分流向窗台不同，傾斜或水平天窗上的冷凝水可能沿表面聚集並向下滴落至石膏板、木作裝修或室內地板，增加觀察顯著性與次生受潮風險（持續潮濕時應留意 24–48 小時內乾燥原則以降低發霉風險）。",
       "source_ids": [
         "S05",
         "S06"
       ],
-      "confidence": "high",
-      "claim_type": "practical_observation"
+      "text": "若結露水反覆使石膏板、木材或其他多孔材料長期潮濕，材料可能出現霉菌或劣化風險；但單次滴水或短暫潮濕不足以判定已發霉，仍須確認水源及乾燥情況。",
+      "risk_level": "GREEN",
+      "supports": "引用來源「A Brief Guide to Mold, Moisture and Your Home、WHO Guidelines for Indoor Air Quality: Dampness and Mould」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
+      "limitations": "來源提供的是一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     }
   ],
   "sources": [
     {
       "source_id": "S01",
-      "title": "ASHRAE Handbook — Fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
       "publisher": "ASHRAE",
-      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
       "source_type": "professional_association",
       "supports": "支持夜間長波熱輻射冷卻原理、室內空氣密度與自然對流分層現象，以及傾斜／水平中空玻璃夾層熱傳遞高於垂直放置之物理基礎。",
       "limitations": "實際輻射冷卻量會因雲量、風速、周邊遮蔽物與玻璃低輻射鍍膜特性而出現大幅差異；手冊提供理論與計算架構而非特定住家預測。",
@@ -90,7 +95,8 @@
         "C01",
         "C02"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -105,26 +111,28 @@
         "C03",
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
-      "title": "Windows & Daylighting Technical Resources (WINDOW / THERM)",
+      "title": "WINDOW and THERM Software Tools for Window Thermal and Solar Performance",
       "publisher": "Lawrence Berkeley National Laboratory (LBNL)",
-      "url": "https://windows.lbl.gov/",
+      "url": "https://windows.lbl.gov/software-tools",
       "source_type": "national_lab",
       "supports": "支持窗戶與天窗熱性能差異（垂直 vs. 傾斜安裝對 U 值及玻璃邊緣溫度的影響）與中空層傳熱模型研究。",
       "limitations": "實際產品性能須參考該款天窗在實際安裝傾角下的認證數值，不能直接套用垂直窗型的測試 U 值。",
       "claim_ids": [
         "C02"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S04",
-      "title": "Keeping the Heat In / Windows and Moisture Control Resources",
+      "title": "Keeping The Heat In — Section 5: Roofs and Attics",
       "publisher": "Natural Resources Canada (NRCan)",
-      "url": "https://natural-resources.canada.ca/",
+      "url": "https://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/keeping-heat-section-5-roofs-attics?wbdisable=false",
       "source_type": "government",
       "supports": "支持天窗井道通氣受限、屋頂保溫層斷裂與框座熱橋在寒冷季節加重結露風險的建築外殼教育說明。",
       "limitations": "NRCan 指引主要反映寒冷氣候住宅經驗；不同屋頂結構（斜屋頂、平屋頂、閣樓有無通風）的風險比重會有所差異。",
@@ -132,7 +140,8 @@
         "C03",
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S05",
@@ -145,7 +154,8 @@
       "claim_ids": [
         "C05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S06",
@@ -158,7 +168,8 @@
       "claim_ids": [
         "C05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [

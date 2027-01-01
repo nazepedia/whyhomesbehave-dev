@@ -26,71 +26,83 @@
   "claims": [
     {
       "claim_id": "CLM-01",
-      "statement": "隔熱材主要減緩熱傳導與部分輻射，而氣密層則負責阻擋空氣對流滲漏；若缺乏氣密阻隔，空氣流動可能穿過透氣性隔熱材並大幅降低其實際熱阻。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-02"
-      ]
+      ],
+      "text": "隔熱層主要增加建築組件的熱阻，氣密層則形成連續的空氣阻隔面以限制非預期空氣滲漏；設計良好的住宅需要兩者在外殼上協調配置。",
+      "supports": "引用來源「Consumer Guide to Air Sealing Your Home、Seal and Insulate with ENERGY STAR」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-02",
-      "statement": "建築外殼的空氣滲漏不僅直接搬運顯熱（冷暖空氣），也會同時將水氣（潛熱）帶入或帶出室內及牆體結構內部，影響空調負荷與耐久性。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-02",
         "SRC-03"
-      ]
+      ],
+      "text": "穿過外殼縫隙的空氣流動由壓差驅動，常見來源包括室內外溫差造成的煙囪效應、風壓，以及排油煙機或排風扇等機械設備。",
+      "supports": "引用來源「Seal and Insulate with ENERGY STAR、Air Sealing and Insulating Ceilings in Vented Attics」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-03",
-      "statement": "空氣滲漏的主要驅動力包含溫差浮力（煙囪效應）、室外風壓，以及排氣扇與不平衡風管等機械設備所產生的壓差。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-03",
         "SRC-04"
-      ]
+      ],
+      "text": "氣密改善可降低不受控制的空氣交換，但不能取代必要的新風與排氣；住宅應配合適當的自然或機械通風，控制室內水氣與污染物。",
+      "supports": "引用來源「Air Sealing and Insulating Ceilings in Vented Attics、ASHRAE Handbook — Fundamentals」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-04",
-      "statement": "提高建築氣密性雖能減少不可控能量流失，但若未同步規劃適當的受控通風策略，可能導致室內濕氣、異味與空氣污染物較難排除。",
       "risk_level": "YELLOW",
       "source_ids": [
         "SRC-01",
         "SRC-02"
-      ]
+      ],
+      "text": "封堵外殼漏氣通常有助減少非預期熱量與水氣隨氣流移動，並改善局部吹風感；效果取決於原有漏氣量、施工連續性與後續通風安排。",
+      "supports": "引用來源「Consumer Guide to Air Sealing Your Home、Seal and Insulate with ENERGY STAR」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-05",
-      "statement": "當氣密性提高且配合強力排風設備運作時，若室內存在自然排氣式燃燒設備（如某些瓦斯熱水器、鍋爐或壁爐），負壓交互作用可能引發廢氣逆流與一氧化碳危害風險，需由合格專業人員評估與確認。",
       "risk_level": "RED",
       "source_ids": [
         "SRC-02",
         "SRC-03"
-      ]
+      ],
+      "text": "若住宅使用自然排氣式燃氣或其他燃燒設備，氣密工程與強力排風可能改變室內壓力並造成廢氣逆流；是否存在一氧化碳風險須由合格人員評估燃燒空氣、排煙與設備條件。",
+      "supports": "引用來源「Seal and Insulate with ENERGY STAR、Air Sealing and Insulating Ceilings in Vented Attics」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     }
   ],
   "sources": [
     {
       "source_id": "SRC-01",
-      "title": "U.S. Department of Energy — Energy Saver",
+      "title": "Consumer Guide to Air Sealing Your Home",
       "organization": "美國能源部（U.S. Department of Energy, DOE）",
-      "url": "https://www.energy.gov/energysaver",
-      "source_type": "government_agency",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Air%20Sealing_080421.pdf",
+      "source_type": "government",
       "supports": "支持氣密與隔熱互相搭配以控制熱損失、常見漏氣位置說明，以及強化氣密後需兼顧換氣品質的基礎觀念。",
       "limitations": "提供住宅層級的通識指南，無法直接取代實際住宅的鼓風門氣密測試（blower door test）或現場診斷。",
       "claim_ids": [
         "CLM-01",
         "CLM-04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
     },
     {
       "source_id": "SRC-02",
-      "title": "ENERGY STAR — Home Sealing, Insulation & Ducts Guidance",
+      "title": "Seal and Insulate with ENERGY STAR",
       "organization": "美國環保署／能源部（U.S. EPA / DOE ENERGY STAR）",
-      "url": "https://www.energystar.gov/",
-      "source_type": "government_agency",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate",
+      "source_type": "government_program",
       "supports": "支持「氣密化與隔熱並重」原則、空氣滲漏夾帶濕氣的影響，以及氣密後配合通風與燃氣設備安全評估之建議。",
       "limitations": "相關建議依循美國住宅建築規範與設備型態；在自然氣密條件不同或半開放陽台型態的住宅中需彈性套用。",
       "claim_ids": [
@@ -99,14 +111,16 @@
         "CLM-04",
         "CLM-05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency (EPA) and U.S. Department of Energy (DOE)",
+      "published_at": ""
     },
     {
       "source_id": "SRC-03",
-      "title": "Building America Solution Center",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
       "organization": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
-      "url": "https://basc.pnnl.gov/",
-      "source_type": "national_laboratory",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "source_type": "national_lab",
       "supports": "支持連續空氣邊界與熱邊界對齊、透氣隔熱材遇氣流效能衰減的物理說明，以及燃氣設備負壓逆流（backdrafting）風險提醒。",
       "limitations": "主要針對北美木構造與系統性空調住宅，對於磚造或鋼筋混凝土牆體貫穿孔與窗框接縫需結合在地建材工法解讀。",
       "claim_ids": [
@@ -114,20 +128,24 @@
         "CLM-03",
         "CLM-05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE",
+      "published_at": ""
     },
     {
       "source_id": "SRC-04",
       "title": "ASHRAE Handbook — Fundamentals",
       "organization": "美國冷凍空調工程師學會（ASHRAE）",
-      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
-      "source_type": "professional_standard",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx",
+      "source_type": "professional_association",
       "supports": "支持煙囪效應、風壓與機械系統壓差如何共同驅動建築外殼空氣滲透（infiltration/exfiltration）的工程原理。",
       "limitations": "實際滲漏量極度依賴裂縫幾何、風向遮蔽與設備同時運轉狀態，無法僅憑建築外觀準確推算。",
       "claim_ids": [
         "CLM-03"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     }
   ],
   "content_blocks": [

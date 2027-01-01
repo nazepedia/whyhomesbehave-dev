@@ -26,100 +26,120 @@
   "claims": [
     {
       "claim_id": "clm-b06-02-01",
-      "statement": "傳導發生在固體或相鄰物質中，熱流速度取決於材料熱傳導係數、截面積、兩側溫差與厚度；高熱傳導材料（如鋼構、鋁框或實心混凝土）在構造連續時可能形成熱橋。",
       "risk_level": "GREEN",
       "source_ids": [
         "src-ashrae-fundamentals",
         "src-doe-energysaver-insulation"
-      ]
+      ],
+      "text": "傳導是熱量經由固體或彼此接觸的物質，由較高溫處移向較低溫處；傳熱量會受材料熱傳導係數、厚度、面積與溫差影響，金屬構件連續穿越保溫層時可能形成熱橋。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）、Heat Flow」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "clm-b06-02-02",
-      "statement": "對流仰賴空氣或其他流體的巨觀移動來搬運熱量，包含由浮力與溫差驅動的自然對流，以及由風扇、風管或外部風壓驅動的強制對流。",
       "risk_level": "GREEN",
       "source_ids": [
         "src-ashrae-fundamentals",
         "src-doe-energysaver-insulation"
-      ]
+      ],
+      "text": "對流是熱量隨空氣或其他流體移動而傳遞；住宅內可由溫差浮力形成自然對流，也可由風扇、風壓或壓差驅動強制氣流，縫隙中的空氣滲漏亦會搬運熱量與水氣。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）、Heat Flow」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "clm-b06-02-03",
-      "statement": "輻射透過電磁波在表面之間直接交換熱能，不需空氣流動，其強度取決於表面溫度、放射率與彼此的視角條件；因此即使室溫相同，靠近高溫或低溫表面仍會改變人體熱感。",
       "risk_level": "GREEN",
       "source_ids": [
         "src-ashrae-fundamentals",
         "src-ashrae-55"
-      ]
+      ],
+      "text": "熱輻射是物體表面以電磁波交換能量，不需要空氣或其他物質作為傳遞介質；室內冷窗、熱屋頂及人體與周圍表面之間的輻射交換都會影響熱平衡與舒適感。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）、ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "clm-b06-02-04",
-      "statement": "在實際建築外殼（如牆體、屋頂與雙層玻璃）中，傳導、對流與輻射往往同時發生，且不同隔熱策略主要針對的機制並不相同。",
       "risk_level": "YELLOW",
       "source_ids": [
         "src-ornl-envelope",
         "src-doe-energysaver-insulation",
         "src-abri-building-physics"
-      ]
+      ],
+      "text": "住宅外牆、屋頂與窗戶通常同時涉及固體傳導、空氣對流及表面輻射；實際主導機制會隨構造層次、材料、溫差、日照和氣流條件改變。",
+      "supports": "引用來源「High-Thermal-Mass Construction、Heat Flow、Guide to Passive Solar Home Design」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "clm-b06-02-05",
-      "statement": "只依據室內空氣溫度評估舒適度並不完整，平均輻射溫度與空氣流速同樣是影響人體熱平衡與舒適感的核心因素。",
       "risk_level": "YELLOW",
       "source_ids": [
         "src-ashrae-55"
-      ]
+      ],
+      "text": "室內熱舒適不只由空氣溫度決定，還與平均輻射溫度、空氣速度、濕度、衣著及活動量等環境與個人因素共同相關。",
+      "supports": "引用來源「ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     }
   ],
   "sources": [
     {
       "source_id": "src-ashrae-fundamentals",
-      "title": "ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
       "organization": "ASHRAE（美國冷凍空調工程師學會）",
-      "source_type": "standards_body",
-      "url": "https://www.ashrae.org/",
+      "source_type": "professional_association",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
       "supports": "支持傳導、對流與輻射三種基本熱傳遞定律、熱橋概念及建築圍護結構複合熱傳模型。",
       "limitations": "屬於基礎熱傳理論與工程參考架構，實際住宅計算還需納入接觸熱阻、濕氣耦合、太陽角度與動態熱儲能條件。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     },
     {
       "source_id": "src-doe-energysaver-insulation",
-      "title": "U.S. Department of Energy — Energy Saver: Insulation and Heat Flow",
+      "title": "Heat Flow",
       "organization": "美國能源部（U.S. Department of Energy, DOE）",
       "source_type": "government",
-      "url": "https://www.energy.gov/energysaver",
+      "url": "https://bsesc.energy.gov/energy-basics/heat-flow",
       "supports": "支持以一般住宅視角區分三種熱傳機制，以及說明多數隔熱材主要抑制傳導、對流，而輻射阻隔層針對輻射熱交換。",
       "limitations": "屬科普與住宅選材導覽，未涵蓋複雜結構熱橋數值模擬或各國特定法規測試標準。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE), Building Science Education",
+      "published_at": ""
     },
     {
       "source_id": "src-ashrae-55",
       "title": "ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy",
       "organization": "ASHRAE（美國冷凍空調工程師學會）",
       "source_type": "standards_body",
-      "url": "https://www.ashrae.org/",
+      "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy",
       "supports": "支持平均輻射溫度、空氣溫度、空氣流速、濕度、衣著與代謝率共同決定人體熱舒適度的標準定義。",
       "limitations": "標準針對多數一般室內活動人群之舒適條件，無法替代個人健康狀況判斷或特殊環境之職業安全評估。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     },
     {
       "source_id": "src-ornl-envelope",
-      "title": "Building Envelope Systems Research — Roof, Attic, and Wall Assembly Performance",
+      "title": "Variables Influenced by Thermal Mass and Its Impact on Energy Performance in Buildings",
       "organization": "橡樹嶺國家實驗室（Oak Ridge National Laboratory, ORNL）",
-      "source_type": "research_lab",
-      "url": "https://www.ornl.gov/",
-      "supports": "支持屋頂、閣樓與牆體組件中三種熱傳機制交互作用的實測與研究背景。",
-      "limitations": "不同建築構造（木構、鋼構與鋼筋混凝土）中各機制的占比差異顯著，不可直接套用單一構造比例。",
-      "accessed_at": "2027-01-01"
+      "source_type": "national_lab",
+      "url": "https://www.ornl.gov/publication/variables-influenced-thermal-mass-and-its-impact-energy-performance-buildings",
+      "supports": "ORNL 研究分析建築熱質量與外殼能耗的關聯，並討論材料質量、隔熱程度、室外氣候、建築使用與內部得熱等變數，可作為建築熱傳與熱質量交互作用的研究背景。",
+      "limitations": "該研究以建築原型及能耗分析為基礎，並非對本文所述住宅的現場量測；不宜用來推導未經計算的個別建築性能數值。",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Oak Ridge National Laboratory (ORNL)"
     },
     {
       "source_id": "src-abri-building-physics",
-      "title": "內政部建築研究所 — 建築節能、外殼隔熱與通風相關研究與技術原則",
+      "title": "建築物屋頂單一建材之隔熱性能研究與檢測方法分析",
       "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
-      "source_type": "government",
-      "url": "https://www.abri.gov.tw/",
-      "supports": "支持亞熱帶建築外殼在日照輻射、通風對流與構造傳導上的綜合考量原則。",
-      "limitations": "著重於區域氣候之建築設計與外殼評估原則，非個別住宅材料採購建議。",
-      "accessed_at": "2027-01-01"
+      "source_type": "government_research",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38065",
+      "supports": "內政部建築研究所研究說明屋頂建材熱傳導係數及體積熱容量的量測與資料庫建立，可支持本文對材料熱性質與建築外殼熱傳的基礎說明。",
+      "limitations": "研究範圍聚焦於特定屋頂建材及其檢測方法，不能單獨代表整棟住宅的熱質量效應或所有材料的性能。",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "內政部建築研究所（Architecture and Building Research Institute, Ministry of the Interior, Taiwan）"
     }
   ],
   "content_blocks": [

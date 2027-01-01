@@ -25,7 +25,9 @@
       "source_ids": [
         "S-FRESH-EPA-ENTER"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源「How does outdoor air enter a building?」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C6-02",
@@ -34,7 +36,9 @@
         "S-FRESH-EPA-ENTER",
         "S-FRESH-EPA-REMODEL"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源「How does outdoor air enter a building?、Addressing Indoor Environmental Concerns During Remodeling」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C6-03",
@@ -42,7 +46,9 @@
       "source_ids": [
         "S-FRESH-EPA-REMODEL"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Addressing Indoor Environmental Concerns During Remodeling」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     }
   ],
   "sources": [
@@ -53,7 +59,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/how-does-outdoor-air-enter-building",
       "supports": "說明住宅室外空氣可以透過開窗等自然通風、建築縫隙滲透，或 HVAC 室外空氣進氣口等機械方式進入。",
       "limitations": "頁面說明空氣進入住宅的途徑，未規定每種住宅設備都設有室外進氣口。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S-FRESH-EPA-REMODEL",
@@ -62,7 +70,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/addressing-indoor-environmental-concerns-during-remodeling",
       "supports": "說明住宅若缺少自然或機械換氣，室內污染物可能累積；局部排風設備把污染物與水氣排到室外，也會提高室外空氣補入量。",
       "limitations": "資料提供一般室內空氣品質指引，個別住宅所需風量與進氣配置仍須依設計、使用與法規確認。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -75,7 +85,8 @@
       "source_ids": [
         "S-FRESH-EPA-ENTER",
         "S-FRESH-EPA-REMODEL"
-      ]
+      ],
+      "text": "本段「住宅的新風進氣口，是讓室外空氣進入室內或空調設備的一個受控入」的說明參照 How does outdoor air enter a building?、Addressing Indoor Environmental Concerns During Remodeling；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -92,7 +103,8 @@
       "source_ids": [
         "S-FRESH-EPA-ENTER",
         "S-FRESH-EPA-REMODEL"
-      ]
+      ],
+      "text": "本段「室外空氣可能透過開窗、門縫與牆體接縫等自然途徑進入，也可能由」的說明參照 How does outdoor air enter a building?、Addressing Indoor Environmental Concerns During Remodeling；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -108,7 +120,8 @@
       "type": "source_note",
       "source_ids": [
         "S-FRESH-EPA-ENTER"
-      ]
+      ],
+      "text": "本段「若新風進氣口連接到 HVAC 系統，它可把室外空氣送入設備或」的說明參照 How does outdoor air enter a building?；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "paragraph",
@@ -118,7 +131,8 @@
       "type": "source_note",
       "source_ids": [
         "S-FRESH-EPA-REMODEL"
-      ]
+      ],
+      "text": "本段「新風的價值在於更新室內空氣，稀釋部分室內污染物，並配合排風把」的說明參照 Addressing Indoor Environmental Concerns During Remodeling；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -135,7 +149,8 @@
       "source_ids": [
         "S-FRESH-EPA-ENTER",
         "S-FRESH-EPA-REMODEL"
-      ]
+      ],
+      "text": "本段「EPA 指出，多數住宅的供暖與冷房設備並不會自動機械引入新鮮」的說明參照 How does outdoor air enter a building?、Addressing Indoor Environmental Concerns During Remodeling；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "list",
@@ -144,25 +159,29 @@
         "了解進氣是否經過濾，以及濾網和風口是否依設計維護。",
         "確認浴室、廚房等局部排風是否排到室外，並考慮補風路徑。",
         "氣密改善、換窗或裝修後，重新評估通風量與室內空氣品質。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
       "source_ids": [
         "S-FRESH-EPA-REMODEL"
-      ]
+      ],
+      "text": "本段「EPA 指出，多數住宅的供暖與冷房設備並不會自動機械引入新鮮」的說明參照 Addressing Indoor Environmental Concerns During Remodeling；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "callout",
       "tone": "caution",
-      "text": "不要自行把室外進氣管接到任意回風位置，或封住既有進氣口。不同 HVAC 系統對風量、壓力與過濾的要求不同，改動前應由合格 HVAC 專業人員確認。"
+      "text": "不要自行把室外進氣管接到任意回風位置，或封住既有進氣口。不同 HVAC 系統對風量、壓力與過濾的要求不同，改動前應由合格 HVAC 專業人員確認。",
+      "title": "不要自行把室外進氣管接到任意回風位置"
     },
     {
       "type": "source_note",
       "source_ids": [
         "S-FRESH-EPA-ENTER",
         "S-FRESH-EPA-REMODEL"
-      ]
+      ],
+      "text": "本段「EPA 指出，多數住宅的供暖與冷房設備並不會自動機械引入新鮮」的說明參照 How does outdoor air enter a building?、Addressing Indoor Environmental Concerns During Remodeling；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -179,7 +198,8 @@
       "source_ids": [
         "S-FRESH-EPA-ENTER",
         "S-FRESH-EPA-REMODEL"
-      ]
+      ],
+      "text": "本段「新風進氣口讓室外空氣以機械方式進入住宅或 HVAC 系統，是」的說明參照 How does outdoor air enter a building?、Addressing Indoor Environmental Concerns During Remodeling；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     }
   ],
   "related_articles": [

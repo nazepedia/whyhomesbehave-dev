@@ -30,7 +30,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源「A Brief Guide to Mold, Moisture and Your Home、Understanding Indoor Condensation: Tips & Insights、Residential Windows, Doors, & Skylights」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -39,7 +41,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源「Understanding Indoor Condensation: Tips & Insights、Residential Windows, Doors, & Skylights」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -47,7 +51,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源「A Brief Guide to Mold, Moisture and Your Home」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C04",
@@ -56,7 +62,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「A Brief Guide to Mold, Moisture and Your Home、Residential Windows, Doors, & Skylights」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     }
   ],
   "sources": [
@@ -67,7 +75,9 @@
       "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
       "supports": "支持室內相對濕度盡量低於 60%、理想約 30% 至 50%，並指出窗戶、牆面或管線結露可作為濕度偏高的線索。",
       "limitations": "一般室內潮濕預防指引，不代表所有氣候及建築都應使用相同設定值。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -76,7 +86,9 @@
       "url": "https://fgiaonline.org/resources/homeowner-resources/understanding-indoor-condensation/",
       "supports": "支持室內濕度、低室內表面溫度與室外低溫共同影響窗戶結露；同一氣溫下較高相對濕度會提高露點。",
       "limitations": "住戶教育資料，未提供除濕機在不同住宅中的實測節露效益。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "industry_association",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -85,7 +97,9 @@
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "支持窗戶內表面低於潮濕室內空氣露點時會結露，並建議管理室內濕度及使用排風設備。",
       "limitations": "一般窗戶操作建議，不涵蓋除濕機選型與容量計算。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -111,7 +125,8 @@
       ],
       "claim_ids": [
         "C01"
-      ]
+      ],
+      "text": "本段「除濕機會把室內空氣中的部分水分移除。當室溫大致不變時，空氣含」的說明參照 A Brief Guide to Mold, Moisture and Your Home、Understanding Indoor Condensation: Tips & Insights、Residential Windows, Doors, & Skylights；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -134,7 +149,8 @@
       ],
       "claim_ids": [
         "C02"
-      ]
+      ],
+      "text": "本段「除濕效果不是只由機器設定值決定。窗戶內表面溫度、室外溫度、窗」的說明參照 Understanding Indoor Condensation: Tips & Insights、Residential Windows, Doors, & Skylights；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -156,7 +172,8 @@
       ],
       "claim_ids": [
         "C03"
-      ]
+      ],
+      "text": "本段「美國環保署建議室內相對濕度盡量維持在 60% 以下，理想範圍」的說明參照 A Brief Guide to Mold, Moisture and Your Home；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -179,12 +196,14 @@
       ],
       "claim_ids": [
         "C04"
-      ]
+      ],
+      "text": "本段「若窗邊水分來自雨水滲入、窗框排水異常、牆內管線漏水或地面水分」的說明參照 A Brief Guide to Mold, Moisture and Your Home、Residential Windows, Doors, & Skylights；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "callout",
       "tone": "caution",
-      "text": "若降低濕度後仍在同一位置反覆積水，或水跡與降雨、管線使用有明顯關聯，應檢查是否存在滲漏或構造問題，不要只持續增加除濕運轉時間。"
+      "text": "若降低濕度後仍在同一位置反覆積水，或水跡與降雨、管線使用有明顯關聯，應檢查是否存在滲漏或構造問題，不要只持續增加除濕運轉時間。",
+      "title": "若降低濕度後仍在同一位置反覆積水"
     }
   ],
   "related_articles": [

@@ -26,48 +26,58 @@
   "claims": [
     {
       "claim_id": "CLM-01",
-      "statement": "依據 ANSI/ASHRAE Standard 55 的熱舒適理論，人體熱感受接近「操作溫度」，在低風速條件下約綜合反映室內空氣溫度與周圍表面的平均輻射溫度（MRT），而不僅取決於空氣溫度。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-02"
-      ]
+      ],
+      "text": "人體感受到的熱環境不只取決於空氣乾球溫度，也受到周圍表面的平均輻射溫度影響；兩者共同形成操作溫度，因此室溫讀數正常時仍可能感到冷。",
+      "supports": "引用來源「ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy、ASHRAE Handbook — Fundamentals」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-02",
-      "statement": "大面積隔熱較弱的玻璃窗或冰冷地坪會降低平均輻射溫度並造成輻射不對稱，使人體面向冷表面的一側加速以長波輻射散熱而產生冷感。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-02"
-      ]
+      ],
+      "text": "大面積低溫窗面會使人體與窗戶之間產生較大的淨輻射熱交換，造成局部輻射不對稱與不舒適感；玻璃性能、窗面溫度及人體距離都會影響程度。",
+      "supports": "引用來源「ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy、ASHRAE Handbook — Fundamentals」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-03",
-      "statement": "即使牆體與天花板隔熱厚度足夠，只要氣密層存在缺口，滲入的冷空氣與局部吹風感仍會繞過隔熱層並增加皮膚對流散熱，使人明顯覺得冷。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-03",
         "SRC-04"
-      ]
+      ],
+      "text": "隔熱材料主要減少熱量穿過建築材料的傳導，而氣密層主要減少空氣經縫隙非預期流動；兩者互補，不能互相取代。",
+      "supports": "引用來源「Consumer Guide to Air Sealing Your Home、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-04",
-      "statement": "結構柱、金屬窗框、樓板交界或遭壓縮變形的隔熱缺口會形成熱橋（thermal bridge），造成局部內表面溫度明顯低於鄰近隔熱區並可能提高局部結露機會。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-02",
         "SRC-04"
-      ]
+      ],
+      "text": "局部漏氣可能造成冷風與對流散熱，熱橋則會造成局部表面熱流增加及表面溫度降低；兩種機制不同，但可能在窗框、樑柱及牆角附近並存。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-05",
-      "statement": "在磚石或混凝土等高熱容量住宅中，若採取間歇式採暖，室內空氣雖可能先升溫，但牆體與地面表面仍需較長時間才能回溫，導致初期體感偏冷。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-02",
         "SRC-04"
-      ]
+      ],
+      "text": "個人熱舒適還受到衣著、活動量、空氣速度及濕度等因素影響；同一室溫下，不同住戶的冷熱感受可能不同。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     }
   ],
   "sources": [
@@ -75,22 +85,24 @@
       "source_id": "SRC-01",
       "title": "ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy",
       "organization": "美國冷凍空調工程師學會（ASHRAE）",
-      "url": "https://www.ashrae.org/technical-resources/standards-and-guidelines",
-      "source_type": "professional_standard",
-      "supports": "支持操作溫度、平均輻射溫度（MRT）、輻射不對稱、局部吹風不適（draft）與個人因素（衣著、代謝率）如何共同決定人體冷暖感受。",
-      "limitations": "熱舒適標準建立於一般健康成人群體統計與典型室內活動條件，不同年齡、體質與健康狀況的個人感受可能偏離標準區間。",
+      "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy",
+      "source_type": "standards_body",
+      "supports": "ASHRAE Standard 55 定義室內熱舒適評估所涉及的環境與個人參數，包括空氣溫度、平均輻射溫度、空氣速度、濕度、衣著及代謝率。",
+      "limitations": "標準規定熱環境評估方法與可接受條件，不代表每位住戶在相同室溫下必然有相同感受，也不能單獨診斷特定房屋的冷感來源。",
       "claim_ids": [
         "CLM-01",
         "CLM-02"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     },
     {
       "source_id": "SRC-02",
-      "title": "ASHRAE Handbook — Fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 9: Thermal Comfort",
       "organization": "美國冷凍空調工程師學會（ASHRAE）",
-      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
-      "source_type": "professional_standard",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx",
+      "source_type": "professional_association",
       "supports": "支持人體長波輻射換熱、表面熱阻與熱橋效應、以及高熱容量圍護結構間歇加熱時的熱響應延遲原理。",
       "limitations": "偏向基礎物理與工程模型，個別房間內之局部冷點仍需配合紅外熱影像或溫度感測實測判斷。",
       "claim_ids": [
@@ -99,27 +111,31 @@
         "CLM-04",
         "CLM-05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     },
     {
       "source_id": "SRC-03",
-      "title": "U.S. Department of Energy — Energy Saver",
+      "title": "Consumer Guide to Air Sealing Your Home",
       "organization": "美國能源部（U.S. Department of Energy, DOE）",
-      "url": "https://www.energy.gov/energysaver",
-      "source_type": "government_agency",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Air%20Sealing_080421.pdf",
+      "source_type": "government",
       "supports": "支持氣密漏風如何讓人感覺有冷風並削弱既有隔熱層效能，以及搭配窗戶與外殼檢視的住宅基本原則。",
       "limitations": "提供通識性節能與舒適原則，未針對單棟房屋提供定量診斷或具體施工報價。",
       "claim_ids": [
         "CLM-03"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
     },
     {
       "source_id": "SRC-04",
-      "title": "Office of Energy Efficiency — Keeping the Heat In",
+      "title": "Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control",
       "organization": "加拿大自然資源部（Natural Resources Canada, NRCan）",
-      "url": "https://natural-resources.canada.ca/energy-efficiency",
-      "source_type": "government_agency",
+      "url": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/pdf/housing/Chapter4_e.pdf",
+      "source_type": "government",
       "supports": "支持隔熱連續性、熱橋形成局部冷表面與相關結露風險，以及氣密防風在冬季舒適度中的關鍵角色。",
       "limitations": "原指南主要對應寒冷氣候區住宅與長期連續供暖習慣；在間歇開暖氣且濕冷的亞熱帶地區，牆體表面蓄冷感與濕度感受比例可能有所不同。",
       "claim_ids": [
@@ -127,7 +143,9 @@
         "CLM-04",
         "CLM-05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Natural Resources Canada (NRCan)"
     }
   ],
   "content_blocks": [
@@ -161,7 +179,7 @@
     },
     {
       "type": "list",
-      "style": "bullet",
+      "style": "unordered",
       "items": [
         "大面積窗戶與落地門：再隔熱的外牆，只要開了一大片單層或低效能玻璃，玻璃表面溫度在冷天仍會明顯偏低，造成輻射不對稱（身體靠窗那側覺得特別冷）。",
         "熱橋（Thermal Bridging）：隔熱層通常不會 100% 連續。鋼筋混凝土樑柱、金屬窗框、陽台懸挑樓板、密集木骨架或施工被壓扁的角落，熱量會抄捷徑流失，留下冰冷的牆角或樑邊。",

@@ -26,102 +26,122 @@
   "claims": [
     {
       "claim_id": "clm-b06-10-01",
-      "statement": "熱質量衡量材料儲存熱能的能力，與其密度、比熱容量及有效參與熱交換的厚度密切相關；混凝土、磚牆與石材屬高熱質量材料，而多數木構或輕質纖維板屬低熱質量材料。",
       "risk_level": "GREEN",
       "source_ids": [
         "src-ashrae-fundamentals",
         "src-doe-energysaver-thermal-mass"
-      ]
+      ],
+      "text": "熱質量是材料吸收、儲存並在之後釋放熱能的能力；密度、比熱容量及實際參與換熱的材料厚度會影響其儲熱能力，混凝土、磚石與石材是住宅常見例子。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）、High-Thermal-Mass Construction」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "clm-b06-10-02",
-      "statement": "熱質量在動態溫度變化下主要展現兩種效應：一是延遲熱波傳入室內的尖峰時間（熱延遲），二是縮小室內外溫度起伏的振幅。",
       "risk_level": "GREEN",
       "source_ids": [
         "src-ashrae-fundamentals",
         "src-ornl-envelope"
-      ]
+      ],
+      "text": "具有足夠熱質量的牆面或地板會延遲熱量穿透並削弱溫度波動幅度，使室內溫度尖峰可能晚於室外或日照尖峰出現；實際延遲時間取決於材料與組件構造。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）、High-Thermal-Mass Construction」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "clm-b06-10-03",
-      "statement": "高熱質量並不等同於高隔熱（高 R 值）；實心混凝土或磚石的熱傳導係數明顯高於專用隔熱材，因此在持續穩態溫差下，單靠厚牆往往無法取代隔熱層。",
       "risk_level": "GREEN",
       "source_ids": [
         "src-doe-energysaver-thermal-mass",
         "src-ashrae-fundamentals"
-      ]
+      ],
+      "text": "熱質量代表儲存熱能的能力，隔熱則代表抵抗熱流的能力；高熱質量材料不一定具有高熱阻，混凝土等材料通常仍需搭配適當隔熱層。",
+      "supports": "引用來源「High-Thermal-Mass Construction、ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "clm-b06-10-04",
-      "statement": "熱質量要發揮節能與舒適效益，通常需要配合足夠的晝夜溫差、恰當的隔熱位置（多數情境下將隔熱設在熱質量外側有助於穩定室內溫度）、日間外遮陽與夜間換氣排熱（night flushing）。",
       "risk_level": "YELLOW",
       "source_ids": [
         "src-doe-energysaver-thermal-mass",
         "src-ornl-envelope",
         "src-bsc-pressures-airflow"
-      ]
+      ],
+      "text": "熱質量是否改善舒適與能耗，取決於日夜溫差、外遮陽、隔熱層位於材料哪一側，以及夜間是否能安全有效地排出儲存熱量。",
+      "supports": "引用來源「High-Thermal-Mass Construction、High-Thermal-Mass Construction、BSD-012: Moisture Control for New Residential Buildings」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "clm-b06-10-05",
-      "statement": "在晝夜溫差小、濕度高且建築未做好外遮陽或隔熱的氣候條件下，高熱質量外牆或平屋頂可能在白晝大量吸熱並於夜間持續向室內輻射放熱，反而延長悶熱時間並增加空調冷房負擔。",
       "risk_level": "YELLOW",
       "source_ids": [
         "src-abri-building-physics",
         "src-doe-energysaver-thermal-mass",
         "src-bsc-pressures-airflow"
-      ]
+      ],
+      "text": "在日夜溫差小、夜間仍炎熱潮濕且缺少遮陽或排熱條件時，高熱質量外殼白天吸收的熱量可能延續到夜間釋放，使室內降溫較慢；此結果不是所有熱質量住宅都必然發生。",
+      "supports": "引用來源「Guide to Passive Solar Home Design、High-Thermal-Mass Construction、BSD-012: Moisture Control for New Residential Buildings」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     }
   ],
   "sources": [
     {
       "source_id": "src-ashrae-fundamentals",
-      "title": "ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
       "organization": "ASHRAE（美國冷凍空調工程師學會）",
-      "source_type": "standards_body",
-      "url": "https://www.ashrae.org/",
+      "source_type": "professional_association",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
       "supports": "支持熱容量、比熱、熱擴散率、非穩態傳熱中的熱延遲與衰減因子，以及高熱質量與隔熱熱阻差異之基礎理論。",
       "limitations": "屬通用工程物理定義，實際住宅的溫度曲線仍受家具、地毯覆蓋率與空調啟停排程影響。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     },
     {
       "source_id": "src-doe-energysaver-thermal-mass",
-      "title": "U.S. Department of Energy — Energy Saver: Thermal Mass",
+      "title": "High-Thermal-Mass Construction",
       "organization": "美國能源部（U.S. Department of Energy, DOE）",
-      "source_type": "government",
-      "url": "https://www.energy.gov/energysaver",
-      "supports": "支持熱質量不等於隔熱、晝夜溫差大與被動太陽能設計條件，以及熱質量需與適當隔熱位置和夜間排熱搭配的科普原則。",
-      "limitations": "主要基於北美不同氣候區之被動太陽能與建築節能指南，不可將高旱地帶的表現直接套用至高濕亞熱帶地區。",
-      "accessed_at": "2027-01-01"
+      "source_type": "national_lab",
+      "url": "https://basc.pnnl.gov/resource-guides/high-thermal-mass-construction",
+      "supports": "此指引將熱質量描述為材料儲存熱能的能力，並說明外側隔熱與被動式冷暖策略如何配合熱質量。",
+      "limitations": "指引描述一般設計原理，未提供本文住宅的材料熱容量或逐時溫度模擬。",
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE",
+      "published_at": ""
     },
     {
       "source_id": "src-ornl-envelope",
-      "title": "Building Envelope Systems Research — Roof, Attic, and Wall Assembly Performance",
+      "title": "Variables Influenced by Thermal Mass and Its Impact on Energy Performance in Buildings",
       "organization": "橡樹嶺國家實驗室（Oak Ridge National Laboratory, ORNL）",
-      "source_type": "research_lab",
-      "url": "https://www.ornl.gov/",
-      "supports": "支持牆體與屋頂組件中，熱質量配合外隔熱／內隔熱配置對動態熱負荷與尖峰平移的研究背景。",
-      "limitations": "效果幅度高度取決於當地氣候、空調運轉模式（連續 vs. 間歇）及材料表面接觸條件。",
-      "accessed_at": "2027-01-01"
+      "source_type": "national_lab",
+      "url": "https://www.ornl.gov/publication/variables-influenced-thermal-mass-and-its-impact-energy-performance-buildings",
+      "supports": "ORNL 研究分析建築熱質量對能源表現的影響，並討論隔熱程度、內部得熱、室外氣候、建築使用及空調控制等因素如何改變熱質量的效益。",
+      "limitations": "研究包含建築原型與能源分析，不能直接預測個別住宅的逐時室溫或節能幅度；成效取決於實際設計與操作條件。",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Oak Ridge National Laboratory (ORNL)"
     },
     {
       "source_id": "src-bsc-pressures-airflow",
-      "title": "Building Science Corporation — Building Science Digests（建築氣壓、回風路徑、閣樓與圍護結構控制）",
+      "title": "BSD-012: Moisture Control for New Residential Buildings",
       "organization": "Building Science Corporation（專業建築物理研究機構）",
       "source_type": "professional_organization",
-      "url": "https://buildingscience.com/",
+      "url": "https://buildingscience.com/documents/digests/bsd-012-moisture-control-for-new-residential-buildings",
       "supports": "支持隔熱位置與濕熱控制、日間遮陽及建築外殼熱容量如何影響不同氣候下之冷暖負荷與舒適感分析。",
       "limitations": "強調系統整體配合，若夜間濕度過高而盲目大量引進室外空氣散熱，需留意潛熱與濕度累積問題。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Building Science Corporation"
     },
     {
       "source_id": "src-abri-building-physics",
-      "title": "內政部建築研究所 — 建築節能、外殼隔熱與通風相關研究與技術原則",
+      "title": "屋頂綠化隔熱效能影響因子及組合最適化研究",
       "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
-      "source_type": "government",
-      "url": "https://www.abri.gov.tw/",
-      "supports": "支持台灣亞熱帶濕熱氣候下，鋼筋混凝土外殼白晝蓄熱與夜間延遲放熱對室內熱環境的實際影響原則。",
-      "limitations": "屬區域氣候建築物理觀點，具體既有公寓改善策略仍需視朝向、西曬遮陽與使用習慣而定。",
-      "accessed_at": "2027-01-01"
+      "source_type": "government_research",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39363",
+      "supports": "內政部建築研究所研究討論台灣氣候下屋頂吸收日射、蓄積熱量及夜間釋放熱能的現象，可支持本文對屋頂熱質量與延遲放熱的條件性說明。",
+      "limitations": "此研究聚焦於綠化屋頂與屋頂隔熱組合，不能推論所有牆體、地板或不同氣候住宅的熱質量效益。",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "內政部建築研究所（Architecture and Building Research Institute, Ministry of the Interior, Taiwan）"
     }
   ],
   "content_blocks": [

@@ -26,57 +26,67 @@
   "claims": [
     {
       "claim_id": "CLM-01",
-      "statement": "較溫暖的空氣密度低於較冷的空氣，因此在連通的樓層空間中會受浮力影響向上移動並於高處聚集，形成垂直熱分層。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-02"
-      ]
+      ],
+      "text": "暖空氣密度較低，在有連通樓梯間或挑高空間時可能向上移動並形成垂直溫度分層；分層程度取決於空間高度、開口與空氣混合狀況。",
+      "supports": "引用來源「Keeping The Heat In — Section 5: Roofs and Attics、ASHRAE Handbook — Fundamentals」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-02",
-      "statement": "屋頂與閣樓在白天承受太陽輻射並累積熱量，視材料熱容量、隔熱層厚度與通風狀態而定，可能於傍晚至夜間持續向樓上房間傳導與輻射放熱。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-02",
         "SRC-03"
-      ]
+      ],
+      "text": "屋頂、閣樓及頂層樓板白天吸收熱量後，可能在日落後仍向室內傳熱；熱容量、隔熱連續性、屋面顏色及閣樓通風會影響延遲放熱程度。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Air Sealing and Insulating Ceilings in Vented Attics」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-03",
-      "statement": "當多樓層住宅共用單一溫控器或樓上房間缺乏足夠回風路徑時，下層達標停機與氣流受阻可能使樓上冷卻效果偏弱。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-03"
-      ]
+      ],
+      "text": "單一 HVAC 分區的溫控器若設在較涼的下層，系統可能在上層尚未達到舒適條件前就停止供冷；實際結果取決於分區、風量平衡與控制策略。",
+      "supports": "引用來源「Keeping The Heat In — Section 5: Roofs and Attics、Air Sealing and Insulating Ceilings in Vented Attics」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-04",
-      "statement": "臥室窗戶的白天日照得熱、夜間散熱條件不足，以及照明、電子設備與人體產生的內部熱源，皆會疊加影響入夜後的室內溫度。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-02",
         "SRC-04"
-      ]
+      ],
+      "text": "臥室關門後若缺少回風口、門底過流空間或其他回風路徑，送風循環可能受阻，降低該房間實際得到的送風量；具體影響須視系統配置評估。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Keeping The Heat In — Section 5: Roofs and Attics」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-05",
-      "statement": "若樓上臥室在夜間長期維持高溫，對年長者、幼兒或熱敏感族群可能影響休息與熱健康，不宜僅假設設備無異常，亦不應未經檢測即斷定設備故障。",
       "risk_level": "YELLOW",
       "source_ids": [
         "SRC-01",
         "SRC-03"
-      ]
+      ],
+      "text": "上層窗戶的日照得熱、屋頂與牆體蓄熱、室內設備散熱，以及夜間室外溫濕度和通風條件，都可能共同影響臥室夜間降溫速度。",
+      "supports": "引用來源「Keeping The Heat In — Section 5: Roofs and Attics、Air Sealing and Insulating Ceilings in Vented Attics」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     }
   ],
   "sources": [
     {
       "source_id": "SRC-01",
-      "title": "U.S. Department of Energy — Energy Saver",
+      "title": "Keeping The Heat In — Section 5: Roofs and Attics",
       "organization": "美國能源部（U.S. Department of Energy, DOE）",
-      "url": "https://www.energy.gov/energysaver",
-      "source_type": "government_agency",
+      "url": "https://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/keeping-heat-section-5-roofs-attics?wbdisable=false",
+      "source_type": "government",
       "supports": "支持暖空氣上升造成樓層溫差、空調單區控溫與氣流平衡影響上下層冷卻表現，以及能源與舒適度管理的原則性說明。",
       "limitations": "屬於一般住宅節能與科普指導，未針對特定屋齡、臺灣或亞熱帶鋼筋混凝土住宅提供現場定量數據，個別住宅仍需視構造條件判斷。",
       "claim_ids": [
@@ -84,14 +94,16 @@
         "CLM-03",
         "CLM-05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Natural Resources Canada (NRCan)",
+      "published_at": ""
     },
     {
       "source_id": "SRC-02",
-      "title": "ASHRAE Handbook — Fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
       "organization": "美國冷凍空調工程師學會（ASHRAE）",
-      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
-      "source_type": "professional_standard",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
+      "source_type": "professional_association",
       "supports": "支持空氣密度隨溫度變化引發浮力與熱分層、圍護結構熱傳與熱延遲概念，以及日照與內部熱源對冷負荷的影響原理。",
       "limitations": "屬於專業工程參考手冊，偏重計算方法與典型邊界條件，實際建築表現會因微氣候、施工品質與使用行為產生差異。",
       "claim_ids": [
@@ -99,14 +111,16 @@
         "CLM-02",
         "CLM-04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     },
     {
       "source_id": "SRC-03",
-      "title": "Building America Solution Center",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
       "organization": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
-      "url": "https://basc.pnnl.gov/",
-      "source_type": "national_laboratory",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "source_type": "national_lab",
       "supports": "支持閣樓與屋頂組件隔熱/氣密對上層房間熱負荷的影響、空調風管與回風配置對樓層溫差的關聯，以及系統檢測評估的原則。",
       "limitations": "主要依據北美住宅構造與氣候分區撰寫，在木造與斜屋頂閣樓建築較為貼合；平屋頂混凝土住宅的熱延遲與結構表現需額外換算。",
       "claim_ids": [
@@ -114,20 +128,24 @@
         "CLM-03",
         "CLM-05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE",
+      "published_at": ""
     },
     {
       "source_id": "SRC-04",
-      "title": "Office of Energy Efficiency — Keeping the Heat In",
+      "title": "Keeping The Heat In — Section 5: Roofs and Attics",
       "organization": "加拿大自然資源部（Natural Resources Canada, NRCan）",
-      "url": "https://natural-resources.canada.ca/energy-efficiency",
-      "source_type": "government_agency",
+      "url": "https://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/keeping-heat-section-5-roofs-attics?wbdisable=false",
+      "source_type": "government",
       "supports": "支持建築外殼、窗戶熱得失與室內熱源互動如何影響室內溫度分布的基本住宅物理原則。",
       "limitations": "該指南原以寒冷氣候區冬季保溫為主軸，引用至夏季夜間散熱議題時需注意季節熱流方向與當地濕度條件相反或不同。",
       "claim_ids": [
         "CLM-04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Natural Resources Canada (NRCan)"
     }
   ],
   "content_blocks": [
@@ -209,7 +227,7 @@
     },
     {
       "type": "list",
-      "style": "bullet",
+      "style": "unordered",
       "items": [
         "室外夜間降溫幅度：若都會熱島效應明顯或夜間氣溫本身居高不下，開窗降溫的效益會受限。",
         "高濕度環境：即使溫度略降，高濕度會讓體感顯得更悶熱，也會降低汗液蒸發散熱速度。",

@@ -29,7 +29,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源「Building Science Introduction — Moisture Flow、Biological Contaminants and Indoor Air Quality」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "C02",
@@ -38,7 +40,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Pipes in Exterior Walls、Building Science Introduction — Moisture Flow」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "C03",
@@ -46,7 +50,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Pipes in Exterior Walls」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "C04",
@@ -55,7 +61,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Building Science Introduction — Moisture Flow、Biological Contaminants and Indoor Air Quality」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     }
   ],
   "sources": [
@@ -66,16 +74,20 @@
       "url": "https://bsesc.energy.gov/energy-basics/pipes-exterior-walls",
       "supports": "支持在可能發生結露時替冷水管加保溫；外牆管線需考慮管後保溫與空腔氣密，避免冷空氣繞流。",
       "limitations": "主要談外牆管線設計與保溫，未提供所有管材、氣候及使用條件的結露計算。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S02",
       "title": "Building Science Introduction — Moisture Flow",
-      "publisher": "U.S. Department of Energy, Building America Solution Center / PNNL",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "支持濕空氣可經由孔隙與縫隙流入建築構造，並在低於露點的表面凝結。",
       "limitations": "概論性資料，沒有針對某一管線包覆系統或個案作診斷。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -84,7 +96,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
       "supports": "支持潮濕來源包括管線漏水與冷表面結露；未受控制的室內水分可促進不需要的生物性生長。",
       "limitations": "側重室內空氣品質與潮濕管理，不能用來判定某處牆內管線是否結露。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -109,7 +123,8 @@
       ],
       "claim_ids": [
         "C01"
-      ]
+      ],
+      "text": "本段「冷水管內的水溫可能低於周圍空氣溫度。只要管外表面低於附近」的說明參照 Building Science Introduction — Moisture Flow、Biological Contaminants and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -132,7 +147,8 @@
       ],
       "claim_ids": [
         "C02"
-      ]
+      ],
+      "text": "本段「管線位於外牆時，外部低溫可能使管線周圍更冷；若牆體接縫或」的說明參照 Pipes in Exterior Walls、Building Science Introduction — Moisture Flow；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -154,7 +170,8 @@
       ],
       "claim_ids": [
         "C03"
-      ]
+      ],
+      "text": "本段「冷水管保溫的目的之一，是提高保溫層外表面的溫度，降低它低」的說明參照 Pipes in Exterior Walls；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -177,12 +194,14 @@
       ],
       "claim_ids": [
         "C04"
-      ]
+      ],
+      "text": "本段「牆內潮濕也可能來自管線接頭滲漏、雨水進入外牆或其他水源。」的說明參照 Building Science Introduction — Moisture Flow、Biological Contaminants and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "callout",
       "tone": "caution",
-      "text": "若牆內水氣反覆出現，不能只在室內表面塗防水漆遮蓋。應先確認水分是由管線漏水、管外結露還是外部滲水造成。"
+      "text": "若牆內水氣反覆出現，不能只在室內表面塗防水漆遮蓋。應先確認水分是由管線漏水、管外結露還是外部滲水造成。",
+      "title": "若牆內水氣反覆出現"
     }
   ],
   "related_articles": [

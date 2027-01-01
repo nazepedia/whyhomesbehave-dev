@@ -26,7 +26,9 @@
         "S-ATTIC-DOE",
         "S-ATTIC-EPA"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "C7-02",
@@ -35,7 +37,9 @@
         "S-ATTIC-DOE",
         "S-ATTIC-EPA"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "C7-03",
@@ -44,7 +48,9 @@
         "S-ATTIC-EPA",
         "S-ATTIC-DOE"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Remodeling Your Home and Indoor Air Quality、Guide to Durable Attics」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     }
   ],
   "sources": [
@@ -55,7 +61,9 @@
       "url": "https://www.energy.gov/sites/default/files/guide_to_durable_attics.pdf",
       "supports": "列出可能的屋頂進水跡象，並說明閣樓水分可能來自屋面滲漏、屋頂穿透部位、冰壩，以及室內水蒸氣進入閣樓等不同方向。",
       "limitations": "指南是一般住宅維護資料；外觀跡象只能提示可能原因，不能單獨確診漏水位置或水分來源。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S-ATTIC-EPA",
@@ -64,7 +72,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
       "supports": "說明寒冷氣候中，室內溫暖潮濕空氣可能經天花板縫隙進入寒冷閣樓並凝結；浴室、廚房和乾衣機排氣若排入閣樓也會增加濕氣。",
       "limitations": "所列機制為常見風險，不表示每一處閣樓水痕都來自室內冷凝。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -77,7 +87,8 @@
       "source_ids": [
         "S-ATTIC-DOE",
         "S-ATTIC-EPA"
-      ]
+      ],
+      "text": "本段「閣樓出現潮濕、霉味或木材變色時，人們常先想到屋頂漏水。但」的說明參照 Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -93,7 +104,8 @@
       "type": "source_note",
       "source_ids": [
         "S-ATTIC-DOE"
-      ]
+      ],
+      "text": "本段「第一種是液態水從屋頂外部進入，例如屋面材料受損、煙囪或管」的說明參照 Guide to Durable Attics；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "paragraph",
@@ -104,7 +116,8 @@
       "source_ids": [
         "S-ATTIC-EPA",
         "S-ATTIC-DOE"
-      ]
+      ],
+      "text": "本段「第二種是水蒸氣由室內進入閣樓。洗澡、煮食與室內活動會增加」的說明參照 Remodeling Your Home and Indoor Air Quality、Guide to Durable Attics；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -121,7 +134,8 @@
       "source_ids": [
         "S-ATTIC-DOE",
         "S-ATTIC-EPA"
-      ]
+      ],
+      "text": "本段「無論水分是從屋頂漏入，還是室內空氣冷凝，都可能讓保溫材潮」的說明參照 Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -137,26 +151,30 @@
         "確認浴室、廚房與乾衣機排氣是否真正排到室外。",
         "檢查天花板穿孔、閣樓入口與管線周圍是否有空氣洩漏路徑。",
         "在不同天氣或季節記錄變化；若範圍不明或涉及結構安全，交由具相關經驗的專業人員調查。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
       "source_ids": [
         "S-ATTIC-DOE",
         "S-ATTIC-EPA"
-      ]
+      ],
+      "text": "本段「調查時應比較哪些線索？」的說明參照 Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "callout",
       "tone": "caution",
-      "text": "不要只因閣樓有霉味就判定屋頂漏水，也不要只看到保溫材表面乾燥便排除曾經進水。閣樓檢查涉及屋頂承載、電線與可能受污染的材料；不熟悉環境時不應任意踩踏或拆除。"
+      "text": "不要只因閣樓有霉味就判定屋頂漏水，也不要只看到保溫材表面乾燥便排除曾經進水。閣樓檢查涉及屋頂承載、電線與可能受污染的材料；不熟悉環境時不應任意踩踏或拆除。",
+      "title": "不要只因閣樓有霉味就判定屋頂漏水"
     },
     {
       "type": "source_note",
       "source_ids": [
         "S-ATTIC-DOE",
         "S-ATTIC-EPA"
-      ]
+      ],
+      "text": "本段「調查時應比較哪些線索？」的說明參照 Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -173,7 +191,8 @@
       "source_ids": [
         "S-ATTIC-DOE",
         "S-ATTIC-EPA"
-      ]
+      ],
+      "text": "本段「屋頂漏水與閣樓冷凝的表面症狀可能重疊，但水分來源和改善方」的說明參照 Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     }
   ],
   "related_articles": [
