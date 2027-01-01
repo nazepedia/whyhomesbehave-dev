@@ -1,0 +1,350 @@
+{
+  "content_id": "whb-cond-03-10",
+  "locale": "ja",
+  "slug": "how-does-indoor-air-temperature-affect-window-condensation",
+  "translation_of": "whb-cond-03-10",
+  "topic_id": "condensation",
+  "seo_title": "室内空気の温度は窓の結露にどう影響する？｜住まいの現象研究室",
+  "meta_description": "室温は相対湿度と露点に影響します。室内空気を暖めると相対湿度が下がる場合がありますが、ガラス表面温度と水蒸気量も結露を左右します。",
+  "h1": "室内空気の温度は窓の結露にどう影響する？",
+  "dek": "室内温度を上げると、同じ水蒸気量でも相対湿度が下がる場合があります。しかし窓ガラスが冷たいままなら結露は続くことがあります。",
+  "answer_first": "空気中の水蒸気量が同じ場合、室内空気を暖めると相対湿度は下がり、露点はほぼ変わりません。窓の結露はガラス表面温度が室内空気の露点を下回ると起こるため、室温を上げるだけで必ず結露がなくなるわけではありません。室内の水蒸気量、ガラス温度、窓の断熱性能や空気の流れを合わせて考える必要があります。",
+  "risk_level": "GREEN",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "空気中の水蒸気量が一定なら、空気を暖めると相対湿度は下がりますが、露点はほぼ変わりません。",
+      "risk_level": "GREEN",
+      "supports": "米国気象局の相対湿度と露点の説明は、温度が変わると相対湿度が変化する一方、水蒸気量が一定なら露点はほぼ一定であることを説明しています。",
+      "limitations": "露点は水蒸気が追加・除去されない条件での説明です。空気が入れ替わると露点も変化します。"
+    },
+    {
+      "claim_id": "C02",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "窓の室内側ガラスが周囲の空気の露点より冷たくなると結露が生じる場合があります。",
+      "risk_level": "YELLOW",
+      "supports": "EPAおよびASHRAEは、表面温度が露点を下回ると結露する原理を説明しています。",
+      "limitations": "この記事は特定の窓の表面温度を測定していません。"
+    },
+    {
+      "claim_id": "C03",
+      "source_ids": [
+        "S04",
+        "S05"
+      ],
+      "text": "室温を上げることは相対湿度に影響しますが、室内の水蒸気量が増えたりガラスが非常に冷たかったりすると結露は残る場合があります。",
+      "risk_level": "YELLOW",
+      "supports": "住宅の水分管理資料は、室内水蒸気源、換気、窓温度が結露の条件に影響すると説明しています。",
+      "limitations": "室温を上げるだけでカビや結露を防げると保証するものではありません。"
+    },
+    {
+      "claim_id": "C04",
+      "source_ids": [
+        "S01",
+        "S04"
+      ],
+      "text": "室温を上げることは相対湿度に影響しますが、室内の水蒸気量が増えたりガラスが非常に冷たかったりすると結露は残る場合があります。",
+      "risk_level": "YELLOW",
+      "supports": "住宅の水分管理資料は、室内水蒸気源、換気、窓温度が結露の条件に影響すると説明しています。",
+      "limitations": "室温を上げるだけでカビや結露を防げると保証するものではありません。"
+    },
+    {
+      "claim_id": "C05",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "室温を上げることは相対湿度に影響しますが、室内の水蒸気量が増えたりガラスが非常に冷たかったりすると結露は残る場合があります。",
+      "risk_level": "YELLOW",
+      "supports": "住宅の水分管理資料は、室内水蒸気源、換気、窓温度が結露の条件に影響すると説明しています。",
+      "limitations": "室温を上げるだけでカビや結露を防げると保証するものではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 1: Psychrometrics",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch01/F25_Ch01_si.aspx",
+      "source_type": "professional_association",
+      "supports": "空気温度、相対湿度、露点の関係。",
+      "limitations": "気象の一般解説であり、個別の窓や室内の測定ではありません。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government",
+      "supports": "冷たい窓ガラスに結露が生じる条件。",
+      "limitations": "一般的な建築科学の説明であり、特定住宅の結露診断ではありません。",
+      "claim_ids": [
+        "C02",
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Energy Saver: Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/energysaver/windows-doors-and-skylights",
+      "source_type": "government",
+      "supports": "冷たい窓ガラスに結露が生じる条件。",
+      "limitations": "一般的な建築科学の説明であり、特定住宅の結露診断ではありません。",
+      "claim_ids": [
+        "C01",
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S04",
+      "title": "Mould in Housing: Condensation on Windows and Moisture Management",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "url": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/content/en/mould-information-for-occupants.pdf",
+      "source_type": "government",
+      "supports": "冷たい窓ガラスに結露が生じる条件。",
+      "limitations": "一般的な建築科学の説明であり、特定住宅の結露診断ではありません。",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S05",
+      "title": "Controlling Moisture Problems in Your Home",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/controlling-moisture-problems-in-your-home",
+      "source_type": "university",
+      "supports": "冷たい窓ガラスに結露が生じる条件。",
+      "limitations": "一般的な建築科学の説明であり、特定住宅の結露診断ではありません。",
+      "claim_ids": [
+        "C03"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-scenarios",
+      "text": "室温を上げると相対湿度はどう変わる？"
+    },
+    {
+      "type": "paragraph",
+      "text": "空気が含む水蒸気量が変わらないまま温度だけが上がると、空気が飽和するまでに保持できる水蒸気量が増えるため、相対湿度は下がります。ただし水蒸気を取り除いたわけではないので、露点はほぼ変わりません。"
+    },
+    {
+      "type": "table",
+      "caption": "室內氣溫 16 °C–24 °C 變化比較（假設室外 0 °C、一般無鍍膜雙層玻璃 U ≈ 2.8 W/m²·K、Rsi = 0.13 m²·K/W、海平面氣壓 101.325 kPa；安全餘裕＝玻璃內表面估算溫度 − 露點溫度）",
+      "headers": [
+        "室內氣溫",
+        "雙層玻璃內表面估算溫度",
+        "情境 A：固定含濕量（7.3 g/kg）",
+        "情境 A 安全餘裕",
+        "情境 B：固定相對濕度（45%）",
+        "情境 B 安全餘裕"
+      ],
+      "rows": [
+        [
+          "16 °C",
+          "10.2 °C",
+          "RH 64.7%／露點 9.4 °C",
+          "+0.8 °C",
+          "含濕量 5.1 g/kg／露點 4.1 °C",
+          "+6.1 °C"
+        ],
+        [
+          "18 °C",
+          "11.4 °C",
+          "RH 57.0%／露點 9.4 °C",
+          "+2.1 °C",
+          "含濕量 5.8 g/kg／露點 5.9 °C",
+          "+5.5 °C"
+        ],
+        [
+          "20 °C",
+          "12.7 °C",
+          "RH 50.3%／露點 9.4 °C",
+          "+3.4 °C",
+          "含濕量 6.5 g/kg／露點 7.7 °C",
+          "+5.0 °C"
+        ],
+        [
+          "22 °C",
+          "14.0 °C",
+          "RH 44.5%／露點 9.4 °C",
+          "+4.6 °C",
+          "含濕量 7.4 g/kg／露點 9.5 °C",
+          "+4.5 °C"
+        ],
+        [
+          "24 °C",
+          "15.3 °C",
+          "RH 39.4%／露點 9.4 °C",
+          "+5.9 °C",
+          "含濕量 8.4 g/kg／露點 11.3 °C",
+          "+3.9 °C"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "窓の室内側ガラス表面温度が室内空気の露点より低くなると、水蒸気がガラスに凝結します。室温が上がってもガラス表面が冷たいままなら、結露が続く可能性があります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "入浴、調理、室内干しなどで水蒸気が増えると露点も上がります。窓の断熱性能が低い、カーテンが空気の流れを遮る、屋外が非常に寒いなどの条件も結露に影響します。室温だけで判断せず、湿度と窓表面の条件を合わせて確認してください。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "相対湿度は温度で変化し、露点は水蒸気量に関係します。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "night-setback",
+      "text": "結露を決めるのはガラス温度と露点"
+    },
+    {
+      "type": "paragraph",
+      "text": "室温の上昇は相対湿度を変えますが、室内水蒸気量や窓の表面温度も結露を左右します。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S04",
+        "S05"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "結露はガラス表面温度と室内空気の露点を比較して考えます。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "common-scenarios",
+      "text": "暖房だけでは解決しない場合"
+    },
+    {
+      "type": "table",
+      "caption": "不同氣溫管理情境對窗戶結露風險之方向整理",
+      "headers": [
+        "常見情境",
+        "含濕量與露點變化",
+        "窗面溫度變化",
+        "結露風險可能走向"
+      ],
+      "rows": [
+        [
+          "不加濕條件下適度提高暖氣",
+          "大致不變（僅受通風影響）",
+          "略微上升",
+          "通常趨向降低（但耗能與溫差熱損增加）"
+        ],
+        [
+          "開暖氣同時使用加濕器維持固定 RH",
+          "顯著上升，露點明顯提高",
+          "略微上升（增幅常落後於露點）",
+          "在冷窗與邊緣熱橋處反而可能上升"
+        ],
+        [
+          "夜間調降暖氣／關閉空調",
+          "若無人通風，含濕量可能維持或因呼吸升高",
+          "明顯下降",
+          "清晨結露風險常上升"
+        ],
+        [
+          "開冷氣降溫除濕（夏季／濕熱天）",
+          "取決於空調潛熱除濕效果",
+          "視冷氣送風位置與外氣溫差而異",
+          "過度低溫送風直吹冷牆面或無斷熱鋁框時，需留意另一側表面結露"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "local-vs-thermostat",
+      "text": "要点"
+    },
+    {
+      "type": "paragraph",
+      "text": "即使客廳牆上的溫控器穩定顯示 22 °C，大型落地窗前方、靠近地板處、家具背後或窗簾內側的實際空氣溫度仍可能低了好幾度。這也是為什麼評估結露時不能只依賴室溫設定數字。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "暖房は除湿と同じではない",
+      "text": "室温を上げると相対湿度が下がる場合がありますが、水蒸気そのものを取り除くわけではありません。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "claim_ids": [
+        "C04",
+        "C05"
+      ],
+      "text": "局部溫度分層、熱損考量與相對濕度控制建議整理自 ASHRAE、U.S. DOE、CMHC 與 U.S. EPA；實際舒適度與防結露策略須兼顧氣候、窗型與能耗條件。"
+    }
+  ],
+  "related_articles": [
+    "how-do-window-treatments-affect-condensation",
+    "how-does-double-glazing-change-condensation-risk",
+    "why-do-mirrors-fog-even-with-a-bathroom-fan"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "robots": "inherit"
+}
