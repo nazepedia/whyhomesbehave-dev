@@ -30,7 +30,9 @@
       "source_ids": [
         "WHB-MOI-010-S01",
         "WHB-MOI-010-S02"
-      ]
+      ],
+      "supports": "引用來源提供的依據包括：指出煮沸或蒸煮食物會增加室內水分，烹飪及室內其他活動可能造成過量濕氣。；說明烹飪會產生水蒸氣，並指出直接排至室外的廚房排氣可移除水氣與烹飪污染物。",
+      "limitations": "引用來源的適用限制包括：以住宅潮濕控制為主，未比較不同鍋蓋設計的蒸氣逸散量。；頁面聚焦廚房排氣，不提供加蓋與未加蓋烹調的定量比較。。因此，本主張僅適用於來源所述條件，不代表所有住宅或現場情況都必然如此。"
     },
     {
       "claim_id": "WHB-MOI-010-C02",
@@ -38,7 +40,9 @@
       "risk_level": "GREEN",
       "source_ids": [
         "WHB-MOI-010-S03"
-      ]
+      ],
+      "supports": "引用來源提供的依據包括：以鍋中沸水說明蒸發、加蓋後蒸氣不易直接逸散，以及水蒸氣在鍋蓋凝結並滴回液體的現象。",
+      "limitations": "引用來源的適用限制包括：屬於物理問答的定性說明，不是不同鍋具或鍋蓋密合程度的實驗測量。。因此，本主張僅適用於來源所述條件，不代表所有住宅或現場情況都必然如此。"
     },
     {
       "claim_id": "WHB-MOI-010-C03",
@@ -46,7 +50,9 @@
       "risk_level": "GREEN",
       "source_ids": [
         "WHB-MOI-010-S03"
-      ]
+      ],
+      "supports": "引用來源提供的依據包括：以鍋中沸水說明蒸發、加蓋後蒸氣不易直接逸散，以及水蒸氣在鍋蓋凝結並滴回液體的現象。",
+      "limitations": "引用來源的適用限制包括：屬於物理問答的定性說明，不是不同鍋具或鍋蓋密合程度的實驗測量。。因此，本主張僅適用於來源所述條件，不代表所有住宅或現場情況都必然如此。"
     },
     {
       "claim_id": "WHB-MOI-010-C04",
@@ -55,7 +61,9 @@
       "source_ids": [
         "WHB-MOI-010-S02",
         "WHB-MOI-010-S04"
-      ]
+      ],
+      "supports": "引用來源提供的依據包括：說明烹飪會產生水蒸氣，並指出直接排至室外的廚房排氣可移除水氣與烹飪污染物。；建議烹飪時使用排氣設備或開窗，並說明烹飪相關活動會增加室內水分。",
+      "limitations": "引用來源的適用限制包括：頁面聚焦廚房排氣，不提供加蓋與未加蓋烹調的定量比較。；是一般住宅潮濕與霉菌預防指引，未訂定每種烹飪方式的專屬排氣量。。因此，本主張僅適用於來源所述條件，不代表所有住宅或現場情況都必然如此。"
     }
   ],
   "sources": [
@@ -66,7 +74,9 @@
       "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
       "supports": "指出煮沸或蒸煮食物會增加室內水分，烹飪及室內其他活動可能造成過量濕氣。",
       "limitations": "以住宅潮濕控制為主，未比較不同鍋蓋設計的蒸氣逸散量。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "WHB-MOI-010-S02",
@@ -75,7 +85,9 @@
       "url": "https://bsesc.energy.gov/energy-basics/hvac-kitchen-exhaust",
       "supports": "說明烹飪會產生水蒸氣，並指出直接排至室外的廚房排氣可移除水氣與烹飪污染物。",
       "limitations": "頁面聚焦廚房排氣，不提供加蓋與未加蓋烹調的定量比較。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "WHB-MOI-010-S03",
@@ -84,7 +96,9 @@
       "url": "https://van.physics.illinois.edu/ask/listing/1452",
       "supports": "以鍋中沸水說明蒸發、加蓋後蒸氣不易直接逸散，以及水蒸氣在鍋蓋凝結並滴回液體的現象。",
       "limitations": "屬於物理問答的定性說明，不是不同鍋具或鍋蓋密合程度的實驗測量。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
     },
     {
       "source_id": "WHB-MOI-010-S04",
@@ -93,7 +107,9 @@
       "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
       "supports": "建議烹飪時使用排氣設備或開窗，並說明烹飪相關活動會增加室內水分。",
       "limitations": "是一般住宅潮濕與霉菌預防指引，未訂定每種烹飪方式的專屬排氣量。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -106,7 +122,8 @@
       "source_ids": [
         "WHB-MOI-010-S01",
         "WHB-MOI-010-S03"
-      ]
+      ],
+      "text": "本段依據「What are the main ways to control moisture in your home?」、「Vegetable oil and Boiling Rate Speedup」等來源整理；相關資料支持的範圍包括：指出煮沸或蒸煮食物會增加室內水分，烹飪及室內其他活動可能造成過量濕氣。；以鍋中沸水說明蒸發、加蓋後蒸氣不易直接逸散，以及水蒸氣在鍋蓋凝結並滴回液體的現象。"
     },
     {
       "type": "heading",
@@ -122,7 +139,8 @@
       "type": "source_note",
       "source_ids": [
         "WHB-MOI-010-S03"
-      ]
+      ],
+      "text": "本段依據「Vegetable oil and Boiling Rate Speedup」等來源整理；相關資料支持的範圍包括：以鍋中沸水說明蒸發、加蓋後蒸氣不易直接逸散，以及水蒸氣在鍋蓋凝結並滴回液體的現象。"
     },
     {
       "type": "heading",
@@ -137,7 +155,8 @@
         "**沸騰強度：**加熱越強，鍋內蒸發與蒸氣產生的情況可能越明顯。",
         "**掀蓋瞬間：**打開鍋蓋時，聚集在鍋內的濕熱空氣可能一次進入廚房。",
         "**其他烹飪來源：**煎炒、洗碗及其他加熱活動也可能向室內釋放水氣。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -145,7 +164,8 @@
         "WHB-MOI-010-S01",
         "WHB-MOI-010-S03",
         "WHB-MOI-010-S04"
-      ]
+      ],
+      "text": "本段依據「What are the main ways to control moisture in your home?」、「Vegetable oil and Boiling Rate Speedup」、「A Brief Guide to Mold, Moisture and Your Home」等來源整理；相關資料支持的範圍包括：指出煮沸或蒸煮食物會增加室內水分，烹飪及室內其他活動可能造成過量濕氣。；以鍋中沸水說明蒸發、加蓋後蒸氣不易直接逸散，以及水蒸氣在鍋蓋凝結並滴回液體的現象。；建議烹飪時使用排氣設備或開窗，並說明烹飪相關活動會增加室內水分。"
     },
     {
       "type": "heading",
@@ -162,19 +182,22 @@
       "source_ids": [
         "WHB-MOI-010-S02",
         "WHB-MOI-010-S04"
-      ]
+      ],
+      "text": "本段依據「HVAC Kitchen Exhaust」、「A Brief Guide to Mold, Moisture and Your Home」等來源整理；相關資料支持的範圍包括：說明烹飪會產生水蒸氣，並指出直接排至室外的廚房排氣可移除水氣與烹飪污染物。；建議烹飪時使用排氣設備或開窗，並說明烹飪相關活動會增加室內水分。"
     },
     {
       "type": "callout",
       "tone": "note",
-      "text": "加蓋可以減少水蒸氣散入室內，但不應把它視為取代廚房排氣的措施；烹飪時間、火力、鍋蓋密合程度及排風條件都會影響實際結果。"
+      "text": "加蓋可以減少水蒸氣散入室內，但不應把它視為取代廚房排氣的措施；烹飪時間、火力、鍋蓋密合程度及排風條件都會影響實際結果。",
+      "title": "加蓋不等於免除排氣"
     },
     {
       "type": "source_note",
       "source_ids": [
         "WHB-MOI-010-S02",
         "WHB-MOI-010-S03"
-      ]
+      ],
+      "text": "本段依據「HVAC Kitchen Exhaust」、「Vegetable oil and Boiling Rate Speedup」等來源整理；相關資料支持的範圍包括：說明烹飪會產生水蒸氣，並指出直接排至室外的廚房排氣可移除水氣與烹飪污染物。；以鍋中沸水說明蒸發、加蓋後蒸氣不易直接逸散，以及水蒸氣在鍋蓋凝結並滴回液體的現象。"
     }
   ],
   "related_articles": [

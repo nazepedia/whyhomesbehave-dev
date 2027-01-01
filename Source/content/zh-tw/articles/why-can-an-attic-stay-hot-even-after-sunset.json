@@ -34,7 +34,10 @@
         "src-ornl-envelope",
         "src-fsec-attics",
         "src-ashrae-fundamentals"
-      ]
+      ],
+      "text": "閣樓與屋頂構材（例如屋面瓦、底板、木樑、鋼架或混凝土樓板）在白天吸收太陽能並儲熱；日落後，這些材料會持續透過傳導、對流與輻射將先前儲存的熱量釋放回閣樓空間或下方天花板。",
+      "supports": "ORNL 屋頂系統研究、FSEC 閣樓熱性能研究及 ASHRAE 傳熱原理支持，屋頂與閣樓材料在日間吸熱後會透過傳導、對流及輻射逐步釋放熱量。",
+      "limitations": "來源研究不同屋頂材料與試驗住宅，未給出適用所有屋頂的固定冷卻時間；實際延遲受熱容量、隔熱位置與天候影響。"
     },
     {
       "claim_id": "clm-b06-03-02",
@@ -43,7 +46,10 @@
       "source_ids": [
         "src-ashrae-fundamentals",
         "src-ornl-envelope"
-      ]
+      ],
+      "text": "屋頂夜間降溫仰賴向較冷夜空的長波輻射散熱；當雲層較厚、大氣濕氣較高或周邊建物阻擋天空視角時，輻射冷卻效率會減弱。",
+      "supports": "ASHRAE 輻射熱交換原理及 ORNL 屋頂系統研究支持，屋面會與夜空進行長波輻射交換，外界條件會改變夜間散熱。",
+      "limitations": "來源沒有針對每一處雲量、濕度或鄰棟遮蔽給出可直接套用的降溫係數；需依現場微氣候判斷。"
     },
     {
       "claim_id": "clm-b06-03-03",
@@ -53,7 +59,10 @@
         "src-fsec-attics",
         "src-pnnl-basc",
         "src-bsc-pressures-airflow"
-      ]
+      ],
+      "text": "在通風型閣樓中，日落後隨屋頂降溫與風力變化，依靠溫差浮力與風壓的換氣排熱速度可能減緩；若進氣口（屋簷口）與排氣口（屋脊口）面積不足或受阻，滯留熱氣會更難消散。",
+      "supports": "FSEC 閣樓通風研究及 PNNL Vented versus Unvented Attic 指南說明，通風型閣樓依靠低處進氣、高處排氣及風壓／浮力換氣，通道受阻會影響氣流。",
+      "limitations": "通風設計與非通風閣樓的控制層位置不同；不能把通風型閣樓的進排氣原則直接套用到刻意設計的密閉閣樓。"
     },
     {
       "claim_id": "clm-b06-03-04",
@@ -62,7 +71,10 @@
       "source_ids": [
         "src-fsec-attics",
         "src-abri-building-physics"
-      ]
+      ],
+      "text": "若空調風管與設備位於未空調的高溫閣樓內，日落後殘留高溫仍可能持續加熱風管內冷空氣並延長夜間冷房負荷；在濕熱氣候的鋼筋混凝土平屋頂住宅中，熱質量延遲散熱亦會使頂樓室溫在傍晚後持續偏高。",
+      "supports": "FSEC 閣樓風管研究及 ABRI 屋頂隔熱實測研究支持，閣樓熱環境、風管配置及高熱質量屋頂會影響下方空間的熱負荷。",
+      "limitations": "資料以美國濕熱地區試驗及台灣屋頂研究為背景，未測量本篇所指住宅；個別風管保溫和樓板熱慣性需要現場資料。"
     },
     {
       "claim_id": "clm-b06-03-05",
@@ -71,79 +83,96 @@
       "source_ids": [
         "src-bsc-pressures-airflow",
         "src-epa-iaq"
-      ]
+      ],
+      "text": "在未評估氣候與防潮層配置的情況下任意改變閣樓通風或封閉排氣口，可能導致濕氣滯留、冷凝與結構黴菌風險；且高溫閣樓本身具熱傷害風險，檢視時應避免在高溫時段獨自長時間進入。",
+      "supports": "Building Science Corporation 的 BSD-102 閣樓通風資料及 EPA 室內濕氣指引支持，屋頂通風與濕氣控制必須配合構造設計，避免水氣進入冷表面及建材。",
+      "limitations": "來源主要支持濕氣與屋頂構造管理，沒有建立高溫閣樓作業的醫療安全門檻；高溫作業警示屬一般預防提醒，不能取代職業安全指引。"
     }
   ],
   "sources": [
     {
       "source_id": "src-ornl-envelope",
-      "title": "Building Envelope Systems Research — Roof, Attic, and Wall Assembly Performance",
+      "title": "A Web-Based Simulation Tool on the Performance of Different Roofing Systems",
       "organization": "橡樹嶺國家實驗室（Oak Ridge National Laboratory, ORNL）",
       "source_type": "research_lab",
-      "url": "https://www.ornl.gov/",
+      "url": "https://impact.ornl.gov/en/publications/a-web-based-simulation-tool-on-the-performance-of-different-roofi/",
       "supports": "支持屋頂與閣樓組件的蓄熱釋熱機制、夜間長波輻射冷卻與隔熱層熱延遲行為之研究背景。",
       "limitations": "研究結論隨屋頂材料、隔熱厚度與所在氣候帶變化顯著，不能將特定試驗屋的冷卻時長推廣至所有房屋。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Oak Ridge National Laboratory (ORNL)",
+      "published_at": ""
     },
     {
       "source_id": "src-fsec-attics",
-      "title": "Florida Solar Energy Center — Attic Thermal Performance and Ductwork in Hot-Humid Climates",
+      "title": "Performance Assessment of Photovoltaic Attic Ventilator Fans",
       "organization": "中佛羅里達大學佛羅里達太陽能中心（FSEC, University of Central Florida）",
       "source_type": "university",
-      "url": "https://www.fsec.ucf.edu/",
+      "url": "https://fsec.ucf.edu/en/publications/html/FSEC-GP-171-00/index.htm",
       "supports": "支持濕熱氣候下閣樓高溫滯留、閣樓通風路徑以及未空調閣樓內風管熱得失交互影響的研究原則。",
       "limitations": "主要以美國東南濕熱氣候之木構造住宅為研究背景，對於台灣鋼筋混凝土屋頂或密閉型非通風閣樓需搭配構造差異判讀。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Florida Solar Energy Center (FSEC), University of Central Florida",
+      "published_at": ""
     },
     {
       "source_id": "src-ashrae-fundamentals",
-      "title": "ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）",
+      "title": "ASHRAE Handbook — Fundamentals",
       "organization": "ASHRAE（美國冷凍空調工程師學會）",
       "source_type": "standards_body",
-      "url": "https://www.ashrae.org/",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
       "supports": "支持固體熱容量、非穩態傳熱、夜間天空輻射交換與浮力通風之物理定義。",
       "limitations": "屬於理論與計算方法框架，現場仍受雲量、微氣候風場、屋頂坡度與鄰棟遮蔭等多變量影響。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     },
     {
       "source_id": "src-pnnl-basc",
-      "title": "Building America Solution Center — Residential Building Science Guides",
+      "title": "Vented versus Unvented Attic",
       "organization": "太平洋西北國家實驗室（PNNL）／美國能源部 Building America 計畫",
       "source_type": "research_lab",
-      "url": "https://basc.pnnl.gov/",
+      "url": "https://basc.pnnl.gov/resource-guides/vented-versus-unvented-attic",
       "supports": "支持通風型閣樓中屋簷進氣與屋脊排氣平衡配置，以及區分通風閣樓與非通風（封閉）閣樓之設計原則。",
       "limitations": "屬設計與檢核原則，若既有多數孔道被保溫棉堵塞或採用不同結構系統，仍需現場逐項評估。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), Building America Solution Center",
+      "published_at": ""
     },
     {
       "source_id": "src-bsc-pressures-airflow",
-      "title": "Building Science Corporation — Building Science Digests（建築氣壓、回風路徑、閣樓與圍護結構控制）",
+      "title": "BSD-102: Understanding Attic Ventilation",
       "organization": "Building Science Corporation（專業建築物理研究機構）",
       "source_type": "professional_organization",
-      "url": "https://buildingscience.com/",
+      "url": "https://www.buildingscience.com/documents/digests/bsd-102-understanding-attic-ventilation",
       "supports": "支持不同氣候條件下通風型與封閉型閣樓的熱濕表現差異，以及不當改動通風口引發冷凝受潮之風險分析。",
       "limitations": "部分案例來自北美溫寒與濕熱並存地區，引用時應先確認該屋頂究竟設計為通風或非通風構造。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Building Science Corporation",
+      "published_at": "2006-10-25"
     },
     {
       "source_id": "src-abri-building-physics",
-      "title": "內政部建築研究所 — 建築節能、外殼隔熱與通風相關研究與技術原則",
+      "title": "屋頂隔熱對策全尺度節能實證之研究",
       "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
       "source_type": "government",
-      "url": "https://www.abri.gov.tw/",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39334",
       "supports": "支持台灣及亞熱帶地區屋頂日照蓄熱、高熱質量混凝土構造延遲放熱對頂樓室內夜間悶熱的物理背景。",
       "limitations": "提供的是建築物理與節能概念指引，並非個別房屋隔熱整修報價或施工規範。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "內政部建築研究所（ABRI）",
+      "published_at": ""
     },
     {
       "source_id": "src-epa-iaq",
-      "title": "U.S. EPA — Indoor Air Quality (IAQ): Ventilation, Moisture Control, and Combustion Safety",
+      "title": "A Brief Guide to Mold, Moisture, and Your Home",
       "organization": "美國環境保護署（U.S. Environmental Protection Agency, EPA）",
       "source_type": "government",
-      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
       "supports": "支持受潮建築組件可能滋生黴菌影響室內空氣品質，以及極端高溫暴露的風險意識原則。",
       "limitations": "僅提供一般健康與環境風險原則，不可用於個人醫療判斷。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "published_at": ""
     }
   ],
   "content_blocks": [

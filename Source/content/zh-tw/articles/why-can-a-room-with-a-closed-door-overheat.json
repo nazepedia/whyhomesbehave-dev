@@ -34,7 +34,10 @@
       "source_ids": [
         "src-nist-airflow",
         "src-ashrae-fundamentals"
-      ]
+      ],
+      "text": "關閉房門會減少房間與相鄰區域之間的自然空氣混合與對流熱交換，使該空間更獨立地反映自身熱得失。",
+      "supports": "NIST 多區域氣流研究說明房間是由流動路徑連接的壓力區域；ASHRAE 熱平衡原理支持空氣交換會影響室內熱量分布。",
+      "limitations": "NIST 資料是多區域氣流模型研究，未測定所有住宅關門後的固定溫升；是否過熱仍取決於淨熱負荷與空調配置。"
     },
     {
       "claim_id": "clm-b06-01-02",
@@ -44,7 +47,10 @@
         "src-bsc-pressures-airflow",
         "src-pnnl-basc",
         "src-doe-energysaver-ducts"
-      ]
+      ],
+      "text": "在強制空氣系統中，若房間有送風口卻缺乏獨立回風口或足夠的轉移風口（如門底間隙、連通風口或跳接風管），關門可能導致房內形成相對正壓、走廊形成相對負壓，進而限制送風量或引發不預期滲風。",
+      "supports": "Building Science Corporation 與 PNNL 的 Transfer Grilles 指南說明關門房間若缺乏回風路徑可能出現正壓並影響送回風平衡；DOE 風管資料支持管道漏風會影響送風。",
+      "limitations": "資料主要適用中央風管強制送風系統，不能直接套用到分離式冷氣或自然通風房間；實際壓差需量測。"
     },
     {
       "claim_id": "clm-b06-01-03",
@@ -53,7 +59,10 @@
       "source_ids": [
         "src-ashrae-fundamentals",
         "src-abri-building-physics"
-      ]
+      ],
+      "text": "電腦設備、照明、人體散熱及窗戶日照得熱在封閉空間內更容易累積；當這些熱負荷高於房間透過圍護結構或空調移出的熱量時，室溫便會上升。",
+      "supports": "ASHRAE 熱平衡原理支持設備、人員及日照得熱均屬房間熱負荷；ABRI 外牆隔熱與蓄熱研究說明建築外殼與熱質量會影響室內溫度。",
+      "limitations": "來源未針對本篇假設房間量化電腦、燈具或人員各自造成的溫升；須比較總得熱與散熱能力。"
     },
     {
       "claim_id": "clm-b06-01-04",
@@ -62,7 +71,10 @@
       "source_ids": [
         "src-doe-energysaver-ducts",
         "src-pnnl-basc"
-      ]
+      ],
+      "text": "單一分區溫控器通常僅感測其所在位置（如客廳或走道）的溫度，因此無法反映已關門房間的實際溫度狀態，在冷房或暖房運轉下都可能造成過熱或降溫不足。",
+      "supports": "DOE 風管分配資料與 PNNL 房間回風路徑指南支持各房間的送風與回風條件可能不同，中央系統運轉不代表每個房間都得到相同空氣交換。",
+      "limitations": "資料主要討論風量及回風路徑，未量化所有溫控器位置造成的偏差；仍須依控制分區與感測器位置判斷。"
     },
     {
       "claim_id": "clm-b06-01-05",
@@ -71,89 +83,108 @@
       "source_ids": [
         "src-epa-iaq",
         "src-ashrae-622"
-      ]
+      ],
+      "text": "若易受高溫影響的族群（如嬰幼兒、年長者或具相關健康風險者）長時間停留於悶熱且通風不足的封閉房間，或住戶在未評估壓差與排氣安全的情況下封堵門縫或改變排氣設備，可能帶來熱舒適惡化或室內空氣與燃燒設備安全風險。",
+      "supports": "EPA 室內空氣品質改造指引說明排氣設備可能使住宅負壓並造成燃燒設備廢氣倒灌；ASHRAE 62.2 說明住宅通風與局部排氣設計原則。",
+      "limitations": "這些是通風與燃燒安全原則，不是個人醫療建議或特定住宅診斷；須依設備與現場壓差由合格專業人員評估。"
     }
   ],
   "sources": [
     {
       "source_id": "src-nist-airflow",
-      "title": "NIST — Multizone Airflow and Interzonal Pressure Research",
+      "title": "A Tool for Modeling Airflow & Contaminant Transport",
       "organization": "美國國家標準與技術研究院（National Institute of Standards and Technology, NIST）",
       "source_type": "government",
-      "url": "https://www.nist.gov/",
+      "url": "https://www.nist.gov/publications/tool-modeling-airflow-contaminant-transport",
       "supports": "支持分區氣流模型中，關門會提高房間與走廊之間的流動阻力，改變跨區域氣流交換與壓差分布之物理概念。",
       "limitations": "屬建築多區域氣流與模擬原理說明，未針對單一特定戶型給出固定溫升數值；實際結果取決於門縫面積、外殼氣密性與外部風壓。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "published_at": "2001-03-01"
     },
     {
       "source_id": "src-ashrae-fundamentals",
-      "title": "ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）",
+      "title": "ASHRAE Handbook — Fundamentals",
       "organization": "ASHRAE（美國冷凍空調工程師學會）",
       "source_type": "standards_body",
-      "url": "https://www.ashrae.org/",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
       "supports": "支持室內對流熱交換、內部熱負荷（設備、照明、人員）、太陽輻射得熱以及空間熱平衡的基本建築物理原則。",
       "limitations": "屬於工程參考手冊之通用理論架構，實際住宅需配合當地氣候、圍護結構熱阻與使用時段評估，不可直接推導特定房屋之診斷結論。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     },
     {
       "source_id": "src-bsc-pressures-airflow",
-      "title": "Building Science Corporation — Building Science Digests（建築氣壓、回風路徑、閣樓與圍護結構控制）",
+      "title": "Information Sheet: Transfer Grilles and Ducts",
       "organization": "Building Science Corporation（專業建築物理研究機構）",
       "source_type": "professional_organization",
-      "url": "https://buildingscience.com/",
+      "url": "https://buildingscience.com/documents/information-sheets/information-sheet-transfer-grilles-and-ducts",
       "supports": "支持關門臥室缺乏回風路徑時，強制空氣系統可能造成房內正壓、公共區負壓、送風受限以及跨外殼滲風的研究原則。",
       "limitations": "相關分析多奠基於北美木構造與中央風管住宅經驗，對於台灣常見無風管分離式冷氣住宅並不直接適用其風管壓差機制，但隔間氣流受阻原則仍具參考價值。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Building Science Corporation",
+      "published_at": "2009-05-19"
     },
     {
       "source_id": "src-pnnl-basc",
-      "title": "Building America Solution Center — Residential Building Science Guides",
+      "title": "Transfer Grilles",
       "organization": "太平洋西北國家實驗室（PNNL）／美國能源部 Building America 計畫",
       "source_type": "research_lab",
-      "url": "https://basc.pnnl.gov/",
+      "url": "https://basc.pnnl.gov/resource-guides/transfer-grilles",
       "supports": "支持轉移風口（transfer grille）、跳接風管（jump duct）、門底間隙與單一溫控器分區控制等實務設計概念。",
       "limitations": "提供的是工程改善選項與原則性指引，並非保證所有住宅採取單一作法後皆能消除溫差；具體施作需考量隔音、隱私與防火需求。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), Building America Solution Center",
+      "published_at": ""
     },
     {
       "source_id": "src-doe-energysaver-ducts",
-      "title": "U.S. Department of Energy — Energy Saver: Forced-Air Distribution and Ductwork",
+      "title": "Retrofit Audits and Cost Estimates: A Look at Quality and Consistency — Forced Air Duct Distribution System",
       "organization": "美國能源部（U.S. Department of Energy, DOE）",
       "source_type": "government",
-      "url": "https://www.energy.gov/energysaver",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/retrofit_audits_estimates.pdf#page=57",
       "supports": "支持強制空氣配風系統中，回風不足、風量不平衡與溫控器感測位置偏差可能導致各房間溫度不均。",
       "limitations": "定位為一般住宅節能與配風概念指南，不取代現場風量量測或空調系統專業檢視。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy",
+      "published_at": ""
     },
     {
       "source_id": "src-abri-building-physics",
-      "title": "內政部建築研究所 — 建築節能、外殼隔熱與通風相關研究與技術原則",
+      "title": "建築外牆隔熱及蓄熱效果對室內環境溫度影響之探討",
       "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
       "source_type": "government",
-      "url": "https://www.abri.gov.tw/",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39216",
       "supports": "支持亞熱帶濕熱氣候下，西曬或大面積開窗日照得熱、外殼隔熱與通風對室內蓄熱的影響原則。",
       "limitations": "主要針對區域性建築節能與外殼設計概念，並未直接規範個別住宅房門開啟或關閉的使用行為。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "內政部建築研究所（ABRI）",
+      "published_at": ""
     },
     {
       "source_id": "src-epa-iaq",
-      "title": "U.S. EPA — Indoor Air Quality (IAQ): Ventilation, Moisture Control, and Combustion Safety",
+      "title": "Best Practices for Indoor Air Quality when Remodeling Your Home",
       "organization": "美國環境保護署（U.S. Environmental Protection Agency, EPA）",
       "source_type": "government",
-      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/best-practices-indoor-air-quality-when-remodeling-your-home",
       "supports": "支持室內通風不足、熱負荷累積、濕度與燃燒設備排氣壓力關聯之健康與安全意識原則。",
       "limitations": "屬一般室內空氣品質指引，無法針對特定個人的健康耐受度或個別房屋設備狀況作出醫療或工程診斷。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "published_at": ""
     },
     {
       "source_id": "src-ashrae-622",
-      "title": "ANSI/ASHRAE Standard 62.2 — Ventilation and Acceptable Indoor Air Quality in Residential Buildings",
+      "title": "Standards 62.1 & 62.2 — Ventilation and Indoor Air Quality",
       "organization": "ASHRAE（美國冷凍空調工程師學會）",
       "source_type": "standards_body",
-      "url": "https://www.ashrae.org/",
+      "url": "https://ashrae.org/technical-resources/bookstore/standards-62-1-62-2",
       "supports": "支持住宅通風設計與避免不當壓差干擾室內空氣品質及燃燒設備排氣的標準原則。",
       "limitations": "標準內容聚焦於通風與空氣品質門檻，與夏季房間過熱問題的關聯屬於系統壓差與換氣配套層面，而非專門的空調冷房設計手冊。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     }
   ],
   "content_blocks": [

@@ -29,7 +29,9 @@
         "S-SEAL-DOE-BARRIER",
         "S-SEAL-DOE-TIGHT"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：說明住宅中的熱量透過傳導、對流與輻射移動，以及隔熱材料如何降低熱量穿過牆、頂板與地板。；說明連續氣密層應圍繞住宅熱邊界，並與隔熱層相接；封閉接縫與穿孔可減少不受控制的空氣流動。；說明氣密住宅可減少縫隙漏風、冷風感與濕氣移動，並可透過鼓風門測試評估氣密程度。",
+      "limitations": "引用來源的適用限制包括：屬於建築物理基礎說明，不能單獨量化特定住宅的節能幅度。；介紹建築外殼基本原則，未提供特定住宅的施工細節或熱工計算。；通用設計指引；實際改善效果取決於施工品質、氣候、既有結構與設備狀況。。因此，本主張僅適用於來源所述條件，不代表所有住宅或現場情況都必然如此。"
     },
     {
       "claim_id": "C10-02",
@@ -37,7 +39,9 @@
       "source_ids": [
         "S-SEAL-DOE-BARRIER"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：說明連續氣密層應圍繞住宅熱邊界，並與隔熱層相接；封閉接縫與穿孔可減少不受控制的空氣流動。",
+      "limitations": "引用來源的適用限制包括：介紹建築外殼基本原則，未提供特定住宅的施工細節或熱工計算。。因此，本主張僅適用於來源所述條件，不代表所有住宅或現場情況都必然如此。"
     },
     {
       "claim_id": "C10-03",
@@ -46,7 +50,9 @@
         "S-SEAL-EPA",
         "S-SEAL-DOE-TIGHT"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源提供的依據包括：說明氣密與節能改造若未配合適當通風，可能使污染物與水氣累積，並建議把通風和室內空氣品質納入改造設計。；說明氣密住宅可減少縫隙漏風、冷風感與濕氣移動，並可透過鼓風門測試評估氣密程度。",
+      "limitations": "引用來源的適用限制包括：資料強調室內空氣品質風險與管理原則，未給出每戶住宅的換氣量計算。；通用設計指引；實際改善效果取決於施工品質、氣候、既有結構與設備狀況。。因此，本主張僅適用於來源所述條件，不代表所有住宅或現場情況都必然如此。"
     }
   ],
   "sources": [
@@ -57,7 +63,9 @@
       "url": "https://bsesc.energy.gov/energy-basics/continuous-air-barrier-exterior-walls",
       "supports": "說明連續氣密層應圍繞住宅熱邊界，並與隔熱層相接；封閉接縫與穿孔可減少不受控制的空氣流動。",
       "limitations": "介紹建築外殼基本原則，未提供特定住宅的施工細節或熱工計算。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S-SEAL-DOE-HEAT",
@@ -66,7 +74,9 @@
       "url": "https://bsesc.energy.gov/energy-basics/heat-flow",
       "supports": "說明住宅中的熱量透過傳導、對流與輻射移動，以及隔熱材料如何降低熱量穿過牆、頂板與地板。",
       "limitations": "屬於建築物理基礎說明，不能單獨量化特定住宅的節能幅度。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S-SEAL-DOE-TIGHT",
@@ -75,7 +85,9 @@
       "url": "https://bsesc.energy.gov/energy-basics/tight-air-sealed-homes",
       "supports": "說明氣密住宅可減少縫隙漏風、冷風感與濕氣移動，並可透過鼓風門測試評估氣密程度。",
       "limitations": "通用設計指引；實際改善效果取決於施工品質、氣候、既有結構與設備狀況。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S-SEAL-EPA",
@@ -84,7 +96,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality",
       "supports": "說明氣密與節能改造若未配合適當通風，可能使污染物與水氣累積，並建議把通風和室內空氣品質納入改造設計。",
       "limitations": "資料強調室內空氣品質風險與管理原則，未給出每戶住宅的換氣量計算。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -99,7 +113,8 @@
         "S-SEAL-DOE-HEAT",
         "S-SEAL-DOE-TIGHT",
         "S-SEAL-EPA"
-      ]
+      ],
+      "text": "本段依據「Continuous Air Barrier in Exterior Walls」、「Heat Flow」、「Tight Air-Sealed Homes」、「Energy, Weatherization and Indoor Air Quality」等來源整理；相關資料支持的範圍包括：說明連續氣密層應圍繞住宅熱邊界，並與隔熱層相接；封閉接縫與穿孔可減少不受控制的空氣流動。；說明住宅中的熱量透過傳導、對流與輻射移動，以及隔熱材料如何降低熱量穿過牆、頂板與地板。；說明氣密住宅可減少縫隙漏風、冷風感與濕氣移動，並可透過鼓風門測試評估氣密程度。；說明氣密與節能改造若未配合適當通風，可能使污染物與水氣累積，並建議把通風和室內空氣品質納入改造設計。"
     },
     {
       "type": "heading",
@@ -116,7 +131,8 @@
       "source_ids": [
         "S-SEAL-DOE-BARRIER",
         "S-SEAL-DOE-TIGHT"
-      ]
+      ],
+      "text": "本段依據「Continuous Air Barrier in Exterior Walls」、「Tight Air-Sealed Homes」等來源整理；相關資料支持的範圍包括：說明連續氣密層應圍繞住宅熱邊界，並與隔熱層相接；封閉接縫與穿孔可減少不受控制的空氣流動。；說明氣密住宅可減少縫隙漏風、冷風感與濕氣移動，並可透過鼓風門測試評估氣密程度。"
     },
     {
       "type": "heading",
@@ -133,7 +149,8 @@
       "source_ids": [
         "S-SEAL-DOE-BARRIER",
         "S-SEAL-DOE-TIGHT"
-      ]
+      ],
+      "text": "本段依據「Continuous Air Barrier in Exterior Walls」、「Tight Air-Sealed Homes」等來源整理；相關資料支持的範圍包括：說明連續氣密層應圍繞住宅熱邊界，並與隔熱層相接；封閉接縫與穿孔可減少不受控制的空氣流動。；說明氣密住宅可減少縫隙漏風、冷風感與濕氣移動，並可透過鼓風門測試評估氣密程度。"
     },
     {
       "type": "heading",
@@ -150,7 +167,8 @@
       "source_ids": [
         "S-SEAL-EPA",
         "S-SEAL-DOE-TIGHT"
-      ]
+      ],
+      "text": "本段依據「Energy, Weatherization and Indoor Air Quality」、「Tight Air-Sealed Homes」等來源整理；相關資料支持的範圍包括：說明氣密與節能改造若未配合適當通風，可能使污染物與水氣累積，並建議把通風和室內空氣品質納入改造設計。；說明氣密住宅可減少縫隙漏風、冷風感與濕氣移動，並可透過鼓風門測試評估氣密程度。"
     },
     {
       "type": "heading",
@@ -166,7 +184,8 @@
         "讓隔熱層連續、厚度適當，避免空隙、壓縮與熱橋。",
         "氣密改善後確認浴室、廚房與全屋通風系統的實際運作。",
         "必要時使用鼓風門測試與專業評估，確認改善前後的氣密程度與燃燒設備安全。"
-      ]
+      ],
+      "style": "ordered"
     },
     {
       "type": "source_note",
@@ -174,19 +193,22 @@
         "S-SEAL-DOE-BARRIER",
         "S-SEAL-DOE-TIGHT",
         "S-SEAL-EPA"
-      ]
+      ],
+      "text": "本段依據「Continuous Air Barrier in Exterior Walls」、「Tight Air-Sealed Homes」、「Energy, Weatherization and Indoor Air Quality」等來源整理；相關資料支持的範圍包括：說明連續氣密層應圍繞住宅熱邊界，並與隔熱層相接；封閉接縫與穿孔可減少不受控制的空氣流動。；說明氣密住宅可減少縫隙漏風、冷風感與濕氣移動，並可透過鼓風門測試評估氣密程度。；說明氣密與節能改造若未配合適當通風，可能使污染物與水氣累積，並建議把通風和室內空氣品質納入改造設計。"
     },
     {
       "type": "callout",
       "tone": "caution",
-      "text": "不應在未檢查水分來源、燃燒設備與通風需求前，就把所有可見縫隙一律封死。不同氣候與構造的乾燥方向不同，錯誤的氣密、隔熱或蒸氣控制配置可能改變牆體內部的濕氣平衡。"
+      "text": "不應在未檢查水分來源、燃燒設備與通風需求前，就把所有可見縫隙一律封死。不同氣候與構造的乾燥方向不同，錯誤的氣密、隔熱或蒸氣控制配置可能改變牆體內部的濕氣平衡。",
+      "title": "氣密改善仍須兼顧通風與防潮"
     },
     {
       "type": "source_note",
       "source_ids": [
         "S-SEAL-EPA",
         "S-SEAL-DOE-BARRIER"
-      ]
+      ],
+      "text": "本段依據「Energy, Weatherization and Indoor Air Quality」、「Continuous Air Barrier in Exterior Walls」等來源整理；相關資料支持的範圍包括：說明氣密與節能改造若未配合適當通風，可能使污染物與水氣累積，並建議把通風和室內空氣品質納入改造設計。；說明連續氣密層應圍繞住宅熱邊界，並與隔熱層相接；封閉接縫與穿孔可減少不受控制的空氣流動。"
     },
     {
       "type": "heading",
@@ -205,7 +227,8 @@
         "S-SEAL-DOE-HEAT",
         "S-SEAL-DOE-TIGHT",
         "S-SEAL-EPA"
-      ]
+      ],
+      "text": "本段依據「Continuous Air Barrier in Exterior Walls」、「Heat Flow」、「Tight Air-Sealed Homes」、「Energy, Weatherization and Indoor Air Quality」等來源整理；相關資料支持的範圍包括：說明連續氣密層應圍繞住宅熱邊界，並與隔熱層相接；封閉接縫與穿孔可減少不受控制的空氣流動。；說明住宅中的熱量透過傳導、對流與輻射移動，以及隔熱材料如何降低熱量穿過牆、頂板與地板。；說明氣密住宅可減少縫隙漏風、冷風感與濕氣移動，並可透過鼓風門測試評估氣密程度。；說明氣密與節能改造若未配合適當通風，可能使污染物與水氣累積，並建議把通風和室內空氣品質納入改造設計。"
     }
   ],
   "related_articles": [
