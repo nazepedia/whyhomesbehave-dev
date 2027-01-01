@@ -1,8 +1,8 @@
 {
-  "content_id": "whb-zh-what-is-the-relationship-between-relative-humidity-and-condensation-risk",
+  "content_id": "whb-cond-relative-humidity-risk-01",
   "locale": "zh-TW",
   "slug": "what-is-the-relationship-between-relative-humidity-and-condensation-risk",
-  "translation_of": "whb-zh-what-is-the-relationship-between-relative-humidity-and-condensation-risk",
+  "translation_of": "whb-cond-relative-humidity-risk-01",
   "topic_id": "condensation",
   "seo_title": "相對濕度與結露風險有什麼關係？從露點和表面溫度理解",
   "meta_description": "相對濕度越高通常代表空氣越接近飽和，但結露仍要看表面溫度是否低於露點。相同濕度百分比在不同溫度下不代表相同水氣量。",

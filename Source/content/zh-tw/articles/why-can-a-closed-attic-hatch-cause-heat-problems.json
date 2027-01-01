@@ -261,26 +261,12 @@
     }
   ],
   "related_articles": [
-    {
-      "slug": "what-is-the-role-of-air-sealing-in-heat-control",
-      "title": "氣密在熱控制中扮演什麼角色？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "what-is-the-difference-between-a-vented-and-unvented-attic",
-      "title": "通風閣樓與不通風閣樓有什麼不同？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "why-can-an-upstairs-bedroom-be-hotter-at-night",
-      "title": "為什麼樓上臥室晚上比較熱？",
-      "topic_id": "heat-airflow"
-    }
+    "what-is-the-role-of-air-sealing-in-heat-control",
+    "what-is-the-difference-between-a-vented-and-unvented-attic",
+    "why-can-an-upstairs-bedroom-be-hotter-at-night"
   ],
   "related_topic_ids": [
-    "attics-roofs",
-    "building-envelope",
-    "moisture-condensation"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }

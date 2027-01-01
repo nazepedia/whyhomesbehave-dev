@@ -339,9 +339,7 @@
     "what-is-the-stack-effect-in-a-multi-story-house"
   ],
   "related_topic_ids": [
-    "building-envelope",
-    "moisture-ventilation",
-    "climate-adaptation"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }

@@ -280,9 +280,7 @@
     "what-is-the-difference-between-conduction-convection-and-radiation-in-a-house"
   ],
   "related_topic_ids": [
-    "building-envelope",
-    "climate-adaptation",
-    "building-physics-basics"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }

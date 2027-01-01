@@ -283,32 +283,13 @@
     }
   ],
   "related_articles": [
-    {
-      "slug": "what-is-the-role-of-air-sealing-in-heat-control",
-      "title": "氣密在熱控制中扮演什麼角色？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "how-does-wind-affect-heat-loss-from-a-house",
-      "title": "風如何影響住宅的熱損失？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "how-does-solar-gain-through-windows-affect-room-temperature",
-      "title": "窗戶日照得熱如何影響房間溫度？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "how-does-a-ceiling-fan-change-perceived-temperature",
-      "title": "吊扇如何改變體感溫度？",
-      "topic_id": "heat-airflow"
-    }
+    "what-is-the-role-of-air-sealing-in-heat-control",
+    "how-does-wind-affect-heat-loss-from-a-house",
+    "how-does-solar-gain-through-windows-affect-room-temperature",
+    "how-does-a-ceiling-fan-change-perceived-temperature"
   ],
   "related_topic_ids": [
-    "thermal-comfort",
-    "building-envelope",
-    "windows-glazing",
-    "moisture-condensation"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }

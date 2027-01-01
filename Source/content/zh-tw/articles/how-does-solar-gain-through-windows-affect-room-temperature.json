@@ -284,26 +284,12 @@
     }
   ],
   "related_articles": [
-    {
-      "slug": "why-can-an-upstairs-bedroom-be-hotter-at-night",
-      "title": "為什麼樓上臥室晚上比較熱？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "why-can-a-house-with-good-insulation-still-feel-cold",
-      "title": "為什麼隔熱良好的房子還是感覺冷？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "how-does-a-ceiling-fan-change-perceived-temperature",
-      "title": "吊扇如何改變體感溫度？",
-      "topic_id": "heat-airflow"
-    }
+    "why-can-an-upstairs-bedroom-be-hotter-at-night",
+    "why-can-a-house-with-good-insulation-still-feel-cold",
+    "how-does-a-ceiling-fan-change-perceived-temperature"
   ],
   "related_topic_ids": [
-    "windows-glazing",
-    "thermal-comfort",
-    "building-envelope"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }

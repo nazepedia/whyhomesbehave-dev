@@ -277,27 +277,12 @@
     }
   ],
   "related_articles": [
-    {
-      "slug": "why-can-a-duct-in-an-unconditioned-space-lose-heat",
-      "title": "為什麼未調節空間的風管會損失熱量？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "why-can-a-closed-attic-hatch-cause-heat-problems",
-      "title": "為什麼閣樓檢修口沒關好會造成熱問題？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "why-can-an-upstairs-bedroom-be-hotter-at-night",
-      "title": "為什麼樓上臥室晚上比較熱？",
-      "topic_id": "heat-airflow"
-    }
+    "why-can-a-duct-in-an-unconditioned-space-lose-heat",
+    "why-can-a-closed-attic-hatch-cause-heat-problems",
+    "why-can-an-upstairs-bedroom-be-hotter-at-night"
   ],
   "related_topic_ids": [
-    "attics-roofs",
-    "moisture-condensation",
-    "building-envelope",
-    "hvac-ventilation"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }

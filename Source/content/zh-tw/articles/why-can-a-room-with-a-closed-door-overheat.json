@@ -374,9 +374,7 @@
     "what-is-the-stack-effect-in-a-multi-story-house"
   ],
   "related_topic_ids": [
-    "hvac-distribution",
-    "indoor-comfort",
-    "ventilation-iaq"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }

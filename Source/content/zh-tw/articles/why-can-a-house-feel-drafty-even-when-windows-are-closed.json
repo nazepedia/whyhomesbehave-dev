@@ -338,9 +338,7 @@
     "why-can-a-forced-air-system-create-uneven-temperatures"
   ],
   "related_topic_ids": [
-    "building-envelope",
-    "indoor-comfort",
-    "ventilation-iaq"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }
