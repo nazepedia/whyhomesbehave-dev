@@ -267,26 +267,12 @@
     }
   ],
   "related_articles": [
-    {
-      "slug": "what-is-the-role-of-air-sealing-in-heat-control",
-      "title": "氣密在熱控制中扮演什麼角色？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "why-can-a-house-with-good-insulation-still-feel-cold",
-      "title": "為什麼隔熱良好的房子還是感覺冷？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "why-can-a-duct-in-an-unconditioned-space-lose-heat",
-      "title": "為什麼未調節空間的風管會損失熱量？",
-      "topic_id": "heat-airflow"
-    }
+    "what-is-the-role-of-air-sealing-in-heat-control",
+    "why-can-a-house-with-good-insulation-still-feel-cold",
+    "why-can-a-duct-in-an-unconditioned-space-lose-heat"
   ],
   "related_topic_ids": [
-    "moisture-condensation",
-    "building-envelope",
-    "thermal-comfort"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }
