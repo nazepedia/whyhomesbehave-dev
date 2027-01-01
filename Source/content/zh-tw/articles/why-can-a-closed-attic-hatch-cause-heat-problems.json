@@ -4,7 +4,6 @@
   "slug": "why-can-a-closed-attic-hatch-cause-heat-problems",
   "translation_of": "whb-why-can-a-closed-attic-hatch-cause-heat-problems",
   "topic_id": "heat-airflow",
-  "risk_level": "YELLOW",
   "seo_title": "為什麼閣樓檢修口沒關好會造成熱問題？熱繞道解析｜住宅現象研究室",
   "meta_description": "說明為何閣樓檢修口或摺疊樓梯門即使看起來已關上，只要缺乏氣密條、壓扣或背板隔熱，仍會造成熱傳導弱點、煙囪效應漏氣與冬季閣樓冷凝風險。",
   "h1": "為什麼閣樓檢修口沒關好會造成熱問題？",
@@ -26,108 +25,104 @@
   "claims": [
     {
       "claim_id": "CLM-01",
-      "statement": "即使在視覺上已關閉的閣樓檢修口，只要蓋板未配置足夠隔熱層或缺少氣密條與壓緊扣件，仍會形成局部熱橋與空氣滲漏繞道（thermal bypass）。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-02"
-      ]
+      ],
+      "text": "即使在視覺上已關閉的閣樓檢修口，只要蓋板未配置足夠隔熱層或缺少氣密條與壓緊扣件，仍會形成局部熱橋與空氣滲漏繞道（thermal bypass）。",
+      "supports": "來源 「Building America Solution Center」、「U.S. Department of Energy — Energy Saver」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CLM-02",
-      "statement": "位於高處天花板平面上的縫隙受到煙囪效應等向上壓差驅動時，空氣對流漏氣所帶動的熱損失可能遠高於同等面積薄木板單純的傳導熱損失。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-04"
-      ]
+      ],
+      "text": "位於高處天花板平面上的縫隙受到煙囪效應等向上壓差驅動時，空氣對流漏氣所帶動的熱損失可能遠高於同等面積薄木板單純的傳導熱損失。",
+      "supports": "來源 「Building America Solution Center」、「Office of Energy Efficiency — Keeping the Heat In」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CLM-03",
-      "statement": "檢修口密封不良在夏季可能導致高溫閣樓空氣、灰塵或濕氣在壓差下進入上層空間，冬季則加快暖空氣向外流失並造成天花板周邊冷熱不均。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-02",
         "SRC-03"
-      ]
+      ],
+      "text": "檢修口密封不良在夏季可能導致高溫閣樓空氣、灰塵或濕氣在壓差下進入上層空間，冬季則加快暖空氣向外流失並造成天花板周邊冷熱不均。",
+      "supports": "來源 「U.S. Department of Energy — Energy Saver」、「ENERGY STAR — Home Sealing, Insulation & Ducts Guidance」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CLM-04",
-      "statement": "當寒冷季節中較暖且含濕的室內空氣透過檢修口縫隙持續湧入未調節冷閣樓時，水氣可能在較冷的屋面板或木構件表面凝結甚至結霜，提高受潮與黴菌風險。",
       "risk_level": "YELLOW",
       "source_ids": [
         "SRC-01",
         "SRC-04"
-      ]
+      ],
+      "text": "當寒冷季節中較暖且含濕的室內空氣透過檢修口縫隙持續湧入未調節冷閣樓時，水氣可能在較冷的屋面板或木構件表面凝結甚至結霜，提高受潮與黴菌風險。",
+      "supports": "來源 「Building America Solution Center」、「Office of Energy Efficiency — Keeping the Heat In」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CLM-05",
-      "statement": "對閣樓檢修口或摺疊樓梯加裝氣密條與隔熱蓋罩時，須留意機械開閉行程、載重與安全進出，以及與鄰近電線或非 IC 級嵌入式燈具之間的散熱間距。",
       "risk_level": "YELLOW",
       "source_ids": [
         "SRC-01",
         "SRC-03"
-      ]
+      ],
+      "text": "對閣樓檢修口或摺疊樓梯加裝氣密條與隔熱蓋罩時，須留意機械開閉行程、載重與安全進出，以及與鄰近電線或非 IC 級嵌入式燈具之間的散熱間距。",
+      "supports": "來源 「Building America Solution Center」、「ENERGY STAR — Home Sealing, Insulation & Ducts Guidance」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
     {
       "source_id": "SRC-01",
       "title": "Building America Solution Center",
-      "organization": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
       "url": "https://basc.pnnl.gov/",
       "source_type": "national_laboratory",
       "supports": "支持閣樓檢修口與摺疊樓梯作為主要熱邊界破口的構造解析，包括氣密條、壓扣固定、背板隔熱、冬季冷凝風險及燈具安全間距原則。",
       "limitations": "聚焦北美常見輕型木構住宅閣樓檢修口細節，對於混凝土樓板天窗檢修孔或不同防火等級門蓋需搭配在地法規審視。",
-      "claim_ids": [
-        "CLM-01",
-        "CLM-02",
-        "CLM-04",
-        "CLM-05"
-      ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
+      "published_at": ""
     },
     {
       "source_id": "SRC-02",
       "title": "U.S. Department of Energy — Energy Saver",
-      "organization": "美國能源部（U.S. Department of Energy, DOE）",
       "url": "https://www.energy.gov/energysaver",
       "source_type": "government_agency",
       "supports": "支持閣樓開口漏氣對住宅上下層溫度與暖冷氣耗能的影響，以及氣密與隔熱必須覆蓋整個邊界的基本原則。",
       "limitations": "為一般科普與改善指導，未針對特定單一蓋板漏氣量做定量承諾，實際熱損幅度視溫差與整體外殼漏氣比例而定。",
-      "claim_ids": [
-        "CLM-01",
-        "CLM-03"
-      ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "美國能源部（U.S. Department of Energy, DOE）",
+      "published_at": ""
     },
     {
       "source_id": "SRC-03",
       "title": "ENERGY STAR — Home Sealing, Insulation & Ducts Guidance",
-      "organization": "美國環保署／能源部（U.S. EPA / DOE ENERGY STAR）",
       "url": "https://www.energystar.gov/",
       "source_type": "government_agency",
       "supports": "支持檢查並密封閣樓檢修口作為住宅「密封與隔熱」關鍵步驟之一，以及施工時注意安全與周邊設備清除障礙的原則。",
       "limitations": "重點著眼美國住宅節能改造指南，不取代現場專業評估或消防防火分區要求。",
-      "claim_ids": [
-        "CLM-03",
-        "CLM-05"
-      ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "美國環保署／能源部（U.S. EPA / DOE ENERGY STAR）",
+      "published_at": ""
     },
     {
       "source_id": "SRC-04",
       "title": "Office of Energy Efficiency — Keeping the Heat In",
-      "organization": "加拿大自然資源部（Natural Resources Canada, NRCan）",
       "url": "https://natural-resources.canada.ca/energy-efficiency",
       "source_type": "government_agency",
       "supports": "支持天花板平面空氣滲漏在煙囪效應下造成不成比例的熱損失，以及暖濕空氣逸入冷閣樓引發結露與結霜的物理機制。",
       "limitations": "原指南以寒冷氣候區冬季條件為核心背景，在亞熱帶高濕夏季時應轉而留意熱空氣與灰塵向下影響或冷凝位置差異。",
-      "claim_ids": [
-        "CLM-02",
-        "CLM-04"
-      ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "加拿大自然資源部（Natural Resources Canada, NRCan）",
+      "published_at": ""
     }
   ],
   "content_blocks": [
