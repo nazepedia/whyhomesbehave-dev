@@ -1,0 +1,276 @@
+{
+  "content_id": "whb-why-can-a-duct-in-an-unconditioned-space-lose-heat",
+  "locale": "en-US",
+  "slug": "why-can-a-duct-in-an-unconditioned-space-lose-heat",
+  "translation_of": "whb-why-can-a-duct-in-an-unconditioned-space-lose-heat",
+  "topic_id": "heat-airflow",
+  "seo_title": "Why Do Ducts Lose Heat in Unconditioned Spaces? Conduction and Air Leakage | Why Homes Behave",
+  "meta_description": "Explores how HVAC ducts located in unconditioned areas such as attics, garages, or crawl spaces lose heat through conduction, supply and return leakage, and system pressure imbalances, potentially leading to condensation and indoor-air-quality risks.",
+  "h1": "Why Do Ducts Lose Heat in Unconditioned Spaces?",
+  "dek": "When conditioned air passes through an attic, garage, or crawl space without temperature and humidity control, ducts are exposed to large temperature and pressure differences. Actual heat loss depends on insulation quality, joint airtightness, duct length, and pressure balance.",
+  "answer_first": "Temperatures in unconditioned spaces, such as vented attics, garages, or crawl spaces, are often much more extreme than indoors. Ducts therefore lose heat (or gain unwanted heat in summer) through two main pathways: conductive heat transfer through the duct wall and its insulation, and supply or return air leakage caused by aged or damaged joints. An imbalance in leakage can also change pressure inside the home and draw in additional outdoor air. In summer, condensation may form on cold ducts, creating indoor-air-quality concerns. Severity depends on duct sealing, insulation level, duct length, and the climate-related temperature difference.",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "Because conditioned air inside ducts in unconditioned spaces may be much warmer or cooler than the surrounding environment, conductive heat loss (or summer heat gain) occurs even when the ducts are fully airtight. The amount depends on surface area, insulation thermal resistance, and temperature difference.",
+      "supports": "The sources “U.S. Department of Energy—Energy Saver” and “ASHRAE Handbook—Fundamentals” cover the principles and practical topics relevant to this claim and provide a basis for general explanation; the scope of support is limited to the sources' actual content.",
+      "limitations": "The sources provide general principles, guidance, or information about specific scenarios; they do not include on-site inspections or measurements of the particular home discussed here. Actual results depend on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "Leaking supply ducts discharge already heated or cooled air directly into unconditioned spaces, while leaking return ducts draw unconditioned air—which may be hot, cold, dusty, or humid—into the system.",
+      "supports": "The sources “ENERGY STAR—Home Sealing, Insulation & Ducts Guidance” and “Building America Solution Center” cover the principles and practical topics relevant to this claim and provide a basis for general explanation; the scope of support is limited to the sources' actual content.",
+      "limitations": "The sources provide general principles, guidance, or information about specific scenarios; they do not include on-site inspections or measurements of the particular home discussed here. Actual results depend on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ],
+      "text": "When supply-side and return-side leakage rates are unequal, pressure imbalances—positive or negative—can develop inside the building, forcing additional outdoor or unconditioned air through gaps in the building enclosure.",
+      "supports": "The sources “Building America Solution Center” and “ASHRAE Handbook—Fundamentals” cover the principles and practical topics relevant to this claim and provide a basis for general explanation; the scope of support is limited to the sources' actual content.",
+      "limitations": "The sources provide general principles, guidance, or information about specific scenarios; they do not include on-site inspections or measurements of the particular home discussed here. Actual results depend on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "When air-conditioning ducts pass through humid, unconditioned spaces in summer, damaged or compressed exterior insulation or a discontinuous vapor retarder may allow the cold surface to fall below the dew point and condense moisture, leading to dripping, damp building materials, and mold risk.",
+      "supports": "The sources “ENERGY STAR—Home Sealing, Insulation & Ducts Guidance” and “Building America Solution Center” cover the principles and practical topics relevant to this claim and provide a basis for general explanation; the scope of support is limited to the sources' actual content.",
+      "limitations": "The sources provide general principles, guidance, or information about specific scenarios; they do not include on-site inspections or measurements of the particular home discussed here. Actual results depend on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "If return ducts in garages, attics, or crawl spaces leak, they not only increase energy use but may also draw dust, odors, insulation fibers, or garage exhaust into living spaces, affecting indoor air quality and safety.",
+      "supports": "The sources “ENERGY STAR—Home Sealing, Insulation & Ducts Guidance” and “Building America Solution Center” cover the principles and practical topics relevant to this claim and provide a basis for general explanation; the scope of support is limited to the sources' actual content.",
+      "limitations": "The sources provide general principles, guidance, or information about specific scenarios; they do not include on-site inspections or measurements of the particular home discussed here. Actual results depend on the building assembly, materials, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "U.S. Department of Energy — Energy Saver",
+      "url": "https://www.energy.gov/energysaver",
+      "source_type": "government_agency",
+      "supports": "Supports general physical concepts concerning heat loss and air leakage from ducts in attics and below-grade spaces, and the importance of sealing and insulation for duct-system efficiency.",
+      "limitations": "Provides principles for residential buildings and does not estimate a definitive loss percentage for a particular home age or duct-system size.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": "",
+      "claim_ids": [
+        "CLM-01"
+      ]
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "ENERGY STAR — Home Sealing, Insulation & Ducts Guidance",
+      "url": "https://www.energystar.gov/",
+      "source_type": "government_agency",
+      "supports": "Supports explanations of how duct leakage may reduce comfort, waste energy, create pressure imbalances, and draw in dust and potentially contaminated air.",
+      "limitations": "Primarily based on common U.S. homes with central duct systems. The same duct-leakage patterns do not apply to ductless split systems, although refrigerant-line insulation and condensation still require attention.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency / U.S. Department of Energy (ENERGY STAR)",
+      "published_at": "",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-04",
+        "CLM-05"
+      ]
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Building America Solution Center",
+      "url": "https://basc.pnnl.gov/",
+      "source_type": "national_laboratory",
+      "supports": "Supports the distinction between supply and return leakage, additional infiltration driven by pressure imbalance, vapor-retarder continuity and condensation risks, and the design concept of locating ducts within conditioned space.",
+      "limitations": "The guidance relates to North American climate zones and building-code recommendations. On-site inspection and retrofit work must also account for local regulations and the actual space available in the system.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory / U.S. Department of Energy (PNNL / DOE)",
+      "published_at": "",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ]
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_standard",
+      "supports": "Supports engineering theory concerning conductive heat transfer and convection in ducts, airflow pressure losses, and system pressure balance.",
+      "limitations": "The engineering handbook focuses on idealized and standardized calculation frameworks. The effects of aged tape, kinked flexible ducts, and installation defects must be established through on-site testing.",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "published_at": "",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-03"
+      ]
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-is-unconditioned-space",
+      "text": "What Is an “Unconditioned Space”? The Greater the Temperature Difference, the Greater the Loss"
+    },
+    {
+      "type": "paragraph",
+      "text": "An “unconditioned space” is an area outside the heating and cooling control zone, usually beyond the primary thermal boundary. Examples include vented attics, garages, unconditioned storage areas, and vented crawl spaces. During seasons with extreme weather, temperatures in these spaces may be far from the human comfort range: a vented attic can become extremely hot on a summer afternoon, while a crawl space or attic may approach outdoor temperatures on a cold winter night."
+    },
+    {
+      "type": "paragraph",
+      "text": "When ducts carrying freshly heated or cooled air pass through these spaces, a large temperature difference develops between the air inside and the surrounding environment. Heat naturally flows from higher to lower temperatures: in winter, heating energy escapes outward; in summer, the cold ducts continuously absorb heat from the attic. This is very different from running ducts inside a ceiling cavity within the conditioned living space."
+    },
+    {
+      "type": "source_note",
+      "text": "The explanation of how temperature differences in unconditioned spaces drive heat transfer in this section draws on the following sources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "conduction-vs-leakage",
+      "text": "Two Paths of Duct Heat Loss: Conduction Through the Duct Wall and Air Leakage at Joints"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many people assume that wrapping ducts in shiny insulation prevents all heat loss. In fact, duct heat loss mainly involves two mechanisms: conduction and leakage. Even when joints are completely airtight, heat still slowly passes through the duct wall and insulation. The longer the duct, the thinner or more compressed the insulation, and the greater the temperature difference, the greater the conductive loss."
+    },
+    {
+      "type": "paragraph",
+      "text": "Another pathway, often with a more immediate impact, is air leakage. Ducts operate under pressure: supply ducts are under positive pressure, so failed joints, loose clamps, or damaged flexible ducts can discharge conditioned air directly into the attic. Return ducts are under negative pressure; holes or poorly sealed joints can continuously draw unconditioned air into the air handler and indoor circulation, forcing the system to handle additional heat and moisture loads."
+    },
+    {
+      "type": "table",
+      "caption": "Main Heat-Loss Pathways and Related Effects for Ducts in Unconditioned Spaces",
+      "headers": [
+        "Loss Mechanism",
+        "Airflow / Heat-Flow Direction",
+        "Common Causes",
+        "Main Consequences"
+      ],
+      "rows": [
+        [
+          "Conductive heat transfer through the duct wall",
+          "Heat flows outward in winter; heat flows inward in summer",
+          "Insufficient duct insulation R-value, excessive duct length, or compressed insulation",
+          "Supply-air temperature at the registers deviates from the target, and HVAC run time increases"
+        ],
+        [
+          "Supply-duct leakage (positive pressure)",
+          "Conditioned air leaks into an unconditioned space",
+          "Loose connections, deteriorated tape, and unsealed air-handler or branch connections",
+          "Direct loss of heating or cooling capacity; may also create slight negative pressure in the living area"
+        ],
+        [
+          "Return-duct leakage (negative pressure)",
+          "Unconditioned air is drawn into the return system",
+          "Gaps in the return plenum, unsealed access panels, and damaged ducts at wall penetrations",
+          "Increases heat and moisture loads and may introduce dust, odors, or contaminants"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "The explanation and comparison table in this section on conduction through duct walls and the differences between supply and return leakage draw on the following sources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pressure-imbalance-and-condensation",
+      "text": "More Than Energy Waste: Pressure Imbalances and Condensation"
+    },
+    {
+      "type": "paragraph",
+      "text": "When supply and return leakage are unbalanced, subtle pressure imbalances develop in the home. For example, if more supply air leaks out than the return system removes from the living area, the home tends toward negative pressure. This can pull outdoor air, heat or cold, and moisture through gaps around doors and windows, electrical outlets, or attic hatches. Conversely, greater return-side leakage may create positive pressure, pushing indoor humid air into wall and ceiling cavities."
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition, during hot, humid summers, the air inside cooling ducts is very cold. If the exterior insulation is damaged, joints are not sealed tightly, or the vapor retarder is discontinuous, warm, humid air in the surrounding unconditioned space may condense into droplets when it contacts the cold duct wall or metal fittings. This condensate can soak the insulation and further reduce its effectiveness, or drip onto ceilings and cause stains or mold growth."
+    },
+    {
+      "type": "source_note",
+      "text": "The explanation of pressure imbalances caused by system leakage and condensation risks on cold ducts in this section draws on the following sources.",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "What If the Ducts Are Inside Conditioned Space?",
+      "text": "When ducts and air-handling equipment can be located inside the thermal and air-control boundaries—for example, in some properly designed ceiling cavities or unvented attics—the temperature difference across the duct wall is greatly reduced. Even if minor conduction or leakage occurs, most of the energy remains within the indoor space rather than being lost outdoors. However, residential assemblies vary, and relocating ducts is not straightforward in every existing building."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Indoor Air Quality and On-Site Inspection Safety",
+      "text": "If return ducts passing through a garage, attic, or crawl space leak, they may draw dust, insulation fibers, musty odors, or vehicle exhaust from the garage into living areas, affecting indoor air quality and potentially safety. Inspecting attic ducts also involves risks from hot, confined conditions, unsafe walking surfaces, dust, and electrical wiring. Ordinary plastic tape is not suitable for long-term duct sealing. A qualified HVAC professional should use purpose-made sealing materials and instruments to test for leakage."
+    },
+    {
+      "type": "source_note",
+      "text": "The principles concerning duct location, indoor-air-quality risks, and avoiding improper installation in this section draw on the following sources.",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-the-difference-between-a-vented-and-unvented-attic",
+    "what-is-the-role-of-air-sealing-in-heat-control",
+    "why-can-an-upstairs-bedroom-be-hotter-at-night"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}
