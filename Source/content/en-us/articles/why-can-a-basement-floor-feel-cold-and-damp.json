@@ -1,0 +1,260 @@
+{
+  "content_id": "why-can-a-basement-floor-feel-cold-and-damp",
+  "locale": "en-US",
+  "slug": "why-can-a-basement-floor-feel-cold-and-damp",
+  "translation_of": "why-can-a-basement-floor-feel-cold-and-damp",
+  "topic_id": "moisture",
+  "seo_title": "Why Does a Basement Floor Feel Cold and Damp? Causes and How to Assess Them",
+  "meta_description": "A basement concrete floor may feel cold because it is in contact with the soil. Dampness may result from capillary uptake, groundwater, or condensation on a cold surface; the season and location of moisture marks can help distinguish these causes.",
+  "h1": "Why Does a Basement Floor Feel Both Cold and Damp?",
+  "dek": "Coldness and dampness on a basement floor may arise from different physical mechanisms. A damp sensation should not automatically be equated with a water leak.",
+  "answer_first": "A cold floor is often related to concrete being in contact with the ground and having insufficient insulation. Dampness may be caused by groundwater, capillary action, or humid air condensing on a cold surface.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "A basement concrete floor is in contact with the ground. Without adequate thermal separation, its surface temperature may be lower than the indoor air temperature, making it noticeably cold underfoot.",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The source “Insulating Existing Slabs” covers the principles and practical issues relevant to this claim and can serve as general supporting guidance; the scope of support is limited to the source's actual content.",
+      "limitations": "The source does not include an on-site inspection or measurements of the specific home discussed here. Actual results must be evaluated based on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C02",
+      "text": "A floor that looks or feels damp may be affected by groundwater moving through concrete pores by capillary action, or by humid air condensing after contacting a cold floor. These are different phenomena.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The sources “Moisture in Basements: Causes and Solutions” and “Building Science Introduction—Moisture Flow” cover the principles and practical issues relevant to this claim and provide general supporting guidance; the scope of support is limited to the sources' actual content.",
+      "limitations": "The source does not include an on-site inspection or measurements of the specific home discussed here. Actual results must be evaluated based on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C03",
+      "text": "In summer, bringing warm, humid outdoor air into a cooler basement may cause moisture to condense on walls or floor surfaces.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The source “Moisture in Basements: Causes and Solutions” covers the principles and practical issues relevant to this claim and provides general supporting guidance; the scope of support is limited to the source's actual content.",
+      "limitations": "The source does not include an on-site inspection or measurements of the specific home discussed here. Actual results must be evaluated based on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C04",
+      "text": "A cold or damp-feeling floor alone does not prove that groundwater is leaking into the basement. Also observe standing water, the extent of dampness, seasonal changes, and exterior drainage conditions.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The sources “Moisture in Basements: Causes and Solutions” and “Building Science Introduction—Moisture Flow” cover the principles and practical issues relevant to this claim and provide general supporting guidance; the scope of support is limited to the sources' actual content.",
+      "limitations": "The source does not include an on-site inspection or measurements of the specific home discussed here. Actual results must be evaluated based on the building assembly, materials, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Moisture in basements: causes and solutions",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
+      "supports": "Explains that basement dampness may come from rainwater and groundwater, indoor activities, or humid outdoor air, and discusses capillary water uptake by concrete and condensation on cold surfaces in summer.",
+      "limitations": "The content is primarily based on residential conditions in Minnesota. Symptoms alone cannot establish the actual water-entry path in homes in other regions.",
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Insulating Existing Slabs",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/insulating-existing-slabs",
+      "supports": "Explains that uninsulated slabs can cause heat loss in cold climates and that adding suitable insulation and a floor system over an existing slab can improve comfort.",
+      "limitations": "The page focuses on slab-insulation concepts and does not provide one construction detail suitable for every basement. The actual approach requires confirming that the floor is dry and assessing the assembly conditions first.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "Distinguishes different moisture-transport mechanisms, including liquid-water flow, capillary action, moisture carried by air, and water-vapor diffusion.",
+      "limitations": "Provides general building-physics principles and cannot replace an on-site inspection of cracks, drainage, or waterproofing layers.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Basement floors are often closer to the soil temperature than floors above grade. Even when the indoor air is warm, the concrete surface may remain cool. When feet touch that surface, heat transfers from the body to the floor relatively quickly, creating a cold sensation. If the floor is also damp, the sensations of cold and wetness can easily be confused.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "The DOE's slab-insulation guidance notes that uninsulated slabs can affect indoor comfort in cold climates. Surface temperatures must still be evaluated based on the conditions of the individual home.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-does-not-have-one-cause",
+      "text": "A Cold Floor Does Not Necessarily Indicate a Leak"
+    },
+    {
+      "type": "paragraph",
+      "text": "Moisture can appear in a basement through different pathways. Liquid water may enter through cracks or joints; capillary action can draw water through pores in concrete or masonry; and water vapor in the air may condense into liquid water when it meets a cold surface below the dew point. These mechanisms can occur at the same time, but they require different responses.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "Resources from the University of Minnesota and DOE Building America describe common basement moisture sources and the four main moisture-transport mechanisms.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "seasonal-condensation",
+      "text": "Seasonal Conditions Can Change Moisture on the Floor Surface"
+    },
+    {
+      "type": "paragraph",
+      "text": "During warmer, more humid seasons, outdoor air entering a basement may cool and condense when it encounters a concrete floor or wall that remains cold. Conversely, if dampness results from continuous upward movement of moisture from the ground, simply keeping the windows closed may not solve the problem.",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "The source notes that humid outdoor air in summer may condense on cold basement surfaces. It also identifies other sources, including groundwater, indoor moisture, and capillary action.",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-observe",
+      "text": "What Clues Can You Look For First?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Whether dampness is concentrated near the base of walls, cracks, or pipe penetrations.",
+        "Whether standing water or water marks are more likely after rain or when the groundwater level rises.",
+        "Whether dampness occurs only during hot, humid seasons, after windows are opened, or while air conditioning is operating.",
+        "Whether there is white salt efflorescence, peeling floor coatings, musty carpet odors, or discoloration of wood."
+      ],
+      "claim_ids": [
+        "C02",
+        "C04"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "These clues can help distinguish possible moisture sources, but they are not sufficient on their own to diagnose building leaks or structural problems.",
+      "claim_ids": [
+        "C02",
+        "C04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "If standing water persists, walls show obvious water intrusion, or materials continue to deteriorate, the problem may go beyond cold surfaces. Identify the water source and drainage conditions, and seek an assessment from a building professional when necessary.",
+      "claim_ids": [
+        "C04"
+      ],
+      "title": "Caution"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "This is guidance on observation and assessment; the actual cause of water intrusion must still be determined from on-site conditions.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "Key Takeaways"
+    },
+    {
+      "type": "paragraph",
+      "text": "A cold and damp basement floor may be a thermal-comfort issue caused by low surface temperature, or it may involve capillary uptake, groundwater, or surface condensation. Identifying the moisture source before considering insulation, drainage, indoor moisture reduction, or ventilation adjustments is more reliable than simply increasing dehumidification or opening windows based on feel alone.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "The sources support the building-physics principles described in this section; actual outcomes are still affected by materials, construction, climate, and operating conditions.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-vapor-diffusion-through-concrete",
+    "why-can-a-wet-basement-wall-dry-slowly",
+    "how-does-relative-humidity-change-with-temperature"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}
