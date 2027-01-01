@@ -495,17 +495,20 @@ def indexable_url(base_url: str, robots: str, route: str) -> str:
 def seo_head_links(
     base_url: str, robots: str, locale_code: str, routes: dict[str, str] | None
 ) -> tuple[str, str, str]:
-    """Return canonical, hreflang and og:url markup for an indexable bilingual page."""
-    if not routes or set(routes) != {"en-US", "zh-TW"}:
+    """Return SEO alternates for every available locale when the required EN/ZH pair exists."""
+    if not routes or not {"en-US", "zh-TW"}.issubset(routes) or locale_code not in routes:
         return "", "", ""
     own = indexable_url(base_url, robots, routes[locale_code])
     if not own:
         return "", "", ""
     urls = {code: seo_url(base_url, route) for code, route in routes.items()}
+    ordered = [code for code in LOCALE_ORDER if code in urls]
+    ordered.extend(code for code in urls if code not in ordered)
     alternates = "\n  ".join(
-        f'<link rel="alternate" hreflang="{code}" href="{esc(url)}">'
-        for code, url in (("en-US", urls["en-US"]), ("zh-TW", urls["zh-TW"]), ("x-default", urls["en-US"]))
+        f'<link rel="alternate" hreflang="{code}" href="{esc(urls[code])}">'
+        for code in ordered
     )
+    alternates += "\n  " + f'<link rel="alternate" hreflang="x-default" href="{esc(urls["en-US"])}">'
     return (
         f'<link rel="canonical" href="{esc(own)}">',
         alternates,
@@ -1363,6 +1366,33 @@ def route_for_html_file(relative: Path) -> str | None:
     return "/" + "/".join(relative.parts[:-1]) + "/"
 
 
+LOCALE_DIRECTORY_CODES = {"zh-tw": "zh-TW", "ja": "ja", "ko": "ko"}
+LOCALE_ORDER = ("en-US", "zh-TW", "ja", "ko")
+LOCALE_HTML_LANG = {"en-US": "en-US", "zh-TW": "zh-Hant", "ja": "ja", "ko": "ko"}
+
+
+def locale_code_for_output(relative: Path) -> str:
+    """Resolve a generated path to its configured locale (English lives at the root)."""
+    if len(relative.parts) <= 1:
+        return "en-US"
+    return LOCALE_DIRECTORY_CODES.get(relative.parts[0].lower(), "en-US")
+
+
+def locale_relative_path(relative: Path, locale_code: str) -> Path:
+    """Strip a non-root locale directory so localized routes can be compared."""
+    return Path(*relative.parts[1:]) if locale_code != "en-US" else relative
+
+
+def locale_neutral_route(route: str, locale_code: str) -> str:
+    """Return the route shared by all language variants of the same page."""
+    if locale_code == "en-US":
+        return route
+    prefix = "/" + locale_code.lower()
+    if route in (prefix, prefix + "/"):
+        return "/"
+    return route[len(prefix):] if route.startswith(prefix + "/") else route
+
+
 def validate_deployment_tree(
     root: Path,
     expected_page_paths: set[Path],
@@ -1417,31 +1447,36 @@ def validate_deployment_tree(
     if not partial and html_paths != expected_page_paths:
         report("Deployment HTML page set does not match the generated page manifest")
 
-    english_paths = {path for path in html_paths if not path.parts or path.parts[0] != "zh-tw"}
-    chinese_paths = {
-        Path(*path.parts[1:])
-        for path in html_paths
-        if path.parts and path.parts[0] == "zh-tw"
-    }
-    if not partial and not english_paths:
-        report("English and Traditional Chinese HTML outputs are not a complete route-matched pair")
-    only_en = english_paths - chinese_paths
-    only_zh = chinese_paths - english_paths
+    locale_paths: dict[str, set[Path]] = {}
+    for path in html_paths:
+        code = locale_code_for_output(path)
+        locale_paths.setdefault(code, set()).add(locale_relative_path(path, code))
+    english_paths = locale_paths.get("en-US", set())
+    chinese_paths = locale_paths.get("zh-TW", set())
+    if not partial and (not english_paths or not chinese_paths):
+        report("Deployment must contain the required en-US and zh-TW route sets")
 
     def article_gap(path: Path) -> bool:
         return len(path.parts) >= 3 and path.parts[0] == "articles" and path.name == "index.html"
 
-    structural_gaps = [path for path in sorted(only_en | only_zh, key=lambda item: item.as_posix()) if not article_gap(path) and not partial]
-    if structural_gaps:
-        report(
-            "English and Traditional Chinese HTML outputs are not a complete route-matched pair: "
-            + ", ".join(path.as_posix() for path in structural_gaps)
-        )
+    if not partial:
+        for code, localized_paths in locale_paths.items():
+            if code == "en-US":
+                continue
+            gaps = [
+                path for path in sorted(english_paths ^ localized_paths, key=lambda item: item.as_posix())
+                if not article_gap(path)
+            ]
+            if gaps:
+                report(
+                    f"{code} structural HTML routes do not match en-US: "
+                    + ", ".join(path.as_posix() for path in gaps)
+                )
 
     parsed_pages: dict[Path, StaticPageParser] = {}
     breadcrumb_urls: dict[Path, list] = {}
-    unique_titles: dict[str, dict[str, str]] = {"en-US": {}, "zh-TW": {}}
-    unique_descriptions: dict[str, dict[str, str]] = {"en-US": {}, "zh-TW": {}}
+    unique_titles: dict[str, dict[str, str]] = {code: {} for code in locale_paths}
+    unique_descriptions: dict[str, dict[str, str]] = {code: {} for code in locale_paths}
     relative_href_count = 0
     for relative in sorted(html_paths, key=lambda item: item.as_posix()):
         page_file = root / relative
@@ -1467,9 +1502,9 @@ def validate_deployment_tree(
                 report(f"{relative.as_posix()} must contain exactly one AdSense loader script tag")
         elif "adsbygoogle.js" in document:
             report(f"{relative.as_posix()} contains an AdSense loader while ads_enabled is false")
-        locale_code = "zh-TW" if relative.parts[0] == "zh-tw" else "en-US"
+        locale_code = locale_code_for_output(relative)
         if expected_footer_disclaimers is None or locale_code not in expected_footer_disclaimers:
-            report("internal build error: expected footer disclaimers are required for both locales")
+            report(f"internal build error: expected footer disclaimer is missing for {locale_code}")
         footer_paragraphs = re.findall(
             r'<p class="footer-copy mb-0">(.*?)</p>', document, flags=re.DOTALL
         )
@@ -1486,7 +1521,7 @@ def validate_deployment_tree(
         report_markup = (expected_report_markup or {}).get(locale_code, "")
         if document.count(report_markup) != 1 or document.count(report_url) != 1:
             report(f"{relative.as_posix()} must contain exactly one report-a-problem footer link")
-        expected_lang = "zh-Hant" if relative.parts[0] == "zh-tw" else "en-US"
+        expected_lang = LOCALE_HTML_LANG.get(locale_code, locale_code)
         if parser.html_lang != expected_lang:
             report(f"{relative.as_posix()} has html lang {parser.html_lang!r}, expected {expected_lang!r}")
         if parser.main_count != 1 or parser.main_depth != 0 or parser.h1_count != 1:
@@ -1502,7 +1537,10 @@ def validate_deployment_tree(
             report(f"{relative.as_posix()} has an empty title element")
         if len(parser.meta_descriptions) != 1 or not parser.meta_descriptions[0].strip():
             report(f"{relative.as_posix()} must contain exactly one non-empty meta description")
-        locale_code = "zh-TW" if relative.parts[0] == "zh-tw" else "en-US"
+        locale_code = locale_code_for_output(relative)
+        if locale_code not in unique_titles:
+            report(f"{relative.as_posix()} uses an unsupported locale directory {relative.parts[0]!r}")
+            continue
         description = " ".join(parser.meta_descriptions[0].split())
         if title.casefold() in unique_titles[locale_code]:
             report(
@@ -1533,9 +1571,7 @@ def validate_deployment_tree(
             structured.append(value)
 
         route = route_for_html_file(relative)
-        is_home = relative.name == "index.html" and len(relative.parts) in (1, 2) and (
-            len(relative.parts) == 1 or relative.parts[0] == "zh-tw"
-        )
+        is_home = relative.name == "index.html" and len(relative.parts) in (1, 2)
         is_article = "articles" in relative.parts and route is not None
         types = [item.get("@type") for item in structured]
         if route is None:
@@ -1595,8 +1631,8 @@ def validate_deployment_tree(
             route = route_for_html_file(relative)
             if route is None or any("noindex" in value.lower() for value in parser.meta_robots):
                 continue
-            locale_code = "zh-TW" if relative.parts[0] == "zh-tw" else "en-US"
-            group_route = route[len("/zh-tw"):] if locale_code == "zh-TW" else route
+            locale_code = locale_code_for_output(relative)
+            group_route = locale_neutral_route(route, locale_code)
             expected_groups.setdefault(group_route, {})[locale_code] = seo_url(base_url, route)
 
     # Frontend hrefs stay path-relative. The single exception is the footer
@@ -1608,9 +1644,10 @@ def validate_deployment_tree(
         # On a partial build the language pairs are incomplete, so skip SEO pairing.
         urls = None if partial else next((group for group in expected_groups.values() if own in group.values()), None)
         canonical = [own] if urls else []
-        alternates = [
-            ("en-US", urls["en-US"]), ("zh-TW", urls["zh-TW"]), ("x-default", urls["en-US"])
-        ] if urls else []
+        alternates = (
+            [(code, urls[code]) for code in LOCALE_ORDER if code in urls]
+            + [("x-default", urls["en-US"])]
+        ) if urls and {"en-US", "zh-TW"}.issubset(urls) else []
         if relative in flagged:
             canonical = parser.canonical_hrefs
         if not partial and (parser.canonical_hrefs != canonical or parser.og_urls != canonical):
@@ -1704,8 +1741,10 @@ def validate_deployment_tree(
 
     stats = {
         "html_pages": len(html_paths),
-        "english_pages": len(english_paths),
-        "traditional_chinese_pages": len(chinese_paths),
+        "english_pages": len(locale_paths.get("en-US", set())),
+        "traditional_chinese_pages": len(locale_paths.get("zh-TW", set())),
+        "japanese_pages": len(locale_paths.get("ja", set())),
+        "korean_pages": len(locale_paths.get("ko", set())),
         "deployment_files": len(actual_files),
         "relative_frontend_hrefs": relative_href_count,
         "sitemap_urls": 0,
@@ -1724,8 +1763,8 @@ def validate_deployment_tree(
 
     expected_locations = set()
     for group_route, localized_urls in expected_groups.items():
-        if set(localized_urls) != {"en-US", "zh-TW"}:
-            report(f"sitemap bilingual pair is incomplete for {group_route}")
+        if not {"en-US", "zh-TW"}.issubset(localized_urls):
+            report(f"sitemap required EN/ZH base pair is incomplete for {group_route}")
         expected_locations.update(localized_urls.values())
     url_elements = sitemap_root.findall(f"{{{SITEMAP_NS}}}url")
     actual_locations: list[str] = []
@@ -1748,7 +1787,7 @@ def validate_deployment_tree(
         if any(child.tag not in allowed for child in url_element):
             report(f"sitemap entry has an unsupported element: {location}")
     if len(actual_locations) != len(set(actual_locations)) or set(actual_locations) != expected_locations:
-        report("sitemap.xml does not match the set of indexable bilingual pages")
+        report("sitemap.xml does not match the set of indexable multilingual pages")
 
     stats["sitemap_urls"] = len(actual_locations)
     return stats
@@ -1879,14 +1918,14 @@ def write_sitemap(
             parser.close()
             if any("noindex" in value.lower() for value in parser.meta_robots):
                 continue
-            locale_code = "zh-TW" if relative.parts[0] == "zh-tw" else "en-US"
-            group_route = route[len("/zh-tw"):] if locale_code == "zh-TW" else route
+            locale_code = locale_code_for_output(relative)
+            group_route = locale_neutral_route(route, locale_code)
             groups.setdefault(group_route, {})[locale_code] = seo_url(base_url, route)
 
         for group_route, localized_urls in sorted(groups.items()):
-            if set(localized_urls) != {"en-US", "zh-TW"}:
-                die(f"cannot create sitemap: bilingual pair is incomplete for {group_route}")
-            for locale_code in ("en-US", "zh-TW"):
+            if not {"en-US", "zh-TW"}.issubset(localized_urls):
+                die(f"cannot create sitemap: required EN/ZH base pair is incomplete for {group_route}")
+            for locale_code in [code for code in LOCALE_ORDER if code in localized_urls]:
                 element = ET.SubElement(root, f"{{{SITEMAP_NS}}}url")
                 ET.SubElement(element, f"{{{SITEMAP_NS}}}loc").text = localized_urls[locale_code]
                 # The sitemap schema expects loc, lastmod, changefreq, then
@@ -2268,62 +2307,74 @@ def load_articles(locale_code: str, paths: list[Path], known_topics: set[str] | 
     return articles
 
 
-def validate_bilingual_articles(
-    en_articles: list[dict], zh_articles: list[dict], failed_slugs: set[str]
+def validate_multilingual_articles(
+    articles_by_locale: dict[str, list[dict]], failed_slugs: set[str]
 ) -> set[str]:
-    """Check complete pairs. A missing language is a gap: render the side that exists."""
-    en_by_id = {article["content_id"]: article for article in en_articles}
-    zh_by_id = {article["content_id"]: article for article in zh_articles}
+    """Compare supplied translations to Traditional Chinese while requiring an EN/ZH base pair."""
+    indexed = {
+        code: {article["content_id"]: article for article in articles}
+        for code, articles in articles_by_locale.items()
+    }
+    en_by_id = indexed.get("en-US", {})
+    zh_by_id = indexed.get("zh-TW", {})
+    all_ids = set().union(*(set(items) for items in indexed.values())) if indexed else set()
     paired = set(en_by_id) & set(zh_by_id)
+
     for content_id in sorted(set(en_by_id) - paired):
         article = en_by_id[content_id]
-        if article["slug"] in failed_slugs:
-            continue
-        note_gap(
-            f"article {content_id} ({article['slug']}) has no zh-TW counterpart; "
-            "rendering en-US only and keeping it out of the sitemap"
-        )
+        if article["slug"] not in failed_slugs:
+            note_gap(
+                f"article {content_id} ({article['slug']}) has no zh-TW counterpart; "
+                "rendering the available language and keeping it out of the sitemap"
+            )
     for content_id in sorted(set(zh_by_id) - paired):
         article = zh_by_id[content_id]
-        if article["slug"] in failed_slugs:
+        if article["slug"] not in failed_slugs:
+            note_gap(
+                f"article {content_id} ({article['slug']}) has no en-US counterpart; "
+                "rendering the available language and keeping it out of the sitemap"
+            )
+
+    for content_id in sorted(all_ids):
+        if content_id not in zh_by_id:
             continue
-        note_gap(
-            f"article {content_id} ({article['slug']}) has no en-US counterpart; "
-            "rendering zh-TW only and keeping it out of the sitemap"
-        )
-
-    for content_id in sorted(paired):
-        en = en_by_id[content_id]
-        zh = zh_by_id[content_id]
-        if en["slug"] != zh["slug"] or en["topic_id"] != zh["topic_id"]:
-            report(f"article {content_id} slug or topic differs between languages")
-        if en.get("robots", "inherit") != zh.get("robots", "inherit"):
-            report(f"article {content_id} robots policy differs between languages")
-        if en["claim_ids"] != zh["claim_ids"] or en["source_ids"] != zh["source_ids"]:
-            report(f"article {content_id} Claim or Source identifiers differ between languages")
-        if article_block_signature(en["content_blocks"]) != article_block_signature(zh["content_blocks"]):
-            report(f"article {content_id} content block structure differs between languages")
-        if en["related_articles"] != zh["related_articles"] or en["related_topic_ids"] != zh["related_topic_ids"]:
-            report(f"article {content_id} related links differ between languages")
-
-        en_sources = {source["source_id"]: source for source in en["sources"]}
-        zh_sources = {source["source_id"]: source for source in zh["sources"]}
-        for source_id in en_sources:
-            a, b = en_sources[source_id], zh_sources.get(source_id)
-            if b is None:
+        reference = zh_by_id[content_id]
+        for locale_code, items in indexed.items():
+            article = items.get(content_id)
+            if article is None or locale_code == "zh-TW":
                 continue
-            for key in ("url", "publisher", "source_type", "published_at", "accessed_at"):
-                if a[key] != b[key]:
-                    report(f"article {content_id} source {source_id} field {key} differs between languages")
-        en_claims = {claim["claim_id"]: claim for claim in en["claims"]}
-        zh_claims = {claim["claim_id"]: claim for claim in zh["claims"]}
-        for claim_id in en_claims:
-            if claim_id not in zh_claims:
-                continue
-            if en_claims[claim_id]["source_ids"] != zh_claims[claim_id]["source_ids"] or en_claims[claim_id]["risk_level"] != zh_claims[claim_id]["risk_level"]:
-                report(f"article {content_id} claim {claim_id} evidence mapping differs between languages")
+            if article["slug"] != reference["slug"] or article["topic_id"] != reference["topic_id"]:
+                report(f"article {content_id} slug or topic differs in {locale_code} vs zh-TW")
+            if article.get("robots", "inherit") != reference.get("robots", "inherit"):
+                report(f"article {content_id} robots policy differs in {locale_code} vs zh-TW")
+            if article["claim_ids"] != reference["claim_ids"] or article["source_ids"] != reference["source_ids"]:
+                report(f"article {content_id} Claim or Source identifiers differ in {locale_code} vs zh-TW")
+            if article_block_signature(article["content_blocks"]) != article_block_signature(reference["content_blocks"]):
+                report(f"article {content_id} content block structure differs in {locale_code} vs zh-TW")
+            if article["related_articles"] != reference["related_articles"] or article["related_topic_ids"] != reference["related_topic_ids"]:
+                report(f"article {content_id} related links differ in {locale_code} vs zh-TW")
 
-    return set(en_by_id) | set(zh_by_id)
+            ref_sources = {source["source_id"]: source for source in reference["sources"]}
+            article_sources = {source["source_id"]: source for source in article["sources"]}
+            for source_id, source in ref_sources.items():
+                candidate = article_sources.get(source_id)
+                if candidate is None:
+                    report(f"article {content_id} source {source_id} is missing in {locale_code}")
+                    continue
+                for key in ("url", "publisher", "source_type", "published_at", "accessed_at"):
+                    if source[key] != candidate[key]:
+                        report(f"article {content_id} source {source_id} field {key} differs in {locale_code}")
+            ref_claims = {claim["claim_id"]: claim for claim in reference["claims"]}
+            article_claims = {claim["claim_id"]: claim for claim in article["claims"]}
+            for claim_id, claim in ref_claims.items():
+                candidate = article_claims.get(claim_id)
+                if candidate is None:
+                    report(f"article {content_id} claim {claim_id} is missing in {locale_code}")
+                    continue
+                if claim["source_ids"] != candidate["source_ids"] or claim["risk_level"] != candidate["risk_level"]:
+                    report(f"article {content_id} claim {claim_id} evidence mapping differs in {locale_code}")
+
+    return all_ids
 
 
 def source_number_map(sources: list[dict]) -> dict[str, int]:
@@ -2690,32 +2741,43 @@ def main() -> None:
             report("site.json brand names and taglines are required")
     names = dict(names) if isinstance(names, dict) else {}
     taglines = dict(taglines) if isinstance(taglines, dict) else {}
-    for code in ("en-US", "zh-TW"):
+    locale_defaults = {
+        "en-US": {"code": "en-US", "path": "/", "html_lang": "en-US", "og_locale": "en_US", "native_name": "English", "button": "EN"},
+        "zh-TW": {"code": "zh-TW", "path": "/zh-tw/", "html_lang": "zh-Hant", "og_locale": "zh_TW", "native_name": "繁體中文", "button": "繁體中文"},
+        "ja": {"code": "ja", "path": "/ja/", "html_lang": "ja", "og_locale": "ja_JP", "native_name": "日本語", "button": "日本語"},
+        "ko": {"code": "ko", "path": "/ko/", "html_lang": "ko", "og_locale": "ko_KR", "native_name": "한국어", "button": "한국어"},
+    }
+    configured = {}
+    enabled_codes = []
+    with guard("PreservedConfig/locales.json"):
+        seen_codes = set()
+        for locale in locales_doc.get("locales", []):
+            if not isinstance(locale, dict) or not locale.get("enabled"):
+                continue
+            code = locale.get("code")
+            if code not in locale_defaults:
+                report(f"locales.json enables unsupported locale {code!r}")
+                continue
+            if code in seen_codes:
+                report(f"locales.json contains duplicate enabled locale {code!r}")
+                continue
+            seen_codes.add(code)
+            for key in ("path", "html_lang", "og_locale", "button", "native_name"):
+                attempt(require_text, locale, key, f"locales.json {code}")
+            configured[code] = {k: v for k, v in locale.items() if isinstance(v, str) and v.strip()}
+            enabled_codes.append(code)
+        if locales_ok and enabled_codes[:2] != ["en-US", "zh-TW"]:
+            report("locales.json must enable en-US then zh-TW as the required translation base pair")
+        if locales_ok and enabled_codes != ["en-US", "zh-TW", "ja", "ko"]:
+            report("locales.json enabled locales must be en-US, zh-TW, ja, ko in that order")
+            enabled_codes = ["en-US", "zh-TW", "ja", "ko"]
+    for code in enabled_codes:
         if not str(names.get(code, "")).strip() or not str(taglines.get(code, "")).strip():
             if site_ok:
                 report(f"site.json is missing the {code} brand name or tagline")
         names[code] = str(names.get(code, "")).strip() or f"Brand-{code}"
         taglines[code] = str(taglines.get(code, "")).strip() or f"Tagline-{code}"
-    configured = {}
-    enabled_codes = []
-    with guard("PreservedConfig/locales.json"):
-        for locale in locales_doc.get("locales", []):
-            if not locale.get("enabled"):
-                continue
-            if locale.get("code") not in ("en-US", "zh-TW"):
-                report(f"locales.json enables unsupported locale {locale.get('code')!r}")
-                continue
-            for key in ("path", "html_lang", "og_locale", "button", "native_name"):
-                attempt(require_text, locale, key, f"locales.json {locale['code']}")
-            configured[locale["code"]] = {k: v for k, v in locale.items() if isinstance(v, str) and v.strip()}
-            enabled_codes.append(locale["code"])
-        if locales_ok and enabled_codes != ["en-US", "zh-TW"]:
-            report("locales.json enabled locales must be en-US then zh-TW")
-    defaults = (
-        {"code": "en-US", "path": "/", "html_lang": "en-US", "og_locale": "en_US", "native_name": "English", "button": "EN"},
-        {"code": "zh-TW", "path": "/zh-tw/", "html_lang": "zh-Hant", "og_locale": "zh_TW", "native_name": "繁體中文", "button": "繁體中文"},
-    )
-    enabled = [{**item, **configured.get(item["code"], {})} for item in defaults]
+    enabled = [{**locale_defaults[code], **configured.get(code, {})} for code in enabled_codes]
 
     identity = None
     about_identity = None
@@ -2853,24 +2915,27 @@ def main() -> None:
         with guard("About pages"):
             validate_about_page_pair(bundles[0]["about_page"], bundles[1]["about_page"])
 
-    en_topics = {topic["id"]: topic for topic in bundles[0]["topics"]}
-    zh_topics = {topic["id"]: topic for topic in bundles[1]["topics"]}
-    for topic_id, topic in en_topics.items():
-        other = zh_topics.get(topic_id)
-        if other is None:
+    base_topics = {topic["id"]: topic for topic in bundles[1]["topics"]}
+    for bundle in bundles:
+        code = bundle["locale"]["code"]
+        if code == "zh-TW":
             continue
-        if topic["anchors"] != other["anchors"]:
-            report(f"{topic['slug']} question anchors differ between languages")
-        if len(topic["table_rows"]) != len(other["table_rows"]) or len(topic["table_headers"]) != len(other["table_headers"]):
-            report(f"{topic['slug']} tables differ in shape between languages")
-        if topic["related"] != other["related"]:
-            report(f"{topic['slug']} related topics differ between languages")
+        localized_topics = {topic["id"]: topic for topic in bundle["topics"]}
+        for topic_id, topic in base_topics.items():
+            other = localized_topics.get(topic_id)
+            if other is None:
+                continue
+            if topic["anchors"] != other["anchors"]:
+                report(f"{topic['slug']} question anchors differ between zh-TW and {code}")
+            if len(topic["table_rows"]) != len(other["table_rows"]) or len(topic["table_headers"]) != len(other["table_headers"]):
+                report(f"{topic['slug']} tables differ in shape between zh-TW and {code}")
+            if topic["related"] != other["related"]:
+                report(f"{topic['slug']} related topics differ between zh-TW and {code}")
 
     publish_ids: set[str] = set()
-    with guard("bilingual article comparison"):
-        publish_ids = validate_bilingual_articles(
-            bundles[0]["articles"], bundles[1]["articles"], failed_slugs
-        )
+    article_inventory = {bundle["locale"]["code"]: bundle["articles"] for bundle in bundles}
+    with guard("multilingual article comparison"):
+        publish_ids = validate_multilingual_articles(article_inventory, failed_slugs)
     # Lone articles skipped from the gap warning above are still rendered.
     publish_ids |= {article["content_id"] for bundle in bundles for article in bundle["articles"]}
     for bundle in bundles:
@@ -2995,7 +3060,7 @@ def main() -> None:
                 die(f"{(SOURCE / 'content' / code.lower() / 'pages' / 'home.json').relative_to(ROOT).as_posix()} navigation ids must match pillar ids")
             home_alternates = {
                 locale_code: localized(locale_by_code[locale_code]["path"], "/")
-                for locale_code in ("en-US", "zh-TW")
+                for locale_code in enabled_locale_codes
             }
             facts = ['<ul class="list-unstyled border-top mb-0">']
             for fact in home["facts"]:
@@ -3096,7 +3161,7 @@ def main() -> None:
                     locale_code: localized(
                         locale_by_code[locale_code]["path"], f"/{topic['slug']}/"
                     )
-                    for locale_code in ("en-US", "zh-TW")
+                    for locale_code in enabled_locale_codes
                 }
                 questions = []
                 for question in topic["questions"]:
@@ -3225,7 +3290,7 @@ def main() -> None:
                 locale_code: localized(
                     locale_by_code[locale_code]["path"], f"/{about_page['slug']}/"
                 )
-                for locale_code in ("en-US", "zh-TW")
+                for locale_code in enabled_locale_codes
             }
             breadcrumb = fill(
                 breadcrumb_template,
@@ -3290,7 +3355,7 @@ def main() -> None:
                     counterpart = locale_articles_by_id.get(article["content_id"])
                     if counterpart is not None:
                         translated[locale_code] = f"/articles/{counterpart['slug']}/"
-                has_translation = len(translated) == len(articles_by_locale)
+                has_translation = {"en-US", "zh-TW"}.issubset(translated)
                 article_header, article_footer, article_links = shell(
                     **shared, content_path=content_path, use_base=False, locale_paths=translated
                 )
@@ -3582,7 +3647,9 @@ def main() -> None:
     print(
         "static output validation: passed "
         f"({output_stats['english_pages']} en-US + "
-        f"{output_stats['traditional_chinese_pages']} zh-TW pages; "
+        f"{output_stats['traditional_chinese_pages']} zh-TW + "
+        f"{output_stats.get('japanese_pages', 0)} ja + "
+        f"{output_stats.get('korean_pages', 0)} ko pages; "
         f"{output_stats['deployment_files']} deployment files; "
         f"{output_stats['sitemap_urls']} sitemap URLs)"
     )
