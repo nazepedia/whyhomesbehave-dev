@@ -6,7 +6,6 @@
   "h1": "為什麼窗型冷氣會造成局部冷區？",
   "dek": "冷氣吹出的空氣先到達出風方向上的區域；若房間混合不足，局部就可能比其他位置冷得多。",
   "answer_first": "窗型冷氣的冷空氣從固定出風口送出。當出風方向集中、冷氣位於角落，或家具阻擋氣流時，冷空氣可能停留在局部，尚未均勻混合到整個房間，因此出風附近較冷、遠處仍偏暖。調整導風方向與增加空氣循環有時能改善差異。",
-  "risk_level": "GREEN",
   "claim_ids": [
     "C01",
     "C02",
@@ -24,7 +23,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "ENERGY STAR 提醒房間冷氣的安裝位置與送風方向會影響冷空氣分布，並指出角落安裝時應選擇能把氣流導向房間所需位置的機型。",
+      "limitations": "產品選購指引沒有提供特定房間的溫度場測量，也沒有量化出風口附近的溫差。"
     },
     {
       "claim_id": "C02",
@@ -32,7 +33,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "ENERGY STAR 的房間冷氣指引要求考慮設備位置和送風方向，支持家具、窗簾或隔間可能影響冷空氣到達其他區域的實務排查方向。",
+      "limitations": "來源沒有直接測試本文列出的每一種家具配置；影響仍取決於出風方向、房間幾何與障礙物位置。"
     },
     {
       "claim_id": "C03",
@@ -40,7 +43,9 @@
       "source_ids": [
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "ENERGY STAR 建議在需要時使用額外風扇，把冷空氣散布到房間其他位置；這支持以循環氣流改善局部混合的建議。",
+      "limitations": "效果取決於風扇位置、速度、房間形狀及使用者需求，來源未保證所有配置都能消除溫差。"
     }
   ],
   "sources": [
@@ -49,20 +54,22 @@
       "title": "Room Air Conditioners",
       "publisher": "ENERGY STAR",
       "url": "https://www.energystar.gov/products/room_air_conditioners",
-      "source_type": "官方技術資料",
+      "source_type": "government_program",
       "supports": "窗型／房間冷氣的安裝位置與送風方向會影響冷空氣分布；靠近房間角落時應考慮機型是否能把氣流導向需要的位置。",
       "limitations": "產品選購指南，不提供每種房間幾何形狀的氣流模擬。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
       "title": "Room Air Conditioners",
       "publisher": "ENERGY STAR",
       "url": "https://www.energystar.gov/products/room_air_conditioners",
-      "source_type": "官方技術資料",
+      "source_type": "government_program",
       "supports": "額外使用風扇可幫助把冷空氣散布到房間其他位置；冷氣安裝不當也可能漏氣並降低舒適度。",
       "limitations": "建議為一般性做法，實際效果取決於房間大小、隔間、家具與風扇配置。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -142,7 +149,8 @@
       "claim_ids": [
         "C02",
         "C03"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
