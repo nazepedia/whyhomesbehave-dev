@@ -1,0 +1,122 @@
+{
+  "robots": "inherit",
+  "seo_title": "室内ドアを閉めると部屋が寒くなるのはなぜ？｜住まいの現象研究室",
+  "meta_description": "室内ドアが冷たい表面へ熱を運ぶ空気循環を妨げる仕組みと、給気・還気の診断とは異なる理由を説明します。",
+  "h1": "閉めた室内ドアが部屋を寒くすることがあるのはなぜ？",
+  "dek": "EPAは循環が冷たい表面へ熱を運ぶと説明し、部屋同士のドアを開けるよう勧めています。ドアが閉まると暖かい空気は反対側にとどまりやすくなります。これはダクトのバランスを診断するものではありません。",
+  "answer_first": "室内ドアが閉まると、ほかの部屋の暖かい空気が流れ込み、冷たい表面を暖める機会が減ります。EPAはドアを開けることを循環を増やす方法として挙げ、循環が冷たい表面へ熱を運ぶと説明しています。空気交換の少ない部屋を寒いままにする要因にはなりますが、ダクトや吹出口の問題を特定するものではありません。",
+  "claim_ids": [
+    "CDCR-01",
+    "CDCR-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "CDCR-01",
+      "text": "部屋同士のドアを開けることは、循環を増やす方法としてEPAに挙げられており、循環は冷たい表面へ熱を運びます。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "住宅の水分管理ページの記述で、クローゼットが具体例として挙げられています。",
+      "limitations": "この記述の目的は冷たい表面と水分の管理であり、空調の風量ではありません。閉じたドアすべてが不快さを生むとは述べていません。"
+    },
+    {
+      "claim_id": "CDCR-02",
+      "text": "漏気による隙間風は、人が寒さを感じるもう一つの空気の動きであり、部屋の間のドアとは異なる仕組みです。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "住宅システムのガイドは、漏気の結果の一つとして隙間風を挙げています。",
+      "limitations": "これは「外の冷たい空気が入る」ことと「室内の暖かい空気が入れない」ことを区別するためであり、測定ではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "ドアを開けると循環が増え、循環が冷たい表面へ熱を運ぶという説明。",
+      "limitations": "水分管理に関する記述です。ダクト設計や部屋の温度差の数値は示していません。"
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "漏気が隙間風を生み、寒さを感じさせる別の要因になること。",
+      "limitations": "定量化されておらず、室内ドアを漏気だとは説明していません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "ある部屋がほかの部屋より寒い理由はいくつもあります。比較的単純な原因の一つは、ドアが閉まっていて、ほかの空間の暖かい空気が入らず、外壁に近い表面が暖められる機会を失っていることです。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-guidance-is-about-delivering-heat",
+      "text": "ページは熱を運ぶことについて説明している"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは、部屋同士のドア、特に部屋より冷たい場合があるクローゼットのドアを開けて循環を増やすよう勧め、循環が冷たい表面へ熱を運ぶと説明しています。室内ドアが長時間閉じている場合、ここで問題となるのはこの熱の移動経路です。ページは給気口、還気口、空気圧には触れていません。そのため、この記事をダクトバランスの説明として使うことはできません。"
+    },
+    {
+      "type": "source_note",
+      "text": "ドアを開けて熱を届けるという記述は、冷たい表面を扱うEPAのページにあります。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-draft-under-the-door-is-different",
+      "text": "ドアの隙間から入る隙間風は別の問題"
+    },
+    {
+      "type": "paragraph",
+      "text": "寒さの原因がドアの隙間から吹き込む風なら、それは米国エネルギー省のガイドが説明する漏気による隙間風に近いものです。屋外または非空調空間の空気が人の近くに入ってきます。一方は暖かい空気が入れず、もう一方は冷たい空気が入ってくる現象です。どちらも部屋を寒く感じさせますが、空気の動く方向は反対です。"
+    },
+    {
+      "type": "source_note",
+      "text": "漏気は、寒さを感じさせる別の要因として隙間風を生むことがあります。",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "部屋の温度差をすべてドアのせいにしない",
+      "text": "日射、外壁の面積、吹出口が家具で塞がれているかどうかなども同時に影響する場合があります。別の記事では、一つの部屋が寒くなる複数の要因を扱っています。この記事は室内ドアと循環という一つの経路に絞っています。"
+    }
+  ],
+  "related_articles": [
+    "why-is-one-room-colder-than-the-rest-of-the-house",
+    "why-can-a-closed-closet-stay-colder-than-the-room",
+    "why-can-moving-air-warm-a-cold-surface"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "condensation"
+  ],
+  "content_id": "CLOSED-DOOR-COLDER-ROOM",
+  "locale": "ja",
+  "slug": "why-can-a-closed-interior-door-leave-a-colder-room",
+  "translation_of": "CLOSED-DOOR-COLDER-ROOM",
+  "topic_id": "heat-airflow"
+}

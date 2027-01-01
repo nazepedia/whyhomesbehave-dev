@@ -1,0 +1,214 @@
+{
+  "content_id": "whb-moisture-zh-tw-002",
+  "locale": "ko",
+  "slug": "how-do-houseplants-affect-indoor-humidity",
+  "translation_of": "whb-moisture-zh-tw-002",
+  "topic_id": "moisture",
+  "seo_title": "실내 식물은 집 안 습도에 어떤 영향을 줄까요? 증산·물주기·환기의 관계｜주택 현상 연구실",
+  "meta_description": "실내 식물은 잎의 증산과 화분 흙의 증발로 수증기를 방출합니다. 주택 전체 습도에 미치는 영향은 식물 수, 잎 면적, 물주기, 온도와 환기에 따라 달라집니다.",
+  "h1": "실내 식물은 집 안 습도에 어떤 영향을 줄까요?",
+  "dek": "식물은 수분을 흡수하기만 하는 것이 아니라 일부를 공기 중으로 다시 내보냅니다. 영향의 크기는 식물의 규모와 실내 환기 조건에 따라 달라집니다.",
+  "answer_first": "실내 식물은 주로 잎의 증산과 화분 흙 또는 받침에 고인 물의 증발을 통해 주변 공기의 습도를 높일 수 있습니다. 수분 방출량은 식물 수, 잎 면적, 실내 온도, 공기 습도, 물주기와 환기에 따라 달라집니다. 환기가 잘되는 넓은 공간에 식물이 조금 있는 정도라면 주택 전체 습도는 크게 달라지지 않을 수 있습니다. 반면 작은 방에 식물을 많이 모아 두고 자주 물을 주며 환기가 부족하면 국소적인 영향이 더 커질 수 있습니다.",
+  "claim_ids": [
+    "WHB-MOI-002-C01",
+    "WHB-MOI-002-C02",
+    "WHB-MOI-002-C03",
+    "WHB-MOI-002-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-002-S01",
+    "WHB-MOI-002-S02",
+    "WHB-MOI-002-S03",
+    "WHB-MOI-002-S04"
+  ],
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-002-C01",
+      "text": "식물은 잎의 증산을 통해 주변 공기로 수분을 방출하며, 화분 흙 표면에서도 수분이 증발할 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S02"
+      ],
+      "supports": "University of Illinois Extension과 North Carolina State Extension은 식물의 증산과 화분용 배지 표면의 증발을 설명하며, 식물과 화분 흙이 실내 수증기 발생원이 될 수 있음을 뒷받침합니다.",
+      "limitations": "식물 재배 자료는 특정 실내 공간에서 식물이 방출하는 수증기량을 정량화하지 않습니다. 실제 증가량은 식물 종류, 잎 면적, 흙의 수분 상태, 온도와 환기에 따라 달라집니다."
+    },
+    {
+      "claim_id": "WHB-MOI-002-C02",
+      "text": "증산 속도는 주변 온도와 상대습도의 영향을 받으며 일반적으로 따뜻하고 건조한 공기에서 식물의 수분 손실이 커집니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-002-S02",
+        "WHB-MOI-002-S03"
+      ],
+      "supports": "North Carolina State Extension은 증산이 환경 온도와 상대습도 등의 영향을 받는다고 설명하며, Colorado State University Extension도 실내 식물과 온습도의 관계를 다룹니다.",
+      "limitations": "자료는 식물 생리와 재배 관리에 초점을 두며 모든 식물 종과 주택 조건에 적용할 수 있는 증산 속도 공식을 제시하지 않습니다."
+    },
+    {
+      "claim_id": "WHB-MOI-002-C03",
+      "text": "식물을 한곳에 모아 두면 주변에 국소적으로 습도가 높은 미세 환경이 형성될 수 있지만 주택 전체 습도가 같은 비율로 상승하는 것은 아닙니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S04"
+      ],
+      "supports": "University of Illinois Extension은 실내 식물을 모아 두면 국소적으로 습도가 높은 미세 환경이 생길 수 있다고 설명합니다. EPA도 식물을 실내 수분 발생원 중 하나로 제시하므로 국소 습도와 주택 전체 습도를 구분해야 합니다.",
+      "limitations": "자료는 식물을 모아 두었을 때 주택 전체 상대습도가 얼마나 변하는지 정량화하지 않으며 배치 밀도에 따른 비교 실험도 제시하지 않습니다."
+    },
+    {
+      "claim_id": "WHB-MOI-002-C04",
+      "text": "실내 식물과 일상 활동에서 발생하는 수분은 환기 및 다른 수분 제거 경로와 함께 실내 습도에 영향을 줍니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-002-S04"
+      ],
+      "supports": "EPA의 주택 수분 관리 자료는 식물을 실내 수분 발생원 중 하나로 다루고 환기, 냉방 및 다른 수분 관리 방법이 실내 습도에 영향을 준다고 설명합니다.",
+      "limitations": "일반적인 주택 습기 관리 안내이며 식물이 샤워, 요리, 실내 빨래 건조 등과 비교해 어느 정도 기여하는지 정량화하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-002-S01",
+      "title": "Tips for moving houseplants indoors and overwinter care",
+      "publisher": "University of Illinois Extension",
+      "url": "https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care",
+      "supports": "식물이 증산을 통해 수분을 잃고 여러 실내 식물을 한곳에 모으면 국소적으로 습도가 높은 미세 환경이 생길 수 있다고 설명합니다.",
+      "accessed_at": "2027-01-01",
+      "limitations": "실내 식물 재배를 주제로 하는 자료이며 일반 주택에서 식물이 전체 습도에 미치는 일정한 증가량을 제시하지 않습니다.",
+      "source_type": "university_extension",
+      "published_at": "2022-09-09"
+    },
+    {
+      "source_id": "WHB-MOI-002-S02",
+      "title": "18. Plants Grown in Containers",
+      "publisher": "North Carolina State Extension",
+      "accessed_at": "2027-01-01",
+      "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers",
+      "supports": "증산은 식물 표면에서 수분이 손실되는 과정이며 온도와 상대습도가 증산 속도에 영향을 준다고 설명합니다.",
+      "limitations": "식물 재배 및 관리 자료이므로 특정 방에서 시간당 수증기가 얼마나 늘어나는지 계산하는 데 사용할 수 없습니다.",
+      "source_type": "university_extension",
+      "published_at": "2022-02-01"
+    },
+    {
+      "source_id": "WHB-MOI-002-S03",
+      "title": "1317 – Houseplants: Temperature & Humidity",
+      "publisher": "Colorado State University Extension, PlantTalk Colorado",
+      "accessed_at": "2027-01-01",
+      "url": "https://planttalk.colostate.edu/topics/houseplants/1317-houseplants-temperature-humidity/",
+      "supports": "식물은 잎의 기공을 통해 수분을 방출하며 낮은 습도와 공기 흐름이 증산 및 식물의 수분 요구량에 영향을 준다고 설명합니다.",
+      "limitations": "식물 생리와 재배 관리에 초점을 두며 주택 전체 환기나 공간 부피는 평가하지 않습니다.",
+      "source_type": "university_extension",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-002-S04",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "accessed_at": "2027-01-01",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "supports": "식물을 실내의 과도한 수분 발생원 중 하나로 제시하고 환기와 실내 습도 관리의 중요성을 설명합니다.",
+      "limitations": "실내 습기 관리 자료이며 화분 하나 또는 식물 종별 수증기 방출량을 정량화하지 않습니다.",
+      "source_type": "government_agency",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "실내 식물도 방 안의 수분 순환에 관여합니다. 뿌리에서 흡수한 수분의 일부는 잎을 통해 공기 중으로 방출되며 이 과정을 증산이라고 합니다. 또한 물을 준 뒤 화분 흙 표면에 남은 수분도 증발합니다. 따라서 잎 주변이나 식물을 모아 둔 공간에서는 습도가 더 높아질 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S02"
+      ],
+      "text": "University of Illinois Extension과 North Carolina State Extension은 식물의 증산과 화분 흙의 증발을 설명하며 식물이 실내 공기로 수분을 방출하는 원리를 뒷받침합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "transpiration-and-evaporation",
+      "text": "식물은 어떻게 실내 공기에 수분을 더할까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "증산은 물을 준 양만으로 결정되지 않습니다. 수분은 뿌리를 통해 식물에 흡수된 뒤 식물 내부를 이동하고 잎 표면의 작은 구멍을 통해 주변 공기로 방출됩니다. 화분 흙, 받침 또는 노출된 젖은 배지에서도 수분이 직접 증발합니다. 따라서 물을 준 뒤 받침에 물이 오래 고여 있으면 잎뿐 아니라 화분 주변도 실내 수분 발생원이 됩니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S02",
+        "WHB-MOI-002-S03"
+      ],
+      "text": "Illinois 및 Colorado State의 식물 재배 자료는 온도, 상대습도와 공기 흐름이 증산에 미치는 영향을 설명합니다. 이 자료들은 주택 습도를 직접 측정한 연구는 아닙니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-changes-moisture-output",
+      "text": "식물의 개수만이 결정 요인은 아닙니다"
+    },
+    {
+      "type": "list",
+      "items": [
+        "잎과 식물 크기: 잎 면적이 큰 식물은 증산할 표면이 더 많을 수 있지만 수분 방출량은 종류와 생육 상태에도 영향을 받습니다.",
+        "온도와 공기 습도: 따뜻하고 건조한 환경에서는 일반적으로 증산이 늘어납니다. 주변 공기가 이미 습하면 식물의 수분 손실은 느려질 수 있습니다.",
+        "물주기와 화분 흙: 물을 주는 양, 배지의 수분 함량, 화분의 배수, 받침에 남은 물이 증발 가능한 수분량을 좌우합니다.",
+        "환기와 방 크기: 작은 방에 식물을 모아 두면 국소적으로 수증기가 쌓이기 쉽습니다. 환기나 제습은 그 일부를 제거합니다."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S02",
+        "WHB-MOI-002-S03",
+        "WHB-MOI-002-S04"
+      ],
+      "text": "North Carolina State, Colorado State Extension과 EPA의 자료는 식물이 수분을 방출하며 실제 실내 습도는 방의 부피, 식물 수와 환기에 따라 달라진다는 점을 뒷받침합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "local-humidity-vs-whole-home",
+      "text": "국소적인 습도 상승이 집 전체의 습기를 뜻하지는 않습니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "화분 여러 개를 한곳에 모아 두면 식물 주변에 습도가 높은 미세 환경이 형성될 수 있습니다. 그러나 국소적인 영향은 방의 부피, 문과 창문 상태, 냉방 및 환기량에 따라 달라집니다. 식물이 몇 개만 넓고 환기가 잘되는 거실에 있다면 주택 전체의 평균 상대습도는 크게 바뀌지 않을 수 있습니다. 이미 결로나 곰팡이 냄새가 있다면 건물로 물이 들어오는 문제, 욕실, 요리, 실내 빨래 건조 등 다른 수분 발생원도 확인해야 합니다. 문제를 식물 탓으로만 돌려서는 안 됩니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S04"
+      ],
+      "text": "Illinois Extension과 EPA는 식물 및 다른 일상 활동이 실내 수분 발생원이 될 수 있으며 환기 등 수분 관리 방법과 함께 고려해야 한다고 설명합니다."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "식물 가까이와 방 중앙의 습도 차이를 관찰하고 물을 준 시간을 기록하면 화분 수만으로 영향을 추측하는 것보다 상황을 파악하기 쉽습니다.",
+      "title": "추가 설명"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S02",
+        "WHB-MOI-002-S04"
+      ],
+      "text": "EPA와 대학 확장 교육 자료는 본문에서 설명한 수분 발생원과 실내 습도 관리 원리를 뒷받침하지만 개별 주택의 실제 습도 변화를 계산하지는 않습니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-stay-damp-after-dehumidifying",
+    "why-can-laundry-in-a-closed-room-raise-humidity-quickly",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

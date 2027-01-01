@@ -1,0 +1,255 @@
+{
+  "content_id": "how-does-a-sump-pump-affect-basement-moisture",
+  "locale": "ja",
+  "slug": "how-does-a-sump-pump-affect-basement-moisture",
+  "translation_of": "how-does-a-sump-pump-affect-basement-moisture",
+  "topic_id": "moisture",
+  "seo_title": "サンプポンプは地下室の湿気にどう影響する？｜住まいの現象研究室",
+  "meta_description": "サンプポンプは集水ピットに集まった地下水や浸透水を排出しますが、室内空気の結露や湿度を直接制御する装置ではありません。",
+  "h1": "サンプポンプは地下室の湿気にどう影響する？",
+  "dek": "サンプポンプは地下水の流入や排水に対処する装置です。室内空気の水蒸気を取り除く除湿機とは役割が異なります。",
+  "answer_first": "サンプポンプは、基礎まわりから集水ピットへ流れ込んだ水をポンプで屋外または適切な排水先へ送ります。地下水や浸透水による水たまりを減らすのに役立ちますが、室内空気の相対湿度や冷たい床・壁の結露を直接下げるものではありません。湿気の原因が地下水なのか、空気中の水蒸気なのかを区別する必要があります。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "サンプポンプは集水ピットに入った水を排出し、地下室や床下空間への液体水の蓄積を抑えます。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPAの地下室水分管理資料は、地下水や地表水を基礎から遠ざける排水とサンプシステムを説明しています。",
+      "limitations": "特定敷地の地下水位や基礎の漏水経路を診断するものではありません。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "サンプポンプは空気中の水蒸気を取り除く装置ではないため、室内湿度や表面結露を直接制御しません。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "EPAは表面結露と地下水・浸水を異なる水分経路として扱っています。",
+      "limitations": "空気中の水分を除く除湿能力はありません。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "排水先、逆流防止、停電時のバックアップとポンプの保守は、排水システムの性能に影響します。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "住宅排水・サンプシステムの技術ガイドは、排水先、逆止弁、ポンプ保守と停電時対策を扱っています。",
+      "limitations": "個別住宅の排水規定、ポンプ容量、排水先の適法性は地域と設計によって異なります。"
+    },
+    {
+      "claim_id": "C04",
+      "text": "排水先、逆流防止、停電時のバックアップとポンプの保守は、排水システムの性能に影響します。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "住宅排水・サンプシステムの技術ガイドは、排水先、逆止弁、ポンプ保守と停電時対策を扱っています。",
+      "limitations": "個別住宅の排水規定、ポンプ容量、排水先の適法性は地域と設計によって異なります。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Drain or Sump Pump Installed in Basements or Crawlspaces",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/resource-guides/drain-or-sump-pump-installed-basements-or-crawlspaces",
+      "supports": "地下室の水分源に地下水や地表水が含まれ、排水とサンプシステムが水を集めて外へ送る役割を担うこと。",
+      "limitations": "住宅水分管理の一般向け説明であり、特定の敷地や基礎の水理評価ではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Sump Pump Cover Gasket",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/resource-guides/sump-pump-cover-gasket",
+      "supports": "室内結露と地下水・浸水を別の水分移動経路として説明すること。",
+      "limitations": "湿度計や除湿機による室内湿度管理についての資料ではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Moisture in basements: causes and solutions",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
+      "supports": "サンプポンプの排水先、逆止弁、保守、停電時の備えに関する一般的な説明。",
+      "limitations": "製品ごとの設計仕様や地域の排水規定を置き換えるものではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "地下室の床に水が現れる原因の一つは、地面や基礎まわりから流れ込む液体の水です。サンプポンプは低い位置に設けた集水ピットへ水を集め、ポンプで排水先へ送ることで、地下室や床下空間に水がたまるのを抑えます。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "地下室の排水とサンプシステムの役割はEPAの住宅水分管理資料に基づいています。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-it-controls",
+      "text": "サンプポンプが取り除くのは液体の水"
+    },
+    {
+      "type": "paragraph",
+      "text": "ただし、冷たいコンクリート床に空気中の水蒸気が凝結している場合、サンプポンプはその水蒸気を取り除きません。床表面の温度が室内空気の露点を下回ると結露します。地下水による浸透と空気中の水分による結露は、見た目が似ていても原因が異なります。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "結露は空気中の水蒸気と表面温度に関係し、地下水の排水とは別の仕組みです。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-it-does-not-control",
+      "text": "室内湿度と結露は別の水分経路"
+    },
+    {
+      "type": "paragraph",
+      "text": "水を集めても、排水先が詰まっていたり、逆止弁が正常に働かなかったり、停電でポンプが停止したりすれば、浸水リスクは残ります。排水先の適切さ、ポンプの保守、警報やバックアップ電源などを設計に応じて確認する必要があります。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "ポンプや排水先の設計・保守は、製品仕様と地域の規定に従ってください。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sealed-sump-cover",
+      "text": "排水システムで確認する条件"
+    },
+    {
+      "type": "paragraph",
+      "text": "集水ピットには水がたまることがあります。開口したまま、または蓋が緩んでいると、ピット内の水分が室内空気へ蒸発する可能性があります。地下室内の圧力条件によっては、開口部を通じて空気が出入りすることもあります。そのため、適切なサイズのガスケット付き蓋を確実に固定し、配管の貫通部も適切に密閉することが一般に推奨されます。密閉蓋は土壌ガスの侵入を抑える助けにもなります。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "PNNLは、開放状態または密閉が不十分な集水ピットによって室内の相対湿度が上がる可能性があり、気密性のある蓋をしっかり固定することを推奨しています。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "discharge-location",
+      "text": "排水先は基礎から十分に離す"
+    },
+    {
+      "type": "paragraph",
+      "text": "排水管が住宅のすぐ脇の地面に水を放出すると、その水が再び基礎の周囲へ浸透し、同じ問題を繰り返す可能性があります。排水先は地域の規則で認められた方法に従い、雨水排水設備、浸透桝、または基礎から離れた適切な場所へ導いてください。すべての地域で同じ排水設備への接続が認められているとは限りません。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "PNNLは、排水の逆流を防ぐため、地域で認められた雨水排水設備や基礎から離れた浸透桝へ排水することを説明しています。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "重點整理"
+    },
+    {
+      "type": "paragraph",
+      "text": "サンプポンプは基礎排水システムへ流れ込む地下水の管理に役立ちますが、あらゆる湿気を取り除く装置ではありません。排水経路、密閉蓋、室内の水分管理も重要です。地下室の湿気が続く場合は、地下水、ピットからの蒸発、毛細管現象、表面結露のどれが原因かを確認してください。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "記載した資料は、この段落で説明する建築物理の一般原則を裏付けています。実際の結果は、材料、構造、気候、設備、使用条件によって異なります。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-floor-feel-cold-and-damp",
+    "why-can-a-wet-basement-wall-dry-slowly",
+    "what-is-the-role-of-ventilation-in-moisture-control"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

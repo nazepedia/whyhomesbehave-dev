@@ -1,0 +1,207 @@
+{
+  "content_id": "whb-moisture-zh-tw-006",
+  "locale": "ja",
+  "slug": "how-does-a-whole-house-dehumidifier-differ-from-a-portable-one",
+  "translation_of": "whb-moisture-zh-tw-006",
+  "topic_id": "moisture",
+  "seo_title": "全館除湿機とポータブル除湿機はどう違う？｜住まいの現象研究室",
+  "meta_description": "ポータブル除湿機は設置した部屋の空気を処理し、全館除湿機はダクトや空調システムを通じて住宅全体の湿度を管理します。",
+  "h1": "全館除湿機とポータブル除湿機の違いは？",
+  "dek": "違いは除湿方式だけでなく、どの空間の空気を処理するか、ダクトや排水、制御をどう組み込むかにあります。",
+  "answer_first": "ポータブル除湿機は、設置した部屋の空気を取り込み、機器内で水分を取り除いて同じ空間へ戻します。全館除湿機は、ダクトや空調の送風経路に接続し、複数の部屋や住宅全体の空気を処理します。全館型は広い範囲を管理しやすい一方、適切な風量、ダクト、排水、制御が必要です。",
+  "claim_ids": [
+    "WHB-MOI-006-C01",
+    "WHB-MOI-006-C02",
+    "WHB-MOI-006-C03",
+    "WHB-MOI-006-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-006-S01",
+    "WHB-MOI-006-S02"
+  ],
+  "risk_level": "GREEN",
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-006-C01",
+      "text": "ポータブル除湿機は通常、設置した部屋の空気を処理する局所機器です。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-006-S01",
+        "WHB-MOI-006-S02"
+      ],
+      "supports": "DOEおよびメーカー技術資料は、ポータブル型が局所空間の空気を循環させて水分を除く仕組みを説明しています。",
+      "limitations": "製品ごとの処理面積や能力は異なります。"
+    },
+    {
+      "claim_id": "WHB-MOI-006-C02",
+      "text": "全館除湿機はダクトまたは空調システムに組み込み、複数の部屋へ除湿した空気を供給する設計です。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-006-S01"
+      ],
+      "supports": "全館除湿の技術ガイドは、ダクトまたは空調設備に接続して住宅全体の湿度を管理する方式を説明しています。",
+      "limitations": "全館型でもダクト設計や風量バランスが不適切なら各室の湿度は均一になりません。"
+    },
+    {
+      "claim_id": "WHB-MOI-006-C03",
+      "text": "除湿性能は機器容量だけでなく、運転条件、空気分配、排水、フィルター保守にも左右されます。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-006-S02"
+      ],
+      "supports": "除湿機の性能仕様と設置ガイドは温度、相対湿度、風量、排水、保守の条件を扱っています。",
+      "limitations": "製品ラベルの容量は特定の試験条件であり、すべての住宅で同じ水量を回収するわけではありません。"
+    },
+    {
+      "claim_id": "WHB-MOI-006-C04",
+      "text": "除湿性能は機器容量だけでなく、運転条件、空気分配、排水、フィルター保守にも左右されます。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-006-S02"
+      ],
+      "supports": "除湿機の性能仕様と設置ガイドは温度、相対湿度、風量、排水、保守の条件を扱っています。",
+      "limitations": "製品ラベルの容量は特定の試験条件であり、すべての住宅で同じ水量を回収するわけではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-006-S01",
+      "title": "Dehumidifiers",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/dehumidifiers",
+      "supports": "ポータブル除湿機が設置した部屋の空気を取り込み、乾燥させて戻すこと。",
+      "limitations": "製品説明は機種ごとの仕様に限られ、家全体での性能を保証しません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-006-S02",
+      "title": "Whole-House Dehumidification",
+      "publisher": "Pacific Northwest National Laboratory, Building America Solution Center",
+      "url": "https://basc.pnnl.gov/resource-guides/whole-house-dehumidification",
+      "supports": "全館除湿機がダクトまたはHVACに組み込まれ、複数の空間を処理すること。",
+      "limitations": "設計ガイドは個別住宅の現場風量や湿度分布を測定したものではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "ポータブル除湿機は、室内の空気を本体に取り込み、冷却コイルなどで水分を取り除いて同じ部屋へ戻します。持ち運びやすく、湿気が気になる一室や局所空間に設置できます。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-006-S01",
+        "WHB-MOI-006-S02"
+      ],
+      "text": "ポータブル型は局所空間の空気を処理し、全館型はダクトやHVAC経路を利用します。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "coverage-and-air-distribution",
+      "text": "ポータブル型は一つの空間を処理する"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "空気の処理",
+          "設置した部屋や局所的な範囲を直接処理",
+          "通常はダクトで還気を取り込み、1か所または複数の場所へ送風"
+        ],
+        [
+          "移動・設置",
+          "通常は移動でき、固定ダクトは不要",
+          "多くは固定設置で、ダクトの計画やHVACとの統合が必要"
+        ],
+        [
+          "適した用途",
+          "局所的な湿気、単一の部屋、特定区画の除湿",
+          "複数の部屋や広い住宅範囲を処理したい場合"
+        ],
+        [
+          "制御の均一性",
+          "ドア、間仕切り、機器の設置場所に左右される",
+          "ダクト配置、還気経路、能力に左右される"
+        ]
+      ],
+      "headers": [
+        "比較項目",
+        "ポータブル除湿機",
+        "全館用除湿機"
+      ],
+      "caption": "ポータブル除湿機と全館用除湿機の主な違い"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-006-S01",
+        "WHB-MOI-006-S02"
+      ],
+      "text": "実際の除湿能力は温度、湿度、風量、運転時間、排水条件で変わります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "drainage-and-maintenance",
+      "text": "全館型はダクトや空調経路を使う"
+    },
+    {
+      "type": "paragraph",
+      "text": "全館除湿機は、住宅のダクトや空調システムに接続し、複数の部屋から空気を取り込むか、処理した空気を複数の空間へ送ります。住宅全体の湿度管理に向きますが、適切な風量設計、設置場所、排水経路、制御が必要です。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-006-S01",
+        "WHB-MOI-006-S02"
+      ],
+      "text": "製品の能力表示と設置条件を確認してください。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "choose-by-moisture-load",
+      "text": "選択時に確認すべき条件"
+    },
+    {
+      "type": "paragraph",
+      "text": "ポータブル型は設置が比較的簡単ですが、ドアが閉じた部屋や離れた空間には効果が届きにくい場合があります。全館型は範囲を広げられる一方、ダクトの圧力損失、還気経路、フィルター清掃、排水設備などの維持管理が必要です。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-006-S02"
+      ],
+      "text": "この段落は「Whole-House Dehumidification」を参照しています。出典は一般的な技術原理や実務指針を示すものであり、実際の性能は住宅の構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "一部の部屋に空気が戻る経路がなければ、全館除湿機を設置しても湿度が均一になるとは限りません。",
+      "title": "全館型でも空気の通り道が必要"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-006-S01",
+        "WHB-MOI-006-S02"
+      ],
+      "text": "この段落は「Dehumidifiers」と「Whole-House Dehumidification」を参照しています。出典は一般的な技術原理や実務指針を示すものであり、実際の性能は住宅の構造、気候、施工の詳細によって異なります。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-stay-damp-after-dehumidifying",
+    "why-can-laundry-in-a-closed-room-raise-humidity-quickly",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

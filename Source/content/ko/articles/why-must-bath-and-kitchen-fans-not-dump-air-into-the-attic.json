@@ -1,0 +1,114 @@
+{
+  "robots": "inherit",
+  "seo_title": "욕실과 주방 배기팬을 다락으로 배출하면 안 되는 이유｜주택 현상 연구실",
+  "meta_description": "욕실과 주방의 배기는 실외로 보내야 하며 다락으로 배출하면 수분이 건물 안에 남는 이유를 설명합니다.",
+  "h1": "욕실과 주방 배기를 다락으로 보내면 안 되는 이유는?",
+  "dek": "팬이 습한 공기를 천장 위로 보내기만 한다면 수증기는 여전히 집 안에 있습니다. EPA는 다락으로 배출하지 말라고 명시합니다. 미국 에너지부 지침은 이를 주요 수분 발생원으로 설명합니다.",
+  "answer_first": "욕실과 주방의 배기는 다락이 아니라 실외로 수분을 내보내야 합니다. EPA는 이 설명을 건조기 배기를 실외로 내보내라는 내용과 함께 제시합니다. 미국 에너지부의 다락 가이드는 다락으로 배출하는 것을 주요 수분 발생원이자 부적절한 방식이라고 설명합니다.",
+  "claim_ids": [
+    "FNIA-01",
+    "FNIA-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "DOE-DURABLE-ATTICS"
+  ],
+  "claims": [
+    {
+      "claim_id": "FNIA-01",
+      "text": "욕실과 주방 배기는 수분을 실외로 내보내야 하며 다락으로 배출해서는 안 됩니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 수분 관리 목록의 원문 설명.",
+      "limitations": "풍량이나 배기 종착점을 확인하는 절차는 제시하지 않습니다."
+    },
+    {
+      "claim_id": "FNIA-02",
+      "text": "거주 공간의 배기를 다락으로 보내는 것은 주요 수분 발생원이자 부적절한 방식입니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ],
+      "supports": "내구성 있는 다락 가이드의 경고이며 주방 조리기구, 욕실 배기팬, 건조기를 구체적으로 언급합니다.",
+      "limitations": "가이드는 지역 규정 위반과 곰팡이 가능성도 언급하지만 이 글은 법규를 설명하거나 곰팡이를 평가하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "욕실과 주방의 배기 종착점은 다락이 아니라 실외여야 한다는 원칙.",
+      "limitations": "원칙에 관한 설명이지 검사 절차는 아닙니다."
+    },
+    {
+      "source_id": "DOE-DURABLE-ATTICS",
+      "title": "Consumer Guide to Durable Attics (DOE/EE-2466)",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guide",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Durable%20Attics_081221.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "다락으로 배출하는 것을 주요 수분 발생원이자 부적절한 방식으로 설명합니다.",
+      "limitations": "소비자용 안내서입니다. 문제가 발견되면 필요한 경우 전문 시공업자에게 문의하도록 권하지만 이 글은 덕트 변경 방법을 제공하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "배기팬의 가치는 공기를 어디로 보내는지에 달려 있습니다. 배출구가 다락이라면 욕실을 말린 것이 아니라 수증기를 더 차갑고 눈에 잘 띄지 않는 공간으로 옮긴 것뿐입니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-pages-one-destination",
+      "text": "두 자료가 같은 배출 목적지를 지정합니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 욕실과 주방에서 배기팬을 사용해 수분을 다락이 아니라 실외로 내보내라고 설명합니다. 미국 에너지부 가이드는 더 강한 표현을 사용합니다. 거주 공간의 배기를 다락으로 보내는 것은 주요 수분 발생원이 되는 부적절한 방식이라는 것입니다. 또한 많은 가정에서 주방 조리기구, 욕실 배기팬과 건조기가 실외가 아니라 다락으로 배출된다고 지적합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "배출 목적지에 관한 요구사항은 EPA에, '주요 수분 발생원'이라는 표현은 미국 에너지부 다락 가이드에 나옵니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME",
+        "DOE-DURABLE-ATTICS"
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "“바람이 나오면 실외로 배출되는 것이다.” 바람이 나온다는 사실은 팬 날개가 돌고 있다는 것만 보여 줍니다.",
+        "“다락으로 보내면 적어도 욕실에서는 나간 것이다.” 수증기는 건물 밖으로 나가지 않았습니다.",
+        "“이 글을 읽으면 덕트가 어디로 연결되는지 알 수 있다.” 그렇지 않습니다. 덕트의 끝을 실제로 확인해야 합니다."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "배기 연결을 고치는 절차를 설명하는 글은 아닙니다",
+      "text": "가이드는 문제가 발견되면 바로잡고 필요한 경우 전문 시공업자에게 문의하라고 설명합니다. 규정상 금지 여부는 지역 규정에 따라 다르므로 이 글에서 정리하지 않았습니다."
+    }
+  ],
+  "related_articles": [
+    "why-is-bathroom-or-dryer-air-a-problem-in-an-attic",
+    "why-does-a-bathroom-stay-humid-after-showering",
+    "why-should-a-clothes-dryer-vent-outdoors"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "FANS-NOT-INTO-ATTIC",
+  "locale": "ko",
+  "slug": "why-must-bath-and-kitchen-fans-not-dump-air-into-the-attic",
+  "translation_of": "FANS-NOT-INTO-ATTIC",
+  "topic_id": "moisture"
+}

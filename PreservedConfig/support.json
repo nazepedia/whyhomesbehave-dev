@@ -5,12 +5,21 @@
     "widget_id": "O0M12CG86D",
     "button_text": {
       "en-US": "Support this site on Ko-fi",
-      "zh-TW": "透過 Ko-fi 贊助本站"
+      "zh-TW": "透過 Ko-fi 贊助本站",
+      "ja": "Ko-fiでサイトを支援",
+      "ko": "Ko-fi로 후원하기"
     }
   },
   "crypto": {
-    "btc": { "address": "" },
-    "sol": { "address": "" },
-    "usdt": { "address": "", "network": "" }
+    "btc": {
+      "address": ""
+    },
+    "sol": {
+      "address": ""
+    },
+    "usdt": {
+      "address": "",
+      "network": ""
+    }
   }
 }

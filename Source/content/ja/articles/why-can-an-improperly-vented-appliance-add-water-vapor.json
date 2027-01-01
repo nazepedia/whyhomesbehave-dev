@@ -1,0 +1,130 @@
+{
+  "robots": "inherit",
+  "seo_title": "排気が不適切な燃焼機器が室内に水蒸気を加えることがあるのはなぜ？｜住まいの現象研究室",
+  "meta_description": "燃焼によって水蒸気が生じ、排気が屋外へ適切に導かれない場合に室内の湿度や安全性へ影響する理由を説明します。",
+  "h1": "排気が不適切な燃焼機器が室内に水蒸気を加えることがあるのはなぜ？",
+  "dek": "燃料の燃焼では水蒸気が生じます。燃焼機器の排気が適切に屋外へ導かれないと、水蒸気や燃焼生成物が室内に残る可能性があります。",
+  "answer_first": "燃料が燃えると、燃焼生成物の一つとして水蒸気が生じます。排気が適切に屋外へ導かれない燃焼機器では、水蒸気が室内に加わり、湿度や結露条件に影響する場合があります。燃焼排気には一酸化炭素などの安全上重要な成分も含まれる可能性があるため、これは単なる湿気の問題ではありません。",
+  "claim_ids": [
+    "UVAV-01",
+    "UVAV-02"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "UVAV-01",
+      "text": "燃焼によって水蒸気が生じ、排気の処理方法によっては室内の水分源となる場合があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPAの住宅改修および室内空気質資料が燃焼機器と水分について説明しています。",
+      "limitations": "機器の種類や燃料によって排気組成や水蒸気量は異なります。"
+    },
+    {
+      "claim_id": "UVAV-02",
+      "text": "燃焼機器の排気を屋外へ適切に導くことは、室内空気質と安全性のために重要です。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAの室内空気質・住宅水分管理資料。",
+      "limitations": "この記事は特定機器の施工状態や法令適合性を診断しません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2026-12-31",
+      "supports": "燃焼機器、室内水分源、排気に関する説明。",
+      "limitations": "個別機器の排気測定や安全検査ではありません。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "住宅内の水分管理と適切な排気の必要性。",
+      "limitations": "特定の燃焼機器の設置手順を説明していません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "燃焼機器が室内の水分源になることは、直感に反するかもしれません。しかし燃料が燃えると水蒸気が生じます。排気が屋外へ適切に導かれなければ、その水分が室内に残る可能性があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-sentence-is-about-venting",
+      "text": "燃焼では水蒸気が生じる"
+    },
+    {
+      "type": "paragraph",
+      "text": "燃料の燃焼は、二酸化炭素や水蒸気などの生成物を生みます。機器が密閉燃焼式で適切に排気されるか、室内の空気を使うか、排気が屋外へ導かれているかによって、室内への影響は変わります。排気の不具合があれば、水蒸気が室内に加わるだけでなく、燃焼生成物が室内へ入る危険もあります。"
+    },
+    {
+      "type": "source_note",
+      "text": "燃焼機器と室内水分源についてはEPAの住宅改修・室内空気質資料に説明があります。",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "kerosene-heaters-and-wet-windows",
+      "text": "燃焼排気には一酸化炭素などの有害な成分が含まれる可能性があります。排気が室内へ漏れている疑いがある場合は、単に窓を開けて湿度を下げる問題として扱ってはいけません。機器の運転を止め、安全に離れ、地域の緊急窓口や適切な資格を持つ専門家に相談してください。"
+    },
+    {
+      "type": "paragraph",
+      "text": "機器の種類、燃料、煙道、給気、排気経路によって状況は異なります。この記事は一般原理を説明するもので、特定機器が安全かどうか、修理が必要かどうかを診断しません。"
+    },
+    {
+      "type": "source_note",
+      "text": "煤油暖氣出現在 EPA「表面有水分就關掉」的例子裡。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "「只要是瓦斯爐就會讓房子潮濕。」頁面說的是通風不當，不是每一口正常外排的火焰。",
+        "「窗戶有水就證明暖氣沒有煙囪。」冷凝水還可能來自玻璃太冷或其他水氣。",
+        "「關掉就能確認安全。」不能。污染物與通風是否正確，不是水分頁能判定的。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要用結露代替安全檢查",
+      "text": "EPA 在同一主題裡把燃燒污染物和致命風險寫在水分句子旁邊。看到水珠只說明空氣裡的水碰到了冷表面，不能說明一氧化碳濃不濃、煙道通不通。本文不下任何設備可以繼續使用或必須停用的判斷。"
+    }
+  ],
+  "related_articles": [
+    "why-should-a-range-hood-exhaust-to-the-outdoors",
+    "why-do-windows-get-condensation-on-the-inside",
+    "why-can-a-large-exhaust-fan-depressurize-a-house"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "UNVENTED-APPLIANCE-VAPOR",
+  "locale": "ja",
+  "slug": "why-can-an-improperly-vented-appliance-add-water-vapor",
+  "translation_of": "UNVENTED-APPLIANCE-VAPOR",
+  "topic_id": "moisture"
+}

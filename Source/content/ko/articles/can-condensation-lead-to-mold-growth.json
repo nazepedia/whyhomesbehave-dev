@@ -1,0 +1,192 @@
+{
+  "robots": "inherit",
+  "seo_title": "결로가 곰팡이 성장으로 이어질 수 있을까요?｜주택 현상 연구실",
+  "meta_description": "결로는 물입니다. CDC는 곰팡이가 수분이 있는 곳에서 자란다고 설명하며 미국 EPA는 젖은 자재를 24~48시간 안에 말리도록 권고합니다.",
+  "h1": "결로가 곰팡이 성장으로 이어질 수 있을까요?",
+  "dek": "곰팡이가 이용하는 것은 습도 백분율이 아니라 젖은 상태로 남아 있는 자재입니다. 결로는 자재가 젖게 되는 한 가지 경로입니다.",
+  "answer_first": "수분이 남아 있으면 곰팡이가 생길 수 있습니다. 미국 EPA는 젖은 곳을 24~48시간 이내에 말리면 대개 곰팡이 발생을 막을 수 있다고 설명하며 결로를 줄여야 할 높은 습도의 신호로 다룹니다. CDC는 곰팡이가 수분이 있는 곳에서 자라므로 곰팡이를 청소하는 동시에 수분 문제도 해결해야 한다고 설명합니다. 한 번 김이 서렸다가 마르는 거울과 겨울 내내 젖어 있는 창턱은 같은 상태가 아닙니다.",
+  "claim_ids": [
+    "CMD-01",
+    "CMD-02",
+    "CMD-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD",
+    "CDC-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "CMD-01",
+      "text": "곰팡이는 수분이 있는 자재에서 자랍니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "CDC-MOLD"
+      ],
+      "supports": "CDC가 이를 직접 설명합니다.",
+      "limitations": "결로가 자재를 적시는 유일한 경로라고 설명하지는 않습니다."
+    },
+    {
+      "claim_id": "CMD-02",
+      "text": "젖은 뒤 24~48시간 안에 말리면 대체로 곰팡이 발생을 예방할 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "미국 EPA는 누수와 물이 튄 경우에 이 시간 범위를 제시합니다.",
+      "limitations": "'대부분의 경우'라는 표현이므로 예외가 없다는 뜻은 아닙니다."
+    },
+    {
+      "claim_id": "CMD-03",
+      "text": "눈에 보이는 곰팡이만 제거하고 수분 문제를 해결하지 않으면 처리가 끝난 것이 아닙니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "CDC-MOLD"
+      ],
+      "supports": "CDC는 곰팡이를 청소하는 동시에 수분 문제를 해결해야 한다고 설명합니다.",
+      "limitations": "이 페이지는 전문 곰팡이 제거 표준이 아닙니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "미국 EPA는 실내 상대습도를 60% 미만, 이상적으로는 30~50%로 유지할 것을 권고합니다. 누수나 물이 튄 뒤에는 24~48시간 안에 말리고, 창문·벽·배관에 결로가 생기면 표면을 닦고 수분 발생원을 줄이라고 설명합니다. 샤워 중에는 욕실 환풍기나 창문을 사용하고, 요리나 식기세척기 사용 중에는 배기하거나 창문을 열며, 건조기는 가능하면 실외로 배기하고 필요하면 냉방이나 제습기를 사용하도록 권합니다. 냉수 배관을 단열하고 가능한 범위에서 공기 흐름을 늘리는 것도 결로를 줄이는 데 도움이 된다고 설명합니다.",
+      "limitations": "일반 독자를 위한 안내이며 주택 검사를 대신하지 않습니다. 얼룩이 누수 때문인지 판정하거나 의료 조언을 제공하지 않습니다."
+    },
+    {
+      "source_id": "CDC-MOLD",
+      "title": "Mold",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "source_type": "Public-health guidance",
+      "url": "https://www.cdc.gov/mold-health/about/index.html",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "CDC는 곰팡이가 누수 주변이나 침수 후 등 수분이 있는 곳에서 자라며 종이, 목재, 석고보드, 카펫과 직물 등에 생길 수 있다고 설명합니다. 실내 습도를 가능한 한 낮게 유지하고 하루 종일 50%를 넘지 않도록 하며 필요하면 냉방이나 제습기를 사용하도록 권고합니다. 곰팡이를 청소하는 동시에 수분 문제를 해결해야 하고 침수 후에는 24~48시간 안에 말려야 한다고 설명합니다.",
+      "limitations": "건강과 관련된 일반 청소 및 예방 안내이며 개별 건물 진단이나 시공 기준이 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "water",
+      "text": "결로는 액체 상태의 물입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "김이 서린 창문, 물방울이 맺힌 배관과 축축한 옷장 벽은 모두 수증기가 액체로 바뀐 표면입니다. CDC가 설명하는 곰팡이 성장 조건은 석고보드, 목재, 종이와 직물 같은 자재에 수분이 있는 것입니다. 습도계의 백분율이 중요한 이유는 이런 표면이 오랫동안 젖어 있을 가능성을 높이기 때문입니다. 그래서 두 기관 모두 습도 상한에 대해 설명합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "CDC는 곰팡이를 단순한 냄새가 아니라 자재에 남은 수분과 연결합니다.",
+      "source_ids": [
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "window-time",
+      "text": "건조할 수 있는 시간이 실제 경계입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "미국 EPA는 젖은 곳을 24~48시간 안에 말리면 대부분의 경우 곰팡이가 자라지 않는다고 설명합니다. 매일 아침 결로를 닦고 실제로 완전히 말리는 상태는 이 권고에 해당합니다. 목재 창틀이 몇 주 동안 계속 젖어 있는 상태는 다릅니다."
+    },
+    {
+      "type": "source_note",
+      "text": "여기에서 사용하는 24~48시간 기준은 미국 EPA가 제시한 것입니다.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "both",
+      "text": "청소만 하고 말리지 않으면 충분하지 않습니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "CDC는 곰팡이가 자라면 청소와 수분 문제 해결을 함께 해야 한다고 설명합니다. 얼룩진 창틀에 페인트를 칠하거나 향으로 냄새를 가려도 이슬점은 바뀌지 않습니다. 습도를 낮추고 반복해서 젖는 일을 막지 않으면 청소한 곳이 다시 젖을 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "CDC는 청소와 수분 제어를 모두 요구합니다.",
+      "source_ids": [
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-every-drop",
+      "text": "모든 물방울이 곰팡이로 이어지는 것은 아닙니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "욕실 거울에 김이 서렸다가 환풍기가 작동하는 동안 마르는 것은 흔한 결로입니다. 이 글은 그것만으로 곰팡이라고 부르지 않습니다. 자료가 설명하는 위험은 자재가 반복해서 또는 오랫동안 젖어 있는 상태입니다."
+    },
+    {
+      "type": "table",
+      "caption": "결로 상황과 곰팡이 위험",
+      "headers": [
+        "상황",
+        "수분이 남아 있는 시간",
+        "자료의 설명"
+      ],
+      "rows": [
+        [
+          "거울에 김이 서렸다가 마름.",
+          "몇 분.",
+          "곰팡이 발생으로 설명되지 않습니다."
+        ],
+        [
+          "겨울마다 창턱이 매일 아침 젖어 있음.",
+          "여러 날 반복됨.",
+          "말리고 습도를 낮춰야 합니다."
+        ],
+        [
+          "누수와 결로가 함께 발생함.",
+          "48시간을 넘길 수 있음.",
+          "신속히 말리고 수분 발생원을 해결해야 합니다."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "새로 젖은 곳은 24~48시간 안에 말리세요.",
+        "가능하면 실내 습도를 CDC가 제시한 50% 이하의 범위로 유지하세요.",
+        "얼룩뿐 아니라 미국 EPA가 지목한 수분 발생원도 해결하세요.",
+        "이 페이지로 곰팡이 종류를 판정하거나 건물의 안전성을 승인하지 마세요."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "이 내용은 건강 진단이 아닙니다",
+      "text": "CDC 페이지는 일반적인 안내입니다. 질병이 있는 사람이나 넓은 범위에 곰팡이가 생긴 경우에는 자격을 갖춘 전문가의 도움이 필요합니다. 여기서 설명하는 원리는 수분과 시간의 조합입니다."
+    }
+  ],
+  "related_articles": [
+    "why-does-a-musty-smell-start-with-moisture",
+    "why-do-windows-get-condensation-on-the-inside",
+    "does-wiping-condensation-solve-a-wet-window"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "CONDENSATION-AND-MOLD",
+  "locale": "ko",
+  "slug": "can-condensation-lead-to-mold-growth",
+  "translation_of": "CONDENSATION-AND-MOLD",
+  "topic_id": "condensation"
+}

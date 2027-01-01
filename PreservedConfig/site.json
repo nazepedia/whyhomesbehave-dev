@@ -3,21 +3,25 @@
   "brand": {
     "name": {
       "en-US": "Why Homes Behave",
-      "zh-TW": "住宅現象研究室"
+      "zh-TW": "住宅現象研究室",
+      "ja": "住まいの現象研究室",
+      "ko": "주택 현상 연구실"
     }
   },
   "tagline": {
     "en-US": "The science behind moisture, heat, and airflow.",
-    "zh-TW": "解讀住宅中的濕氣、熱與空氣流動。"
+    "zh-TW": "解讀住宅中的濕氣、熱與空氣流動。",
+    "ja": "住まいの湿気・熱・空気の流れを科学的に読み解く。",
+    "ko": "주택의 습기, 열, 공기 흐름의 과학을 이해합니다."
   },
   "primary_locale": "en-US",
   "enabled_locales": [
     "en-US",
-    "zh-TW"
+    "zh-TW",
+    "ja",
+    "ko"
   ],
-  "disabled_locales": [
-    "ja"
-  ],
+  "disabled_locales": [],
   "base_url": "https://why-homes-behave.pages.dev",
   "deployment_status": "production-index",
   "sitemap_changefreq": "weekly",

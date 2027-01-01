@@ -1,0 +1,192 @@
+{
+  "robots": "inherit",
+  "seo_title": "결로를 닦아내면 젖은 창문 문제가 해결될까요?｜주택 현상 연구실",
+  "meta_description": "닦아내기는 한 번 생긴 액체 물을 제거할 뿐입니다. 미국 EPA는 수분 발생원을 줄이라고 권고하고 CDC는 남은 수분이 곰팡이로 이어질 수 있다고 설명합니다.",
+  "h1": "결로를 닦아내면 젖은 창문 문제가 해결될까요?",
+  "dek": "천으로 닦으면 이미 생긴 물은 제거할 수 있습니다. 하지만 방의 이슬점이나 유리 온도는 바뀌지 않습니다.",
+  "answer_first": "닦아내기는 미국 EPA가 결로 대처법으로 제시하는 '젖은 표면을 말리기'의 한 부분입니다. 나머지 한 부분은 수분 발생원을 줄이는 것입니다. 샤워, 요리 또는 가습기로 공기가 계속 습하면 물막은 다시 생깁니다. CDC는 자재가 계속 젖어 있으면 곰팡이가 자랄 수 있다고 설명합니다. 따라서 창턱을 축축하게 남기는 닦기 방식만으로는 충분하지 않습니다.",
+  "claim_ids": [
+    "WIP-01",
+    "WIP-02",
+    "WIP-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD",
+    "CDC-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "WIP-01",
+      "text": "표면을 말리는 것은 미국 EPA가 제시한 결로 대책의 절반에 불과합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "미국 EPA는 표면을 말리는 것과 함께 수분 발생원을 줄이라고 설명합니다.",
+      "limitations": "닦기를 금지하는 것이 아니라 두 번째 단계까지 하라는 뜻입니다."
+    },
+    {
+      "claim_id": "WIP-02",
+      "text": "자재에 남은 수분은 곰팡이가 자라는 데 이용됩니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "CDC-MOLD"
+      ],
+      "supports": "CDC는 곰팡이가 수분이 있는 곳에서 자라고 24~48시간 안에 말리라고 설명합니다.",
+      "limitations": "닦아내어 완전히 말린 창턱을 곰팡이가 자라는 장소라고 설명하지는 않습니다."
+    },
+    {
+      "claim_id": "WIP-03",
+      "text": "유리가 여전히 습한 공기의 이슬점보다 차가우면 물막은 다시 생깁니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "이는 미국 EPA의 수분 발생원을 줄이라는 권고와 습도가 여전히 높으면 결로가 재발한다는 물리적 관계를 함께 설명한 것입니다.",
+      "limitations": "미국 EPA는 유리 온도표를 발표하지 않았습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "미국 EPA는 실내 상대습도를 60% 미만, 이상적으로 30~50%로 유지하고 누수나 물이 튄 뒤에는 24~48시간 안에 말리도록 권고합니다. 창문, 벽 또는 배관에 결로가 생기면 표면을 닦고 수분 발생원을 줄이며, 샤워 중에는 욕실 환풍기나 창문을 사용하고 요리나 식기세척기 사용 중에는 배기 또는 창문 개방을 하며, 건조기는 가능한 한 실외로 배기하고 필요하면 냉방이나 제습기를 사용하도록 설명합니다. 냉수 배관의 단열과 가능한 범위의 공기 흐름 증가도 결로를 줄이는 데 도움이 된다고 합니다.",
+      "limitations": "일반 독자를 위한 안내이며 주택 검사를 대신하지 않습니다. 얼룩이 누수 때문인지 판정하거나 의료 조언을 제공하지 않습니다."
+    },
+    {
+      "source_id": "CDC-MOLD",
+      "title": "Mold",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "source_type": "Public-health guidance",
+      "url": "https://www.cdc.gov/mold-health/about/index.html",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "CDC는 곰팡이가 수분이 있는 곳에서 자라며 누수 주변이나 침수 후에 나타날 수 있다고 설명합니다. 종이, 목재, 석고보드, 카펫과 직물에도 생길 수 있습니다. 실내 습도를 낮게 유지하고 하루 종일 50%를 넘지 않도록 하며 필요하면 냉방이나 제습기를 사용할 것을 권고합니다. 곰팡이를 청소하면서 수분 문제를 해결하고 침수 후에는 24~48시간 안에 말리라고 설명합니다.",
+      "limitations": "건강과 관련된 일반 청소 및 예방 안내이며 개별 건물 진단이나 시공 기준이 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "half",
+      "text": "말리는 것은 필요하지만 그것만으로 충분하지 않습니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "미국 EPA는 결로를 발견하면 표면을 빠르게 말리고 수분 발생원을 줄이라고 설명합니다. 수건은 첫 번째 조치를 수행합니다. 환풍기, 가습기 사용 줄이기와 건조기의 실외 배기는 두 번째 조치입니다. 두 번째 조치를 생략하면 같은 유리가 다음 날 아침 다시 젖을 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "미국 EPA는 표면을 말리는 일과 수분 발생원을 줄이는 일을 함께 설명합니다.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sill",
+      "text": "창틀에 남은 물도 여전히 수분입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "CDC는 곰팡이가 수분이 있는 곳에서 자라며 목재와 먼지에도 생길 수 있다고 설명합니다. 창턱의 물을 목재에 묻히기만 하고 목재에서 제거하지 않으면 건조 시간은 계속 흐릅니다. 목표는 몇 분 동안 겉보기만 마르게 하는 것이 아니라 자재 자체를 말리는 것입니다."
+    },
+    {
+      "type": "source_note",
+      "text": "CDC가 제시하는 건조 시간은 젖은 상태가 계속되는 자재에 관한 기준입니다.",
+      "source_ids": [
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "returns",
+      "text": "물막이 다시 생기는 데는 물리적인 이유가 있습니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "유리가 이슬점보다 차가운 상태라면 새로운 수증기가 다시 액체 물이 됩니다. 닦아내도 유리가 따뜻해지지 않고 수증기가 방 밖으로 배출되지도 않습니다. 미국 EPA가 제시한 습도 범위, 즉 60% 미만이며 이상적으로는 30~50%라는 값이 물막의 재발을 줄이는 조건입니다."
+    },
+    {
+      "type": "source_note",
+      "text": "미국 EPA의 습도 범위는 닦아낸 뒤 이어서 해야 하는 예방 조치입니다.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "when-wipe",
+      "text": "닦아내기가 여전히 중요한 경우"
+    },
+    {
+      "type": "paragraph",
+      "text": "닦는 목적은 창틀 모서리에 물이 남지 않게 하는 것입니다. 그다음에는 수분 발생원을 바꾸어야 합니다. 두 기관의 자료는 한 가지 조치만으로는 수분 문제가 해결되지 않는다고 설명합니다."
+    },
+    {
+      "type": "table",
+      "caption": "닦아내기와 공기 환경 개선",
+      "headers": [
+        "조치",
+        "현재의 액체 물 제거",
+        "다음 물막 예방"
+      ],
+      "rows": [
+        [
+          "수건으로 유리를 닦기.",
+          "예.",
+          "아니요."
+        ],
+        [
+          "샤워 중 배기하기.",
+          "간접적으로 수증기를 줄임.",
+          "유리 온도가 새로운 이슬점보다 높으면 예방할 수 있음."
+        ],
+        [
+          "두 가지를 모두 하기.",
+          "예.",
+          "재발을 막을 가능성이 더 높아짐."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "창턱을 말리세요. 시야만 깨끗하게 하는 것이 아닙니다.",
+        "매일 아침 창문이 젖는다면 가습기 사용을 줄이세요.",
+        "욕실과 주방 배기는 실외로 연결하세요.",
+        "천 한 장으로 이슬점보다 차가운 표면을 바꿀 수 있다고 기대하지 마세요."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "닦아내기는 청소이지 수리가 아닙니다",
+      "text": "물이 복층 유리 안쪽에 있거나 건조한 계절에도 창틀 이음부에서 물이 흘러나온다면 실내 결로를 닦으라는 조언만으로는 그 경로를 설명할 수 없습니다."
+    }
+  ],
+  "related_articles": [
+    "why-do-windows-get-condensation-on-the-inside",
+    "why-can-windows-be-wet-when-the-room-feels-dry",
+    "can-condensation-lead-to-mold-growth"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "WIPING-CONDENSATION",
+  "locale": "ko",
+  "slug": "does-wiping-condensation-solve-a-wet-window",
+  "translation_of": "WIPING-CONDENSATION",
+  "topic_id": "condensation"
+}

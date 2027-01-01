@@ -1,0 +1,246 @@
+{
+  "content_id": "whb-zh-how-does-air-sealing-affect-condensation-on-windows",
+  "locale": "ja",
+  "slug": "how-does-air-sealing-affect-condensation-on-windows",
+  "translation_of": "whb-zh-how-does-air-sealing-affect-condensation-on-windows",
+  "topic_id": "condensation",
+  "seo_title": "窓まわりの気密処理は結露にどう影響する？｜住まいの現象研究室",
+  "meta_description": "窓まわりの気密処理は隙間風と熱損失を減らしますが、結露はガラス温度と室内露点にも左右されます。",
+  "h1": "窓まわりの気密処理は結露にどう影響する？",
+  "dek": "窓枠の隙間を密封すると外気の侵入や室内空気の漏出を抑えられます。ただし気密処理だけでガラス表面温度や室内湿度がすべて解決するわけではありません。",
+  "answer_first": "窓まわりの気密処理は、窓枠と壁の接合部などを通る空気の移動を減らし、隙間風や熱損失を抑えることがあります。空気漏れによる冷却が減れば、局所的な表面温度や結露条件が改善する場合もあります。ただし、結露はガラス表面温度と室内空気の露点で決まるため、気密処理だけでは冷たいガラスや高い室内湿度を必ず解消できません。",
+  "claim_ids": [
+    "C04-01",
+    "C04-02",
+    "C04-03",
+    "C04-04"
+  ],
+  "source_ids": [
+    "DOE_VENT",
+    "EPA_MOISTURE",
+    "ENERGYSTAR",
+    "ASHRAE16"
+  ],
+  "claims": [
+    {
+      "claim_id": "C04-01",
+      "text": "窓まわりの気密処理は、窓枠と壁の接合部などを通る空気漏れを減らします。",
+      "source_ids": [
+        "DOE_VENT",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOEの住宅気密ガイドは窓とドアの周囲を含む建物外皮の隙間を気密処理する考え方を説明しています。",
+      "limitations": "気密材の種類、施工位置、窓枠の損傷状態によって効果は異なります。"
+    },
+    {
+      "claim_id": "C04-02",
+      "text": "空気漏れを減らすと隙間風や空気による熱移動を抑えられる場合がありますが、ガラス自体の断熱性能を変えるわけではありません。",
+      "source_ids": [
+        "ENERGYSTAR",
+        "ASHRAE16"
+      ],
+      "risk_level": "GREEN",
+      "supports": "建築科学資料は圧力差による空気漏れが熱を運ぶ仕組みを説明しています。",
+      "limitations": "気密処理はガラスのU値や表面温度を直接改善する断熱窓への交換とは異なります。"
+    },
+    {
+      "claim_id": "C04-03",
+      "text": "表面結露はガラス温度が室内空気の露点を下回ると起こるため、気密処理と室内湿度・窓性能を合わせて考える必要があります。",
+      "source_ids": [
+        "DOE_VENT"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPAとASHRAEは表面結露が表面温度と周囲空気の露点に左右されると説明しています。",
+      "limitations": "この記事は特定の窓の漏水、ガラス性能、施工品質を診断しません。"
+    },
+    {
+      "claim_id": "C04-04",
+      "text": "表面結露はガラス温度が室内空気の露点を下回ると起こるため、気密処理と室内湿度・窓性能を合わせて考える必要があります。",
+      "source_ids": [
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPAとASHRAEは表面結露が表面温度と周囲空気の露点に左右されると説明しています。",
+      "limitations": "この記事は特定の窓の漏水、ガラス性能、施工品質を診断しません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE_VENT",
+      "title": "Consumer Guide to Home Ventilation",
+      "publisher": "美國能源部（U.S. Department of Energy）",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf#page=2",
+      "supports": "窓枠や建物外皮の隙間を気密処理する一般的な考え方。",
+      "limitations": "一般的な気密改善ガイドであり個別窓の施工詳細ではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "美國環境保護署（U.S. EPA）",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "supports": "圧力差による漏気と熱移動の関係。",
+      "limitations": "特定住宅の漏気量や温度分布を測定していません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "ENERGYSTAR",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR（美國環境保護署與能源部共同推動的能源效率計畫）",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "露点と表面結露の条件、冷たい窓ガラスで水が生じる仕組み。",
+      "limitations": "一般的な建築科学の説明で、個別住宅の結露診断ではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "露点と表面結露の条件、冷たい窓ガラスで水が生じる仕組み。",
+      "limitations": "一般的な建築科学の説明で、個別住宅の結露診断ではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-air-sealing-changes",
+      "text": "気密処理が減らすのは窓まわりの空気漏れ"
+    },
+    {
+      "type": "paragraph",
+      "text": "窓枠と壁の接合部に隙間があると、風や室内外の圧力差によって空気が出入りする場合があります。窓まわりの気密処理は、この経路を減らし、冷たい外気が室内へ入ることや暖房された空気が外へ漏れることを抑えます。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "EPA_MOISTURE"
+      ],
+      "text": "窓まわりの気密処理は建物外皮の空気漏れを制御する対策です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-window-condensation-may-remain",
+      "text": "気密を高めても窓の結露が起こる理由"
+    },
+    {
+      "type": "paragraph",
+      "text": "空気漏れが減ることで窓周辺のドラフトが弱まり、局所的な熱損失が改善する場合があります。しかしガラス自体の熱抵抗は変わりません。ガラスが屋外温度に近いほど冷たくなる場合は、気密処理後も結露が残る可能性があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ENERGYSTAR",
+        "ASHRAE16"
+      ],
+      "text": "結露は表面温度と露点の関係によって決まります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tightness-and-ventilation",
+      "text": "気密処理と断熱は同じではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "窓の結露は、ガラス表面温度が室内空気の露点を下回ると発生します。気密処理で空気漏れを減らしても、室内の水蒸気量が多い、またはガラスが十分に冷たい場合は結露することがあります。湿度管理、換気、窓の断熱性能も合わせて考える必要があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT"
+      ],
+      "text": "気密処理とガラスの断熱性能は別の機能です。"
+    },
+    {
+      "type": "paragraph",
+      "text": "気密処理は空気漏れを減らす対策であり、ガラスの断熱性能や室内湿度をすべて解決するものではありません。窓の結露が続く場合は、隙間風、室内湿度、窓表面温度を分けて確認してください。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE"
+      ],
+      "text": "この段落は「Moisture Control Guidance for Building Design, Construction and Maintenance」を参照しています。資料では、換気による除湿効果は室内外の露点の比較で決まり、シャワーや調理で発生する湿った空気を屋外へ排出すると室内の水分負荷を減らせると説明しています。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "balanced-approach",
+      "text": "要点"
+    },
+    {
+      "type": "list",
+      "items": [
+        "窓枠と壁の接合部など、制御されていない空気漏れを先に補修し、窓枠周辺に適切な断熱があることを確認します。",
+        "入浴、調理、室内干しの際は、屋外へ排気する換気設備を使用します。",
+        "室内外の露点、空調の運転状況、季節を踏まえて、窓開け換気が適切か判断します。",
+        "窓に結露が残る場合は、室内の温湿度とガラス表面温度を測り、室内の水分が多いのか、ガラスが冷たいのか、または両方が原因なのかを確認します。"
+      ],
+      "style": "ordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "EPA_MOISTURE",
+        "ENERGYSTAR"
+      ],
+      "text": "この段落は「Consumer Guide to Home Ventilation」「Moisture Control Guidance for Building Design, Construction and Maintenance」「Residential Windows, Doors, & Skylights」を参照しています。これらの資料は、湿った空気が冷たい表面に触れると結露すること、気密性を高めた後には汚染物質や湿気の蓄積を防ぐため制御換気が必要になる場合があること、換気による除湿は室内外の露点差に左右されること、窓の内側表面が室内の露点を下回ると結露することなどを説明しています。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "気密処理だけで結露が必ずなくなるわけではない",
+      "text": "窓ガラスが露点より冷たいままなら、隙間風を減らしても結露が残る場合があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT"
+      ],
+      "text": "この段落は「Consumer Guide to Home Ventilation」を参照しています。資料では、気密性を高めた後には汚染物質や湿気の蓄積を防ぐため、制御された換気が必要になる場合があると説明しています。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "判斷重點"
+    },
+    {
+      "type": "paragraph",
+      "text": "気密改善は空気の経路を制御できますが、湿気管理の代わりにはなりません。窓の結露を減らすには、室内の水分発生源、制御換気、窓枠の断熱、ガラス内側の表面温度をあわせて考える必要があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "ENERGYSTAR",
+        "EPA_MOISTURE"
+      ],
+      "text": "この段落は「Consumer Guide to Home Ventilation」「Residential Windows, Doors, & Skylights」「Moisture Control Guidance for Building Design, Construction and Maintenance」を参照しています。これらの資料は、湿った空気が冷たい表面に触れると結露すること、気密性を高めた後には制御換気が必要になる場合があること、窓の内側表面が室内の露点を下回ると結露すること、換気による除湿は室内外の露点差に左右されることを説明しています。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "why-can-a-cold-wall-in-a-corner-show-mold",
+    "what-is-the-relationship-between-relative-humidity-and-condensation-risk"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

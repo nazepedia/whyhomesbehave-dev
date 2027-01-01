@@ -1,0 +1,126 @@
+{
+  "robots": "inherit",
+  "seo_title": "夏に水蒸気が室内へ移動することがあるのはなぜ？｜住まいの現象研究室",
+  "meta_description": "夏に水蒸気が室内側へ拡散する経路と、屋外の湿った空気が室内へ漏れ込む経路の違いを説明します。",
+  "h1": "夏に水蒸気が室内へ押し込まれることがあるのはなぜ？",
+  "dek": "夏に屋外が暑く湿っていると、水蒸気濃度の高い側は壁の外側になる場合があります。拡散は内向きになり、屋外空気の漏入も室内の湿度を高めます。この二つは分けて説明する必要があります。",
+  "answer_first": "Virginia Techは、夏に屋外の水分が建物へ入ることを水蒸気拡散の原因の一つとして挙げています。また、夏に屋外空気が室内へ漏れ込むことを、室内湿度を増やす空気の経路として別に挙げています。冷たい側が室内へ移る場合もあるため、冬のように常に内側から外側へ向かうとは限りません。",
+  "claim_ids": [
+    "SVIN-01",
+    "SVIN-02",
+    "SVIN-03"
+  ],
+  "source_ids": [
+    "VT-EXT-MOISTURE-2020",
+    "BSC-BSD-106"
+  ],
+  "claims": [
+    {
+      "claim_id": "SVIN-01",
+      "text": "夏に屋外の水分が拡散によって建物内へ入ることは、水蒸気拡散の原因の一つとして挙げられています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "教材にある拡散の原因一覧。",
+      "limitations": "すべての気候の夏に当てはまるわけではなく、量も示されていません。"
+    },
+    {
+      "claim_id": "SVIN-02",
+      "text": "夏に屋外空気が室内へ漏れ込むと、室内空気に水分が加わります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "同じ教材の空気漏入の一覧で、拡散とは別に記載されています。",
+      "limitations": "空気漏入と拡散を一つの数値として混同してはいけません。"
+    },
+    {
+      "claim_id": "SVIN-03",
+      "text": "冷たい側が変わるため、夏と冬で同じ対策が使えるとは限りません。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106にある季節条件の説明。",
+      "limitations": "特定の気候区分に対する壁の仕様は指定していません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "夏に内向きとなる水蒸気拡散と、夏の屋外空気の漏入によって室内湿度が増えること。",
+      "limitations": "二つの経路は別々に記載されています。流量はありません。"
+    },
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2026-12-31",
+      "supports": "夏と冬では冷たい側が異なるため、対策も異なるという原則。",
+      "limitations": "原則の説明であり、構造図は含まれていません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "冬の説明では、室内の水蒸気が外へ向かうことがよくあります。夏に屋外の方が暖かく、より湿っていれば、水蒸気濃度が高いのは屋外かもしれません。水蒸気の移動方向は逆になることがあり、さらに漏気は湿った空気そのものを別途室内へ運び込みます。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "diffusion-can-reverse",
+      "text": "拡散の方向は変わることがある"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Techは拡散の原因として、夏に屋外の水分が建物内へ入ることを挙げています。同じ一覧には、シャワーや調理で生じた水蒸気が仕上げ材を通って外へ向かうこと、湿った床下空気が建物に入ることも記載されています。方向はどちら側の濃度が高いかによって決まり、壁に常に外向きの固定された流れがあるわけではありません。BSD-106は、冷たい側が変わることを、夏と冬を分けて考える理由として説明しています。"
+    },
+    {
+      "type": "source_note",
+      "text": "夏に内向きとなる拡散はVirginia Techに、季節によって対策が異なるという説明はBSD-106に記載されています。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020",
+        "BSC-BSD-106"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "leaks-carry-a-separate-parcel",
+      "text": "空気漏入は別のまとまった空気の移動"
+    },
+    {
+      "type": "paragraph",
+      "text": "教材は、夏に屋外空気が室内へ入り、室内湿度を増やすことを、拡散ではなく空気漏入の一覧に記載しています。窓を開けること、排気ファンの補給空気、風圧による漏気などはこの経路です。ここから入る水分量は、同じ壁を通る拡散よりはるかに多い場合がありますが、これは教材が壁の空洞について示す一般的な比較であり、夏専用の新しい数値ではありません。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "すべての夏の壁が水分を内側へ運ぶわけではない",
+      "text": "乾燥気候の夏は、屋外の水蒸気量が少ない場合があります。このページの「夏」という説明は、「屋外の方が湿っている」という条件と合わせて読む必要があります。この記事は月だけを基準に特定の壁の状態を判断しません。"
+    }
+  ],
+  "related_articles": [
+    "why-does-water-vapor-tend-to-move-toward-the-colder-side",
+    "why-can-ventilating-with-humid-outdoor-air-raise-indoor-moisture",
+    "what-is-the-difference-between-vapor-diffusion-and-air-carried-moisture"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "SUMMER-VAPOR-INWARD",
+  "locale": "ja",
+  "slug": "why-can-summer-drive-water-vapor-inward",
+  "translation_of": "SUMMER-VAPOR-INWARD",
+  "topic_id": "moisture"
+}
