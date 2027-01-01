@@ -56,7 +56,7 @@
     {
       "source_id": "S-WINDOW-ASHRAE",
       "title": "Thermal Comfort",
-      "publisher": "ASHRAE Handbook",
+      "publisher": "ASHRAE",
       "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx",
       "supports": "說明冷窗與未隔熱牆面可能造成不均勻輻射環境，人在室內即使空氣溫度尚可，也可能感到熱舒適不佳。",
       "limitations": "章節討論的是熱舒適原理，不代表每一扇窗戶或每一種房間都會產生相同程度的不適。",
@@ -67,23 +67,23 @@
     {
       "source_id": "S-WINDOW-DOE",
       "title": "High-Performance Window Systems: Glass",
-      "publisher": "美國能源部 Building Science Education",
+      "publisher": "U.S. Department of Energy (DOE), Building Science Education",
       "url": "https://bsesc.energy.gov/energy-basics/high-performance-window-systems-glass",
       "supports": "說明玻璃會傳遞熱量，以及多層玻璃、低輻射鍍膜與隔熱窗框等設計如何減少熱傳並改善舒適度。",
       "limitations": "資料介紹窗戶設計特性，未提供特定住宅的窗戶面積、氣候或熱損失計算。",
       "accessed_at": "2027-01-01",
-      "source_type": "technical_institution",
+      "source_type": "government",
       "published_at": ""
     },
     {
       "source_id": "S-WINDOW-HEAT",
       "title": "Heat Flow",
-      "publisher": "美國能源部 Building Science Education",
+      "publisher": "U.S. Department of Energy (DOE), Building Science Education",
       "url": "https://bsesc.energy.gov/energy-basics/heat-flow",
       "supports": "說明住宅熱傳的傳導、對流與輻射三種基本機制，可用於解釋窗戶和室內空氣之間的熱交換。",
       "limitations": "屬於基礎原理說明，不能單獨量化個別窗戶的性能。",
       "accessed_at": "2027-01-01",
-      "source_type": "technical_institution",
+      "source_type": "government",
       "published_at": ""
     }
   ],
