@@ -301,9 +301,7 @@
     "what-is-thermal-mass-and-how-does-it-affect-a-house"
   ],
   "related_topic_ids": [
-    "building-envelope",
-    "climate-adaptation",
-    "cooling-efficiency"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }
