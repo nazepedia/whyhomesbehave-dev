@@ -1,0 +1,387 @@
+{
+  "content_id": "whb-cond-03-01",
+  "locale": "en-US",
+  "slug": "why-do-mirrors-fog-even-with-a-bathroom-fan",
+  "translation_of": "whb-cond-03-01",
+  "topic_id": "condensation",
+  "seo_title": "Why Does the Bathroom Mirror Still Fog Up When the Exhaust Fan Is On? | Home Behavior Research",
+  "meta_description": "Explains why a bathroom mirror can still fog while the exhaust fan is running: localized moisture plumes and dew-point changes, mirror thermal mass, duct static-pressure losses, inadequate make-up air, and fan operating time. Outcomes depend on the room and climate conditions.",
+  "h1": "Why Does the Bathroom Mirror Still Fog Up When the Exhaust Fan Is On?",
+  "dek": "An exhaust fan gradually dilutes and removes moisture; it does not instantly eliminate the vapor plume produced by a shower. The extent and duration of mirror fogging depend on surface temperature, the local dew point, and the actual effective exhaust airflow.",
+  "answer_first": "A bathroom mirror may still fog while the exhaust fan is running because showering can create a warm, humid airflow with a high dew point directly in front of the mirror faster than the exhaust system can exchange the air. The glass also warms more slowly, allowing localized condensation to form. How long the fog persists depends on duct static-pressure losses, the availability of a make-up air path, exhaust outlet location, operating time, and the moisture content of the incoming air.",
+  "risk_level": "GREEN",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "NWS_DEW"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "statement": "When the water-vapor partial pressure in the local air around a bathroom mirror reaches saturation at the mirror's surface temperature—that is, when the mirror temperature is at or below the local air dew point—water vapor condenses on the mirror and causes fogging, even while the exhaust fan is operating.",
+      "source_ids": [
+        "S01",
+        "NWS_DEW"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle",
+      "text": "When the water-vapor partial pressure in the local air around a bathroom mirror reaches saturation at the mirror's surface temperature—that is, when the mirror temperature is at or below the local air dew point—water vapor condenses on the mirror and causes fogging, even while the exhaust fan is operating.",
+      "risk_level": "GREEN",
+      "supports": "The cited basis includes the National Weather Service resource “Dew Point vs. Humidity,” which explains that dew point is the temperature at which the moisture in air reaches saturation. Dew or condensation may form on an object when its surface cools to or below the dew point of the surrounding air.",
+      "limitations": "Limitations: The National Weather Service resource “Dew Point vs. Humidity” explains dew point and humidity in meteorological contexts; it does not measure instantaneous temperature and humidity gradients near a bathroom mirror. Actual fogging still depends on mirror temperature and the local vapor plume. The sources provide general principles or residential ventilation guidance, not on-site measurements of airflow, temperature, or humidity in a specific bathroom."
+    },
+    {
+      "claim_id": "C02",
+      "statement": "ANSI/ASHRAE Standard 62.2 provides common reference rates for local bathroom exhaust in homes (50 cfm for intermittent operation or 20 cfm for continuous operation; actual regulatory requirements depend on the version adopted locally). These rates are primarily intended to dilute and remove moisture from the indoor environment as a whole; they may not immediately capture the concentrated hot-water vapor plume that travels directly toward the mirror during a shower.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline",
+      "text": "ANSI/ASHRAE Standard 62.2 provides common reference rates for local bathroom exhaust in homes (50 cfm for intermittent operation or 20 cfm for continuous operation; actual regulatory requirements depend on the version adopted locally). These rates are primarily intended to dilute and remove moisture from the indoor environment as a whole; they may not immediately capture the concentrated hot-water vapor plume that travels directly toward the mirror during a shower.",
+      "risk_level": "YELLOW",
+      "supports": "The cited basis includes Home Ventilating Institute (HVI) guidance on residential ventilation and exhaust fans, which supports the distinction between rated and field-measured fan airflow, the effects of duct pressure losses and backdraft dampers, make-up air and airflow short-circuiting, and the general recommendation to keep the fan running after showering.",
+      "limitations": "Limitations: HVI provides general equipment-performance and application principles, not an actual airflow diagnosis for a specific home. The effect of extended fan operation varies with climate humidity, room size, and equipment efficiency. The sources provide general principles or residential ventilation guidance, not on-site measurements of airflow, temperature, or humidity in a particular bathroom."
+    },
+    {
+      "claim_id": "C03",
+      "statement": "A fan's rated airflow is not the same as its installed airflow. Long ducts, too many bends, crushed flexible ducting, dusty grilles, or an obstructed outdoor backdraft damper can all increase static-pressure losses and significantly reduce actual exhaust capacity.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "A fan's rated airflow is not the same as its installed airflow. Long ducts, too many bends, crushed flexible ducting, dusty grilles, or an obstructed outdoor backdraft damper can all increase static-pressure losses and significantly reduce actual exhaust capacity.",
+      "risk_level": "YELLOW",
+      "supports": "The cited basis includes Home Ventilating Institute (HVI) guidance on residential ventilation and exhaust fans, which supports the distinction between rated and field-measured fan airflow, the effects of duct pressure losses and backdraft dampers, make-up air and airflow short-circuiting, and the general recommendation to keep the fan running after showering.",
+      "limitations": "Limitations: HVI provides general equipment-performance and application principles, not an actual airflow diagnosis for a specific home. The effect of extended fan operation varies with climate humidity, room size, and equipment efficiency. The sources provide general principles or residential ventilation guidance, not on-site measurements of airflow, temperature, or humidity in a particular bathroom."
+    },
+    {
+      "claim_id": "C04",
+      "statement": "If a bathroom lacks an adequate make-up air pathway—for example, because the gap beneath the door is too small or the door is sealed too tightly—the exhaust fan may not be able to establish effective air exchange. If the fan is installed too close to the door gap, airflow may short-circuit, making it difficult to remove moisture from the shower area and the space in front of the mirror.",
+      "source_ids": [
+        "S03",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "If a bathroom lacks an adequate make-up air pathway—for example, because the gap beneath the door is too small or the door is sealed too tightly—the exhaust fan may not be able to establish effective air exchange. If the fan is installed too close to the door gap, airflow may short-circuit, making it difficult to remove moisture from the shower area and the space in front of the mirror.",
+      "risk_level": "YELLOW",
+      "supports": "The cited basis includes Home Ventilating Institute (HVI) guidance on the difference between rated and measured fan airflow, duct pressure losses and backdraft dampers, make-up air and airflow short-circuiting, and continued fan operation after showering. It also includes the U.S. Department of Energy resource “Energy Saver: Ventilation,” which supports the role of local exhaust (such as a bathroom fan) in removing moisture at its source and the interaction between ventilation pathways and building airtightness.",
+      "limitations": "Limitations: HVI provides general equipment-performance and application principles, not measured airflow diagnostics for a specific home; the effect of extended operation varies with climate humidity, room size, and equipment efficiency. The DOE page focuses on energy efficiency and general residential-system concepts. Actual airflow paths must be assessed in light of door-gap dimensions, bathroom layout, and the whole-house ventilation system. The sources provide general principles or residential ventilation guidance, not on-site airflow, temperature, and humidity measurements for a particular bathroom."
+    },
+    {
+      "claim_id": "C05",
+      "statement": "The U.S. EPA recommends exhausting air from moisture-generating areas such as bathrooms directly outdoors and keeping overall indoor relative humidity below 60% (30%–50% is often recommended as an ideal range). Allowing damp surfaces to dry thoroughly within 24–48 hours generally helps limit mold growth.",
+      "source_ids": [
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline",
+      "text": "The U.S. EPA recommends exhausting air from moisture-generating areas such as bathrooms directly outdoors and keeping overall indoor relative humidity below 60% (30%–50% is often recommended as an ideal range). Allowing damp surfaces to dry thoroughly within 24–48 hours generally helps limit mold growth.",
+      "risk_level": "YELLOW",
+      "supports": "The cited basis includes the U.S. Environmental Protection Agency resource “A Brief Guide to Mold, Moisture and Your Home,” which supports general recommendations to exhaust bathroom moisture outdoors, keep indoor relative humidity below 60% (ideally around 30%–50%), and dry damp surfaces within 24–48 hours to reduce mold risk.",
+      "limitations": "Limitations: The EPA guide provides general prevention and maintenance recommendations. It does not provide engineering calculations for an individual building's exhaust-fan model or mirror anti-fog coating. In climates where outdoor air is already very humid, ordinary ventilation alone may not keep relative humidity low for extended periods. The sources provide general principles or residential ventilation guidance, not on-site airflow, temperature, and humidity measurements for a particular bathroom."
+    },
+    {
+      "claim_id": "C06",
+      "statement": "Continuing to run the exhaust fan for a while after showering (a common recommendation is about 20–30 minutes; the actual time depends on airflow, room volume, outdoor humidity, and residual standing water) generally helps remove remaining moisture and allows the mirror to clear, compared with switching the fan off immediately.",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "confidence": "moderate",
+      "claim_type": "practical_observation",
+      "text": "Continuing to run the exhaust fan for a while after showering (a common recommendation is about 20–30 minutes; the actual time depends on airflow, room volume, outdoor humidity, and residual standing water) generally helps remove remaining moisture and allows the mirror to clear, compared with switching the fan off immediately.",
+      "risk_level": "YELLOW",
+      "supports": "The cited basis includes HVI guidance on rated versus measured fan airflow, duct pressure losses and backdraft dampers, make-up air and airflow short-circuiting, and extended fan operation after showering. It also includes the EPA guide “A Brief Guide to Mold, Moisture and Your Home,” which supports general recommendations to exhaust bathroom moisture outdoors, keep indoor relative humidity below 60% (ideally around 30%–50%), and dry damp surfaces within 24–48 hours to reduce mold risk.",
+      "limitations": "Limitations: HVI provides general equipment-performance and application principles, not measured airflow diagnostics for a particular home; the effect of extended fan operation varies with outdoor humidity, room size, and equipment efficiency. The EPA guide provides general prevention and maintenance recommendations, not engineering calculations for a specific exhaust fan or mirror anti-fog coating. In climates where outdoor air is already very humid, ordinary ventilation alone may not keep relative humidity low for extended periods. The sources provide general principles or residential ventilation guidance, not on-site airflow, temperature, and humidity measurements for a particular bathroom."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "Supports principles of psychrometrics, including the relationships among temperature, relative humidity, humidity ratio, and dew-point temperature. (The dew-point values in the article are simplified estimates using standard sea-level pressure of 101.325 kPa.)",
+      "limitations": "The handbook describes thermodynamic principles and idealized well-mixed air conditions. Actual bathrooms may have substantial temperature and humidity stratification and transient vapor plumes, so local dew point and airflow distribution change over time and with room geometry.",
+      "claim_ids": [
+        "C01"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "ANSI/ASHRAE Standard 62.2 — Ventilation and Acceptable Indoor Air Quality in Residential Buildings",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/standards-and-guidelines",
+      "source_type": "standard",
+      "supports": "Supports common reference rates for local exhaust in residential bathrooms (such as 50 cfm for intermittent operation and 20 cfm for continuous operation), as well as the principles that exhaust equipment must overcome duct static pressure and discharge outdoors.",
+      "limitations": "The standard is part of the North American residential ventilation framework. Local building codes may adopt different editions or airflow calculation methods. Meeting the specified airflow rate also does not guarantee that a mirror will never fog during a shower.",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Home Ventilating Institute (HVI) — Residential Ventilation & Exhaust Fan Guidance",
+      "publisher": "Home Ventilating Institute (HVI)",
+      "url": "https://www.hvi.org/",
+      "source_type": "technical_institution",
+      "supports": "Supports discussion of the difference between rated fan airflow and measured installed airflow, the effects of duct pressure losses and backdraft dampers, the concepts of make-up air and airflow short-circuiting, and the general recommendation to continue fan operation after showering.",
+      "limitations": "HVI provides general equipment-performance and application principles rather than measured airflow diagnostics for a specific home. The effect of extended operation varies with climate humidity, floor area, and equipment efficiency.",
+      "claim_ids": [
+        "C02",
+        "C03",
+        "C04",
+        "C06"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S04",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government",
+      "supports": "Supports general guidance to exhaust bathroom moisture directly outdoors, keep indoor relative humidity below 60% (ideally around 30%–50%), and dry damp surfaces within 24–48 hours to reduce mold risk.",
+      "limitations": "The EPA guide provides general prevention and maintenance recommendations, not engineering calculations for a specific building's exhaust-fan model or mirror anti-fog coating. In climates where outdoor air is already very humid, ordinary ventilation alone may not keep relative humidity low for extended periods.",
+      "claim_ids": [
+        "C05",
+        "C06"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S05",
+      "title": "Energy Saver: Ventilation",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/energysaver/ventilation",
+      "source_type": "government",
+      "supports": "Supports the role of local exhaust (such as a bathroom fan) in removing moisture at its source, and the interaction between ventilation pathways and building airtightness.",
+      "limitations": "The DOE page focuses on energy efficiency and general residential-system concepts. Actual airflow paths must be assessed in light of door-gap dimensions, bathroom layout, and whole-house ventilation configuration.",
+      "claim_ids": [
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "NWS_DEW",
+      "title": "Dew Point vs. Humidity",
+      "publisher": "National Weather Service",
+      "source_type": "government",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "The National Weather Service explains that dew point is the temperature at which the moisture in air reaches saturation. Dew or condensation may form on an object when its surface cools to or below the dew point of the surrounding air.",
+      "limitations": "The material explains dew point and humidity in meteorological contexts and does not measure instantaneous temperature and humidity gradients near a bathroom mirror. Actual fogging still depends on mirror temperature and the local vapor plume."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-vs-mirror",
+      "text": "Why an Exhaust Fan Cannot Instantly Prevent Condensation: The Competition Between Mirror Temperature and Dew Point"
+    },
+    {
+      "type": "paragraph",
+      "text": "During a shower, mirror fogging is essentially a local contest between the rate at which moisture accumulates and the surface-temperature conditions. As hot water continuously produces water vapor, the local air temperature and moisture content in the bathroom rise quickly. If the dew point of the air layer contacting the mirror is higher than the temperature of the glass, water vapor condenses into tiny droplets on the smooth surface and causes fogging."
+    },
+    {
+      "type": "paragraph",
+      "text": "An exhaust fan lowers the overall dew point in the room by removing humid air and drawing in drier air from adjacent spaces. However, air exchange takes time, and the fan cannot instantly eliminate the localized vapor plume produced as hot water is sprayed. In winter, or in a room after air conditioning has been running, the mirror glass and the wall behind it often have substantial thermal mass. Their surfaces warm more slowly than the surrounding warm, humid air, so brief fogging can still occur even when the exhaust fan is running continuously."
+    },
+    {
+      "type": "table",
+      "caption": "Common Bathroom Air Temperature and Relative-Humidity Combinations and Their Corresponding Dew Points (Assuming Standard Sea-Level Pressure of 101.325 kPa and Well-Mixed Air)",
+      "headers": [
+        "Local Air Temperature",
+        "Relative Humidity",
+        "Corresponding Dew Point",
+        "Humidity Ratio (g/kg Dry Air)",
+        "Absolute Humidity (g/m³)"
+      ],
+      "rows": [
+        [
+          "24 °C",
+          "60%",
+          "15.8 °C",
+          "11.2 g/kg",
+          "13.1 g/m³"
+        ],
+        [
+          "24 °C",
+          "70%",
+          "18.2 °C",
+          "13.1 g/kg",
+          "15.2 g/m³"
+        ],
+        [
+          "24 °C",
+          "80%",
+          "20.3 °C",
+          "15.0 g/kg",
+          "17.4 g/m³"
+        ],
+        [
+          "26 °C",
+          "70%",
+          "20.1 °C",
+          "14.8 g/kg",
+          "17.0 g/m³"
+        ],
+        [
+          "26 °C",
+          "80%",
+          "22.3 °C",
+          "17.0 g/kg",
+          "19.5 g/m³"
+        ],
+        [
+          "28 °C",
+          "80%",
+          "24.2 °C",
+          "19.1 g/kg",
+          "21.8 g/m³"
+        ],
+        [
+          "28 °C",
+          "90%",
+          "26.2 °C",
+          "21.6 g/kg",
+          "24.5 g/m³"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "As the table shows, when local bathroom air reaches 26 °C and relative humidity rises to 80%, the dew point is approximately 22.3 °C. Even if the mirror does not feel particularly cold, moisture can still condense if its temperature is below 22.3 °C—for example, when it is adjacent to a cold exterior wall or in a room that has just been air-conditioned. Temperature and humidity in an actual home can vary substantially with water temperature, shower duration, partition areas, and ventilation locations, so the table is intended only to illustrate relative trends."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "NWS_DEW"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "The relationship between dew point and humidity is based on the National Weather Service explanation: condensation may occur when a surface cools to or below the dew point of the surrounding air. Whether a bathroom mirror fogs still depends on local moisture and surface temperature."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-bottlenecks",
+      "text": "A Noisy Fan Does Not Necessarily Mean It Is Removing Air Effectively: Five Common Airflow Variables"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many people find that an exhaust fan sounds loud while the mirror remains fogged for a long time. This is often not due to a single fault, but to several system conditions acting together. In residential ventilation practice, the rated airflow of an exhaust fan (for example, common reference rates of 50 cfm for intermittent bathroom exhaust or 20 cfm for continuous exhaust; actual requirements depend on the locally adopted code edition) is measured under standardized laboratory static-pressure conditions. Installed performance may be reduced by the following factors:"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Excessive duct resistance: Long ducts, too many bends, crushed or sagging flexible ducting, and dusty grilles or filters increase static-pressure losses and reduce actual airflow.",
+        "Blocked exhaust outlet: If an exterior louver or outdoor backdraft damper is stuck or clogged with lint, or the duct is mistakenly connected to a ceiling cavity or attic that does not vent outdoors, moisture cannot be discharged effectively.",
+        "Insufficient make-up air: If the bathroom door and windows are closed and the gap beneath the door is too small or there is no transfer grille, the exhaust fan may create slight negative pressure and be unable to exhaust an adequate volume of air.",
+        "Airflow short-circuiting: If the exhaust grille is installed immediately above the bathroom door, it may mostly remove the drier air that has just entered through the door gap, bypassing the humid air near the shower and in front of the mirror.",
+        "Insufficient operating time: Many people switch off the exhaust fan as soon as they turn off the water, even though wet floors, shower curtains, and walls continue releasing moisture through evaporation, keeping the air close to saturation."
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "claim_ids": [
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "text": "Bathroom exhaust reference rates and the effects of airflow losses are summarized from ANSI/ASHRAE Standard 62.2, HVI, and U.S. DOE ventilation resources. The actual minimum airflow rate depends on the version of the local code."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "when-normal-vs-attention",
+      "text": "Transient Fogging Versus Persistent Dampness: The Difference Depends on How Quickly It Clears"
+    },
+    {
+      "type": "paragraph",
+      "text": "A mirror is made of nonporous glass, so brief fogging does not necessarily indicate a problem with the wall assembly or ventilation system. More useful indicators are how quickly the mirror dries after the water is turned off and whether other porous materials also remain damp for a long time. In general, when the bathroom exhausts air outdoors properly, the door gap provides adequate make-up air, and outdoor conditions are favorable, keeping the fan running for about 20–30 minutes after showering should allow the mirror and nearby walls to gradually dry. The required time still depends on bathroom volume, outdoor relative humidity, season, and exhaust efficiency."
+    },
+    {
+      "type": "paragraph",
+      "text": "By contrast, if large areas of the mirror and tiles are still dripping more than half an hour after the water is turned off, towels do not dry readily, or dark damp marks frequently appear around ceiling sealant and paint edges, moisture may be accumulating faster than the space can remove it over the long term. The U.S. EPA recommends keeping overall indoor relative humidity below 60% where possible (often ideally 30%–50%) and allowing damp surfaces and materials to dry thoroughly within 24–48 hours to reduce mold risk."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "The Practical Limitation of Outdoor Humidity",
+      "text": "During a rainy season or other periods of high outdoor humidity, the make-up air entering the bathroom already contains substantial moisture. The exhaust fan can still help remove the additional moisture peak generated by showering, but it may not be able to lower indoor relative humidity below the outdoor level. Further drying depends on other measures, such as dehumidification equipment, air-conditioning operation, or management of surface materials."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Confirm That the Exhaust Duct Actually Leads Outdoors",
+      "text": "Do not judge ventilation by sound alone. If moisture is being discharged into a ceiling cavity or attic instead of outdoors, a visible mirror-fogging issue may become a hidden moisture problem within the building assembly. Have a professional with ventilation-installation experience inspect the duct routing."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "claim_ids": [
+        "C05",
+        "C06"
+      ],
+      "text": "General guidance on extended exhaust-fan operation, maintaining relative humidity below 60%, and drying damp materials within 24–48 hours is drawn from HVI and the U.S. EPA indoor mold-prevention guide. Actual effectiveness depends on climate and room conditions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "practical-checks",
+      "text": "Basic Conditions You Can Check Without Removing or Disassembling Anything"
+    },
+    {
+      "type": "paragraph",
+      "text": "To determine whether mirror fogging in your bathroom is a normal transient effect or is limited by ventilation, start with basic, non-invasive observations. For example, note how quickly the mirror clears when the fan continues running for 20–30 minutes after showering, whether the door gap provides adequate make-up air, whether the exhaust grille is dusty, and whether an uninsulated exterior wall is directly behind the mirror. No single observation replaces professional airflow testing, such as velocity or pressure-difference measurements, but these checks can help determine whether duct inspection or changes in ventilation habits may be needed."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-difference-between-surface-condensation-and-interstitial-condensation",
+    "why-can-a-closet-door-show-condensation",
+    "how-does-indoor-air-temperature-affect-window-condensation"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "robots": "inherit"
+}
