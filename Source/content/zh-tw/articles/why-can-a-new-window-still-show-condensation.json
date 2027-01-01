@@ -132,12 +132,12 @@
     },
     {
       "source_id": "S04",
-      "title": "Purchasing Energy-Efficient Residential Windows, Doors, and Skylights",
-      "publisher": "U.S. Department of Energy (DOE)",
-      "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
-      "source_type": "government",
-      "supports": "DOE 指引說明住宅窗戶的 U-factor、SHGC、玻璃與窗框性能等選購指標，可作為比較整窗熱性能的依據。",
-      "limitations": "此資料為一般採購與性能說明，不是對特定窗戶在實際住宅環境中的結露保證，也不能取代現場安裝檢查。",
+      "title": "Residential Product Certification",
+      "publisher": "National Fenestration Rating Council (NFRC)",
+      "url": "https://nfrc.org/residential/",
+      "source_type": "rating_organization",
+      "supports": "NFRC 住宅產品認證說明窗戶、門及天窗的 U-factor、SHGC、可見光透射率、漏氣與結露指標等第三方性能評級，可支持對整窗性能標示的說明。",
+      "limitations": "NFRC 評級用於比較依標準測試或模擬所得的產品性能，不保證特定現場安裝條件下完全不結露，也不能診斷施工接縫問題。",
       "claim_ids": [
         "C03",
         "C04"
