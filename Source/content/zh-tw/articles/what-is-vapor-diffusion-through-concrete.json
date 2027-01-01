@@ -9,7 +9,6 @@
   "h1": "水氣如何透過混凝土擴散？",
   "dek": "混凝土並非完全阻隔水氣。水蒸氣會依兩側壓差與材料透濕性移動，但不能把這種擴散與液態滲漏混為一談。",
   "answer_first": "水氣擴散是水蒸氣穿過材料的過程，受水蒸氣壓差及混凝土／塗層的透濕性影響；低透濕層能減緩擴散，也須兼顧牆體原有水分的乾燥路徑。",
-  "risk_level": "GREEN",
   "claim_ids": [
     "C01",
     "C02",
@@ -29,7 +28,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Moisture in basements: causes and solutions」、「Building Science Introduction — Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -38,7 +39,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Moisture in basements: causes and solutions」、「Building Science Introduction — Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -46,7 +49,9 @@
       "source_ids": [
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Building Science Introduction — Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C04",
@@ -55,7 +60,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Building Science Introduction — Moisture Flow」、「BSI-125: Concrete Basement Foundations」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -66,7 +73,9 @@
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
       "supports": "定義水氣擴散，並指出其受材料透氣性及水氣壓差影響；地下水側較潮時，水氣可能穿過混凝土牆與地坪往室內移動。",
       "limitations": "說明的是一般地下室情境，並未提供個別混凝土配比或牆體構造的實測擴散量。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -75,7 +84,9 @@
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "說明水氣擴散由水氣壓差與材料水氣透過率共同決定，且多數材料只能減緩、不能完全阻止水氣擴散。",
       "limitations": "內容為建築科學通則；材料的實際透濕性須依產品資料、厚度及施工狀態確認。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -84,7 +95,9 @@
       "url": "https://buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
       "supports": "說明地下室基礎須控制地下水及毛細水，並為已進入構造的水氣保留適當乾燥路徑。",
       "limitations": "文章討論的是地下室構造設計原則，不能據此推定所有混凝土牆都應採用相同內外側材料配置。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -215,7 +228,8 @@
       "text": "水氣擴散通常是材料內的水蒸氣傳輸。若牆面有明顯流水、積水或局部快速變濕，應同時檢查液態水與空氣滲漏，而不是只用水氣擴散解釋。",
       "claim_ids": [
         "C03"
-      ]
+      ],
+      "title": "補充說明"
     },
     {
       "type": "source_note",
