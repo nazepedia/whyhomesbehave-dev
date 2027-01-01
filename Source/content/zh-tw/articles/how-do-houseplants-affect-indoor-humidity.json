@@ -1,34 +1,214 @@
 {
-  "path": "Source/content/zh-tw/articles/how-do-houseplants-affect-indoor-humidity.json",
-  "changes": [
+  "content_id": "whb-moisture-zh-tw-002",
+  "locale": "zh-TW",
+  "slug": "how-do-houseplants-affect-indoor-humidity",
+  "translation_of": "whb-moisture-zh-tw-002",
+  "topic_id": "moisture",
+  "seo_title": "室內植物如何影響家裡的濕度？蒸散、澆水與通風的關係",
+  "meta_description": "室內植物會透過葉片蒸散與盆土蒸發向空氣釋放水分，但對全屋濕度的影響取決於植物數量、葉面、澆水、溫度與通風。",
+  "h1": "室內植物如何影響家裡的濕度？",
+  "dek": "植物不只是吸收水分，也會把一部分水分釋放回空氣；影響通常取決於植物規模與室內換氣條件。",
+  "answer_first": "室內植物可能提高周圍空氣的濕度，主要原因是葉片蒸散，以及盆土或托盤中的水分蒸發。植物數量、葉片面積、環境溫度、空氣濕度、澆水量與通風都會影響水分釋放量。少量植物在通風良好的大空間中，未必會明顯改變全屋濕度；大量植物集中在小房間、頻繁澆水且換氣不足時，局部影響就可能比較明顯。",
+  "claim_ids": [
+    "WHB-MOI-002-C01",
+    "WHB-MOI-002-C02",
+    "WHB-MOI-002-C03",
+    "WHB-MOI-002-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-002-S01",
+    "WHB-MOI-002-S02",
+    "WHB-MOI-002-S03",
+    "WHB-MOI-002-S04"
+  ],
+  "claims": [
     {
-      "target": "sources",
-      "id": "WHB-MOI-002-S01",
-      "index": 0,
-      "field": "published_at",
-      "value": "2022-09-09"
+      "claim_id": "WHB-MOI-002-C01",
+      "text": "植物會經由葉片蒸散將水分釋放到周圍空氣，盆土表面的水分也可能蒸發。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S02"
+      ],
+      "supports": "University of Illinois Extension 與 North Carolina State Extension 說明植物可透過蒸散釋放水分，盆栽介質表面也可能發生蒸發，支持植物與盆土是室內水氣來源的說明。",
+      "limitations": "植物栽培資料沒有量化特定室內空間的植物水氣排放量；實際增加幅度取決於植物種類、葉面積、盆土濕度、溫度與通風。"
     },
     {
-      "target": "sources",
-      "id": "WHB-MOI-002-S02",
-      "index": 1,
-      "field": "published_at",
-      "value": "2022-02-01"
+      "claim_id": "WHB-MOI-002-C02",
+      "text": "蒸散速率受周圍溫度與相對濕度影響；較暖及較乾燥的空氣通常會提高植物失水速率。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-002-S02",
+        "WHB-MOI-002-S03"
+      ],
+      "supports": "North Carolina State Extension 說明蒸散受環境溫度與相對濕度等條件影響；Colorado State University Extension 也討論室內植物與溫濕度的關係。",
+      "limitations": "資料聚焦植物生理與養護，沒有建立適用所有植物種類及住宅條件的蒸散速率公式。"
     },
     {
-      "target": "sources",
-      "id": "WHB-MOI-002-S03",
-      "index": 2,
-      "field": "published_at",
-      "value": ""
+      "claim_id": "WHB-MOI-002-C03",
+      "text": "將植物集中擺放可能在植株周圍形成較潮濕的局部微環境，但不代表整個住宅的濕度都會同幅度上升。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S04"
+      ],
+      "supports": "University of Illinois Extension 指出把室內植物集中可形成局部較潮濕的微環境；EPA 將植物列為室內水分來源之一，支持局部與全屋濕度應分開理解。",
+      "limitations": "來源沒有量化植物集中後整棟住宅的相對濕度變化，也未提供不同擺放密度的對照實驗。"
     },
     {
-      "target": "sources",
-      "id": "WHB-MOI-002-S04",
-      "index": 3,
-      "field": "published_at",
-      "value": ""
+      "claim_id": "WHB-MOI-002-C04",
+      "text": "室內植物及其他日常活動所產生的水分，會與通風及其他水氣移除途徑共同影響室內濕度。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-002-S04"
+      ],
+      "supports": "EPA 的居家水分控制資料將植物列入室內水氣來源，並指出通風、空調與其他水分控制措施會影響室內濕度。",
+      "limitations": "資料是一般住宅防潮建議，沒有量化植物相對於淋浴、烹飪或晾衣等水氣來源的貢獻比例。"
     }
   ],
-  "unresolved": []
+  "sources": [
+    {
+      "source_id": "WHB-MOI-002-S01",
+      "title": "Tips for moving houseplants indoors and overwinter care",
+      "publisher": "University of Illinois Extension",
+      "url": "https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care",
+      "supports": "說明植物會透過蒸散失水，植物聚集可形成局部較高濕度的微環境。",
+      "accessed_at": "2027-01-01",
+      "limitations": "內容以室內植物養護為主，沒有提供一般住宅植物對全屋濕度的固定增幅。",
+      "source_type": "university_extension",
+      "published_at": "2022-09-09"
+    },
+    {
+      "source_id": "WHB-MOI-002-S02",
+      "title": "18. Plants Grown in Containers",
+      "publisher": "North Carolina State Extension",
+      "accessed_at": "2027-01-01",
+      "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers",
+      "supports": "說明蒸散是植物表面失水過程，且溫度與相對濕度會影響蒸散速率。",
+      "limitations": "資料用於植物栽培與管理，不能直接換算成特定房間每小時增加多少水氣。",
+      "source_type": "university_extension",
+      "published_at": "2022-02-01"
+    },
+    {
+      "source_id": "WHB-MOI-002-S03",
+      "title": "1317 – Houseplants: Temperature & Humidity",
+      "publisher": "Colorado State University Extension, PlantTalk Colorado",
+      "accessed_at": "2027-01-01",
+      "url": "https://planttalk.colostate.edu/topics/houseplants/1317-houseplants-temperature-humidity/",
+      "supports": "解釋植物透過葉片氣孔釋水，以及低濕度和空氣流動會影響蒸散與植物需水量。",
+      "limitations": "側重植物生理與養護，未評估全屋通風及住宅體積差異。",
+      "source_type": "university_extension",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-002-S04",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "accessed_at": "2027-01-01",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "supports": "將植物列為室內多餘水分來源之一，並說明通風及室內濕度控制的重要性。",
+      "limitations": "以室內潮濕控制為主，未量化單盆或不同植物種類的水氣排放量。",
+      "source_type": "government_agency",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "室內植物會參與房間的水分循環。根部吸收的水分有一部分經由葉片散失到空氣，這個過程稱為蒸散；此外，澆水後留在盆土表面的水也會蒸發。因此，植物可能讓葉片周圍或植物密集的角落比較潮濕。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S02"
+      ],
+      "text": "University of Illinois Extension 與 North Carolina State Extension 說明植物蒸散及盆土水分蒸發，支持植物能把水分釋放到室內空氣的原理。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "transpiration-and-evaporation",
+      "text": "植物如何把水分帶進室內空氣？"
+    },
+    {
+      "type": "paragraph",
+      "text": "蒸散不是單純由澆水量決定。水分經根部進入植物後，會在植物體內移動，並透過葉片表面的微小開口釋放到周圍空氣。盆土、托盤或外露的濕潤介質也能直接蒸發水分；因此，澆水後若托盤長時間積水，室內水氣來源不只來自葉片。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S02",
+        "WHB-MOI-002-S03"
+      ],
+      "text": "Illinois 與 Colorado State 的植物養護資料描述溫度、相對濕度及空氣流動對植物蒸散的影響；這些資料不是住宅濕度的實測。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-changes-moisture-output",
+      "text": "植物的數量不是唯一變因"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**葉片與植株規模：**葉面積較大的植物，可能有較多蒸散表面；實際水分釋放仍會受到種類與生長狀態影響。",
+        "**溫度與空氣濕度：**較暖、較乾燥的環境通常會提高蒸散速率；空氣本身較潮濕時，植物失水可能減慢。",
+        "**澆水與盆土：**澆水量、介質含水量、盆器排水及托盤積水，都會影響可供蒸發的水分。",
+        "**通風與房間大小：**植物集中在小房間時，局部水氣較容易累積；換氣或除濕則會移除部分水分。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S02",
+        "WHB-MOI-002-S03",
+        "WHB-MOI-002-S04"
+      ],
+      "text": "North Carolina State、Colorado State Extension 與 EPA 的資料共同支持植物可釋水，但實際室內濕度仍受房間體積、植物數量及換氣影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "local-humidity-vs-whole-home",
+      "text": "局部濕度上升，不等於全屋都會變潮"
+    },
+    {
+      "type": "paragraph",
+      "text": "把多盆植物放在一起，可能讓植株周圍形成較濕潤的微環境；但這種局部效果會受到房間體積、門窗狀態、空調及換氣量影響。少數植物放在大而通風的客廳，未必足以明顯改變整個住宅的平均相對濕度。若家中已有凝結水或霉味，應同時檢查建築滲水、浴室、烹飪及晾衣等其他水分來源，而不是只把問題歸因於植物。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S04"
+      ],
+      "text": "Illinois Extension 與 EPA 的資料說明植物及其他室內活動均可成為水氣來源，並需與通風等水分控制措施一起考慮。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "觀察植物附近與房間中央的濕度差異，並記錄澆水時間，比單憑植物盆數推測影響更可靠。",
+      "title": "補充說明"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S02",
+        "WHB-MOI-002-S04"
+      ],
+      "text": "EPA 與大學推廣資料支持本文的水氣來源及室內濕度管理概念，無法用來估算個別住宅的實際濕度變化。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-stay-damp-after-dehumidifying",
+    "why-can-laundry-in-a-closed-room-raise-humidity-quickly",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
 }
