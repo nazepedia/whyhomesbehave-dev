@@ -26,7 +26,9 @@
         "S-CARPET-EPA-REMODEL",
         "S-CARPET-EPA-MOLD"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Remodeling Your Home and Indoor Air Quality、Mold Course Chapter 3: Finding Mold and Moisture」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "C3-02",
@@ -34,7 +36,9 @@
       "source_ids": [
         "S-CARPET-EPA-REMODEL"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Remodeling Your Home and Indoor Air Quality」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "C3-03",
@@ -42,7 +46,9 @@
       "source_ids": [
         "S-CARPET-EPA-REMODEL"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Remodeling Your Home and Indoor Air Quality」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     }
   ],
   "sources": [
@@ -53,7 +59,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
       "supports": "說明地下室混凝土板可能有液態水或水蒸氣上升；地毯可能使混凝土板表面更冷，讓空氣中的水分在較冷板面凝結，並使地毯受潮。",
       "limitations": "頁面提供一般住宅建議，不能單靠地毯潮濕判定水分究竟來自地下水、毛細上升、滲漏或室內冷凝。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S-CARPET-EPA-MOLD",
@@ -62,7 +70,9 @@
       "url": "https://www.epa.gov/mold/mold-course-chapter-3",
       "supports": "說明地毯背面與襯墊也必須乾燥，地下室屬於住宅常見潮濕區域，隱藏在地毯或襯墊下的霉菌可能不容易直接看見。",
       "limitations": "資料主要用於辨識與管理霉菌及濕氣，無法取代現場水分來源調查。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -75,7 +85,8 @@
       "source_ids": [
         "S-CARPET-EPA-REMODEL",
         "S-CARPET-EPA-MOLD"
-      ]
+      ],
+      "text": "本段「地下室鋪上地毯後，有時會比原本的裸露地面更容易出現潮濕感」的說明參照 Remodeling Your Home and Indoor Air Quality、Mold Course Chapter 3: Finding Mold and Moisture；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -92,7 +103,8 @@
       "source_ids": [
         "S-CARPET-EPA-REMODEL",
         "S-CARPET-EPA-MOLD"
-      ]
+      ],
+      "text": "本段「地毯通常有纖維、背襯與底墊等層次。如果水分從地面上方灑入」的說明參照 Remodeling Your Home and Indoor Air Quality、Mold Course Chapter 3: Finding Mold and Moisture；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -108,7 +120,8 @@
       "type": "source_note",
       "source_ids": [
         "S-CARPET-EPA-REMODEL"
-      ]
+      ],
+      "text": "本段「地下室混凝土板，尤其是下方隔熱不足的地板，可能比地下室空」的說明參照 Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "paragraph",
@@ -118,7 +131,8 @@
       "type": "source_note",
       "source_ids": [
         "S-CARPET-EPA-REMODEL"
-      ]
+      ],
+      "text": "本段「另一種可能是水分直接穿過混凝土板。EPA 指出，地下室地」的說明參照 Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -133,25 +147,29 @@
         "雨後或特定季節是否明顯加重，是否伴隨牆面水痕或滲水。",
         "地毯底面、底墊與踢腳板附近是否有異味、變色或長期濕潤。",
         "地下室是否有除濕、排水、落水管導流或通風不足等情況。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
       "source_ids": [
         "S-CARPET-EPA-REMODEL",
         "S-CARPET-EPA-MOLD"
-      ]
+      ],
+      "text": "本段「可以先觀察哪些線索？」的說明參照 Remodeling Your Home and Indoor Air Quality、Mold Course Chapter 3: Finding Mold and Moisture；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "callout",
       "tone": "caution",
-      "text": "若地毯或底墊持續潮濕、出現霉味或可見霉斑，不宜只用香氛或表面清潔掩蓋。應先釐清並處理水分來源，再評估受潮材料能否徹底清潔與乾燥。"
+      "text": "若地毯或底墊持續潮濕、出現霉味或可見霉斑，不宜只用香氛或表面清潔掩蓋。應先釐清並處理水分來源，再評估受潮材料能否徹底清潔與乾燥。",
+      "title": "若地毯或底墊持續潮濕、出現霉味或可見"
     },
     {
       "type": "source_note",
       "source_ids": [
         "S-CARPET-EPA-MOLD"
-      ]
+      ],
+      "text": "本段「可以先觀察哪些線索？」的說明參照 Mold Course Chapter 3: Finding Mold and Moisture；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -168,7 +186,8 @@
       "source_ids": [
         "S-CARPET-EPA-REMODEL",
         "S-CARPET-EPA-MOLD"
-      ]
+      ],
+      "text": "本段「地下室地毯感覺更潮濕，可能是因為它保留了從地面或室內空氣」的說明參照 Remodeling Your Home and Indoor Air Quality、Mold Course Chapter 3: Finding Mold and Moisture；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     }
   ],
   "related_articles": [
