@@ -28,14 +28,11 @@
   "claims": [
     {
       "claim_id": "C01",
-      "statement": "新換裝的高氣密窗戶會大幅減少過去透過老舊窗縫發生的非預期外氣滲入（在冬季乾冷地區，原本滲入的乾燥外氣會稀釋室內濕氣）；若未配合調整機械通風或除濕習慣，室內相對濕度與露點反而可能上升。",
       "source_ids": [
         "S01",
         "S03",
         "S05"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics",
       "text": "更換氣密性較高的新窗後，原本由窗縫帶入的非預期換氣可能減少；若沒有以機械通風、排氣或其他方式維持適當換氣，室內水氣便可能較易累積，但實際變化取決於室外含濕量、居住活動與通風配置。",
       "risk_level": "GREEN",
       "supports": "引用來源「Energy Saver: Ventilation、Mould in Housing: Condensation on Windows and Moisture Management、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
@@ -43,13 +40,10 @@
     },
     {
       "claim_id": "C02",
-      "statement": "新建或整修後的住宅中，水泥砂漿、石膏板批土、塗料、填縫劑與新木作等建材仍會持續釋放殘餘施工水分，時間可能長達數週至數個月（甚至跨越第一個採暖或乾燥季），暫時墊高室內濕度負荷。",
       "source_ids": [
         "S03",
         "S05"
       ],
-      "confidence": "high",
-      "claim_type": "practical_observation",
       "text": "新建或翻修住宅中的水泥砂漿、批土、木材及其他濕式施工材料可能在完工後仍含有水分，並在乾燥期間逐步釋放到室內空氣；釋放量與時間取決於材料、施工含水量及乾燥條件。",
       "risk_level": "GREEN",
       "supports": "引用來源「Mould in Housing: Condensation on Windows and Moisture Management、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
@@ -57,13 +51,10 @@
     },
     {
       "claim_id": "C03",
-      "statement": "「新窗戶」本身不等於高抗結露規格；窗框材質與是否斷熱、玻璃層數、有無 Low-E 鍍膜、間隔條種類以及整窗 U 值與 NFRC 結露指標（CI／CR）都會大幅影響內表面溫度。",
       "source_ids": [
         "S02",
         "S04"
       ],
-      "confidence": "high",
-      "claim_type": "standard_guideline",
       "text": "新窗並非單一性能等級；玻璃層數、Low-E 鍍膜、填充氣體、間隔條及窗框是否設有斷熱構造，都會影響整窗熱傳與內表面溫度，因此仍可能在高濕或低溫條件下結露。",
       "risk_level": "GREEN",
       "supports": "引用來源「Energy Saver: Windows, Doors, and Skylights、Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
@@ -71,14 +62,11 @@
     },
     {
       "claim_id": "C04",
-      "statement": "安裝周邊的保溫熱橋、深凹窗台、被遮擋的暖氣或空調出風口，以及同時換裝的厚重窗簾／百葉窗，都會讓新窗戶的局部表面溫度低於標準實驗室評估條件。",
       "source_ids": [
         "S03",
         "S04",
         "S05"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics",
       "text": "窗框與牆體交界的保溫或氣密若不連續，可能形成局部低溫或漏風位置；厚重窗簾及家具也可能減少暖空氣接觸玻璃，使局部表面更冷。這些因素需分別檢查，不能把所有結露都歸因於窗戶本體。",
       "risk_level": "GREEN",
       "supports": "引用來源「Mould in Housing: Condensation on Windows and Moisture Management、Purchasing Energy-Efficient Residential Windows, Doors, and Skylights、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
@@ -86,13 +74,10 @@
     },
     {
       "claim_id": "C05",
-      "statement": "室內產濕活動（如室內晾衣、煮飯或淋浴未外排、使用加濕器、大量植栽或水族箱）及極端低溫天氣，仍可能使新窗戶達到露點；U.S. EPA 一般建議將室內相對濕度控制於 60% 以下（理想範圍多為 30%–50%）。",
       "source_ids": [
         "S06",
         "S03"
       ],
-      "confidence": "high",
-      "claim_type": "standard_guideline",
       "text": "室內淋浴、烹飪、晾衣及加濕等活動會增加水氣；降低濕源、適度排氣與控制室內濕度可降低一般潮濕與發霉風險，但不能保證所有窗型在任何天候下都不結露。",
       "risk_level": "GREEN",
       "supports": "引用來源「A Brief Guide to Mold, Moisture and Your Home、Mould in Housing: Condensation on Windows and Moisture Management」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
