@@ -1,0 +1,246 @@
+{
+  "content_id": "whb-heat-sensible-latent-01",
+  "locale": "en-US",
+  "slug": "what-is-the-difference-between-sensible-and-latent-heat-in-a-house",
+  "translation_of": "whb-heat-sensible-latent-01",
+  "topic_id": "heat-airflow",
+  "seo_title": "Sensible vs. Latent Heat in a Home: Temperature and Humidity Explained",
+  "meta_description": "Sensible heat is associated with temperature change, while latent heat involves moisture and phase changes. Learn how solar gains, cooking, occupant heat, and air-conditioning dehumidification contribute to residential thermal loads.",
+  "h1": "What Is the Difference Between Sensible and Latent Heat in a Home?",
+  "dek": "Indoor thermal loads involve both temperature changes and the addition or removal of moisture through condensation. Both processes affect cooling demand and comfort.",
+  "answer_first": "Sensible heat is heat associated with a temperature change; latent heat is associated with moisture content or a phase change in water. When cooling a home, an air conditioner may need not only to lower air temperature but also to condense water vapor on its cooling coil and drain it away. Sensible and latent heat therefore often need to be considered together.",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "Sensible heat is the portion of heat transfer associated with a temperature change. In a purely sensible process, the moisture content of the air can remain unchanged.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The sources “Chapter 18: Nonresidential Cooling and Heating Load Calculations” and “Electrical Tech Note 386: Psychrometrics” cover the principles relevant to this claim and support this general explanation; the scope of support is limited to their actual content.",
+      "limitations": "The sources do not provide on-site inspections or measurements of any specific home. Actual results depend on building construction, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "CL02",
+      "text": "Latent heat is associated with moisture content or a phase change. When water vapor condenses and is removed, the air-conditioning coil removes latent heat from the air.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The sources “Chapter 23S: Air-Cooling and Dehumidifying Coils” and “Electrical Tech Note 386: Psychrometrics” cover the principles relevant to this claim and support this general explanation; the scope of support is limited to their actual content.",
+      "limitations": "The sources do not provide on-site inspections or measurements of any specific home. Actual results depend on building construction, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "CL03",
+      "text": "Cooling a home requires managing both temperature and humidity loads; temperature alone may not fully describe the work performed by an air-conditioning system.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The sources “Chapter 18: Nonresidential Cooling and Heating Load Calculations” and “Chapter 23S: Air-Cooling and Dehumidifying Coils” cover the principles relevant to this claim and support this general explanation.",
+      "limitations": "The sources do not provide on-site inspections or measurements of any specific home. Actual results depend on building construction, materials, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "CHAPTER 18. NONRESIDENTIAL COOLING AND HEATING LOAD CALCULATIONS",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch18/F25_Ch18_ip.aspx",
+      "source_type": "professional_technical_reference",
+      "supports": "Air-conditioning loads can be divided into sensible and latent components. Sensible load directly changes a space's thermal state, while latent load is associated with moisture being added.",
+      "limitations": "The chapter focuses primarily on nonresidential cooling and heating loads. The basic thermodynamic definitions also apply to homes, but its load calculations should not be transferred directly to residential buildings.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "CHAPTER 23S. AIR-COOLING AND DEHUMIDIFYING COILS",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/S24/SI/s24_ch23/s24_ch23_si.aspx",
+      "source_type": "professional_technical_reference",
+      "supports": "Dehumidifying coils can remove both sensible and latent heat. Latent-heat removal involves moisture condensing when the coil surface is below the entering air's dew point.",
+      "limitations": "The chapter describes coil processes; it does not imply that every air conditioner has the same dehumidification capacity under all operating conditions.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Electrical Tech Note — 386: Psychrometrics",
+      "publisher": "Michigan State University, Biosystems & Agricultural Engineering",
+      "url": "https://www.maec.msu.edu/application/files/6716/4555/7411/Tech_Note_386_Psychrometrics.pdf#page=4",
+      "source_type": "professional_technical_reference",
+      "supports": "A sensible-heat change can alter dry-bulb temperature without changing the air's moisture content. Latent-heat changes are associated with moisture addition or removal and phase changes.",
+      "limitations": "This psychrometrics teaching material is suitable for explaining basic concepts, but it is not a substitute for professional moist-air calculations.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Heat in a home takes more than one form. When room air warms or cools, sensible heat is primarily involved. When the amount of water vapor in the air increases or decreases, latent heat is involved. Both loads occur in homes and affect air conditioners, dehumidifiers, and ventilation systems."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "ASHRAE and Michigan State University materials explain the basic concepts of sensible heat, latent heat, and air-conditioning dehumidification coils."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sensible-heat-temperature",
+      "text": "What Is Sensible Heat?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sensible heat is heat reflected in a temperature change. When indoor air is heated, its dry-bulb temperature rises; when cooled, it falls. In an ideal purely sensible process, the actual moisture content remains constant while temperature changes. Solar gains, appliances, heat released by occupants, and heat entering through walls and windows can all increase a home's sensible load."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "ASHRAE's load-calculation chapter and Michigan State University's psychrometrics material support the relationship between sensible heat and temperature change."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "latent-heat-moisture",
+      "text": "What Is Latent Heat?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Latent heat is associated with a change in the state of water or the moisture content of air. Water absorbs energy as it evaporates into vapor and releases energy as vapor condenses into liquid. During air-conditioning dehumidification, humid air passing over a cooling coil below the dew point may cause water vapor to condense into droplets and drain away. This moisture-removal process involves latent heat."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "ASHRAE explains that a cooling coil can remove moisture by condensation when its surface is below the air's dew point; the university material explains the relationship between latent heat and phase changes in water."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "home-examples",
+      "text": "What Are the Sources of Sensible and Latent Heat in a Home?"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Residential situation",
+        "Main load involved",
+        "Reason"
+      ],
+      "rows": [
+        [
+          "Sunlight entering through windows or solar exposure on the roof",
+          "Primarily sensible heat",
+          "Solar radiation warms indoor surfaces and air."
+        ],
+        [
+          "Cooking, showering, and drying clothes indoors",
+          "Both sensible and latent heat may be involved",
+          "Appliances and hot water release heat, while evaporation increases indoor moisture content."
+        ],
+        [
+          "Several people active indoors",
+          "Sensible and latent heat",
+          "People release heat and water vapor into their surroundings."
+        ],
+        [
+          "Dehumidification by an air-conditioner coil",
+          "Removes both sensible and latent heat",
+          "The coil cools the air and may also condense and drain water vapor."
+        ]
+      ],
+      "caption": "Comparison of sensible and latent loads from common household activities and equipment"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "ASHRAE includes occupants, equipment, solar gains, and moisture sources in load calculations, and explains sensible and latent heat removal by cooling coils."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-temperature-is-not-enough",
+      "text": "Why Might Room Temperature Alone Be Insufficient?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even at the same temperature, two rooms with different relative humidity can provide different conditions for evaporative heat loss from the body, so comfort may differ. If cooling equipment lowers air temperature quickly but lacks the time or capacity to remove enough moisture, the room may remain humid. When the moisture load is low, the need for dehumidification may be smaller."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "ASHRAE's sensible/latent load and coil references, together with psychrometric principles, support treating temperature and moisture content as separate considerations."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-systems-handle-both",
+      "text": "How Do Air-Conditioning Systems Handle Both Loads?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A cooling coil lowers air temperature. When its surface is cold enough to fall below the entering air's dew point, some water vapor also condenses, removing latent heat. An appliance's sensible and latent capacities are affected by coil temperature, airflow, operating time, and indoor and outdoor humidity. Performance varies by model and operating mode."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "ASHRAE's explanation of dehumidifying-coil surface temperatures and condensation conditions supports this section."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "A Simple Way to Remember",
+      "text": "Sensible heat is mainly about “how much the temperature changes”; latent heat concerns “how much moisture is added or removed.” Cooling a home often requires managing both."
+    },
+    {
+      "type": "paragraph",
+      "text": "Understanding sensible and latent heat helps explain why a room may still feel humid after its temperature has fallen. Cooling equipment does more than lower air temperature; it may also need to control indoor moisture through condensation. The actual load proportions must be calculated for the climate, home, and occupant behavior; one fixed ratio cannot be applied to every household."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "This article uses basic thermodynamic definitions from ASHRAE and university teaching materials. It does not provide load ratios or equipment-selection recommendations for a specific home."
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}
