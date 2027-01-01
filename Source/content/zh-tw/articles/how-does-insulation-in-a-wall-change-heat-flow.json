@@ -352,9 +352,7 @@
     "how-does-roof-color-affect-attic-temperature"
   ],
   "related_topic_ids": [
-    "building-envelope",
-    "moisture-ventilation",
-    "energy-efficiency"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }
