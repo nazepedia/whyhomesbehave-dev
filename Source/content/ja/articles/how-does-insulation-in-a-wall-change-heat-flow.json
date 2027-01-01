@@ -318,7 +318,7 @@
       "claim_ids": [
         "clm-b06-08-04"
       ],
-      "text": "依據 PNNL、Building Science Corporation 與內政部建築研究所原則，外隔熱與內隔熱的選擇需同時評估熱橋連續性與區域氣候濕氣方向。"
+      "text": "PNNL、Building Science Corporation、台湾内政部建築研究所の資料は、外断熱と内断熱を選ぶ際に、熱橋の連続性と地域の気候に応じた水分移動をあわせて評価する必要があると示しています。"
     },
     {
       "type": "callout",
@@ -342,7 +342,7 @@
       "claim_ids": [
         "clm-b06-08-05"
       ],
-      "text": "依據 Building Science Corporation、加拿大自然資源部與美國 EPA 指引，不當設置不透氣層或封閉牆體乾燥路徑可能提高冷凝與黴菌風險。"
+      "text": "Building Science Corporation、カナダ天然資源省、米国EPAのガイドは、透湿性の低い層を不適切に設置したり、壁体の乾燥経路を塞いだりすると、結露やカビのリスクが高まる可能性を説明しています。"
     }
   ],
   "related_articles": [
