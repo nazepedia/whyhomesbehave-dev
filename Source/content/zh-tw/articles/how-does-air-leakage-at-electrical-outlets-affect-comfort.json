@@ -6,7 +6,6 @@
   "h1": "插座處的空氣滲漏如何影響舒適度？",
   "dek": "插座面板周圍的微小縫隙，可能連通牆體空腔或非空調空間，讓空氣隨壓力與溫差流動。",
   "answer_first": "插座盒、電線穿孔與牆板交界若未密封，可能形成室內外或空調區與非空調區之間的空氣通道。冬季可能帶入冷風，暖濕季節則可能把水氣帶入較冷的牆體；影響大小取決於插座位置、牆體構造與壓力條件。密封時必須使用符合電氣及防火要求的材料。",
-  "risk_level": "YELLOW",
   "claim_ids": [
     "C01",
     "C02",
@@ -25,7 +24,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Electrical Wiring and Air Sealing」、「Getting Started: Seal and Insulate DIY Guide」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -34,7 +35,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Electrical Wiring and Air Sealing」、「Building Enclosure: Building Science - Intro Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -43,7 +46,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Electrical Wiring and Air Sealing」、「Building Enclosure: Building Science - Intro Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -55,7 +60,8 @@
       "source_type": "官方技術資料",
       "supports": "電線與電氣盒穿越牆、天花板及地板的孔隙可能讓空氣流動，帶來冬季冷風或夏季暖濕空氣，也可能帶入污染物；穿孔應使用相容且符合防火要求的材料密封。",
       "limitations": "資料提供施工與密封原則，實際電氣工作須遵守當地法規並考慮電氣安全。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -65,7 +71,8 @@
       "source_type": "官方技術資料",
       "supports": "空氣流動可攜帶水氣；控制潮濕室外空氣進入建築，需兼顧空氣密封與系統壓力平衡。",
       "limitations": "原理性說明，不會指出某一插座盒的實際漏氣量。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -75,7 +82,8 @@
       "source_type": "官方技術資料",
       "supports": "牆體、天花板及其他邊界的未密封開口可能形成顯著漏氣路徑，改善空氣密封有助降低冷暖空氣流失。",
       "limitations": "指南並非專門針對所有電氣盒型式，不能取代電氣安全規範。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -176,7 +184,8 @@
       "claim_ids": [
         "C01",
         "C02"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
