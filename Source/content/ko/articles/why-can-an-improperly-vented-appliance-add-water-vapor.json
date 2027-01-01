@@ -1,0 +1,130 @@
+{
+  "robots": "inherit",
+  "seo_title": "배기가 부적절한 연소 기기가 실내에 수증기를 더할 수 있는 이유｜주택 현상 연구실",
+  "meta_description": "연소 과정에서 수증기가 생기며 배기가 실외로 적절히 배출되지 않으면 실내 습도와 안전에 영향을 줄 수 있는 이유를 설명합니다.",
+  "h1": "배기가 부적절한 연소 기기가 실내에 수증기를 더할 수 있는 이유는?",
+  "dek": "연료가 연소하면 수증기가 생깁니다. 연소 기기의 배기가 실외로 적절히 배출되지 않으면 수증기와 연소 생성물이 실내에 남을 수 있습니다.",
+  "answer_first": "연료가 연소하면 생성물 중 하나로 수증기가 생깁니다. 배기가 적절히 실외로 배출되지 않는 연소 기기는 실내에 수증기를 더해 습도와 결로 조건에 영향을 줄 수 있습니다. 연소 배기에는 일산화탄소 등 안전상 중요한 물질도 포함될 수 있으므로 단순한 습기 문제가 아닙니다.",
+  "claim_ids": [
+    "UVAV-01",
+    "UVAV-02"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "UVAV-01",
+      "text": "연소 과정에서 수증기가 생기며 배기 처리 방식에 따라 실내 수분 발생원이 될 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPA의 주택 개조 및 실내 공기질 자료는 연소 기기와 수분을 설명합니다.",
+      "limitations": "기기 종류와 연료에 따라 배기 구성과 수증기량이 다릅니다."
+    },
+    {
+      "claim_id": "UVAV-02",
+      "text": "연소 기기의 배기를 실외로 적절히 배출하는 것은 실내 공기질과 안전을 위해 중요합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA의 실내 공기질 및 주택 수분 관리 자료.",
+      "limitations": "이 글은 특정 기기의 시공 상태나 법규 준수 여부를 진단하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2026-12-31",
+      "supports": "연소 기기, 실내 수분 발생원과 배기에 관한 설명.",
+      "limitations": "개별 기기의 배기 측정이나 안전 검사는 아닙니다."
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "주택 내부 수분 관리와 적절한 배기의 필요성.",
+      "limitations": "특정 연소 기기의 설치 절차를 설명하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "연소 기기가 실내 수분 발생원이 될 수 있다는 점은 직관에 어긋나 보일 수 있습니다. 그러나 연료가 연소하면 수증기가 생깁니다. 배기가 실외로 적절히 배출되지 않으면 그 수분이 실내에 남을 수 있습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-sentence-is-about-venting",
+      "text": "연소 과정에서 수증기가 생깁니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "연료가 연소하면 이산화탄소와 수증기 등의 생성물이 발생합니다. 기기가 밀폐 연소 방식으로 적절히 배기되는지, 실내 공기를 사용하는지, 배기가 실외로 연결되는지에 따라 실내에 미치는 영향은 달라집니다. 배기 문제가 있으면 수증기가 실내에 더해질 뿐 아니라 연소 생성물이 실내로 들어올 위험도 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "연소 기기와 실내 수분 발생원에 대해서는 EPA 주택 개조 및 실내 공기질 자료에서 설명합니다.",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "kerosene-heaters-and-wet-windows",
+      "text": "연소 배기에는 일산화탄소 등 유해한 물질이 포함될 수 있습니다. 배기가 실내로 새어 들어온다고 의심되면 단순히 창문을 열어 습도를 낮추는 문제로 다뤄서는 안 됩니다. 기기 작동을 중단하고 안전한 곳으로 이동한 뒤 지역 긴급 신고 기관이나 적절한 자격을 갖춘 전문가에게 문의하세요."
+    },
+    {
+      "type": "paragraph",
+      "text": "기기 종류, 연료, 연통, 급기 및 배기 경로에 따라 상황은 달라집니다. 이 글은 일반 원리를 설명할 뿐 특정 기기가 안전한지 또는 수리가 필요한지 진단하지 않습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "煤油暖氣出現在 EPA「表面有水分就關掉」的例子裡。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "「只要是瓦斯爐就會讓房子潮濕。」頁面說的是通風不當，不是每一口正常外排的火焰。",
+        "「窗戶有水就證明暖氣沒有煙囪。」冷凝水還可能來自玻璃太冷或其他水氣。",
+        "「關掉就能確認安全。」不能。污染物與通風是否正確，不是水分頁能判定的。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要用結露代替安全檢查",
+      "text": "EPA 在同一主題裡把燃燒污染物和致命風險寫在水分句子旁邊。看到水珠只說明空氣裡的水碰到了冷表面，不能說明一氧化碳濃不濃、煙道通不通。本文不下任何設備可以繼續使用或必須停用的判斷。"
+    }
+  ],
+  "related_articles": [
+    "why-should-a-range-hood-exhaust-to-the-outdoors",
+    "why-do-windows-get-condensation-on-the-inside",
+    "why-can-a-large-exhaust-fan-depressurize-a-house"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "UNVENTED-APPLIANCE-VAPOR",
+  "locale": "ko",
+  "slug": "why-can-an-improperly-vented-appliance-add-water-vapor",
+  "translation_of": "UNVENTED-APPLIANCE-VAPOR",
+  "topic_id": "moisture"
+}

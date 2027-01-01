@@ -1,0 +1,143 @@
+{
+  "robots": "inherit",
+  "seo_title": "屋外の露点グラフを室内の目標にできないのはなぜ？｜住まいの現象研究室",
+  "meta_description": "屋外の露点は外気の水蒸気状態を示すもので、室内の目標湿度や結露判定値としてそのまま使えない理由を説明します。",
+  "h1": "屋外の露点グラフを室内の目標にできないのはなぜ？",
+  "dek": "屋外の露点は屋外空気の水蒸気量を表します。室内の温度、湿度、換気、表面温度は異なるため、屋外のグラフを室内の目標値として読み替えることはできません。",
+  "answer_first": "屋外の露点グラフは、屋外空気の水蒸気状態を示す気象情報です。室内の露点は、室内の温度と水蒸気量で決まるため、屋外の値と同じとは限りません。屋外の露点をそのまま室内の湿度目標や窓の結露基準にすることはできません。",
+  "claim_ids": [
+    "ODNI-01",
+    "ODNI-02"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT-RH",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "ODNI-01",
+      "text": "露点は、その場所の空気に含まれる水蒸気量と温度に関係する値です。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT-RH"
+      ],
+      "supports": "米国気象局の露点・相対湿度に関する資料。",
+      "limitations": "屋外観測の露点は屋外空気の値であり、室内の実測値ではありません。"
+    },
+    {
+      "claim_id": "ODNI-02",
+      "text": "室内の露点は室内の空気条件で決まり、屋外の露点と異なる場合があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "気象機関の露点定義とEPAの室内水分管理資料。",
+      "limitations": "室内温度や相対湿度を測定せずに個別の露点は求められません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT-RH",
+      "title": "Dew Point vs Humidity",
+      "publisher": "National Weather Service",
+      "source_type": "Government weather explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "露点が空気中の水蒸気量を反映する温度であること。",
+      "limitations": "屋外の天気情報であり、室内環境の測定ではありません。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "室内の水蒸気源や換気、表面結露の条件。",
+      "limitations": "個別住宅の目標湿度や室内露点を指定する資料ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "天気予報で表示される露点は、屋外の空気についての情報です。室内では人の活動、調理、入浴、加湿、換気などによって水蒸気量が変わるため、室内の露点は屋外と異なる場合があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "read-the-heading-above-the-numbers",
+      "text": "屋外の露点は屋外空気を示す"
+    },
+    {
+      "type": "paragraph",
+      "text": "露点は、空気中の水蒸気量を保ったまま冷やしたときに飽和へ達する温度です。気象観測の露点は観測地点の屋外空気を表します。室内へ入る外気は暖められたり、別の水分源と混ざったりするため、室内の水蒸気状態は変化します。"
+    },
+    {
+      "type": "source_note",
+      "text": "露点の定義は米国気象局の資料に基づき、室内水分源についてはEPAの資料を参照しています。",
+      "source_ids": [
+        "NWS-DEWPOINT-RH"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-house-page-uses-a-different-table",
+      "text": "屋外露点が高い日でも、室内の露点は換気、冷房、除湿、調理や入浴によって変わります。屋外露点が低いからといって室内の水分問題がないとも限りません。屋外のグラフだけで室内湿度の目標や結露リスクを決めることはできません。"
+    },
+    {
+      "type": "paragraph",
+      "text": "室内の露点を知るには、室内の温度と相対湿度などの情報が必要です。特定の窓の結露を理解するには、ガラス表面温度も関係します。この記事は特定住宅の測定や湿度目標の設定を行いません。"
+    },
+    {
+      "type": "table",
+      "caption": "兩張表各管一件事。",
+      "headers": [
+        "表",
+        "問題",
+        "不是"
+      ],
+      "rows": [
+        [
+          "氣象局夏季露點區間",
+          "人在戶外覺不覺得悶。",
+          "室內加濕器設定或結露門檻。"
+        ],
+        [
+          "EPA 依室外溫度的室內相對濕度上限",
+          "冷天氣裡冷表面還能忍受多高的室內百分比。",
+          "夏天舒不舒適的露點。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "另一張依室外溫度下降的室內相對濕度上限，理由連到冷玻璃。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "定義可以留下，區間必須留在戶外",
+      "text": "露點愈高代表水氣愈多，這部分兩頁並不衝突。衝突來自把戶外夏季體感直接當成住宅全年目標。"
+    }
+  ],
+  "related_articles": [
+    "what-does-indoor-air-reaching-its-dew-point-mean",
+    "why-can-the-same-humidity-number-feel-different",
+    "why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "OUTDOOR-DEWPOINT-NOT-INDOOR",
+  "locale": "ja",
+  "slug": "why-an-outdoor-dew-point-chart-is-not-an-indoor-target",
+  "translation_of": "OUTDOOR-DEWPOINT-NOT-INDOOR",
+  "topic_id": "moisture"
+}
