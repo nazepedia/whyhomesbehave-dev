@@ -1,0 +1,380 @@
+{
+  "content_id": "whb-b06-01",
+  "locale": "en-US",
+  "slug": "why-can-a-room-with-a-closed-door-overheat",
+  "translation_of": "whb-b06-01",
+  "topic_id": "heat-airflow",
+  "seo_title": "Why Can a Room Overheat When the Door Is Closed? Airflow, Pressure, and Thermal Loads | Why Homes Behave",
+  "meta_description": "A room that becomes noticeably warmer after its door is closed is usually affected by more than one factor. This article explains how reduced air exchange, restricted return-air paths in forced-air systems, internal and solar heat gains, and thermostat location can influence room temperature.",
+  "h1": "Why Can a Room Overheat When the Door Is Closed?",
+  "dek": "Closing a room door can greatly reduce the airflow exchange it previously had with the hallway. Whether the room actually overheats depends on its thermal load, HVAC supply and return arrangement, door gaps and transfer openings, and the location of the thermostat.",
+  "answer_first": "A room may become warmer than adjacent spaces when its door is closed because air mixing and heat-removal pathways are restricted while solar gains, appliances, and occupant heat continue to accumulate. In a home with forced-air HVAC, an inadequate return-air path can also unbalance supply and return airflow and raise room temperature. During heating, continuous warm-air delivery may cause overheating; during cooling, limited circulation or restricted return air may prevent the room from cooling sufficiently. The temperature difference depends on the door undercut, duct layout, room orientation, insulation, and how the space is used. Closing the door alone is not enough to identify a single cause.",
+  "claim_ids": [
+    "clm-b06-01-01",
+    "clm-b06-01-02",
+    "clm-b06-01-03",
+    "clm-b06-01-04",
+    "clm-b06-01-05"
+  ],
+  "source_ids": [
+    "src-nist-airflow",
+    "src-ashrae-fundamentals",
+    "src-bsc-pressures-airflow",
+    "src-pnnl-basc",
+    "src-doe-energysaver-ducts",
+    "src-abri-building-physics",
+    "src-epa-iaq",
+    "src-ashrae-622"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-01-01",
+      "statement": "Closing a door reduces natural air mixing and convective heat exchange between the room and adjacent areas, making the room more independent in terms of its own heat gains and losses.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-nist-airflow",
+        "src-ashrae-fundamentals"
+      ],
+      "text": "Closing a door reduces natural air mixing and convective heat exchange between the room and adjacent areas, making the room more independent in terms of its own heat gains and losses.",
+      "supports": "NIST multi-zone airflow research describes rooms as pressure zones connected by airflow paths; ASHRAE heat-balance principles support the role of air exchange in indoor heat distribution.",
+      "limitations": "The NIST material concerns multi-zone airflow modeling and does not establish a fixed temperature rise for every home when a door is closed. Whether overheating occurs still depends on the net thermal load and HVAC configuration."
+    },
+    {
+      "claim_id": "clm-b06-01-02",
+      "statement": "In a forced-air system, if a room has a supply register but no dedicated return or adequate transfer path—such as a door undercut, transfer grille, or jump duct—closing the door may create positive pressure in the room and negative pressure in the hallway. This may restrict supply airflow or cause unintended air leakage.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc",
+        "src-doe-energysaver-ducts"
+      ],
+      "text": "In a forced-air system, if a room has a supply register but no dedicated return or adequate transfer path—such as a door undercut, transfer grille, or jump duct—closing the door may create positive pressure in the room and negative pressure in the hallway. This may restrict supply airflow or cause unintended air leakage.",
+      "supports": "Building Science Corporation and PNNL guidance on transfer grilles explains that rooms without adequate return paths may become pressurized when doors are closed, affecting supply/return balance. DOE duct guidance supports the effect of duct leakage on delivered airflow.",
+      "limitations": "The information primarily applies to central ducted forced-air systems and should not be applied directly to ductless split air conditioners or naturally ventilated rooms. Actual pressure differences require measurement."
+    },
+    {
+      "claim_id": "clm-b06-01-03",
+      "statement": "Heat from computers, lighting, occupants, and solar gain through windows may accumulate more readily in an enclosed room. If these heat loads exceed the heat removed through the building enclosure or HVAC system, room temperature will rise.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-abri-building-physics"
+      ],
+      "text": "Heat from computers, lighting, occupants, and solar gain through windows may accumulate more readily in an enclosed room. If these heat loads exceed the heat removed through the building enclosure or HVAC system, room temperature will rise.",
+      "supports": "ASHRAE heat-balance principles identify equipment, occupants, and solar gains as room thermal loads. ABRI research on exterior-wall insulation and thermal mass explains how the building enclosure and heat storage affect indoor temperature.",
+      "limitations": "The sources do not quantify the temperature rise caused separately by computers, lighting, or occupants in the hypothetical room discussed here. Total heat gains must be compared with the room's heat-removal capacity."
+    },
+    {
+      "claim_id": "clm-b06-01-04",
+      "statement": "A single-zone thermostat usually senses temperature only where it is installed, such as a living room or hallway. It therefore cannot reflect the actual temperature of a room with its door closed, potentially leading to overheating or inadequate cooling during either heating or cooling operation.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-pnnl-basc"
+      ],
+      "text": "A single-zone thermostat usually senses temperature only where it is installed, such as a living room or hallway. It therefore cannot reflect the actual temperature of a room with its door closed, potentially leading to overheating or inadequate cooling during either heating or cooling operation.",
+      "supports": "DOE air-distribution resources and PNNL guidance on room return-air paths support the principle that supply and return conditions can differ between rooms. Operation of a central system does not mean every room receives the same air exchange.",
+      "limitations": "The sources primarily discuss airflow and return paths and do not quantify the bias caused by every possible thermostat location. The issue must be assessed based on control zones and sensor placement."
+    },
+    {
+      "claim_id": "clm-b06-01-05",
+      "statement": "If people more vulnerable to heat, such as infants, older adults, or people with relevant health risks, remain for long periods in a hot, poorly ventilated closed room, comfort and health risks may increase. Blocking door gaps or modifying exhaust equipment without assessing pressure and venting safety may also create indoor-air-quality or combustion-appliance safety risks.",
+      "risk_level": "RED",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-ashrae-622"
+      ],
+      "text": "If people more vulnerable to heat, such as infants, older adults, or people with relevant health risks, remain for long periods in a hot, poorly ventilated closed room, comfort and health risks may increase. Blocking door gaps or modifying exhaust equipment without assessing pressure and venting safety may also create indoor-air-quality or combustion-appliance safety risks.",
+      "supports": "EPA indoor-air-quality remodeling guidance explains that exhaust equipment may depressurize a home and cause combustion-appliance backdrafting. ASHRAE 62.2 describes residential ventilation and local exhaust design principles.",
+      "limitations": "These are ventilation and combustion-safety principles, not personal medical advice or a diagnosis of a specific home. A qualified professional should assess the equipment and on-site pressure conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-nist-airflow",
+      "title": "A Tool for Modeling Airflow & Contaminant Transport",
+      "organization": "National Institute of Standards and Technology (NIST)",
+      "source_type": "government",
+      "url": "https://www.nist.gov/publications/tool-modeling-airflow-contaminant-transport",
+      "supports": "Supports the physical concept in multi-zone airflow models that closing a door increases airflow resistance between a room and hallway, changing inter-zone airflow exchange and pressure distribution.",
+      "limitations": "This is an explanation of multi-zone building airflow and modeling principles. It does not provide a fixed temperature-rise value for one specific floor plan; actual results depend on door-gap area, envelope airtightness, and outdoor wind pressure.",
+      "accessed_at": "2027-01-01",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "published_at": "2001-03-01"
+    },
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "organization": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "supports": "Supports basic building-physics principles involving indoor convective heat exchange, internal heat loads from equipment, lighting, and occupants, solar gains, and room heat balance.",
+      "limitations": "This is a general theoretical framework from an engineering reference handbook. Actual homes must be assessed based on local climate, building-envelope thermal resistance, and operating schedules; the material cannot directly diagnose a specific home.",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-bsc-pressures-airflow",
+      "title": "Information Sheet: Transfer Grilles and Ducts",
+      "organization": "Building Science Corporation (a professional building-science research organization)",
+      "source_type": "professional_organization",
+      "url": "https://buildingscience.com/documents/information-sheets/information-sheet-transfer-grilles-and-ducts",
+      "supports": "Supports research principles indicating that when a bedroom lacks a return-air path and its door is closed, a forced-air system may pressurize the room, depressurize common areas, restrict supply airflow, and drive air leakage through the building enclosure.",
+      "limitations": "The analysis is based largely on North American wood-frame homes with central duct systems. Its duct-pressure mechanisms do not apply directly to Taiwanese homes with ductless split air conditioners, although the general principle of restricted airflow between rooms remains relevant.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Building Science Corporation",
+      "published_at": "2009-05-19"
+    },
+    {
+      "source_id": "src-pnnl-basc",
+      "title": "Transfer Grilles",
+      "organization": "Pacific Northwest National Laboratory (PNNL) / U.S. Department of Energy Building America Program",
+      "source_type": "research_lab",
+      "url": "https://basc.pnnl.gov/resource-guides/transfer-grilles",
+      "supports": "Supports practical design concepts involving transfer grilles, jump ducts, door undercuts, and single-thermostat zoning.",
+      "limitations": "Provides engineering improvement options and general guidance, not a guarantee that one measure will eliminate temperature differences in every home. Specific work must consider sound isolation, privacy, and fire-safety requirements.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), Building America Solution Center",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-doe-energysaver-ducts",
+      "title": "Retrofit Audits and Cost Estimates: A Look at Quality and Consistency — Forced Air Duct Distribution System",
+      "organization": "U.S. Department of Energy (DOE)",
+      "source_type": "government",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/retrofit_audits_estimates.pdf#page=57",
+      "supports": "Supports the principle that inadequate return air, airflow imbalance, and thermostat-sensor location can contribute to uneven room temperatures in forced-air distribution systems.",
+      "limitations": "This is general homeowner guidance on energy efficiency and air distribution; it does not replace on-site airflow measurements or professional HVAC inspection.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-abri-building-physics",
+      "title": "Study of the Effects of Exterior-Wall Insulation and Thermal Storage on Indoor Temperatures",
+      "organization": "Architecture and Building Research Institute (ABRI), Ministry of the Interior, Taiwan",
+      "source_type": "government",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39216",
+      "supports": "Supports principles concerning how west-facing exposure or large glazed areas, envelope insulation, and ventilation affect indoor heat storage in subtropical humid climates.",
+      "limitations": "Focuses mainly on regional building energy efficiency and envelope design; it does not directly address the use of individual room doors in homes.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Architecture and Building Research Institute (ABRI)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-epa-iaq",
+      "title": "Best Practices for Indoor Air Quality when Remodeling Your Home",
+      "organization": "U.S. Environmental Protection Agency (EPA)",
+      "source_type": "government",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/best-practices-indoor-air-quality-when-remodeling-your-home",
+      "supports": "Supports health and safety principles relating inadequate indoor ventilation, accumulated heat loads, humidity, and exhaust pressure around combustion appliances.",
+      "limitations": "This is general indoor-air-quality guidance and cannot provide a medical assessment of an individual's heat tolerance or an engineering diagnosis of a particular home's equipment.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-ashrae-622",
+      "title": "Standards 62.1 & 62.2 — Ventilation and Indoor Air Quality",
+      "organization": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "source_type": "standards_body",
+      "url": "https://ashrae.org/technical-resources/bookstore/standards-62-1-62-2",
+      "supports": "Supports standard principles for residential ventilation design and avoiding inappropriate pressure differences that may affect indoor air quality and combustion-appliance venting.",
+      "limitations": "The standard focuses on ventilation and indoor-air-quality requirements. Its relevance to summer room overheating concerns system pressure and ventilation coordination rather than serving as a dedicated air-conditioning cooling-design manual.",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-separation",
+      "text": "The First Change Caused by Closing a Door Is Air Exchange with Other Spaces"
+    },
+    {
+      "type": "paragraph",
+      "text": "In homes, people often attribute heat to poor wall insulation or insufficient air conditioning. However, when a door is closed, the room becomes a more isolated thermal zone instead of remaining part of an open shared air volume. Warm air can no longer mix as readily through natural convection with a cooler living room or hallway, so the room's own heat gains and heat losses become more influential."
+    },
+    {
+      "type": "paragraph",
+      "text": "This does not mean that closing a door will always cause overheating. If the room is on a shaded side of the home, has few internal heat sources, or has its own appropriately controlled air conditioner, closing the door may help maintain a stable local temperature. In other words, the outcome depends on the net heat balance and ventilation paths after the door is closed."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-nist-airflow",
+        "src-ashrae-fundamentals"
+      ],
+      "claim_ids": [
+        "clm-b06-01-01"
+      ],
+      "text": "Based on NIST multi-zone airflow principles and ASHRAE heat-transfer and room heat-balance theory, closing a door increases airflow resistance between zones and reduces natural air mixing."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "hvac-pressure-return",
+      "text": "Different Thermal Behaviors under Two Common HVAC Arrangements"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "forced-air-case",
+      "text": "Forced-Air (Central-Duct) Systems: Return-Air Paths and Pressure Differences"
+    },
+    {
+      "type": "paragraph",
+      "text": "In a bedroom or study with a supply register but no dedicated return, air delivered by the system must travel back to the return through the door gap, undercut, transfer grille, or jump duct. When the door closes, resistance to return airflow increases. Depending on the fan characteristics and door-gap size, the room may become relatively pressurized, reducing the supply airflow delivered to it, while the hallway and other areas become relatively depressurized."
+    },
+    {
+      "type": "paragraph",
+      "text": "The effects of this imbalance vary by season. During winter heating, continuous delivery of warm air combined with restricted return airflow and sensing may cause the room to overheat. During summer cooling, reduced supply airflow due to room pressurization may leave the room insufficiently cooled. Pressure differences may also draw untreated outdoor air through gaps in walls or roofs into other parts of the home."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc",
+        "src-doe-energysaver-ducts"
+      ],
+      "claim_ids": [
+        "clm-b06-01-02"
+      ],
+      "text": "According to Building Science Corporation, PNNL Building America, and U.S. Department of Energy Energy Saver guidance, a closed room without an adequate return-air path may become pressurized and experience air-distribution imbalance."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "split-system-case",
+      "text": "Rooms with Independent Air Conditioners or No Air Conditioning: Thermal Loads and Thermostat Blind Spots"
+    },
+    {
+      "type": "paragraph",
+      "text": "Homes that mainly use ductless split air conditioners generally do not have shared whole-house return ducts. However, if only the living room air conditioner is operating and occupants expect cool air to flow naturally into a bedroom with its door closed, the convective pathway is blocked. The room then relies largely on slower heat transfer through walls and the door. In a home with a whole-house thermostat, a sensor in the hallway or living room reflects only the nearby air temperature and cannot detect whether a closed room has become significantly warmer."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-pnnl-basc"
+      ],
+      "claim_ids": [
+        "clm-b06-01-04"
+      ],
+      "text": "According to U.S. Department of Energy and PNNL guidance, a single-zone thermostat's sensor location may cause system operation to be disconnected from the actual needs of an enclosed room."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "internal-and-solar-gains",
+      "text": "Internal Heat Sources and Solar Gains Can Accumulate More Readily in a Small Room"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even when the HVAC system has no obvious fault, the temperature in a closed room may rise steadily if heat sources remain active. Common sources include heat from desktop computers, monitors, chargers, and lighting; sensible heat and moisture released by occupants; and solar radiation entering through west-facing or south-facing windows. If these heat gains exceed the heat removed through walls, door-gap infiltration, and air conditioning, the room temperature will rise above that of adjacent spaces."
+    },
+    {
+      "type": "table",
+      "caption": "Common Mechanisms and Clues for Overheating in a Room with Its Door Closed",
+      "headers": [
+        "Common Mechanism",
+        "Physical Effect",
+        "Observable Clues",
+        "Main Influencing Conditions"
+      ],
+      "rows": [
+        [
+          "Interrupted Air Mixing",
+          "Warm air mixes less readily with cooler hallway or living-room air through convection",
+          "Warm air can be felt flowing out soon after the door is opened",
+          "Room volume, door opening area, and temperature difference from adjacent spaces"
+        ],
+        [
+          "Supply/Return Imbalance (Ducted System)",
+          "Positive pressure restricts supply airflow or continuous heating input is not balanced by return airflow",
+          "Airflow noise increases or the door is pushed or pulled slightly when closed",
+          "Door undercut and presence or absence of a dedicated return or transfer grille"
+        ],
+        [
+          "Internal and Solar Heat Gains",
+          "Heat sources continue adding heat to a relatively small enclosed volume",
+          "The room remains noticeably stuffier than adjacent rooms after sunset or after equipment is turned off",
+          "Window orientation and shading, electronic equipment power, and occupant density"
+        ],
+        [
+          "Thermostat Sensor-Location Bias",
+          "The system cycles based on the temperature in a common area",
+          "The hallway feels comfortable, but a closed room has a noticeably different temperature",
+          "Number of zones, thermostat location, and damper balance"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-abri-building-physics"
+      ],
+      "claim_ids": [
+        "clm-b06-01-03"
+      ],
+      "text": "Based on ASHRAE room heat-balance principles and ABRI concepts concerning building-envelope heat loads, solar radiation and heat from indoor equipment may more readily cause localized temperature increases where air exchange is restricted."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "The Result Depends on the Conditions",
+      "text": "Some rooms show almost no temperature change after the door is closed. This does not invalidate the principles; it may mean that the room's thermal load is low, the door gap provides enough air exchange, or the room has independent air conditioning and effective shading. Assess the HVAC type, seasonal operating mode, and solar exposure together rather than attributing every temperature difference to one cause."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "safety-and-practical-perspective",
+      "text": "Safety Considerations and Limitations Before Adjusting Door Gaps and Ventilation"
+    },
+    {
+      "type": "paragraph",
+      "text": "When a room feels stuffy or overheats with its door closed, some people may consider sealing the door gap with weatherstripping, running an exhaust fan without planning makeup air, or modifying ducts and door structures themselves. These actions may affect airtightness, sound isolation, fire separation, and indoor pressure balance at the same time. Their combined effects should be understood before making changes."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Health and Equipment Pressure Precautions",
+      "text": "If infants, older adults, or people sensitive to heat spend long periods in a closed room, ensure that room temperature and airflow remain within a safe range. Any changes to exhaust, makeup air, or door-gap sealing near combustion appliances must also account for risks from negative pressure, backdrafting, and indoor air quality. Have a qualified professional assess these conditions when necessary; do not make structural modifications based on sensation alone."
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Identify the home's HVAC type: a central ducted system, independent ductless split air conditioners, or primarily natural ventilation.",
+        "Record when and in which seasons the temperature difference occurs: for example, during afternoon west-facing solar exposure, only when winter heating is running, or when computers and other equipment are operating.",
+        "Look for signs of pressure differences, such as whether the door is pushed or pulled by airflow when closed or whether there is strong airflow noise beneath it.",
+        "Consider sound isolation, privacy, and airflow needs. In ducted systems, options may include adjusting the door undercut, installing an acoustically designed transfer grille or jump duct, or adding a dedicated return. These options must be assessed in light of room layout and fire- and sound-separation requirements."
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-ashrae-622"
+      ],
+      "claim_ids": [
+        "clm-b06-01-05"
+      ],
+      "text": "According to U.S. EPA indoor-air-quality guidance and ASHRAE 62.2 ventilation principles, situations involving inadequate ventilation, heat risks to vulnerable occupants, or pressure effects on combustion-appliance venting require careful assessment."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-return-air-vent-location-matter",
+    "why-can-a-forced-air-system-create-uneven-temperatures",
+    "what-is-the-difference-between-conduction-convection-and-radiation-in-a-house",
+    "what-is-the-stack-effect-in-a-multi-story-house"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}
