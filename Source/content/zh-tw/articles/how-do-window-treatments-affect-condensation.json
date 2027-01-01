@@ -1,76 +1,321 @@
 {
-  "path": "Source/content/zh-tw/articles/how-do-window-treatments-affect-condensation.json",
-  "changes": [
+  "content_id": "whb-cond-03-02",
+  "locale": "zh-TW",
+  "slug": "how-do-window-treatments-affect-condensation",
+  "translation_of": "whb-cond-03-02",
+  "topic_id": "condensation",
+  "seo_title": "窗簾與百葉窗如何影響窗戶結露？｜住宅現象研究室",
+  "meta_description": "解析窗簾、百葉窗與蜂巢簾對玻璃溫度與空氣對流的雙重影響：室內側隔熱為何可能反而讓玻璃更冷、增加結露並拖慢乾燥速度，以及取決於密封與通風的條件差異。",
+  "h1": "窗簾與百葉窗如何影響窗戶結露？",
+  "dek": "窗簾能減少室內熱量散失，但也會把玻璃「隔在較冷的一側」；若水氣仍能從邊縫滲入後方，就可能同時出現結露增加與乾燥變慢的現象。",
+  "answer_first": "窗簾與百葉窗通常會降低玻璃室內側的表面溫度並減弱空氣對流。由於一般布簾與百葉窗並不氣密，室內濕氣仍會繞入玻璃後方，因此在冷天拉上後往往會提高結露機率並拖慢隔天乾燥的速度；只有當邊緣氣密程度極高、同時有效阻隔水氣進入時，才可能降低玻璃結露，但實際結果高度取決於密封品質、室內濕度與窗戶隔熱性能。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "claims": [
     {
-      "target": "claims",
-      "id": "C01",
-      "index": 0,
-      "field": "supports",
-      "value": "ASHRAE Handbook — Fundamentals 說明建築構造中各層熱阻的串聯關係，以及表面對流與輻射熱交換對熱傳遞的影響，可作為分析窗簾增加室內側熱阻後玻璃表面溫度變化的理論基礎。LBNL 的 WINDOW／THERM 技術文件進一步說明，窗戶玻璃與遮陽系統可以納入熱性能模擬，並可分析不同構造的局部溫度分布及結露潛勢。DOE 的節能窗飾指南則提供窗飾隔熱與熱交換效應的應用背景。這些來源支持熱阻與遮蔽物可能改變窗戶熱性能的基本原理，但不直接驗證文章表格中的特定估算數值。"
+      "claim_id": "C01",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05"
+      ],
+      "text": "窗簾、百葉窗與捲簾會在室內空氣與窗玻璃之間形成額外熱阻層，降低室內暖空氣對玻璃的對流與輻射加熱，因而使玻璃室內側表面溫度下降。",
+      "risk_level": "GREEN",
+      "supports": "ASHRAE Handbook — Fundamentals 說明建築構造中熱阻、表面對流與輻射熱交換的基本關係；LBNL 的 WINDOW／THERM 技術文件說明窗戶及遮陽系統可納入熱性能與局部溫度模擬，DOE 窗飾指引則提供窗飾隔熱效應的背景。",
+      "limitations": "這些資料支持熱阻及窗飾可能改變窗戶熱性能的原理，但不是針對本文假設的雙層玻璃、特定溫度及窗簾配置進行的實測。簡化模型亦未完整涵蓋邊緣漏氣、窗框熱橋、日照及動態氣流。"
     },
     {
-      "target": "claims",
-      "id": "C01",
-      "index": 0,
-      "field": "limitations",
-      "value": "ASHRAE 的熱阻理論及 LBNL 的模擬文件提供計算方法與物理基礎，並非針對本文假設的雙層玻璃、室內外溫度及特定窗簾配置所進行的實測研究。文章中的玻璃表面溫度應視為簡化一維穩態模型的估算結果，不可直接當成各種窗型或窗飾的實際溫度。模型亦未完整涵蓋窗簾邊緣漏氣、窗框熱橋、玻璃鍍膜、日照及動態空氣流動等因素。此外，提供的 Claim 原文為空值，無法確認此處推定的主張是否與原始 Claim 完全一致。"
+      "claim_id": "C02",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "大多數一般布窗簾、百葉窗與捲簾並不具備氣密或防潮阻絕能力，室內潮濕空氣仍可能從窗簾上下與兩側縫隙繞入玻璃後方，使較高露點的空氣接觸溫度更低的玻璃，進而增加結露風險。",
+      "risk_level": "YELLOW",
+      "supports": "DOE 窗飾資料提供窗簾與玻璃之間熱交換的背景；CMHC 的《Mould in Housing: Information for First Nation Occupants》提醒厚重窗簾或百葉可能滯留冷空氣與濕氣，並建議讓暖空氣流過窗面。",
+      "limitations": "CMHC 資料屬住宅防潮實務指引，沒有比較不同窗簾款式、安裝縫隙或濕度下的結露量；實際結果取決於窗戶性能、室內露點及窗飾邊緣空氣交換。"
     },
     {
-      "target": "claims",
-      "id": "C02",
-      "index": 1,
-      "field": "supports",
-      "value": "DOE 的節能窗飾指南提供窗簾及其他窗飾影響窗戶熱交換與室內側隔熱的技術背景。CMHC 的《Mould in Housing: Information for First Nation Occupants》在窗戶結露管理建議中明確指出，厚重窗簾或百葉窗可能滯留冷空氣與濕氣，增加窗戶結露情形，並建議保持窗戶遮蔽物開啟，讓暖空氣能流經窗面。這些資料支持窗飾可能阻礙窗面暖空氣流動，並在特定住宅條件下增加結露風險的說明。"
+      "claim_id": "C03",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "若窗簾或蜂巢簾搭配側軌形成較緊密的氣密邊界，理論上可同時減少暖空氣加熱與水氣滲入；但實際效果高度取決於密封完整度，若僅有局部縫隙，水氣仍可能在縫隙附近的冷邊緣集中結露。",
+      "risk_level": "YELLOW",
+      "supports": "DOE 的窗飾指南及 ASHRAE 的熱傳原理可支持窗飾增加室內側熱阻、改變玻璃與室內空氣熱交換的概念。",
+      "limitations": "來源不足以證明所有窗簾、百葉或蜂巢簾都會產生相同溫度變化，也沒有測試側軌氣密配置在不同住宅的防潮效果；實際情況取決於材質、安裝距離及密封程度。"
     },
     {
-      "target": "claims",
-      "id": "C02",
-      "index": 1,
-      "field": "limitations",
-      "value": "CMHC 的資料屬於住宅防潮與防霉實務指引，並未提供不同窗簾款式、安裝縫隙或室內相對濕度下的結露量化比較，也不能據此認定所有窗簾都必然增加結露。實際結果取決於窗戶隔熱性能、室內水氣含量、室外溫度、窗飾與玻璃的距離及邊緣空氣交換情況。CMHC 文件主要以加拿大住宅環境為背景，應審慎應用於其他氣候區域。由於 Claim 原文缺失，目前只能依來源對應與文章脈絡確認其可能的支持範圍。"
+      "claim_id": "C04",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "text": "窗簾遮擋會降低玻璃周邊空氣流通速度，使已凝結的水分更不易蒸發，延長窗框、木質窗台或窗簾下擺處於潮濕狀態的時間。",
+      "risk_level": "YELLOW",
+      "supports": "CMHC 的住宅防潮指引建議保持窗戶遮蔽物開啟，讓暖空氣能流經窗面，並提醒厚重窗簾可能滯留冷空氣與水氣；EPA 的黴菌指南則支持及時乾燥受潮材料及控制室內濕度。",
+      "limitations": "CMHC 沒有量化窗簾關閉時間對乾燥速度的影響；EPA 的乾燥建議並非窗簾或窗框的專項測試，也不能據此預測特定材料發霉的時間。"
     },
     {
-      "target": "claims",
-      "id": "C03",
-      "index": 2,
-      "field": "supports",
-      "value": "DOE 的節能窗飾指南提供窗飾隔熱、空氣層及熱交換的基本說明；ASHRAE Handbook — Fundamentals 則說明熱阻、表面熱交換及空氣流動對建築構造傳熱的影響。兩者可共同支持窗飾增加室內側熱阻、改變玻璃與室內空氣之間的熱交換條件，以及不同遮蔽物可能產生不同熱性能的物理解釋。"
-    },
-    {
-      "target": "claims",
-      "id": "C03",
-      "index": 2,
-      "field": "limitations",
-      "value": "上述來源支持的是熱傳遞原理及窗飾影響熱性能的概念，不能單獨證明所有窗簾、百葉窗或蜂巢簾均會產生相同幅度的玻璃降溫，也未直接提供本文各類窗飾的結露發生率比較。實際表現受到窗飾材質、厚度、安裝距離、邊緣密封程度及窗戶構造影響。尤其不能僅依熱阻增加，就推定濕氣必然能進入或必然無法進入窗飾後方空間。此外，Claim 原文缺失，無法確認此項主張的精確範圍。"
-    },
-    {
-      "target": "claims",
-      "id": "C04",
-      "index": 3,
-      "field": "supports",
-      "value": "CMHC 的《Mould in Housing: Information for First Nation Occupants》建議保持窗戶遮蔽物開啟，使暖空氣能流經窗面，並指出厚重窗簾或百葉窗可能滯留冷空氣與濕氣，造成窗戶結露；該文件亦提醒應定期擦乾窗框與窗台，避免積水造成後續黴菌問題。U.S. EPA 的《A Brief Guide to Mold, Moisture and Your Home》則建議發生漏水或受潮時迅速乾燥材料，並控制室內相對濕度，以降低黴菌生長風險。這些來源支持窗面通風、冷凝水清除與受潮材料乾燥在住宅防潮管理上的重要性。"
-    },
-    {
-      "target": "claims",
-      "id": "C04",
-      "index": 3,
-      "field": "limitations",
-      "value": "CMHC 的建議屬於住宅防潮實務指引，並未以受控實驗量化不同窗簾關閉時間對窗框、窗台或玻璃乾燥速度的影響。EPA 所述的 24 至 48 小時是一般受潮材料的乾燥與黴菌風險管理建議，不代表窗戶結露後必須等待該時間才會發霉，也不能直接用來預測每一種窗框或布料的乾燥時間。材料吸水性、環境溫度、表面空氣流動及潮濕持續時間均會影響結果。現有 Claim 原文為空值，因此無法確認是否另包含更具體的因果或時間性主張。"
-    },
-    {
-      "target": "claims",
-      "id": "C05",
-      "index": 4,
-      "field": "supports",
-      "value": "U.S. EPA 的《A Brief Guide to Mold, Moisture and Your Home》明確建議，室內相對濕度如可行應維持低於 60%，理想範圍為 30% 至 50%；漏水或意外受潮的材料若能在 24 至 48 小時內乾燥，多數情況下可降低黴菌生長的可能性。EPA 亦提醒，窗戶出現結露或積水時應及時乾燥表面並降低水氣來源。這些建議支持控制室內濕度、及時處理冷凝水及縮短材料受潮時間有助於管理居家黴菌風險的主張。"
-    },
-    {
-      "target": "claims",
-      "id": "C05",
-      "index": 4,
-      "field": "limitations",
-      "value": "EPA 提供的是一般居家防潮與黴菌預防建議，並非針對窗簾或窗戶結露進行的專項實驗。低於 60% 的相對濕度及 30% 至 50% 的理想範圍屬於一般管理建議，不能視為所有材料與環境都適用的絕對安全界線。24 至 48 小時的說明適用於一般漏水或意外受潮材料的乾燥管理，不代表超過該時間必然發霉，也不代表在該時間內完全沒有風險。黴菌生長仍取決於材料、溫度、局部濕度及潮濕持續時間。由於 Claim 原文缺失，無法確認此項主張是否另包含來源未支持的特定發霉門檻。"
+      "claim_id": "C05",
+      "source_ids": [
+        "S04"
+      ],
+      "text": "U.S. EPA 建議維持室內相對濕度低於 60%（理想常為 30%–50%）並讓受潮表面於 24–48 小時內乾燥，以降低窗台、窗簾下緣與周邊矽利康發生黴菌滋生的風險。",
+      "risk_level": "YELLOW",
+      "supports": "EPA《A Brief Guide to Mold, Moisture and Your Home》建議盡可能將室內相對濕度維持低於 60%，並及時乾燥漏水或受潮材料，以降低黴菌風險。",
+      "limitations": "EPA 提供的是一般居家防潮指引，不是針對窗簾或窗戶結露的專項實驗；濕度建議不是所有材料及氣候通用的絕對安全界線，受潮時間與材料特性亦會影響黴菌風險。"
     }
   ],
-  "unresolved": []
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Energy Saver: Energy Efficient Window Coverings",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/energysaver/energy-efficient-window-coverings",
+      "source_type": "government_agency",
+      "supports": "DOE 的節能窗飾指南說明窗簾、蜂巢簾及百葉窗形成空氣層後可能改變熱交換，並提供窗飾隔熱與能源使用方面的背景。",
+      "limitations": "DOE 資源主要著重於節能與遮陽隔熱效果，並未對特定濕度與氣密縫隙下的結露量提供逐一量化表；實際結果仍取決於安裝密合度與氣候條件。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "published_at": "",
+      "accessed_at": "2027-01-01"
+    },
+    {
+      "source_id": "S02",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "ASHRAE Handbook — Fundamentals 提供熱阻、空氣層傳熱及表面對流與輻射熱交換的工程理論基礎。",
+      "limitations": "文章示例採簡化一維穩態模型並假設無日照與固定表面熱阻，忽略窗框三維熱橋、氣密滲漏與動態溫度變化。",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ],
+      "published_at": "",
+      "accessed_at": "2027-01-01"
+    },
+    {
+      "source_id": "S03",
+      "title": "Mould in Housing: Information for First Nation Occupants",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "url": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/content/en/mould-information-for-occupants.pdf",
+      "source_type": "government_agency",
+      "supports": "CMHC 建議保持窗戶遮蔽物開啟，使暖空氣能流經窗面，並指出厚重窗簾或百葉可能滯留冷空氣與濕氣、增加結露。",
+      "limitations": "文件屬住宅防潮指引，沒有提供不同窗簾款式或窗飾安裝方式的量化比較；其背景主要是加拿大住宅環境。",
+      "claim_ids": [
+        "C02",
+        "C04"
+      ],
+      "published_at": "",
+      "accessed_at": "2027-01-01"
+    },
+    {
+      "source_id": "S04",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government_agency",
+      "supports": "EPA 說明控制室內濕度、及時處理受潮材料及縮短潮濕持續時間有助於降低黴菌風險。",
+      "limitations": "此為一般性居家防霉管理建議，實際發霉門檻仍取決於表面材質（如木頭與布料比玻璃更容易長霉）、溫度與持續時間。",
+      "claim_ids": [
+        "C04",
+        "C05"
+      ],
+      "published_at": "",
+      "accessed_at": "2027-01-01"
+    },
+    {
+      "source_id": "S05",
+      "title": "WINDOW and THERM Technical Documentation",
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL)",
+      "url": "https://windows.lbl.gov/documentation-therm",
+      "source_type": "national_laboratory",
+      "supports": "LBNL 的 WINDOW 與 THERM 技術文件說明窗戶、玻璃及遮陽系統的熱性能建模方式，可用於分析窗體熱傳與局部表面溫度。",
+      "limitations": "技術文件描述模擬工具及計算方法，並非對本文所述特定窗簾安裝配置的實測；模擬結果仍取決於輸入構造與邊界條件。",
+      "claim_ids": [
+        "C01"
+      ],
+      "published_at": "",
+      "accessed_at": "2027-01-01"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-competing-effects",
+      "text": "雙重效應：隔熱保溫的同時，也可能讓玻璃變得更冷"
+    },
+    {
+      "type": "paragraph",
+      "text": "不少人以為厚窗簾能幫窗戶「保暖」，因此拉上窗簾應該比較不容易結露。然而在建築物理上，窗簾其實是把隔熱層放在「室內側」與玻璃之間，減少了室內暖空氣傳向玻璃的熱量。結果是房間裡確實較溫暖、暖氣流失變慢，但玻璃本身被隔在外側冷空氣那一邊，玻璃室內側表面溫度反而比拉開窗簾時更低。"
+    },
+    {
+      "type": "paragraph",
+      "text": "真正的關鍵在於：水氣是否跟著被擋住？由於絕大多數一般窗簾、百葉窗與捲簾都不是氣密構造，室內暖濕空氣仍能從上下方與兩側邊縫繞進玻璃與窗簾之間的夾層。當原本溫暖潮濕的室內空氣遇到溫度已被拉低的玻璃表面，只要表面溫度跌至該空氣的露點以下，結露就可能比沒有窗簾時更加明顯。"
+    },
+    {
+      "type": "table",
+      "caption": "簡化一維穩態趨勢示例：假設室內 20 °C、室外 0 °C、一般無鍍膜雙層玻璃（開放條件下 U ≈ 2.8 W/m²·K，Rsi = 0.13 m²·K/W）",
+      "headers": [
+        "室內側遮蔽情境（假設值）",
+        "假設增加之室內側熱阻（m²·K/W）",
+        "估算玻璃內表面溫度",
+        "物理含意"
+      ],
+      "rows": [
+        [
+          "窗簾完全拉開（空氣流通正常）",
+          "0.00",
+          "12.7 °C",
+          "暖空氣持續為玻璃補熱，表面溫度相對較高"
+        ],
+        [
+          "一般窗簾或百葉窗拉下",
+          "0.25（示意）",
+          "7.5 °C",
+          "若濕氣仍可繞入後方夾層，表面低於露點之風險顯著升高"
+        ],
+        [
+          "貼合度較高的蜂巢簾",
+          "0.50（示意）",
+          "5.3 °C",
+          "玻璃溫度進一步下降；是否較不易結露取決於邊緣氣密程度"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "表列數值係依 ASHRAE 基礎一維穩態熱阻串聯模型推算之物理趨勢示意，假設固定表面熱阻且無日照，實際窗簾熱阻與玻璃溫度隨材質、窗型、風速及安裝距離而異。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "window-covering-types",
+      "text": "不同窗簾與百葉窗形式的條件差異"
+    },
+    {
+      "type": "paragraph",
+      "text": "不同款式的窗戶遮蔽物在縫隙大小、空氣循環與吸濕材質上的表現並不相同，因此結露風險取決於整體組合條件："
+    },
+    {
+      "type": "table",
+      "caption": "常見窗飾對窗面空氣交換與結露觀察的影響比較",
+      "headers": [
+        "窗飾類型",
+        "空氣循環與水氣進入情形",
+        "結露傾向與留意處"
+      ],
+      "rows": [
+        [
+          "厚重落地布簾（貼近牆面／地板）",
+          "常在玻璃前方形成滯留冷氣囊；水氣可從頂底與側邊流入",
+          "冬季夜間關閉後較易在玻璃下緣結露，且早晨乾燥速度偏慢；布料下擺接觸積水時易受潮"
+        ],
+        [
+          "水平百葉窗（葉片全閉）",
+          "葉片間雖有細縫，仍會明顯減緩暖空氣對流",
+          "玻璃後側易降溫；稍微留出傾斜縫隙通常較能促進空氣交換"
+        ],
+        [
+          "捲簾（無側軌）",
+          "上下與左右縫隙允許室內濕氣繞入",
+          "冷天夜間仍常於底部與邊框處形成水珠，需留意捲簾布面是否反覆沾濕"
+        ],
+        [
+          "帶側軌密封之隔熱蜂巢簾或內側壓克力擋板",
+          "較能阻斷濕氣直接進入玻璃空間，但取決於邊縫密合品質",
+          "若密封確實可能減少玻璃結露；若某處有小漏縫，濕氣可能反而集中在該處冷邊緣凝結"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "text": "各類窗飾之空氣層與結露行為整理自 U.S. DOE 節能窗飾指南與 CMHC 住宅結露資料；實際結果高度取決於安裝密合度、室內濕度與窗戶本身保溫性能。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "hidden-drying-delay",
+      "text": "不只「更容易結露」，還會讓水分「更難乾」"
+    },
+    {
+      "type": "paragraph",
+      "text": "窗簾與百葉窗另一個容易被忽略的影響，是減緩白天或起床後的復乾速度。玻璃本身不太容易直接長霉，但流到窗框凹槽、木質窗台、矽利康與厚布料上的冷凝水，若因窗簾長期緊閉阻擋日照與對流而遲遲無法蒸發，就會延長有機材質保持高含水量的時間。"
+    },
+    {
+      "type": "paragraph",
+      "text": "依據 U.S. EPA 的一般建議，維持室內相對濕度低於 60%（理想範圍多為 30%–50%）並讓意外或暫時受潮的材料於 24–48 小時內充分乾燥，有助於控制黴菌生長風險。這也說明了為什麼許多住家在寒冷季節白天拉開窗簾讓空氣流通後，問題明顯減輕，但一旦窗簾整週拉著，窗台邊緣便容易出現暗色霉斑。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "兼顧隱私、節能與防結露的折衷作法",
+      "text": "若所在地區冬季溫差大且窗戶保溫性能較弱，可依情況調整遮蔽物使用方式：例如在室內無人或白天時適當拉開窗簾或保留窗簾與玻璃之間的間距（避免緊貼玻璃與出風口），以促進空氣循環；但實際成效仍取決於室外氣溫、窗型 U 值與室內濕度控制。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "空調或暖氣出風口位置",
+      "text": "若窗簾長度剛好蓋住窗下的暖氣片、地熱邊緣或空調出風口，不僅可能降低熱效率，還可能把原本用來烘暖玻璃表面的氣流導向簾外，使玻璃進一步降溫；同時也應留意設備安全間距要求。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "claim_ids": [
+        "C04",
+        "C05"
+      ],
+      "text": "乾燥速度與黴菌風險管理原則引自 CMHC 窗戶結露指南與 U.S. EPA 室內防霉指南；實際發霉與否仍取決於材質種類、溫度與潮濕持續時間。"
+    }
+  ],
+  "related_articles": [
+    "how-does-indoor-air-temperature-affect-window-condensation",
+    "why-can-a-new-window-still-show-condensation",
+    "how-does-double-glazing-change-condensation-risk"
+  ],
+  "related_topic_ids": [
+    "windows",
+    "humidity",
+    "mold-prevention",
+    "energy-efficiency"
+  ],
+  "robots": "inherit"
 }
