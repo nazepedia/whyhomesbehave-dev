@@ -28,13 +28,10 @@
   "claims": [
     {
       "claim_id": "C01",
-      "statement": "朝向天空的天窗玻璃直接暴露於夜間長波輻射冷卻之下；在晴朗無風的夜晚，外表面溫度可能降至低於室外氣溫，連帶拉低玻璃室內側表面溫度。",
       "source_ids": [
         "S01",
         "S02"
       ],
-      "confidence": "high",
-      "claim_type": "physical_principle",
       "text": "天窗朝向天空的外表面在晴朗、少雲且風弱的夜晚，可能透過長波熱輻射向天空散熱，使玻璃表面溫度低於周圍室外空氣，並降低室內側玻璃溫度。",
       "risk_level": "GREEN",
       "supports": "引用來源「ASHRAE Handbook — Fundamentals、Energy Saver: Windows, Doors, and Skylights」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
@@ -42,13 +39,10 @@
     },
     {
       "claim_id": "C02",
-      "statement": "在相同的雙層玻璃構造下，將中空玻璃傾斜或水平安裝時，冬季室內溫暖、室外寒冷的溫差會促進玻璃夾層內的自然對流，通常使中心玻璃熱傳透係數（U 值）高於垂直安裝時。",
       "source_ids": [
         "S01",
         "S03"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics",
       "text": "中空玻璃的氣體夾層會因玻璃傾角及上下表面溫差形成自然對流；水平或斜置玻璃與垂直窗的熱傳條件不同，因此不能直接用垂直窗測得的性能數值代表相同玻璃安裝於天窗的表現。",
       "risk_level": "GREEN",
       "supports": "引用來源「ASHRAE Handbook — Fundamentals、WINDOW and THERM Software Tools for Window Thermal and Solar Performance」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
@@ -56,13 +50,10 @@
     },
     {
       "claim_id": "C03",
-      "statement": "室內較暖且含濕量較高的空氣因浮力上升，容易聚集於天花板與天窗井道（skylight well）內；若井道深而狹窄、缺乏空氣流動，玻璃周圍會形成低溫滯留層，提升結露風險。",
       "source_ids": [
         "S02",
         "S04"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics",
       "text": "天窗框座與屋頂斜板交界處若保溫不連續，可能形成局部熱橋；天窗井道的深度、形狀及室內氣流也會影響框邊表面溫度與局部濕度。",
       "risk_level": "GREEN",
       "supports": "引用來源「Energy Saver: Windows, Doors, and Skylights、Keeping The Heat In — Section 5: Roofs and Attics」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
@@ -70,13 +61,10 @@
     },
     {
       "claim_id": "C04",
-      "statement": "天窗安裝開口常會切斷屋頂保溫層，若天窗框座（curb）或井道邊緣保溫與氣密不足，容易產生額外熱橋與局部冷點。",
       "source_ids": [
         "S02",
         "S04"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics",
       "text": "天窗玻璃或框邊凝結的水分可能沿斜面聚集成水滴並向下滴落；滴水位置會受傾角、框體形狀、排水構造及表面狀態影響，不能單憑滴水判定為結露或漏水。",
       "risk_level": "YELLOW",
       "supports": "引用來源「Energy Saver: Windows, Doors, and Skylights、Keeping The Heat In — Section 5: Roofs and Attics」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
@@ -84,13 +72,10 @@
     },
     {
       "claim_id": "C05",
-      "statement": "與垂直窗水分流向窗台不同，傾斜或水平天窗上的冷凝水可能沿表面聚集並向下滴落至石膏板、木作裝修或室內地板，增加觀察顯著性與次生受潮風險（持續潮濕時應留意 24–48 小時內乾燥原則以降低發霉風險）。",
       "source_ids": [
         "S05",
         "S06"
       ],
-      "confidence": "high",
-      "claim_type": "practical_observation",
       "text": "若結露水反覆使石膏板、木材或其他多孔材料長期潮濕，材料可能出現霉菌或劣化風險；但單次滴水或短暫潮濕不足以判定已發霉，仍須確認水源及乾燥情況。",
       "risk_level": "GREEN",
       "supports": "引用來源「A Brief Guide to Mold, Moisture and Your Home、WHO Guidelines for Indoor Air Quality: Dampness and Mould」涉及本主張所述的物理機制或住宅設計原則，可支持其一般性說明。",
