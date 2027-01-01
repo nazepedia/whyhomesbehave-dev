@@ -94,8 +94,8 @@
       "publisher": "ASHRAE",
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch25/F25_Ch25_ip.aspx",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "Explains how wind, mechanical pressure, and stack effect drive air through envelope gaps, and how air leakage can transport moisture and cause concentrated interstitial condensation.",
       "limitations": "This is a general building-envelope chapter. The actual direction and magnitude of airflow depend on building height, weather, ventilation equipment, and leakage paths."
     },
@@ -106,7 +106,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/air-sealing-existing-attics",
       "published_at": "",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2027-01-01",
       "supports": "Recommends sealing attic-floor penetrations before adding insulation and explains that air sealing helps prevent attic moisture problems.",
       "limitations": "The page describes common existing vented-attic details. Fire, combustion-appliance, and electrical clearances require appropriate materials and qualified installation."
     },
@@ -117,7 +117,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/air-barriers-ventilated-attics",
       "published_at": "",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2027-01-01",
       "supports": "Explains that the ceiling normally forms the air barrier in a vented attic and that penetrations for wiring, lights, ducts, and other services should be sealed.",
       "limitations": "This applies to a typical vented attic with insulation at the ceiling plane; roofline-insulated or unvented attics use a different boundary."
     },
@@ -128,7 +128,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
       "published_at": "",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2027-01-01",
       "supports": "Identifies air-carried moisture as a distinct moisture-transport path and describes infiltration, duct sealing, and pressure balancing as relevant controls.",
       "limitations": "This is introductory guidance and does not calculate air leakage or predict condensation at a specific attic surface."
     },
@@ -139,7 +139,7 @@
       "source_type": "Government energy-efficiency guidance",
       "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
       "published_at": "",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2027-01-01",
       "supports": "Explains that in a vented attic, proper insulation and air sealing help keep indoor heat and moisture from entering from below, while ventilation removes moisture and heat from the attic.",
       "limitations": "This describes a common vented-attic strategy. Ventilation rates and details depend on roof design and climate, and ventilation does not compensate for major ceiling air leaks."
     }
