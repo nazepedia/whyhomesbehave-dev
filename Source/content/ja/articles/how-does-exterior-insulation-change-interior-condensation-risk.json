@@ -196,7 +196,7 @@
       "claim_ids": [
         "C04"
       ],
-      "text": "本段「寒冷季節常見的水氣遷移方向，不一定適用於炎熱潮濕、長時間」的說明參照 BSD-163: Controlling Cold-Weather Condensation Using Insulation、Building Science Introduction — Moisture Flow；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+      "text": "寒い季節に一般的な水分移動の方向が、暑く湿度の高い地域や長時間冷房を使用する住宅にも当てはまるとは限りません。室内外の温度差、外気の含湿量、冷房の運転状況によって、壁体内の温度と水分の分布は変わります。そのため改修前には、実際の壁体構成と地域の環境を評価し、単一の一般的な方法をそのまま当てはめないことが重要です。この段落はBSD-163とBuilding Science Introduction — Moisture Flowを参照しています。"
     },
     {
       "type": "callout",
