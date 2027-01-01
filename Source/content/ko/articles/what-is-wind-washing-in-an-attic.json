@@ -1,0 +1,102 @@
+{
+  "robots": "inherit",
+  "seo_title": "다락의 윈드워싱이란 무엇인가?｜주택 현상 연구실",
+  "meta_description": "윈드워싱으로 비공조 공기가 단열층을 통과하거나 우회해 다락과 인접 공간의 열 성능을 떨어뜨리는 방식을 설명합니다.",
+  "h1": "다락에서 윈드워싱이란 무엇인가요?",
+  "dek": "윈드워싱은 비공조 공기가 구조 내부나 주변을 흐르면서 의도된 열 성능을 떨어뜨리는 현상입니다. 미국 에너지부 자료는 처마 환기가 있는 다락과 공조 공간이 비공조 공간에 맞닿은 곳에서 발생할 수 있다고 설명합니다.",
+  "answer_first": "윈드워싱은 비공조 공기의 흐름이 구조가 원래 내도록 설계된 열 성능을 약화시키는 현상입니다. 다락에서는 처마로 들어오는 공기와 관련됩니다. 공기가 단열재 위쪽의 통로가 아니라 단열재 자체를 통과하면 단열재는 조용히 덮여 있는 층처럼 기능하기 어렵습니다. 이 설명은 신축 주택 교육 자료에 근거합니다.",
+  "claim_ids": [
+    "WWAT-01",
+    "WWAT-02"
+  ],
+  "source_ids": [
+    "DOE-BSESC-WIND-WASH"
+  ],
+  "claims": [
+    {
+      "claim_id": "WWAT-01",
+      "text": "윈드워싱은 비공조 공기가 신축 주택 내부 또는 주변을 흐르며 의도된 열 성능을 약화시키는 현상입니다. 처마 환기가 있는 다락이나 공조 공간이 비공조 공간과 인접한 곳에서 발생할 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ],
+      "supports": "건축 과학 교육 페이지의 정의와 발생 위치.",
+      "limitations": "이 페이지는 신축 주택의 바람 차단과 기류 차단층을 다루며 기존 주택의 검사 보고서가 아닙니다."
+    },
+    {
+      "claim_id": "WWAT-02",
+      "text": "주택 전체의 드래프트 배리어는 공기 누출을 막는 연속적인 기밀층으로 설명되며, 다른 자재와 함께 물·열·수증기 제어층의 역할을 겸할 수도 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ],
+      "supports": "해당 페이지의 드래프트 배리어 설명.",
+      "limitations": "'통합할 수 있다'는 모든 기밀 자재가 자동으로 모든 기능을 갖춘다는 뜻이 아닙니다. 제품 목록도 제시하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-BSESC-WIND-WASH",
+      "title": "Soffit and Fascia are Installed: Reducing Wind Washing",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Government building science education page",
+      "url": "https://bsesc.energy.gov/energy-basics/soffit-and-fascia-are-installed-reducing-wind-washing",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "윈드워싱의 정의와 발생 위치, 연속적인 기류 차단층에 관한 설명.",
+      "limitations": "신축 주택 교육 자료입니다. 기존 다락을 진단하지 않으며 열손실 비율도 제시하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "단열재가 어려움을 겪는 것은 두께가 부족할 때만이 아닙니다. 공기가 단열재 내부나 가장자리를 계속 통과해도 문제가 됩니다. 그 공기가 실외 또는 다락의 비공조 공기라면 미국 에너지부 교육 페이지는 이를 윈드워싱이라고 부릅니다. 이 흐름은 구조가 의도한 열 성능을 내지 못하게 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-it-happens",
+      "text": "이 현상이 발생하는 장소"
+    },
+    {
+      "type": "paragraph",
+      "text": "정의에 따르면 윈드워싱은 비공조 공기가 의도된 열 성능을 약화시키는 방식으로 신축 주택 내부나 주변을 흐르는 현상입니다. 발생 위치에는 처마가 환기되는 다락과 공조 공간에 비공조 공간이 맞닿은 곳이 포함됩니다. 처마에서 들어온 바람이 단열재 위의 환기 통로가 아니라 단열재의 틈으로 들어가면 재료 안의 공기는 더 이상 정지 상태를 유지하지 못합니다. 많은 단열재가 단열 성능을 내는 이유는 내부 공기가 정지해 있기 때문입니다."
+    },
+    {
+      "type": "source_note",
+      "text": "정의와 발생 위치는 미국 에너지부 건축 과학 교육 페이지에 근거합니다.",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-page-answers-with-a-continuous-layer",
+      "text": "자료가 제시하는 대책은 단열재를 더 까는 것이 아니라 연속적인 차단층입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "해당 페이지는 주택 전체의 드래프트 배리어를 공기 누출을 막는 연속적인 기밀층으로 설명합니다. 또한 다른 자재와 통합해 물, 열, 수증기 제어층의 역할을 겸할 수 있다고 합니다. 핵심은 연속성입니다. 바람이 단열재 자체를 통과한다면 그것은 이 차단층이 아닙니다. 이 자료는 신축 주택 교육용이며 기존 주택에도 반드시 같은 벽체 상세를 적용해야 한다고 말하지 않습니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "윈드워싱과 일반적인 다락 환기를 같은 문제로 보지 마세요",
+      "text": "환기형 다락에는 제어된 급기와 배기가 필요합니다. 윈드워싱은 공기가 잘못된 곳, 즉 바람이 통과해서는 안 되는 단열층을 통과하는 현상입니다. 내구성 있는 다락 가이드의 배플은 이 두 경로를 분리하기 위한 것입니다. 이는 관련된 별도 글의 내용이지 이 페이지가 접합부 상세를 이미 제시했다는 뜻은 아닙니다."
+    }
+  ],
+  "related_articles": [
+    "why-do-attic-baffles-sit-between-insulation-and-soffit-vents",
+    "why-is-the-attic-so-hot",
+    "what-does-an-air-barrier-do-in-a-house"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "WIND-WASHING-ATTIC",
+  "locale": "ko",
+  "slug": "what-is-wind-washing-in-an-attic",
+  "translation_of": "WIND-WASHING-ATTIC",
+  "topic_id": "heat-airflow"
+}
