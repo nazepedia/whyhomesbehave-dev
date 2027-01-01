@@ -119,27 +119,27 @@
     },
     {
       "source_id": "src-ornl-envelope",
-      "title": "High-Thermal-Mass Construction",
+      "title": "Variables Influenced by Thermal Mass and Its Impact on Energy Performance in Buildings",
       "organization": "橡樹嶺國家實驗室（Oak Ridge National Laboratory, ORNL）",
       "source_type": "national_lab",
-      "url": "https://basc.pnnl.gov/resource-guides/high-thermal-mass-construction",
-      "supports": "此技術指引說明高熱質量材料的儲熱能力、溫度調節作用及外側隔熱等設計策略。",
-      "limitations": "該指引屬一般建築設計資料，並未量化本文特定住宅或氣候的實際節能幅度。",
+      "url": "https://www.ornl.gov/publication/variables-influenced-thermal-mass-and-its-impact-energy-performance-buildings",
+      "supports": "ORNL 研究分析建築熱質量與外殼能耗的關聯，並討論材料質量、隔熱程度、室外氣候、建築使用與內部得熱等變數，可作為建築熱傳與熱質量交互作用的研究背景。",
+      "limitations": "該研究以建築原型及能耗分析為基礎，並非對本文所述住宅的現場量測；不宜用來推導未經計算的個別建築性能數值。",
       "accessed_at": "2027-01-01",
       "published_at": "",
-      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE"
+      "publisher": "Oak Ridge National Laboratory (ORNL)"
     },
     {
       "source_id": "src-abri-building-physics",
-      "title": "Guide to Passive Solar Home Design",
+      "title": "建築物屋頂單一建材之隔熱性能研究與檢測方法分析",
       "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
-      "source_type": "government",
-      "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf",
-      "supports": "DOE 被動式太陽能住宅指南說明太陽得熱、熱質量及熱量在住宅內的分配，作為日夜儲熱與被動設計的參考。",
-      "limitations": "該指南以被動式太陽能設計為背景，不能直接代表臺灣各地氣候或個別住宅的最佳設計。",
+      "source_type": "government_research",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38065",
+      "supports": "內政部建築研究所研究說明屋頂建材熱傳導係數及體積熱容量的量測與資料庫建立，可支持本文對材料熱性質與建築外殼熱傳的基礎說明。",
+      "limitations": "研究範圍聚焦於特定屋頂建材及其檢測方法，不能單獨代表整棟住宅的熱質量效應或所有材料的性能。",
       "accessed_at": "2027-01-01",
       "published_at": "",
-      "publisher": "U.S. Department of Energy (DOE)"
+      "publisher": "內政部建築研究所（Architecture and Building Research Institute, Ministry of the Interior, Taiwan）"
     }
   ],
   "content_blocks": [
