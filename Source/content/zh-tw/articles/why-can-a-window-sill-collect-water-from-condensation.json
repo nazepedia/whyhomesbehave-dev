@@ -29,7 +29,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源「Residential Windows, Doors, & Skylights、Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -37,7 +39,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Residential Windows, Doors, & Skylights」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -46,7 +50,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Residential Windows, Doors, & Skylights、A Brief Guide to Mold, Moisture and Your Home」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "C04",
@@ -54,7 +60,9 @@
       "source_ids": [
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源「A Brief Guide to Mold, Moisture and Your Home」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     }
   ],
   "sources": [
@@ -65,7 +73,9 @@
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "支持窗戶內表面低於室內空氣露點時會結露，並建議管理室內濕度及保持窗面空氣流動。",
       "limitations": "一般住宅窗戶指引，未描述每種窗台排水槽或安裝細節。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -74,7 +84,9 @@
       "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
       "supports": "支持窗戶結露抵抗能力與產品熱性能有關，較高結露抵抗值可降低寒冷條件下內表面結露機會。",
       "limitations": "偏重產品選購與能源性能，不能單憑結露判定窗戶是否漏水。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -83,7 +95,9 @@
       "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
       "supports": "支持窗戶、牆面或管線上的冷凝水應及時擦乾並降低水氣來源。",
       "limitations": "一般室內潮濕與黴菌預防資料，不是窗台滲漏檢測手冊。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -110,7 +124,8 @@
       "claim_ids": [
         "C01",
         "C02"
-      ]
+      ],
+      "text": "本段「當室內濕空氣接觸低於露點的玻璃、窗框或金屬邊緣時，水蒸氣」的說明參照 Residential Windows, Doors, & Skylights、Purchasing Energy-Efficient Residential Windows, Doors, and Skylights；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -132,7 +147,8 @@
       ],
       "claim_ids": [
         "C02"
-      ]
+      ],
+      "text": "本段「窗台是否積水，也受到窗框形狀、表面坡度、接縫、窗扇構造與」的說明參照 Residential Windows, Doors, & Skylights；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -155,7 +171,8 @@
       ],
       "claim_ids": [
         "C03"
-      ]
+      ],
+      "text": "本段「結露常與低溫天候、室內濕度及玻璃表面溫度有關；雨水滲入則」的說明參照 Residential Windows, Doors, & Skylights、A Brief Guide to Mold, Moisture and Your Home；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "heading",
@@ -177,12 +194,14 @@
       ],
       "claim_ids": [
         "C04"
-      ]
+      ],
+      "text": "本段「可見水分若長時間停留，可能讓木質窗台、石膏板、塗層或窗框」的說明參照 A Brief Guide to Mold, Moisture and Your Home；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
     },
     {
       "type": "callout",
       "tone": "caution",
-      "text": "若水在降雨時反覆出現、牆面也同時潮濕，或擦乾後仍從接縫持續滲出，不宜直接歸因於結露；應進一步檢查外部防水與窗框排水構造。"
+      "text": "若水在降雨時反覆出現、牆面也同時潮濕，或擦乾後仍從接縫持續滲出，不宜直接歸因於結露；應進一步檢查外部防水與窗框排水構造。",
+      "title": "若水在降雨時反覆出現、牆面也同時潮濕"
     }
   ],
   "related_articles": [
