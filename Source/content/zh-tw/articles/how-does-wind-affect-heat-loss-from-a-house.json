@@ -26,48 +26,58 @@
   "claims": [
     {
       "claim_id": "CLM-01",
-      "statement": "風吹過建築時會在迎風面產生正壓，並在背風面、側面及部分屋頂斜坡產生負壓（吸力），進而驅動室外冷空氣從迎風縫隙滲入並將室內暖空氣抽出。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-02"
-      ]
+      ],
+      "text": "風會在建築迎風面、側面與背風面形成不同的外部壓力；若外殼存在縫隙，壓差可能驅動冷空氣滲入及室內空氣外洩，增加非預期換氣。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Evaluation of Wind Pressure Coefficients on Low-Rise Building Enclosures Using Modern Wind Tunnel Data」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-02",
-      "statement": "依基礎流體力學與 ASHRAE 風壓原理，動風壓（Pw = ½ × Cp × ρ × v²）大致與風速平方成正比，而壓力係數 Cp 則取決於風向、建築形狀與周圍遮蔽條件。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-02"
-      ]
+      ],
+      "text": "簡化的動風壓關係顯示，在其他條件相同時，風壓與風速平方成正比；但實際外牆壓力仍受壓力係數、風向、建築形狀、周邊遮蔽與高度影響，漏氣量亦取決於外殼開孔。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Evaluation of Wind Pressure Coefficients on Low-Rise Building Enclosures Using Modern Wind Tunnel Data」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-03",
-      "statement": "強風會減薄建築外表面原本較靜止的空氣邊界層，使外部對流散熱加快；此效應在低熱阻部位（如單層玻璃）相對顯著，但在隔熱良好且氣密的牆體上影響通常較小。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-03"
-      ]
+      ],
+      "text": "風會改變外牆與屋頂外表面的空氣流動，通常提高表面對流換熱；對高熱阻牆體的整體影響與對低熱阻窗戶或薄弱部位的影響可能不同。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-04",
-      "statement": "室外風灌入屋簷通風處或牆體縫隙並在多孔透氣隔熱材內部或表面流動時（風洗效應），即使未直接吹入居住空間，也可能削弱隔熱層的實際熱阻。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-03",
         "SRC-04"
-      ]
+      ],
+      "text": "若風能穿過透氣隔熱材料或其周邊空腔，可能帶走纖維間原本被困住的空氣並降低安裝後的有效熱阻；防風層、擋風板與隔熱層連續性會影響風洗程度。",
+      "supports": "引用來源「Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control、Consumer Guide to Air Sealing Your Home」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     },
     {
       "claim_id": "CLM-05",
-      "statement": "氣象播報中的「風寒指數」係針對暴露戶外的裸露人體皮膚蒸發與對流散熱指標，並不直接適用於無汗液蒸發的建築外殼；在無其他冷卻機制介入下，風不會使空屋溫度低於室外氣溫。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-03"
-      ]
+      ],
+      "text": "氣象上的風寒指數描述風如何加速人體皮膚散熱，不能直接當作建築外殼溫度指標；對乾燥且不蒸發的房屋表面，風主要加快熱交換，使其更快趨近環境空氣溫度，而非單憑風就低於室外乾球溫度。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
     }
   ],
   "sources": [
@@ -75,8 +85,8 @@
       "source_id": "SRC-01",
       "title": "ASHRAE Handbook — Fundamentals",
       "organization": "美國冷凍空調工程師學會（ASHRAE）",
-      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
-      "source_type": "professional_standard",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx",
+      "source_type": "professional_association",
       "supports": "支持建築周圍風壓分布、壓力係數（Cp）與風速平方之動風壓關係、外表面對流膜熱阻變化及滲漏與煙囪效應疊加的工程理論。",
       "limitations": "建築風壓分布高度依賴周邊建物群、地形與陣風擾流，標準手冊多以典型低矮建築實驗或假設幾何作參考。",
       "claim_ids": [
@@ -85,28 +95,32 @@
         "CLM-03",
         "CLM-05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     },
     {
       "source_id": "SRC-02",
-      "title": "Building Airflow, Infiltration, and Indoor Environment Research",
+      "title": "Evaluation of Wind Pressure Coefficients on Low-Rise Building Enclosures Using Modern Wind Tunnel Data",
       "organization": "美國國家標準暨技術研究院（National Institute of Standards and Technology, NIST）",
-      "url": "https://www.nist.gov/",
-      "source_type": "government_agency",
+      "url": "https://www.nist.gov/publications/evaluation-wind-pressure-coefficients-low-rise-building-enclosures-using-modern-wind",
+      "source_type": "national_institute",
       "supports": "支持風力驅動之建築內部氣流交換、壓力差與滲透模型（如多區氣流模擬研究架構）之科學基礎。",
       "limitations": "模擬結果須依賴準確之裂縫分布與局部風氣候輸入，無法在未量測前精準推估特定住宅在單次陣風中的熱損量。",
       "claim_ids": [
         "CLM-01",
         "CLM-02"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": "2017-12-01",
+      "publisher": "National Institute of Standards and Technology (NIST)"
     },
     {
       "source_id": "SRC-03",
-      "title": "Office of Energy Efficiency — Keeping the Heat In",
+      "title": "Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control",
       "organization": "加拿大自然資源部（Natural Resources Canada, NRCan）",
-      "url": "https://natural-resources.canada.ca/energy-efficiency",
-      "source_type": "government_agency",
+      "url": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/pdf/housing/Chapter4_e.pdf",
+      "source_type": "government",
       "supports": "支持強風對住宅熱損失（尤其滲漏與窗戶影響）、風洗減損隔熱層效能，以及風寒效應不直接等同建築降溫極限之科普說明。",
       "limitations": "指南以寒冷強風氣候區與木構住宅為主軸；在臺灣沿海強東北季風搭配降雨的濕冷條件下，尚須同時留意雨水滲入與表面蒸發冷卻。",
       "claim_ids": [
@@ -114,20 +128,24 @@
         "CLM-04",
         "CLM-05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Natural Resources Canada (NRCan)"
     },
     {
       "source_id": "SRC-04",
-      "title": "U.S. Department of Energy — Energy Saver",
+      "title": "Consumer Guide to Air Sealing Your Home",
       "organization": "美國能源部（U.S. Department of Energy, DOE）",
-      "url": "https://www.energy.gov/energysaver",
-      "source_type": "government_agency",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Air%20Sealing_080421.pdf",
+      "source_type": "government",
       "supports": "支持氣密化、防風擋板（baffles）與環境植栽遮蔽（如防風林帶）如何降低強風對住宅能源消耗影響的原則。",
       "limitations": "屬於一般住宅節能與防風原則說明，防風遮蔽規劃仍需考量採光、通風、颱風耐風安全與法規退縮條件。",
       "claim_ids": [
         "CLM-04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
     }
   ],
   "content_blocks": [
