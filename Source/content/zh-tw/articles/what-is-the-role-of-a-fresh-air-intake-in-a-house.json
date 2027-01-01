@@ -55,7 +55,7 @@
     {
       "source_id": "S-FRESH-EPA-ENTER",
       "title": "How does outdoor air enter a building?",
-      "publisher": "美國環境保護署（EPA）",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/how-does-outdoor-air-enter-building",
       "supports": "說明住宅室外空氣可以透過開窗等自然通風、建築縫隙滲透，或 HVAC 室外空氣進氣口等機械方式進入。",
       "limitations": "頁面說明空氣進入住宅的途徑，未規定每種住宅設備都設有室外進氣口。",
@@ -66,7 +66,7 @@
     {
       "source_id": "S-FRESH-EPA-REMODEL",
       "title": "Addressing Indoor Environmental Concerns During Remodeling",
-      "publisher": "美國環境保護署（EPA）",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/addressing-indoor-environmental-concerns-during-remodeling",
       "supports": "說明住宅若缺少自然或機械換氣，室內污染物可能累積；局部排風設備把污染物與水氣排到室外，也會提高室外空氣補入量。",
       "limitations": "資料提供一般室內空氣品質指引，個別住宅所需風量與進氣配置仍須依設計、使用與法規確認。",
