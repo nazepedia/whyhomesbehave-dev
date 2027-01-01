@@ -270,26 +270,12 @@
     }
   ],
   "related_articles": [
-    {
-      "slug": "what-is-the-role-of-air-sealing-in-heat-control",
-      "title": "氣密在熱控制中扮演什麼角色？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "why-can-a-house-with-good-insulation-still-feel-cold",
-      "title": "為什麼隔熱良好的房子還是感覺冷？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "why-can-a-closed-attic-hatch-cause-heat-problems",
-      "title": "為什麼閣樓檢修口沒關好會造成熱問題？",
-      "topic_id": "heat-airflow"
-    }
+    "what-is-the-role-of-air-sealing-in-heat-control",
+    "why-can-a-house-with-good-insulation-still-feel-cold",
+    "why-can-a-closed-attic-hatch-cause-heat-problems"
   ],
   "related_topic_ids": [
-    "building-envelope",
-    "thermal-comfort",
-    "attics-roofs"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }
