@@ -3148,9 +3148,19 @@ def main() -> None:
                 analytics_script=analytics_script,
                 alternate_routes=home_alternates,
                 base_url=base_url,
-                jsonld=[website_jsonld(
-                    brand, tagline, locale, indexable_url(base_url, robots, home_alternates[code])
-                )],
+                jsonld=[
+                    website_jsonld(
+                        brand, tagline, locale, indexable_url(base_url, robots, home_alternates[code])
+                    ),
+                    *(
+                        [breadcrumb_jsonld(
+                            [(chrome["home_label"], locale["path"])],
+                            base_url if indexable_url(base_url, robots, home_alternates[code]) else "",
+                        )]
+                        if locale["path"] != "/"
+                        else []
+                    ),
+                ],
             )
             check_page(document, code, brand, other, bool(entries), show_support, report_url)
             pages.append((output_path(locale["path"], "index.html"), document))
