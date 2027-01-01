@@ -91,8 +91,8 @@
       "publisher": "ASHRAE",
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/Handbooks/S24/IP/s24_ch23/s24_ch23_ip.aspx",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "Explains that cooling coils can remove sensible heat and latent heat, and that moisture condenses only on coil sections whose surface is below the entering air dew point. It also describes coil selection and operating conditions.",
       "limitations": "This is a technical design chapter about coil performance, not a guide to diagnosing a particular household air conditioner. Actual results depend on coil design, airflow, entering-air conditions, and equipment matching."
     },
@@ -102,8 +102,8 @@
       "publisher": "ASHRAE",
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch01/a23_ch01_si.aspx",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "Describes common residential cooling systems and explains that cooling systems generally remove heat and moisture as air passes over the evaporator coil. It notes that supplemental dehumidification may be needed in some humid-climate or low-sensible-load homes.",
       "limitations": "This chapter covers multiple residential system types and U.S.-oriented design conditions. It does not predict the performance of every ductless, window, or portable unit."
     },
@@ -114,7 +114,7 @@
       "source_type": "Building-science guide",
       "url": "https://buildingscience.com/documents/guides-and-manuals/gm-system-sizing-pro/view",
       "published_at": "2006-12-19",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2027-01-01",
       "supports": "Explains that oversized cooling equipment can short-cycle and provide poorer humidity control in humid climates because it may satisfy the thermostat before removing much moisture.",
       "limitations": "This is a 2006 design guide. Its discussion describes a building-science mechanism, not a universal percentage of oversizing or a diagnosis for a particular system."
     },
@@ -124,8 +124,8 @@
       "publisher": "ASHRAE",
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/handbooks/A23/IP/a23_ch48/a23_ch48_ip.aspx",
-      "published_at": null,
-      "accessed_at": "2026-12-20",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
       "supports": "Explains that ordinary comfort cooling often dehumidifies as a by-product, while direct humidity control requires suitable sensing and control. The amount of moisture removal depends on coil conditions.",
       "limitations": "This chapter discusses control-system principles and includes applications beyond ordinary homes. It does not establish one humidity setpoint suitable for every household."
     }
