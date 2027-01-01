@@ -1,0 +1,377 @@
+{
+  "content_id": "whb-cond-03-06",
+  "locale": "en-US",
+  "slug": "how-does-double-glazing-change-condensation-risk",
+  "translation_of": "whb-cond-03-06",
+  "topic_id": "condensation",
+  "seo_title": "How Does Double Glazing Change Condensation Risk? | Why Homes Behave",
+  "meta_description": "Learn how the gas-filled gap and Low-E coatings in double glazing raise the center-glass temperature and reduce interior condensation risk. The article distinguishes edge thermal bridges, failed insulated-glass seals, and exterior condensation.",
+  "h1": "How Does Double Glazing Change Condensation Risk?",
+  "dek": "The sealed gas layer can significantly raise the temperature of the interior glass surface, but it does not eliminate condensation risk. Actual performance also depends on spacers, frame materials, indoor humidity, and which surface the moisture forms on.",
+  "answer_first": "Double glazing reduces heat transfer through a gap of dry air or inert gas between two panes of glass. Low-E coatings can improve performance further. This generally keeps the room-side center of the glass warmer and substantially reduces interior condensation risk there. However, condensation can still occur around conductive frames, aluminum spacers, or under high indoor humidity. Fogging inside the sealed cavity usually indicates seal failure, while morning dew on the exterior can be a normal occurrence on highly insulating windows.",
+  "risk_level": "GREEN",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "statement": "An insulating glass unit (IGU) contains dry air or a low-conductivity inert gas, such as argon or krypton, sealed between two panes. This lowers the U-factor and, under the same indoor-outdoor temperature difference, makes the room-side glass surface noticeably warmer than that of single glazing, reducing the risk of condensation at the center of the interior pane.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle",
+      "text": "An insulating glass unit (IGU) contains dry air or a low-conductivity inert gas, such as argon or krypton, sealed between two panes. This lowers the U-factor and, under the same indoor-outdoor temperature difference, makes the room-side glass surface noticeably warmer than that of single glazing, reducing the risk of condensation at the center of the interior pane.",
+      "supports": "U.S. Department of Energy window guidance and LBNL WINDOW technical resources support the explanation that the gas space in insulating glass reduces heat transfer and raises the room-side center-glass surface temperature.",
+      "limitations": "The actual effect depends on the number of panes, cavity gas, coatings, frame material, and installation quality. Typical performance values should not be treated as guarantees for every product.",
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C02",
+      "statement": "Adding a low-emissivity (Low-E) coating and an inert-gas fill can further reduce radiant and convective heat transfer compared with double glazing that has only an air gap, raising the room-side glass surface temperature.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "Adding a low-emissivity (Low-E) coating and an inert-gas fill can further reduce radiant and convective heat transfer compared with double glazing that has only an air gap, raising the room-side glass surface temperature.",
+      "supports": "U.S. Department of Energy window resources and the LBNL WINDOW tool explain that Low-E coatings reduce radiant heat exchange and that gas fills reduce conductive and convective heat transfer.",
+      "limitations": "Results vary with coating surface location, gas concentration, and cavity width. The exact increase in surface temperature cannot be calculated without product specifications.",
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C03",
+      "statement": "The reduction in condensation risk from double glazing depends on the complete window system. With an unbroken metal frame or a highly conductive aluminum spacer, thermal bridging may cause the frame and edge of the glass to reach condensation conditions before the center of the pane.",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "The reduction in condensation risk from double glazing depends on the complete window system. With an unbroken metal frame or a highly conductive aluminum spacer, thermal bridging may cause the frame and edge of the glass to reach condensation conditions before the center of the pane.",
+      "supports": "LBNL WINDOW and THERM technical resources can analyze heat transfer through frames and glass edges. NFRC window labels provide whole-window U-factor and condensation-resistance ratings, while CMHC explains condensation at window edges.",
+      "limitations": "Center-of-glass performance does not represent the whole window. Standardized ratings are comparative indicators, not a guarantee against condensation under every indoor humidity, outdoor temperature, and curtain condition.",
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C04",
+      "statement": "If moisture appears inside the sealed cavity between the panes and cannot be wiped away, it is generally unrelated to indoor humidity. It is commonly caused by failure of the edge seal, which allows moisture to enter a cavity that was originally dry. This is different from ordinary condensation on an exposed glass surface.",
+      "source_ids": [
+        "S01",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "practical_observation",
+      "text": "If moisture appears inside the sealed cavity between the panes and cannot be wiped away, it is generally unrelated to indoor humidity. It is commonly caused by failure of the edge seal, which allows moisture to enter a cavity that was originally dry. This is different from ordinary condensation on an exposed glass surface.",
+      "supports": "U.S. Department of Energy window resources and CMHC's Moisture Problems in Windows explain that when a sealed insulating glass unit fails, moisture may enter the cavity and create fogging that cannot be wiped from either exposed surface.",
+      "limitations": "Unwipable fogging is a common sign of seal failure, but the actual surface on which the moisture appears still needs to be confirmed on site. A photograph alone cannot establish the fault location or warranty responsibility.",
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C05",
+      "statement": "Highly insulating double Low-E or triple glazing may be more likely to develop dew or frost on the exterior surface on clear, calm mornings. Because much less indoor heat reaches the outer pane, radiative cooling can cause its exterior surface to fall below the outdoor dew point.",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle",
+      "text": "Highly insulating double Low-E or triple glazing may be more likely to develop dew or frost on the exterior surface on clear, calm mornings. Because much less indoor heat reaches the outer pane, radiative cooling can cause its exterior surface to fall below the outdoor dew point.",
+      "supports": "LBNL window-thermal resources and ASHRAE heat-transfer principles support the explanation that highly insulating glass reduces heat reaching the outer pane, allowing the exterior surface to fall below the outdoor dew point under certain clear and calm conditions.",
+      "limitations": "Exterior condensation depends on sky radiation, wind, cloud cover, humidity, and window orientation. Not every high-performance window develops morning dew at the same time or frequency.",
+      "risk_level": "YELLOW"
+    },
+    {
+      "claim_id": "C06",
+      "statement": "Even with high-performance double glazing, interior condensation may still occur if indoor relative humidity is high (the U.S. EPA recommends controlling indoor humidity to 30%–60% to reduce mold risk), outdoor temperatures are extremely low, or curtains restrict airflow over the glass.",
+      "source_ids": [
+        "S05",
+        "S06"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline",
+      "text": "Even with high-performance double glazing, interior condensation may still occur if indoor relative humidity is high (the U.S. EPA recommends controlling indoor humidity to 30%–60% to reduce mold risk), outdoor temperatures are extremely low, or curtains restrict airflow over the glass.",
+      "supports": "EPA humidity guidance provides a general indoor humidity range of 30%–60%, and CMHC window-moisture guidance explains that indoor humidity, outdoor temperature, and window-surface temperature jointly affect condensation.",
+      "limitations": "The EPA humidity range is general guidance for reducing mold risk, not a guarantee that windows will remain condensation-free. Extremely cold weather, localized thermal bridges, and restricted airflow behind curtains may still lead to condensation.",
+      "risk_level": "YELLOW"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Energy Saver: Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/energysaver/windows-doors-and-skylights",
+      "source_type": "government",
+      "supports": "Supports the basic explanation of double- and triple-pane insulating glass, Low-E coatings, argon or krypton fills, warm-edge spacers, and fogging inside the cavity when an insulating-glass seal fails.",
+      "limitations": "The DOE page focuses on general consumer selection and energy efficiency. Actual condensation risk still needs to be evaluated using the specific product's U-factor, spacer, and installation environment.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Windows & Daylighting: Software Tools — WINDOW and THERM",
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL)",
+      "url": "https://windows.lbl.gov/software-tools",
+      "source_type": "national_lab",
+      "supports": "Supports the difference in heat transfer between center and edge glass, the mechanism by which Low-E coatings reduce radiant heat transfer, and the physical explanation for possible exterior condensation on highly insulating glass.",
+      "limitations": "Illustrative U-factors represent typical orders of magnitude for common glass assemblies. Actual products vary with cavity width, coating surface location, and gas concentration.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "NFRC Energy Performance Ratings (U-Factor & Condensation Index / Condensation Resistance)",
+      "publisher": "National Fenestration Rating Council (NFRC)",
+      "url": "https://nfrc.org/",
+      "source_type": "technical_institution",
+      "supports": "Supports the concept of evaluating the combined performance of glass, spacers, and frames using whole-window U-factor and condensation indicators such as the Condensation Index (CI) or Condensation Resistance (CR).",
+      "limitations": "Standardized test data should not be treated as a promise that condensation will not occur under nonstandard indoor conditions such as high humidity or curtains blocking airflow.",
+      "claim_ids": [
+        "C03"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S04",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "Supports the one-dimensional steady-state surface-temperature estimation method using Rsi = 0.13 m²·K/W as a reference for vertical windows, as well as the principle of nighttime long-wave radiative cooling.",
+      "limitations": "The listed one-dimensional estimates omit frame thermal bridges, edge spacers, solar radiation, and changes in outdoor wind speed. They are intended only to illustrate relative trends among different glazing configurations.",
+      "claim_ids": [
+        "C01",
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S05",
+      "title": "Moisture Problems in Windows",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "url": "https://assets.cmhc-schl.gc.ca/sf/project/archive/research/ca1_mh_88m57.pdf",
+      "source_type": "government",
+      "supports": "Supports the distinctions between condensation first appearing at the edge of double glazing, moisture inside the cavity caused by seal failure, and condensation that can still occur on newer double-glazed windows under high indoor humidity.",
+      "limitations": "The CMHC guidance focuses on homes in cold winter climates. The seasonal frequency of exterior morning dew and interior condensation varies among climate zones.",
+      "claim_ids": [
+        "C03",
+        "C04",
+        "C06"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S06",
+      "title": "Ten Things You Should Know about Mold",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
+      "source_type": "government",
+      "supports": "Supports the general principle of controlling indoor relative humidity below 60%, ideally around 30%–50%, to reduce the risk of condensation on cold surfaces and mold growth.",
+      "limitations": "This is general preventive guidance. It does not set one allowable humidity level for every glazing assembly and outdoor temperature.",
+      "claim_ids": [
+        "C06"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-igu-raises-temp",
+      "text": "Why Does Adding a Second Pane Make the Interior Surface Warmer?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The main insulating feature of double glazing, also called an insulating glass unit (IGU), is not simply the second pane itself. It is the layer of dry air or a low-conductivity inert gas, such as argon or krypton, sealed between the two panes. Because still gas conducts heat far less readily than solid glass, the overall U-factor is reduced substantially. Heat escapes from the room more slowly, allowing the room-side glass surface to stay closer to indoor temperature."
+    },
+    {
+      "type": "table",
+      "caption": "Simplified estimates of center-of-glass interior surface temperature for different glazing configurations (assumes 20 °C indoors and Rsi = 0.13 m²·K/W; frame and spacer edge effects are excluded)",
+      "headers": [
+        "Illustrative glazing configuration",
+        "Reference center U-factor (W/m²·K)",
+        "Estimated interior surface at 0 °C outdoors",
+        "Estimated interior surface at −5 °C outdoors",
+        "Physical significance"
+      ],
+      "rows": [
+        [
+          "Single clear pane (no cavity)",
+          "About 5.8",
+          "4.9 °C",
+          "1.1 °C",
+          "Reference case: the room-side surface temperature can fall substantially."
+        ],
+        [
+          "Conventional double glazing (air-filled cavity, no coating)",
+          "About 2.8",
+          "12.7 °C",
+          "10.9 °C",
+          "Thermal resistance improves substantially, raising the interior surface temperature at the center of the glass."
+        ],
+        [
+          "Double Low-E glazing with argon fill",
+          "About 1.6",
+          "15.8 °C",
+          "14.8 °C",
+          "Further reduces radiant and convective heat transfer, providing a larger center-glass margin against condensation."
+        ],
+        [
+          "Triple Low-E glazing with inert-gas fill",
+          "About 0.9",
+          "17.7 °C",
+          "17.1 °C",
+          "Provides stronger center-glass insulation, while frame thermal bridges and possible exterior condensation still deserve attention."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "For example, at an indoor temperature of 20 °C and a relative humidity of 50%, the dew point is approximately 9.3 °C. In a simplified scenario with an outdoor temperature of 0 °C, the interior surface of single glazing (about 4.9 °C) is far below the dew point and would be prone to substantial condensation. The center surface of conventional double glazing (about 12.7 °C) and double Low-E argon-filled glazing (about 15.8 °C) is above the dew point. However, condensation may still occur if indoor humidity rises further, outdoor temperatures fall, or localized cold spots develop at the glass edges."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "The glazing principles and steady-state estimates are based on U.S. DOE, LBNL, and the ASHRAE Handbook—Fundamentals. The listed values are simplified illustrations using typical center-of-glass U-factors and exclude frame, spacer, dynamic solar, and wind effects."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-risk-remains",
+      "text": "Double Glazing Does Not Eliminate Risk: Edges and Frames Still Matter"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some homeowners notice that the center of a double-glazed window remains clear while a line of droplets forms around the perimeter. This illustrates the difference between center-of-glass performance and the performance of the complete window. The sealed cavity is held together by a spacer around the edges. If a conventional, highly conductive aluminum spacer is used, or if the glazing is installed in a metal frame without a thermal break, heat can bypass the gas cavity and escape rapidly at the edges. The outermost few centimeters of the glass—especially near the bottom—and the frame may therefore be much colder than the center of the pane."
+    },
+    {
+      "type": "paragraph",
+      "text": "For this reason, condensation resistance should not be judged from the words 'double glazing' alone. Also consider whether the unit has a warm-edge spacer, the frame material and thermal-break design, and whole-window ratings such as the NFRC U-factor and condensation indicators (CI/CR), which account for more of the complete window assembly."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "The discussion of edge thermal bridges, spacer effects, and whole-window ratings is based on LBNL, NFRC, and CMHC resources. Actual surface temperatures vary with product details and installation conditions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "three-locations",
+      "text": "Where Is the Moisture? Three Different Physical Phenomena"
+    },
+    {
+      "type": "paragraph",
+      "text": "When moisture or fog appears on double glazing, first identify which surface or layer it is on. This helps avoid confusing different causes:"
+    },
+    {
+      "type": "table",
+      "caption": "Comparison of the locations and causes of three types of moisture on double glazing",
+      "headers": [
+        "Moisture location",
+        "Can it be wiped away?",
+        "Typical physical mechanism",
+        "Risk and significance"
+      ],
+      "rows": [
+        [
+          "Interior-facing surface (most common)",
+          "Yes",
+          "The indoor-air dew point is higher than the temperature of the interior glass surface or its edge.",
+          "Related to indoor humidity (often recommended to stay below 60%), air circulation, and window insulation."
+        ],
+        [
+          "Inside the sealed cavity between the panes",
+          "No",
+          "The edge seal has failed, allowing moisture into a cavity that was originally dry.",
+          "Not related to ordinary indoor humidity; the seal of the insulating glass unit may need inspection."
+        ],
+        [
+          "Exterior-facing surface (often seen in the morning)",
+          "Yes, from outdoors",
+          "The outer pane cools by nighttime radiation to below the outdoor-air dew point.",
+          "Can be more common on highly insulating Low-E double or triple glazing. It often indicates good insulation and naturally disappears after sunrise."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Exterior Fogging Can Be a Common Feature of Highly Insulating Glass",
+      "text": "A light layer of dew on the exterior of double or triple glazing in the morning often means that indoor heat has not passed through to the outer pane. The exterior pane may therefore have cooled below the outdoor dew point during a clear, calm night. This is a reversible outdoor phenomenon and generally does not create an indoor moisture problem. The result depends on weather, orientation, and the local microclimate."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05",
+        "S06"
+      ],
+      "claim_ids": [
+        "C04",
+        "C05",
+        "C06"
+      ],
+      "text": "The distinctions between cavity seal failure, exterior condensation, and indoor humidity management are based on U.S. DOE, LBNL, CMHC, and U.S. EPA resources. A photograph alone may not confirm whether moisture is inside the cavity; the actual surface or layer must be identified on site."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-metal-window-frame-sweat-more-than-glass",
+    "why-can-a-new-window-still-show-condensation",
+    "what-role-does-thermal-bridging-play-in-window-condensation"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "robots": "inherit"
+}
