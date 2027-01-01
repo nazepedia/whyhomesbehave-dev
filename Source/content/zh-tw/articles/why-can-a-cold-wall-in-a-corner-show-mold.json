@@ -81,7 +81,7 @@
     {
       "source_id": "EPA_MOLD",
       "title": "Ten Things You Should Know about Mold",
-      "publisher": "美國環境保護署（U.S. EPA）",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
       "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
       "supports": "說明黴菌控制應以控制水分為主，並建議修復水源、降低室內濕度、排除浴室等濕氣。",
       "limitations": "一般性環境健康指引，不用來辨識特定牆體的漏水路徑或黴菌種類。",
@@ -92,7 +92,7 @@
     {
       "source_id": "EPA_MOISTURE",
       "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
-      "publisher": "美國環境保護署（U.S. EPA）",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
       "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
       "supports": "列出結露、空氣滲漏及建築內水分問題的機制，可支持「結露不是唯一水分來源」的判斷框架。",
       "limitations": "文件提供的是建築物理與維護原則，實際原因仍需現場檢查。",
