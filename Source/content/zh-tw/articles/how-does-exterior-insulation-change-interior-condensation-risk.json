@@ -93,12 +93,12 @@
     {
       "source_id": "S03",
       "title": "Building Science Introduction — Moisture Flow",
-      "publisher": "U.S. Department of Energy, Building America Solution Center / PNNL",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "支持建築水分流動受到溫度、濕度、空氣流動與材料特性共同影響。",
       "limitations": "概論性資料，未取代特定牆體的熱濕模擬或工程設計。",
       "accessed_at": "2027-01-01",
-      "source_type": "government",
+      "source_type": "national_lab",
       "published_at": ""
     }
   ],
