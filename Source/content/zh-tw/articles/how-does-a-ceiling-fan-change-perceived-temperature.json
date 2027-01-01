@@ -288,26 +288,12 @@
     }
   ],
   "related_articles": [
-    {
-      "slug": "why-can-an-upstairs-bedroom-be-hotter-at-night",
-      "title": "為什麼樓上臥室晚上比較熱？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "why-can-a-house-with-good-insulation-still-feel-cold",
-      "title": "為什麼隔熱良好的房子還是感覺冷？",
-      "topic_id": "heat-airflow"
-    },
-    {
-      "slug": "how-does-solar-gain-through-windows-affect-room-temperature",
-      "title": "窗戶日照得熱如何影響房間溫度？",
-      "topic_id": "heat-airflow"
-    }
+    "why-can-an-upstairs-bedroom-be-hotter-at-night",
+    "why-can-a-house-with-good-insulation-still-feel-cold",
+    "how-does-solar-gain-through-windows-affect-room-temperature"
   ],
   "related_topic_ids": [
-    "thermal-comfort",
-    "hvac-ventilation",
-    "moisture-condensation"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }
