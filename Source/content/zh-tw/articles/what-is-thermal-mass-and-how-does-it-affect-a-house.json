@@ -85,7 +85,7 @@
   "sources": [
     {
       "source_id": "src-ashrae-fundamentals",
-      "title": "ASHRAE Handbook — Fundamentals（傳熱基礎、建築圍護結構熱濕控制、滲風與空氣分配章節）",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
       "organization": "ASHRAE（美國冷凍空調工程師學會）",
       "source_type": "professional_association",
       "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
