@@ -9,7 +9,6 @@
   "h1": "通風在水氣控制中扮演什麼角色？",
   "dek": "通風很重要，但不是任何天氣下都能除濕。局部排氣、室外含濕量、冷表面溫度與漏水修復都要一起考慮。",
   "answer_first": "通風透過空氣交換降低部分水氣與污染物；實際效果取決於室外空氣狀態，潮濕室外空氣在冷表面可能凝結，因此需要與來源控制及其他水分管理措施協調。",
-  "risk_level": "GREEN",
   "claim_ids": [
     "C01",
     "C02",
@@ -31,7 +30,9 @@
         "S02",
         "S04"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Consumer Guide to Home Ventilation」、「Energy, Weatherization and Indoor Air Quality」、「Improving Your Indoor Environment」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -40,7 +41,9 @@
         "S03",
         "S04"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Moisture in basements: causes and solutions」、「Improving Your Indoor Environment」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -50,7 +53,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Consumer Guide to Home Ventilation」、「Energy, Weatherization and Indoor Air Quality」、「Moisture in basements: causes and solutions」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C04",
@@ -59,7 +64,9 @@
         "S01",
         "S04"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Consumer Guide to Home Ventilation」、「Improving Your Indoor Environment」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -70,7 +77,9 @@
       "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf",
       "supports": "說明通風是室內外空氣交換；廚房與浴室排氣應直接排到室外，並提及住戶活動會產生大量室內水氣。",
       "limitations": "文件為美國住宅消費者指南，部分建議需依當地法規、氣候及住宅設備調整。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -79,7 +88,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality",
       "supports": "指出通風有助降低室內污染物；在通風不足時，日常活動產生的水氣及污染物可能累積。",
       "limitations": "頁面討論通風與室內空氣品質的關係，未提供特定房屋的換氣量設計值。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -88,7 +99,9 @@
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
       "supports": "指出夏季潮濕室外空氣進入地下室後，可能在冷牆或地板表面凝結。",
       "limitations": "以明尼蘇達州地下室為主；其他氣候區應依室外露點、室內表面溫度與季節判斷。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
     },
     {
       "source_id": "S04",
@@ -97,7 +110,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/improving-your-indoor-environment",
       "supports": "建議在室外空氣品質與天氣條件允許時通風，並在烹飪及淋浴時使用廚房與浴室排氣扇。",
       "limitations": "一般建議不表示任何天氣下都應開窗；還需考慮室外污染、花粉、溫度及濕度。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -216,7 +231,8 @@
         "C01",
         "C02",
         "C04"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -239,7 +255,8 @@
       "claim_ids": [
         "C01",
         "C03"
-      ]
+      ],
+      "title": "補充說明"
     },
     {
       "type": "source_note",
