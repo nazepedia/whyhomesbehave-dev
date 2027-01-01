@@ -27,7 +27,9 @@
       "source_ids": [
         "NWS_DEW"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：美國國家氣象局（National Weather Service）（Dew Point vs. Humidity）：說明露點的定義，以及露點與空氣實際水氣含量的關係，並解釋相對濕度受溫度影響。",
+      "limitations": "適用限制包括：美國國家氣象局（National Weather Service）（Dew Point vs. Humidity）：氣象說明著重大氣與天氣情境；室內建築表面的結露仍需考慮材料與局部表面溫度。。資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     },
     {
       "claim_id": "C02-02",
@@ -36,7 +38,9 @@
         "NWS_DEW",
         "EPA_MOISTURE"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：美國國家氣象局（National Weather Service）（Dew Point vs. Humidity）：說明露點的定義，以及露點與空氣實際水氣含量的關係，並解釋相對濕度受溫度影響。；美國環境保護署（U.S. EPA）（Moisture Control Guidance for Building Design, Construction and Maintenance）：提供室內露點與結露判斷的心理濕圖說明，並說明空氣露點高於接觸表面溫度時會開始結露。",
+      "limitations": "適用限制包括：美國國家氣象局（National Weather Service）（Dew Point vs. Humidity）：氣象說明著重大氣與天氣情境；室內建築表面的結露仍需考慮材料與局部表面溫度。；美國環境保護署（U.S. EPA）（Moisture Control Guidance for Building Design, Construction and Maintenance）：文件主要面向建築設計、施工與維護，圖表範例不能直接當成每棟住宅的固定數值。。資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     },
     {
       "claim_id": "C02-03",
@@ -45,7 +49,9 @@
         "ASHRAE16",
         "EPA_MOISTURE"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：美國環境保護署（U.S. EPA）（Moisture Control Guidance for Building Design, Construction and Maintenance）：提供室內露點與結露判斷的心理濕圖說明，並說明空氣露點高於接觸表面溫度時會開始結露。",
+      "limitations": "適用限制包括：美國環境保護署（U.S. EPA）（Moisture Control Guidance for Building Design, Construction and Maintenance）：文件主要面向建築設計、施工與維護，圖表範例不能直接當成每棟住宅的固定數值。。資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     },
     {
       "claim_id": "C02-04",
@@ -54,7 +60,9 @@
         "EPA_MOISTURE",
         "NWS_DEW"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：美國環境保護署（U.S. EPA）（Moisture Control Guidance for Building Design, Construction and Maintenance）：提供室內露點與結露判斷的心理濕圖說明，並說明空氣露點高於接觸表面溫度時會開始結露。；美國國家氣象局（National Weather Service）（Dew Point vs. Humidity）：說明露點的定義，以及露點與空氣實際水氣含量的關係，並解釋相對濕度受溫度影響。",
+      "limitations": "適用限制包括：美國環境保護署（U.S. EPA）（Moisture Control Guidance for Building Design, Construction and Maintenance）：文件主要面向建築設計、施工與維護，圖表範例不能直接當成每棟住宅的固定數值。；美國國家氣象局（National Weather Service）（Dew Point vs. Humidity）：氣象說明著重大氣與天氣情境；室內建築表面的結露仍需考慮材料與局部表面溫度。。資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     }
   ],
   "sources": [
@@ -65,7 +73,9 @@
       "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
       "supports": "說明露點的定義，以及露點與空氣實際水氣含量的關係，並解釋相對濕度受溫度影響。",
       "limitations": "氣象說明著重大氣與天氣情境；室內建築表面的結露仍需考慮材料與局部表面溫度。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "EPA_MOISTURE",
@@ -74,7 +84,9 @@
       "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
       "supports": "提供室內露點與結露判斷的心理濕圖說明，並說明空氣露點高於接觸表面溫度時會開始結露。",
       "limitations": "文件主要面向建築設計、施工與維護，圖表範例不能直接當成每棟住宅的固定數值。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "ASHRAE16",
@@ -83,7 +95,9 @@
       "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
       "supports": "確認室內表面低於接觸空氣的露點時會形成表面結露。",
       "limitations": "章節討論空調與建築圍護結構，並非一般家用濕度計的操作說明。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -102,7 +116,8 @@
       "source_ids": [
         "NWS_DEW",
         "EPA_MOISTURE"
-      ]
+      ],
+      "text": "本段「露點代表什麼？」參照美國國家氣象局（National Weather Service）、美國環境保護署（U.S. EPA）資料；來源涵蓋說明露點的定義，以及露點與空氣實際水氣含量的關係，並解釋相對濕度受溫度影響。；提供室內露點與結露判斷的心理濕圖說明，並說明空氣露點高於接觸表面溫度時會開始結露。。適用限制為氣象說明著重大氣與天氣情境；室內建築表面的結露仍需考慮材料與局部表面溫度。；文件主要面向建築設計、施工與維護，圖表範例不能直接當成每棟住宅的固定數值。；個別住宅仍須依構造、氣候及現場量測判斷。"
     },
     {
       "type": "heading",
@@ -128,14 +143,16 @@
           "目前水氣壓相對於同溫度下飽和水氣壓的百分比",
           "水氣含量與空氣溫度都會影響。"
         ]
-      ]
+      ],
+      "caption": "相對濕度與露點各自描述的空氣狀態"
     },
     {
       "type": "source_note",
       "source_ids": [
         "NWS_DEW",
         "EPA_MOISTURE"
-      ]
+      ],
+      "text": "本段「露點與相對濕度有什麼不同？」參照美國國家氣象局（National Weather Service）、美國環境保護署（U.S. EPA）資料；來源涵蓋說明露點的定義，以及露點與空氣實際水氣含量的關係，並解釋相對濕度受溫度影響。；提供室內露點與結露判斷的心理濕圖說明，並說明空氣露點高於接觸表面溫度時會開始結露。。適用限制為氣象說明著重大氣與天氣情境；室內建築表面的結露仍需考慮材料與局部表面溫度。；文件主要面向建築設計、施工與維護，圖表範例不能直接當成每棟住宅的固定數值。；個別住宅仍須依構造、氣候及現場量測判斷。"
     },
     {
       "type": "paragraph",
@@ -145,7 +162,8 @@
       "type": "source_note",
       "source_ids": [
         "NWS_DEW"
-      ]
+      ],
+      "text": "本段「露點與相對濕度有什麼不同？」參照美國國家氣象局（National Weather Service）資料；來源涵蓋說明露點的定義，以及露點與空氣實際水氣含量的關係，並解釋相對濕度受溫度影響。。適用限制為氣象說明著重大氣與天氣情境；室內建築表面的結露仍需考慮材料與局部表面溫度。；個別住宅仍須依構造、氣候及現場量測判斷。"
     },
     {
       "type": "heading",
@@ -162,7 +180,8 @@
       "source_ids": [
         "ASHRAE16",
         "EPA_MOISTURE"
-      ]
+      ],
+      "text": "本段「露點如何幫助判斷結露？」參照美國環境保護署（U.S. EPA）資料；來源涵蓋提供室內露點與結露判斷的心理濕圖說明，並說明空氣露點高於接觸表面溫度時會開始結露。。適用限制為文件主要面向建築設計、施工與維護，圖表範例不能直接當成每棟住宅的固定數值。；個別住宅仍須依構造、氣候及現場量測判斷。"
     },
     {
       "type": "list",
@@ -170,14 +189,16 @@
         "若窗戶早晨出現水珠，可同時記錄房間溫度、相對濕度與玻璃內側表面溫度。",
         "若金屬冷水管外壁有水珠，應比較管壁溫度與周圍空氣露點，並檢視保溫是否連續。",
         "若牆面持續潮濕，即使露點比較顯示可能結露，也仍需排除管線漏水或外部水分侵入。"
-      ]
+      ],
+      "style": "ordered"
     },
     {
       "type": "source_note",
       "source_ids": [
         "ASHRAE16",
         "EPA_MOISTURE"
-      ]
+      ],
+      "text": "本段「露點如何幫助判斷結露？」參照美國環境保護署（U.S. EPA）資料；來源涵蓋提供室內露點與結露判斷的心理濕圖說明，並說明空氣露點高於接觸表面溫度時會開始結露。。適用限制為文件主要面向建築設計、施工與維護，圖表範例不能直接當成每棟住宅的固定數值。；個別住宅仍須依構造、氣候及現場量測判斷。"
     },
     {
       "type": "callout",
@@ -189,7 +210,8 @@
       "type": "source_note",
       "source_ids": [
         "EPA_MOISTURE"
-      ]
+      ],
+      "text": "本段「露點如何幫助判斷結露？」參照美國環境保護署（U.S. EPA）資料；來源涵蓋提供室內露點與結露判斷的心理濕圖說明，並說明空氣露點高於接觸表面溫度時會開始結露。。適用限制為文件主要面向建築設計、施工與維護，圖表範例不能直接當成每棟住宅的固定數值。；個別住宅仍須依構造、氣候及現場量測判斷。"
     },
     {
       "type": "heading",
@@ -207,7 +229,8 @@
         "NWS_DEW",
         "ASHRAE16",
         "EPA_MOISTURE"
-      ]
+      ],
+      "text": "本段「實際應用」參照美國國家氣象局（National Weather Service）、美國環境保護署（U.S. EPA）資料；來源涵蓋說明露點的定義，以及露點與空氣實際水氣含量的關係，並解釋相對濕度受溫度影響。；提供室內露點與結露判斷的心理濕圖說明，並說明空氣露點高於接觸表面溫度時會開始結露。。適用限制為氣象說明著重大氣與天氣情境；室內建築表面的結露仍需考慮材料與局部表面溫度。；文件主要面向建築設計、施工與維護，圖表範例不能直接當成每棟住宅的固定數值。；個別住宅仍須依構造、氣候及現場量測判斷。"
     }
   ],
   "related_articles": [

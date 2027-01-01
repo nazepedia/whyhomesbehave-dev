@@ -18,16 +18,20 @@
   "source_ids": [
     "ASHRAE16",
     "EPA_MOLD",
-    "EPA_MOISTURE"
+    "EPA_MOISTURE",
+    "S-BSC-THERMAL-011"
   ],
   "claims": [
     {
       "claim_id": "C03-01",
       "text": "建築構造中的高導熱路徑或熱橋可能形成局部冷點，使特定表面溫度低於周圍表面。",
       "source_ids": [
-        "ASHRAE16"
+        "ASHRAE16",
+        "S-BSC-THERMAL-011"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "Building Science Corporation 的 BSD-011 指出，熱流在牆角與不同構造交界處會偏離一維路徑；這些熱橋可能造成局部冷點。",
+      "limitations": "該資料說明熱橋的一般物理機制，並未替個別住宅牆角作診斷；實際是否低於露點，仍須量測表面溫度並排查滲水等其他來源。"
     },
     {
       "claim_id": "C03-02",
@@ -36,7 +40,9 @@
         "ASHRAE16",
         "EPA_MOLD"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源提供的依據包括：ASHRAE（2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers）：說明局部熱橋會造成表面冷點，以及表面低於空氣露點時可能結露；亦指出結露可能造成表面劣化與黴菌問題。；美國環境保護署（U.S. EPA）（Ten Things You Should Know about Mold）：說明黴菌控制應以控制水分為主，並建議修復水源、降低室內濕度、排除浴室等濕氣。",
+      "limitations": "適用限制包括：ASHRAE（2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers）：內容以建築圍護結構與空調工程為背景；沒有針對每一種住宅牆角構造提供通用診斷方法。；美國環境保護署（U.S. EPA）（Ten Things You Should Know about Mold）：一般性環境健康指引，不用來辨識特定牆體的漏水路徑或黴菌種類。。一般性指引不能取代對個別建築的現場檢查。"
     },
     {
       "claim_id": "C03-03",
@@ -44,7 +50,9 @@
       "source_ids": [
         "EPA_MOLD"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：美國環境保護署（U.S. EPA）（Ten Things You Should Know about Mold）：說明黴菌控制應以控制水分為主，並建議修復水源、降低室內濕度、排除浴室等濕氣。",
+      "limitations": "適用限制包括：美國環境保護署（U.S. EPA）（Ten Things You Should Know about Mold）：一般性環境健康指引，不用來辨識特定牆體的漏水路徑或黴菌種類。。一般性指引不能取代對個別建築的現場檢查。"
     },
     {
       "claim_id": "C03-04",
@@ -53,7 +61,9 @@
         "EPA_MOLD",
         "EPA_MOISTURE"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源提供的依據包括：美國環境保護署（U.S. EPA）（Ten Things You Should Know about Mold）：說明黴菌控制應以控制水分為主，並建議修復水源、降低室內濕度、排除浴室等濕氣。；美國環境保護署（U.S. EPA）（Moisture Control Guidance for Building Design, Construction and Maintenance）：列出結露、空氣滲漏及建築內水分問題的機制，可支持「結露不是唯一水分來源」的判斷框架。",
+      "limitations": "適用限制包括：美國環境保護署（U.S. EPA）（Ten Things You Should Know about Mold）：一般性環境健康指引，不用來辨識特定牆體的漏水路徑或黴菌種類。；美國環境保護署（U.S. EPA）（Moisture Control Guidance for Building Design, Construction and Maintenance）：文件提供的是建築物理與維護原則，實際原因仍需現場檢查。。一般性指引不能取代對個別建築的現場檢查。"
     }
   ],
   "sources": [
@@ -64,7 +74,9 @@
       "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
       "supports": "說明局部熱橋會造成表面冷點，以及表面低於空氣露點時可能結露；亦指出結露可能造成表面劣化與黴菌問題。",
       "limitations": "內容以建築圍護結構與空調工程為背景；沒有針對每一種住宅牆角構造提供通用診斷方法。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
     },
     {
       "source_id": "EPA_MOLD",
@@ -73,7 +85,9 @@
       "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
       "supports": "說明黴菌控制應以控制水分為主，並建議修復水源、降低室內濕度、排除浴室等濕氣。",
       "limitations": "一般性環境健康指引，不用來辨識特定牆體的漏水路徑或黴菌種類。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "EPA_MOISTURE",
@@ -82,7 +96,20 @@
       "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
       "supports": "列出結露、空氣滲漏及建築內水分問題的機制，可支持「結露不是唯一水分來源」的判斷框架。",
       "limitations": "文件提供的是建築物理與維護原則，實際原因仍需現場檢查。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-BSC-THERMAL-011",
+      "title": "BSD-011: Thermal Control in Buildings",
+      "publisher": "Building Science Corporation",
+      "source_type": "professional_organization",
+      "url": "https://www.buildingscience.com/documents/digests/bsd-011-thermal-control-in-buildings",
+      "published_at": "2011-12-11",
+      "accessed_at": "2027-01-01",
+      "supports": "Building Science Corporation 說明熱流在牆角、女兒牆及不同構造交界處會偏離一維傳熱；熱橋可能形成局部冷點，並引起表面結露、耐久性或舒適問題。",
+      "limitations": "該技術摘要提供一般建築熱控制原理，不能單獨判定特定住宅牆角的實際溫度或水分來源；仍須結合構造檢查及現場量測。"
     }
   ],
   "content_blocks": [
@@ -99,8 +126,10 @@
     {
       "type": "source_note",
       "source_ids": [
-        "ASHRAE16"
-      ]
+        "ASHRAE16",
+        "S-BSC-THERMAL-011"
+      ],
+      "text": "牆角、梁柱交界及不同構造接縫可能形成熱橋。Building Science Corporation 的 BSD-011 說明，熱流在這些交界處會偏離一維路徑，並可能形成局部冷點；個別牆角仍須依構造及表面溫度確認。"
     },
     {
       "type": "paragraph",
@@ -110,7 +139,8 @@
       "type": "source_note",
       "source_ids": [
         "ASHRAE16"
-      ]
+      ],
+      "text": "本段「為什麼牆角可能比其他牆面冷？」參照ASHRAE資料；來源涵蓋說明局部熱橋會造成表面冷點，以及表面低於空氣露點時可能結露；亦指出結露可能造成表面劣化與黴菌問題。。適用限制為內容以建築圍護結構與空調工程為背景；沒有針對每一種住宅牆角構造提供通用診斷方法。。"
     },
     {
       "type": "heading",
@@ -127,7 +157,8 @@
       "source_ids": [
         "ASHRAE16",
         "EPA_MOLD"
-      ]
+      ],
+      "text": "本段「冷表面如何形成潮濕環境？」參照ASHRAE、美國環境保護署（U.S. EPA）資料；來源涵蓋說明局部熱橋會造成表面冷點，以及表面低於空氣露點時可能結露；亦指出結露可能造成表面劣化與黴菌問題。；說明黴菌控制應以控制水分為主，並建議修復水源、降低室內濕度、排除浴室等濕氣。。適用限制為內容以建築圍護結構與空調工程為背景；沒有針對每一種住宅牆角構造提供通用診斷方法。；一般性環境健康指引，不用來辨識特定牆體的漏水路徑或黴菌種類。。"
     },
     {
       "type": "heading",
@@ -141,14 +172,16 @@
         "雨水可能由外牆裂縫、窗框接縫或屋頂交界進入。",
         "給排水管線或冷凝水排水管可能在牆內或牆後漏水。",
         "房間長期濕度偏高、浴室濕氣未排出，也可能增加冷表面的受潮機會。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
       "source_ids": [
         "EPA_MOLD",
         "EPA_MOISTURE"
-      ]
+      ],
+      "text": "本段「不能忽略其他水分來源」參照美國環境保護署（U.S. EPA）資料；來源涵蓋說明黴菌控制應以控制水分為主，並建議修復水源、降低室內濕度、排除浴室等濕氣。；列出結露、空氣滲漏及建築內水分問題的機制，可支持「結露不是唯一水分來源」的判斷框架。。適用限制為一般性環境健康指引，不用來辨識特定牆體的漏水路徑或黴菌種類。；文件提供的是建築物理與維護原則，實際原因仍需現場檢查。。"
     },
     {
       "type": "callout",
@@ -161,7 +194,8 @@
       "source_ids": [
         "EPA_MOLD",
         "EPA_MOISTURE"
-      ]
+      ],
+      "text": "本段「不能忽略其他水分來源」參照美國環境保護署（U.S. EPA）資料；來源涵蓋說明黴菌控制應以控制水分為主，並建議修復水源、降低室內濕度、排除浴室等濕氣。；列出結露、空氣滲漏及建築內水分問題的機制，可支持「結露不是唯一水分來源」的判斷框架。。適用限制為一般性環境健康指引，不用來辨識特定牆體的漏水路徑或黴菌種類。；文件提供的是建築物理與維護原則，實際原因仍需現場檢查。。"
     },
     {
       "type": "heading",
@@ -176,14 +210,16 @@
         "確認外牆、窗框、屋頂與管線沒有持續漏水。",
         "檢查局部保溫與氣密是否連續；必要時請建築專業人員評估熱橋。",
         "避免大型家具長期緊貼容易受冷的外牆，並讓空氣能適度流動。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
       "source_ids": [
         "EPA_MOLD",
         "ASHRAE16"
-      ]
+      ],
+      "text": "本段「哪些做法有助於降低風險？」參照美國環境保護署（U.S. EPA）、ASHRAE資料；來源涵蓋說明黴菌控制應以控制水分為主，並建議修復水源、降低室內濕度、排除浴室等濕氣。；說明局部熱橋會造成表面冷點，以及表面低於空氣露點時可能結露；亦指出結露可能造成表面劣化與黴菌問題。。適用限制為一般性環境健康指引，不用來辨識特定牆體的漏水路徑或黴菌種類。；內容以建築圍護結構與空調工程為背景；沒有針對每一種住宅牆角構造提供通用診斷方法。。"
     },
     {
       "type": "heading",
@@ -201,7 +237,8 @@
         "ASHRAE16",
         "EPA_MOLD",
         "EPA_MOISTURE"
-      ]
+      ],
+      "text": "本段「判斷重點」參照ASHRAE、美國環境保護署（U.S. EPA）資料；來源涵蓋說明局部熱橋會造成表面冷點，以及表面低於空氣露點時可能結露；亦指出結露可能造成表面劣化與黴菌問題。；說明黴菌控制應以控制水分為主，並建議修復水源、降低室內濕度、排除浴室等濕氣。；列出結露、空氣滲漏及建築內水分問題的機制，可支持「結露不是唯一水分來源」的判斷框架。。適用限制為內容以建築圍護結構與空調工程為背景；沒有針對每一種住宅牆角構造提供通用診斷方法。；一般性環境健康指引，不用來辨識特定牆體的漏水路徑或黴菌種類。；文件提供的是建築物理與維護原則，實際原因仍需現場檢查。。"
     }
   ],
   "related_articles": [

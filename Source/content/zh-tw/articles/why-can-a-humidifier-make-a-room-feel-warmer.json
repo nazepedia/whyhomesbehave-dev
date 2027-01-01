@@ -27,8 +27,11 @@
       "text": "相對濕度是熱舒適的環境變數之一，但其影響程度會隨溫度等條件改變。",
       "risk_level": "GREEN",
       "source_ids": [
-        "WHB-MOI-005-S01"
-      ]
+        "WHB-MOI-005-S01",
+        "WHB-MOI-005-S02"
+      ],
+      "supports": "ASHRAE Handbook 說明相對濕度是熱舒適的環境變數之一；熱舒適模型回顧亦將濕度納入人體熱平衡評估，並指出濕度會影響皮膚汗液蒸發散熱。",
+      "limitations": "這些資料討論的是熱舒適變數與模型，不是住宅加濕器使用者的直接主觀感受實驗；個人感受還受溫度、氣流、衣著與活動量影響。"
     },
     {
       "claim_id": "WHB-MOI-005-C02",
@@ -37,7 +40,9 @@
       "source_ids": [
         "WHB-MOI-005-S01",
         "WHB-MOI-005-S02"
-      ]
+      ],
+      "supports": "ASHRAE Handbook 與熱舒適模型回顧支持在較暖環境中，濕度升高可能限制汗液蒸發與蒸發散熱。",
+      "limitations": "個人感受仍受到氣流、衣著、活動量與平均輻射溫度影響；來源不能決定每個人在特定室溫下的體感。"
     },
     {
       "claim_id": "WHB-MOI-005-C03",
@@ -46,7 +51,9 @@
       "source_ids": [
         "WHB-MOI-005-S03",
         "WHB-MOI-005-S04"
-      ]
+      ],
+      "supports": "EPA 的家用加濕器資料區分冷霧、蒸發式及蒸汽式設備；ASHRAE 相對濕度術語定義也表明相對濕度是與溫度相關的比例。",
+      "limitations": "來源沒有量化不同設備令整個房間升溫的程度；房間乾球溫度是否改變仍需以溫度計測量。"
     }
   ],
   "sources": [
@@ -57,7 +64,9 @@
       "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch25/F25_Ch25_ip.aspx",
       "supports": "說明熱舒適受相對濕度等環境因素影響，並指出在有效溫度低於約 77°F 時相對濕度影響較小，較暖時其重要性增加。",
       "limitations": "章節提供一般熱舒適及建築物理原理，個人感受仍受衣著、活動量、氣流、輻射溫度與生理差異影響。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
     },
     {
       "source_id": "WHB-MOI-005-S02",
@@ -66,7 +75,9 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5654073/",
       "supports": "回顧熱舒適模型，說明高濕度會限制皮膚汗液蒸發，並降低蒸發散熱能力。",
       "limitations": "為熱舒適模型回顧，並非專門測試住宅加濕器使用者體感的實驗。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "journal_article",
+      "published_at": ""
     },
     {
       "source_id": "WHB-MOI-005-S03",
@@ -75,7 +86,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers",
       "supports": "區分冷霧、蒸發式及蒸汽式加濕器，指出蒸汽式機型透過加熱水產生蒸汽。",
       "limitations": "著重加濕器類型與使用維護，沒有量化各機型對整個房間溫度的影響。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "WHB-MOI-005-S04",
@@ -84,7 +97,9 @@
       "url": "https://terminology.ashrae.org/?entry=relative+humidity+%28rh%2C+RH%29",
       "supports": "定義相對濕度為水蒸氣狀態相對於同溫度飽和狀態的比值，說明濕度讀值與溫度概念不同。",
       "limitations": "提供術語定義，不是人體熱感或加濕器性能測試資料。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -96,8 +111,10 @@
       "type": "source_note",
       "source_ids": [
         "WHB-MOI-005-S01",
-        "WHB-MOI-005-S04"
-      ]
+        "WHB-MOI-005-S04",
+        "WHB-MOI-005-S02"
+      ],
+      "text": "相對濕度與熱舒適的關係參照 ASHRAE Handbook 及熱舒適模型回顧；ASHRAE 同時提供相對濕度的物理背景，模型回顧則整理濕度在人體熱舒適評估中的作用。"
     },
     {
       "type": "heading",
@@ -114,7 +131,8 @@
       "source_ids": [
         "WHB-MOI-005-S01",
         "WHB-MOI-005-S02"
-      ]
+      ],
+      "text": "人體汗液蒸發與熱舒適的說明參照 ASHRAE Handbook 及熱舒適模型回顧；該回顧不是特定住宅加濕器的實測研究。"
     },
     {
       "type": "heading",
@@ -131,7 +149,8 @@
       "source_ids": [
         "WHB-MOI-005-S03",
         "WHB-MOI-005-S04"
-      ]
+      ],
+      "text": "加濕器型式與濕度定義參照 EPA 的設備使用指引及 ASHRAE 術語資料；濕度讀值本身不能證明乾球溫度改變。"
     },
     {
       "type": "heading",
@@ -146,7 +165,8 @@
         "**空氣流動：**風扇、空調出風及門窗氣流都會改變皮膚周圍的熱與水氣交換。",
         "**衣著與活動量：**穿著厚薄、身體產熱及個人出汗情況，會改變同一濕度下的感受。",
         "**加濕器型式：**冷霧、蒸發式與蒸汽式設備的工作方式不同，不能假設它們對局部溫度有相同影響。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -154,19 +174,22 @@
         "WHB-MOI-005-S01",
         "WHB-MOI-005-S02",
         "WHB-MOI-005-S03"
-      ]
+      ],
+      "text": "室溫、氣流、衣著、活動量與設備型式的整理參照熱舒適及加濕器來源；個別人的體感仍有差異。"
     },
     {
       "type": "callout",
       "tone": "note",
-      "text": "若要確認房間是否真的變暖，請在相同位置、相近時間測量乾球溫度；體感描述與相對濕度讀值都不能取代溫度測量。"
+      "text": "若要確認房間是否真的變暖，請在相同位置、相近時間測量乾球溫度；體感描述與相對濕度讀值都不能取代溫度測量。",
+      "title": "體感變暖不等於室溫升高"
     },
     {
       "type": "source_note",
       "source_ids": [
         "WHB-MOI-005-S01",
         "WHB-MOI-005-S04"
-      ]
+      ],
+      "text": "判斷實際室溫是否改變，應以溫度計量測；來源對濕度與熱舒適的說明不能取代乾球溫度測量。"
     }
   ],
   "related_articles": [

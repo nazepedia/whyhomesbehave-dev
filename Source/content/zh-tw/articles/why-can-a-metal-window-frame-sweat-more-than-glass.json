@@ -28,13 +28,17 @@
   "claims": [
     {
       "claim_id": "C01",
-      "statement": "建築用鋁合金的熱傳導率約在 160–200 W/(m·K) 以上（視合金成分而定），遠高於一般窗玻璃（約 1.0 W/(m·K)）、PVC 塑膠框（約 0.16–0.20 W/(m·K)）與軟木（約 0.12–0.16 W/(m·K)）；這種數量級差距使金屬框在無斷熱設計時傳熱極快。",
+      "statement": "鋁合金屬於高導熱金屬框材，通常比 PVC 等非金屬框材更容易傳熱；若沒有適當斷熱設計，框材可能形成熱橋，使室內側局部表面溫度降低。實際表現仍取決於合金、型材斷面及整窗構造，不宜只憑材料名稱推算整窗性能。",
       "source_ids": [
         "S01",
         "S02"
       ],
       "confidence": "high",
-      "claim_type": "physical_principle"
+      "claim_type": "physical_principle",
+      "text": "鋁合金屬於高導熱金屬框材，通常比 PVC 等非金屬框材更容易傳熱；若沒有適當斷熱設計，框材可能形成熱橋，使室內側局部表面溫度降低。實際表現仍取決於合金、型材斷面及整窗構造，不宜只憑材料名稱推算整窗性能。",
+      "risk_level": "GREEN",
+      "supports": "DOE 的窗戶指南指出，鋁框通常需配合斷熱構造改善熱性能；ASHRAE Fundamentals 提供材料導熱與熱傳的一般物理原理。",
+      "limitations": "不同合金、塑膠配方、型材空腔與斷熱條設計會影響實際性能；本段改採定性比較，不提供未經特定材料規格核實的導熱率數值。"
     },
     {
       "claim_id": "C02",
@@ -45,7 +49,11 @@
         "S05"
       ],
       "confidence": "high",
-      "claim_type": "building_physics"
+      "claim_type": "building_physics",
+      "text": "當室外氣溫較低且室內暖濕空氣存在時，沒有斷熱條（non-thermally broken）的金屬窗框會像熱短路一樣將室外的冷直接導入室內側框面，使其表面溫度明顯低於雙層玻璃中央，因此往往比玻璃更早「冒汗」結露。",
+      "risk_level": "GREEN",
+      "supports": "DOE 的窗戶指南、LBNL WINDOW/THERM 及 ISO 10211 支持，未設斷熱的金屬框及玻璃邊緣可能形成熱橋並降低局部內表面溫度。",
+      "limitations": "具體溫度取決於窗框截面、玻璃系統、安裝節點及室內外邊界條件，不能從材料名稱直接推算。"
     },
     {
       "claim_id": "C03",
@@ -56,17 +64,25 @@
         "S05"
       ],
       "confidence": "high",
-      "claim_type": "building_physics"
+      "claim_type": "building_physics",
+      "text": "在金屬窗框內外材之間置入低導熱材料（如聚醯胺 PA66 GF25 等斷熱條，導熱率量級遠低於鋁合金）可中斷直接導熱路徑、提高內側框溫；但整體表現仍取決於斷熱條寬度、窗框腔體設計、玻璃邊緣間隔條及安裝位置。",
+      "risk_level": "GREEN",
+      "supports": "DOE、LBNL 與 ISO 10211 資料支持，低導熱斷熱構件可減少金屬框的連續導熱路徑，但整窗性能仍與框型、間隔條及安裝方式相關。",
+      "limitations": "來源沒有為所有 PA66 GF25 型材提供統一性能值；實際表現須按產品截面與測試數據確認。"
     },
     {
       "claim_id": "C04",
-      "statement": "金屬窗框下方軌道或接縫處容易聚集水珠，有時除了金屬本身導熱外，還疊加了氣密條老化造成的冷空氣滲入與窗玻璃周邊金屬間隔條的邊緣熱橋效應。",
+      "statement": "金屬窗框下方軌道或接縫處出現水珠，可能與金屬框及玻璃邊緣的局部冷點有關；若氣密條老化或接縫存在空隙，空氣滲漏也可能改變局部溫度與水分分布，應分別檢查這些因素。",
       "source_ids": [
         "S03",
         "S06"
       ],
       "confidence": "high",
-      "claim_type": "practical_observation"
+      "claim_type": "practical_observation",
+      "text": "金屬窗框下方軌道或接縫處出現水珠，可能與金屬框及玻璃邊緣的局部冷點有關；若氣密條老化或接縫存在空隙，空氣滲漏也可能改變局部溫度與水分分布，應分別檢查這些因素。",
+      "supports": "LBNL 的 WINDOW/THERM 資料支持窗框與玻璃邊緣可能形成局部冷點；CMHC 的住宅窗戶潮濕指引亦討論金屬框及窗邊結露，並提醒空氣滲漏可能加重局部問題。",
+      "limitations": "這些來源提供一般窗戶構造與潮濕管理原則，不能單憑水珠出現位置判定氣密條故障或唯一成因；需檢查窗框、膠條、排水及玻璃邊緣。",
+      "risk_level": "GREEN"
     },
     {
       "claim_id": "C05",
@@ -75,7 +91,11 @@
         "S04"
       ],
       "confidence": "high",
-      "claim_type": "standard_guideline"
+      "claim_type": "standard_guideline",
+      "text": "NFRC 的整窗 U 值與結露指標（Condensation Index，CI；取代舊版 CR）是在標準化實驗室邊界條件下評估窗框、玻璃與邊緣整體表現的相對指標，不代表在任何高室內濕度或安裝熱橋條件下都不會結露。",
+      "risk_level": "GREEN",
+      "supports": "NFRC 的整窗性能評定資料說明 U-Factor 與 Condensation Resistance 可用於標準條件下的產品比較。",
+      "limitations": "標準化評定不是不結露保證，也不包含每種現場牆窗安裝節點的全部熱橋與濕度條件。"
     }
   ],
   "sources": [
@@ -90,7 +110,8 @@
       "claim_ids": [
         "C01"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -105,13 +126,14 @@
         "C02",
         "C03"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
-      "title": "Windows & Daylighting Technical Resources (WINDOW / THERM)",
+      "title": "WINDOW and THERM — Windows and Daylighting Software Tools",
       "publisher": "Lawrence Berkeley National Laboratory (LBNL)",
-      "url": "https://windows.lbl.gov/",
+      "url": "https://windows.lbl.gov/software-tools",
       "source_type": "national_lab",
       "supports": "支持整窗系統中窗框、玻璃邊緣（edge-of-glass）與中心玻璃溫度分布差異的研究基礎，說明無斷熱金屬框與鋁質間隔條如何成為低溫熱橋。",
       "limitations": "實際框面溫度受室內外對流係數與安裝節點影響；單純依賴中心玻璃數據往往會高估窗框抗結露能力。",
@@ -120,7 +142,8 @@
         "C03",
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S04",
@@ -133,13 +156,14 @@
       "claim_ids": [
         "C05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S05",
       "title": "ISO 10211 — Thermal bridges in building construction — Heat flows and surface temperatures",
       "publisher": "International Organization for Standardization (ISO)",
-      "url": "https://www.iso.org/",
+      "url": "https://www.iso.org/standard/65710.html",
       "source_type": "standard",
       "supports": "支持以二維／三維數值模擬評估金屬窗框與斷熱構造熱橋及局部最低內表面溫度之方法論基礎。",
       "limitations": "ISO 10211 規範的是熱傳數值計算框架，需輸入特定斷面幾何與材料數據方能求得具體表面溫度。",
@@ -147,20 +171,22 @@
         "C02",
         "C03"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S06",
-      "title": "Indoor Humidity and Window Condensation Guidance",
+      "title": "Moisture Problems in Windows",
       "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
-      "url": "https://www.cmhc-schl.gc.ca/",
+      "url": "https://assets.cmhc-schl.gc.ca/sf/project/archive/research/ca1_mh_88m57.pdf",
       "source_type": "government",
       "supports": "支持住宅實務中說明金屬窗框、鋁槽與軌道容易比雙層玻璃中心率先冒汗，且氣密滲風會加重局部冷點現象的觀察。",
       "limitations": "CMHC 資料背景偏向冬季較寒冷地區；但在溫和冬季高濕地區或強冷氣運轉空間（相反溫差條件）亦可能出現類似物理現象。",
       "claim_ids": [
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -168,7 +194,7 @@
       "type": "heading",
       "level": 2,
       "id": "conductivity-gap",
-      "text": "核心關鍵：導熱率的「百倍到千倍」差距"
+      "text": "核心關鍵：金屬框材通常更容易傳熱"
     },
     {
       "type": "paragraph",
@@ -176,42 +202,42 @@
     },
     {
       "type": "table",
-      "caption": "常見窗戶相關材料之參考熱傳導率數量級比較（實際數值隨合金配方、密度、含水率與結構空腔而異）",
+      "caption": "常見窗戶相關材料的定性導熱特性比較（實際表現依材料配方與構造而異）",
       "headers": [
         "材料類別",
-        "參考熱傳導率量級（W/m·K）",
+        "相對導熱特性（定性比較）",
         "相對概念說明"
       ],
       "rows": [
         [
           "建築用鋁合金",
-          "約 160–200 以上",
-          "導熱極快，無斷熱設計時如同一條直接連通室內外的「熱高速公路」"
+          "高（典型金屬）",
+          "無斷熱設計時，容易形成室內外連續的導熱路徑"
         ],
         [
           "不鏽鋼",
-          "約 15–17",
-          "雖低於鋁合金，仍明顯高於玻璃與塑膠"
+          "高（典型金屬）",
+          "導熱能力顯著高於常見塑膠與木質框材"
         ],
         [
-          "一般窗玻璃（鈉鈣玻璃）",
-          "約 0.9–1.0",
-          "導熱遠低於鋁，但單層玻璃無空氣夾層時仍缺乏整體熱阻"
+          "一般窗玻璃",
+          "中",
+          "導熱通常低於多數金屬，但單層玻璃整體熱阻仍有限"
         ],
         [
-          "聚醯胺玻璃纖維斷熱條（PA66 GF25）",
-          "約 0.3",
-          "常用於斷熱鋁窗內部隔斷內外金屬導熱路徑"
+          "聚醯胺玻璃纖維斷熱條",
+          "低（相較於鋁合金）",
+          "用於隔斷內外金屬型材，減少直接導熱"
         ],
         [
-          "PVC / uPVC（塑鋼框）",
-          "約 0.16–0.20",
-          "材料本身導熱低，搭配多腔體設計可減少熱橋效應"
+          "PVC / uPVC",
+          "低（非金屬框材）",
+          "多腔體設計可進一步減少熱傳"
         ],
         [
-          "建築用針葉木材（如松木、杉木）",
-          "約 0.12–0.16",
-          "天然低導熱材質，但需留意長期受潮引起的含水變化與塗裝維護"
+          "建築用木材",
+          "低（依樹種與含水率而異）",
+          "天然低導熱材料，但需考慮受潮與維護"
         ]
       ]
     },
@@ -228,7 +254,7 @@
       "claim_ids": [
         "C01"
       ],
-      "text": "材料熱傳導率數量級整理自 ASHRAE Handbook—Fundamentals 及 U.S. DOE 窗框材質介紹；數值僅供比較趨勢參考，不代表特定品牌或空腔總體熱傳性能。"
+      "text": "材料導熱趨勢整理自 ASHRAE Fundamentals 及 U.S. DOE 窗框材質資料；本表採定性比較，不列未經特定材料規格核實的導熱率數值。"
     },
     {
       "type": "heading",
@@ -255,7 +281,7 @@
         "C02",
         "C03"
       ],
-      "text": "斷熱條機制與框面溫度模擬架構整理自 U.S. DOE、LBNL 與 ISO 10211；實際抗結露表現視斷面幾何、條帶寬度與邊界氣候而定。"
+      "text": "斷熱條機制與框面溫度分析參照 U.S. DOE、LBNL 與 ISO 10211；實際抗結露表現視斷面幾何、斷熱條設計與邊界氣候而定。"
     },
     {
       "type": "heading",
@@ -280,7 +306,7 @@
       "claim_ids": [
         "C04"
       ],
-      "text": "氣密滲風與間隔條邊緣冷點說明引自 LBNL 窗戶技術資源與 CMHC 住宅指引。"
+      "text": "氣密滲風與間隔條邊緣冷點說明引自 LBNL 窗戶技術資源與 CMHC 住宅指引；須現場檢查膠條與排水狀況。"
     },
     {
       "type": "heading",
@@ -306,7 +332,7 @@
       "claim_ids": [
         "C05"
       ],
-      "text": "NFRC 整窗 U 值與 CI/CR 相對評比定義引自 NFRC 官方資源；不同地區標章制度與計算邊界條件可能存在差異。"
+      "text": "NFRC 整窗 U-Factor 與 Condensation Resistance 相對評比的定義及範圍，引自 NFRC 官方資源；不同地區標章制度與測試條件可能有差異。"
     }
   ],
   "related_articles": [

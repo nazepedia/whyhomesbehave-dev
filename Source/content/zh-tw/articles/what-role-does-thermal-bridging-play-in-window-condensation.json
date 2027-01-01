@@ -23,7 +23,8 @@
     "S03",
     "S04",
     "S05",
-    "S06"
+    "S06",
+    "NISTIR-4821"
   ],
   "claims": [
     {
@@ -34,7 +35,11 @@
         "S02"
       ],
       "confidence": "high",
-      "claim_type": "standard_guideline"
+      "claim_type": "standard_guideline",
+      "text": "熱橋（thermal bridge）是指建築圍護結構中熱阻明顯低於周邊區域的局部路徑，會加速熱流穿透並使該處室內側表面溫度低於鄰近部位；ISO 10211 與 ISO 13788 以線性熱傳透係數（ψ）、點狀熱傳透係數（χ）與表面溫度因子（fRsi）等指標量化其影響。",
+      "risk_level": "GREEN",
+      "supports": "ISO 10211 與 ISO 13788 提供熱橋的熱流與表面溫度計算／評估框架，可用 ψ、χ 及 fRsi 等指標描述節點的熱工表現。",
+      "limitations": "標準提供計算方法而非個別房屋結露判定；仍須輸入正確幾何、材料與邊界條件。"
     },
     {
       "claim_id": "C02",
@@ -45,7 +50,11 @@
         "S04"
       ],
       "confidence": "high",
-      "claim_type": "building_physics"
+      "claim_type": "building_physics",
+      "text": "窗戶周圍是住宅外殼中熱橋高度集中的區域，常見類型包括：材料熱橋（無斷熱金屬窗框、鋼製窗過樑或固定錨件）、間隔條／玻璃邊緣熱橋（傳統鋁間隔條）、安裝界面熱橋（牆窗接縫保溫不足或位置偏離保溫層平面），以及幾何熱橋（窗洞轉角與窗台內凹處）。",
+      "risk_level": "GREEN",
+      "supports": "ISO 10211、LBNL WINDOW/THERM 與 ASHRAE 資料支持窗洞交界、窗框及金屬構件會形成非均勻熱流路徑。",
+      "limitations": "不同牆體及窗型的熱橋位置不盡相同；列出的類型是常見節點，不代表每扇窗都同時具有全部熱橋。"
     },
     {
       "claim_id": "C03",
@@ -55,17 +64,26 @@
         "S05"
       ],
       "confidence": "high",
-      "claim_type": "building_physics"
+      "claim_type": "building_physics",
+      "text": "雙層玻璃邊緣的金屬間隔條會將兩片玻璃的溫度橋接在一起，使玻璃最外緣（edge-of-glass）溫度低於中心玻璃；這也是許多窗戶結露常從玻璃最下緣與角落開始、呈環狀或帶狀出現的原因之一。",
+      "risk_level": "GREEN",
+      "supports": "LBNL 的 WINDOW/THERM 資料與 DOE 門窗指引支持玻璃邊緣、間隔條及窗框構造會影響局部表面溫度與整窗表現。",
+      "limitations": "產品與安裝細節會改變實際結果；單憑水珠位置不能確認間隔條或窗框的確切缺陷。"
     },
     {
       "claim_id": "C04",
-      "statement": "傳導性熱橋與空氣滲漏在物理定義上不同，但兩者常在窗框與牆體接縫處同時出現並疊加冷卻效應，使該區域成為最早結露且最容易影響周邊粉刷或木作收邊的位置。",
+      "statement": "傳導性熱橋與空氣滲漏是不同的熱濕傳輸機制，但窗框與牆體接點可能同時存在保溫不連續及氣密缺陷；判斷時應分別檢查固體熱流路徑與空氣滲漏路徑。",
       "source_ids": [
         "S02",
-        "S04"
+        "S04",
+        "NISTIR-4821"
       ],
       "confidence": "high",
-      "claim_type": "building_physics"
+      "claim_type": "building_physics",
+      "supports": "NISTIR 4821 將窗牆接點列為可能同時出現空氣滲漏、氣密層不連續、保溫缺陷及熱橋的構造節點；ISO 13788 則提供簡化的表面濕熱評估方法，並不計算空氣滲漏本身。",
+      "limitations": "NISTIR 4821 提供建築節點缺陷案例，不表示每個窗牆接點都有全部缺陷；ISO 13788 的簡化方法也不會量化空氣滲漏與熱橋的疊加程度，個別節點需分別檢查。",
+      "text": "傳導性熱橋與空氣滲漏是不同的熱濕傳輸機制，但窗框與牆體接點可能同時存在保溫不連續及氣密缺陷；判斷時應分別檢查固體熱流路徑與空氣滲漏路徑。",
+      "risk_level": "GREEN"
     },
     {
       "claim_id": "C05",
@@ -75,7 +93,11 @@
         "S01"
       ],
       "confidence": "high",
-      "claim_type": "standard_guideline"
+      "claim_type": "standard_guideline",
+      "text": "實驗室條件下測得的整窗 U 值或 NFRC 結露指標（CI／CR），涵蓋窗框、玻璃與間隔條本體，但不包含窗戶實際嵌入外牆後產生的「牆窗安裝界面熱橋」；因此現場結露位置與程度仍高度取決於安裝節點細節。",
+      "risk_level": "GREEN",
+      "supports": "NFRC 的整窗評定說明及 ISO 10211 的熱橋分析框架支持，產品本體評定與實際牆窗安裝節點的熱工表現是不同範圍。",
+      "limitations": "標準化產品評定不等同於現場組裝結果；牆窗接點仍需依實際安裝細節評估。"
     }
   ],
   "sources": [
@@ -83,7 +105,7 @@
       "source_id": "S01",
       "title": "ISO 10211 — Thermal bridges in building construction — Heat flows and surface temperatures",
       "publisher": "International Organization for Standardization (ISO)",
-      "url": "https://www.iso.org/",
+      "url": "https://www.iso.org/standard/65710.html",
       "source_type": "standard",
       "supports": "支持建築熱橋的二維／三維熱流與表面溫度計算框架，包含線性／點狀熱橋（ψ、χ）與牆窗接合節點建模原則。",
       "limitations": "ISO 10211 屬於工程計算標準，不會直接給出單一住宅的結露預測值，需搭配現場構造尺寸與實際邊界溫濕度計算。",
@@ -92,13 +114,14 @@
         "C02",
         "C05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
       "title": "ISO 13788 — Hygrothermal performance of building components and building elements",
       "publisher": "International Organization for Standardization (ISO)",
-      "url": "https://www.iso.org/",
+      "url": "https://www.iso.org/standard/51615.html",
       "source_type": "standard",
       "supports": "支持利用表面溫度因子（fRsi）評估熱橋處是否容易達到臨界相對濕度與表面結露／發霉條件之標準方法。",
       "limitations": "該標準採穩態月平均假設，未將空氣滲漏、動態日照及建材吸放濕納入基本簡化公式中，實際風險受多變工況影響。",
@@ -106,13 +129,14 @@
         "C01",
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
-      "title": "Windows & Daylighting Technical Resources (WINDOW / THERM)",
+      "title": "WINDOW and THERM — Windows and Daylighting Software Tools",
       "publisher": "Lawrence Berkeley National Laboratory (LBNL)",
-      "url": "https://windows.lbl.gov/",
+      "url": "https://windows.lbl.gov/software-tools",
       "source_type": "national_lab",
       "supports": "支持玻璃邊緣熱橋、間隔條導熱效應以及窗框與中心玻璃表面溫度分布不均的物理研究。",
       "limitations": "不同間隔條設計（傳統鋁、不鏽鋼、複合樹脂或暖邊結構）性能落差明顯，不能僅憑外觀顏色判斷熱傳透率。",
@@ -120,7 +144,8 @@
         "C02",
         "C03"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S04",
@@ -134,7 +159,8 @@
         "C02",
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S05",
@@ -147,11 +173,12 @@
       "claim_ids": [
         "C03"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S06",
-      "title": "NFRC Energy Performance Ratings (U-Factor & Condensation Index / Condensation Resistance)",
+      "title": "NFRC Energy Performance Ratings",
       "publisher": "National Fenestration Rating Council (NFRC)",
       "url": "https://nfrc.org/",
       "source_type": "technical_institution",
@@ -160,7 +187,19 @@
       "claim_ids": [
         "C05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "NISTIR-4821",
+      "title": "NISTIR 4821: Envelope Design Guidelines for Federal Office Buildings: Thermal Integrity and Airtightness",
+      "publisher": "National Institute of Standards and Technology (NIST), U.S. Department of Commerce",
+      "source_type": "government",
+      "url": "https://www.wbdg.org/FFC/NIST/nist4821.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "NISTIR 4821 將窗牆接點列為常見熱工缺陷位置，並說明該處可能同時存在空氣滲漏、氣密層不連續、保溫空隙或壓縮及熱橋；窗框外露面積較大亦可能使內框較冷並提高結露可能。",
+      "limitations": "該指南以聯邦辦公建築設計與施工為背景，提供缺陷案例與設計原則，不代表每一棟住宅的窗牆接點都同時存在上述缺陷；仍須現場檢查。"
     }
   ],
   "content_blocks": [
@@ -285,13 +324,14 @@
         "S01",
         "S02",
         "S04",
-        "S06"
+        "S06",
+        "NISTIR-4821"
       ],
       "claim_ids": [
         "C04",
         "C05"
       ],
-      "text": "傳導熱橋與空氣滲漏之區分及 NFRC 實驗室測試範圍限制整理自 ISO 10211、ISO 13788、ASHRAE 與 NFRC 官方說明。"
+      "text": "傳導熱橋與空氣滲漏的區別，以及窗牆接點可能同時出現保溫缺陷與氣密不連續的情況，參照 ISO 13788、ASHRAE 與 NISTIR 4821；ISO 13788 的簡化計算本身不模擬空氣滲漏。"
     }
   ],
   "related_articles": [

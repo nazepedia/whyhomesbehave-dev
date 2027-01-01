@@ -17,7 +17,8 @@
   "source_ids": [
     "S-HUM-ASHRAE",
     "S-HUM-ENERGYSTAR",
-    "S-HUM-EPA"
+    "S-HUM-EPA",
+    "AHRI-HUMIDIFIER-01"
   ],
   "claims": [
     {
@@ -27,15 +28,20 @@
         "S-HUM-ENERGYSTAR",
         "S-HUM-ASHRAE"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "ENERGY STAR 的住宅加濕器範疇報告與 ASHRAE Handbook 說明，全屋式加濕器可整合於強制送風 HVAC，並利用系統氣流輸送加濕後的空氣。",
+      "limitations": "這些來源說明一般系統架構，不能推定每種設備都能與任意風管或風扇控制方式相容；實際安裝須依製造商規格。"
     },
     {
       "claim_id": "C2-02",
       "text": "風管式加濕的控制不只看房間濕度，也可能需要風管高限濕度控制與氣流連鎖，避免在氣流條件不合適時持續加濕。",
       "source_ids": [
-        "S-HUM-ASHRAE"
+        "S-HUM-ASHRAE",
+        "AHRI-HUMIDIFIER-01"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "ASHRAE Handbook 與 AHRI 的風管加濕器指引均說明，風管式加濕系統可使用高限濕度控制器；對需要此類保護的蒸汽或噴霧設備，氣流停止時應透過氣流證明開關停止加濕。",
+      "limitations": "不同加濕器技術的控制要求並不完全相同；AHRI 特別區分濕媒介式、蒸汽式與噴霧式設備，實際配置須遵循產品文件與工程設計。"
     },
     {
       "claim_id": "C2-03",
@@ -43,7 +49,9 @@
       "source_ids": [
         "S-HUM-EPA"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "EPA 的家用加濕器使用指引提醒，室內濕度過高或窗戶、牆面出現冷凝時應降低加濕量；ASHRAE 的加濕器章節說明風管空氣達到露點可能造成管內結露。",
+      "limitations": "EPA 指引涵蓋多種類型家用加濕器，沒有為所有房屋提供固定濕度設定；結露風險仍取決於室內外條件與局部表面溫度。"
     }
   ],
   "sources": [
@@ -54,7 +62,9 @@
       "url": "https://handbook.ashrae.org/Handbooks/S24/IP/S24_Ch22/S24_Ch22_ip.aspx",
       "supports": "說明風管或空氣處理設備內的加濕方式，以及室內濕度控制、風管高限濕度控制和氣流證明等保護控制。",
       "limitations": "屬於暖通空調工程參考資料；實際接線、容量、控制點與安裝方式須依設備設計及製造商資料確認。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
     },
     {
       "source_id": "S-HUM-ENERGYSTAR",
@@ -63,7 +73,9 @@
       "url": "https://www.energystar.gov/sites/default/files/asset/document/ENERGY_STAR_Scoping_Report_Residential_Humidifiers.pdf",
       "supports": "說明全屋式加濕器通常安裝於強制暖風 HVAC 風管，並可利用系統風扇與既有風管把加濕空氣送往住宅。",
       "limitations": "文件屬於產品範疇研究報告，不能當作所有品牌型號的安裝規格或維護週期保證。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
     },
     {
       "source_id": "S-HUM-EPA",
@@ -72,7 +84,20 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers",
       "supports": "說明家用加濕器的清潔、濕度控制，以及室內相對濕度過高或窗戶、牆面出現冷凝時應降低加濕量。",
       "limitations": "指引涵蓋多種類型家用加濕器；個別設備仍須遵守製造商的清潔與維護要求。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "AHRI-HUMIDIFIER-01",
+      "title": "Humidifiers",
+      "publisher": "Air-Conditioning, Heating, and Refrigeration Institute (AHRI)",
+      "source_type": "industry_association",
+      "url": "https://www.ahrinet.org/scholarships-education/education-professionals-homeowners/contractors-and-specifiers/hvacr-equipmentcomponents/humidifiers",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "AHRI 說明蒸汽式與噴霧式風管加濕器需要風管高限濕度控制；若風管氣流停止，這些類型的加濕器應立即停止加濕，並可透過氣流證明開關實現。",
+      "limitations": "AHRI 提供設備選型與安裝的一般指引；實際控制配置仍須依加濕器型式、製造商說明及系統設計確認。"
     }
   ],
   "content_blocks": [
@@ -86,7 +111,8 @@
         "S-HUM-ASHRAE",
         "S-HUM-ENERGYSTAR",
         "S-HUM-EPA"
-      ]
+      ],
+      "text": "全屋式加濕器及其控制原理參照 ASHRAE Handbook、ENERGY STAR 與 AHRI 資料；各來源涵蓋風管式加濕器的配置、用途與控制元件，惟實際型式仍須依設備規格確認。"
     },
     {
       "type": "heading",
@@ -103,7 +129,8 @@
       "source_ids": [
         "S-HUM-ENERGYSTAR",
         "S-HUM-ASHRAE"
-      ]
+      ],
+      "text": "加濕器將水分加入風管氣流的基本方式，參照 ENERGY STAR 住宅加濕器範疇報告及 ASHRAE Handbook；這些資料說明一般系統架構，並非特定住宅的施工圖。"
     },
     {
       "type": "heading",
@@ -118,8 +145,10 @@
     {
       "type": "source_note",
       "source_ids": [
-        "S-HUM-ASHRAE"
-      ]
+        "S-HUM-ASHRAE",
+        "AHRI-HUMIDIFIER-01"
+      ],
+      "text": "風管高限濕控及氣流證明控制參照 ASHRAE Handbook 與 AHRI 的 Humidifiers 指引；控制需求會因加濕技術類型而異，應按產品文件和現場系統確認。"
     },
     {
       "type": "paragraph",
@@ -129,7 +158,8 @@
       "type": "source_note",
       "source_ids": [
         "S-HUM-EPA"
-      ]
+      ],
+      "text": "冷表面結露與室內濕氣管理參照美國 EPA 的家用加濕器使用與維護資料；這是一般風險管理指引，不能單獨判定個別牆體或窗戶的結露原因。"
     },
     {
       "type": "table",
@@ -154,14 +184,16 @@
           "可能涉及加濕控制、氣流、保溫或排水等多項因素。",
           "停止自行調整內部零件，請 HVAC 專業人員檢查。"
         ]
-      ]
+      ],
+      "caption": "風管式加濕器的觀察情況與處理方向"
     },
     {
       "type": "source_note",
       "source_ids": [
         "S-HUM-ASHRAE",
         "S-HUM-EPA"
-      ]
+      ],
+      "text": "本文表格中的觀察及處理方向綜合 ASHRAE 的風管控制原理與 EPA 的家用加濕器濕度建議；潮濕跡象也可能有其他成因，應由專業人員檢查。"
     },
     {
       "type": "heading",
@@ -175,25 +207,29 @@
         "使用濕度計觀察實際室內相對濕度，不要只依主觀感受調高加濕量。",
         "EPA 建議不要把室內相對濕度加濕到超過 50%；若窗戶、牆面或周圍物品出現冷凝，應降低設定或減少使用。",
         "依設備說明定期清潔水槽、更換濾材或蒸發介質，並避免設備長時間留有不流動的髒水。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
       "source_ids": [
         "S-HUM-EPA"
-      ]
+      ],
+      "text": "清潔、濕度設定與冷凝觀察的建議依據 EPA 家用加濕器使用與維護指引；具體清潔週期仍以製造商說明為準。"
     },
     {
       "type": "callout",
       "tone": "note",
-      "text": "加濕器的效果取決於住宅的氣密程度、室外氣候、送風方式和設定值。相同設定在不同房屋中，可能產生不同的室內濕度與冷凝結果。"
+      "text": "加濕器的效果取決於住宅的氣密程度、室外氣候、送風方式和設定值。相同設定在不同房屋中，可能產生不同的室內濕度與冷凝結果。",
+      "title": "控制設定須配合設備與風管條件"
     },
     {
       "type": "source_note",
       "source_ids": [
         "S-HUM-ASHRAE",
         "S-HUM-EPA"
-      ]
+      ],
+      "text": "加濕效果會受氣密、氣候、風量與設定影響；本段依據 ASHRAE 的風管加濕控制原理與 EPA 的濕度管理建議。"
     },
     {
       "type": "heading",
@@ -211,7 +247,8 @@
         "S-HUM-ASHRAE",
         "S-HUM-ENERGYSTAR",
         "S-HUM-EPA"
-      ]
+      ],
+      "text": "本文結論綜合 ASHRAE、ENERGY STAR、AHRI 與 EPA 的相關資料；這些來源支持系統分配、設備控制與濕度管理原則，不取代現場風量及設備檢查。"
     }
   ],
   "related_articles": [

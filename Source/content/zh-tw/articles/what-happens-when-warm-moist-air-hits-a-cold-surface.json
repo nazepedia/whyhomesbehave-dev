@@ -28,7 +28,9 @@
         "DOE_VENT",
         "ASHRAE16"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：美國能源部（U.S. Department of Energy）（Consumer Guide to Home Ventilation）：以濕空氣接觸冰冷飲料杯的例子說明，當濕空氣遇到較冷表面時，水分可能凝結成液體。",
+      "limitations": "適用限制包括：美國能源部（U.S. Department of Energy）（Consumer Guide to Home Ventilation）：家庭通風指南以概念解說為主，沒有提供不同材料的結露計算或風險預測。。資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     },
     {
       "claim_id": "C06-02",
@@ -37,7 +39,9 @@
         "EPA_MOISTURE",
         "ASHRAE16"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：美國環境保護署（U.S. EPA）（Moisture Control Guidance for Building Design, Construction and Maintenance）：說明露點、表面溫度、空氣滲漏與建築內部結露的關聯。",
+      "limitations": "適用限制包括：美國環境保護署（U.S. EPA）（Moisture Control Guidance for Building Design, Construction and Maintenance）：資料以建築設計、施工和維護為主，並非針對單一住宅的現場診斷。。資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     },
     {
       "claim_id": "C06-03",
@@ -46,7 +50,9 @@
         "EPA_MOLD",
         "ASHRAE16"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源提供的依據包括：美國環境保護署（U.S. EPA）（Ten Things You Should Know about Mold）：說明控制濕氣、修復水源及避免冷表面結露有助降低室內黴菌問題。",
+      "limitations": "適用限制包括：美國環境保護署（U.S. EPA）（Ten Things You Should Know about Mold）：一般性黴菌管理指引，不代表所有結露都會導致黴菌或健康症狀。。資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
     }
   ],
   "sources": [
@@ -57,7 +63,9 @@
       "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf#page=2",
       "supports": "以濕空氣接觸冰冷飲料杯的例子說明，當濕空氣遇到較冷表面時，水分可能凝結成液體。",
       "limitations": "家庭通風指南以概念解說為主，沒有提供不同材料的結露計算或風險預測。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "ASHRAE16",
@@ -66,7 +74,9 @@
       "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
       "supports": "定義室內表面結露條件，並說明冷點、局部表面溫度及隱藏結露的風險。",
       "limitations": "工程手冊內容較專業，特定牆體是否結露仍須依材料層次、溫濕度及施工細節分析。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
     },
     {
       "source_id": "EPA_MOISTURE",
@@ -75,7 +85,9 @@
       "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
       "supports": "說明露點、表面溫度、空氣滲漏與建築內部結露的關聯。",
       "limitations": "資料以建築設計、施工和維護為主，並非針對單一住宅的現場診斷。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "EPA_MOLD",
@@ -84,7 +96,9 @@
       "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
       "supports": "說明控制濕氣、修復水源及避免冷表面結露有助降低室內黴菌問題。",
       "limitations": "一般性黴菌管理指引，不代表所有結露都會導致黴菌或健康症狀。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -103,7 +117,8 @@
       "source_ids": [
         "DOE_VENT",
         "ASHRAE16"
-      ]
+      ],
+      "text": "本段「第一步：表面附近的空氣被冷卻」參照美國能源部（U.S. Department of Energy）資料；來源涵蓋以濕空氣接觸冰冷飲料杯的例子說明，當濕空氣遇到較冷表面時，水分可能凝結成液體。。適用限制為家庭通風指南以概念解說為主，沒有提供不同材料的結露計算或風險預測。；個別住宅仍須依構造、氣候及現場量測判斷。"
     },
     {
       "type": "heading",
@@ -120,7 +135,8 @@
       "source_ids": [
         "ASHRAE16",
         "EPA_MOISTURE"
-      ]
+      ],
+      "text": "本段「第二步：水蒸氣變成液態水」參照美國環境保護署（U.S. EPA）資料；來源涵蓋說明露點、表面溫度、空氣滲漏與建築內部結露的關聯。。適用限制為資料以建築設計、施工和維護為主，並非針對單一住宅的現場診斷。；個別住宅仍須依構造、氣候及現場量測判斷。"
     },
     {
       "type": "heading",
@@ -137,7 +153,8 @@
       "source_ids": [
         "EPA_MOISTURE",
         "ASHRAE16"
-      ]
+      ],
+      "text": "本段「看不見的結露也可能有影響」參照美國環境保護署（U.S. EPA）資料；來源涵蓋說明露點、表面溫度、空氣滲漏與建築內部結露的關聯。。適用限制為資料以建築設計、施工和維護為主，並非針對單一住宅的現場診斷。；個別住宅仍須依構造、氣候及現場量測判斷。"
     },
     {
       "type": "paragraph",
@@ -147,7 +164,8 @@
       "type": "source_note",
       "source_ids": [
         "EPA_MOLD"
-      ]
+      ],
+      "text": "本段「看不見的結露也可能有影響」參照美國環境保護署（U.S. EPA）資料；來源涵蓋說明控制濕氣、修復水源及避免冷表面結露有助降低室內黴菌問題。。適用限制為一般性黴菌管理指引，不代表所有結露都會導致黴菌或健康症狀。；個別住宅仍須依構造、氣候及現場量測判斷。"
     },
     {
       "type": "heading",
@@ -161,7 +179,8 @@
         "降低不必要的水氣來源：使用排到室外的浴室與廚房排風設備，避免烘衣機濕氣排入室內。",
         "提高過冷表面的溫度：改善適當位置的保溫、熱橋或冷管線保溫。",
         "控制空氣路徑：減少濕空氣進入冷的建築構造，同時保留符合需求的受控通風。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -169,7 +188,8 @@
         "EPA_MOLD",
         "DOE_VENT",
         "EPA_MOISTURE"
-      ]
+      ],
+      "text": "本段「降低結露風險的三個方向」參照美國環境保護署（U.S. EPA）、美國能源部（U.S. Department of Energy）資料；來源涵蓋說明控制濕氣、修復水源及避免冷表面結露有助降低室內黴菌問題。；以濕空氣接觸冰冷飲料杯的例子說明，當濕空氣遇到較冷表面時，水分可能凝結成液體。。適用限制為一般性黴菌管理指引，不代表所有結露都會導致黴菌或健康症狀。；家庭通風指南以概念解說為主，沒有提供不同材料的結露計算或風險預測。；個別住宅仍須依構造、氣候及現場量測判斷。"
     },
     {
       "type": "callout",
@@ -181,7 +201,8 @@
       "type": "source_note",
       "source_ids": [
         "EPA_MOISTURE"
-      ]
+      ],
+      "text": "本段「降低結露風險的三個方向」參照美國環境保護署（U.S. EPA）資料；來源涵蓋說明露點、表面溫度、空氣滲漏與建築內部結露的關聯。。適用限制為資料以建築設計、施工和維護為主，並非針對單一住宅的現場診斷。；個別住宅仍須依構造、氣候及現場量測判斷。"
     },
     {
       "type": "heading",
@@ -199,7 +220,8 @@
         "DOE_VENT",
         "ASHRAE16",
         "EPA_MOISTURE"
-      ]
+      ],
+      "text": "本段「判斷重點」參照美國能源部（U.S. Department of Energy）、美國環境保護署（U.S. EPA）資料；來源涵蓋以濕空氣接觸冰冷飲料杯的例子說明，當濕空氣遇到較冷表面時，水分可能凝結成液體。；說明露點、表面溫度、空氣滲漏與建築內部結露的關聯。。適用限制為家庭通風指南以概念解說為主，沒有提供不同材料的結露計算或風險預測。；資料以建築設計、施工和維護為主，並非針對單一住宅的現場診斷。；個別住宅仍須依構造、氣候及現場量測判斷。"
     }
   ],
   "related_articles": [

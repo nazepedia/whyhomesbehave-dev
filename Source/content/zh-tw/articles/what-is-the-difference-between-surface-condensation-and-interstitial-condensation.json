@@ -23,7 +23,8 @@
     "S03",
     "S04",
     "S05",
-    "S06"
+    "S06",
+    "NISTIR-4821"
   ],
   "claims": [
     {
@@ -35,7 +36,11 @@
         "S06"
       ],
       "confidence": "high",
-      "claim_type": "physical_principle"
+      "claim_type": "physical_principle",
+      "text": "表面結露發生於可見的室內表面，當表面溫度低於或等於鄰近空氣露點溫度時出現；一般較容易被及時察覺並擦拭乾燥（U.S. EPA 建議受潮材料宜於 24–48 小時內乾透以抑制黴菌）。",
+      "risk_level": "GREEN",
+      "supports": "ISO 13788 及 EPA 的建築濕氣控制資料支持，表面結露取決於局部表面溫度與周圍空氣露點的關係；EPA 亦提供表面受潮與乾燥的一般指引。",
+      "limitations": "ISO 13788 提供簡化濕熱計算架構，EPA 指引則是通用住宅建議；個別表面仍須量測溫度與濕度。"
     },
     {
       "claim_id": "C02",
@@ -46,7 +51,11 @@
         "S05"
       ],
       "confidence": "high",
-      "claim_type": "building_physics"
+      "claim_type": "building_physics",
+      "text": "構造內結露（亦稱壁體內或屋頂構造內結露）發生於牆體、屋頂、樓板等多層圍護結構內部不可見的空腔或材料界面；由於難以目視發現且乾燥速度慢，若持續發生，可能導致保溫材受潮劣化、金屬件腐蝕、隱藏黴菌與木質構件腐朽。",
+      "risk_level": "GREEN",
+      "supports": "ISO 13788、EPA 及 WHO 的潮濕／黴菌資料支持，構造內部的隱蔽受潮可能不易察覺，若長期存在可能影響材料耐久與室內空氣品質。",
+      "limitations": "資料提供一般風險說明，不代表某個牆體空腔已經受潮或滋生黴菌；需現場檢查確認。"
     },
     {
       "claim_id": "C03",
@@ -56,17 +65,26 @@
         "S04"
       ],
       "confidence": "high",
-      "claim_type": "building_physics"
+      "claim_type": "building_physics",
+      "text": "在多數住宅案例中，經由牆體縫隙與穿孔處之「空氣滲漏（對流搬運）」進入構造內部的水氣量，往往遠大於單純透過完整建材之「水氣擴散（diffusion）」；因此氣密層連續性通常比單獨挑選防潮膜更為關鍵。",
+      "risk_level": "GREEN",
+      "supports": "EPA 的濕氣控制指南及 Building Science Corporation 的濕氣控制摘要說明，空氣滲漏可攜帶水分進入構造，而水氣擴散是不同的材料傳輸機制。",
+      "limitations": "兩種傳輸的相對比重受開孔大小、壓差、材料透濕性及氣候影響；不能將某一數量級差異套用於所有住宅。"
     },
     {
       "claim_id": "C04",
-      "statement": "構造內結露的長期風險取決於「受潮速率」與「乾燥潛能」的季節性平衡；在圍護結構兩側同時設置低透濕層（雙層防潮陷阱）或選用與當地氣候不匹配的防潮位置，可能把進入的水氣封死在牆體內。",
+      "statement": "空氣滲漏與傳導性熱橋是不同的水分與熱量傳輸機制；但窗牆接點等構造交界可能同時存在氣密不連續與保溫缺陷，因此需要分別評估空氣路徑及固體熱流路徑。",
       "source_ids": [
         "S02",
-        "S04"
+        "S04",
+        "NISTIR-4821"
       ],
       "confidence": "high",
-      "claim_type": "building_physics"
+      "claim_type": "building_physics",
+      "text": "空氣滲漏與傳導性熱橋是不同的水分與熱量傳輸機制；但窗牆接點等構造交界可能同時存在氣密不連續與保溫缺陷，因此需要分別評估空氣路徑及固體熱流路徑。",
+      "supports": "NISTIR 4821 將窗牆接點及其他構造交界列為可能同時存在空氣滲漏、氣密層不連續、保溫缺陷與熱橋的位置；EPA 與 Building Science Corporation 亦分別說明空氣滲漏攜帶水氣及固體熱橋的不同作用。",
+      "limitations": "NISTIR 4821 提供建築節點缺陷案例，不表示每個節點都具備所有缺陷；ISO 13788 的簡化方法不模擬空氣滲漏，不能用它量化兩種機制的疊加程度。",
+      "risk_level": "GREEN"
     },
     {
       "claim_id": "C05",
@@ -76,7 +94,11 @@
         "S03"
       ],
       "confidence": "high",
-      "claim_type": "standard_guideline"
+      "claim_type": "standard_guideline",
+      "text": "ISO 13788 提供的穩態 Glaser 計算方法可用於初步檢視構造層內的結露傾向，但因採用月平均穩態假設，忽略了毛細傳導、建材調濕緩衝、雨水滲入與空氣滲漏，故不可單憑簡易計算推定現場完全不會出現受潮風險。",
+      "risk_level": "GREEN",
+      "supports": "ISO 13788 與 ASHRAE Fundamentals 支持以簡化 Glaser 方法作為初步濕熱篩檢，並須注意其穩態與月平均假設。",
+      "limitations": "簡化模型沒有涵蓋所有動態濕熱現象，不能單憑計算結果宣稱實際構造完全不會受潮。"
     }
   ],
   "sources": [
@@ -84,7 +106,7 @@
       "source_id": "S01",
       "title": "ISO 13788 — Hygrothermal performance of building components and building elements",
       "publisher": "International Organization for Standardization (ISO)",
-      "url": "https://www.iso.org/",
+      "url": "https://www.iso.org/standard/51615.html",
       "source_type": "standard",
       "supports": "支持區分室內表面臨界濕度風險與構造內結露（Glaser 計算方法）之國際標準架構，以及該穩態模型在忽略毛細作用與氣流滲漏方面的已知限制。",
       "limitations": "ISO 13788 屬於簡化穩態計算標準，實際工程在複雜氣候（如冷暖季交替或高濕高雨地區）常需進一步搭配瞬態濕熱模擬（如熱濕耦合分析）與現場檢驗。",
@@ -93,11 +115,12 @@
         "C02",
         "C05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
-      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance (EPA 402-F-13053)",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
       "publisher": "U.S. Environmental Protection Agency (EPA)",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance",
       "source_type": "government",
@@ -109,7 +132,8 @@
         "C03",
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -122,13 +146,14 @@
       "claim_ids": [
         "C05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S04",
-      "title": "Building Science Digests — Moisture Control, Vapor Diffusion and Air Leakage",
-      "publisher": "Building Science Corporation (BSC)",
-      "url": "https://buildingscience.com/",
+      "title": "BSD-012: Moisture Control for New Residential Buildings",
+      "publisher": "Building Science Corporation",
+      "url": "https://buildingscience.com/documents/digests/bsd-012-moisture-control-for-new-residential-buildings",
       "source_type": "technical_institution",
       "supports": "支持建築科學實務中「空氣滲漏通常比純水氣擴散攜帶更多水氣」以及「避免雙側低透濕防潮陷阱、保留乾燥路徑」之核心原則。",
       "limitations": "BSC 技術摘要多根植於北美各氣候區建築經驗；鋼筋混凝土牆與輕型木構造牆在儲濕與乾燥行為上存在顯著差異，應用時需對應具體構造。",
@@ -136,7 +161,8 @@
         "C03",
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S05",
@@ -149,7 +175,8 @@
       "claim_ids": [
         "C02"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S06",
@@ -162,7 +189,19 @@
       "claim_ids": [
         "C01"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "NISTIR-4821",
+      "title": "NISTIR 4821: Envelope Design Guidelines for Federal Office Buildings: Thermal Integrity and Airtightness",
+      "publisher": "National Institute of Standards and Technology (NIST), U.S. Department of Commerce",
+      "source_type": "government",
+      "url": "https://www.wbdg.org/FFC/NIST/nist4821.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "NISTIR 4821 將窗牆接點、樓板牆面交界及牆屋頂接點列為可能出現空氣滲漏、氣密層中斷、保溫缺陷與熱橋的構造位置，並說明這些缺陷可能共同影響外殼熱濕性能。",
+      "limitations": "該指南以聯邦辦公建築設計與施工為背景，列出的是可能的構造缺陷案例；不能據此推定所有住宅牆體都存在這些問題。"
     }
   ],
   "content_blocks": [
@@ -289,12 +328,13 @@
       "type": "source_note",
       "source_ids": [
         "S02",
-        "S04"
+        "S04",
+        "NISTIR-4821"
       ],
       "claim_ids": [
         "C04"
       ],
-      "text": "乾燥潛能與雙層低透濕層風險概念引自 U.S. EPA 與 Building Science Corporation；具體牆體構造設計須符合當地氣候條件與專業規範。"
+      "text": "構造內部受潮、乾燥潛能及窗牆接點缺陷的說明參照 EPA、Building Science Corporation 與 NISTIR 4821；NISTIR 4821 指出構造交界可能同時存在氣密中斷、保溫缺陷及熱橋，但不代表每個節點都有全部缺陷。"
     },
     {
       "type": "heading",

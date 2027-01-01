@@ -27,7 +27,9 @@
         "S-CLIMATE-DOE-SUPPLEMENT",
         "S-CLIMATE-EPA"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源提供的依據包括：U.S. Department of Energy, Building America Program（Supplemental Humidity Control for Hot-Humid Climates）：說明在炎熱潮濕氣候，室外空氣水分可能增加室內潛熱負荷；提高隔熱與氣密不會消除室內活動產生的濕氣。；U.S. Environmental Protection Agency (EPA)（What are the Main Ways to Control Moisture in Your Home?）：說明室內水分來源、修復漏水、通風、除濕與冷表面凝結等居家濕氣控制原則。",
+      "limitations": "適用限制包括：U.S. Department of Energy, Building America Program（Supplemental Humidity Control for Hot-Humid Climates）：報告出版於 2008 年，適合作為濕氣負荷與通風原理參考，設備建議需依現行產品與當地氣候重新評估。；U.S. Environmental Protection Agency (EPA)（What are the Main Ways to Control Moisture in Your Home?）：提供一般居家濕氣管理原則，未針對特定住宅計算除濕容量或最佳通風量。。資料提供一般原理或技術指引，不能單獨替代特定房屋現場量測。"
     },
     {
       "claim_id": "C9-02",
@@ -36,7 +38,9 @@
         "S-CLIMATE-DOE-HVAC",
         "S-CLIMATE-DOE-SUPPLEMENT"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：U.S. Department of Energy (DOE), Home Innovation Research Labs（Advanced HVAC Humidity Control for Hot-Humid Climates）：說明炎熱潮濕氣候中，住宅顯熱冷房與除濕負荷可能不一致；空調能降低溫度，但未必能充分移除濕氣。；U.S. Department of Energy, Building America Program（Supplemental Humidity Control for Hot-Humid Climates）：說明在炎熱潮濕氣候，室外空氣水分可能增加室內潛熱負荷；提高隔熱與氣密不會消除室內活動產生的濕氣。",
+      "limitations": "適用限制包括：U.S. Department of Energy (DOE), Home Innovation Research Labs（Advanced HVAC Humidity Control for Hot-Humid Climates）：專案頁面描述特定研究與系統控制策略，不能推定所有空調設備都能透過相同設定達到相同除濕效果。；U.S. Department of Energy, Building America Program（Supplemental Humidity Control for Hot-Humid Climates）：報告出版於 2008 年，適合作為濕氣負荷與通風原理參考，設備建議需依現行產品與當地氣候重新評估。。資料提供一般原理或技術指引，不能單獨替代特定房屋現場量測。"
     },
     {
       "claim_id": "C9-03",
@@ -44,36 +48,44 @@
       "source_ids": [
         "S-CLIMATE-DOE-HVAC"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "引用來源提供的依據包括：U.S. Department of Energy (DOE), Home Innovation Research Labs（Advanced HVAC Humidity Control for Hot-Humid Climates）：說明炎熱潮濕氣候中，住宅顯熱冷房與除濕負荷可能不一致；空調能降低溫度，但未必能充分移除濕氣。",
+      "limitations": "適用限制包括：U.S. Department of Energy (DOE), Home Innovation Research Labs（Advanced HVAC Humidity Control for Hot-Humid Climates）：專案頁面描述特定研究與系統控制策略，不能推定所有空調設備都能透過相同設定達到相同除濕效果。。資料提供一般原理或技術指引，不能單獨替代特定房屋現場量測。"
     }
   ],
   "sources": [
     {
       "source_id": "S-CLIMATE-DOE-HVAC",
-      "title": "Advanced HVAC Humidity Control for Hot-Humid-Climates",
-      "publisher": "美國能源部（DOE）",
+      "title": "Advanced HVAC Humidity Control for Hot-Humid Climates",
+      "publisher": "U.S. Department of Energy (DOE), Home Innovation Research Labs",
       "url": "https://www.energy.gov/cmei/buildings/advanced-hvac-humidity-control-hot-humid-climates-0",
       "supports": "說明炎熱潮濕氣候中，住宅顯熱冷房與除濕負荷可能不一致；空調能降低溫度，但未必能充分移除濕氣。",
       "limitations": "專案頁面描述特定研究與系統控制策略，不能推定所有空調設備都能透過相同設定達到相同除濕效果。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": "2026-04-23",
+      "source_type": "government"
     },
     {
       "source_id": "S-CLIMATE-DOE-SUPPLEMENT",
       "title": "Supplemental Humidity Control for Hot-Humid Climates",
-      "publisher": "美國能源部 Building America 計畫",
+      "publisher": "U.S. Department of Energy, Building America Program",
       "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/supplemental_humidity.pdf",
       "supports": "說明在炎熱潮濕氣候，室外空氣水分可能增加室內潛熱負荷；提高隔熱與氣密不會消除室內活動產生的濕氣。",
       "limitations": "報告出版於 2008 年，適合作為濕氣負荷與通風原理參考，設備建議需依現行產品與當地氣候重新評估。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S-CLIMATE-EPA",
-      "title": "What are the main ways to control moisture in your home?",
-      "publisher": "美國環境保護署（EPA）",
-      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "title": "What are the Main Ways to Control Moisture in Your Home?",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-in-your-home",
       "supports": "說明室內水分來源、修復漏水、通風、除濕與冷表面凝結等居家濕氣控制原則。",
       "limitations": "提供一般居家濕氣管理原則，未針對特定住宅計算除濕容量或最佳通風量。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -87,7 +99,8 @@
         "S-CLIMATE-DOE-HVAC",
         "S-CLIMATE-DOE-SUPPLEMENT",
         "S-CLIMATE-EPA"
-      ]
+      ],
+      "text": "本段「為什麼潮濕氣候的房子需要不同策略？」參照U.S. Department of Energy (DOE), Home Innovation Research Labs、U.S. Department of Energy, Building America Program、U.S. Environmental Protection Agency (EPA)資料；來源涵蓋說明炎熱潮濕氣候中，住宅顯熱冷房與除濕負荷可能不一致；空調能降低溫度，但未必能充分移除濕氣。；說明在炎熱潮濕氣候，室外空氣水分可能增加室內潛熱負荷；提高隔熱與氣密不會消除室內活動產生的濕氣。。適用限制為專案頁面描述特定研究與系統控制策略，不能推定所有空調設備都能透過相同設定達到相同除濕效果。；報告出版於 2008 年，適合作為濕氣負荷與通風原理參考，設備建議需依現行產品與當地氣候重新評估。；個別住宅仍須依現場條件判斷。"
     },
     {
       "type": "heading",
@@ -104,7 +117,8 @@
       "source_ids": [
         "S-CLIMATE-DOE-SUPPLEMENT",
         "S-CLIMATE-EPA"
-      ]
+      ],
+      "text": "本段「為什麼潮濕氣候的濕氣負荷不同？」參照U.S. Department of Energy, Building America Program、U.S. Environmental Protection Agency (EPA)資料；來源涵蓋說明在炎熱潮濕氣候，室外空氣水分可能增加室內潛熱負荷；提高隔熱與氣密不會消除室內活動產生的濕氣。；說明室內水分來源、修復漏水、通風、除濕與冷表面凝結等居家濕氣控制原則。。適用限制為報告出版於 2008 年，適合作為濕氣負荷與通風原理參考，設備建議需依現行產品與當地氣候重新評估。；提供一般居家濕氣管理原則，未針對特定住宅計算除濕容量或最佳通風量。；個別住宅仍須依現場條件判斷。"
     },
     {
       "type": "heading",
@@ -120,7 +134,8 @@
       "type": "source_note",
       "source_ids": [
         "S-CLIMATE-DOE-HVAC"
-      ]
+      ],
+      "text": "本段「降溫不一定等於充分除濕」參照U.S. Department of Energy (DOE), Home Innovation Research Labs資料；來源涵蓋說明炎熱潮濕氣候中，住宅顯熱冷房與除濕負荷可能不一致；空調能降低溫度，但未必能充分移除濕氣。。適用限制為專案頁面描述特定研究與系統控制策略，不能推定所有空調設備都能透過相同設定達到相同除濕效果。；個別住宅仍須依現場條件判斷。"
     },
     {
       "type": "paragraph",
@@ -131,7 +146,8 @@
       "source_ids": [
         "S-CLIMATE-DOE-HVAC",
         "S-CLIMATE-DOE-SUPPLEMENT"
-      ]
+      ],
+      "text": "本段「降溫不一定等於充分除濕」參照U.S. Department of Energy (DOE), Home Innovation Research Labs、U.S. Department of Energy, Building America Program資料；來源涵蓋說明炎熱潮濕氣候中，住宅顯熱冷房與除濕負荷可能不一致；空調能降低溫度，但未必能充分移除濕氣。；說明在炎熱潮濕氣候，室外空氣水分可能增加室內潛熱負荷；提高隔熱與氣密不會消除室內活動產生的濕氣。。適用限制為專案頁面描述特定研究與系統控制策略，不能推定所有空調設備都能透過相同設定達到相同除濕效果。；報告出版於 2008 年，適合作為濕氣負荷與通風原理參考，設備建議需依現行產品與當地氣候重新評估。；個別住宅仍須依現場條件判斷。"
     },
     {
       "type": "heading",
@@ -147,7 +163,8 @@
         "評估空調是否能同時滿足顯熱冷房與潛熱除濕負荷，避免只靠降低設定溫度處理濕度。",
         "必要時評估獨立除濕設備或具較佳除濕控制的 HVAC 設計，但也要把能源消耗、排水與維護列入考量。",
         "監測室內相對濕度與冷表面凝結跡象，並依季節調整操作方式。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -155,19 +172,22 @@
         "S-CLIMATE-DOE-HVAC",
         "S-CLIMATE-DOE-SUPPLEMENT",
         "S-CLIMATE-EPA"
-      ]
+      ],
+      "text": "本段「潮濕氣候住宅可採取哪些策略？」參照U.S. Department of Energy (DOE), Home Innovation Research Labs、U.S. Department of Energy, Building America Program、U.S. Environmental Protection Agency (EPA)資料；來源涵蓋說明炎熱潮濕氣候中，住宅顯熱冷房與除濕負荷可能不一致；空調能降低溫度，但未必能充分移除濕氣。；說明在炎熱潮濕氣候，室外空氣水分可能增加室內潛熱負荷；提高隔熱與氣密不會消除室內活動產生的濕氣。。適用限制為專案頁面描述特定研究與系統控制策略，不能推定所有空調設備都能透過相同設定達到相同除濕效果。；報告出版於 2008 年，適合作為濕氣負荷與通風原理參考，設備建議需依現行產品與當地氣候重新評估。；個別住宅仍須依現場條件判斷。"
     },
     {
       "type": "callout",
       "tone": "note",
-      "text": "潮濕氣候的關鍵不是完全阻止通風，而是把受控換氣、污染源排除、冷房與除濕整合起來。具體做法仍需依當地室外濕度、建築外殼與設備能力調整。"
+      "text": "潮濕氣候的關鍵不是完全阻止通風，而是把受控換氣、污染源排除、冷房與除濕整合起來。具體做法仍需依當地室外濕度、建築外殼與設備能力調整。",
+      "title": "通風仍須考慮室外空氣的含濕量"
     },
     {
       "type": "source_note",
       "source_ids": [
         "S-CLIMATE-DOE-HVAC",
         "S-CLIMATE-EPA"
-      ]
+      ],
+      "text": "本段「潮濕氣候住宅可採取哪些策略？」參照U.S. Department of Energy (DOE), Home Innovation Research Labs、U.S. Environmental Protection Agency (EPA)資料；來源涵蓋說明炎熱潮濕氣候中，住宅顯熱冷房與除濕負荷可能不一致；空調能降低溫度，但未必能充分移除濕氣。；說明室內水分來源、修復漏水、通風、除濕與冷表面凝結等居家濕氣控制原則。。適用限制為專案頁面描述特定研究與系統控制策略，不能推定所有空調設備都能透過相同設定達到相同除濕效果。；提供一般居家濕氣管理原則，未針對特定住宅計算除濕容量或最佳通風量。；個別住宅仍須依現場條件判斷。"
     },
     {
       "type": "heading",
@@ -185,7 +205,8 @@
         "S-CLIMATE-DOE-HVAC",
         "S-CLIMATE-DOE-SUPPLEMENT",
         "S-CLIMATE-EPA"
-      ]
+      ],
+      "text": "本段「重點整理」參照U.S. Department of Energy (DOE), Home Innovation Research Labs、U.S. Department of Energy, Building America Program、U.S. Environmental Protection Agency (EPA)資料；來源涵蓋說明炎熱潮濕氣候中，住宅顯熱冷房與除濕負荷可能不一致；空調能降低溫度，但未必能充分移除濕氣。；說明在炎熱潮濕氣候，室外空氣水分可能增加室內潛熱負荷；提高隔熱與氣密不會消除室內活動產生的濕氣。。適用限制為專案頁面描述特定研究與系統控制策略，不能推定所有空調設備都能透過相同設定達到相同除濕效果。；報告出版於 2008 年，適合作為濕氣負荷與通風原理參考，設備建議需依現行產品與當地氣候重新評估。；個別住宅仍須依現場條件判斷。"
     }
   ],
   "related_articles": [
