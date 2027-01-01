@@ -1,0 +1,214 @@
+{
+  "content_id": "whb-moisture-zh-tw-002",
+  "locale": "ja",
+  "slug": "how-do-houseplants-affect-indoor-humidity",
+  "translation_of": "whb-moisture-zh-tw-002",
+  "topic_id": "moisture",
+  "seo_title": "観葉植物は室内湿度にどう影響する？蒸散・水やり・換気の関係｜住まいの現象研究室",
+  "meta_description": "室内植物は葉からの蒸散や鉢土からの蒸発によって水蒸気を放出します。住宅全体の湿度への影響は、植物の数、葉面積、水やり、温度、換気によって変わります。",
+  "h1": "室内植物は家の湿度にどのような影響を与える？",
+  "dek": "植物は水分を吸収するだけでなく、その一部を空気中へ放出します。影響の大きさは植物の規模と室内の換気条件によって変わります。",
+  "answer_first": "室内植物は、主に葉からの蒸散と鉢土や受け皿の水分の蒸発によって、周囲の空気の湿度を高める場合があります。水分の放出量は、植物の数、葉面積、室温、空気の湿度、水やりの量、換気によって変わります。換気のよい広い空間に少数の植物があるだけなら、住宅全体の湿度は大きく変わらないこともあります。一方、狭い部屋に多くの植物を集め、頻繁に水やりをし、換気が少ない場合は、局所的な影響が大きくなる可能性があります。",
+  "claim_ids": [
+    "WHB-MOI-002-C01",
+    "WHB-MOI-002-C02",
+    "WHB-MOI-002-C03",
+    "WHB-MOI-002-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-002-S01",
+    "WHB-MOI-002-S02",
+    "WHB-MOI-002-S03",
+    "WHB-MOI-002-S04"
+  ],
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-002-C01",
+      "text": "植物は葉からの蒸散によって周囲の空気へ水分を放出し、鉢土の表面からも水分が蒸発する場合があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S02"
+      ],
+      "supports": "University of Illinois ExtensionとNorth Carolina State Extensionは、植物の蒸散と鉢植え用培地表面からの蒸発を説明しており、植物と鉢土が室内の水蒸気源になり得ることを裏付けています。",
+      "limitations": "植物栽培の資料は、特定の室内空間における植物の水蒸気放出量を定量化していません。実際の増加量は植物の種類、葉面積、鉢土の湿り具合、温度、換気によって異なります。"
+    },
+    {
+      "claim_id": "WHB-MOI-002-C02",
+      "text": "蒸散速度は周囲の温度と相対湿度に左右され、一般に暖かく乾燥した空気ほど植物からの水分損失が大きくなります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-002-S02",
+        "WHB-MOI-002-S03"
+      ],
+      "supports": "North Carolina State Extensionは蒸散が環境温度や相対湿度などに左右されると説明し、Colorado State University Extensionも室内植物と温湿度の関係を扱っています。",
+      "limitations": "資料は植物生理と育成管理に焦点を当てており、すべての植物種や住宅条件に適用できる蒸散速度の公式を示していません。"
+    },
+    {
+      "claim_id": "WHB-MOI-002-C03",
+      "text": "植物を一か所に集めると、その周囲に局所的な高湿度の微環境が生じる場合がありますが、住宅全体の湿度が同じ割合で上がるとは限りません。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S04"
+      ],
+      "supports": "University of Illinois Extensionは室内植物を集めると局所的に湿度の高い微環境ができると説明しています。EPAも植物を室内水分源の一つに挙げており、局所湿度と住宅全体の湿度を区別する必要性を裏付けています。",
+      "limitations": "資料は植物を集めた場合の住宅全体の相対湿度変化を定量化しておらず、配置密度の比較実験も示していません。"
+    },
+    {
+      "claim_id": "WHB-MOI-002-C04",
+      "text": "室内植物や日常活動による水分は、換気やほかの水分除去経路とともに室内湿度へ影響します。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-002-S04"
+      ],
+      "supports": "EPAの住宅水分管理資料は植物を室内水分源の一つとして扱い、換気、空調、その他の水分管理策が室内湿度に影響すると説明しています。",
+      "limitations": "一般的な住宅向けの湿気対策であり、植物が入浴、調理、室内干しなどに比べてどの程度寄与するかを定量化していません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-002-S01",
+      "title": "Tips for moving houseplants indoors and overwinter care",
+      "publisher": "University of Illinois Extension",
+      "url": "https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care",
+      "supports": "植物は蒸散によって水分を失い、複数の室内植物を集めると局所的に湿度の高い微環境が生じる場合があると説明しています。",
+      "accessed_at": "2027-01-01",
+      "limitations": "室内植物の育成を主題とする資料であり、一般住宅における植物の全体湿度への一定の増加量は示していません。",
+      "source_type": "university_extension",
+      "published_at": "2022-09-09"
+    },
+    {
+      "source_id": "WHB-MOI-002-S02",
+      "title": "18. Plants Grown in Containers",
+      "publisher": "North Carolina State Extension",
+      "accessed_at": "2027-01-01",
+      "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers",
+      "supports": "蒸散は植物表面から水分が失われる過程であり、温度と相対湿度が蒸散速度に影響すると説明しています。",
+      "limitations": "植物の栽培・管理用の資料であり、特定の部屋において一時間当たりどれほど水蒸気が増えるかを算出するものではありません。",
+      "source_type": "university_extension",
+      "published_at": "2022-02-01"
+    },
+    {
+      "source_id": "WHB-MOI-002-S03",
+      "title": "1317 – Houseplants: Temperature & Humidity",
+      "publisher": "Colorado State University Extension, PlantTalk Colorado",
+      "accessed_at": "2027-01-01",
+      "url": "https://planttalk.colostate.edu/topics/houseplants/1317-houseplants-temperature-humidity/",
+      "supports": "植物は葉の気孔を通じて水分を放出し、低湿度や空気の流れが蒸散と植物の水分需要に影響すると説明しています。",
+      "limitations": "植物生理と育成管理に焦点を当てており、住宅全体の換気や空間容積は評価していません。",
+      "source_type": "university_extension",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-002-S04",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "accessed_at": "2027-01-01",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "supports": "植物を室内の余分な水分源の一つとして挙げ、換気と室内湿度管理の重要性を説明しています。",
+      "limitations": "室内湿気の管理に関する資料であり、鉢一つや植物種ごとの水蒸気放出量は定量化していません。",
+      "source_type": "government_agency",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "室内植物も部屋の水分循環に関わっています。根から吸収した水分の一部は葉から空気中へ放出され、この過程を蒸散と呼びます。また、水やりの後に鉢土の表面に残った水分も蒸発します。そのため、葉の周囲や植物を集めた場所では湿度が高くなる場合があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S02"
+      ],
+      "text": "University of Illinois ExtensionとNorth Carolina State Extensionは植物の蒸散と鉢土からの蒸発を説明しており、植物が室内空気へ水分を放出する仕組みを裏付けています。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "transpiration-and-evaporation",
+      "text": "植物はどのように水分を室内空気へ運ぶのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "蒸散は水やりの量だけで決まるわけではありません。水分は根から植物に取り込まれ、植物体内を移動し、葉の表面にある小さな開口部から周囲の空気へ放出されます。鉢土、受け皿、露出した湿った培地からも水分が直接蒸発します。そのため、水やり後に受け皿へ長時間水がたまっていると、葉だけでなく鉢周辺も室内水分源になります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S02",
+        "WHB-MOI-002-S03"
+      ],
+      "text": "IllinoisとColorado Stateの植物栽培資料は、温度、相対湿度、空気の流れが蒸散に及ぼす影響を説明しています。これらは住宅の湿度を実測した資料ではありません。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-changes-moisture-output",
+      "text": "植物の数だけが決定要因ではない"
+    },
+    {
+      "type": "list",
+      "items": [
+        "葉と株の大きさ：葉面積が大きい植物ほど蒸散する表面が多い場合がありますが、水分放出量は植物種や生育状態にも左右されます。",
+        "温度と空気湿度：暖かく乾燥した環境では一般に蒸散が増えます。周囲の空気がすでに湿っていると、植物からの水分損失は遅くなる場合があります。",
+        "水やりと鉢土：水やりの量、培地の含水量、鉢の排水性、受け皿に残る水が、蒸発できる水分量を左右します。",
+        "換気と部屋の広さ：小さな部屋に植物を集めると局所的に水蒸気がたまりやすくなります。換気や除湿はその一部を取り除きます。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S02",
+        "WHB-MOI-002-S03",
+        "WHB-MOI-002-S04"
+      ],
+      "text": "North Carolina State、Colorado State Extension、EPAの資料は、植物が水分を放出することと、実際の室内湿度が部屋の容積、植物の数、換気によって変わることを裏付けています。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "local-humidity-vs-whole-home",
+      "text": "局所的な湿度上昇は、住宅全体の湿気を意味しない"
+    },
+    {
+      "type": "paragraph",
+      "text": "複数の鉢植えを一か所に集めると、植物の周囲に湿度の高い微環境が生じる場合があります。ただし、その局所的な影響は部屋の容積、ドアや窓の状態、空調、換気量によって変わります。少数の植物を広く換気されたリビングに置くだけなら、住宅全体の平均相対湿度は大きく変わらないこともあります。すでに結露やカビ臭がある場合は、建物への水の侵入、浴室、調理、室内干しなど、ほかの水分源も確認してください。原因を植物だけに限定すべきではありません。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S01",
+        "WHB-MOI-002-S04"
+      ],
+      "text": "Illinois ExtensionとEPAは、植物や日常活動が室内水分源になること、換気などの水分管理策と合わせて考える必要があることを説明しています。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "植物の近くと部屋の中央の湿度差を観察し、水やりの時刻を記録すると、鉢の数だけから影響を推測するよりも状況を把握しやすくなります。",
+      "title": "補足"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-002-S02",
+        "WHB-MOI-002-S04"
+      ],
+      "text": "EPAおよび大学の普及資料は、本文で説明した水分源と室内湿度管理の原則を裏付けていますが、個々の住宅の実際の湿度変化を算出するものではありません。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-stay-damp-after-dehumidifying",
+    "why-can-laundry-in-a-closed-room-raise-humidity-quickly",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}
