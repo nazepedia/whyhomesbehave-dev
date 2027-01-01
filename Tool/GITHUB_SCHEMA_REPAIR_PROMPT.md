@@ -59,7 +59,7 @@
 
 **優先選擇 A：建立 GitHub 新分支並 push。** 若目前 GitHub 工具具備該 Repo 的寫入權限：
 
-- 從 Repo 目前預設分支建立新分支，分支名稱建議：`ai/schema-repair-20270101-135556`
+- 從 Repo 目前預設分支建立新分支，分支名稱建議：`ai/schema-repair-20270101-142456`
 - 只將本批已修復的文章 JSON，以及必要的修復摘要檔放入新分支。
 - 不得直接 commit／push 到預設分支，不得直接修改 main/master 或其他預設分支。
 - commit message 建議：`fix: repair zh-TW article schema issues`
@@ -97,387 +97,6 @@
 
 ```json
 [
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-new-window-still-show-condensation.json",
-    "issue_count": 21,
-    "issue_codes": [
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_RISK_LEVEL_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-room-with-many-windows-feel-colder.json",
-    "issue_count": 21,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_LIST_STYLE_INVALID",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-skylight-collect-more-condensation.json",
-    "issue_count": 21,
-    "issue_codes": [
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_RISK_LEVEL_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-an-unvented-bathroom-stay-humid-longer.json",
-    "issue_count": 21,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_LIST_STYLE_INVALID",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-indoor-air-temperature-affect-window-condensation.json",
-    "issue_count": 20,
-    "issue_codes": [
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_RISK_LEVEL_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/what-is-the-difference-between-conduction-convection-and-radiation-in-a-house.json",
-    "issue_count": 20,
-    "issue_codes": [
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_PUBLISHER_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/what-is-the-role-of-a-fresh-air-intake-in-a-house.json",
-    "issue_count": 20,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_LIST_STYLE_INVALID",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/what-is-thermal-mass-and-how-does-it-affect-a-house.json",
-    "issue_count": 20,
-    "issue_codes": [
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_PUBLISHER_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-a-dehumidifier-affect-window-condensation.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-a-heat-recovery-ventilator-affect-condensation.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-a-thermal-camera-reveal-heat-loss.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_LIST_STYLE_INVALID",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-exterior-insulation-change-interior-condensation-risk.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-solar-gain-through-windows-affect-room-temperature.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_LIST_STYLE_INVALID",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_PUBLISHER_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/what-is-interstitial-condensation-in-a-wall.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/what-is-the-difference-between-a-vented-and-unvented-attic.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_LIST_STYLE_INVALID",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_PUBLISHER_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/what-role-does-air-movement-play-in-reducing-condensation.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-basement-with-carpet-feel-damper.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_LIST_STYLE_INVALID",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_LIST_STYLE_INVALID",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-house-with-a-wood-stove-have-uneven-heating.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_LIST_STYLE_INVALID",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-house-with-good-insulation-still-feel-cold.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_LIST_STYLE_INVALID",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_PUBLISHER_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-leaky-roof-and-attic-moisture-be-confused.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_LIST_STYLE_INVALID",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-new-construction-house-have-more-window-condensation.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-window-sill-collect-water-from-condensation.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-an-upstairs-bedroom-be-hotter-at-night.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_LIST_STYLE_INVALID",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_PUBLISHER_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-laundry-in-a-closed-room-raise-humidity-quickly.json",
-    "issue_count": 19,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_LIST_STYLE_INVALID",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-a-decentralized-ventilation-system-work.json",
-    "issue_count": 18,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-a-whole-house-dehumidifier-differ-from-a-portable-one.json",
-    "issue_count": 18,
-    "issue_codes": [
-      "BLOCK_CALLOUT_TITLE_MISSING",
-      "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_SOURCE_TYPE_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-wind-affect-heat-loss-from-a-house.json",
-    "issue_count": 18,
-    "issue_codes": [
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_PUBLISHER_MISSING"
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/what-is-the-role-of-air-sealing-in-heat-control.json",
-    "issue_count": 18,
-    "issue_codes": [
-      "CLAIM_LIMITATIONS_MISSING",
-      "CLAIM_SUPPORTS_MISSING",
-      "SOURCE_PUBLISHED_AT_INVALID",
-      "SOURCE_PUBLISHER_MISSING"
-    ],
-    "structural_errors": []
-  },
   {
     "path": "Source/content/zh-tw/articles/what-is-the-role-of-ventilation-in-moisture-control.json",
     "issue_count": 18,
@@ -979,13 +598,22 @@
 ```json
 [
   {
-    "path": "Source/content/zh-tw/articles/why-can-a-new-window-still-show-condensation.json",
-    "filename": "why-can-a-new-window-still-show-condensation.json",
-    "local_sha256_reference_only": "21c886d16374cebe5c82ed35f2247dd124a15ff269616e3a757591f98e91b71d",
-    "content_id": "whb-cond-03-09",
-    "slug": "why-can-a-new-window-still-show-condensation",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-new-window-still-show-condensation.json",
+    "path": "Source/content/zh-tw/articles/what-is-the-role-of-ventilation-in-moisture-control.json",
+    "filename": "what-is-the-role-of-ventilation-in-moisture-control.json",
+    "local_sha256_reference_only": "6ebf1bb03b396eaa2db43fa5a2ac8d196e32459a4fbee69e13f43daa013e48de",
+    "content_id": "what-is-the-role-of-ventilation-in-moisture-control",
+    "slug": "what-is-the-role-of-ventilation-in-moisture-control",
+    "english_counterpart_path": "Source/content/en-us/articles/what-is-the-role-of-ventilation-in-moisture-control.json",
     "issues": [
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[0].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[0].published_at",
@@ -994,6 +622,15 @@
         "id": "S01",
         "index": 0,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[1].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
       },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
@@ -1005,6 +642,15 @@
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
       {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[2].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[2].published_at",
         "severity": "error",
@@ -1014,6 +660,15 @@
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
       {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[3].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[3].published_at",
         "severity": "error",
@@ -1021,33 +676,6 @@
         "id": "S04",
         "index": 3,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[4].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S05",
-        "index": 4,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[5].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S06",
-        "index": 5,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_RISK_LEVEL_MISSING",
-        "field_path": "claims[0].risk_level",
-        "severity": "error",
-        "message": "Claim risk_level缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 risk_level，不可虛構資訊。"
       },
       {
         "code": "CLAIM_SUPPORTS_MISSING",
@@ -1068,15 +696,6 @@
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
       {
-        "code": "CLAIM_RISK_LEVEL_MISSING",
-        "field_path": "claims[1].risk_level",
-        "severity": "error",
-        "message": "Claim risk_level缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 risk_level，不可虛構資訊。"
-      },
-      {
         "code": "CLAIM_SUPPORTS_MISSING",
         "field_path": "claims[1].supports",
         "severity": "error",
@@ -1095,15 +714,6 @@
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
       {
-        "code": "CLAIM_RISK_LEVEL_MISSING",
-        "field_path": "claims[2].risk_level",
-        "severity": "error",
-        "message": "Claim risk_level缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 risk_level，不可虛構資訊。"
-      },
-      {
         "code": "CLAIM_SUPPORTS_MISSING",
         "field_path": "claims[2].supports",
         "severity": "error",
@@ -1120,15 +730,6 @@
         "id": "C03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_RISK_LEVEL_MISSING",
-        "field_path": "claims[3].risk_level",
-        "severity": "error",
-        "message": "Claim risk_level缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 risk_level，不可虛構資訊。"
       },
       {
         "code": "CLAIM_SUPPORTS_MISSING",
@@ -1147,235 +748,894 @@
         "id": "C04",
         "index": 3,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_RISK_LEVEL_MISSING",
-        "field_path": "claims[4].risk_level",
-        "severity": "error",
-        "message": "Claim risk_level缺漏或不是非空字串。",
-        "id": "C05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 risk_level，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[4].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[4].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-room-with-many-windows-feel-colder.json",
-    "filename": "why-can-a-room-with-many-windows-feel-colder.json",
-    "local_sha256_reference_only": "58a5760f5144611e36bca9abec20bb74fe2fee0d50ad7cd67c2bc5531eb5adbe",
-    "content_id": "why-can-a-room-with-many-windows-feel-colder",
-    "slug": "why-can-a-room-with-many-windows-feel-colder",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-room-with-many-windows-feel-colder.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-WINDOW-ASHRAE",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-WINDOW-ASHRAE",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-WINDOW-DOE",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-WINDOW-DOE",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[2].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-WINDOW-HEAT",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-WINDOW-HEAT",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C5-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C5-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C5-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C5-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C5-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C5-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[1].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[4].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[7].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 7,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[9].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 9,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
       },
       {
         "code": "BLOCK_LIST_STYLE_INVALID",
-        "field_path": "content_blocks[11].style",
+        "field_path": "content_blocks[12].style",
         "severity": "error",
         "message": "list.style 只能是 unordered 或 ordered。",
-        "index": 11,
+        "index": 12,
         "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
       },
       {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[12].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
         "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[13].title",
+        "field_path": "content_blocks[14].title",
         "severity": "error",
         "message": "callout title缺漏或不是非空字串。",
-        "index": 13,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[14].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
         "index": 14,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[17].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 17,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
       }
     ],
     "structural_errors": []
   },
   {
-    "path": "Source/content/zh-tw/articles/why-can-a-skylight-collect-more-condensation.json",
-    "filename": "why-can-a-skylight-collect-more-condensation.json",
-    "local_sha256_reference_only": "f31f1ef0b309edcc94a7852e261f1058c6a0fbc372cc66a52cc0b501fe6551d1",
-    "content_id": "whb-cond-03-03",
-    "slug": "why-can-a-skylight-collect-more-condensation",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-skylight-collect-more-condensation.json",
+    "path": "Source/content/zh-tw/articles/why-can-a-basement-stay-cool-in-summer.json",
+    "filename": "why-can-a-basement-stay-cool-in-summer.json",
+    "local_sha256_reference_only": "5c0e085e37808ee8db548e6c2ca4153c40481d34139f5a668fc81d4cf88be8bb",
+    "content_id": "whb-why-can-a-basement-stay-cool-in-summer",
+    "slug": "why-can-a-basement-stay-cool-in-summer",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-basement-stay-cool-in-summer.json",
+    "issues": [
+      {
+        "code": "SOURCE_PUBLISHER_MISSING",
+        "field_path": "sources[0].publisher",
+        "severity": "error",
+        "message": "來源出版者缺漏或不是非空字串。",
+        "id": "SRC-01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "SRC-01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHER_MISSING",
+        "field_path": "sources[1].publisher",
+        "severity": "error",
+        "message": "來源出版者缺漏或不是非空字串。",
+        "id": "SRC-02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "SRC-02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHER_MISSING",
+        "field_path": "sources[2].publisher",
+        "severity": "error",
+        "message": "來源出版者缺漏或不是非空字串。",
+        "id": "SRC-03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "SRC-03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHER_MISSING",
+        "field_path": "sources[3].publisher",
+        "severity": "error",
+        "message": "來源出版者缺漏或不是非空字串。",
+        "id": "SRC-04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[3].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "SRC-04",
+        "index": 3,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[3].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[3].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[4].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-05",
+        "index": 4,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[4].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-05",
+        "index": 4,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-a-closed-attic-hatch-cause-heat-problems.json",
+    "filename": "why-can-a-closed-attic-hatch-cause-heat-problems.json",
+    "local_sha256_reference_only": "679bea2eb41dd29c6122d1baf61cc6c8b17ebca803d31ed990ca57d25dfa6a73",
+    "content_id": "whb-why-can-a-closed-attic-hatch-cause-heat-problems",
+    "slug": "why-can-a-closed-attic-hatch-cause-heat-problems",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-closed-attic-hatch-cause-heat-problems.json",
+    "issues": [
+      {
+        "code": "SOURCE_PUBLISHER_MISSING",
+        "field_path": "sources[0].publisher",
+        "severity": "error",
+        "message": "來源出版者缺漏或不是非空字串。",
+        "id": "SRC-01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "SRC-01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHER_MISSING",
+        "field_path": "sources[1].publisher",
+        "severity": "error",
+        "message": "來源出版者缺漏或不是非空字串。",
+        "id": "SRC-02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "SRC-02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHER_MISSING",
+        "field_path": "sources[2].publisher",
+        "severity": "error",
+        "message": "來源出版者缺漏或不是非空字串。",
+        "id": "SRC-03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "SRC-03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHER_MISSING",
+        "field_path": "sources[3].publisher",
+        "severity": "error",
+        "message": "來源出版者缺漏或不是非空字串。",
+        "id": "SRC-04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[3].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "SRC-04",
+        "index": 3,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[3].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[3].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[4].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-05",
+        "index": 4,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[4].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-05",
+        "index": 4,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-a-duct-in-an-unconditioned-space-lose-heat.json",
+    "filename": "why-can-a-duct-in-an-unconditioned-space-lose-heat.json",
+    "local_sha256_reference_only": "46628b2ff4797fb94486ec44ffe1d614c90556cc4a1893913ea7150c990c5fd1",
+    "content_id": "whb-why-can-a-duct-in-an-unconditioned-space-lose-heat",
+    "slug": "why-can-a-duct-in-an-unconditioned-space-lose-heat",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-duct-in-an-unconditioned-space-lose-heat.json",
+    "issues": [
+      {
+        "code": "SOURCE_PUBLISHER_MISSING",
+        "field_path": "sources[0].publisher",
+        "severity": "error",
+        "message": "來源出版者缺漏或不是非空字串。",
+        "id": "SRC-01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "SRC-01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHER_MISSING",
+        "field_path": "sources[1].publisher",
+        "severity": "error",
+        "message": "來源出版者缺漏或不是非空字串。",
+        "id": "SRC-02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "SRC-02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHER_MISSING",
+        "field_path": "sources[2].publisher",
+        "severity": "error",
+        "message": "來源出版者缺漏或不是非空字串。",
+        "id": "SRC-03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "SRC-03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHER_MISSING",
+        "field_path": "sources[3].publisher",
+        "severity": "error",
+        "message": "來源出版者缺漏或不是非空字串。",
+        "id": "SRC-04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[3].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "SRC-04",
+        "index": 3,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[3].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[3].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[4].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CLM-05",
+        "index": 4,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[4].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CLM-05",
+        "index": 4,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low.json",
+    "filename": "why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low.json",
+    "local_sha256_reference_only": "43b54c52527b3663e6072ab18c1a62f6a927974699f91d69550134ae3ffe412d",
+    "content_id": "why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low",
+    "slug": "why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low.json",
+    "issues": [
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[0].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[1].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[2].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[3].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[3].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S04",
+        "index": 3,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[3].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[3].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[12].style",
+        "severity": "error",
+        "message": "list.style 只能是 unordered 或 ordered。",
+        "index": 12,
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
+      },
+      {
+        "code": "BLOCK_CALLOUT_TITLE_MISSING",
+        "field_path": "content_blocks[14].title",
+        "severity": "error",
+        "message": "callout title缺漏或不是非空字串。",
+        "index": 14,
+        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-a-wet-basement-wall-dry-slowly.json",
+    "filename": "why-can-a-wet-basement-wall-dry-slowly.json",
+    "local_sha256_reference_only": "17eb2dbe2e66eefadb9823cc57207f0cfccd483334e4b9ee7739bfa9313f8df6",
+    "content_id": "why-can-a-wet-basement-wall-dry-slowly",
+    "slug": "why-can-a-wet-basement-wall-dry-slowly",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-wet-basement-wall-dry-slowly.json",
+    "issues": [
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[0].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[1].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[2].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[3].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[3].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S04",
+        "index": 3,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[3].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[3].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[12].style",
+        "severity": "error",
+        "message": "list.style 只能是 unordered 或 ordered。",
+        "index": 12,
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
+      },
+      {
+        "code": "BLOCK_CALLOUT_TITLE_MISSING",
+        "field_path": "content_blocks[14].title",
+        "severity": "error",
+        "message": "callout title缺漏或不是非空字串。",
+        "index": 14,
+        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-a-closet-door-show-condensation.json",
+    "filename": "why-can-a-closet-door-show-condensation.json",
+    "local_sha256_reference_only": "ee7cf15398cb03ece7ac28806c3e9c8044c6b9fd82d7d9a18468ab7b2d90cc20",
+    "content_id": "whb-cond-03-07",
+    "slug": "why-can-a-closet-door-show-condensation",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-closet-door-show-condensation.json",
     "issues": [
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
@@ -1420,15 +1680,6 @@
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
         "id": "S05",
         "index": 4,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[5].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S06",
-        "index": 5,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
       {
@@ -1538,51 +1789,24 @@
         "id": "C04",
         "index": 3,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_RISK_LEVEL_MISSING",
-        "field_path": "claims[4].risk_level",
-        "severity": "error",
-        "message": "Claim risk_level缺漏或不是非空字串。",
-        "id": "C05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 risk_level，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[4].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[4].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       }
     ],
     "structural_errors": []
   },
   {
-    "path": "Source/content/zh-tw/articles/why-can-an-unvented-bathroom-stay-humid-longer.json",
-    "filename": "why-can-an-unvented-bathroom-stay-humid-longer.json",
-    "local_sha256_reference_only": "3692cf9ef6e23d5a011725ca8e92b0ad528463b2d766e39a7e09a2297e4d1c15",
-    "content_id": "whb-moisture-zh-tw-009",
-    "slug": "why-can-an-unvented-bathroom-stay-humid-longer",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-an-unvented-bathroom-stay-humid-longer.json",
+    "path": "Source/content/zh-tw/articles/why-can-a-basement-floor-feel-cold-and-damp.json",
+    "filename": "why-can-a-basement-floor-feel-cold-and-damp.json",
+    "local_sha256_reference_only": "66cfcff48a7b15e1f1abb7c552893a1dcb2114304d3e58a5a8bbbd1fc605cecc",
+    "content_id": "why-can-a-basement-floor-feel-cold-and-damp",
+    "slug": "why-can-a-basement-floor-feel-cold-and-damp",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-basement-floor-feel-cold-and-damp.json",
     "issues": [
       {
         "code": "SOURCE_SOURCE_TYPE_MISSING",
         "field_path": "sources[0].source_type",
         "severity": "error",
         "message": "來源類型缺漏或不是非空字串。",
-        "id": "WHB-MOI-009-S01",
+        "id": "S01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
       },
@@ -1591,7 +1815,7 @@
         "field_path": "sources[0].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "WHB-MOI-009-S01",
+        "id": "S01",
         "index": 0,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
@@ -1600,7 +1824,7 @@
         "field_path": "sources[1].source_type",
         "severity": "error",
         "message": "來源類型缺漏或不是非空字串。",
-        "id": "WHB-MOI-009-S02",
+        "id": "S02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
       },
@@ -1609,7 +1833,7 @@
         "field_path": "sources[1].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "WHB-MOI-009-S02",
+        "id": "S02",
         "index": 1,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
@@ -1618,7 +1842,7 @@
         "field_path": "sources[2].source_type",
         "severity": "error",
         "message": "來源類型缺漏或不是非空字串。",
-        "id": "WHB-MOI-009-S03",
+        "id": "S03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
       },
@@ -1627,7 +1851,7 @@
         "field_path": "sources[2].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "WHB-MOI-009-S03",
+        "id": "S03",
         "index": 2,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
@@ -1636,7 +1860,7 @@
         "field_path": "claims[0].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-009-C01",
+        "id": "C01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -1645,7 +1869,7 @@
         "field_path": "claims[0].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-009-C01",
+        "id": "C01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
@@ -1654,7 +1878,7 @@
         "field_path": "claims[1].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-009-C02",
+        "id": "C02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -1663,7 +1887,7 @@
         "field_path": "claims[1].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-009-C02",
+        "id": "C02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
@@ -1672,7 +1896,7 @@
         "field_path": "claims[2].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-009-C03",
+        "id": "C03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -1681,7 +1905,7 @@
         "field_path": "claims[2].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-009-C03",
+        "id": "C03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
@@ -1690,7 +1914,7 @@
         "field_path": "claims[3].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-009-C04",
+        "id": "C04",
         "index": 3,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -1699,33 +1923,9 @@
         "field_path": "claims[3].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-009-C04",
+        "id": "C04",
         "index": 3,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[1].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[4].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[7].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 7,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
       },
       {
         "code": "BLOCK_LIST_STYLE_INVALID",
@@ -1736,12 +1936,604 @@
         "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
       },
       {
+        "code": "BLOCK_CALLOUT_TITLE_MISSING",
+        "field_path": "content_blocks[11].title",
+        "severity": "error",
+        "message": "callout title缺漏或不是非空字串。",
+        "index": 11,
+        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-a-car-windshield-fog-from-the-inside.json",
+    "filename": "why-can-a-car-windshield-fog-from-the-inside.json",
+    "local_sha256_reference_only": "758854ae103bbbdec4e2b82eee3cf84903078298531c2be78af42a4c29c6febc",
+    "content_id": "why-can-a-car-windshield-fog-from-the-inside",
+    "slug": "why-can-a-car-windshield-fog-from-the-inside",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-car-windshield-fog-from-the-inside.json",
+    "issues": [
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[0].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[1].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[2].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
         "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[10].text",
+        "field_path": "content_blocks[2].text",
         "severity": "error",
         "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 10,
+        "index": 2,
         "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
+        "field_path": "content_blocks[5].text",
+        "severity": "error",
+        "message": "source_note 文字缺漏或不是非空字串。",
+        "index": 5,
+        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
+        "field_path": "content_blocks[8].text",
+        "severity": "error",
+        "message": "source_note 文字缺漏或不是非空字串。",
+        "index": 8,
+        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_CALLOUT_TITLE_MISSING",
+        "field_path": "content_blocks[9].title",
+        "severity": "error",
+        "message": "callout title缺漏或不是非空字串。",
+        "index": 9,
+        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-a-single-pane-window-show-more-condensation.json",
+    "filename": "why-can-a-single-pane-window-show-more-condensation.json",
+    "local_sha256_reference_only": "636c4d21006e55ccc20be76061edff52a6758dbe154c4483502fa49dfa375009",
+    "content_id": "why-can-a-single-pane-window-show-more-condensation",
+    "slug": "why-can-a-single-pane-window-show-more-condensation",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-single-pane-window-show-more-condensation.json",
+    "issues": [
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[0].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[1].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[2].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
+        "field_path": "content_blocks[2].text",
+        "severity": "error",
+        "message": "source_note 文字缺漏或不是非空字串。",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
+        "field_path": "content_blocks[5].text",
+        "severity": "error",
+        "message": "source_note 文字缺漏或不是非空字串。",
+        "index": 5,
+        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
+        "field_path": "content_blocks[8].text",
+        "severity": "error",
+        "message": "source_note 文字缺漏或不是非空字串。",
+        "index": 8,
+        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_CALLOUT_TITLE_MISSING",
+        "field_path": "content_blocks[9].title",
+        "severity": "error",
+        "message": "callout title缺漏或不是非空字串。",
+        "index": 9,
+        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-indoor-air-quality-and-humidity-be-linked.json",
+    "filename": "why-can-indoor-air-quality-and-humidity-be-linked.json",
+    "local_sha256_reference_only": "30c983cd8554c4724e1db35da3ed0a4bcbd56179edb1146c6e01cbc6f4fd40f9",
+    "content_id": "why-can-indoor-air-quality-and-humidity-be-linked",
+    "slug": "why-can-indoor-air-quality-and-humidity-be-linked",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-indoor-air-quality-and-humidity-be-linked.json",
+    "issues": [
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[0].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[1].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[2].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[3].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[3].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[12].style",
+        "severity": "error",
+        "message": "list.style 只能是 unordered 或 ordered。",
+        "index": 12,
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
+      },
+      {
+        "code": "BLOCK_CALLOUT_TITLE_MISSING",
+        "field_path": "content_blocks[14].title",
+        "severity": "error",
+        "message": "callout title缺漏或不是非空字串。",
+        "index": 14,
+        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/how-does-relative-humidity-change-with-temperature.json",
+    "filename": "how-does-relative-humidity-change-with-temperature.json",
+    "local_sha256_reference_only": "dd45459d5fdc130b93786ae9ca5e42bd56ba6a9a537bc96a9daf4a2ba80b9ce8",
+    "content_id": "how-does-relative-humidity-change-with-temperature",
+    "slug": "how-does-relative-humidity-change-with-temperature",
+    "english_counterpart_path": "Source/content/en-us/articles/how-does-relative-humidity-change-with-temperature.json",
+    "issues": [
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[0].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[1].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[2].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[3].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[3].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
       {
         "code": "BLOCK_CALLOUT_TITLE_MISSING",
@@ -1750,25 +2542,553 @@
         "message": "callout title缺漏或不是非空字串。",
         "index": 11,
         "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[12].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
       }
     ],
     "structural_errors": []
   },
   {
-    "path": "Source/content/zh-tw/articles/how-does-indoor-air-temperature-affect-window-condensation.json",
-    "filename": "how-does-indoor-air-temperature-affect-window-condensation.json",
-    "local_sha256_reference_only": "4ec75e2ed2cabe11bf127d2a48273458bcc4160b59114e0958661b68f8935b32",
-    "content_id": "whb-cond-03-10",
-    "slug": "how-does-indoor-air-temperature-affect-window-condensation",
-    "english_counterpart_path": "Source/content/en-us/articles/how-does-indoor-air-temperature-affect-window-condensation.json",
+    "path": "Source/content/zh-tw/articles/what-is-vapor-diffusion-through-concrete.json",
+    "filename": "what-is-vapor-diffusion-through-concrete.json",
+    "local_sha256_reference_only": "17bc1efac6cca01e683e0083c2c5072972b08faf4c88cfea0aa63a0f298451b4",
+    "content_id": "what-is-vapor-diffusion-through-concrete",
+    "slug": "what-is-vapor-diffusion-through-concrete",
+    "english_counterpart_path": "Source/content/en-us/articles/what-is-vapor-diffusion-through-concrete.json",
+    "issues": [
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[0].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[1].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[2].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[3].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[3].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_CALLOUT_TITLE_MISSING",
+        "field_path": "content_blocks[11].title",
+        "severity": "error",
+        "message": "callout title缺漏或不是非空字串。",
+        "index": 11,
+        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/how-does-a-sump-pump-affect-basement-moisture.json",
+    "filename": "how-does-a-sump-pump-affect-basement-moisture.json",
+    "local_sha256_reference_only": "c1cbdc56d5dfad7bc98951ebd3ba077cb66d68067f7f3f67978dfc9153a5df61",
+    "content_id": "how-does-a-sump-pump-affect-basement-moisture",
+    "slug": "how-does-a-sump-pump-affect-basement-moisture",
+    "english_counterpart_path": "Source/content/en-us/articles/how-does-a-sump-pump-affect-basement-moisture.json",
+    "issues": [
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[0].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[1].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[2].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[3].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[3].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C04",
+        "index": 3,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/what-happens-when-humid-air-meets-a-cold-duct.json",
+    "filename": "what-happens-when-humid-air-meets-a-cold-duct.json",
+    "local_sha256_reference_only": "3709fd715d08cd42cb0e1a6b84e04d1da1d3ad10e6f5fe0461c99f286478423f",
+    "content_id": "what-happens-when-humid-air-meets-a-cold-duct",
+    "slug": "what-happens-when-humid-air-meets-a-cold-duct",
+    "english_counterpart_path": "Source/content/en-us/articles/what-happens-when-humid-air-meets-a-cold-duct.json",
+    "issues": [
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[0].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[1].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[2].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_CALLOUT_TITLE_MISSING",
+        "field_path": "content_blocks[11].title",
+        "severity": "error",
+        "message": "callout title缺漏或不是非空字串。",
+        "index": 11,
+        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-a-portable-dehumidifier-ice-up.json",
+    "filename": "why-can-a-portable-dehumidifier-ice-up.json",
+    "local_sha256_reference_only": "514201f26602e834bcf8780b36022d4693c5b78221e1ee27b6b048da79d001cd",
+    "content_id": "why-can-a-portable-dehumidifier-ice-up",
+    "slug": "why-can-a-portable-dehumidifier-ice-up",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-portable-dehumidifier-ice-up.json",
+    "issues": [
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[0].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[1].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_SOURCE_TYPE_MISSING",
+        "field_path": "sources[2].source_type",
+        "severity": "error",
+        "message": "來源類型缺漏或不是非空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[9].style",
+        "severity": "error",
+        "message": "list.style 只能是 unordered 或 ordered。",
+        "index": 9,
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-a-radiant-floor-system-feel-different-from-forced-air.json",
+    "filename": "why-can-a-radiant-floor-system-feel-different-from-forced-air.json",
+    "local_sha256_reference_only": "eec62d54feba2e32d2fd5b8e522026ed373f27aca63a2db5084f9682721f37f0",
+    "content_id": "why-can-a-radiant-floor-system-feel-different-from-forced-air",
+    "slug": "why-can-a-radiant-floor-system-feel-different-from-forced-air",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-radiant-floor-system-feel-different-from-forced-air.json",
     "issues": [
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
@@ -1798,38 +3118,11 @@
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
       {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[3].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S04",
-        "index": 3,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[4].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S05",
-        "index": 4,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_RISK_LEVEL_MISSING",
-        "field_path": "claims[0].risk_level",
-        "severity": "error",
-        "message": "Claim risk_level缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 risk_level，不可虛構資訊。"
-      },
-      {
         "code": "CLAIM_SUPPORTS_MISSING",
         "field_path": "claims[0].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C01",
+        "id": "CL01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -1838,25 +3131,16 @@
         "field_path": "claims[0].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C01",
+        "id": "CL01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_RISK_LEVEL_MISSING",
-        "field_path": "claims[1].risk_level",
-        "severity": "error",
-        "message": "Claim risk_level缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 risk_level，不可虛構資訊。"
       },
       {
         "code": "CLAIM_SUPPORTS_MISSING",
         "field_path": "claims[1].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C02",
+        "id": "CL02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -1865,25 +3149,16 @@
         "field_path": "claims[1].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C02",
+        "id": "CL02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_RISK_LEVEL_MISSING",
-        "field_path": "claims[2].risk_level",
-        "severity": "error",
-        "message": "Claim risk_level缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 risk_level，不可虛構資訊。"
       },
       {
         "code": "CLAIM_SUPPORTS_MISSING",
         "field_path": "claims[2].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C03",
+        "id": "CL03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -1892,25 +3167,16 @@
         "field_path": "claims[2].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C03",
+        "id": "CL03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_RISK_LEVEL_MISSING",
-        "field_path": "claims[3].risk_level",
-        "severity": "error",
-        "message": "Claim risk_level缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 risk_level，不可虛構資訊。"
       },
       {
         "code": "CLAIM_SUPPORTS_MISSING",
         "field_path": "claims[3].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C04",
+        "id": "CL04",
         "index": 3,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -1919,136 +3185,54 @@
         "field_path": "claims[3].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C04",
+        "id": "CL04",
         "index": 3,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
       {
-        "code": "CLAIM_RISK_LEVEL_MISSING",
-        "field_path": "claims[4].risk_level",
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[10].style",
         "severity": "error",
-        "message": "Claim risk_level缺漏或不是非空字串。",
-        "id": "C05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 risk_level，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[4].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[4].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+        "message": "list.style 只能是 unordered 或 ordered。",
+        "index": 10,
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
       }
     ],
     "structural_errors": []
   },
   {
-    "path": "Source/content/zh-tw/articles/what-is-the-difference-between-conduction-convection-and-radiation-in-a-house.json",
-    "filename": "what-is-the-difference-between-conduction-convection-and-radiation-in-a-house.json",
-    "local_sha256_reference_only": "50f646b0f56161336bb979cf995ee6dcc0846e100e07cc2d93d49105f4f2c515",
-    "content_id": "whb-b06-02",
-    "slug": "what-is-the-difference-between-conduction-convection-and-radiation-in-a-house",
-    "english_counterpart_path": "Source/content/en-us/articles/what-is-the-difference-between-conduction-convection-and-radiation-in-a-house.json",
+    "path": "Source/content/zh-tw/articles/why-can-a-closed-crawl-space-still-have-moisture-issues.json",
+    "filename": "why-can-a-closed-crawl-space-still-have-moisture-issues.json",
+    "local_sha256_reference_only": "ed212f3aad0ac621b750eff2da5cc6e42a68e5edd560d92a212cc43b644cc564",
+    "content_id": "WHB-ZHTW-009-009",
+    "slug": "why-can-a-closed-crawl-space-still-have-moisture-issues",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-closed-crawl-space-still-have-moisture-issues.json",
     "issues": [
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[0].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "src-ashrae-fundamentals",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[0].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "src-ashrae-fundamentals",
+        "id": "S01",
         "index": 0,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[1].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "src-doe-energysaver-insulation",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
       },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[1].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "src-doe-energysaver-insulation",
+        "id": "S02",
         "index": 1,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[2].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "src-ashrae-55",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
       },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[2].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "src-ashrae-55",
+        "id": "S03",
         "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[3].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "src-ornl-envelope",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[3].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "src-ornl-envelope",
-        "index": 3,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[4].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "src-abri-building-physics",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[4].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "src-abri-building-physics",
-        "index": 4,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
       {
@@ -2056,7 +3240,7 @@
         "field_path": "claims[0].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "clm-b06-02-01",
+        "id": "C01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -2065,7 +3249,7 @@
         "field_path": "claims[0].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "clm-b06-02-01",
+        "id": "C01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
@@ -2074,7 +3258,7 @@
         "field_path": "claims[1].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "clm-b06-02-02",
+        "id": "C02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -2083,7 +3267,7 @@
         "field_path": "claims[1].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "clm-b06-02-02",
+        "id": "C02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
@@ -2092,7 +3276,7 @@
         "field_path": "claims[2].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "clm-b06-02-03",
+        "id": "C03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -2101,91 +3285,62 @@
         "field_path": "claims[2].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "clm-b06-02-03",
+        "id": "C03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
       {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[3].style",
         "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "clm-b06-02-04",
+        "message": "list.style 只能是 unordered 或 ordered。",
         "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
       },
       {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[12].style",
         "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "clm-b06-02-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[4].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "clm-b06-02-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[4].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "clm-b06-02-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+        "message": "list.style 只能是 unordered 或 ordered。",
+        "index": 12,
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
       }
     ],
     "structural_errors": []
   },
   {
-    "path": "Source/content/zh-tw/articles/what-is-the-role-of-a-fresh-air-intake-in-a-house.json",
-    "filename": "what-is-the-role-of-a-fresh-air-intake-in-a-house.json",
-    "local_sha256_reference_only": "c2350b75acba12059d3d085f4fbb71052fee2a26c062904332ac6716ea77ca25",
-    "content_id": "what-is-the-role-of-a-fresh-air-intake-in-a-house",
-    "slug": "what-is-the-role-of-a-fresh-air-intake-in-a-house",
-    "english_counterpart_path": "Source/content/en-us/articles/what-is-the-role-of-a-fresh-air-intake-in-a-house.json",
+    "path": "Source/content/zh-tw/articles/how-does-a-heat-pump-interact-with-house-airflow.json",
+    "filename": "how-does-a-heat-pump-interact-with-house-airflow.json",
+    "local_sha256_reference_only": "559a7a8496d9df2908514d29b721a7c07259c51c85ecc25255d4d0181d6e3bdd",
+    "content_id": "how-does-a-heat-pump-interact-with-house-airflow",
+    "slug": "how-does-a-heat-pump-interact-with-house-airflow",
+    "english_counterpart_path": "Source/content/en-us/articles/how-does-a-heat-pump-interact-with-house-airflow.json",
     "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-FRESH-EPA-ENTER",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[0].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-FRESH-EPA-ENTER",
+        "id": "S01",
         "index": 0,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-FRESH-EPA-REMODEL",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
       },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[1].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-FRESH-EPA-REMODEL",
+        "id": "S02",
         "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
       {
@@ -2193,7 +3348,7 @@
         "field_path": "claims[0].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C6-01",
+        "id": "CL01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -2202,7 +3357,7 @@
         "field_path": "claims[0].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C6-01",
+        "id": "CL01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
@@ -2211,7 +3366,7 @@
         "field_path": "claims[1].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C6-02",
+        "id": "CL02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -2220,7 +3375,7 @@
         "field_path": "claims[1].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C6-02",
+        "id": "CL02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
@@ -2229,7 +3384,7 @@
         "field_path": "claims[2].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C6-03",
+        "id": "CL03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -2238,49 +3393,9 @@
         "field_path": "claims[2].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C6-03",
+        "id": "CL03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[1].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[4].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[7].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 7,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[9].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 9,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[12].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
       },
       {
         "code": "BLOCK_LIST_STYLE_INVALID",
@@ -2289,250 +3404,18 @@
         "message": "list.style 只能是 unordered 或 ordered。",
         "index": 13,
         "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[14].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 14,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[15].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 15,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[16].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 16,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[19].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 19,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
       }
     ],
     "structural_errors": []
   },
   {
-    "path": "Source/content/zh-tw/articles/what-is-thermal-mass-and-how-does-it-affect-a-house.json",
-    "filename": "what-is-thermal-mass-and-how-does-it-affect-a-house.json",
-    "local_sha256_reference_only": "d56538c3768947e486cd931e094ba0b42be2eabe00d744b0126f63033a6d6a38",
-    "content_id": "whb-b06-10",
-    "slug": "what-is-thermal-mass-and-how-does-it-affect-a-house",
-    "english_counterpart_path": "Source/content/en-us/articles/what-is-thermal-mass-and-how-does-it-affect-a-house.json",
+    "path": "Source/content/zh-tw/articles/how-does-a-vapor-retarder-on-the-wrong-side-cause-problems.json",
+    "filename": "how-does-a-vapor-retarder-on-the-wrong-side-cause-problems.json",
+    "local_sha256_reference_only": "ad93509283c7312f2d5098a024745d6c0cd19e3b6d809b74fa4b6f1bb40e19f1",
+    "content_id": "WHB-ZHTW-009-006",
+    "slug": "how-does-a-vapor-retarder-on-the-wrong-side-cause-problems",
+    "english_counterpart_path": "Source/content/en-us/articles/how-does-a-vapor-retarder-on-the-wrong-side-cause-problems.json",
     "issues": [
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[0].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "src-ashrae-fundamentals",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "src-ashrae-fundamentals",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[1].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "src-doe-energysaver-thermal-mass",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "src-doe-energysaver-thermal-mass",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[2].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "src-ornl-envelope",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "src-ornl-envelope",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[3].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "src-bsc-pressures-airflow",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[3].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "src-bsc-pressures-airflow",
-        "index": 3,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[4].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "src-abri-building-physics",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[4].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "src-abri-building-physics",
-        "index": 4,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "clm-b06-10-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "clm-b06-10-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "clm-b06-10-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "clm-b06-10-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "clm-b06-10-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "clm-b06-10-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "clm-b06-10-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "clm-b06-10-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[4].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "clm-b06-10-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[4].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "clm-b06-10-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-a-dehumidifier-affect-window-condensation.json",
-    "filename": "how-does-a-dehumidifier-affect-window-condensation.json",
-    "local_sha256_reference_only": "23194306e808ba567bcce6aac22dc43776563dee5415e5e866ed8b6e4fb54fe8",
-    "content_id": "how-does-a-dehumidifier-affect-window-condensation",
-    "slug": "how-does-a-dehumidifier-affect-window-condensation",
-    "english_counterpart_path": "Source/content/en-us/articles/how-does-a-dehumidifier-affect-window-condensation.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[0].published_at",
@@ -2543,15 +3426,6 @@
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
       {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[1].published_at",
         "severity": "error",
@@ -2559,15 +3433,6 @@
         "id": "S02",
         "index": 1,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[2].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
       },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
@@ -2631,3041 +3496,6 @@
         "id": "C03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[2].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[5].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 5,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[8].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 8,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[11].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 11,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[12].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-a-heat-recovery-ventilator-affect-condensation.json",
-    "filename": "how-does-a-heat-recovery-ventilator-affect-condensation.json",
-    "local_sha256_reference_only": "dc5d95d52e91f250bd7a4c7db01960b0fe99a7590822865f133894a62c68b6ac",
-    "content_id": "how-does-a-heat-recovery-ventilator-affect-condensation",
-    "slug": "how-does-a-heat-recovery-ventilator-affect-condensation",
-    "english_counterpart_path": "Source/content/en-us/articles/how-does-a-heat-recovery-ventilator-affect-condensation.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[2].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[2].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[5].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 5,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[8].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 8,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[11].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 11,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[12].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-a-thermal-camera-reveal-heat-loss.json",
-    "filename": "how-does-a-thermal-camera-reveal-heat-loss.json",
-    "local_sha256_reference_only": "9b13539f026b4939436796b23e41fa393a551b781a43174d4509fc917754739d",
-    "content_id": "how-does-a-thermal-camera-reveal-heat-loss",
-    "slug": "how-does-a-thermal-camera-reveal-heat-loss",
-    "english_counterpart_path": "Source/content/en-us/articles/how-does-a-thermal-camera-reveal-heat-loss.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-THERM-DOE",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-THERM-DOE",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-THERM-NREL",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-THERM-NREL",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C4-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C4-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C4-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C4-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C4-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C4-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[1].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[4].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[7].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 7,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[9].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 9,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_LIST_STYLE_INVALID",
-        "field_path": "content_blocks[11].style",
-        "severity": "error",
-        "message": "list.style 只能是 unordered 或 ordered。",
-        "index": 11,
-        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[12].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[13].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 13,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[14].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 14,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[17].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 17,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-exterior-insulation-change-interior-condensation-risk.json",
-    "filename": "how-does-exterior-insulation-change-interior-condensation-risk.json",
-    "local_sha256_reference_only": "803d21bc5058b8e960c18ab896ebac97775b9978ef8b30a67cee4ff2f519ca65",
-    "content_id": "how-does-exterior-insulation-change-interior-condensation-risk",
-    "slug": "how-does-exterior-insulation-change-interior-condensation-risk",
-    "english_counterpart_path": "Source/content/en-us/articles/how-does-exterior-insulation-change-interior-condensation-risk.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[2].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[2].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[5].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 5,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[8].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 8,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[11].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 11,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[12].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/how-does-solar-gain-through-windows-affect-room-temperature.json",
-    "filename": "how-does-solar-gain-through-windows-affect-room-temperature.json",
-    "local_sha256_reference_only": "b8defbd205b9b00e24dfa80b2a019f1f1e90eee050d1453dc20afbe992368107",
-    "content_id": "whb-how-does-solar-gain-through-windows-affect-room-temperature",
-    "slug": "how-does-solar-gain-through-windows-affect-room-temperature",
-    "english_counterpart_path": "Source/content/en-us/articles/how-does-solar-gain-through-windows-affect-room-temperature.json",
-    "issues": [
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[0].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[1].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[2].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-03",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[3].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[3].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-04",
-        "index": 3,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[4].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[4].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_LIST_STYLE_INVALID",
-        "field_path": "content_blocks[2].style",
-        "severity": "error",
-        "message": "list.style 只能是 unordered 或 ordered。",
-        "index": 2,
-        "current_value": "bullet",
-        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/what-is-interstitial-condensation-in-a-wall.json",
-    "filename": "what-is-interstitial-condensation-in-a-wall.json",
-    "local_sha256_reference_only": "b9858288b7c2a809254cd1d8218c3eaaa1ea75ae056a59fba07695af8d73be15",
-    "content_id": "what-is-interstitial-condensation-in-a-wall",
-    "slug": "what-is-interstitial-condensation-in-a-wall",
-    "english_counterpart_path": "Source/content/en-us/articles/what-is-interstitial-condensation-in-a-wall.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[2].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[2].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[5].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 5,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[8].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 8,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[11].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 11,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[12].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/what-is-the-difference-between-a-vented-and-unvented-attic.json",
-    "filename": "what-is-the-difference-between-a-vented-and-unvented-attic.json",
-    "local_sha256_reference_only": "c3b3fc6af9df621c139fe2c7a7718625c27b3a9eab6a448d5acbbeb850eda805",
-    "content_id": "whb-what-is-the-difference-between-a-vented-and-unvented-attic",
-    "slug": "what-is-the-difference-between-a-vented-and-unvented-attic",
-    "english_counterpart_path": "Source/content/en-us/articles/what-is-the-difference-between-a-vented-and-unvented-attic.json",
-    "issues": [
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[0].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[1].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[2].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-03",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[3].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[3].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-04",
-        "index": 3,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[4].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[4].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_LIST_STYLE_INVALID",
-        "field_path": "content_blocks[2].style",
-        "severity": "error",
-        "message": "list.style 只能是 unordered 或 ordered。",
-        "index": 2,
-        "current_value": "bullet",
-        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/what-role-does-air-movement-play-in-reducing-condensation.json",
-    "filename": "what-role-does-air-movement-play-in-reducing-condensation.json",
-    "local_sha256_reference_only": "622452b64db5d8c101d5e0a294675c30e0d1bab7984ed9294953ef24ca2e0383",
-    "content_id": "what-role-does-air-movement-play-in-reducing-condensation",
-    "slug": "what-role-does-air-movement-play-in-reducing-condensation",
-    "english_counterpart_path": "Source/content/en-us/articles/what-role-does-air-movement-play-in-reducing-condensation.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[2].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[2].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[5].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 5,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[8].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 8,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[11].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 11,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[12].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-basement-with-carpet-feel-damper.json",
-    "filename": "why-can-a-basement-with-carpet-feel-damper.json",
-    "local_sha256_reference_only": "b8523dae0ae7adca61bf9353a80a811cc7dfdf0137fe7052b89a1043e98bb474",
-    "content_id": "why-can-a-basement-with-carpet-feel-damper",
-    "slug": "why-can-a-basement-with-carpet-feel-damper",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-basement-with-carpet-feel-damper.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-CARPET-EPA-REMODEL",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-CARPET-EPA-REMODEL",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-CARPET-EPA-MOLD",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-CARPET-EPA-MOLD",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C3-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C3-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C3-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C3-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C3-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C3-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[1].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[4].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[7].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 7,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[9].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 9,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_LIST_STYLE_INVALID",
-        "field_path": "content_blocks[11].style",
-        "severity": "error",
-        "message": "list.style 只能是 unordered 或 ordered。",
-        "index": 11,
-        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[12].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[13].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 13,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[14].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 14,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[17].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 17,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture.json",
-    "filename": "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture.json",
-    "local_sha256_reference_only": "6bfac0ebcb104475658523b137e0db6c5b60a4105ffaf2eee6b748cbd170f101",
-    "content_id": "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture",
-    "slug": "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[2].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[2].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[5].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 5,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[8].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 8,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[11].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 11,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[12].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp.json",
-    "filename": "why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp.json",
-    "local_sha256_reference_only": "391ea4679ce7226ed57ab1c1fda207b0c17046122a3e5560c83524dfeb6d8e0a",
-    "content_id": "whb-moisture-zh-tw-003",
-    "slug": "why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "WHB-MOI-003-S01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "WHB-MOI-003-S01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "WHB-MOI-003-S02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "WHB-MOI-003-S02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-003-C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-003-C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-003-C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-003-C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-003-C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-003-C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-003-C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-003-C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[1].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[4].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_LIST_STYLE_INVALID",
-        "field_path": "content_blocks[6].style",
-        "severity": "error",
-        "message": "list.style 只能是 unordered 或 ordered。",
-        "index": 6,
-        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[7].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 7,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[10].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 10,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[11].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 11,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[12].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-house-with-a-wood-stove-have-uneven-heating.json",
-    "filename": "why-can-a-house-with-a-wood-stove-have-uneven-heating.json",
-    "local_sha256_reference_only": "ce966913b9755f60a759035edb72a8fbe3a361fb48ed90c98a23b50e49de99c1",
-    "content_id": "why-can-a-house-with-a-wood-stove-have-uneven-heating",
-    "slug": "why-can-a-house-with-a-wood-stove-have-uneven-heating",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-house-with-a-wood-stove-have-uneven-heating.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-WOOD-ASHRAE",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-WOOD-ASHRAE",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-WOOD-CMHC",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-WOOD-CMHC",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C1-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C1-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C1-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C1-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C1-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C1-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[1].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[4].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[7].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 7,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[9].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 9,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_LIST_STYLE_INVALID",
-        "field_path": "content_blocks[11].style",
-        "severity": "error",
-        "message": "list.style 只能是 unordered 或 ordered。",
-        "index": 11,
-        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[12].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[13].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 13,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[14].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 14,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[17].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 17,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-house-with-good-insulation-still-feel-cold.json",
-    "filename": "why-can-a-house-with-good-insulation-still-feel-cold.json",
-    "local_sha256_reference_only": "72b2c19c7dfa40607dbc048d76d3b3cbe5ec041879de8ec0591f407f2600e95a",
-    "content_id": "whb-why-can-a-house-with-good-insulation-still-feel-cold",
-    "slug": "why-can-a-house-with-good-insulation-still-feel-cold",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-house-with-good-insulation-still-feel-cold.json",
-    "issues": [
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[0].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[1].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[2].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-03",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[3].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[3].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-04",
-        "index": 3,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[4].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[4].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_LIST_STYLE_INVALID",
-        "field_path": "content_blocks[5].style",
-        "severity": "error",
-        "message": "list.style 只能是 unordered 或 ordered。",
-        "index": 5,
-        "current_value": "bullet",
-        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-leaky-roof-and-attic-moisture-be-confused.json",
-    "filename": "why-can-a-leaky-roof-and-attic-moisture-be-confused.json",
-    "local_sha256_reference_only": "c7a986127ac55394577a2423fed83d353fdfb0dd1cc88f5d1f8b03ae923520a4",
-    "content_id": "why-can-a-leaky-roof-and-attic-moisture-be-confused",
-    "slug": "why-can-a-leaky-roof-and-attic-moisture-be-confused",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-leaky-roof-and-attic-moisture-be-confused.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-ATTIC-DOE",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-ATTIC-DOE",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-ATTIC-EPA",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-ATTIC-EPA",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C7-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C7-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C7-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C7-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C7-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C7-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[1].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[4].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[6].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 6,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[9].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 9,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_LIST_STYLE_INVALID",
-        "field_path": "content_blocks[11].style",
-        "severity": "error",
-        "message": "list.style 只能是 unordered 或 ordered。",
-        "index": 11,
-        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[12].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[13].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 13,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[14].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 14,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[17].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 17,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-new-construction-house-have-more-window-condensation.json",
-    "filename": "why-can-a-new-construction-house-have-more-window-condensation.json",
-    "local_sha256_reference_only": "6b96f67a9491aef2f7bf38cbb22c5cec2be577404366be2e34c6c490c2ffebc2",
-    "content_id": "why-can-a-new-construction-house-have-more-window-condensation",
-    "slug": "why-can-a-new-construction-house-have-more-window-condensation",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-new-construction-house-have-more-window-condensation.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[2].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[2].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[5].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 5,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[8].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 8,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[11].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 11,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[12].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-a-window-sill-collect-water-from-condensation.json",
-    "filename": "why-can-a-window-sill-collect-water-from-condensation.json",
-    "local_sha256_reference_only": "2d1bd26e79374b91ca8ad36182c8d325b921bb20ec74c6ccf5d820ce2157b2bf",
-    "content_id": "why-can-a-window-sill-collect-water-from-condensation",
-    "slug": "why-can-a-window-sill-collect-water-from-condensation",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-window-sill-collect-water-from-condensation.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[2].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S03",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[2].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[5].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 5,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[8].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 8,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[11].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 11,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[12].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-an-upstairs-bedroom-be-hotter-at-night.json",
-    "filename": "why-can-an-upstairs-bedroom-be-hotter-at-night.json",
-    "local_sha256_reference_only": "003ecf61715d3aad7ebf19938bb05726632d0a52a26405fb3f0a74228bafe760",
-    "content_id": "whb-why-can-an-upstairs-bedroom-be-hotter-at-night",
-    "slug": "why-can-an-upstairs-bedroom-be-hotter-at-night",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-an-upstairs-bedroom-be-hotter-at-night.json",
-    "issues": [
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[0].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[1].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[2].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-03",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[3].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[3].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-04",
-        "index": 3,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[4].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[4].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_LIST_STYLE_INVALID",
-        "field_path": "content_blocks[14].style",
-        "severity": "error",
-        "message": "list.style 只能是 unordered 或 ordered。",
-        "index": 14,
-        "current_value": "bullet",
-        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/why-can-laundry-in-a-closed-room-raise-humidity-quickly.json",
-    "filename": "why-can-laundry-in-a-closed-room-raise-humidity-quickly.json",
-    "local_sha256_reference_only": "f1b7da0aab81a7cfade66f429f9b26d11f823ecc15af4c5f43d0aa7f4dfac3a2",
-    "content_id": "whb-moisture-zh-tw-007",
-    "slug": "why-can-laundry-in-a-closed-room-raise-humidity-quickly",
-    "english_counterpart_path": "Source/content/en-us/articles/why-can-laundry-in-a-closed-room-raise-humidity-quickly.json",
-    "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "WHB-MOI-007-S01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "WHB-MOI-007-S01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "WHB-MOI-007-S02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "WHB-MOI-007-S02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[2].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "WHB-MOI-007-S03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "WHB-MOI-007-S03",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-007-C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-007-C01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-007-C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-007-C02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-007-C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-007-C03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[1].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[4].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[7].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 7,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
       },
       {
         "code": "BLOCK_LIST_STYLE_INVALID",
@@ -5674,76 +3504,43 @@
         "message": "list.style 只能是 unordered 或 ordered。",
         "index": 9,
         "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[10].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 10,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[11].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 11,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[12].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
       }
     ],
     "structural_errors": []
   },
   {
-    "path": "Source/content/zh-tw/articles/how-does-a-decentralized-ventilation-system-work.json",
-    "filename": "how-does-a-decentralized-ventilation-system-work.json",
-    "local_sha256_reference_only": "7a30b42b8c2a7529e96c985651405cc5dad25dae687100e137d0426de69d3526",
-    "content_id": "how-does-a-decentralized-ventilation-system-work",
-    "slug": "how-does-a-decentralized-ventilation-system-work",
-    "english_counterpart_path": "Source/content/en-us/articles/how-does-a-decentralized-ventilation-system-work.json",
+    "path": "Source/content/zh-tw/articles/how-does-air-leakage-at-electrical-outlets-affect-comfort.json",
+    "filename": "how-does-air-leakage-at-electrical-outlets-affect-comfort.json",
+    "local_sha256_reference_only": "5e6f0848004793f3578764f34d67e8c5a041fb8745776c6d3e582318d08e1f9e",
+    "content_id": "WHB-ZHTW-009-010",
+    "slug": "how-does-air-leakage-at-electrical-outlets-affect-comfort",
+    "english_counterpart_path": "Source/content/en-us/articles/how-does-air-leakage-at-electrical-outlets-affect-comfort.json",
     "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-VENT-ASHRAE-RECOVERY",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[0].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-VENT-ASHRAE-RECOVERY",
+        "id": "S01",
         "index": 0,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "S-VENT-ASHRAE-LOCAL",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
       },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[1].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "S-VENT-ASHRAE-LOCAL",
+        "id": "S02",
         "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
       {
@@ -5751,7 +3548,7 @@
         "field_path": "claims[0].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C8-01",
+        "id": "C01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -5760,7 +3557,7 @@
         "field_path": "claims[0].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C8-01",
+        "id": "C01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
@@ -5769,7 +3566,7 @@
         "field_path": "claims[1].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C8-02",
+        "id": "C02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -5778,7 +3575,7 @@
         "field_path": "claims[1].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C8-02",
+        "id": "C02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
@@ -5787,7 +3584,7 @@
         "field_path": "claims[2].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "C8-03",
+        "id": "C03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -5796,119 +3593,154 @@
         "field_path": "claims[2].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "C8-03",
+        "id": "C03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
       {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[1].text",
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[12].style",
         "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
+        "message": "list.style 只能是 unordered 或 ordered。",
+        "index": 12,
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/what-is-the-effect-of-a-kitchen-range-hood-on-house-pressure.json",
+    "filename": "what-is-the-effect-of-a-kitchen-range-hood-on-house-pressure.json",
+    "local_sha256_reference_only": "0b3d04090356ad36c0f22140d5f85984820cd74003d903d48b12ee7ab4408149",
+    "content_id": "WHB-ZHTW-009-004",
+    "slug": "what-is-the-effect-of-a-kitchen-range-hood-on-house-pressure",
+    "english_counterpart_path": "Source/content/en-us/articles/what-is-the-effect-of-a-kitchen-range-hood-on-house-pressure.json",
+    "issues": [
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
         "index": 1,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
       {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[4].text",
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
         "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
       {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[7].text",
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
         "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 7,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
       {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[9].text",
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
         "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[9].style",
+        "severity": "error",
+        "message": "list.style 只能是 unordered 或 ordered。",
         "index": 9,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[12].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 12,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[13].title",
-        "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
-        "index": 13,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[14].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 14,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
-      },
-      {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[17].text",
-        "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 17,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
       }
     ],
     "structural_errors": []
   },
   {
-    "path": "Source/content/zh-tw/articles/how-does-a-whole-house-dehumidifier-differ-from-a-portable-one.json",
-    "filename": "how-does-a-whole-house-dehumidifier-differ-from-a-portable-one.json",
-    "local_sha256_reference_only": "3fa524fbd344d0c6bc7aa26623f58b41b896b1d26f59dd151f268274c3338dfa",
-    "content_id": "whb-moisture-zh-tw-006",
-    "slug": "how-does-a-whole-house-dehumidifier-differ-from-a-portable-one",
-    "english_counterpart_path": "Source/content/en-us/articles/how-does-a-whole-house-dehumidifier-differ-from-a-portable-one.json",
+    "path": "Source/content/zh-tw/articles/what-is-the-role-of-a-whole-house-fan.json",
+    "filename": "what-is-the-role-of-a-whole-house-fan.json",
+    "local_sha256_reference_only": "4dd4a0df0f1c52a49fdc0e5700fc8128ef86b7ceb971882a469fbfd46dcd87b3",
+    "content_id": "what-is-the-role-of-a-whole-house-fan",
+    "slug": "what-is-the-role-of-a-whole-house-fan",
+    "english_counterpart_path": "Source/content/en-us/articles/what-is-the-role-of-a-whole-house-fan.json",
     "issues": [
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[0].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "WHB-MOI-006-S01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
-      },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[0].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "WHB-MOI-006-S01",
+        "id": "S01",
         "index": 0,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_SOURCE_TYPE_MISSING",
-        "field_path": "sources[1].source_type",
-        "severity": "error",
-        "message": "來源類型缺漏或不是非空字串。",
-        "id": "WHB-MOI-006-S02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 source_type，不可虛構資訊。"
       },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[1].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "WHB-MOI-006-S02",
+        "id": "S02",
         "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
       {
@@ -5916,7 +3748,7 @@
         "field_path": "claims[0].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-006-C01",
+        "id": "CL01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -5925,7 +3757,7 @@
         "field_path": "claims[0].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-006-C01",
+        "id": "CL01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
@@ -5934,7 +3766,7 @@
         "field_path": "claims[1].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-006-C02",
+        "id": "CL02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -5943,7 +3775,7 @@
         "field_path": "claims[1].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-006-C02",
+        "id": "CL02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
@@ -5952,7 +3784,7 @@
         "field_path": "claims[2].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-006-C03",
+        "id": "CL03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -5961,157 +3793,645 @@
         "field_path": "claims[2].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-006-C03",
+        "id": "CL03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
       {
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[6].style",
+        "severity": "error",
+        "message": "list.style 只能是 unordered 或 ordered。",
+        "index": 6,
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/what-is-the-role-of-soffit-vents-in-attic-ventilation.json",
+    "filename": "what-is-the-role-of-soffit-vents-in-attic-ventilation.json",
+    "local_sha256_reference_only": "440d800246845af2b6053ef49c9e98d3667678a340a074794821db0ba425950c",
+    "content_id": "WHB-ZHTW-009-008",
+    "slug": "what-is-the-role-of-soffit-vents-in-attic-ventilation",
+    "english_counterpart_path": "Source/content/en-us/articles/what-is-the-role-of-soffit-vents-in-attic-ventilation.json",
+    "issues": [
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
         "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
+        "field_path": "claims[0].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-006-C04",
-        "index": 3,
+        "id": "C01",
+        "index": 0,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
       {
         "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
+        "field_path": "claims[0].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "WHB-MOI-006-C04",
-        "index": 3,
+        "id": "C01",
+        "index": 0,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
       {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[1].text",
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
         "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
         "index": 1,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
       {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[4].text",
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
         "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
       {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[7].text",
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
         "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 7,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
       {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[10].text",
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
         "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
-        "index": 10,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
       {
-        "code": "BLOCK_CALLOUT_TITLE_MISSING",
-        "field_path": "content_blocks[11].title",
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[11].style",
         "severity": "error",
-        "message": "callout title缺漏或不是非空字串。",
+        "message": "list.style 只能是 unordered 或 ordered。",
         "index": 11,
-        "required_action": "根據原始內容及來源補齊 title，不可虛構資訊。"
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-a-bathroom-fan-that-vents-into-the-attic-cause-problems.json",
+    "filename": "why-can-a-bathroom-fan-that-vents-into-the-attic-cause-problems.json",
+    "local_sha256_reference_only": "f1a066a6dd67373f7812cf374060e6edd1f4163af4935d31aaf7949f58d74f81",
+    "content_id": "WHB-ZHTW-009-001",
+    "slug": "why-can-a-bathroom-fan-that-vents-into-the-attic-cause-problems",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-bathroom-fan-that-vents-into-the-attic-cause-problems.json",
+    "issues": [
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
       {
-        "code": "BLOCK_SOURCE_NOTE_TEXT_MISSING",
-        "field_path": "content_blocks[12].text",
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
         "severity": "error",
-        "message": "source_note 文字缺漏或不是非空字串。",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[9].style",
+        "severity": "error",
+        "message": "list.style 只能是 unordered 或 ordered。",
+        "index": 9,
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-a-concrete-slab-on-grade-feel-cold-in-winter.json",
+    "filename": "why-can-a-concrete-slab-on-grade-feel-cold-in-winter.json",
+    "local_sha256_reference_only": "d33baf5a5916fce47d24fa5c86084f254f4bea2a86da3add076b9648fbb3fe37",
+    "content_id": "WHB-ZHTW-009-007",
+    "slug": "why-can-a-concrete-slab-on-grade-feel-cold-in-winter",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-concrete-slab-on-grade-feel-cold-in-winter.json",
+    "issues": [
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[9].style",
+        "severity": "error",
+        "message": "list.style 只能是 unordered 或 ordered。",
+        "index": 9,
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-a-high-ceiling-room-feel-cooler-or-warmer.json",
+    "filename": "why-can-a-high-ceiling-room-feel-cooler-or-warmer.json",
+    "local_sha256_reference_only": "4a884df1cbd16eede43328175117eab932fa329a16d9b9f15c589dc6d6e98236",
+    "content_id": "why-can-a-high-ceiling-room-feel-cooler-or-warmer",
+    "slug": "why-can-a-high-ceiling-room-feel-cooler-or-warmer",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-high-ceiling-room-feel-cooler-or-warmer.json",
+    "issues": [
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CL01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CL01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CL02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CL02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CL03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CL03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[10].style",
+        "severity": "error",
+        "message": "list.style 只能是 unordered 或 ordered。",
+        "index": 10,
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air.json",
+    "filename": "why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air.json",
+    "local_sha256_reference_only": "a4edb88f474c9154476b5f6bf2c15e892aa9b6c24d82959dc2739affa2c8ecdf",
+    "content_id": "WHB-ZHTW-009-003",
+    "slug": "why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air",
+    "english_counterpart_path": "Source/content/en-us/articles/why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air.json",
+    "issues": [
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[2].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S03",
+        "index": 2,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "C03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[9].style",
+        "severity": "error",
+        "message": "list.style 只能是 unordered 或 ordered。",
+        "index": 9,
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
+      }
+    ],
+    "structural_errors": []
+  },
+  {
+    "path": "Source/content/zh-tw/articles/how-does-exterior-shading-affect-indoor-heat.json",
+    "filename": "how-does-exterior-shading-affect-indoor-heat.json",
+    "local_sha256_reference_only": "39214895e6dc0dcf38d68611a8bdf562980ab83bac9b2b625e481dd2e6ed0eac",
+    "content_id": "how-does-exterior-shading-affect-indoor-heat",
+    "slug": "how-does-exterior-shading-affect-indoor-heat",
+    "english_counterpart_path": "Source/content/en-us/articles/how-does-exterior-shading-affect-indoor-heat.json",
+    "issues": [
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[0].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S01",
+        "index": 0,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "SOURCE_PUBLISHED_AT_INVALID",
+        "field_path": "sources[1].published_at",
+        "severity": "error",
+        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
+        "id": "S02",
+        "index": 1,
+        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[0].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CL01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[0].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CL01",
+        "index": 0,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[1].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CL02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[1].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CL02",
+        "index": 1,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_SUPPORTS_MISSING",
+        "field_path": "claims[2].supports",
+        "severity": "error",
+        "message": "Claim 證據支持說明缺漏或不是非空字串。",
+        "id": "CL03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
+      },
+      {
+        "code": "CLAIM_LIMITATIONS_MISSING",
+        "field_path": "claims[2].limitations",
+        "severity": "error",
+        "message": "Claim 證據限制說明缺漏或不是非空字串。",
+        "id": "CL03",
+        "index": 2,
+        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
+      },
+      {
+        "code": "BLOCK_LIST_STYLE_INVALID",
+        "field_path": "content_blocks[12].style",
+        "severity": "error",
+        "message": "list.style 只能是 unordered 或 ordered。",
         "index": 12,
-        "required_action": "根據原始內容及來源補齊 text，不可虛構資訊。"
+        "required_action": "一般並列項目使用 unordered；有明確步驟、順序或排名才用 ordered。"
       }
     ],
     "structural_errors": []
   },
   {
-    "path": "Source/content/zh-tw/articles/how-does-wind-affect-heat-loss-from-a-house.json",
-    "filename": "how-does-wind-affect-heat-loss-from-a-house.json",
-    "local_sha256_reference_only": "2c452f80b66d7fd80c484576c064212caa0791dcde6160c7a6d37324fee3bfb8",
-    "content_id": "whb-how-does-wind-affect-heat-loss-from-a-house",
-    "slug": "how-does-wind-affect-heat-loss-from-a-house",
-    "english_counterpart_path": "Source/content/en-us/articles/how-does-wind-affect-heat-loss-from-a-house.json",
+    "path": "Source/content/zh-tw/articles/what-is-the-difference-between-sensible-and-latent-heat-in-a-house.json",
+    "filename": "what-is-the-difference-between-sensible-and-latent-heat-in-a-house.json",
+    "local_sha256_reference_only": "b9e0c4dcc59ff54424b343d21e2bcd2dfd9bcfb37cff3a11bea9dfe4fd2344c8",
+    "content_id": "what-is-the-difference-between-sensible-and-latent-heat-in-a-house",
+    "slug": "what-is-the-difference-between-sensible-and-latent-heat-in-a-house",
+    "english_counterpart_path": "Source/content/en-us/articles/what-is-the-difference-between-sensible-and-latent-heat-in-a-house.json",
     "issues": [
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[0].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[0].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-01",
+        "id": "S01",
         "index": 0,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[1].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
       },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[1].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-02",
+        "id": "S02",
         "index": 1,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[2].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
       },
       {
         "code": "SOURCE_PUBLISHED_AT_INVALID",
         "field_path": "sources[2].published_at",
         "severity": "error",
         "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-03",
+        "id": "S03",
         "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[3].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[3].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-04",
-        "index": 3,
         "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
       },
       {
@@ -6119,7 +4439,7 @@
         "field_path": "claims[0].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-01",
+        "id": "CL01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -6128,7 +4448,7 @@
         "field_path": "claims[0].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-01",
+        "id": "CL01",
         "index": 0,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
@@ -6137,7 +4457,7 @@
         "field_path": "claims[1].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-02",
+        "id": "CL02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -6146,7 +4466,7 @@
         "field_path": "claims[1].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-02",
+        "id": "CL02",
         "index": 1,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       },
@@ -6155,7 +4475,7 @@
         "field_path": "claims[2].supports",
         "severity": "error",
         "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-03",
+        "id": "CL03",
         "index": 2,
         "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
       },
@@ -6164,217 +4484,8 @@
         "field_path": "claims[2].limitations",
         "severity": "error",
         "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-03",
+        "id": "CL03",
         "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[4].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[4].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      }
-    ],
-    "structural_errors": []
-  },
-  {
-    "path": "Source/content/zh-tw/articles/what-is-the-role-of-air-sealing-in-heat-control.json",
-    "filename": "what-is-the-role-of-air-sealing-in-heat-control.json",
-    "local_sha256_reference_only": "bc2a04f614061a78bd90e90b87ed324162b28bb113cab82444d43868e5371d7c",
-    "content_id": "whb-what-is-the-role-of-air-sealing-in-heat-control",
-    "slug": "what-is-the-role-of-air-sealing-in-heat-control",
-    "english_counterpart_path": "Source/content/en-us/articles/what-is-the-role-of-air-sealing-in-heat-control.json",
-    "issues": [
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[0].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[0].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-01",
-        "index": 0,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[1].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[1].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-02",
-        "index": 1,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[2].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[2].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-03",
-        "index": 2,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "SOURCE_PUBLISHER_MISSING",
-        "field_path": "sources[3].publisher",
-        "severity": "error",
-        "message": "來源出版者缺漏或不是非空字串。",
-        "id": "SRC-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 publisher，不可虛構資訊。"
-      },
-      {
-        "code": "SOURCE_PUBLISHED_AT_INVALID",
-        "field_path": "sources[3].published_at",
-        "severity": "error",
-        "message": "來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。",
-        "id": "SRC-04",
-        "index": 3,
-        "required_action": "查證來源本身的發布日期；只有確認後才填 YYYY-MM-DD，否則填空字串。不可將 accessed_at 當成 published_at。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[0].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[0].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-01",
-        "index": 0,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[1].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[1].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-02",
-        "index": 1,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[2].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[2].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-03",
-        "index": 2,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[3].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[3].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-04",
-        "index": 3,
-        "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_SUPPORTS_MISSING",
-        "field_path": "claims[4].supports",
-        "severity": "error",
-        "message": "Claim 證據支持說明缺漏或不是非空字串。",
-        "id": "CLM-05",
-        "index": 4,
-        "required_action": "根據原始內容及來源補齊 supports，不可虛構資訊。"
-      },
-      {
-        "code": "CLAIM_LIMITATIONS_MISSING",
-        "field_path": "claims[4].limitations",
-        "severity": "error",
-        "message": "Claim 證據限制說明缺漏或不是非空字串。",
-        "id": "CLM-05",
-        "index": 4,
         "required_action": "根據原始內容及來源補齊 limitations，不可虛構資訊。"
       }
     ],
@@ -6400,35 +4511,35 @@
 ## 本次批次控制
 
 本次 current_batch_paths 共 30 篇：
-- `Source/content/zh-tw/articles/why-can-a-new-window-still-show-condensation.json`
-- `Source/content/zh-tw/articles/why-can-a-room-with-many-windows-feel-colder.json`
-- `Source/content/zh-tw/articles/why-can-a-skylight-collect-more-condensation.json`
-- `Source/content/zh-tw/articles/why-can-an-unvented-bathroom-stay-humid-longer.json`
-- `Source/content/zh-tw/articles/how-does-indoor-air-temperature-affect-window-condensation.json`
-- `Source/content/zh-tw/articles/what-is-the-difference-between-conduction-convection-and-radiation-in-a-house.json`
-- `Source/content/zh-tw/articles/what-is-the-role-of-a-fresh-air-intake-in-a-house.json`
-- `Source/content/zh-tw/articles/what-is-thermal-mass-and-how-does-it-affect-a-house.json`
-- `Source/content/zh-tw/articles/how-does-a-dehumidifier-affect-window-condensation.json`
-- `Source/content/zh-tw/articles/how-does-a-heat-recovery-ventilator-affect-condensation.json`
-- `Source/content/zh-tw/articles/how-does-a-thermal-camera-reveal-heat-loss.json`
-- `Source/content/zh-tw/articles/how-does-exterior-insulation-change-interior-condensation-risk.json`
-- `Source/content/zh-tw/articles/how-does-solar-gain-through-windows-affect-room-temperature.json`
-- `Source/content/zh-tw/articles/what-is-interstitial-condensation-in-a-wall.json`
-- `Source/content/zh-tw/articles/what-is-the-difference-between-a-vented-and-unvented-attic.json`
-- `Source/content/zh-tw/articles/what-role-does-air-movement-play-in-reducing-condensation.json`
-- `Source/content/zh-tw/articles/why-can-a-basement-with-carpet-feel-damper.json`
-- `Source/content/zh-tw/articles/why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture.json`
-- `Source/content/zh-tw/articles/why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp.json`
-- `Source/content/zh-tw/articles/why-can-a-house-with-a-wood-stove-have-uneven-heating.json`
-- `Source/content/zh-tw/articles/why-can-a-house-with-good-insulation-still-feel-cold.json`
-- `Source/content/zh-tw/articles/why-can-a-leaky-roof-and-attic-moisture-be-confused.json`
-- `Source/content/zh-tw/articles/why-can-a-new-construction-house-have-more-window-condensation.json`
-- `Source/content/zh-tw/articles/why-can-a-window-sill-collect-water-from-condensation.json`
-- `Source/content/zh-tw/articles/why-can-an-upstairs-bedroom-be-hotter-at-night.json`
-- `Source/content/zh-tw/articles/why-can-laundry-in-a-closed-room-raise-humidity-quickly.json`
-- `Source/content/zh-tw/articles/how-does-a-decentralized-ventilation-system-work.json`
-- `Source/content/zh-tw/articles/how-does-a-whole-house-dehumidifier-differ-from-a-portable-one.json`
-- `Source/content/zh-tw/articles/how-does-wind-affect-heat-loss-from-a-house.json`
-- `Source/content/zh-tw/articles/what-is-the-role-of-air-sealing-in-heat-control.json`
+- `Source/content/zh-tw/articles/what-is-the-role-of-ventilation-in-moisture-control.json`
+- `Source/content/zh-tw/articles/why-can-a-basement-stay-cool-in-summer.json`
+- `Source/content/zh-tw/articles/why-can-a-closed-attic-hatch-cause-heat-problems.json`
+- `Source/content/zh-tw/articles/why-can-a-duct-in-an-unconditioned-space-lose-heat.json`
+- `Source/content/zh-tw/articles/why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low.json`
+- `Source/content/zh-tw/articles/why-can-a-wet-basement-wall-dry-slowly.json`
+- `Source/content/zh-tw/articles/why-can-a-closet-door-show-condensation.json`
+- `Source/content/zh-tw/articles/why-can-a-basement-floor-feel-cold-and-damp.json`
+- `Source/content/zh-tw/articles/why-can-a-car-windshield-fog-from-the-inside.json`
+- `Source/content/zh-tw/articles/why-can-a-single-pane-window-show-more-condensation.json`
+- `Source/content/zh-tw/articles/why-can-indoor-air-quality-and-humidity-be-linked.json`
+- `Source/content/zh-tw/articles/how-does-relative-humidity-change-with-temperature.json`
+- `Source/content/zh-tw/articles/what-is-vapor-diffusion-through-concrete.json`
+- `Source/content/zh-tw/articles/how-does-a-sump-pump-affect-basement-moisture.json`
+- `Source/content/zh-tw/articles/what-happens-when-humid-air-meets-a-cold-duct.json`
+- `Source/content/zh-tw/articles/why-can-a-portable-dehumidifier-ice-up.json`
+- `Source/content/zh-tw/articles/why-can-a-radiant-floor-system-feel-different-from-forced-air.json`
+- `Source/content/zh-tw/articles/why-can-a-closed-crawl-space-still-have-moisture-issues.json`
+- `Source/content/zh-tw/articles/how-does-a-heat-pump-interact-with-house-airflow.json`
+- `Source/content/zh-tw/articles/how-does-a-vapor-retarder-on-the-wrong-side-cause-problems.json`
+- `Source/content/zh-tw/articles/how-does-air-leakage-at-electrical-outlets-affect-comfort.json`
+- `Source/content/zh-tw/articles/what-is-the-effect-of-a-kitchen-range-hood-on-house-pressure.json`
+- `Source/content/zh-tw/articles/what-is-the-role-of-a-whole-house-fan.json`
+- `Source/content/zh-tw/articles/what-is-the-role-of-soffit-vents-in-attic-ventilation.json`
+- `Source/content/zh-tw/articles/why-can-a-bathroom-fan-that-vents-into-the-attic-cause-problems.json`
+- `Source/content/zh-tw/articles/why-can-a-concrete-slab-on-grade-feel-cold-in-winter.json`
+- `Source/content/zh-tw/articles/why-can-a-high-ceiling-room-feel-cooler-or-warmer.json`
+- `Source/content/zh-tw/articles/why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air.json`
+- `Source/content/zh-tw/articles/how-does-exterior-shading-affect-indoor-heat.json`
+- `Source/content/zh-tw/articles/what-is-the-difference-between-sensible-and-latent-heat-in-a-house.json`
 
 若全部問題文章超過 30 篇，本次只處理上方 current_batch_paths。完成交付後，下一次請根據 A 區完整清單及 GitHub 最新版本，跳過已修復且驗證通過的文章，再選取最多 30 篇未完成文章處理。不得重複修改已完成檔案。
