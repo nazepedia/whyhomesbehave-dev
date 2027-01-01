@@ -6,7 +6,6 @@
   "h1": "屋簷通風口在閣樓通風中扮演什麼角色？",
   "dek": "它通常負責讓室外空氣從屋頂低處進入，再沿設計好的路徑流向高處出口。",
   "answer_first": "在通風式閣樓中，屋簷通風口通常提供低處進氣，並與屋脊或其他高位排氣口形成通風路徑。若進氣口被保溫材堵住、沒有導流通道，或屋頂本身採用非通風式設計，實際效果就會不同。屋簷通風口必須與整個屋頂構造一起評估。",
-  "risk_level": "GREEN",
   "claim_ids": [
     "C01",
     "C02",
@@ -25,7 +24,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Wind Dams」、「ETW: Building Profile: New - Albuquerque」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -34,7 +35,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Wind Dams」、「About Attic Ventilation」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -43,7 +46,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「About Attic Ventilation」、「ETW: Building Profile: New - Albuquerque」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -55,7 +60,8 @@
       "source_type": "官方技術資料",
       "supports": "屋簷通風口是通風閣樓的進氣位置之一；擋風板可把進入的空氣導向屋頂板下方，並避免氣流吹散簷口保溫材。",
       "limitations": "文章主要說明擋風板功能，不規定所有屋頂必須採用相同通風面積。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -65,7 +71,8 @@
       "source_type": "官方技術資料",
       "supports": "閣樓風扇會由屋簷或山牆等通風口引入室外空氣；若屋簷通風口阻塞且閣樓與室內未妥善密封，可能把室內空調空氣抽入閣樓。",
       "limitations": "頁面主要討論通風與風扇操作，不適用於所有密閉式屋頂設計。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -75,7 +82,8 @@
       "source_type": "建築科學專業資料",
       "supports": "屋簷進氣與屋脊排氣配合，可形成由低處進、高處出的閣樓通風路徑；各出口型式須配合整體設計。",
       "limitations": "該資料以特定氣候區案例為背景，不能當作所有地區的法規規範。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -173,7 +181,8 @@
         "C01",
         "C02",
         "C03"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",

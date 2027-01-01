@@ -6,7 +6,6 @@
   "h1": "為什麼封閉式地板下空間仍可能有濕氣問題？",
   "dek": "封閉只改變空氣交換方式；地面、基礎與管線仍可能持續提供水分。",
   "answer_first": "封閉式地板下空間仍可能潮濕，因為封住對外通風口並不會阻止土壤水氣、雨水、地下水或管線漏水進入。若地面防潮層不連續、排水不良，或封閉後沒有依設計進行保溫與溫濕度管理，水分仍可能累積。",
-  "risk_level": "YELLOW",
   "claim_ids": [
     "C01",
     "C02",
@@ -25,7 +24,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Crawlspace: Capillary Break at Crawlspace Floors」、「Building Enclosure: Building Science - Intro Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -33,7 +34,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Crawlspace: Capillary Break at Crawlspace Floors」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -42,7 +45,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Info-512: Crawlspace Insulation」、「Building Enclosure: Building Science - Intro Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -54,7 +59,8 @@
       "source_type": "官方技術資料",
       "supports": "土壤水氣可進入地板下空間；地面應使用連續、接縫密封並向牆與柱延伸的防潮層，且仍須管理地表水與排水。",
       "limitations": "資料說明地面水氣控制，不能代替現場排水或滲漏診斷。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -64,7 +70,8 @@
       "source_type": "建築科學專業資料",
       "supports": "封閉式地板下空間仍須控制地面水氣、密封、保溫並以室內空氣調節溫濕度，才能降低黴菌與材料劣化風險。",
       "limitations": "專業機構提出的設計取向，實際施工須依當地法規與住宅條件決定。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -74,7 +81,8 @@
       "source_type": "官方技術資料",
       "supports": "建築中的水分可能來自液態水、毛細作用、空氣攜濕及水蒸氣擴散，控制時須分別處理。",
       "limitations": "原理性資料，不針對單一封閉式地板下空間作測量。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -111,7 +119,8 @@
         "C01",
         "C02",
         "C03"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -183,7 +192,8 @@
         "C01",
         "C02",
         "C03"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",

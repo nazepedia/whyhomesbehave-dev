@@ -9,7 +9,6 @@
   "h1": "為什麼地下室地板會感覺又冷又濕？",
   "dek": "地下室地板的冷與濕可能來自不同物理機制，不應直接把潮感等同於漏水。",
   "answer_first": "地板偏冷常與混凝土和地面接觸、隔熱不足有關；潮濕則可能由地下水、毛細作用或潮濕空氣在冷表面凝結造成。",
-  "risk_level": "YELLOW",
   "claim_ids": [
     "C01",
     "C02",
@@ -28,7 +27,9 @@
       "source_ids": [
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Insulating Existing Slabs」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -37,7 +38,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Moisture in basements: causes and solutions」、「Building Science Introduction — Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -45,7 +48,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Moisture in basements: causes and solutions」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C04",
@@ -54,7 +59,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Moisture in basements: causes and solutions」、「Building Science Introduction — Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -65,7 +72,9 @@
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
       "supports": "說明地下室潮濕可能來自雨水與地下水、室內活動、潮濕室外空氣；並解釋混凝土毛細吸水與夏季冷表面凝結。",
       "limitations": "內容以明尼蘇達州住宅環境為主要背景，不能單憑症狀判定其他地區住宅的實際滲水路徑。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -74,7 +83,9 @@
       "url": "https://bsesc.energy.gov/energy-basics/insulating-existing-slabs",
       "supports": "說明未隔熱樓板在寒冷環境可能造成熱損失，於既有樓板上增加適當隔熱與地板系統可改善舒適度。",
       "limitations": "頁面聚焦樓板隔熱概念，不提供適用於所有地下室的單一施工細節；實際做法須先確認地坪乾燥與構造條件。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -83,7 +94,9 @@
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "區分液態水流、毛細作用、空氣攜濕與水氣擴散等不同水分移動機制。",
       "limitations": "提供通用建築物理原理，不能取代現場對裂縫、排水或防水層的檢查。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -170,7 +183,8 @@
       "claim_ids": [
         "C02",
         "C04"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -190,7 +204,8 @@
       "text": "若出現持續積水、牆面明顯滲水或材料持續劣化，問題可能不只來自冷表面；應確認水源與排水狀況，必要時尋求建築專業人員評估。",
       "claim_ids": [
         "C04"
-      ]
+      ],
+      "title": "注意事項"
     },
     {
       "type": "source_note",

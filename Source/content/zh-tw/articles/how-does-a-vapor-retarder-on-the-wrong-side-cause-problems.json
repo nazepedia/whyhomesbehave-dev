@@ -6,7 +6,6 @@
   "h1": "水氣緩阻層裝在錯誤一側為什麼會出問題？",
   "dek": "關鍵不是一條永遠適用的『暖側規則』，而是整個牆體在不同季節能否安全管理水分並保有乾燥路徑。",
   "answer_first": "水氣緩阻層若放在不適合的位置，可能限制牆體向該側乾燥，使雨水、施工含水或凝結水更容易滯留在構造內。水氣移動方向會隨氣候、季節與空調方式改變，因此緩阻層的種類與位置必須依完整牆體層次判斷，不能一概要求裝在室內側或室外側。",
-  "risk_level": "YELLOW",
   "claim_ids": [
     "C01",
     "C02",
@@ -25,7 +24,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Vapor Barriers」、「Building Enclosure: Building Science - Intro Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -34,7 +35,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Vapor Barriers」、「Understanding Vapor Retarders for Basements」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -43,7 +46,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Vapor Barriers」、「Building Enclosure: Building Science - Intro Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -55,7 +60,8 @@
       "source_type": "官方技術資料",
       "supports": "水氣緩阻層的種類與位置須依氣候區及外牆構造決定；在部分氣候中，固定放在室內側可能阻礙牆體向室內乾燥。",
       "limitations": "資料為概論，沒有涵蓋所有材料組合或每一氣候區的完整設計表。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -65,7 +71,8 @@
       "source_type": "官方技術資料",
       "supports": "地下牆與地板下空間的水氣緩阻層應避免將水氣困在構造內；低透濕材料放錯位置可能限制乾燥。",
       "limitations": "主要討論地下室與地板下空間，不可直接套用到所有地上外牆。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -75,7 +82,8 @@
       "source_type": "官方技術資料",
       "supports": "建築水分傳輸包括液態水、毛細作用、空氣攜濕與水蒸氣擴散；控制策略須處理不同水分路徑。",
       "limitations": "原理性說明，不能代替特定牆體的熱濕模擬。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -159,7 +167,8 @@
         "C01",
         "C02",
         "C03"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",

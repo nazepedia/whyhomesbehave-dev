@@ -9,7 +9,6 @@
   "h1": "為什麼可攜式除濕機會結冰？",
   "dek": "除濕機結冰不一定代表設備立即故障，但持續厚冰或反覆結冰需要依型號規格排查。",
   "answer_first": "常見壓縮機式除濕機靠冷盤管凝結水分，盤管過冷或風量不足時可能結霜；室溫限制、防霜控制與處理方式應以各機型手冊為準。",
-  "risk_level": "YELLOW",
   "claim_ids": [
     "C01",
     "C02",
@@ -28,7 +27,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Dehumidifier — Frost Buildup」、「Dehumidifiers」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -38,7 +39,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Dehumidifier — Frost Buildup」、「Dehumidifiers」、「Dehumidifier — Ideal Operating Conditions」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -47,7 +50,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Dehumidifier — Frost Buildup」、「Dehumidifiers」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -58,7 +63,9 @@
       "url": "https://owner.frigidaire.com/support-articles/article/1927768-dehumidifier-frost-buildup",
       "supports": "指出壓縮機式除濕機蒸發器盤管接近冰點運作，低環境溫度可能促成結霜；空氣流量受阻或濾網髒污也可能加重結冰。",
       "limitations": "頁面針對 Frigidaire 機種提供一般排查方向，溫度下限與除霜控制仍須以各型號說明書為準。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -67,7 +74,9 @@
       "url": "https://www.energystar.gov/products/dehumidifiers",
       "supports": "說明環境溫度偏低時，除濕機盤管可能結霜並降低除濕效能；部分機種有防霜感測與停機除霜功能。",
       "limitations": "建議以產品型號的低溫運轉規格為準；不同機種的可用溫度範圍並不相同。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -76,7 +85,9 @@
       "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=54",
       "supports": "說明低室溫可能造成蒸發器盤管結冰，並建議維持適當空氣循環及依機型說明使用。",
       "limitations": "此為 GE 支援文章，文中數值不能直接套用到其他品牌或型號。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -165,7 +176,8 @@
       "claim_ids": [
         "C02",
         "C03"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",

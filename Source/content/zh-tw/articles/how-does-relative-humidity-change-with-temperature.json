@@ -9,7 +9,6 @@
   "h1": "相對濕度如何隨溫度改變？",
   "dek": "RH 是相對於當前溫度的百分比，不是水氣總量。判斷結露時，露點與表面溫度尤其重要。",
   "answer_first": "相對濕度是實際水氣量與當前溫度下飽和水氣量的比值；溫度改變會改變 RH，而空氣冷卻至露點時可能凝結。",
-  "risk_level": "GREEN",
   "claim_ids": [
     "C01",
     "C02",
@@ -29,7 +28,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Discussion on Humidity」、「What Is Humidity?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -38,7 +39,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Discussion on Humidity」、「What Is Humidity?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -46,7 +49,9 @@
       "source_ids": [
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「What Is Humidity?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C04",
@@ -55,7 +60,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Discussion on Humidity」、「NOAA National Weather Service Glossary — Relative Humidity」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -66,7 +73,9 @@
       "url": "https://www.weather.gov/lmk/humidity",
       "supports": "說明相對濕度是實際水氣量相對於當前溫度下飽和水氣量的比例；相同水氣量下，冷空氣相對濕度較高、暖空氣較低。",
       "limitations": "資料以氣象概念解說為主，並非住宅除濕設備選型或建築材料含水率指南。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -75,7 +84,9 @@
       "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-humidity",
       "supports": "定義絕對濕度、相對濕度與露點，說明空氣溫度改變時相對濕度會隨飽和水氣量改變。",
       "limitations": "教育性簡介未提供特定住宅量測誤差或控制設定的建議。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -84,7 +95,9 @@
       "url": "https://forecast.weather.gov/glossary.php?word=relative+humidity",
       "supports": "指出相對濕度同時取決於水氣含量與溫度，不能單獨代表空氣中實際水氣總量。",
       "limitations": "詞彙定義用於氣象語境；住宅局部微氣候還須考慮表面溫度與空氣交換。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -164,11 +177,6 @@
     },
     {
       "type": "table",
-      "columns": [
-        "情況",
-        "相對濕度可能如何變化",
-        "實際水氣含量是否必然改變"
-      ],
       "rows": [
         [
           "空氣被加熱",
@@ -196,7 +204,13 @@
         "C02",
         "C03",
         "C04"
-      ]
+      ],
+      "headers": [
+        "情況",
+        "相對濕度可能如何變化",
+        "實際水氣含量是否必然改變"
+      ],
+      "caption": "溫度或水分變化對相對濕度與空氣含水量的影響"
     },
     {
       "type": "source_note",
@@ -219,7 +233,8 @@
       "text": "比較不同房間或不同季節的濕度時，最好同時記錄溫度；若想了解空氣本身的含濕程度，可搭配露點或其他含濕量指標，而不要只比較 RH 百分比。",
       "claim_ids": [
         "C04"
-      ]
+      ],
+      "title": "補充說明"
     },
     {
       "type": "source_note",

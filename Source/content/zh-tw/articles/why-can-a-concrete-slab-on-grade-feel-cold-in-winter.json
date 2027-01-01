@@ -6,7 +6,6 @@
   "h1": "為什麼地坪混凝土板冬天感覺很冷？",
   "dek": "腳下的冷感不只取決於室內氣溫，也與混凝土表面溫度及它把接觸熱量帶走的能力有關。",
   "answer_first": "冬天地坪混凝土板感覺冷，常與未保溫地坪向較冷土壤導熱有關，板邊尤其可能形成熱橋。當足部接觸較冷的混凝土時，熱量會由腳部傳向地面，因此即使室內空氣溫度不低，地板仍可能讓人感到冰冷。板邊或板下保溫可改善熱傳，但須配合既有構造與防潮條件。",
-  "risk_level": "GREEN",
   "claim_ids": [
     "C01",
     "C02",
@@ -25,7 +24,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「High-R Foundations」、「Slab Edge Insulation Process/Requirements」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -34,7 +35,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「High-R Foundations」、「Insulating Existing Slabs」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -43,7 +46,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Slab Edge Insulation Process/Requirements」、「Insulating Existing Slabs」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -55,7 +60,8 @@
       "source_type": "官方技術資料",
       "supports": "未保溫混凝土地坪板與較冷地面形成熱橋，會把室內熱量傳向土壤；地坪與基礎保溫有助改善能源表現。",
       "limitations": "內容著重節能與基礎保溫，沒有量化不同地材的足底體感差異。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -65,7 +71,8 @@
       "source_type": "官方技術資料",
       "supports": "地坪板邊緣可向周圍土壤導熱；板邊保溫可減少熱橋，並降低與低表面溫度相關的濕氣問題。",
       "limitations": "實際作法與保溫深度受所在地法規、基礎型式與施工條件影響。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -75,7 +82,8 @@
       "source_type": "官方技術資料",
       "supports": "既有未保溫地坪上增加保溫層與浮動地板可改善能源表現與舒適度。",
       "limitations": "指南討論特定改造方式，未替每種地坪提供通用施工細節。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -157,7 +165,8 @@
       "claim_ids": [
         "C02",
         "C03"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",

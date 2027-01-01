@@ -9,7 +9,6 @@
   "h1": "濕度計顯示不高，為什麼房子還是感覺潮濕？",
   "dek": "空氣 RH、材料含水量與冷表面結露是不同指標；體感與濕度計不一致時，應檢查位置與水分來源。",
   "answer_first": "低 RH 讀值不代表所有材料乾燥。局部滲水、毛細吸水、冷表面凝結及溫度差異，都可能讓住宅仍出現潮濕感。",
-  "risk_level": "YELLOW",
   "claim_ids": [
     "C01",
     "C02",
@@ -30,7 +29,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Discussion on Humidity」、「Biological Contaminants and Indoor Air Quality」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -40,7 +41,9 @@
         "S03",
         "S04"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Moisture in basements: causes and solutions」、「Biological Contaminants and Indoor Air Quality」、「Should You Have the Air Ducts in Your Home Cleaned?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -49,7 +52,9 @@
         "S02",
         "S04"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Discussion on Humidity」、「Should You Have the Air Ducts in Your Home Cleaned?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C04",
@@ -59,7 +64,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Moisture in basements: causes and solutions」、「Discussion on Humidity」、「Biological Contaminants and Indoor Air Quality」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -70,7 +77,9 @@
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
       "supports": "列出地下室毛細吸水、液態水、室內水氣與冷表面凝結等不同潮濕來源。",
       "limitations": "以地下室為主，其他房間或牆體的潮濕原因需要另外檢查。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -79,7 +88,9 @@
       "url": "https://www.weather.gov/lmk/humidity",
       "supports": "解釋相對濕度會隨溫度而變化，且不能直接代表空氣的實際水氣含量。",
       "limitations": "單一氣象站的概念說明不能取代住宅各房間或材料表面的實測。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -88,7 +99,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
       "supports": "指出積水、受潮表面及長期無法乾燥的多孔材料可能支持黴菌等生物性污染物生長。",
       "limitations": "資料關注室內生物性污染物與水分控制，並不提供濕度計校正或所有潮感的診斷流程。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     },
     {
       "source_id": "S04",
@@ -97,7 +110,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned",
       "supports": "說明表面溫度低於周圍空氣露點時會凝結，表面結露與高相對濕度是材料受潮風險線索。",
       "limitations": "來源以風管與空調系統為例，露點原理可延伸理解其他冷表面，但具體部位仍須現場判斷。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -212,7 +227,8 @@
         "C02",
         "C03",
         "C04"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -237,7 +253,8 @@
       "claim_ids": [
         "C02",
         "C04"
-      ]
+      ],
+      "title": "注意事項"
     },
     {
       "type": "source_note",

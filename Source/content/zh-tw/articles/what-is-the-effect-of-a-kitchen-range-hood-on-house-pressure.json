@@ -6,7 +6,6 @@
   "h1": "廚房油煙機對房屋壓力有什麼影響？",
   "dek": "油煙機排出的空氣必須有補氣來源；住宅氣密程度、排氣量與燃燒設備會共同決定壓力結果。",
   "answer_first": "排到室外的廚房油煙機會把室內空氣排走。若補氣不足，住宅可能形成負壓，空氣便會從門窗縫隙或其他開口補入。若負壓足以干擾自然排氣式燃燒設備，還可能造成煙道倒灌，因此高排氣量設備與燃燒設備應一起評估。",
-  "risk_level": "YELLOW",
   "claim_ids": [
     "C01",
     "C02",
@@ -25,7 +24,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「HVAC Kitchen Exhaust」、「RR-1401: Design Challenges of the NIST Net Zero Energy Residential Test Facility」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -34,7 +35,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Best Practices for Indoor Air Quality when Remodeling Your Home」、「RR-1401: Design Challenges of the NIST Net Zero Energy Residential Test Facility」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -42,7 +45,9 @@
       "source_ids": [
         "S02"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Best Practices for Indoor Air Quality when Remodeling Your Home」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -54,7 +59,8 @@
       "source_type": "官方技術資料",
       "supports": "廚房排氣罩應將烹調產生的水氣、氣味、油脂微粒與燃氣爐具相關污染物排到室外。",
       "limitations": "內容著重排氣罩功能，不提供各種住宅的壓力計算。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -64,7 +70,8 @@
       "source_type": "官方技術資料",
       "supports": "大量排氣可能使住宅降壓，並將燃燒設備煙道中的空氣與燃燒產物拉回室內；廚房排氣罩是可能造成降壓的設備之一。",
       "limitations": "說明安全機制，個別風險仍須現場檢查與測量。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -74,7 +81,8 @@
       "source_type": "建築科學專業資料",
       "supports": "密閉程度高的住宅使用廚房排氣罩、乾衣機等排氣設備時可能降壓，部分情況需要補氣。",
       "limitations": "報告討論特定高性能住宅設計，不應直接視為所有建築的補氣容量規格。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -152,7 +160,8 @@
         "C01",
         "C02",
         "C03"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",

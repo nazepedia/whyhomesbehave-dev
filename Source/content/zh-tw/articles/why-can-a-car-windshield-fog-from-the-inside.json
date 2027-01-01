@@ -19,7 +19,6 @@
     "S02",
     "S03"
   ],
-  "risk_level": "GREEN",
   "claims": [
     {
       "claim_id": "C01",
@@ -28,7 +27,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Car Windows Fogging Up」、「Chapter 22. Humidifiers — Visible Condensation」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -36,7 +37,9 @@
       "source_ids": [
         "S01"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Car Windows Fogging Up」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -45,7 +48,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Chapter 22. Humidifiers — Visible Condensation」、「Residential Windows, Doors, & Skylights」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -56,7 +61,9 @@
       "url": "https://van.physics.illinois.edu/ask/listing/2191",
       "supports": "說明車窗內側或外側起霧的共同物理條件：玻璃表面溫度低於附近空氣露點時會凝結；也提及乘員、天候及暖氣／空調的影響。",
       "limitations": "這是科普問答，不是車輛除霧系統的工程測試，也不能據此判斷特定車型故障。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -65,7 +72,9 @@
       "url": "https://handbook.ashrae.org/Handbooks/S16/IP/S16_Ch22/s16_ch22_ip.aspx",
       "supports": "支持表面溫度低於接觸空氣露點時會形成可見結露，且熱性能與室內外條件影響結露風險。",
       "limitations": "章節主要討論建築加濕與圍護結構；此處只引用其通用露點原理。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -74,7 +83,9 @@
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "支持潮濕室內空氣接觸低於露點的窗戶內表面會結露，室內濕度和窗面空氣流動會影響風險。",
       "limitations": "建議以住宅窗戶為對象；汽車玻璃的空間體積、通風及空調控制條件不同。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -99,7 +110,8 @@
       ],
       "claim_ids": [
         "C01"
-      ]
+      ],
+      "text": "本段說明參照 Car Windows Fogging Up、Chapter 22. Humidifiers — Visible Condensation；來源提供一般技術資訊，實際情況仍須依個別住宅條件判斷。"
     },
     {
       "type": "heading",
@@ -121,7 +133,8 @@
       ],
       "claim_ids": [
         "C02"
-      ]
+      ],
+      "text": "本段說明參照 Car Windows Fogging Up；來源提供一般技術資訊，實際情況仍須依個別住宅條件判斷。"
     },
     {
       "type": "heading",
@@ -144,12 +157,14 @@
       ],
       "claim_ids": [
         "C03"
-      ]
+      ],
+      "text": "本段說明參照 Chapter 22. Humidifiers — Visible Condensation、Residential Windows, Doors, & Skylights；來源提供一般技術資訊，實際情況仍須依個別住宅條件判斷。"
     },
     {
       "type": "callout",
       "tone": "note",
-      "text": "汽車起霧可幫助理解露點，但不能直接用汽車除霧設定推導住宅的通風或除濕需求；兩者的體積、氣密性與送風方式不同。"
+      "text": "汽車起霧可幫助理解露點，但不能直接用汽車除霧設定推導住宅的通風或除濕需求；兩者的體積、氣密性與送風方式不同。",
+      "title": "補充說明"
     }
   ],
   "related_articles": [

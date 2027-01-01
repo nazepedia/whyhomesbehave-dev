@@ -27,7 +27,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「CHAPTER 18. NONRESIDENTIAL COOLING AND HEATING LOAD CALCULATIONS」、「Electrical Tech Note — 386: Psychrometrics」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CL02",
@@ -36,7 +38,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「CHAPTER 23S. AIR-COOLING AND DEHUMIDIFYING COILS」、「Electrical Tech Note — 386: Psychrometrics」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "CL03",
@@ -45,7 +49,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「CHAPTER 18. NONRESIDENTIAL COOLING AND HEATING LOAD CALCULATIONS」、「CHAPTER 23S. AIR-COOLING AND DEHUMIDIFYING COILS」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -57,7 +63,8 @@
       "source_type": "專業技術資料",
       "supports": "空調熱負荷可分為顯熱與潛熱；顯熱直接改變空間熱狀態，潛熱負荷則與水氣加入有關。",
       "limitations": "章節主要以非住宅空調負荷為背景，住宅中的基本熱力學定義相同，但負荷計算不能直接照搬。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -67,7 +74,8 @@
       "source_type": "專業技術資料",
       "supports": "除濕盤管可同時移除顯熱與潛熱；潛熱移除涉及盤管表面低於進氣露點時的水氣凝結。",
       "limitations": "章節說明設備盤管過程，不代表每種空調在所有工況下都有相同的除濕能力。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -77,7 +85,8 @@
       "source_type": "專業技術資料",
       "supports": "顯熱變化可改變乾球溫度而不改變空氣含水量；潛熱變化與水分增加或移除及相變有關。",
       "limitations": "教材為心理濕圖教學資料，適合解釋基本概念，不用於替代專業濕空氣計算。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -164,7 +173,8 @@
           "同時移除顯熱與潛熱",
           "盤管冷卻空氣，也可能使水蒸氣凝結排出。"
         ]
-      ]
+      ],
+      "caption": "住宅常見活動與設備涉及的顯熱及潛熱負荷比較"
     },
     {
       "type": "source_note",
@@ -232,6 +242,5 @@
   ],
   "related_articles": [],
   "related_topic_ids": [],
-  "robots": "inherit",
-  "risk_level": "GREEN"
+  "robots": "inherit"
 }

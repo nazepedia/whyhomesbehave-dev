@@ -9,7 +9,6 @@
   "h1": "為什麼潮濕的地下室牆面乾燥得很慢？",
   "dek": "牆面表面變乾，不代表材料內部已乾。確認水源與乾燥方向，通常比單純增加風量更重要。",
   "answer_first": "地下室牆面乾燥速度取決於水分是否持續進入、材料的孔隙與含水狀態、兩側乾燥路徑，以及室內外溫濕度。",
-  "risk_level": "YELLOW",
   "claim_ids": [
     "C01",
     "C02",
@@ -30,7 +29,9 @@
         "S02",
         "S04"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Building Science Introduction — Moisture Flow」、「Moisture in basements: causes and solutions」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -39,7 +40,9 @@
         "S02",
         "S04"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Building Science Introduction — Moisture Flow」、「Moisture in basements: causes and solutions」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -48,7 +51,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「BSI-125: Concrete Basement Foundations」、「Biological Contaminants and Indoor Air Quality」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C04",
@@ -57,7 +62,9 @@
         "S01",
         "S04"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「BSI-125: Concrete Basement Foundations」、「Moisture in basements: causes and solutions」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -68,7 +75,9 @@
       "url": "https://buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
       "supports": "說明地下室牆體若被內側隔熱與裝修層阻礙乾燥，可能累積水分；並指出冷基礎表面接觸潮濕室內空氣可造成凝結。",
       "limitations": "文章討論特定地下室構造策略；不能把其中的材料建議直接套用到所有氣候、牆體或既有建築。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -77,7 +86,9 @@
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "說明混凝土與磚石孔隙可發生毛細吸水，並區分液態水、空氣攜濕與水氣擴散。",
       "limitations": "內容為通用原理，不能單靠毛細作用解釋每一處牆面潮濕。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -86,7 +97,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
       "supports": "建議控制水分來源、盡快乾燥受潮材料，並指出濕潤且長期無法乾燥的多孔材料較容易出現黴菌生長。",
       "limitations": "EPA 提供一般室內環境建議，不等於對特定牆體的含水量或黴菌狀況進行檢測。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     },
     {
       "source_id": "S04",
@@ -95,7 +108,9 @@
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
       "supports": "列出地下室雨水、地下水、室內水氣、毛細吸水及潮濕室外空氣凝結等來源。",
       "limitations": "資料以明尼蘇達州住宅為背景，對其他地區僅能作為機制參考。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -207,7 +222,8 @@
         "C02",
         "C03",
         "C04"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -231,7 +247,8 @@
       "claim_ids": [
         "C02",
         "C03"
-      ]
+      ],
+      "title": "注意事項"
     },
     {
       "type": "source_note",

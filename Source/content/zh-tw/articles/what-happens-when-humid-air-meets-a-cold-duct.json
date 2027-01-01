@@ -9,7 +9,6 @@
   "h1": "潮濕空氣碰到冰冷風管時會發生什麼事？",
   "dek": "風管外壁是否結露，取決於表面溫度與周圍空氣露點的關係，而不只是冷氣設定溫度。",
   "answer_first": "潮濕空氣接觸低於露點的風管表面時會凝結；適當隔熱、氣密與凝結水排放有助降低水分對風管及鄰近材料的影響。",
-  "risk_level": "GREEN",
   "claim_ids": [
     "C01",
     "C02",
@@ -28,7 +27,9 @@
         "S02",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Should You Have the Air Ducts in Your Home Cleaned?」、「Building Science Introduction — Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -37,7 +38,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Sufficient Cavity Space for Flex Ducts」、「Should You Have the Air Ducts in Your Home Cleaned?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -46,7 +49,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Sufficient Cavity Space for Flex Ducts」、「Should You Have the Air Ducts in Your Home Cleaned?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -57,7 +62,9 @@
       "url": "https://basc.pnnl.gov/resource-guides/sufficient-cavity-space-flex-ducts",
       "supports": "說明溫暖潮濕空氣接觸輸送冷氣的低溫風管表面時可能凝結，未充分隔熱的風管可造成鏽蝕及周邊材料黴菌風險。",
       "limitations": "文章以風管配置與安裝為主，未提供所有風管系統的通用露點或隔熱厚度數值。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -66,7 +73,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned",
       "supports": "定義當表面溫度低於周圍空氣露點時會發生凝結，並建議適當密封、隔熱風管及妥善排出冷卻盤管凝結水。",
       "limitations": "資料主要討論住宅風管受潮及維護，不代表所有風管出水都源自同一位置或原因。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -75,7 +84,9 @@
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "說明空氣可攜帶水氣，當潮濕空氣流經低於露點的表面時會凝結。",
       "limitations": "提供一般水分傳輸原理，具體凝結量仍取決於空氣含濕量、表面溫度與氣流條件。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -175,7 +186,8 @@
       "claim_ids": [
         "C02",
         "C03"
-      ]
+      ],
+      "title": "注意事項"
     },
     {
       "type": "source_note",
