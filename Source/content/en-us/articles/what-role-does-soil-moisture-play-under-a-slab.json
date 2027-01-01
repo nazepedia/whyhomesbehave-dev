@@ -1,0 +1,199 @@
+{
+  "content_id": "whb-moisture-zh-tw-008",
+  "locale": "en-US",
+  "slug": "what-role-does-soil-moisture-play-under-a-slab",
+  "translation_of": "whb-moisture-zh-tw-008",
+  "topic_id": "moisture",
+  "seo_title": "What Role Does Soil Moisture Play Beneath a Concrete Slab?",
+  "meta_description": "Moist soil beneath a concrete slab can affect indoor conditions through vapor diffusion, capillary action, or leakage through cracks. Learn how under-slab vapor barriers, drainage, and condensation each play different roles.",
+  "h1": "What Role Does Soil Moisture Play Beneath a Concrete Slab?",
+  "dek": "A concrete slab does not completely isolate a building from soil moisture under all conditions. The design of the layers beneath the slab and moisture-control measures affect the risk of indoor dampness.",
+  "answer_first": "Soil moisture beneath a concrete slab can contribute to the indoor moisture load. Water in the soil may move through concrete or joints as water vapor, or travel through pores by capillary action. Liquid water may also enter through cracks, penetrations, or under groundwater pressure. Under-slab vapor-control and drainage layers can reduce different types of moisture risks, but they are not interchangeable. Surface condensation can also occur without direct water leakage.",
+  "claim_ids": [
+    "WHB-MOI-008-C01",
+    "WHB-MOI-008-C02",
+    "WHB-MOI-008-C03",
+    "WHB-MOI-008-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-008-S01",
+    "WHB-MOI-008-S02",
+    "WHB-MOI-008-S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-008-C01",
+      "text": "When basements and floor assemblies are in contact with soil, moisture can enter the building through groundwater, rainwater, capillary action, or water vapor movement.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S01",
+        "WHB-MOI-008-S02"
+      ],
+      "supports": "The cited sources include: U.S. Department of Energy, Building Science Education, Building Enclosure: Building Science—Intro Moisture Flow, which explains building moisture-transport mechanisms, including liquid water, capillary movement, moisture carried by air, and water-vapor diffusion; and Building Science Corporation, BSI-125: Concrete Basement Foundations, which discusses under-slab plastic vapor barriers, gravel layers, moisture transport through concrete slabs, and the relationship between cool slab surfaces and damp materials.",
+      "limitations": "Limitations: U.S. Department of Energy, Building Science Education, Building Enclosure: Building Science—Intro Moisture Flow, describes general mechanisms and does not predict moisture content or water penetration for a particular slab; Building Science Corporation, BSI-125: Concrete Basement Foundations, is a technical building-science discussion, and actual assembly performance depends on construction age, materials, groundwater level, and joint details. These sources provide general principles and guidance and cannot replace field measurements for a specific home."
+    },
+    {
+      "claim_id": "WHB-MOI-008-C02",
+      "text": "Water vapor can move through concrete or defects in an assembly, while localized cracks and penetrations may also provide pathways for moisture entry.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S02"
+      ],
+      "supports": "The cited source is Building Science Corporation, BSI-125: Concrete Basement Foundations, which discusses under-slab plastic vapor barriers, gravel layers, moisture transport through concrete slabs, and the relationship between cool slab surfaces and damp materials.",
+      "limitations": "Limitations: Building Science Corporation, BSI-125: Concrete Basement Foundations, is a technical building-science discussion, and actual assembly performance depends on construction age, materials, groundwater level, and joint details. This source provides general principles and guidance and cannot replace field measurements for a specific home."
+    },
+    {
+      "claim_id": "WHB-MOI-008-C03",
+      "text": "A gravel drainage layer, capillary break, and plastic vapor barrier beneath a slab help manage drainage, capillary water, and water-vapor risks, respectively.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S02",
+        "WHB-MOI-008-S03"
+      ],
+      "supports": "The cited sources include: Building Science Corporation, BSI-125: Concrete Basement Foundations, which discusses under-slab plastic vapor barriers, gravel layers, moisture transport through concrete slabs, and the relationship between cool slab surfaces and damp materials; and U.S. Department of Energy, Building Science Education, Crawlspace: Capillary Break at Crawlspace Floors, which explains that soil moisture can enter crawlspaces as liquid water or water vapor and introduces ground covers and drainage management.",
+      "limitations": "Limitations: Building Science Corporation, BSI-125: Concrete Basement Foundations, is a technical building-science discussion, and actual assembly performance depends on construction age, materials, groundwater level, and joint details; U.S. Department of Energy, Building Science Education, Crawlspace: Capillary Break at Crawlspace Floors, addresses crawlspaces and is not identical to every slab-on-grade detail. These sources provide general principles and guidance and cannot replace field measurements for a specific home."
+    },
+    {
+      "claim_id": "WHB-MOI-008-C04",
+      "text": "A colder concrete slab can expose nearby air or materials to a higher relative humidity and may lead to condensation when conditions are right.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S02"
+      ],
+      "supports": "The cited source is Building Science Corporation, BSI-125: Concrete Basement Foundations, which discusses under-slab plastic vapor barriers, gravel layers, moisture transport through concrete slabs, and the relationship between cool slab surfaces and damp materials.",
+      "limitations": "Limitations: Building Science Corporation, BSI-125: Concrete Basement Foundations, is a technical building-science discussion, and actual assembly performance depends on construction age, materials, groundwater level, and joint details. This source provides general principles and guidance and cannot replace field measurements for a specific home."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-008-S01",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "supports": "Explains moisture-transport mechanisms in buildings, including liquid water, capillary movement, moisture carried by air, and water-vapor diffusion.",
+      "limitations": "Describes general mechanisms and does not provide moisture-content or water-penetration predictions for a specific concrete slab.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-008-S02",
+      "title": "BSI-125: Concrete Basement Foundations",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
+      "supports": "Discusses under-slab plastic vapor barriers, gravel layers, moisture transport through concrete slabs, and the relationship between cool slab surfaces and damp materials.",
+      "limitations": "This is a technical building-science discussion; actual assembly performance depends on construction age, materials, groundwater level, and joint details.",
+      "accessed_at": "2027-01-01",
+      "published_at": "2021-07-20",
+      "source_type": "professional_organization"
+    },
+    {
+      "source_id": "WHB-MOI-008-S03",
+      "title": "Crawlspace: Capillary Break at Crawlspace Floors",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/crawlspace-capillary-break-crawlspace-floors",
+      "supports": "Explains that soil moisture can enter crawlspaces as liquid water or water vapor and introduces ground covers and drainage management.",
+      "limitations": "This guidance addresses crawlspaces and does not exactly match the details of every type of slab assembly.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Soil beneath a concrete slab is not merely background material unrelated to the home's moisture environment. Soil moisture content, groundwater location, drainage conditions, and the presence or absence of vapor-control and drainage layers beneath the slab can all affect whether moisture moves indoors. Even when the slab surface appears intact, it should not be assumed that moisture below it cannot affect the interior."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S01",
+        "WHB-MOI-008-S02"
+      ],
+      "text": "This section, “What Role Does Soil Moisture Play Beneath a Concrete Slab?”, draws on resources from U.S. Department of Energy, Building Science Education, and Building Science Corporation. The sources explain building moisture-transport mechanisms, including liquid water, capillary movement, moisture carried by air, and water-vapor diffusion, as well as under-slab plastic vapor barriers, gravel layers, moisture transport through concrete slabs, and the relationship between cool slab surfaces and damp materials. They describe general mechanisms rather than predicting moisture content or penetration for a specific slab. Actual assembly performance depends on construction age, materials, groundwater level, and joint details; individual homes must be assessed based on site conditions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-soil-moisture-moves",
+      "text": "How Does Soil Moisture Affect a Concrete Slab?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Moisture in soil can move in several ways. Liquid water may flow toward the foundation under gravity or water pressure; capillary action can draw water through small pores; and water vapor can diffuse through materials. Concrete is porous, and slab-to-wall joints, cracks, and pipe penetrations may also become localized moisture pathways. The relative importance of these mechanisms varies with soil conditions, groundwater level, materials, and construction details."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S01",
+        "WHB-MOI-008-S02"
+      ],
+      "text": "This section, “How Does Soil Moisture Affect a Concrete Slab?”, draws on resources from U.S. Department of Energy, Building Science Education, and Building Science Corporation. The sources explain building moisture-transport mechanisms, including liquid water, capillary movement, moisture carried by air, and water-vapor diffusion, as well as under-slab vapor barriers, gravel layers, moisture transport through concrete slabs, and cool slab surfaces. These are general mechanisms, not predictions for a particular slab; actual performance depends on construction age, materials, groundwater level, and joint details. Individual homes must be assessed on site."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "layers-under-concrete-slab",
+      "text": "Different Layers Beneath a Slab Address Different Problems"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Drainage layer:** Gravel or purpose-designed drainage materials help direct water toward the intended drainage point and reduce water accumulation beneath the slab.",
+        "**Capillary break:** Aggregate size and material arrangement can reduce the potential for liquid water to move upward through small pores.",
+        "**Water-vapor control layer:** A continuous, properly lapped and sealed vapor retarder can limit soil vapor from entering the slab or indoor space.",
+        "**Crack and penetration detailing:** Joints and penetrations need sealing and moisture-control details appropriate to the design."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S02",
+        "WHB-MOI-008-S03"
+      ],
+      "text": "This section, “Different Layers Beneath a Slab Address Different Problems,” draws on Building Science Corporation and U.S. Department of Energy, Building Science Education resources. The sources discuss under-slab vapor barriers, gravel layers, moisture transport through concrete slabs, cool slab surfaces, damp materials, soil moisture entering crawlspaces as liquid water or vapor, ground covers, and drainage management. The guidance is general: actual performance depends on construction age, materials, groundwater level, and joint details, and crawlspace details are not identical to every slab assembly. Individual homes must be assessed on site."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "slab-surface-condensation",
+      "text": "A Damp Slab Surface May Indicate Condensation Rather Than Leakage"
+    },
+    {
+      "type": "paragraph",
+      "text": "In some seasons, a concrete slab may be colder than the indoor air or materials above it. When humid air contacts the cooler surface, or objects remain in close contact with the slab and restrict drying, localized high humidity or condensation may result. A damp floor should therefore not automatically be assumed to indicate water leaking up from beneath the slab. Compare air and surface temperatures and humidity, and observe whether dampness changes with rainfall or the season."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S02"
+      ],
+      "text": "This section, “A Damp Slab Surface May Indicate Condensation Rather Than Leakage,” draws on Building Science Corporation guidance about under-slab vapor barriers, gravel layers, moisture transport through concrete slabs, cool slab surfaces, and damp materials. It is a general technical discussion; actual assembly performance depends on construction age, materials, groundwater level, and joint details. Individual homes must be assessed on site."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "If water continues to seep through a concrete floor or emerges from cracks, have it inspected by a qualified professional with relevant experience. Under-slab vapor barriers, drainage systems, and surface coatings address different problems and should not be treated as interchangeable.",
+      "title": "Vapor Control, Drainage, and Surface Coatings Address Different Problems"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S02",
+        "WHB-MOI-008-S03"
+      ],
+      "text": "This section, “A Damp Slab Surface May Indicate Condensation Rather Than Leakage,” draws on Building Science Corporation and U.S. Department of Energy, Building Science Education resources. The sources discuss under-slab vapor barriers, gravel layers, moisture transport through concrete slabs, cool slab surfaces, and damp materials, as well as soil moisture entering crawlspaces as liquid water or water vapor and the use of ground covers and drainage management. Actual performance depends on construction age, materials, groundwater level, and joint details; crawlspace details are not identical to every slab assembly. Individual homes must be assessed on site."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-stay-damp-after-dehumidifying",
+    "why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}
