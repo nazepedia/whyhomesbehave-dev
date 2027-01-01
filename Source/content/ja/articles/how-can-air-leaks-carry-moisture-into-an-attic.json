@@ -1,0 +1,313 @@
+{
+  "robots": "inherit",
+  "seo_title": "空気漏れはどのように水分を屋根裏へ運ぶ？｜住まいの現象研究室",
+  "meta_description": "暖かい室内空気が天井の隙間から寒い屋根裏へ漏れ、水蒸気を運ぶ仕組みを説明します。煙突効果、圧力、空気バリア、断熱、換気の関係を解説します。",
+  "h1": "空気漏れはどのように水分を屋根裏へ運ぶ？",
+  "dek": "空気漏れが運ぶのは熱だけではありません。冬には水蒸気を含む暖かい室内空気が天井の隙間から寒い屋根裏へ流れ込み、低温の材料に結露することがあります。",
+  "answer_first": "空気漏れは、流れる空気とともに水蒸気を運びます。冬に室内空気が天井の貫通部から寒い屋根裏へ流れ込むと、露点以下まで冷えたときに、屋根下地などの表面へ水分が付く場合があります。このリスクを減らすには、連続した天井の空気バリア、貫通部の密封、排気ダクトを屋外へ正しく導くこと、適切に設計された屋根裏換気を組み合わせる必要があります。",
+  "claim_ids": [
+    "AIR-01",
+    "AIR-02",
+    "AIR-03",
+    "AIR-04",
+    "AIR-05",
+    "AIR-06"
+  ],
+  "source_ids": [
+    "AIR-ASHRAE-ENVELOPE",
+    "AIR-DOE-ATTIC-SEAL",
+    "AIR-DOE-AIRBARRIER",
+    "AIR-DOE-MOISTURE-FLOW",
+    "AIR-ENERGYSTAR-VENT"
+  ],
+  "claims": [
+    {
+      "claim_id": "AIR-01",
+      "text": "空気漏れは、材料を通る水蒸気拡散とは異なり、流れる空気とともに水蒸気を運びます。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE",
+        "AIR-DOE-MOISTURE-FLOW"
+      ],
+      "supports": "ASHRAEと米国エネルギー省は、空気の流れが運ぶ水分と材料を通る水蒸気拡散を区別しています。",
+      "limitations": "同じ建物の構造内で二つのメカニズムが同時に起きる場合があります。どちらが重要かは圧力、材料、気候によって変わります。"
+    },
+    {
+      "claim_id": "AIR-02",
+      "text": "煙突効果、風圧、機械設備はいずれも圧力差を生み、屋根裏床の隙間から室内空気を動かすことがあります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE"
+      ],
+      "supports": "ASHRAEは風、機械システム、煙突効果が建物外皮の圧力差を生む原因だと説明しています。",
+      "limitations": "実際の空気の流れの方向は、高さ、天候、ファンの運転、漏気位置によって変わります。"
+    },
+    {
+      "claim_id": "AIR-03",
+      "text": "暖かく湿った室内空気が寒い屋根裏へ入ると、露点以下まで冷え、冷たい屋根下地や木材の表面に水分を残す場合があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE",
+        "AIR-DOE-AIRBARRIER"
+      ],
+      "supports": "ASHRAEは外皮の隙間を通る空気が構造内部の結露を引き起こす場合があると説明し、米国エネルギー省は一般的な通気型屋根裏で天井が空気バリアになると説明しています。",
+      "limitations": "結露の有無は空気中の水分量、表面温度、継続時間、構造によって異なります。この記事は特定の屋根裏を診断しません。"
+    },
+    {
+      "claim_id": "AIR-04",
+      "text": "屋根裏の点検口、照明、配線、天井の継ぎ目、ダクトの通路周辺の漏気は、天井の空気バリアを不連続にする場合があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-DOE-ATTIC-SEAL",
+        "AIR-DOE-AIRBARRIER"
+      ],
+      "supports": "米国エネルギー省は、天井の継ぎ目や配線、電気ボックス、照明、煙道、ダクトの貫通部を密封すべき場所として挙げています。",
+      "limitations": "適切な密封材は、防火等級、熱への曝露、電気に関する要件、地域の建築基準によって異なります。"
+    },
+    {
+      "claim_id": "AIR-05",
+      "text": "屋根裏換気は水分の一部を排出できますが、住宅からの大量の空気漏れを補えるわけではありません。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-ENERGYSTAR-VENT",
+        "AIR-DOE-ATTIC-SEAL"
+      ],
+      "supports": "ENERGY STARは換気によって屋根裏の熱や水分を取り除けると説明し、米国エネルギー省は屋根裏床の気密処理によって水分問題を防ぐよう勧めています。",
+      "limitations": "換気と気密の構成は、屋根裏が通気型か非通気型かによって異なります。"
+    },
+    {
+      "claim_id": "AIR-06",
+      "text": "浴室やキッチンの排気ダクトは屋外へ導き、屋根裏へ水蒸気を排出してはいけません。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-DOE-ATTIC-SEAL",
+        "AIR-ENERGYSTAR-VENT"
+      ],
+      "supports": "米国エネルギー省の屋根裏ガイドはダクトの通路や貫通部を密封すべき場所として挙げ、ENERGY STARは住宅の下部から屋根裏へ水分が入ることを防ぐ重要性を説明しています。",
+      "limitations": "引用資料は主に屋根裏の境界と換気を扱っています。排気口の終端は、ファンの製造元の要件と地域の機械・建築基準にも適合させる必要があります。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "AIR-ASHRAE-ENVELOPE",
+      "title": "Chapter 25: Heat, Air, and Moisture Control in Building Assemblies—Fundamentals",
+      "publisher": "ASHRAE",
+      "source_type": "Engineering handbook chapter",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch25/F25_Ch25_ip.aspx",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "風圧、機械設備による圧力、煙突効果が外皮の隙間を通る空気を動かす仕組みと、空気漏れが水分を運び局所的な構造内結露につながる可能性。",
+      "limitations": "一般的な建築外皮の技術資料です。実際の流れの方向と量は、建物の高さ、天候、換気設備、漏気経路によって異なります。"
+    },
+    {
+      "source_id": "AIR-DOE-ATTIC-SEAL",
+      "title": "Air Sealing Existing Attics",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Building-science guidance",
+      "url": "https://bsesc.energy.gov/energy-basics/air-sealing-existing-attics",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "断熱を追加する前に屋根裏床の貫通部を密封すること、気密処理が屋根裏の水分問題の予防に役立つこと。",
+      "limitations": "一般的な既存通気型屋根裏の詳細です。防火、燃焼機器、電気設備の離隔については適切な材料を使い、資格を持つ人が施工する必要があります。"
+    },
+    {
+      "source_id": "AIR-DOE-AIRBARRIER",
+      "title": "Air Barriers in Ventilated Attics",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Building-science guidance",
+      "url": "https://bsesc.energy.gov/energy-basics/air-barriers-ventilated-attics",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "一般的な通気型屋根裏では天井が空気バリアとなり、配線、照明、ダクトなどの設備貫通部を密封すべきこと。",
+      "limitations": "断熱層が天井面にある通気型屋根裏に関する説明です。屋根面で断熱する屋根裏や非通気型屋根裏では制御境界が異なります。"
+    },
+    {
+      "source_id": "AIR-DOE-MOISTURE-FLOW",
+      "title": "Building Enclosure: Building Science—Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Building-science guidance",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "空気が運ぶ水分を独立した水分輸送経路として扱い、気密、ダクトの密封、圧力バランスが関連する制御方法であること。",
+      "limitations": "入門的な指針であり、空気漏れの量を計算したり、特定の屋根裏表面が結露するかを予測したりするものではありません。"
+    },
+    {
+      "source_id": "AIR-ENERGYSTAR-VENT",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "通気型屋根裏では適切な断熱と気密によって下の室内の熱や水分の流入を抑え、換気によって屋根裏の熱と水分を取り除くという説明。",
+      "limitations": "一般的な通気型屋根裏の方針です。換気量や詳細は屋根設計と気候によって異なり、換気だけで天井の大きな漏気箇所を補うことはできません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "屋根裏の点検口から中をのぞくと乾いて見える場合でも、屋根下地の裏側には水分が少しずつ蓄積していることがあります。その経路の一つが、下の居住空間からの空気漏れです。室内空気には水蒸気が含まれています。圧力差によってその空気が天井の隙間から寒い屋根裏へ流れ込むと、冷えた空気が低温の材料に水分を残す場合があります。つまり屋根裏の水分管理は換気だけの問題ではなく、住宅と屋根裏の境界も重要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-carries-moisture",
+      "text": "空気漏れは水蒸気を運ぶ"
+    },
+    {
+      "type": "paragraph",
+      "text": "水分は建物内を複数の方法で移動します。液体の水は雨水や配管の漏水として侵入することがあります。水分は毛細管作用や、多孔質材料を通る水蒸気拡散によっても移動します。空気漏れはこれらとは異なり、流れる空気がその中に混ざっている水蒸気を一緒に運びます。隙間を通って空気が移動する条件では、壁や屋根裏の空洞へ運ばれる水分量が、材料を通じた拡散よりもはるかに多くなる場合があります。"
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAEと米国エネルギー省は、空気が運ぶ水分と水蒸気拡散を区別し、空気漏れを水分輸送の経路として扱っています。",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE",
+        "AIR-DOE-MOISTURE-FLOW"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-air-moves-up",
+      "text": "なぜ室内空気は上へ流れて屋根裏に入るのか"
+    },
+    {
+      "type": "paragraph",
+      "text": "寒い時期には、室内空気は通常、屋外より暖かくなります。この温度差は煙突効果を生みます。空気圧は高さによって変わり、その圧力分布によって、建物上部の隙間から空気が外へ流れる場合があります。風や排気ファンなどの機械設備も圧力差を強めたり、変化させたりします。すべての住宅で常に同じ方向へ空気が流れるわけではありませんが、天井面はこうした力に対抗する重要な境界です。"
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAEは、風、機械システム、煙突効果が圧力差を生み、空気を建物外皮に通す力になると説明しています。",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-in-cold-attic",
+      "text": "湿った室内空気が寒い屋根裏へ入るとどうなるか"
+    },
+    {
+      "type": "paragraph",
+      "text": "冬には屋根下地、釘、木材などの屋根裏の表面が非常に冷たくなる場合があります。暖かい室内空気が上へ漏れ、露点以下まで冷えると、これらの表面に水分が凝結することがあります。さらに寒い場合は、水蒸気が先に霜となり、その後に融けることもあります。繰り返し濡れると、特に乾きにくい場所で木材や断熱材に影響する可能性があります。リスクは室内の水分量、屋外の天候、表面温度、漏気量、継続時間によって異なります。"
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAEは外皮の隙間を通る空気が局所的な結露を引き起こす場合があると説明し、米国エネルギー省は通気型屋根裏で天井の空気バリアが重要だと示しています。",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE",
+        "AIR-DOE-AIRBARRIER"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "common-leak-locations",
+      "text": "よくある漏気箇所"
+    },
+    {
+      "type": "paragraph",
+      "text": "屋根裏の床面には、設備や開口部による多くの中断があります。よくある場所には、屋根裏点検口、埋込照明、天井ファン、電気ボックス、配線穴、配管貫通部、間仕切り壁の上部、煙道の周囲、ダクトの通路などがあります。小さな開口部が多数ある場合もあれば、ダクト通路や点検口の周囲に大きな隙間がある場合もあります。個々の穴が目立つかどうかより、漏気経路全体が重要です。"
+    },
+    {
+      "type": "source_note",
+      "text": "米国エネルギー省は、既存の通気型屋根裏で断熱材を追加する前に密封すべき場所として、天井の継ぎ目や設備の貫通部を挙げています。",
+      "source_ids": [
+        "AIR-DOE-ATTIC-SEAL",
+        "AIR-DOE-AIRBARRIER"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ventilation-is-not-enough",
+      "text": "なぜ換気だけでは不十分なのか"
+    },
+    {
+      "type": "paragraph",
+      "text": "通気型屋根裏は、屋外の空気と交換するように設計されています。この気流は熱や水分の一部を取り除けますが、天井から無制限に漏れ込む室内空気まで処理できるとは限りません。より適切な方針は、屋根裏との境界を連続させ、天井の貫通部を密封し、換気経路を確保し、浴室やキッチンの排気ダクトが屋外へつながっていることを確認することです。これらは互いに補い合う対策であり、代替関係ではありません。"
+    },
+    {
+      "type": "source_note",
+      "text": "ENERGY STARは屋根裏換気の役割を説明し、米国エネルギー省は水分問題を防ぐために屋根裏床の貫通部を密封するよう勧めています。",
+      "source_ids": [
+        "AIR-ENERGYSTAR-VENT",
+        "AIR-DOE-ATTIC-SEAL"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "屋根裏のよくある漏気箇所と維持すべき制御層",
+      "headers": [
+        "場所",
+        "重要な理由",
+        "一般的な制御原則"
+      ],
+      "rows": [
+        [
+          "屋根裏点検口。",
+          "天井面にある大きな開口部です。",
+          "構造に適合し、気密性が高く、パッキンと断熱を備えた蓋を使用します。"
+        ],
+        [
+          "照明器具と電気設備の開口部。",
+          "小さな隙間が多数集まると、大きな漏気経路になる場合があります。",
+          "電気・防火の離隔条件に適合する気密処理を使用します。"
+        ],
+        [
+          "配管と配線の貫通部。",
+          "開口部が居室と屋根裏の空洞をつなぎます。",
+          "用途と法規に適合した材料で貫通部の周囲を密封します。"
+        ],
+        [
+          "ダクトの通路と排気管。",
+          "漏気によって調整済みの空気や湿った空気が屋根裏へ運ばれる場合があります。",
+          "天井の境界を密封し、排気ダクトの出口が屋外にあることを確認します。"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-check",
+      "text": "屋根裏の断熱を追加する前に確認したいこと"
+    },
+    {
+      "type": "list",
+      "style": "ordered",
+      "items": [
+        "從閣樓側檢查是否有可見水痕、類似黴菌的生長、鏽蝕或潮濕隔熱材。",
+        "確認閣樓設計是通風式還是非通風式。",
+        "檢查閣樓檢修口、牆頂板、電線與管線穿孔、燈具及風管通道。",
+        "確認浴室或廚房排氣管是否接妥，且終端確實排到室外。",
+        "確認簷口與屋頂通風路徑沒有被隔熱材料堵住。",
+        "靠近煙道、燃燒設備、電氣管線及防火構造的工程，應交由適當專業人員處理。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要為了阻止漏風而堵住閣樓通風口",
+      "text": "天花板空氣屏障與閣樓通風開口，是通風式閣樓中的不同部分。正確目標是阻止住宅空氣不受控制地漏入閣樓，同時保留設計好的戶外通風路徑。"
+    }
+  ],
+  "related_articles": [
+    "can-adding-insulation-make-moisture-problems-worse",
+    "why-is-the-attic-so-hot",
+    "why-is-my-house-so-humid",
+    "why-does-a-bathroom-stay-humid-after-showering"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow",
+    "condensation"
+  ],
+  "content_id": "MOIST-AIR-LEAKS-ATTIC",
+  "locale": "ja",
+  "slug": "how-can-air-leaks-carry-moisture-into-an-attic",
+  "translation_of": "MOIST-AIR-LEAKS-ATTIC",
+  "topic_id": "moisture"
+}
