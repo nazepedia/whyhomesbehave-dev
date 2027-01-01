@@ -26,57 +26,67 @@
   "claims": [
     {
       "claim_id": "CLM-01",
-      "statement": "通風閣樓與不通風閣樓最核心的區別在於熱與氣密邊界位置：前者位於天花板平面（閣樓屬未調節空間），後者位於屋頂板下方（閣樓納入已調節外殼內）。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-02"
-      ]
+      ],
+      "text": "通風閣樓通常把住宅的熱與氣密邊界設在閣樓地板或頂層天花板；不通風閣樓則把邊界移到屋頂斜板或屋面板下方，使閣樓納入受調節的建築外殼。",
+      "supports": "引用來源「Air Sealing and Insulating Ceilings in Vented Attics、Types of Insulation」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "CLM-02",
-      "statement": "設計得當的通風閣樓透過屋簷進氣口與屋脊／高處排氣口形成氣流路徑，可協助降低夏季閣樓高溫，並在寒冷地區減少冬季濕氣累積與冰壩（ice dam）風險。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-04"
-      ]
+      ],
+      "text": "通風閣樓依靠設計好的室外進氣與排氣路徑降低夏季閣樓熱累積，並在部分氣候條件下協助排出進入閣樓的水氣；但通風不能取代天花板氣密。",
+      "supports": "引用來源「Air Sealing and Insulating Ceilings in Vented Attics、ASHRAE Handbook — Fundamentals」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "CLM-03",
-      "statement": "不通風閣樓將空調風管與設備包覆於接近室內溫濕度的環境中，可顯著減輕未調節空間常見的風管傳導熱損與極端高溫暴露。",
       "risk_level": "GREEN",
       "source_ids": [
         "SRC-01",
         "SRC-02"
-      ]
+      ],
+      "text": "不通風閣樓必須依氣候與屋頂組件設計連續的空氣控制、保溫及水氣管理，使敏感屋面層維持適當溫度並限制濕空氣進入。",
+      "supports": "引用來源「Air Sealing and Insulating Ceilings in Vented Attics、Types of Insulation」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "CLM-04",
-      "statement": "由於缺乏室外空氣吹乾路徑，不通風閣樓依賴嚴格的氣密與冷凝面溫度控制；依據 IRC 等建築規範框架，不同氣候區需在屋頂板側配置相應條件的氣密隔熱層以防冬季水氣凝結。",
       "risk_level": "YELLOW",
       "source_ids": [
         "SRC-01",
         "SRC-03"
-      ]
+      ],
+      "text": "不通風屋頂組件的可行條件與所需隔熱配置可能受採用的住宅規範、氣候區及材料性質限制；應依所在地現行法規與完整屋頂組件判定。",
+      "supports": "引用來源「Air Sealing and Insulating Ceilings in Vented Attics、2021 International Residential Code — Chapter 8: Roof-Ceiling Construction」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     },
     {
       "claim_id": "CLM-05",
-      "statement": "將既有通風閣樓單純封堵通風口而未搭配經計算的屋頂隔熱、防潮與法規檢核，可能大幅提高屋面板冷凝、腐朽與黴菌風險。",
       "risk_level": "YELLOW",
       "source_ids": [
         "SRC-01",
         "SRC-03"
-      ]
+      ],
+      "text": "若未先設計合適的屋頂熱濕控制組件就封閉既有通風口，可能改變原本的乾燥與通風路徑，增加濕氣累積風險；改造前需由熟悉當地規範的專業人員評估。",
+      "supports": "引用來源「Air Sealing and Insulating Ceilings in Vented Attics、2021 International Residential Code — Chapter 8: Roof-Ceiling Construction」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
     }
   ],
   "sources": [
     {
       "source_id": "SRC-01",
-      "title": "Building America Solution Center",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
       "organization": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
-      "url": "https://basc.pnnl.gov/",
-      "source_type": "national_laboratory",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "source_type": "national_lab",
       "supports": "支持通風與不通風閣樓的邊界定義、屋簷／屋脊進排氣配置、風管位置考量、冷凝面控制與不可任意封堵通風口的建築實務原則。",
       "limitations": "依據北美木造斜屋頂與氣候區系統撰寫，若套用於平屋頂混凝土構造或不同防水層系統，構造細節並不直接相同。",
       "claim_ids": [
@@ -86,27 +96,31 @@
         "CLM-04",
         "CLM-05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE",
+      "published_at": ""
     },
     {
       "source_id": "SRC-02",
-      "title": "U.S. Department of Energy — Energy Saver",
+      "title": "Types of Insulation",
       "organization": "美國能源部（U.S. Department of Energy, DOE）",
-      "url": "https://www.energy.gov/energysaver",
-      "source_type": "government_agency",
+      "url": "https://bsesc.energy.gov/energy-basics/types-insulation",
+      "source_type": "government",
       "supports": "支持閣樓隔熱與通風如何影響住宅冷暖氣負荷、以及閣樓內設備受溫差衝擊的基本觀念。",
       "limitations": "屬於住宅教育通識資源，未細分特定氣候區各別工程比例計算與屋頂檢驗法規。",
       "claim_ids": [
         "CLM-01",
         "CLM-03"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE), Building Science Education",
+      "published_at": ""
     },
     {
       "source_id": "SRC-03",
-      "title": "International Residential Code (IRC) & IECC Building Envelope Framework",
+      "title": "2021 International Residential Code — Chapter 8: Roof-Ceiling Construction",
       "organization": "國際法規委員會（International Code Council, ICC）",
-      "url": "https://www.iccsafe.org/",
+      "url": "https://codes.iccsafe.org/content/IRC2021P2/chapter-8-roof-ceiling-construction",
       "source_type": "model_code",
       "supports": "支持國際住宅規範（IRC）／國際節能規範（IECC）對於不通風閣樓組件之冷凝控制、氣候區分類與防火隔熱保護的法規架構。",
       "limitations": "具體要求的隔熱 R 值比例、防火覆蓋層規定與版本條文會隨法規修訂版次及各地方政府採納情況而異，實作前應查核當地現行法規。",
@@ -114,20 +128,24 @@
         "CLM-04",
         "CLM-05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "International Code Council (ICC)"
     },
     {
       "source_id": "SRC-04",
       "title": "ASHRAE Handbook — Fundamentals",
       "organization": "美國冷凍空調工程師學會（ASHRAE）",
-      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
-      "source_type": "professional_standard",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch25/F25_Ch25_si.aspx",
+      "source_type": "professional_association",
       "supports": "支持閣樓空氣交換與熱濕傳遞原理，包括浮力／風壓驅動屋頂通風及水氣接觸冷屋面板之結露熱力學機制。",
       "limitations": "工程手冊偏向物理原則與模型分析，無法涵蓋單棟建築之屋面漏水歷史或施工瑕疵。",
       "claim_ids": [
         "CLM-02"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
     }
   ],
   "content_blocks": [
