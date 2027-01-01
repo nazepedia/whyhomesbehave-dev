@@ -1783,6 +1783,7 @@ def copy_assets(destination: Path) -> None:
         SOURCE / "assets" / "js" / "site.js": destination / "assets" / "js" / "site.js",
         SOURCE / "assets" / "js" / "bootstrap.bundle.min.js": destination / "assets" / "js" / "bootstrap.bundle.min.js",
         SOURCE / "assets" / "images" / "favicon.svg": destination / "assets" / "images" / "favicon.svg",
+        SOURCE / "assets" / "images" / "home-hero.webp": destination / "assets" / "images" / "home-hero.webp",
         SOURCE / "assets" / "vendor" / "bootstrap" / "LICENSE": destination / "assets" / "vendor" / "bootstrap" / "LICENSE.txt",
     }
     for src, dest in mapping.items():
