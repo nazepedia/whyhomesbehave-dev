@@ -1395,6 +1395,7 @@ def validate_deployment_tree(
         Path("assets/js/site.js"),
         Path("assets/js/bootstrap.bundle.min.js"),
         Path("assets/images/favicon.svg"),
+        Path("assets/images/home-hero.webp"),
         Path("assets/vendor/bootstrap/LICENSE.txt"),
     }
     required_platform_files = {Path("_headers"), Path("_redirects"), Path("robots.txt"), Path("sitemap.xml")}
@@ -3506,7 +3507,7 @@ def main() -> None:
     skipped = expected_routes - expected_page_paths
     skipped |= {
         Path("assets") / name
-        for name in ("css/site.css", "css/bootstrap.min.css", "js/site.js", "js/bootstrap.bundle.min.js", "images/favicon.svg")
+        for name in ("css/site.css", "css/bootstrap.min.css", "js/site.js", "js/bootstrap.bundle.min.js", "images/favicon.svg", "images/home-hero.webp")
         if not (SOURCE / "assets" / name).is_file()
     }
     if not (SOURCE / "assets" / "vendor" / "bootstrap" / "LICENSE").is_file():
