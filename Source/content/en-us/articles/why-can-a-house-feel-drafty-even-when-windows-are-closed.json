@@ -1,0 +1,344 @@
+{
+  "content_id": "whb-b06-09",
+  "locale": "en-US",
+  "slug": "why-can-a-house-feel-drafty-even-when-windows-are-closed",
+  "translation_of": "whb-b06-09",
+  "topic_id": "heat-airflow",
+  "seo_title": "Why Can a House Feel Drafty Even When the Windows Are Closed? Air Leakage, Cold Downdrafts, and Radiation | Why Homes Behave",
+  "meta_description": "Why can you still feel a cold draft near a window or corner even when every window is firmly shut? This article distinguishes hidden building-envelope air leakage, natural downdrafts caused by cold glass, and radiant cooling sensations to help identify the conditions and risks objectively.",
+  "h1": "Why Can a House Still Feel Drafty with the Windows Closed?",
+  "dek": "Feeling a draft does not necessarily mean that a window has been left open. Sometimes air is leaking through concealed gaps outside the window frame. In other cases, no cold outdoor air is entering at all; instead, cold glass and walls are creating natural convection and radiant cooling sensations.",
+  "answer_first": "A draft or chill despite tightly closed windows usually comes from one or more of three distinct physical mechanisms. First, actual outdoor-air infiltration: pressure differences drive air indoors through joints around window frames, wall outlets, recessed lights, attic openings, or pipe penetrations. Second, a natural downdraft from cold surfaces: warm indoor air cools and becomes denser when it contacts cold glass or an inadequately insulated wall, then slides toward the floor, making it feel as though the window is leaking. Third, radiant cooling: the body loses net radiant heat to a cold surface and feels chilly. Which mechanism is present, or whether all three coexist, depends on temperature differences, airtightness, surface temperatures, and indoor-outdoor pressure conditions.",
+  "claim_ids": [
+    "clm-b06-09-01",
+    "clm-b06-09-02",
+    "clm-b06-09-03",
+    "clm-b06-09-04",
+    "clm-b06-09-05"
+  ],
+  "source_ids": [
+    "src-doe-energysaver-air-sealing",
+    "src-nrcan-keeping-heat-in",
+    "src-energystar-seal-insulate",
+    "src-ashrae-fundamentals",
+    "src-ashrae-55",
+    "src-epa-iaq",
+    "SAGE-COLD-SURFACE-2004"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-09-01",
+      "statement": "Even when window sashes are tightly closed, concealed openings in the building enclosure—such as gaps around window frames, exterior-wall outlets, ceiling recessed lights, attic hatches, pipe penetrations, and rim-joist joints—may allow significant air infiltration driven by wind pressure, the stack effect, or negative pressure from exhaust fans.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in",
+        "src-energystar-seal-insulate"
+      ],
+      "text": "Even when window sashes are tightly closed, concealed openings in the building enclosure—such as gaps around window frames, exterior-wall outlets, ceiling recessed lights, attic hatches, pipe penetrations, and rim-joist joints—may allow significant air infiltration driven by wind pressure, the stack effect, or negative pressure from exhaust fans.",
+      "supports": "The U.S. Department of Energy's residential air-sealing guide, Natural Resources Canada's residential air-leakage resources, and ENERGY STAR's sealing and insulation guidance all identify window-frame joints, pipe penetrations, and enclosure joints as potential unintended airflow paths.",
+      "limitations": "The sources provide common residential-construction principles and improvement guidance; they cannot identify the actual leakage location in a particular home. On-site inspection or blower-door testing is required."
+    },
+    {
+      "claim_id": "clm-b06-09-02",
+      "statement": "When warmer indoor air contacts cold glazing or the interior surface of an inadequately insulated exterior wall, it cools, becomes denser, and flows downward along the surface, forming a cold downdraft. This can create a sensation similar to a cold draft even when the window is completely airtight.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-nrcan-keeping-heat-in",
+        "SAGE-COLD-SURFACE-2004"
+      ],
+      "text": "When warmer indoor air contacts cold glazing or the interior surface of an inadequately insulated exterior wall, it cools, becomes denser, and flows downward along the surface, forming a cold downdraft. This can create a sensation similar to a cold draft even when the window is completely airtight.",
+      "supports": "Natural Resources Canada's building-envelope resources and the CFD study by Manz and Frank on cold vertical surfaces support the finding that air near a cold surface cools and descends, potentially causing localized thermal discomfort.",
+      "limitations": "The study covers a limited set of conditions and surface geometries. Actual downdraft strength depends on glass surface temperature, window height, indoor-outdoor temperature difference, and nearby airflow."
+    },
+    {
+      "claim_id": "clm-b06-09-03",
+      "statement": "When a person is near a large area of cold glazing or an uninsulated exterior wall, localized downdrafts and net radiant heat exchange toward the cold surface may cause discomfort. Even when air velocity is low, this localized cooling may be perceived as a draft.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-55",
+        "src-ashrae-fundamentals",
+        "SAGE-COLD-SURFACE-2004"
+      ],
+      "text": "When a person is near a large area of cold glazing or an uninsulated exterior wall, localized downdrafts and net radiant heat exchange toward the cold surface may cause discomfort. Even when air velocity is low, this localized cooling may be perceived as a draft.",
+      "supports": "Research by Manz and Frank indicates that cold vertical surfaces can cause localized thermal discomfort through downdrafts and infrared radiant exchange. ASHRAE Standard 55 provides thermal-comfort concepts involving mean radiant temperature and radiant asymmetry.",
+      "limitations": "The study is not a survey of subjective perceptions across all people. Describing localized cooling as “feeling like a draft” explains a sensation and does not prove that outdoor air is infiltrating."
+    },
+    {
+      "claim_id": "clm-b06-09-04",
+      "statement": "Indoor-outdoor pressure differences—for example, when range hoods or bathroom exhaust fans operate, doors cause pressure imbalance, or forced-air ducts leak—can intensify drafts from concealed leakage paths. Replacing window weatherstripping alone may not resolve every draft sensation.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-energystar-seal-insulate",
+        "src-ashrae-fundamentals"
+      ],
+      "text": "Indoor-outdoor pressure differences—for example, when range hoods or bathroom exhaust fans operate, doors cause pressure imbalance, or forced-air ducts leak—can intensify drafts from concealed leakage paths. Replacing window weatherstripping alone may not resolve every draft sensation.",
+      "supports": "DOE and ENERGY STAR air-sealing resources explain that pressure differences drive air through joints in the building enclosure. ASHRAE building-airflow principles also support the combined effects of wind pressure, the stack effect, and mechanical equipment on airflow.",
+      "limitations": "The sources explain general airflow principles and do not measure pressure differences or airflow in the hypothetical home discussed here. The relative contribution of each leakage path must be confirmed on site."
+    },
+    {
+      "claim_id": "clm-b06-09-05",
+      "statement": "If a homeowner seals large areas of the house to eliminate drafts without planning controlled ventilation or considering exhaust and makeup-air safety for combustion appliances such as gas ranges, water heaters, or fireplaces, indoor air quality may deteriorate, moisture may accumulate, or combustion products including carbon monoxide may spill back indoors.",
+      "risk_level": "RED",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in"
+      ],
+      "text": "If a homeowner seals large areas of the house to eliminate drafts without planning controlled ventilation or considering exhaust and makeup-air safety for combustion appliances such as gas ranges, water heaters, or fireplaces, indoor air quality may deteriorate, moisture may accumulate, or combustion products including carbon monoxide may spill back indoors.",
+      "supports": "EPA indoor-air-quality remodeling guidance and DOE and NRCan air-sealing resources support maintaining appropriate ventilation when improving airtightness, while considering moisture control and makeup-air and exhaust safety for combustion appliances.",
+      "limitations": "These are general indoor-air-quality and building-safety principles, not safety certifications for individual appliances or medical diagnoses. Combustion appliances and pressure conditions should be inspected by qualified personnel."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-doe-energysaver-air-sealing",
+      "title": "Guide to Air Sealing",
+      "organization": "U.S. Department of Energy (DOE)",
+      "source_type": "government",
+      "url": "https://www.energy.gov/sites/prod/files/guide_to_air_sealing.pdf#page=1",
+      "supports": "Supports practical guidance on common concealed air-leakage locations in homes and the need to consider ventilation alongside air sealing.",
+      "limitations": "The guide lists common residential leakage locations. The main gaps in older or reinforced-concrete homes may differ from those in North American timber-frame houses.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-nrcan-keeping-heat-in",
+      "title": "Keeping the Heat In — Air Leakage and Stack Effect",
+      "organization": "Natural Resources Canada (NRCan)",
+      "source_type": "government",
+      "url": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/pdf/housing/Chapter3_e.pdf#page=20",
+      "supports": "Supports a systematic educational framework for distinguishing actual air leakage from downdrafts along cold windows, and for considering ventilation and combustion safety after air sealing.",
+      "limitations": "Most examples involve cold winter conditions, but the physical principles of downdrafts along cold surfaces and pressure-driven infiltration also apply under other temperature-difference conditions.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Natural Resources Canada (NRCan)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-energystar-seal-insulate",
+      "title": "Seal and Insulate",
+      "organization": "U.S. Environmental Protection Agency / U.S. Department of Energy ENERGY STAR Program",
+      "source_type": "government",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate",
+      "supports": "Provides homeowner guidance on air-infiltration paths, sources of pressure differences, and systematic assessment of leakage locations.",
+      "limitations": "It cannot replace professional on-site testing with a blower door or infrared thermography.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency / U.S. Department of Energy ENERGY STAR Program",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "organization": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "supports": "Supports fundamental theory concerning downdrafts in natural-convection boundary layers near cold surfaces, radiant heat exchange, and air infiltration driven by combined wind pressure, stack effect, and mechanical exhaust.",
+      "limitations": "This is a general engineering-physics framework; the intensity of the sensation depends on glazing thermal performance, room height, and occupant distance from the surface.",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-ashrae-55",
+      "title": "ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy",
+      "organization": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy",
+      "supports": "Supports standard definitions explaining how draft discomfort, mean radiant temperature, and radiant asymmetry jointly affect human thermal sensation.",
+      "limitations": "Focuses on evaluating thermal comfort for occupants in general indoor environments; it cannot diagnose leaks or structural defects in a specific building.",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-epa-iaq",
+      "title": "Best Practices for Indoor Air Quality when Remodeling Your Home",
+      "organization": "U.S. Environmental Protection Agency (EPA)",
+      "source_type": "government",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/best-practices-indoor-air-quality-when-remodeling-your-home",
+      "supports": "Supports environmental-health principles requiring adequate ventilation, moisture control, and safe makeup air and exhaust for combustion appliances when improving residential airtightness.",
+      "limitations": "These are risk-management guidelines and do not inspect or certify individual appliances.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "published_at": ""
+    },
+    {
+      "source_id": "SAGE-COLD-SURFACE-2004",
+      "title": "Analysis of Thermal Comfort Near Cold Vertical Surfaces by Means of Computational Fluid Dynamics",
+      "publisher": "Indoor and Built Environment (SAGE Publications)",
+      "source_type": "journal_article",
+      "url": "https://journals.sagepub.com/doi/10.1177/1420326X04043733",
+      "published_at": "2004-06-01",
+      "accessed_at": "2027-01-01",
+      "supports": "Manz and Frank used computational fluid dynamics (CFD) to analyze indoor thermal comfort near cold vertical surfaces. Their research indicates that cold surfaces may cause localized thermal discomfort through downdrafts and infrared radiant exchange.",
+      "limitations": "The study analyzes specific room geometries and cold-surface cases. It cannot directly quantify air speed or sensation near every residential window; actual results depend on surface temperature, room dimensions, and occupant position."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "three-causes-of-draft",
+      "text": "Three Physically Distinct Causes Can Feel Like a Draft"
+    },
+    {
+      "type": "paragraph",
+      "text": "During cold spells or windy days in autumn and winter, people may find that every living-room window is firmly latched, yet they still feel a chill on the back of the neck while sitting on the sofa or sense a cold stream near the floor around their ankles. Focusing only on whether a window is left open or poorly made can cause the actual physical mechanism to be overlooked."
+    },
+    {
+      "type": "table",
+      "caption": "Comparison of Three Physical Mechanisms That Can Feel Like a Draft with Windows Closed",
+      "headers": [
+        "Mechanism",
+        "Does Outdoor Air Enter Directly?",
+        "Typical Locations and Conditions",
+        "Key Clues"
+      ],
+      "rows": [
+        [
+          "Draft from concealed air leakage",
+          "Yes (outdoor air passes through gaps in the building enclosure)",
+          "Gaps around window frames, exterior-wall outlets, recessed lights, attic hatches, or when range hoods and exhaust fans are operating",
+          "Strongly associated with wind direction, outdoor wind speed, exhaust equipment, or the stack effect"
+        ],
+        [
+          "Natural-convection downdraft from a cold surface",
+          "No (indoor air circulates by itself)",
+          "Below large single-pane windows, older aluminum windows, or cold exterior walls with poor insulation",
+          "Even with an airtight window, cooled indoor air can descend along the glass when the indoor-outdoor temperature difference is large enough"
+        ],
+        [
+          "Radiant cooling sensation (low mean radiant temperature)",
+          "No (no noticeable airflow is required)",
+          "Sitting or lying with one's back to, or close to, cold glazing or an uninsulated wall",
+          "The indoor air thermometer reads normally, but the side of the body facing the window feels noticeably colder"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "hidden-leakage-paths",
+      "text": "Closed Window Sashes Do Not Mean the Building Enclosure Has No Gaps"
+    },
+    {
+      "type": "paragraph",
+      "text": "Air infiltration driven by pressure requires two conditions: a gap and a pressure difference. Even if the window sash, glass, and weatherstripping are well sealed, air paths may still exist at the junction between the frame and concrete or timber construction, behind exterior-wall outlet boxes, around pipes and recessed lights passing through ceilings, at attic access hatches, and in wall-to-floor gaps."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pressure differences may be caused by strong outdoor winds, the stack effect in multi-story homes, or the operation of powerful range hoods, bathroom exhaust fans, clothes dryers, or an HVAC system with unbalanced return airflow. Once negative pressure develops, it quietly draws outdoor air through these hidden openings. The cold air may not be entering through the window beside you at all; it may travel from a stairwell or wall base and pass across your feet."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in",
+        "src-energystar-seal-insulate"
+      ],
+      "claim_ids": [
+        "clm-b06-09-01"
+      ],
+      "text": "Common concealed leakage locations in homes are based on air-sealing guidance from the U.S. Department of Energy, NRCan, and ENERGY STAR. These sources list common airflow paths in building enclosures, but actual leakage locations still require inspection."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-energystar-seal-insulate",
+        "src-ashrae-fundamentals"
+      ],
+      "claim_ids": [
+        "clm-b06-09-04"
+      ],
+      "text": "The effects of wind pressure, stack effect, and mechanical exhaust on pressure differences are based on building-airflow resources from the U.S. Department of Energy, ENERGY STAR, and ASHRAE. The leakage rate in an individual home requires on-site measurement."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "no-leak-still-cold",
+      "text": "Why Can It Feel Like a Cold Draft Near a Window Even When There Is No Leakage?"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "cold-window-downdraft",
+      "text": "A Cold Downdraft Generated by Indoor Air Itself"
+    },
+    {
+      "type": "paragraph",
+      "text": "Consider a winter day when outdoor temperatures are low and the indoor space is heated. When warm indoor air contacts cold glass, it cools and becomes denser, then flows down along the glass to the floor and spreads into the living room. This natural-convection downdraft occurs entirely indoors, yet the sensation near the feet can feel almost identical to air leaking through a door or window."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-nrcan-keeping-heat-in",
+        "SAGE-COLD-SURFACE-2004"
+      ],
+      "claim_ids": [
+        "clm-b06-09-02"
+      ],
+      "text": "The downdraft of indoor air near cold glass is discussed in ASHRAE and NRCan resources and in Manz and Frank's research on cold vertical surfaces. Actual airflow speed and extent vary with room and surface conditions."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "radiant-asymmetry",
+      "text": "Radiant Asymmetry Can Be Mistaken for Air Leakage"
+    },
+    {
+      "type": "paragraph",
+      "text": "When a person is near cold glass or an exterior wall, they may be affected not only by downdrafts near the cold surface but also by radiant heat exchange with that surface. Research shows that this thermal discomfort can occur even when air speed is low. Therefore, a sensation that feels like a draft does not necessarily mean outdoor air is infiltrating."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-55",
+        "src-ashrae-fundamentals",
+        "SAGE-COLD-SURFACE-2004"
+      ],
+      "claim_ids": [
+        "clm-b06-09-03"
+      ],
+      "text": "Downdrafts and radiant discomfort caused by cold surfaces are discussed in ASHRAE Standard 55, ASHRAE Fundamentals, and the research by Manz and Frank. These sources do not indicate that outdoor air leakage must be present."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Balancing Airtightness and Ventilation Safety",
+      "text": "Reducing draft discomfort can improve comfort and energy efficiency, but completely preventing air exchange is not safe. If occupants excessively seal gaps throughout the home without planning controlled ventilation, indoor pollutants and moisture may accumulate. Combustion appliances that require makeup air, such as some gas water heaters, boilers, or fireplaces, may also experience inadequate venting or backdrafting. The guiding principle should be appropriate airtightness combined with controlled ventilation. Where necessary, a qualified professional should evaluate the home using instruments."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Sensation Alone Is Not Enough to Determine the Cause",
+      "text": "If the draft sensation intensifies immediately when a range hood is turned on or during strong winds, concealed air leakage and pressure differences are more likely. If it persists in calm weather but is substantially reduced when airflow is checked with a light thread or when heavy curtains are drawn, downdrafts along cold surfaces and radiant cooling may be among the main causes. Multiple factors often coexist in existing homes; the result depends on the season, glazing conditions, and indoor-outdoor pressure."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in"
+      ],
+      "claim_ids": [
+        "clm-b06-09-05"
+      ],
+      "text": "The relationship among airtightness, ventilation, moisture, and combustion-appliance safety is based on residential-building guidance from the EPA, DOE, and NRCan. Specific safety conditions must be assessed by a qualified professional."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-stack-effect-in-a-multi-story-house",
+    "what-is-the-difference-between-conduction-convection-and-radiation-in-a-house",
+    "how-does-insulation-in-a-wall-change-heat-flow",
+    "why-can-a-forced-air-system-create-uneven-temperatures"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}
