@@ -9,7 +9,6 @@
   "h1": "室內空氣品質與濕度為什麼有關聯？",
   "dek": "濕度是室內空氣品質的重要因素，但不是唯一因素。降低濕度之外，也要處理水源、污染源與換氣問題。",
   "answer_first": "過高濕度和受潮材料可能增加生物性污染物生長機會；日常活動會產生水氣，而室內空氣品質還需要污染源控制、適當通風及過濾共同管理。",
-  "risk_level": "GREEN",
   "claim_ids": [
     "C01",
     "C02",
@@ -29,7 +28,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "來源 「Biological Contaminants and Indoor Air Quality」、「Energy, Weatherization and Indoor Air Quality」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C02",
@@ -37,7 +38,9 @@
       "source_ids": [
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Energy, Weatherization and Indoor Air Quality」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C03",
@@ -45,7 +48,9 @@
       "source_ids": [
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「What can I do to improve indoor air quality in my home?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     },
     {
       "claim_id": "C04",
@@ -54,7 +59,9 @@
         "S01",
         "S03"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "來源 「Biological Contaminants and Indoor Air Quality」、「What can I do to improve indoor air quality in my home?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
     }
   ],
   "sources": [
@@ -65,7 +72,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
       "supports": "說明濕潤表面、積水及過高濕度可能支持黴菌等生物性污染物生長；提供室內相對濕度控制建議。",
       "limitations": "濕度建議是一般預防指引，不代表落在建議區間即可排除所有黴菌或其他室內污染源。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -74,7 +83,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality",
       "supports": "指出烹飪、淋浴與室內晾衣會增加水氣；通風不足可能讓濕度與污染物累積。",
       "limitations": "資料討論住宅能源改善與室內空氣品質的關係，並未替個別住宅計算所需換氣量。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -83,7 +94,9 @@
       "url": "https://www.epa.gov/indoor-air-quality-iaq/what-can-i-do-improve-indoor-air-quality-my-home",
       "supports": "將污染源控制、適當通風、空氣清淨／過濾及水分控制列為改善室內空氣品質的策略，並提供濕度建議。",
       "limitations": "這是一般家庭指引；具體措施仍取決於污染源、住宅通風系統與室外空氣品質。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -195,7 +208,8 @@
         "C02",
         "C03",
         "C04"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -219,7 +233,8 @@
       "claim_ids": [
         "C01",
         "C03"
-      ]
+      ],
+      "title": "補充說明"
     },
     {
       "type": "source_note",
