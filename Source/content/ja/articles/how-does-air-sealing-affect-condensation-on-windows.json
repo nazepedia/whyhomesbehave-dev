@@ -134,7 +134,7 @@
       "type": "heading",
       "level": 2,
       "id": "why-window-condensation-may-remain",
-      "text": "結露の条件は表面温度と露点で決まる"
+      "text": "気密を高めても窓の結露が起こる理由"
     },
     {
       "type": "paragraph",
@@ -174,7 +174,7 @@
       "source_ids": [
         "EPA_MOISTURE"
       ],
-      "text": "本段依據「Moisture Control Guidance for Building Design, Construction and Maintenance」等來源整理；相關資料支持的範圍包括：說明通風除濕取決於室外與室內露點比較，並解釋排出淋浴或烹飪產生的高濕空氣可降低室內濕氣負荷。"
+      "text": "この段落は「Moisture Control Guidance for Building Design, Construction and Maintenance」を参照しています。資料では、換気による除湿効果は室内外の露点の比較で決まり、シャワーや調理で発生する湿った空気を屋外へ排出すると室内の水分負荷を減らせると説明しています。"
     },
     {
       "type": "heading",
@@ -185,10 +185,10 @@
     {
       "type": "list",
       "items": [
-        "先修補窗框與牆體接縫等不受控漏風處，並確認窗框周圍有適當保溫。",
-        "在淋浴、烹飪與室內晾衣等時段，使用排到室外的排風設備。",
-        "依室內外露點、空調運轉與季節判斷是否適合開窗換氣。",
-        "若窗面仍結露，量測室內溫濕度與玻璃表面溫度，確認問題是室內水氣偏高、玻璃偏冷，還是兩者共同造成。"
+        "窓枠と壁の接合部など、制御されていない空気漏れを先に補修し、窓枠周辺に適切な断熱があることを確認します。",
+        "入浴、調理、室内干しの際は、屋外へ排気する換気設備を使用します。",
+        "室内外の露点、空調の運転状況、季節を踏まえて、窓開け換気が適切か判断します。",
+        "窓に結露が残る場合は、室内の温湿度とガラス表面温度を測り、室内の水分が多いのか、ガラスが冷たいのか、または両方が原因なのかを確認します。"
       ],
       "style": "ordered"
     },
@@ -199,7 +199,7 @@
         "EPA_MOISTURE",
         "ENERGYSTAR"
       ],
-      "text": "本段依據「Consumer Guide to Home Ventilation」、「Moisture Control Guidance for Building Design, Construction and Maintenance」、「Residential Windows, Doors, & Skylights」等來源整理；相關資料支持的範圍包括：說明濕空氣接觸冷表面可能結露，並指出氣密後可能需要受控通風以避免污染物和濕氣累積。；說明通風除濕取決於室外與室內露點比較，並解釋排出淋浴或烹飪產生的高濕空氣可降低室內濕氣負荷。；說明窗戶內側表面低於室內露點時會結露，並提出窗框與粗糙開口間需適當保溫、窗飾應允許空氣流過窗面等建議。"
+      "text": "この段落は「Consumer Guide to Home Ventilation」「Moisture Control Guidance for Building Design, Construction and Maintenance」「Residential Windows, Doors, & Skylights」を参照しています。これらの資料は、湿った空気が冷たい表面に触れると結露すること、気密性を高めた後には汚染物質や湿気の蓄積を防ぐため制御換気が必要になる場合があること、換気による除湿は室内外の露点差に左右されること、窓の内側表面が室内の露点を下回ると結露することなどを説明しています。"
     },
     {
       "type": "callout",
@@ -212,7 +212,7 @@
       "source_ids": [
         "DOE_VENT"
       ],
-      "text": "本段依據「Consumer Guide to Home Ventilation」等來源整理；相關資料支持的範圍包括：說明濕空氣接觸冷表面可能結露，並指出氣密後可能需要受控通風以避免污染物和濕氣累積。"
+      "text": "この段落は「Consumer Guide to Home Ventilation」を参照しています。資料では、気密性を高めた後には汚染物質や湿気の蓄積を防ぐため、制御された換気が必要になる場合があると説明しています。"
     },
     {
       "type": "heading",
@@ -222,7 +222,7 @@
     },
     {
       "type": "paragraph",
-      "text": "氣密改善能控制空氣路徑，卻不能取代濕氣管理。要降低窗戶結露，需要同時處理室內水氣來源、受控通風、窗框保溫與玻璃內側表面溫度。"
+      "text": "気密改善は空気の経路を制御できますが、湿気管理の代わりにはなりません。窓の結露を減らすには、室内の水分発生源、制御換気、窓枠の断熱、ガラス内側の表面温度をあわせて考える必要があります。"
     },
     {
       "type": "source_note",
@@ -231,7 +231,7 @@
         "ENERGYSTAR",
         "EPA_MOISTURE"
       ],
-      "text": "本段依據「Consumer Guide to Home Ventilation」、「Residential Windows, Doors, & Skylights」、「Moisture Control Guidance for Building Design, Construction and Maintenance」等來源整理；相關資料支持的範圍包括：說明濕空氣接觸冷表面可能結露，並指出氣密後可能需要受控通風以避免污染物和濕氣累積。；說明窗戶內側表面低於室內露點時會結露，並提出窗框與粗糙開口間需適當保溫、窗飾應允許空氣流過窗面等建議。；說明通風除濕取決於室外與室內露點比較，並解釋排出淋浴或烹飪產生的高濕空氣可降低室內濕氣負荷。"
+      "text": "この段落は「Consumer Guide to Home Ventilation」「Residential Windows, Doors, & Skylights」「Moisture Control Guidance for Building Design, Construction and Maintenance」を参照しています。これらの資料は、湿った空気が冷たい表面に触れると結露すること、気密性を高めた後には制御換気が必要になる場合があること、窓の内側表面が室内の露点を下回ると結露すること、換気による除湿は室内外の露点差に左右されることを説明しています。"
     }
   ],
   "related_articles": [
