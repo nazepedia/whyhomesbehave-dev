@@ -27,53 +27,58 @@
   "claims": [
     {
       "claim_id": "C01",
-      "statement": "較溫暖的空氣具有更高的飽和水氣壓；因此在空氣中「實際水氣質量（含濕量）」保持不變時，提高室內氣溫會降低相對濕度、維持露點幾乎不變，並透過室內對流略微拉高窗玻璃內表面溫度，通常可縮小結露風險。",
       "source_ids": [
         "S01",
         "S03"
       ],
-      "confidence": "high",
-      "claim_type": "physical_principle"
+      "text": "較溫暖的空氣具有更高的飽和水氣壓；因此在空氣中「實際水氣質量（含濕量）」保持不變時，提高室內氣溫會降低相對濕度、維持露點幾乎不變，並透過室內對流略微拉高窗玻璃內表面溫度，通常可縮小結露風險。",
+      "risk_level": "GREEN",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Energy Saver: Windows, Doors, and Skylights」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C02",
-      "statement": "反之，若在提高室內氣溫的同時，藉由加濕設備或室內產濕活動使「相對濕度維持不變」（例如固定在 45%），空氣中實際含濕量與露點溫度的上升幅度可能快過玻璃內表面升溫幅度，導致結露安全餘裕反而縮小。",
       "source_ids": [
         "S01",
         "S02"
       ],
-      "confidence": "high",
-      "claim_type": "calculation_example"
+      "text": "反之，若在提高室內氣溫的同時，藉由加濕設備或室內產濕活動使「相對濕度維持不變」（例如固定在 45%），空氣中實際含濕量與露點溫度的上升幅度可能快過玻璃內表面升溫幅度，導致結露安全餘裕反而縮小。",
+      "risk_level": "YELLOW",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、A Brief Guide to Mold, Moisture and Your Home」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C03",
-      "statement": "在固定含濕量的住宅情境下，夜間調降室內設定溫度會同時造成室內相對濕度上升與玻璃表面溫度下降，這有助於解釋為何冬季臥室窗戶在清晨最容易出現結露（尤其疊加睡眠呼吸濕氣與拉上窗簾時）。",
       "source_ids": [
         "S04",
         "S05"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics"
+      "text": "在固定含濕量的住宅情境下，夜間調降室內設定溫度會同時造成室內相對濕度上升與玻璃表面溫度下降，這有助於解釋為何冬季臥室窗戶在清晨最容易出現結露（尤其疊加睡眠呼吸濕氣與拉上窗簾時）。",
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Mould in Housing: Condensation on Windows and Moisture Management、University of Minnesota Extension — Window Condensation and Home Moisture」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C04",
-      "statement": "即使室內溫控器顯示溫度穩定，靠近窗面、地板或深凹角落的局部空氣溫度仍可能明顯低於房間中央；實際是否結露取決於局部表面溫度與接觸氣團露點的關係，而非僅看牆上單一點位的溫度。",
       "source_ids": [
         "S01",
         "S04"
       ],
-      "confidence": "high",
-      "claim_type": "building_physics"
+      "text": "即使室內溫控器顯示溫度穩定，靠近窗面、地板或深凹角落的局部空氣溫度仍可能明顯低於房間中央；實際是否結露取決於局部表面溫度與接觸氣團露點的關係，而非僅看牆上單一點位的溫度。",
+      "risk_level": "YELLOW",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Mould in Housing: Condensation on Windows and Moisture Management」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     },
     {
       "claim_id": "C05",
-      "statement": "單靠拉高室溫以降低相對濕度並不能移除室內多餘水氣，且在冬季會加大室內外溫差與熱損；U.S. EPA 建議仍以源頭排濕、適度通風或除濕控制整體相對濕度低於 60%（理想常為 30%–50%）為原則。",
       "source_ids": [
         "S02",
         "S03"
       ],
-      "confidence": "high",
-      "claim_type": "standard_guideline"
+      "text": "單靠拉高室溫以降低相對濕度並不能移除室內多餘水氣，且在冬季會加大室內外溫差與熱損；U.S. EPA 建議仍以源頭排濕、適度通風或除濕控制整體相對濕度低於 60%（理想常為 30%–50%）為原則。",
+      "risk_level": "YELLOW",
+      "supports": "引用來源「A Brief Guide to Mold, Moisture and Your Home、Energy Saver: Windows, Doors, and Skylights」涵蓋本主張涉及的住宅物理、熱濕控制或設備設計原則，可支持此處的基本機制說明。",
+      "limitations": "所列來源提供一般原理或技術指引，未針對個別住宅進行現場檢測或數值模擬；實際結果仍須依構造、氣候、設備與使用條件判斷。"
     }
   ],
   "sources": [
@@ -81,7 +86,7 @@
       "source_id": "S01",
       "title": "ASHRAE Handbook — Fundamentals",
       "publisher": "ASHRAE",
-      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
       "source_type": "professional_association",
       "supports": "支持飽和水氣壓與溫度之非線性關係、含濕量／相對濕度／露點之換算基礎（文章表列數值係依標準海平面氣壓 101.325 kPa 計算），以及一維穩態表面溫度估算原理。",
       "limitations": "簡化穩態計算假設空氣均勻混合、固定 Rsi = 0.13 m²·K/W 且忽略窗框熱橋、日照與風速，實際表面溫度與安全餘裕隨窗型與空間流動條件改變。",
@@ -90,7 +95,8 @@
         "C02",
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
@@ -104,7 +110,8 @@
         "C02",
         "C05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S03",
@@ -118,13 +125,14 @@
         "C01",
         "C05"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S04",
-      "title": "Indoor Humidity and Window Condensation Guidance",
+      "title": "Mould in Housing: Condensation on Windows and Moisture Management",
       "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
-      "url": "https://www.cmhc-schl.gc.ca/",
+      "url": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/content/en/mould-information-for-occupants.pdf",
       "source_type": "government",
       "supports": "支持住宅冬季夜間降溫、臥室呼吸增濕與局部氣流受阻容易加劇清晨窗戶結露的實務說明。",
       "limitations": "CMHC 指引以寒冷冬季氣候為背景，但在溫和地區遇到寒流夜或室內緊閉不通風時亦會出現相同物理趨勢。",
@@ -132,7 +140,8 @@
         "C03",
         "C04"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S05",
@@ -145,7 +154,8 @@
       "claim_ids": [
         "C03"
       ],
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
