@@ -308,9 +308,7 @@
     "why-can-a-room-with-a-closed-door-overheat"
   ],
   "related_topic_ids": [
-    "building-envelope",
-    "ventilation-iaq",
-    "moisture-ventilation"
+    "heat-airflow"
   ],
   "robots": "inherit"
 }
