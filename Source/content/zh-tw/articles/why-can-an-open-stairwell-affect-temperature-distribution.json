@@ -26,7 +26,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "ASHRAE 第 4 章將樓梯井等垂直通道列為煙囪效應可能發生的位置，說明垂直連通空間可成為不同高度間空氣交換的路徑。",
+      "limitations": "該章主要討論高層建築的垂直豎井；一般住宅樓梯間的流量和影響可能較小，不能直接套用高樓數值。"
     },
     {
       "claim_id": "CL02",
@@ -35,7 +37,9 @@
         "S01",
         "S02"
       ],
-      "risk_level": "GREEN"
+      "risk_level": "GREEN",
+      "supports": "ASHRAE 說明室內外溫差會造成空氣密度與高度方向壓力分布差異；冬季與夏季的壓力方向可能相反。",
+      "limitations": "章節描述的是建築尺度上的煙囪效應原理，實際住宅方向與強度仍受風、氣密性、設備及開口狀態影響。"
     },
     {
       "claim_id": "CL03",
@@ -44,29 +48,33 @@
         "S01",
         "S02"
       ],
-      "risk_level": "YELLOW"
+      "risk_level": "YELLOW",
+      "supports": "ASHRAE 將建築高度及室內外密度差列為煙囪效應壓力差的重要因素，支持同時考慮樓層高度和溫差；其他空氣路徑也會影響結果。",
+      "limitations": "來源沒有提供一般住宅的單一計算值，也不能在沒有現場壓力與溫度量測時判定特定房屋的主導因素。"
     }
   ],
   "sources": [
     {
       "source_id": "S01",
       "title": "CHAPTER 4. TALL BUILDINGS",
-      "publisher": "ASHRAE Handbook",
+      "publisher": "ASHRAE",
       "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch04/a23_ch04_si.aspx",
-      "source_type": "專業技術資料",
+      "source_type": "professional_association",
       "supports": "煙囪效應與室內外溫差、垂直通道及高度有關；冬季空氣可能在較低處進入、較高處排出，夏季方向可能反轉。",
       "limitations": "章節主要討論高層建築的豎井與垂直通道；一般住宅的效應通常較小且更受氣密與風況影響。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     },
     {
       "source_id": "S02",
       "title": "CHAPTER 4. TALL BUILDINGS",
-      "publisher": "ASHRAE Handbook（另一版本）",
+      "publisher": "ASHRAE",
       "url": "https://handbook.ashrae.org/Handbooks/A15/SI/a15_ch04/a15_ch04_si.aspx",
-      "source_type": "專業技術資料",
+      "source_type": "professional_association",
       "supports": "垂直連通空間的壓力差與建築高度及室內外溫差相關；溫差方向改變時，流動方向可能逆轉。",
       "limitations": "屬建築工程原理，不能在缺少住宅高度、氣密性及壓力資料時量化某棟房子的效應。",
-      "accessed_at": "2027-01-01"
+      "accessed_at": "2027-01-01",
+      "published_at": ""
     }
   ],
   "content_blocks": [
@@ -150,7 +158,8 @@
         "外牆、屋頂、窗戶及樓板周邊的氣密性。",
         "室內外溫差、風向與風速。",
         "浴室排風、廚房抽油煙機、壁爐及空調設備造成的壓力變化。"
-      ]
+      ],
+      "style": "unordered"
     },
     {
       "type": "source_note",
@@ -181,6 +190,5 @@
   ],
   "related_articles": [],
   "related_topic_ids": [],
-  "robots": "inherit",
-  "risk_level": "YELLOW"
+  "robots": "inherit"
 }
