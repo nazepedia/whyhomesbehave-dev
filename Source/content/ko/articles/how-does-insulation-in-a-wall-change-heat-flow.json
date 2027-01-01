@@ -30,74 +30,74 @@
   "claims": [
     {
       "claim_id": "clm-b06-08-01",
-      "statement": "隔熱材會減緩（但不能完全消除）傳導熱流，其原理多是利用大量微小的靜止空氣孔隙或低導熱發泡氣泡降低整體熱傳導，並抑制牆體中空層內部的自然對流循環。",
+      "statement": "단열재는 열전도를 늦추지만 열 흐름을 완전히 없애지는 못합니다. 많은 단열재는 미세한 정지 공기층이나 열전도율이 낮은 발포재를 이용해 전체 열전도를 줄이고 벽체 내부 공간의 자연대류도 억제합니다.",
       "risk_level": "GREEN",
       "source_ids": [
         "src-doe-energysaver-insulation",
         "src-ashrae-fundamentals"
       ],
-      "text": "단열재는 벽을 통과하는 전도열을 늦추고 실내외 온도 차이로 인한 열 이동을 줄입니다.",
-      "supports": "DOE 단열 안내서는 단열재가 열 이동을 늦추는 원리와 주택의 열 손실을 설명합니다.",
-      "limitations": "자재의 R값만으로 벽 전체의 성능을 나타낼 수 없습니다."
+      "text": "단열재는 미세한 정지 공기층이나 열전도율이 낮은 발포재를 이용해 열전도를 줄이고 벽체 내부 공간의 자연대류를 억제합니다.",
+      "supports": "미국 에너지부의 Heat Flow 자료와 ASHRAE Fundamentals는 단열재가 열전도율이 낮은 재료나 정지 공기를 이용해 벽을 통과하는 열 흐름을 줄이는 원리를 설명합니다.",
+      "limitations": "이 자료는 일반적인 재료 및 건축 물리 원리를 설명합니다. 특정 벽 두께, 함수 상태 또는 시공 품질에 따른 성능 수치를 제시하지는 않습니다."
     },
     {
       "claim_id": "clm-b06-08-02",
-      "statement": "牆體整體有效熱阻值（effective R-value）常低於隔熱材單品的標稱 R 值，原因包括木材、鋼構或混凝土結構形成的熱橋，以及施作時的空洞、縫隙或過度壓縮。",
+      "statement": "벽체 전체의 유효 열저항(effective R-value)은 단열재 자체의 공칭 R값보다 낮은 경우가 많습니다. 목재, 철골, 콘크리트 구조가 만드는 열교와 시공 중 생긴 빈 공간, 틈, 과도한 압축이 그 원인입니다.",
       "risk_level": "YELLOW",
       "source_ids": [
         "src-ornl-envelope",
         "src-pnnl-basc",
         "src-nrcan-keeping-heat-in"
       ],
-      "text": "벽 전체의 열 성능은 단열재뿐 아니라 기둥과 보의 열교, 틈, 공기 누출과 창 면적에도 영향을 받습니다.",
-      "supports": "건물 외피 기술 자료는 기둥과 보 등의 열교 및 공기 누출이 벽 전체 성능에 영향을 준다고 설명합니다.",
-      "limitations": "특정 주택의 열관류율이나 에너지 소비를 계산하지 않습니다."
+      "text": "벽 전체의 유효 열저항은 기둥과 보의 열교, 틈, 충전 부족과 단열재 압축 등의 영향을 받으므로 단열재 자체의 공칭 R값보다 낮을 수 있습니다.",
+      "supports": "ORNL의 벽 단열 자료, PNNL의 열교 안내서, NRCan의 벽체 자재 자료는 구조 부재, 빈틈, 압축과 단열층의 연속성이 실제 벽의 열저항에 영향을 준다고 설명합니다.",
+      "limitations": "각 자료가 다루는 벽체 구성과 기후는 서로 다릅니다. 현장 구조와 재료 특성을 모르면 공칭 R값만으로 개별 주택의 유효 열저항을 계산할 수 없습니다."
     },
     {
       "claim_id": "clm-b06-08-03",
-      "statement": "多數蓬鬆纖維狀隔熱材（如玻璃棉、岩棉）本身並非空氣阻隔層；若空氣能直接穿過牆體縫隙流動或繞過隔熱材，對流帶熱便會明顯削弱隔熱成效。",
+      "statement": "일반적인 솜 형태의 섬유 단열재(유리섬유나 암면 등)는 그 자체로 기밀층이 되지 않습니다. 공기가 벽체 틈으로 흐르거나 단열재를 우회하면 대류에 의한 열 이동으로 단열 효과가 크게 떨어질 수 있습니다.",
       "risk_level": "YELLOW",
       "source_ids": [
         "src-doe-energysaver-insulation",
         "src-doe-energysaver-air-sealing",
         "src-bsc-pressures-airflow"
       ],
-      "text": "단열재를 틈 없이 연속적으로 설치하는 것은 설계 성능에 가까워지는 데 중요합니다.",
-      "supports": "DOE 시공 안내서는 단열재를 틈 없이 설치하고 압축이나 누락을 피하는 중요성을 설명합니다.",
-      "limitations": "단열재 종류와 시공 조건에 따라 적절한 설치 방법은 달라집니다."
+      "text": "섬유 단열재만으로 기밀성을 확보하지 못할 수 있습니다. 벽의 틈이나 단열재 주변으로 공기가 흐르면 대류로 열이 이동해 단열 성능이 떨어집니다.",
+      "supports": "DOE의 Air Sealing 안내서는 기밀 처리와 단열을 별개의 대책으로 설명합니다. BSESC 단열 자료와 건축 과학 자료도 공기가 단열층을 통과하거나 우회하면 대류 열 흐름이 발생한다고 설명합니다.",
+      "limitations": "섬유 단열재와 스프레이 폼 등은 공기를 차단하는 능력이 다릅니다. 모든 자재의 기밀 성능이 같다고 가정하지 말고 건물 전체의 기밀층이 연속적인지 확인해야 합니다."
     },
     {
       "claim_id": "clm-b06-08-04",
-      "statement": "在構造外側加裝連續隔熱層（exterior continuous insulation）通常能有效打斷結構熱橋，並有助於在寒冷氣候下讓牆內構造溫度維持於較高範圍；但在濕熱與溫寒氣候下，內外隔熱位置與水氣擴散方向仍需配合當地氣候條件設計。",
+      "statement": "구조체 바깥쪽에 연속 단열재(exterior continuous insulation)를 설치하면 구조 열교를 줄이고 추운 기후에서 벽체 내부 온도를 비교적 높게 유지하는 데 도움이 됩니다. 다만 고온다습하거나 온난·한랭 조건이 섞인 기후에서는 실내외 단열 위치와 수증기 이동 방향을 지역 기후에 맞게 설계해야 합니다.",
       "risk_level": "YELLOW",
       "source_ids": [
         "src-pnnl-basc",
         "src-bsc-pressures-airflow",
         "src-abri-building-physics"
       ],
-      "text": "단열재를 틈 없이 연속적으로 설치하는 것은 설계 성능에 가까워지는 데 중요합니다.",
-      "supports": "DOE 시공 안내서는 단열재를 틈 없이 설치하고 압축이나 누락을 피하는 중요성을 설명합니다.",
-      "limitations": "단열재 종류와 시공 조건에 따라 적절한 설치 방법은 달라집니다."
+      "text": "외측 연속 단열은 구조 열교를 줄이고 추운 기후에서 벽체 온도를 높게 유지하는 데 도움이 될 수 있습니다. 적절한 배치는 기후와 수분 이동 방향에 따라 달라집니다.",
+      "supports": "PNNL의 열교 안내서는 연속 외단열이 구조 부재로 인한 열교를 줄인다고 설명합니다. ABRI의 외벽 단열 연구와 Building Science Corporation의 습기 자료는 단열 위치와 건조 경로를 설계에 반영해야 한다고 설명합니다.",
+      "limitations": "자료는 모든 지역에 공통으로 적용되는 내·외측 단열 배치를 제시하지 않습니다. 고온다습, 한랭, 혼합 기후에서는 수분 이동 방향이 다르므로 벽체 구성과 지역 기후에 따라 평가해야 합니다."
     },
     {
       "claim_id": "clm-b06-08-05",
-      "statement": "在未考量氣候帶濕氣流向與牆體乾燥路徑前，盲目在牆內加設不透氣的防潮層或封閉空腔，可能導致水氣滯留、牆內冷凝、腐朽或黴菌滋生風險。",
+      "statement": "기후대별 수분 이동 방향과 벽체의 건조 경로를 고려하지 않고 투습성이 낮은 방습층을 벽 안에 추가하거나 공간을 막으면 수분이 갇힐 수 있습니다. 그 결과 벽체 내부 결로, 목재 부후 또는 곰팡이 위험이 커질 수 있습니다.",
       "risk_level": "RED",
       "source_ids": [
         "src-bsc-pressures-airflow",
         "src-nrcan-keeping-heat-in",
         "src-epa-iaq"
       ],
-      "text": "단열재를 틈 없이 연속적으로 설치하는 것은 설계 성능에 가까워지는 데 중요합니다.",
-      "supports": "DOE 시공 안내서는 단열재를 틈 없이 설치하고 압축이나 누락을 피하는 중요성을 설명합니다.",
-      "limitations": "단열재 종류와 시공 조건에 따라 적절한 설치 방법은 달라집니다."
+      "text": "기후와 건조 경로를 고려하지 않고 투습성이 낮은 층을 추가하면 벽체 안에 수분이 갇혀 결로나 자재 손상 위험이 커질 수 있습니다.",
+      "supports": "Building Science Corporation의 Moisture Control, NRCan의 Keeping the Heat In, EPA의 습기 안내서는 수분 발생원을 제어하고 구조에 적합한 건조 경로를 확보하는 중요성을 설명합니다.",
+      "limitations": "이는 투습성이 낮은 모든 층이 부적절하다는 뜻은 아닙니다. 방습층의 위치와 투습성은 기후, 벽체 구성, 건조 방향에 따라 설계해야 합니다."
     }
   ],
   "sources": [
     {
       "source_id": "src-doe-energysaver-insulation",
       "title": "Building Envelope Building Science Intro: Heat Flow",
-      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "organization": "미국 에너지부(U.S. Department of Energy, DOE)",
       "source_type": "government",
       "url": "https://bsesc.energy.gov/energy-basics/building-envelope-building-science-intro-heat-flow",
       "supports": "단열재가 열 이동을 늦추는 원리.",
@@ -109,7 +109,7 @@
     {
       "source_id": "src-ashrae-fundamentals",
       "title": "ASHRAE Handbook — Fundamentals",
-      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "organization": "ASHRAE(미국 냉동공조기술자협회)",
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
       "supports": "벽체의 열교와 공기 누출이 전체 성능에 미치는 영향.",
@@ -121,7 +121,7 @@
     {
       "source_id": "src-ornl-envelope",
       "title": "Wall Insulation: Provide Moisture Control and Insulation in Wall Systems",
-      "organization": "橡樹嶺國家實驗室（Oak Ridge National Laboratory, ORNL）",
+      "organization": "오크리지 국립연구소(Oak Ridge National Laboratory, ORNL)",
       "source_type": "research_lab",
       "url": "https://web.ornl.gov/sci/buildings/docs/factSheets/wall%20insulation%20technology.pdf",
       "supports": "벽체의 열교와 공기 누출이 전체 성능에 미치는 영향.",
@@ -133,7 +133,7 @@
     {
       "source_id": "src-pnnl-basc",
       "title": "Reducing Thermal Bridging in Mass and Steel-Framed Multifamily Buildings",
-      "organization": "太平洋西北國家實驗室（PNNL）／美國能源部 Building America 計畫",
+      "organization": "태평양북서 국립연구소(PNNL) / 미국 에너지부 Building America 프로그램",
       "source_type": "research_lab",
       "url": "https://basc.pnnl.gov/resource-guides/reducing-thermal-bridging-mass-and-steel-framed-multifamily-buildings",
       "supports": "벽체의 열교와 공기 누출이 전체 성능에 미치는 영향.",
@@ -145,7 +145,7 @@
     {
       "source_id": "src-nrcan-keeping-heat-in",
       "title": "Keeping the Heat In — Chapter 3: Materials",
-      "organization": "加拿大自然資源部（Natural Resources Canada, NRCan）",
+      "organization": "캐나다 천연자원부(Natural Resources Canada, NRCan)",
       "source_type": "government",
       "url": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/pdf/housing/Chapter3_e.pdf#page=20",
       "supports": "벽체의 열교와 공기 누출이 전체 성능에 미치는 영향.",
@@ -157,7 +157,7 @@
     {
       "source_id": "src-doe-energysaver-air-sealing",
       "title": "Guide to Air Sealing",
-      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "organization": "미국 에너지부(U.S. Department of Energy, DOE)",
       "source_type": "government",
       "url": "https://www.energy.gov/sites/prod/files/guide_to_air_sealing.pdf#page=1",
       "supports": "벽체의 열교와 공기 누출이 전체 성능에 미치는 영향.",
@@ -169,7 +169,7 @@
     {
       "source_id": "src-bsc-pressures-airflow",
       "title": "BSD-012: Moisture Control for New Residential Buildings",
-      "organization": "Building Science Corporation（專業建築物理研究機構）",
+      "organization": "Building Science Corporation(건축 과학 전문 연구기관)",
       "source_type": "professional_organization",
       "url": "https://buildingscience.com/documents/digests/bsd-012-moisture-control-for-new-residential-buildings",
       "supports": "벽체의 열교와 공기 누출이 전체 성능에 미치는 영향.",
@@ -181,7 +181,7 @@
     {
       "source_id": "src-abri-building-physics",
       "title": "建築外牆隔熱及蓄熱效果對室內環境溫度影響之探討",
-      "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
+      "organization": "대만 내정부 건축연구소(ABRI)",
       "source_type": "government",
       "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39216",
       "supports": "벽체의 열교와 공기 누출이 전체 성능에 미치는 영향.",
@@ -193,7 +193,7 @@
     {
       "source_id": "src-epa-iaq",
       "title": "A Brief Guide to Mold, Moisture, and Your Home",
-      "organization": "美國環境保護署（U.S. Environmental Protection Agency, EPA）",
+      "organization": "미국 환경보호청(U.S. Environmental Protection Agency, EPA)",
       "source_type": "government",
       "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
       "supports": "벽체의 열교와 공기 누출이 전체 성능에 미치는 영향.",
@@ -241,32 +241,32 @@
     },
     {
       "type": "table",
-      "caption": "影響牆內隔熱實際表現的關鍵條件",
+      "caption": "벽체 단열의 실제 성능에 영향을 주는 주요 조건",
       "headers": [
-        "影響因素",
-        "如何改變熱流",
-        "常見出現情境"
+        "영향 요인",
+        "열 흐름에 미치는 영향",
+        "흔히 나타나는 사례"
       ],
       "rows": [
         [
-          "結構熱橋",
-          "熱量優先繞過隔熱材，沿高導熱構件快速穿透",
-          "輕鋼架立柱、木柱、混凝土樑柱或陽台延伸樓板"
+          "구조 열교",
+          "열이 단열재를 우회해 열전도율이 높은 부재를 따라 빠르게 이동합니다.",
+          "경량 철골 스터드, 목재 기둥, 콘크리트 보와 기둥, 발코니 바닥 슬래브의 연장부"
         ],
         [
-          "空隙與填裝不全",
-          "小缺口或未貼合處造成局部高熱流與微對流",
-          "插座盒周邊、管道穿越處、牆角填裝馬虎"
+          "틈과 불완전한 충전",
+          "작은 틈이나 밀착되지 않은 부분에 열 흐름과 국소 대류가 집중됩니다.",
+          "콘센트 박스 주변, 배관 관통부, 벽 모서리의 불충분한 충전"
         ],
         [
-          "過度壓縮",
-          "擠壓蓬鬆隔熱材會排除靜止空氣，降低每段厚度之總熱阻",
-          "硬將過厚保溫棉塞入較窄牆腔或被管線壓扁"
+          "과도한 압축",
+          "부드러운 단열재를 압축하면 정지 공기가 줄어들어 두께당 열저항이 낮아집니다.",
+          "두꺼운 단열 매트를 좁은 벽체 공간에 억지로 밀어 넣거나 배관에 눌리는 경우"
         ],
         [
-          "空氣穿透（旁路）",
-          "帶熱或帶濕空氣直接穿過纖維材料進出室內外",
-          "缺乏連續空氣阻隔層且存在內外壓差之牆體"
+          "공기 관통(바이패스)",
+          "열이나 습기를 머금은 공기가 섬유 단열재를 직접 통과해 실내외로 이동합니다.",
+          "연속적인 기밀층이 없고 실내외 압력 차이가 존재하는 벽체"
         ]
       ]
     },

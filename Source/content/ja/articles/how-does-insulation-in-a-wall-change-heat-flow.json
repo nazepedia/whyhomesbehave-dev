@@ -30,74 +30,74 @@
   "claims": [
     {
       "claim_id": "clm-b06-08-01",
-      "statement": "隔熱材會減緩（但不能完全消除）傳導熱流，其原理多是利用大量微小的靜止空氣孔隙或低導熱發泡氣泡降低整體熱傳導，並抑制牆體中空層內部的自然對流循環。",
+      "statement": "断熱材は熱伝導を遅らせますが、熱の流れを完全になくすわけではありません。多くの断熱材は、小さな静止空気の空隙や熱伝導率の低い発泡材を利用して全体の熱伝導を抑え、壁内空間の自然対流も弱めます。",
       "risk_level": "GREEN",
       "source_ids": [
         "src-doe-energysaver-insulation",
         "src-ashrae-fundamentals"
       ],
-      "text": "断熱材は壁を通る伝導熱を遅らせ、室内外の温度差による熱移動を減らします。",
-      "supports": "DOEの断熱ガイドは断熱材が熱移動を遅らせる仕組みと住宅の熱損失を説明しています。",
-      "limitations": "材料のR値だけで壁全体の性能を表すことはできません。"
+      "text": "断熱材は微細な静止空気層や熱伝導率の低い発泡材を利用して熱伝導を抑え、壁内の空間で起こる自然対流も弱めます。",
+      "supports": "米国エネルギー省のHeat Flow資料とASHRAE Fundamentalsは、断熱材が熱伝導率の低い材料や静止空気によって壁を通る熱流を減らす仕組みを説明しています。",
+      "limitations": "これらは一般的な材料と建築物理の説明です。特定の壁厚、含水状態、施工品質に対する性能値を示すものではありません。"
     },
     {
       "claim_id": "clm-b06-08-02",
-      "statement": "牆體整體有效熱阻值（effective R-value）常低於隔熱材單品的標稱 R 值，原因包括木材、鋼構或混凝土結構形成的熱橋，以及施作時的空洞、縫隙或過度壓縮。",
+      "statement": "壁全体の実効熱抵抗（effective R-value）は、断熱材単体の公称R値を下回ることがよくあります。木材、鉄骨、コンクリートなどによる熱橋に加え、施工時の空洞、隙間、過度な圧縮もその原因になります。",
       "risk_level": "YELLOW",
       "source_ids": [
         "src-ornl-envelope",
         "src-pnnl-basc",
         "src-nrcan-keeping-heat-in"
       ],
-      "text": "壁全体の熱性能は断熱材だけでなく、柱や梁の熱橋、隙間、空気漏れ、窓の面積にも左右されます。",
-      "supports": "建築外皮の技術資料は柱や梁などの熱橋、空気漏れが壁全体の性能に影響すると説明しています。",
-      "limitations": "特定住宅の熱貫流率やエネルギー消費を計算していません。"
+      "text": "壁全体の実効熱抵抗は、柱や梁の熱橋、隙間、充填不足、断熱材の圧縮などに左右され、断熱材単体の公称R値より低くなることがあります。",
+      "supports": "ORNLの壁断熱資料、PNNLの熱橋ガイド、NRCanの壁体材料資料は、構造部材、隙間、圧縮、断熱層の連続性が実際の壁の熱抵抗に影響すると説明しています。",
+      "limitations": "各資料が扱う壁構成や気候は異なります。現場の構成と材料特性が分からなければ、公称R値から個別住宅の実効熱抵抗を算出することはできません。"
     },
     {
       "claim_id": "clm-b06-08-03",
-      "statement": "多數蓬鬆纖維狀隔熱材（如玻璃棉、岩棉）本身並非空氣阻隔層；若空氣能直接穿過牆體縫隙流動或繞過隔熱材，對流帶熱便會明顯削弱隔熱成效。",
+      "statement": "一般的な綿状・繊維系断熱材（グラスウールやロックウールなど）は、それ自体が気密層になるとは限りません。空気が壁の隙間を通ったり、断熱材を迂回したりすると、対流による熱移動が断熱性能を大きく損なう場合があります。",
       "risk_level": "YELLOW",
       "source_ids": [
         "src-doe-energysaver-insulation",
         "src-doe-energysaver-air-sealing",
         "src-bsc-pressures-airflow"
       ],
-      "text": "断熱材を隙間なく連続して設置することは、設計上の性能に近づけるために重要です。",
-      "supports": "DOEの施工ガイドは断熱材を隙間なく設置し、圧縮や欠損を避ける重要性を説明しています。",
-      "limitations": "断熱材の種類と施工条件によって適切な設置方法は異なります。"
+      "text": "繊維系断熱材だけでは気密を確保できない場合があります。壁の隙間や断熱材の周囲を空気が流れると、対流によって熱が運ばれ、断熱性能が低下します。",
+      "supports": "DOEのAir Sealingガイドは気密処理と断熱を別の対策として説明しています。BSESCの断熱資料や建築科学資料も、空気が断熱層を通過または迂回すると対流熱流が生じることを示しています。",
+      "limitations": "繊維系断熱材と吹付けフォームなどでは、空気を遮る能力が異なります。材料ごとの性能を同一視せず、建物全体の気密層が連続しているか確認する必要があります。"
     },
     {
       "claim_id": "clm-b06-08-04",
-      "statement": "在構造外側加裝連續隔熱層（exterior continuous insulation）通常能有效打斷結構熱橋，並有助於在寒冷氣候下讓牆內構造溫度維持於較高範圍；但在濕熱與溫寒氣候下，內外隔熱位置與水氣擴散方向仍需配合當地氣候條件設計。",
+      "statement": "構造の外側に連続断熱材（exterior continuous insulation）を設けると、構造部材による熱橋を減らし、寒冷気候では壁内部の温度を比較的高く保つのに役立ちます。ただし、高温多湿や温暖・寒冷が混在する気候では、内外の断熱位置と水蒸気の移動方向を地域の気候に合わせて設計する必要があります。",
       "risk_level": "YELLOW",
       "source_ids": [
         "src-pnnl-basc",
         "src-bsc-pressures-airflow",
         "src-abri-building-physics"
       ],
-      "text": "断熱材を隙間なく連続して設置することは、設計上の性能に近づけるために重要です。",
-      "supports": "DOEの施工ガイドは断熱材を隙間なく設置し、圧縮や欠損を避ける重要性を説明しています。",
-      "limitations": "断熱材の種類と施工条件によって適切な設置方法は異なります。"
+      "text": "外側の連続断熱は構造熱橋を減らし、寒冷気候で壁体温度を高めに保つのに役立つ場合があります。適切な配置は気候と水分の移動方向によって変わります。",
+      "supports": "PNNLの熱橋ガイドは連続外断熱が構造部材による熱橋を減らすことを説明しています。ABRIの外壁断熱研究とBuilding Science Corporationの湿気資料は、断熱の位置と乾燥経路を設計時に考慮する必要性を示しています。",
+      "limitations": "資料は、すべての地域に共通する内外断熱の配置を示していません。高温多湿、寒冷、混合気候では水分の移動方向が異なるため、壁体構成と地域の気候に基づく評価が必要です。"
     },
     {
       "claim_id": "clm-b06-08-05",
-      "statement": "在未考量氣候帶濕氣流向與牆體乾燥路徑前，盲目在牆內加設不透氣的防潮層或封閉空腔，可能導致水氣滯留、牆內冷凝、腐朽或黴菌滋生風險。",
+      "statement": "気候帯ごとの水分移動と壁体の乾燥経路を考慮せずに、透湿性の低い防湿層を壁内へ追加したり空洞を閉じたりすると、水分が滞留する可能性があります。その結果、壁内結露、木材の腐朽、カビのリスクが高まる場合があります。",
       "risk_level": "RED",
       "source_ids": [
         "src-bsc-pressures-airflow",
         "src-nrcan-keeping-heat-in",
         "src-epa-iaq"
       ],
-      "text": "断熱材を隙間なく連続して設置することは、設計上の性能に近づけるために重要です。",
-      "supports": "DOEの施工ガイドは断熱材を隙間なく設置し、圧縮や欠損を避ける重要性を説明しています。",
-      "limitations": "断熱材の種類と施工条件によって適切な設置方法は異なります。"
+      "text": "気候と乾燥経路を考慮せずに透湿性の低い層を追加すると、壁内に水分が閉じ込められ、結露や材料劣化のリスクが高まることがあります。",
+      "supports": "Building Science CorporationのMoisture Control、NRCanのKeeping the Heat In、EPAの湿気ガイドは、水分源を管理し、構造に適した乾燥経路を確保する重要性を示しています。",
+      "limitations": "これは、透湿性の低い層がすべて不適切という意味ではありません。防湿層の位置と透湿性は、気候、壁体構成、乾燥方向に応じて設計する必要があります。"
     }
   ],
   "sources": [
     {
       "source_id": "src-doe-energysaver-insulation",
       "title": "Building Envelope Building Science Intro: Heat Flow",
-      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "organization": "米国エネルギー省（U.S. Department of Energy, DOE）",
       "source_type": "government",
       "url": "https://bsesc.energy.gov/energy-basics/building-envelope-building-science-intro-heat-flow",
       "supports": "断熱材が熱の移動を遅らせる原理。",
@@ -109,7 +109,7 @@
     {
       "source_id": "src-ashrae-fundamentals",
       "title": "ASHRAE Handbook — Fundamentals",
-      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "organization": "ASHRAE（米国暖房冷凍空調学会）",
       "source_type": "standards_body",
       "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
       "supports": "壁体の熱橋と空気漏れが全体性能に与える影響。",
@@ -121,7 +121,7 @@
     {
       "source_id": "src-ornl-envelope",
       "title": "Wall Insulation: Provide Moisture Control and Insulation in Wall Systems",
-      "organization": "橡樹嶺國家實驗室（Oak Ridge National Laboratory, ORNL）",
+      "organization": "オークリッジ国立研究所（Oak Ridge National Laboratory, ORNL）",
       "source_type": "research_lab",
       "url": "https://web.ornl.gov/sci/buildings/docs/factSheets/wall%20insulation%20technology.pdf",
       "supports": "壁体の熱橋と空気漏れが全体性能に与える影響。",
@@ -133,7 +133,7 @@
     {
       "source_id": "src-pnnl-basc",
       "title": "Reducing Thermal Bridging in Mass and Steel-Framed Multifamily Buildings",
-      "organization": "太平洋西北國家實驗室（PNNL）／美國能源部 Building America 計畫",
+      "organization": "太平洋北西国立研究所（PNNL）／米国エネルギー省 Building America プログラム",
       "source_type": "research_lab",
       "url": "https://basc.pnnl.gov/resource-guides/reducing-thermal-bridging-mass-and-steel-framed-multifamily-buildings",
       "supports": "壁体の熱橋と空気漏れが全体性能に与える影響。",
@@ -145,7 +145,7 @@
     {
       "source_id": "src-nrcan-keeping-heat-in",
       "title": "Keeping the Heat In — Chapter 3: Materials",
-      "organization": "加拿大自然資源部（Natural Resources Canada, NRCan）",
+      "organization": "カナダ天然資源省（Natural Resources Canada, NRCan）",
       "source_type": "government",
       "url": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/pdf/housing/Chapter3_e.pdf#page=20",
       "supports": "壁体の熱橋と空気漏れが全体性能に与える影響。",
@@ -157,7 +157,7 @@
     {
       "source_id": "src-doe-energysaver-air-sealing",
       "title": "Guide to Air Sealing",
-      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "organization": "米国エネルギー省（U.S. Department of Energy, DOE）",
       "source_type": "government",
       "url": "https://www.energy.gov/sites/prod/files/guide_to_air_sealing.pdf#page=1",
       "supports": "壁体の熱橋と空気漏れが全体性能に与える影響。",
@@ -169,7 +169,7 @@
     {
       "source_id": "src-bsc-pressures-airflow",
       "title": "BSD-012: Moisture Control for New Residential Buildings",
-      "organization": "Building Science Corporation（專業建築物理研究機構）",
+      "organization": "Building Science Corporation（建築物理の専門研究機関）",
       "source_type": "professional_organization",
       "url": "https://buildingscience.com/documents/digests/bsd-012-moisture-control-for-new-residential-buildings",
       "supports": "壁体の熱橋と空気漏れが全体性能に与える影響。",
@@ -181,7 +181,7 @@
     {
       "source_id": "src-abri-building-physics",
       "title": "建築外牆隔熱及蓄熱效果對室內環境溫度影響之探討",
-      "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
+      "organization": "台湾内政部建築研究所（ABRI）",
       "source_type": "government",
       "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39216",
       "supports": "壁体の熱橋と空気漏れが全体性能に与える影響。",
@@ -193,7 +193,7 @@
     {
       "source_id": "src-epa-iaq",
       "title": "A Brief Guide to Mold, Moisture, and Your Home",
-      "organization": "美國環境保護署（U.S. Environmental Protection Agency, EPA）",
+      "organization": "米国環境保護庁（U.S. Environmental Protection Agency, EPA）",
       "source_type": "government",
       "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
       "supports": "壁体の熱橋と空気漏れが全体性能に与える影響。",
@@ -241,32 +241,32 @@
     },
     {
       "type": "table",
-      "caption": "影響牆內隔熱實際表現的關鍵條件",
+      "caption": "壁の断熱性能に影響する主な条件",
       "headers": [
-        "影響因素",
-        "如何改變熱流",
-        "常見出現情境"
+        "要因",
+        "熱の流れへの影響",
+        "よくある例"
       ],
       "rows": [
         [
-          "結構熱橋",
-          "熱量優先繞過隔熱材，沿高導熱構件快速穿透",
-          "輕鋼架立柱、木柱、混凝土樑柱或陽台延伸樓板"
+          "構造上の熱橋",
+          "熱が断熱材を迂回し、熱伝導率の高い部材を通って速く移動する",
+          "軽量鉄骨の柱、木の柱、コンクリートの梁・柱、バルコニーの床スラブの延長部"
         ],
         [
-          "空隙與填裝不全",
-          "小缺口或未貼合處造成局部高熱流與微對流",
-          "插座盒周邊、管道穿越處、牆角填裝馬虎"
+          "隙間や充填不足",
+          "小さな隙間や密着していない部分に熱流や局所的な対流が集中する",
+          "コンセントボックスの周囲、配管貫通部、壁の隅の充填不足"
         ],
         [
-          "過度壓縮",
-          "擠壓蓬鬆隔熱材會排除靜止空氣，降低每段厚度之總熱阻",
-          "硬將過厚保溫棉塞入較窄牆腔或被管線壓扁"
+          "過度な圧縮",
+          "柔らかい断熱材を圧縮すると静止空気が減り、厚さ当たりの熱抵抗が低下する",
+          "厚すぎる断熱マットを狭い壁内空間に無理に押し込む、配管で押しつぶされる"
         ],
         [
-          "空氣穿透（旁路）",
-          "帶熱或帶濕空氣直接穿過纖維材料進出室內外",
-          "缺乏連續空氣阻隔層且存在內外壓差之牆體"
+          "空気の通り抜け（バイパス）",
+          "熱や湿気を含む空気が繊維系断熱材を通り抜け、室内外を移動する",
+          "連続した気密層がなく、室内外に圧力差がある壁"
         ]
       ]
     },
