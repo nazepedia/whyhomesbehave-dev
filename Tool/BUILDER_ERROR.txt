@@ -1,0 +1,103 @@
+建置失敗：共 39 個錯誤（2027-01-01 15:54:16）
+請一次修復下列所有錯誤。檔案路徑相對於專案根目錄，驗證規則定義在 Tool/build_site.py。
+請修正內容或設定本身，不要移除或放寬建置器的驗證。
+Deployment 未被更新。部分錯誤可能要等前面的錯誤修好後才檢查得到。
+
+## Source/content/zh-tw/articles/how-does-double-glazing-change-condensation-risk.json
+[1] .related_topic_ids contains unknown topics: energy-efficiency, humidity, thermal-bridging, windows; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/how-does-indoor-air-temperature-affect-window-condensation.json
+[2] .related_topic_ids contains unknown topics: energy-efficiency, humidity, indoor-air-quality, windows; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/how-does-insulation-in-a-wall-change-heat-flow.json
+[3] .related_topic_ids contains unknown topics: building-envelope, energy-efficiency, moisture-ventilation; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/how-does-roof-color-affect-attic-temperature.json
+[4] .related_topic_ids contains unknown topics: building-envelope, climate-adaptation, cooling-efficiency; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/how-does-solar-gain-through-windows-affect-room-temperature.json
+[5] .related_articles must be a list of article slugs (lowercase words joined by hyphens); got invalid value: [{'slug': 'why-can-an-upstairs-bedroom-be-hotter-at-night', 'title': '為什麼樓上臥室晚上比較熱？', 'topic_id': 'heat-airflow'}, {'slug': 'why-can-a-house-with-good-insulation-still-feel-cold', 'title': '為什麼隔熱良好的房子還是感覺冷？', 'topic_id': 'heat-airflow'}, {'slug': 'how-does-a-ceiling-fan-change-perceived-temperature', 'title': '吊扇如何改變體感溫度？', 'topic_id': 'heat-airflow'}]
+[6] .related_topic_ids contains unknown topics: building-envelope, thermal-comfort, windows-glazing; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/how-does-wind-affect-heat-loss-from-a-house.json
+[7] .related_articles must be a list of article slugs (lowercase words joined by hyphens); got invalid value: [{'slug': 'what-is-the-role-of-air-sealing-in-heat-control', 'title': '氣密在熱控制中扮演什麼角色？', 'topic_id': 'heat-airflow'}, {'slug': 'why-can-a-house-with-good-insulation-still-feel-cold', 'title': '為什麼隔熱良好的房子還是感覺冷？', 'topic_id': 'heat-airflow'}, {'slug': 'why-can-a-closed-attic-hatch-cause-heat-problems', 'title': '為什麼閣樓檢修口沒關好會造成熱問題？', 'topic_id': 'heat-airflow'}]
+[8] .related_topic_ids contains unknown topics: attics-roofs, building-envelope, thermal-comfort; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/what-is-the-difference-between-a-vented-and-unvented-attic.json
+[9] .related_articles must be a list of article slugs (lowercase words joined by hyphens); got invalid value: [{'slug': 'why-can-a-duct-in-an-unconditioned-space-lose-heat', 'title': '為什麼未調節空間的風管會損失熱量？', 'topic_id': 'heat-airflow'}, {'slug': 'why-can-a-closed-attic-hatch-cause-heat-problems', 'title': '為什麼閣樓檢修口沒關好會造成熱問題？', 'topic_id': 'heat-airflow'}, {'slug': 'why-can-an-upstairs-bedroom-be-hotter-at-night', 'title': '為什麼樓上臥室晚上比較熱？', 'topic_id': 'heat-airflow'}]
+[10] .related_topic_ids contains unknown topics: attics-roofs, building-envelope, hvac-ventilation, moisture-condensation; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/what-is-the-difference-between-conduction-convection-and-radiation-in-a-house.json
+[11] .related_topic_ids contains unknown topics: building-envelope, building-physics-basics, indoor-comfort; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/what-is-the-difference-between-sensible-and-latent-heat-in-a-house.json
+[12] .content_id is invalid: 'what-is-the-difference-between-sensible-and-latent-heat-in-a-house' (66 characters; must match ^[A-Za-z0-9][A-Za-z0-9._:-]{0,63}$)
+
+## Source/content/zh-tw/articles/what-is-the-difference-between-surface-condensation-and-interstitial-condensation.json
+[13] .related_topic_ids contains unknown topics: air-leakage, building-envelope, mold-prevention, vapor-control; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/what-is-the-relationship-between-relative-humidity-and-condensation-risk.json
+[14] .content_id is invalid: 'whb-zh-what-is-the-relationship-between-relative-humidity-and-condensation-risk' (79 characters; must match ^[A-Za-z0-9][A-Za-z0-9._:-]{0,63}$)
+
+## Source/content/zh-tw/articles/what-is-the-role-of-air-sealing-in-heat-control.json
+[15] .related_articles must be a list of article slugs (lowercase words joined by hyphens); got invalid value: [{'slug': 'why-can-a-closed-attic-hatch-cause-heat-problems', 'title': '為什麼閣樓檢修口沒關好會造成熱問題？', 'topic_id': 'heat-airflow'}, {'slug': 'why-can-a-house-with-good-insulation-still-feel-cold', 'title': '為什麼隔熱良好的房子還是感覺冷？', 'topic_id': 'heat-airflow'}, {'slug': 'how-does-wind-affect-heat-loss-from-a-house', 'title': '風如何影響住宅的熱損失？', 'topic_id': 'heat-airflow'}, {'slug': 'why-can-a-duct-in-an-unconditioned-space-lose-heat', 'title': '為什麼未調節空間的風管會損失熱量？', 'topic_id': 'heat-airflow'}]
+[16] .related_topic_ids contains unknown topics: building-envelope, hvac-ventilation, moisture-condensation, thermal-comfort; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/what-is-the-stack-effect-in-a-multi-story-house.json
+[17] .related_topic_ids contains unknown topics: building-envelope, moisture-ventilation, ventilation-iaq; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/what-is-thermal-mass-and-how-does-it-affect-a-house.json
+[18] .related_topic_ids contains unknown topics: building-envelope, building-physics-basics, climate-adaptation; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/what-role-does-thermal-bridging-play-in-window-condensation.json
+[19] .related_topic_ids contains unknown topics: building-envelope, humidity, thermal-bridging, windows; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-a-basement-stay-cool-in-summer.json
+[20] .related_articles must be a list of article slugs (lowercase words joined by hyphens); got invalid value: [{'slug': 'what-is-the-role-of-air-sealing-in-heat-control', 'title': '氣密在熱控制中扮演什麼角色？', 'topic_id': 'heat-airflow'}, {'slug': 'why-can-a-house-with-good-insulation-still-feel-cold', 'title': '為什麼隔熱良好的房子還是感覺冷？', 'topic_id': 'heat-airflow'}, {'slug': 'why-can-a-duct-in-an-unconditioned-space-lose-heat', 'title': '為什麼未調節空間的風管會損失熱量？', 'topic_id': 'heat-airflow'}]
+[21] .related_topic_ids contains unknown topics: building-envelope, moisture-condensation, thermal-comfort; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-a-closed-attic-hatch-cause-heat-problems.json
+[22] .related_articles must be a list of article slugs (lowercase words joined by hyphens); got invalid value: [{'slug': 'what-is-the-role-of-air-sealing-in-heat-control', 'title': '氣密在熱控制中扮演什麼角色？', 'topic_id': 'heat-airflow'}, {'slug': 'what-is-the-difference-between-a-vented-and-unvented-attic', 'title': '通風閣樓與不通風閣樓有什麼不同？', 'topic_id': 'heat-airflow'}, {'slug': 'why-can-an-upstairs-bedroom-be-hotter-at-night', 'title': '為什麼樓上臥室晚上比較熱？', 'topic_id': 'heat-airflow'}]
+[23] .related_topic_ids contains unknown topics: attics-roofs, building-envelope, moisture-condensation; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-a-closet-door-show-condensation.json
+[24] .related_topic_ids contains unknown topics: building-envelope, humidity, mold-prevention, ventilation; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-a-duct-in-an-unconditioned-space-lose-heat.json
+[25] .related_articles must be a list of article slugs (lowercase words joined by hyphens); got invalid value: [{'slug': 'what-is-the-difference-between-a-vented-and-unvented-attic', 'title': '通風閣樓與不通風閣樓有什麼不同？', 'topic_id': 'heat-airflow'}, {'slug': 'what-is-the-role-of-air-sealing-in-heat-control', 'title': '氣密在熱控制中扮演什麼角色？', 'topic_id': 'heat-airflow'}, {'slug': 'why-can-an-upstairs-bedroom-be-hotter-at-night', 'title': '為什麼樓上臥室晚上比較熱？', 'topic_id': 'heat-airflow'}]
+[26] .related_topic_ids contains unknown topics: attics-roofs, building-envelope, hvac-ventilation, moisture-condensation; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-a-forced-air-system-create-uneven-temperatures.json
+[27] .related_topic_ids contains unknown topics: energy-efficiency, hvac-distribution, indoor-comfort; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-a-house-feel-drafty-even-when-windows-are-closed.json
+[28] .related_topic_ids contains unknown topics: building-envelope, indoor-comfort, ventilation-iaq; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-a-house-with-good-insulation-still-feel-cold.json
+[29] .related_articles must be a list of article slugs (lowercase words joined by hyphens); got invalid value: [{'slug': 'what-is-the-role-of-air-sealing-in-heat-control', 'title': '氣密在熱控制中扮演什麼角色？', 'topic_id': 'heat-airflow'}, {'slug': 'how-does-wind-affect-heat-loss-from-a-house', 'title': '風如何影響住宅的熱損失？', 'topic_id': 'heat-airflow'}, {'slug': 'how-does-solar-gain-through-windows-affect-room-temperature', 'title': '窗戶日照得熱如何影響房間溫度？', 'topic_id': 'heat-airflow'}, {'slug': 'how-does-a-ceiling-fan-change-perceived-temperature', 'title': '吊扇如何改變體感溫度？', 'topic_id': 'heat-airflow'}]
+[30] .related_topic_ids contains unknown topics: building-envelope, moisture-condensation, thermal-comfort, windows-glazing; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-a-metal-window-frame-sweat-more-than-glass.json
+[31] .related_topic_ids contains unknown topics: building-envelope, humidity, thermal-bridging, windows; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-a-new-window-still-show-condensation.json
+[32] .related_topic_ids contains unknown topics: building-envelope, humidity, ventilation, windows; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-a-return-air-vent-location-matter.json
+[33] .related_topic_ids contains unknown topics: hvac-distribution, indoor-comfort, ventilation-iaq; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-a-room-with-a-closed-door-overheat.json
+[34] .related_topic_ids contains unknown topics: hvac-distribution, indoor-comfort, ventilation-iaq; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-a-skylight-collect-more-condensation.json
+[35] .related_topic_ids contains unknown topics: building-envelope, mold-prevention, thermal-bridging, windows; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-an-attic-stay-hot-even-after-sunset.json
+[36] .related_topic_ids contains unknown topics: building-envelope, climate-adaptation, moisture-ventilation; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-can-an-upstairs-bedroom-be-hotter-at-night.json
+[37] .related_articles must be a list of article slugs (lowercase words joined by hyphens); got invalid value: [{'slug': 'how-does-a-ceiling-fan-change-perceived-temperature', 'title': '吊扇如何改變體感溫度？', 'topic_id': 'heat-airflow'}, {'slug': 'how-does-solar-gain-through-windows-affect-room-temperature', 'title': '窗戶日照得熱如何影響房間溫度？', 'topic_id': 'heat-airflow'}, {'slug': 'why-can-a-closed-attic-hatch-cause-heat-problems', 'title': '為什麼閣樓檢修口沒關好會造成熱問題？', 'topic_id': 'heat-airflow'}, {'slug': 'what-is-the-difference-between-a-vented-and-unvented-attic', 'title': '通風閣樓與不通風閣樓有什麼不同？', 'topic_id': 'heat-airflow'}]
+[38] .related_topic_ids contains unknown topics: attics-roofs, building-envelope, hvac-ventilation, thermal-comfort; valid topic ids: condensation, heat-airflow, moisture
+
+## Source/content/zh-tw/articles/why-do-mirrors-fog-even-with-a-bathroom-fan.json
+[39] .related_topic_ids contains unknown topics: humidity, indoor-air-quality, mold-prevention, ventilation; valid topic ids: condensation, heat-airflow, moisture

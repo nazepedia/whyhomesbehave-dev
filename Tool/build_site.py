@@ -20,11 +20,16 @@ Phase 3.12: generate the AdSense loader and ads.txt from PreservedConfig/site.js
 Phase 3.13: footer report-a-problem link to the configured GitHub Issues URL.
 
 Stdlib only. No command-line arguments.
+
+Errors do not stop the run at the first failure. Every problem that can be
+detected is collected and written to BUILDER_ERROR.txt next to this script.
+Deployment is only replaced when the error list is empty.
 """
 
 from __future__ import annotations
 
-from datetime import date
+from contextlib import contextmanager
+from datetime import date, datetime
 import hashlib
 import html
 import json
@@ -32,6 +37,7 @@ import posixpath
 import re
 import shutil
 import sys
+import traceback
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
@@ -44,6 +50,8 @@ DEPLOY = ROOT / "Deployment"
 TEMPLATES = SOURCE / "templates"
 # Remembers each sitemap URL's content fingerprint and lastmod between builds.
 SITEMAP_STATE = CONFIG / "sitemap_state.json"
+# Every error from the last run. Removed again when a build succeeds.
+ERROR_LOG = Path(__file__).resolve().parent / "BUILDER_ERROR.txt"
 
 TOKEN_RE = re.compile(r"@@[A-Z0-9_]+@@")
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -142,9 +150,96 @@ TOPIC_FIELDS = (
 )
 
 
+class BuildError(Exception):
+    """Abort the current unit (field, file or page); the build carries on."""
+
+
+class SkipUnit(BuildError):
+    """Abort a unit whose errors have already been recorded."""
+
+
+# (file, message) -> affected output pages
+ERRORS: dict[tuple[str, str], list[str]] = {}
+ERROR_COUNT = 0
+FILE_PREFIX_RE = re.compile(r"^((?:Source|PreservedConfig)/[^\n]*?\.json|[a-z]+\.json)(?=[ .#:]|$)[ :]*(.*)$", re.S)
+
+
 def die(message: str) -> None:
-    print(f"error: {message}", file=sys.stderr)
-    raise SystemExit(1)
+    raise BuildError(message)
+
+
+def report(message: str, page: str = "") -> None:
+    """Record an error and keep going. Identical errors on many pages are merged."""
+    global ERROR_COUNT
+    ERROR_COUNT += 1
+    file = ""
+    match = FILE_PREFIX_RE.match(message)
+    if match:
+        file, message = match.group(1), match.group(2)
+        if "/" not in file:
+            file = f"PreservedConfig/{file}"
+    else:
+        match = re.match(r"^(\S+\.html) (.*)$", message, re.S)
+        if match and not page:
+            page, message = match.group(1), match.group(2)
+    pages = ERRORS.get((file, message))
+    if pages is None:
+        pages = ERRORS[(file, message)] = []
+        print(f"error: {file + ': ' if file else ''}{message}{' [' + page + ']' if page else ''}", file=sys.stderr)
+    if page and page not in pages:
+        pages.append(page)
+
+
+def describe_crash(exc: Exception) -> str:
+    frame = traceback.extract_tb(exc.__traceback__)[-1]
+    detail = f"missing key {exc}" if isinstance(exc, KeyError) else str(exc)
+    return (
+        f"unexpected {type(exc).__name__}: {detail} "
+        f"(raised in {Path(frame.filename).name} line {frame.lineno}: {frame.line})"
+    )
+
+
+@contextmanager
+def guard(where: str = ""):
+    """Record any failure inside the block, then continue after it."""
+    try:
+        yield
+    except SkipUnit:
+        pass
+    except BuildError as exc:
+        report(str(exc))
+    except Exception as exc:
+        report(describe_crash(exc), where)
+
+
+def attempt(check, *args, default=None):
+    """Run one check; on failure record it and return the default."""
+    with guard():
+        return check(*args)
+    return default
+
+
+def write_error_log() -> None:
+    grouped: dict[str, list[tuple[str, list[str]]]] = {}
+    for (file, message), pages in ERRORS.items():
+        grouped.setdefault(file, []).append((message, pages))
+    lines = [
+        f"建置失敗：共 {len(ERRORS)} 個錯誤（{datetime.now():%Y-%m-%d %H:%M:%S}）",
+        "請一次修復下列所有錯誤。檔案路徑相對於專案根目錄，驗證規則定義在 Tool/build_site.py。",
+        "請修正內容或設定本身，不要移除或放寬建置器的驗證。",
+        "Deployment 未被更新。部分錯誤可能要等前面的錯誤修好後才檢查得到。",
+    ]
+    number = 0
+    for file, entries in grouped.items():
+        lines += ["", f"## {file or '（建置 / 輸出頁面）'}"]
+        for message, pages in entries:
+            number += 1
+            lines.append(f"[{number}] {message}")
+            if pages:
+                shown = ", ".join(pages[:10])
+                more = f" …等共 {len(pages)} 頁" if len(pages) > 10 else ""
+                lines.append(f"    影響頁面：{shown}{more}")
+    ERROR_LOG.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def warn(message: str) -> None:
@@ -180,21 +275,22 @@ def unique_json_object(pairs: list[tuple[str, object]]) -> dict:
 
 def load_json(path: Path) -> dict:
     """Load UTF-8 JSON, rejecting duplicate keys at every object depth."""
+    name = path.relative_to(ROOT).as_posix()
     try:
         data = json.loads(
             path.read_text(encoding="utf-8"),
             object_pairs_hook=unique_json_object,
         )
     except FileNotFoundError:
-        die(f"missing {path.relative_to(ROOT)}")
+        die(f"{name} is missing")
     except UnicodeDecodeError as exc:
-        die(f"file is not valid UTF-8 {path.relative_to(ROOT)}: {exc}")
+        die(f"{name} is not valid UTF-8: {exc}")
     except DuplicateJSONKeyError as exc:
-        die(f"duplicate JSON key {exc.key!r} in {path.relative_to(ROOT)}")
+        die(f"{name} has duplicate JSON key {exc.key!r}")
     except json.JSONDecodeError as exc:
-        die(f"invalid JSON {path.relative_to(ROOT)}: {exc}")
+        die(f"{name} invalid JSON: {exc}")
     if not isinstance(data, dict):
-        die(f"JSON root must be an object: {path.relative_to(ROOT)}")
+        die(f"{name} JSON root must be an object")
     return data
 
 
@@ -216,7 +312,7 @@ def require_strings(data: dict, key: str, label: str, minimum: int) -> list[str]
     cleaned = []
     for item in value:
         if not isinstance(item, str) or not item.strip():
-            die(f"{label} has an empty {key} entry")
+            die(f"{label} has an empty {key} entry (index {len(cleaned)})")
         cleaned.append(item.strip())
     return cleaned
 
@@ -244,12 +340,12 @@ def seo_fields(
     normalized_title = title.casefold()
     normalized_description = description.casefold()
     if normalized_title in seen[locale_code]["titles"]:
-        die(
+        report(
             f"duplicate SEO title in {locale_code}: {label} and "
             f"{seen[locale_code]['titles'][normalized_title]}"
         )
     if normalized_description in seen[locale_code]["descriptions"]:
-        die(
+        report(
             f"duplicate meta description in {locale_code}: {label} and "
             f"{seen[locale_code]['descriptions'][normalized_description]}"
         )
@@ -264,13 +360,12 @@ def seo_fields(
 
 
 def fill(template: str, values: dict[str, str]) -> str:
-    def replace(match: re.Match[str]) -> str:
-        key = match.group(0)[2:-2]
-        if key not in values:
-            die(f"template token {match.group(0)} has no value")
-        return values[key]
-
-    rendered = TOKEN_RE.sub(replace, template)
+    if template is None:
+        raise SkipUnit
+    missing = sorted({token for token in TOKEN_RE.findall(template) if token[2:-2] not in values})
+    if missing:
+        die(f"template tokens have no value: {', '.join(missing)}")
+    rendered = TOKEN_RE.sub(lambda match: values[match.group(0)[2:-2]], template)
     leftover = TOKEN_RE.search(rendered)
     if leftover:
         die(f"unreplaced token {leftover.group(0)}")
@@ -321,7 +416,8 @@ def validate_framework_assets(site: dict) -> None:
     }
     for label, path in assets.items():
         if not path.is_file():
-            die(f"missing Bootstrap {label} asset: {path.relative_to(ROOT)}")
+            report(f"missing Bootstrap {label} asset: {path.relative_to(ROOT)}")
+            continue
         content = path.read_text(encoding="utf-8", errors="replace")[:500]
         match = re.search(r"Bootstrap\s+v(\d+\.\d+\.\d+)", content, re.IGNORECASE)
         if not match:
@@ -722,94 +818,106 @@ def kofi_widget(label: str, widget_id: str) -> str:
     )
 
 def load_topic(path: Path, nav_item: dict) -> dict:
-    label = str(path.relative_to(ROOT))
+    label = path.relative_to(ROOT).as_posix()
     data = load_json(path)
+    mark = ERROR_COUNT
     if data.get("id") != nav_item["id"] or data.get("slug") != nav_item["slug"]:
-        die(f"{label} id or slug does not match navigation")
+        report(f"{label} id or slug does not match navigation")
     for key in TOPIC_FIELDS:
-        data[key] = require_text(data, key, label)
-    data["intro"] = require_strings(data, "intro", label, 2)
-    data["covers"] = require_strings(data, "covers", label, 3)
-    data["excludes"] = require_strings(data, "excludes", label, 2)
-    data["selection"] = require_strings(data, "selection", label, 2)
-    data["limits"] = require_strings(data, "limits", label, 2)
-    questions = data.get("questions")
-    if not isinstance(questions, list) or len(questions) < 3:
-        die(f"{label} needs at least 3 questions")
-    anchors = []
-    for question in questions:
-        if not isinstance(question, dict):
-            die(f"{label} question must be an object")
-        anchor = require_text(question, "anchor", label)
-        if not SLUG_RE.fullmatch(anchor):
-            die(f"{label} anchor {anchor} is not a slug")
-        if anchor in anchors:
-            die(f"{label} repeats anchor {anchor}")
-        anchors.append(anchor)
-        require_text(question, "title", label)
-        require_text(question, "answer", label)
-        question["body"] = require_strings(question, "body", f"{label}#{anchor}", 2)
-    headers = require_strings(data, "table_headers", label, 2)
-    rows = data.get("table_rows")
-    if not isinstance(rows, list) or len(rows) < 3:
-        die(f"{label} needs at least 3 table rows")
-    for index, row in enumerate(rows, start=1):
-        if not isinstance(row, list) or len(row) != len(headers):
-            die(f"{label} table row {index} does not match the header count")
-        for cell in row:
-            if not isinstance(cell, str) or not cell.strip():
-                die(f"{label} table row {index} has an empty cell")
-    related = data.get("related")
-    if not isinstance(related, list) or not related:
-        die(f"{label} needs related topics")
-    if nav_item["id"] in related or len(related) != len(set(related)):
-        die(f"{label} related topics must be other topics, without duplicates")
+        data[key] = attempt(require_text, data, key, label)
+    data["intro"] = attempt(require_strings, data, "intro", label, 2)
+    data["covers"] = attempt(require_strings, data, "covers", label, 3)
+    data["excludes"] = attempt(require_strings, data, "excludes", label, 2)
+    data["selection"] = attempt(require_strings, data, "selection", label, 2)
+    data["limits"] = attempt(require_strings, data, "limits", label, 2)
+    with guard(label):
+        questions = data.get("questions")
+        if not isinstance(questions, list) or len(questions) < 3:
+            die(f"{label} needs at least 3 questions")
+        anchors = []
+        for question in questions:
+            if not isinstance(question, dict):
+                die(f"{label} question must be an object")
+            with guard(label):
+                anchor = require_text(question, "anchor", label)
+                if not SLUG_RE.fullmatch(anchor):
+                    die(f"{label} anchor {anchor} is not a slug")
+                if anchor in anchors:
+                    die(f"{label} repeats anchor {anchor}")
+                anchors.append(anchor)
+                require_text(question, "title", label)
+                require_text(question, "answer", label)
+                question["body"] = require_strings(question, "body", f"{label}#{anchor}", 2)
+    with guard(label):
+        headers = require_strings(data, "table_headers", label, 2)
+        rows = data.get("table_rows")
+        if not isinstance(rows, list) or len(rows) < 3:
+            die(f"{label} needs at least 3 table rows")
+        for index, row in enumerate(rows, start=1):
+            if not isinstance(row, list) or len(row) != len(headers):
+                report(f"{label} table row {index} does not match the header count")
+            for cell in row:
+                if not isinstance(cell, str) or not cell.strip():
+                    report(f"{label} table row {index} has an empty cell")
+    with guard(label):
+        related = data.get("related")
+        if not isinstance(related, list) or not related:
+            die(f"{label} needs related topics")
+        if nav_item["id"] in related or len(related) != len(set(related)):
+            die(f"{label} related topics must be other topics, without duplicates")
+    if ERROR_COUNT > mark:
+        raise SkipUnit
     data["anchors"] = anchors
     return data
 
 
 def load_about_page(locale_code: str) -> dict:
     path = SOURCE / "content" / locale_code.lower() / "pages" / "about.json"
-    label = str(path.relative_to(ROOT))
+    label = path.relative_to(ROOT).as_posix()
     data = load_json(path)
+    mark = ERROR_COUNT
     for key in ("page_id", "locale", "slug", "status", "title", "description", "eyebrow", "h1", "dek"):
-        require_text(data, key, label)
-    if data["page_id"] != "about" or data["slug"] != "about":
-        die(f"{label} must define the About page")
-    if data["locale"] != locale_code:
-        die(f"{label} locale does not match its directory")
-    if data["status"] != "published":
-        die(f"{label} must be published before it can be deployed")
-    data["intro"] = require_strings(data, "intro", label, 1)
-    sections = data.get("sections")
-    if not isinstance(sections, list) or not sections:
-        die(f"{label} needs at least one content section")
-    section_ids = []
-    for index, section in enumerate(sections, start=1):
-        if not isinstance(section, dict):
-            die(f"{label} section {index} must be an object")
-        section_id = require_text(section, "id", label)
-        if not SLUG_RE.fullmatch(section_id) or section_id in section_ids:
-            die(f"{label} section {section_id!r} has an invalid or duplicate id")
-        section_ids.append(section_id)
-        require_text(section, "title", f"{label} section {section_id}")
-        section["paragraphs"] = require_strings(section, "paragraphs", f"{label} section {section_id}", 1)
-        if "items" in section:
-            section["items"] = require_strings(section, "items", f"{label} section {section_id}", 1)
-            require_text(section, "items_title", f"{label} section {section_id}")
-        if "callout" in section:
-            callout = section["callout"]
-            if not isinstance(callout, dict):
-                die(f"{label} section {section_id} callout must be an object")
-            require_text(callout, "title", f"{label} section {section_id} callout")
-            require_text(callout, "text", f"{label} section {section_id} callout")
+        attempt(require_text, data, key, label)
+    if data.get("page_id") != "about" or data.get("slug") != "about":
+        report(f"{label} must define the About page")
+    if data.get("locale") != locale_code:
+        report(f"{label} locale does not match its directory")
+    if data.get("status") != "published":
+        report(f"{label} must be published before it can be deployed")
+    data["intro"] = attempt(require_strings, data, "intro", label, 1)
+    with guard(label):
+        sections = data.get("sections")
+        if not isinstance(sections, list) or not sections:
+            die(f"{label} needs at least one content section")
+        section_ids = []
+        for index, section in enumerate(sections, start=1):
+            with guard(label):
+                if not isinstance(section, dict):
+                    die(f"{label} section {index} must be an object")
+                section_id = require_text(section, "id", label)
+                if not SLUG_RE.fullmatch(section_id) or section_id in section_ids:
+                    die(f"{label} section {section_id!r} has an invalid or duplicate id")
+                section_ids.append(section_id)
+                require_text(section, "title", f"{label} section {section_id}")
+                section["paragraphs"] = require_strings(section, "paragraphs", f"{label} section {section_id}", 1)
+                if "items" in section:
+                    section["items"] = require_strings(section, "items", f"{label} section {section_id}", 1)
+                    require_text(section, "items_title", f"{label} section {section_id}")
+                if "callout" in section:
+                    callout = section["callout"]
+                    if not isinstance(callout, dict):
+                        die(f"{label} section {section_id} callout must be an object")
+                    require_text(callout, "title", f"{label} section {section_id} callout")
+                    require_text(callout, "text", f"{label} section {section_id} callout")
+    if ERROR_COUNT > mark:
+        raise SkipUnit
     data["section_ids"] = section_ids
     return data
 
 
 def validate_about_page_pair(en_page: dict, zh_page: dict) -> None:
     if en_page["slug"] != zh_page["slug"] or en_page["section_ids"] != zh_page["section_ids"]:
-        die("About page structure must match across languages")
+        report("About page structure must match across languages")
     for en_section, zh_section in zip(en_page["sections"], zh_page["sections"]):
         en_shape = (
             len(en_section["paragraphs"]),
@@ -822,7 +930,7 @@ def validate_about_page_pair(en_page: dict, zh_page: dict) -> None:
             "callout" in zh_section,
         )
         if en_shape != zh_shape:
-            die(f"About section {en_section['id']} differs in bilingual content shape")
+            report(f"About section {en_section['id']} differs in bilingual content shape")
 
 
 def render_about_sections(sections: list[dict]) -> str:
@@ -988,6 +1096,7 @@ def render_document(
     og_type: str = "website",
     jsonld: list[dict] | None = None,
     base_url: str = "",
+    verification: str = "",
 ) -> str:
     # Navigation and asset hrefs stay relative so the build works locally.
     # SEO metadata (canonical, hreflang, og:url, JSON-LD) uses absolute URLs.
@@ -1004,7 +1113,7 @@ def render_document(
             "CANONICAL_LINK": canonical,
             "HREFLANG_LINKS": hreflang,
             "OG_URL": og_url,
-            "GOOGLE_SITE_VERIFICATION": load_google_site_verification(),
+            "GOOGLE_SITE_VERIFICATION": verification,
             "BASE_SCRIPT": BASE_SCRIPT if use_base else "",
             "ADSENSE_SCRIPT": adsense_script,
             "ANALYTICS_SCRIPT": analytics_script,
@@ -1031,13 +1140,15 @@ def render_document(
 def validate_frontend_copy(page: str, label: str) -> None:
     """Reject unresolved template tokens and common developer-only copy in public HTML."""
     if TOKEN_RE.search(page):
-        die(f"{label} still contains an unresolved template token")
+        report("still contains an unresolved template token", label)
     if re.search(r"\{\{[^{}]{1,120}\}\}", page):
-        die(f"{label} still contains an unresolved double-brace placeholder")
+        report("still contains an unresolved double-brace placeholder", label)
     lowered = page.casefold()
     for phrase in BANNED:
         if phrase.casefold() in lowered:
-            die(f"{label} contains blocked developer or placeholder text: {phrase}")
+            found = re.search(rf'[^<>"\n]{{0,40}}{re.escape(phrase)}[^<>"\n]{{0,40}}', page, re.IGNORECASE)
+            context = found.group(0).strip() if found else phrase
+            report(f"contains blocked developer or placeholder text: {phrase} (in: {context!r})", label)
 
 
 def check_page(
@@ -1052,15 +1163,15 @@ def check_page(
     validate_frontend_copy(page, locale_code)
     lowered = page.lower()
     if page.count("<h1") != 1:
-        die(f"{locale_code} must contain exactly one h1")
+        report(f"must contain exactly one h1", locale_code)
     if page.count('id="main-content"') != 1:
-        die(f"{locale_code} must contain one main landmark")
+        report(f"must contain one main landmark", locale_code)
     if "<img" in lowered:
-        die(f"{locale_code} must not use images for the explanation")
+        report(f"must not use images for the explanation", locale_code)
     if brand not in page:
-        die(f"{locale_code} is missing its brand name")
+        report(f"is missing its brand name", locale_code)
     if other_brand and other_brand in page:
-        die(f"{locale_code} shows the other language brand name")
+        report(f"shows the other language brand name", locale_code)
     has_crypto_output = (
         'class="crypto-address' in page
         or '<h3 class="h6 mb-1">BTC</h3>' in page
@@ -1068,30 +1179,30 @@ def check_page(
         or '<h3 class="h6 mb-1">USDT (' in page
     )
     if not show_support and has_crypto_output:
-        die(f"{locale_code} rendered cryptocurrency support while the support gate is closed")
+        report(f"rendered cryptocurrency support while the support gate is closed", locale_code)
     if show_support and not expect_crypto and has_crypto_output:
-        die(f"{locale_code} rendered an empty cryptocurrency address")
+        report(f"rendered an empty cryptocurrency address", locale_code)
     if 'id="crypto-support"' in page:
-        die(f"{locale_code} left an empty crypto container")
+        report(f"left an empty crypto container", locale_code)
     if 'class="btn btn-support"' in page or 'class="btn-support"' in page:
-        die(f"{locale_code} must use the Ko-fi widget instead of a custom link")
+        report(f"must use the Ko-fi widget instead of a custom link", locale_code)
     has_widget = KOFI_SCRIPT in page and "kofiwidget2.draw()" in page
     if show_support:
         if not has_widget:
-            die(f"{locale_code} is missing the Ko-fi widget")
+            report(f"is missing the Ko-fi widget", locale_code)
     else:
         if has_widget or "support-title" in page or "ko-fi" in page.lower() or "kofi" in page.lower():
-            die(f"{locale_code} still contains the support block")
+            report(f"still contains the support block", locale_code)
         for phrase in ("Support this site", "支持本站", "贊助本站"):
             if phrase in page:
-                die(f"{locale_code} still contains the support block")
+                report(f"still contains the support block", locale_code)
     parser = StaticPageParser()
     parser.feed(page)
     parser.close()
     for href in parser.href_values:
         if href == report_url:
             continue
-        require_relative_href(href, f"{locale_code} frontend href")
+        attempt(require_relative_href, href, f"{locale_code} frontend href")
 
 
 def output_path(url_path: str, filename: str) -> Path:
@@ -1266,8 +1377,18 @@ def validate_deployment_tree(
     analytics_script: str = "",
     sitemap_state: dict[str, dict[str, str]] | None = None,
     sitemap_changefreq: str = "",
+    skipped: set[Path] | None = None,
+    flagged: set[Path] | None = None,
 ) -> dict[str, int]:
-    """Validate bilingual static output and reject any unplanned deployment file."""
+    """Validate bilingual static output and reject any unplanned deployment file.
+
+    skipped pages were not built because of earlier errors, so links to them and
+    the manifest-wide SEO checks are not reported again. flagged pages already
+    have errors from rendering and skip the per-page content checks.
+    """
+    skipped = skipped or set()
+    flagged = flagged or set()
+    partial = bool(skipped) or ERROR_COUNT > 0
     required_assets = {
         Path("assets/css/site.css"),
         Path("assets/css/bootstrap.min.css"),
@@ -1281,23 +1402,20 @@ def validate_deployment_tree(
         required_platform_files.add(Path("ads.txt"))
     expected_files = expected_page_paths | required_assets | required_platform_files
     actual_files = {path.relative_to(root) for path in root.rglob("*") if path.is_file()}
-    missing_files = expected_files - actual_files
+    missing_files = expected_files - actual_files - skipped
     unexpected_files = actual_files - expected_files
     if missing_files:
-        die("Deployment is missing expected files: " + ", ".join(sorted(p.as_posix() for p in missing_files)))
+        report("Deployment is missing expected files: " + ", ".join(sorted(p.as_posix() for p in missing_files)))
     if unexpected_files:
-        die("Deployment contains unexpected or development files: " + ", ".join(sorted(p.as_posix() for p in unexpected_files)))
+        report("Deployment contains unexpected or development files: " + ", ".join(sorted(p.as_posix() for p in unexpected_files)))
     if ads_enabled:
-        try:
-            actual_ads_txt = (root / "ads.txt").read_text(encoding="utf-8")
-        except (UnicodeDecodeError, OSError) as exc:
-            die(f"Deployment ads.txt cannot be read as UTF-8: {exc}")
-        if actual_ads_txt != ads_txt_content:
-            die("Deployment ads.txt does not match the configured AdSense publisher ID")
+        with guard("Deployment ads.txt"):
+            if (root / "ads.txt").read_text(encoding="utf-8") != ads_txt_content:
+                report("Deployment ads.txt does not match the configured AdSense publisher ID")
 
     html_paths = {path for path in actual_files if path.suffix.lower() == ".html"}
-    if html_paths != expected_page_paths:
-        die("Deployment HTML page set does not match the generated page manifest")
+    if not partial and html_paths != expected_page_paths:
+        report("Deployment HTML page set does not match the generated page manifest")
 
     english_paths = {path for path in html_paths if not path.parts or path.parts[0] != "zh-tw"}
     chinese_paths = {
@@ -1305,17 +1423,17 @@ def validate_deployment_tree(
         for path in html_paths
         if path.parts and path.parts[0] == "zh-tw"
     }
-    if not english_paths:
-        die("English and Traditional Chinese HTML outputs are not a complete route-matched pair")
+    if not partial and not english_paths:
+        report("English and Traditional Chinese HTML outputs are not a complete route-matched pair")
     only_en = english_paths - chinese_paths
     only_zh = chinese_paths - english_paths
 
     def article_gap(path: Path) -> bool:
         return len(path.parts) >= 3 and path.parts[0] == "articles" and path.name == "index.html"
 
-    structural_gaps = [path for path in sorted(only_en | only_zh, key=lambda item: item.as_posix()) if not article_gap(path)]
+    structural_gaps = [path for path in sorted(only_en | only_zh, key=lambda item: item.as_posix()) if not article_gap(path) and not partial]
     if structural_gaps:
-        die(
+        report(
             "English and Traditional Chinese HTML outputs are not a complete route-matched pair: "
             + ", ".join(path.as_posix() for path in structural_gaps)
         )
@@ -1330,63 +1448,69 @@ def validate_deployment_tree(
         try:
             document = page_file.read_text(encoding="utf-8")
         except (UnicodeDecodeError, OSError) as exc:
-            die(f"generated HTML cannot be read as UTF-8: {relative.as_posix()}: {exc}")
+            report(f"generated HTML cannot be read as UTF-8: {relative.as_posix()}: {exc}")
+            continue
         parser = StaticPageParser()
         parser.feed(document)
         parser.close()
+        if relative in flagged:
+            parsed_pages[relative] = parser
+            continue
         if parser.duplicate_ids:
             repeated = ", ".join(sorted(set(parser.duplicate_ids)))
-            die(f"{relative.as_posix()} contains duplicate HTML id values: {repeated}")
+            report(f"{relative.as_posix()} contains duplicate HTML id values: {repeated}")
         if parser.comments:
-            die(f"{relative.as_posix()} contains HTML comments; remove internal or unused comments before deployment")
+            report(f"{relative.as_posix()} contains HTML comments; remove internal or unused comments before deployment")
         validate_frontend_copy(document, relative.as_posix())
         if ads_enabled:
             if not adsense_script or document.count(adsense_script) != 1:
-                die(f"{relative.as_posix()} must contain exactly one AdSense loader script tag")
+                report(f"{relative.as_posix()} must contain exactly one AdSense loader script tag")
         elif "adsbygoogle.js" in document:
-            die(f"{relative.as_posix()} contains an AdSense loader while ads_enabled is false")
+            report(f"{relative.as_posix()} contains an AdSense loader while ads_enabled is false")
         locale_code = "zh-TW" if relative.parts[0] == "zh-tw" else "en-US"
         if expected_footer_disclaimers is None or locale_code not in expected_footer_disclaimers:
-            die("internal build error: expected footer disclaimers are required for both locales")
+            report("internal build error: expected footer disclaimers are required for both locales")
         footer_paragraphs = re.findall(
             r'<p class="footer-copy mb-0">(.*?)</p>', document, flags=re.DOTALL
         )
+        actual_footer_disclaimer = None
         if len(footer_paragraphs) != 1:
-            die(f"{relative.as_posix()} must contain exactly one footer disclaimer paragraph")
-        actual_footer_disclaimer = html.unescape(footer_paragraphs[0]).strip()
-        expected_footer_disclaimer = expected_footer_disclaimers[locale_code]
-        if actual_footer_disclaimer != expected_footer_disclaimer:
-            die(f"{relative.as_posix()} footer disclaimer does not match {locale_code} chrome.json")
+            report(f"{relative.as_posix()} must contain exactly one footer disclaimer paragraph")
+        else:
+            actual_footer_disclaimer = html.unescape(footer_paragraphs[0]).strip()
+        expected_footer_disclaimer = (expected_footer_disclaimers or {}).get(locale_code)
+        if actual_footer_disclaimer is not None and actual_footer_disclaimer != expected_footer_disclaimer:
+            report(f"{relative.as_posix()} footer disclaimer does not match {locale_code} chrome.json")
         if expected_report_markup is None or locale_code not in expected_report_markup or not report_url:
-            die("internal build error: the report-a-problem link is required for both locales")
-        report_markup = expected_report_markup[locale_code]
+            report("internal build error: the report-a-problem link is required for both locales")
+        report_markup = (expected_report_markup or {}).get(locale_code, "")
         if document.count(report_markup) != 1 or document.count(report_url) != 1:
-            die(f"{relative.as_posix()} must contain exactly one report-a-problem footer link")
+            report(f"{relative.as_posix()} must contain exactly one report-a-problem footer link")
         expected_lang = "zh-Hant" if relative.parts[0] == "zh-tw" else "en-US"
         if parser.html_lang != expected_lang:
-            die(f"{relative.as_posix()} has html lang {parser.html_lang!r}, expected {expected_lang!r}")
+            report(f"{relative.as_posix()} has html lang {parser.html_lang!r}, expected {expected_lang!r}")
         if parser.main_count != 1 or parser.main_depth != 0 or parser.h1_count != 1:
-            die(f"{relative.as_posix()} must contain one closed main element and exactly one H1")
+            report(f"{relative.as_posix()} must contain one closed main element and exactly one H1")
         if not "".join(parser.main_text).strip():
-            die(f"{relative.as_posix()} has no static main content")
+            report(f"{relative.as_posix()} has no static main content")
         if parser.main_script_count or parser.main_embedded_content_count:
-            die(f"{relative.as_posix()} places essential content inside script or embedded content")
+            report(f"{relative.as_posix()} places essential content inside script or embedded content")
         if not re.search(r"<title>\s*.+?\s*</title>", document, flags=re.IGNORECASE | re.DOTALL):
-            die(f"{relative.as_posix()} is missing a non-empty title")
+            report(f"{relative.as_posix()} is missing a non-empty title")
         title = " ".join("".join(parser.title_text).split())
         if not title:
-            die(f"{relative.as_posix()} has an empty title element")
+            report(f"{relative.as_posix()} has an empty title element")
         if len(parser.meta_descriptions) != 1 or not parser.meta_descriptions[0].strip():
-            die(f"{relative.as_posix()} must contain exactly one non-empty meta description")
+            report(f"{relative.as_posix()} must contain exactly one non-empty meta description")
         locale_code = "zh-TW" if relative.parts[0] == "zh-tw" else "en-US"
         description = " ".join(parser.meta_descriptions[0].split())
         if title.casefold() in unique_titles[locale_code]:
-            die(
+            report(
                 f"duplicate HTML title in {locale_code}: {relative.as_posix()} and "
                 f"{unique_titles[locale_code][title.casefold()]}"
             )
         if description.casefold() in unique_descriptions[locale_code]:
-            die(
+            report(
                 f"duplicate meta description in {locale_code}: {relative.as_posix()} and "
                 f"{unique_descriptions[locale_code][description.casefold()]}"
             )
@@ -1398,11 +1522,14 @@ def validate_deployment_tree(
             try:
                 value = json.loads(payload)
             except json.JSONDecodeError as exc:
-                die(f"{relative.as_posix()} contains invalid JSON-LD: {exc}")
+                report(f"{relative.as_posix()} contains invalid JSON-LD: {exc}")
+                continue
             if not isinstance(value, dict) or value.get("@context") != "https://schema.org":
-                die(f"{relative.as_posix()} JSON-LD must be a Schema.org object")
+                report(f"{relative.as_posix()} JSON-LD must be a Schema.org object")
+                continue
             if value.get("@type") not in ("WebSite", "Article", "BreadcrumbList"):
-                die(f"{relative.as_posix()} contains an unsupported JSON-LD type")
+                report(f"{relative.as_posix()} contains an unsupported JSON-LD type")
+                continue
             structured.append(value)
 
         route = route_for_html_file(relative)
@@ -1413,50 +1540,50 @@ def validate_deployment_tree(
         types = [item.get("@type") for item in structured]
         if route is None:
             if structured:
-                die(f"{relative.as_posix()} error page must not contain JSON-LD")
+                report(f"{relative.as_posix()} error page must not contain JSON-LD")
         else:
             if is_home and types.count("WebSite") != 1:
-                die(f"{relative.as_posix()} must contain exactly one WebSite JSON-LD object")
+                report(f"{relative.as_posix()} must contain exactly one WebSite JSON-LD object")
             if not is_home and types.count("BreadcrumbList") != 1:
-                die(f"{relative.as_posix()} must contain exactly one BreadcrumbList JSON-LD object")
+                report(f"{relative.as_posix()} must contain exactly one BreadcrumbList JSON-LD object")
             if is_article and types.count("Article") != 1:
-                die(f"{relative.as_posix()} must contain exactly one Article JSON-LD object")
+                report(f"{relative.as_posix()} must contain exactly one Article JSON-LD object")
             if not is_article and "Article" in types:
-                die(f"{relative.as_posix()} must not contain Article JSON-LD")
+                report(f"{relative.as_posix()} must not contain Article JSON-LD")
 
             visible_h1 = " ".join("".join(parser.h1_text).split())
             for item in structured:
                 if item["@type"] == "WebSite":
                     visible_document_text = " ".join("".join(parser.all_text).split())
                     if not item.get("name") or item["name"] not in visible_document_text:
-                        die(f"{relative.as_posix()} WebSite name is not visible on the page")
+                        report(f"{relative.as_posix()} WebSite name is not visible on the page")
                     if not item.get("description") or item["description"] not in visible_document_text:
-                        die(f"{relative.as_posix()} WebSite description is not visible on the page")
+                        report(f"{relative.as_posix()} WebSite description is not visible on the page")
                     if item.get("inLanguage") != expected_lang:
-                        die(f"{relative.as_posix()} WebSite language does not match the HTML language")
+                        report(f"{relative.as_posix()} WebSite language does not match the HTML language")
                 elif item["@type"] == "Article":
                     if item.get("headline") != visible_h1:
-                        die(f"{relative.as_posix()} Article headline does not match the visible H1")
+                        report(f"{relative.as_posix()} Article headline does not match the visible H1")
                     visible_main = " ".join("".join(parser.main_text).split())
                     if item.get("description") not in visible_main or item.get("articleSection") not in visible_main:
-                        die(f"{relative.as_posix()} Article description or section is not visible on the page")
+                        report(f"{relative.as_posix()} Article description or section is not visible on the page")
                     if "datePublished" in item or "dateModified" in item:
-                        die(f"{relative.as_posix()} Article JSON-LD must not contain article publication dates")
+                        report(f"{relative.as_posix()} Article JSON-LD must not contain article publication dates")
                     if item.get("inLanguage") != expected_lang:
-                        die(f"{relative.as_posix()} Article language does not match the HTML language")
+                        report(f"{relative.as_posix()} Article language does not match the HTML language")
                     part_of = item.get("isPartOf")
                     if not isinstance(part_of, dict) or part_of.get("@type") != "WebSite" or not part_of.get("name"):
-                        die(f"{relative.as_posix()} Article is missing its website relationship")
+                        report(f"{relative.as_posix()} Article is missing its website relationship")
                 elif item["@type"] == "BreadcrumbList":
                     elements = item.get("itemListElement")
                     if not isinstance(elements, list) or not elements:
-                        die(f"{relative.as_posix()} BreadcrumbList has no items")
+                        report(f"{relative.as_posix()} BreadcrumbList has no items")
                     visible_main = " ".join("".join(parser.main_text).split())
                     for position, element in enumerate(elements, start=1):
                         if element.get("position") != position or not isinstance(element.get("name"), str):
-                            die(f"{relative.as_posix()} BreadcrumbList positions or names are invalid")
+                            report(f"{relative.as_posix()} BreadcrumbList positions or names are invalid")
                         if element["name"] not in visible_main:
-                            die(f"{relative.as_posix()} BreadcrumbList item is not visible on the page")
+                            report(f"{relative.as_posix()} BreadcrumbList item is not visible on the page")
                     breadcrumb_urls[relative] = [element.get("item") for element in elements]
 
         parsed_pages[relative] = parser
@@ -1478,33 +1605,38 @@ def validate_deployment_tree(
         name = relative.as_posix()
         route = route_for_html_file(relative)
         own = seo_url(base_url, route) if route is not None and base_url else ""
-        urls = next((group for group in expected_groups.values() if own in group.values()), None)
+        # On a partial build the language pairs are incomplete, so skip SEO pairing.
+        urls = None if partial else next((group for group in expected_groups.values() if own in group.values()), None)
         canonical = [own] if urls else []
         alternates = [
             ("en-US", urls["en-US"]), ("zh-TW", urls["zh-TW"]), ("x-default", urls["en-US"])
         ] if urls else []
-        if parser.canonical_hrefs != canonical or parser.og_urls != canonical:
-            die(f"{name} canonical or og:url is wrong")
-        if parser.hreflang_links != alternates:
-            die(f"{name} hreflang links are wrong")
-        for payload in parser.jsonld_scripts:
+        if relative in flagged:
+            canonical = parser.canonical_hrefs
+        if not partial and (parser.canonical_hrefs != canonical or parser.og_urls != canonical):
+            report(f"{name} canonical or og:url is wrong")
+        if not partial and parser.hreflang_links != alternates:
+            report(f"{name} hreflang links are wrong")
+        for payload in ([] if partial else parser.jsonld_scripts):
             item = json.loads(payload)
             if item["@type"] in ("WebSite", "Article") and item.get("url") != (own if urls else None):
-                die(f"{name} {item['@type']} JSON-LD url is wrong")
-        if relative in breadcrumb_urls:
+                report(f"{name} {item['@type']} JSON-LD url is wrong")
+        if relative in breadcrumb_urls and not partial:
             items = breadcrumb_urls[relative]
             if urls:
                 if items[-1] != own or not all(str(value).startswith(base_url + "/") for value in items):
-                    die(f"{name} BreadcrumbList item URLs are wrong")
+                    report(f"{name} BreadcrumbList item URLs are wrong")
             elif any(items):
-                die(f"{name} BreadcrumbList must not carry URLs on a non-indexable page")
+                report(f"{name} BreadcrumbList must not carry URLs on a non-indexable page")
         for href in parser.href_values:
             if href == report_url:
                 continue
-            require_relative_href(href, f"{relative.as_posix()} frontend href")
+            attempt(require_relative_href, href, f"{relative.as_posix()} frontend href")
             relative_href_count += 1
 
     for relative, parser in parsed_pages.items():
+        if relative in flagged:
+            continue
         page_file = root / relative
         document = page_file.read_text(encoding="utf-8")
         # The 404 template injects a dynamically computed path-relative <base>
@@ -1516,13 +1648,15 @@ def validate_deployment_tree(
         if ads_enabled and adsense_script:
             script_match = re.search(r'<script async src="([^"]+)" crossorigin="anonymous"></script>', adsense_script)
             if not script_match:
-                die("internal build error: configured AdSense script tag is malformed")
-            allowed_external_resources.add(script_match.group(1))
+                report("internal build error: configured AdSense script tag is malformed")
+            else:
+                allowed_external_resources.add(script_match.group(1))
         if analytics_script:
             script_match = re.search(r'<script async src="([^"]+)"></script>', analytics_script)
             if not script_match:
-                die("internal build error: configured analytics script tag is malformed")
-            allowed_external_resources.add(script_match.group(1))
+                report("internal build error: configured analytics script tag is malformed")
+            else:
+                allowed_external_resources.add(script_match.group(1))
         for reference, kind in references:
             parsed_reference = urlsplit(reference)
             if parsed_reference.scheme or parsed_reference.netloc:
@@ -1530,12 +1664,16 @@ def validate_deployment_tree(
                     continue
                 if kind == "resource" and reference in allowed_external_resources:
                     continue
-                die(f"{relative.as_posix()} contains an unapproved external frontend {kind}: {reference}")
-            target, fragment = _local_target(root, page_url, reference)
+                report(f"{relative.as_posix()} contains an unapproved external frontend {kind}: {reference}")
+            target, fragment = attempt(
+                _local_target, root, page_url, reference, default=(None, "")
+            )
             if target is None:
                 continue
             if not target.is_file():
-                die(f"{relative.as_posix()} has a broken local {kind} URL: {reference}")
+                if target.relative_to(root.resolve()) in skipped:
+                    continue
+                report(f"{relative.as_posix()} has a broken local {kind} URL: {reference}")
             if fragment:
                 try:
                     destination_parser = parsed_pages.get(target.relative_to(root))
@@ -1544,7 +1682,7 @@ def validate_deployment_tree(
                 except ValueError:
                     continue
                 if fragment not in destination_parser.ids:
-                    die(f"{relative.as_posix()} links to missing anchor #{fragment}: {reference}")
+                    report(f"{relative.as_posix()} links to missing anchor #{fragment}: {reference}")
 
     if deployment_status == "production-index":
         expected_robots = "User-agent: *\nAllow: /\n"
@@ -1555,58 +1693,65 @@ def validate_deployment_tree(
         # meta/header directive. Disallow would hide that directive from Google.
         expected_robots = "User-agent: *\nAllow: /\n"
     if (root / "robots.txt").read_text(encoding="utf-8") != expected_robots:
-        die("robots.txt does not match the current deployment mode")
+        report("robots.txt does not match the current deployment mode")
     if (root / "_headers").read_text(encoding="utf-8") != CLOUDFLARE_HEADERS:
-        die("_headers does not match the expected cache rules")
+        report("_headers does not match the expected cache rules")
     redirects_text = (root / "_redirects").read_text(encoding="utf-8")
     if any(line.strip() and not line.lstrip().startswith("#") for line in redirects_text.splitlines()):
-        die("_redirects contains an unreviewed redirect rule")
+        report("_redirects contains an unreviewed redirect rule")
     if "nearest 404.html" not in redirects_text:
-        die("_redirects must document the Cloudflare Pages nearest-404 behavior")
+        report("_redirects must document the Cloudflare Pages nearest-404 behavior")
+
+    stats = {
+        "html_pages": len(html_paths),
+        "english_pages": len(english_paths),
+        "traditional_chinese_pages": len(chinese_paths),
+        "deployment_files": len(actual_files),
+        "relative_frontend_hrefs": relative_href_count,
+        "sitemap_urls": 0,
+    }
+    if partial:
+        return stats
 
     sitemap_path = root / "sitemap.xml"
     try:
         sitemap_root = ET.parse(sitemap_path).getroot()
     except (ET.ParseError, OSError) as exc:
-        die(f"sitemap.xml is not valid XML: {exc}")
+        report(f"sitemap.xml is not valid XML: {exc}")
+        return stats
     if sitemap_root.tag != f"{{{SITEMAP_NS}}}urlset":
-        die("sitemap.xml has an invalid urlset root")
+        report("sitemap.xml has an invalid urlset root")
 
     expected_locations = set()
     for group_route, localized_urls in expected_groups.items():
         if set(localized_urls) != {"en-US", "zh-TW"}:
-            die(f"sitemap bilingual pair is incomplete for {group_route}")
+            report(f"sitemap bilingual pair is incomplete for {group_route}")
         expected_locations.update(localized_urls.values())
     url_elements = sitemap_root.findall(f"{{{SITEMAP_NS}}}url")
     actual_locations: list[str] = []
     for url_element in url_elements:
         loc_element = url_element.find(f"{{{SITEMAP_NS}}}loc")
         if loc_element is None or not (loc_element.text or "").strip():
-            die("sitemap.xml contains a url without loc")
+            report("sitemap.xml contains a url without loc")
+            continue
         location = (loc_element.text or "").strip()
         actual_locations.append(location)
         lastmod = (sitemap_state or {}).get(location, {}).get("lastmod", "")
         for tag, expected in (("lastmod", lastmod), ("changefreq", sitemap_changefreq)):
             values = [(item.text or "") for item in url_element.findall(f"{{{SITEMAP_NS}}}{tag}")]
             if values != [expected]:
-                die(f"sitemap {tag} must be {expected!r} exactly once for {location}")
+                report(f"sitemap {tag} must be {expected!r} exactly once for {location}")
         parsed_location = urlsplit(location)
         if parsed_location.scheme != "https" or not parsed_location.netloc or ".html" in parsed_location.path:
-            die(f"sitemap location must be an absolute clean HTTPS URL: {location}")
+            report(f"sitemap location must be an absolute clean HTTPS URL: {location}")
         allowed = {f"{{{SITEMAP_NS}}}{tag}" for tag in ("loc", "lastmod", "changefreq")}
         if any(child.tag not in allowed for child in url_element):
-            die(f"sitemap entry has an unsupported element: {location}")
+            report(f"sitemap entry has an unsupported element: {location}")
     if len(actual_locations) != len(set(actual_locations)) or set(actual_locations) != expected_locations:
-        die("sitemap.xml does not match the set of indexable bilingual pages")
+        report("sitemap.xml does not match the set of indexable bilingual pages")
 
-    return {
-        "html_pages": len(html_paths),
-        "english_pages": len(english_paths),
-        "traditional_chinese_pages": len(chinese_paths),
-        "deployment_files": len(actual_files),
-        "relative_frontend_hrefs": relative_href_count,
-        "sitemap_urls": len(actual_locations),
-    }
+    stats["sitemap_urls"] = len(actual_locations)
+    return stats
 
 
 def replace_deployment(staging: Path) -> None:
@@ -1642,7 +1787,8 @@ def copy_assets(destination: Path) -> None:
     }
     for src, dest in mapping.items():
         if not src.is_file():
-            die(f"missing asset {src.relative_to(ROOT)}")
+            report(f"missing asset {src.relative_to(ROOT).as_posix()}")
+            continue
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(src, dest)
     preview_root = Path("/workspace/public/assets")
@@ -1679,8 +1825,9 @@ def load_sitemap_state() -> dict[str, dict[str, str]]:
     data = load_json(SITEMAP_STATE)
     for url, entry in data.items():
         if not isinstance(entry, dict) or not isinstance(entry.get("hash"), str):
-            die(f"sitemap_state.json has an invalid entry for {url}")
-        validate_date(entry.get("lastmod"), f"sitemap_state.json {url} lastmod", True)
+            report(f"sitemap_state.json has an invalid entry for {url}")
+            continue
+        attempt(validate_date, entry.get("lastmod"), f"sitemap_state.json {url} lastmod", True)
     return data
 
 
@@ -1805,7 +1952,7 @@ def require_id_list(value: object, label: str, minimum: int = 0) -> list[str]:
     result: list[str] = []
     for item in value:
         if not isinstance(item, str) or not ID_RE.fullmatch(item):
-            die(f"{label} contains an invalid identifier")
+            die(f"{label} contains an invalid identifier: {item!r} (must match {ID_RE.pattern})")
         if item in result:
             die(f"{label} contains duplicate identifier {item}")
         result.append(item)
@@ -1831,216 +1978,230 @@ def validate_article_block(block: object, label: str, source_ids: set[str]) -> d
     if not isinstance(block, dict):
         die(f"{label} must be an object")
     block_type = require_text_value(block.get("type"), f"{label}.type")
+    mark = ERROR_COUNT
+    result: dict = {"type": block_type}
+
+    def text(key: str) -> None:
+        result[key] = attempt(require_text_value, block.get(key), f"{label}.{key}")
+
     if block_type == "paragraph":
-        return {"type": block_type, "text": require_text_value(block.get("text"), f"{label}.text")}
-    if block_type == "heading":
-        level = block.get("level")
-        if level not in (2, 3):
-            die(f"{label}.level must be 2 or 3; article H1 is generated by the template")
-        heading_id = require_text_value(block.get("id"), f"{label}.id")
-        if not SLUG_RE.fullmatch(heading_id):
-            die(f"{label}.id must be a lowercase slug")
-        return {
-            "type": block_type,
-            "level": level,
-            "id": heading_id,
-            "text": require_text_value(block.get("text"), f"{label}.text"),
-        }
-    if block_type == "list":
-        style = block.get("style")
-        if style not in ("unordered", "ordered"):
-            die(f"{label}.style must be unordered or ordered")
-        items = require_strings(block, "items", label, 1)
-        return {"type": block_type, "style": style, "items": items}
-    if block_type == "table":
-        caption = require_text_value(block.get("caption"), f"{label}.caption")
-        headers = require_strings(block, "headers", label, 2)
+        text("text")
+    elif block_type == "heading":
+        result["level"] = block.get("level")
+        if result["level"] not in (2, 3):
+            report(f"{label}.level must be 2 or 3; article H1 is generated by the template")
+        text("id")
+        if result["id"] is not None and not SLUG_RE.fullmatch(result["id"]):
+            report(f"{label}.id must be a lowercase slug (got {result['id']!r})")
+        text("text")
+    elif block_type == "list":
+        result["style"] = block.get("style")
+        if result["style"] not in ("unordered", "ordered"):
+            report(f"{label}.style must be unordered or ordered")
+        result["items"] = attempt(require_strings, block, "items", label, 1)
+    elif block_type == "table":
+        text("caption")
+        headers = result["headers"] = attempt(require_strings, block, "headers", label, 2)
         rows = block.get("rows")
+        result["rows"] = []
         if not isinstance(rows, list) or not rows:
-            die(f"{label}.rows must be a non-empty list")
-        normalized_rows = []
+            report(f"{label}.rows must be a non-empty list")
+            rows = []
         for row_index, row in enumerate(rows):
-            if not isinstance(row, list) or len(row) != len(headers):
-                die(f"{label}.rows[{row_index}] must have exactly {len(headers)} cells")
-            normalized_rows.append(
-                [require_text_value(cell, f"{label}.rows[{row_index}][{cell_index}]")
-                 for cell_index, cell in enumerate(row)]
-            )
-        return {"type": block_type, "caption": caption, "headers": headers, "rows": normalized_rows}
-    if block_type == "callout":
-        tone = block.get("tone", "note")
-        if tone not in ("note", "caution"):
-            die(f"{label}.tone must be note or caution")
-        return {
-            "type": block_type,
-            "tone": tone,
-            "title": require_text_value(block.get("title"), f"{label}.title"),
-            "text": require_text_value(block.get("text"), f"{label}.text"),
-        }
-    if block_type == "source_note":
-        ids = require_id_list(block.get("source_ids"), f"{label}.source_ids", 1)
-        unknown = set(ids) - source_ids
+            if not isinstance(row, list) or (headers and len(row) != len(headers)):
+                expected = f" of exactly {len(headers)} cells" if headers else ""
+                report(f"{label}.rows[{row_index}] must be a list{expected}")
+                continue
+            result["rows"].append([
+                attempt(require_text_value, cell, f"{label}.rows[{row_index}][{cell_index}]")
+                for cell_index, cell in enumerate(row)
+            ])
+    elif block_type == "callout":
+        result["tone"] = block.get("tone", "note")
+        if result["tone"] not in ("note", "caution"):
+            report(f"{label}.tone must be note or caution")
+        text("title")
+        text("text")
+    elif block_type == "source_note":
+        ids = result["source_ids"] = attempt(require_id_list, block.get("source_ids"), f"{label}.source_ids", 1)
+        unknown = set(ids or []) - source_ids
         if unknown:
-            die(f"{label} refers to unknown sources: {', '.join(sorted(unknown))}")
-        return {
-            "type": block_type,
-            "text": require_text_value(block.get("text"), f"{label}.text"),
-            "source_ids": ids,
-        }
-    die(f"{label}.type is unsupported: {block_type}")
+            report(f"{label} refers to unknown sources: {', '.join(sorted(unknown))}")
+        text("text")
+    else:
+        die(f"{label}.type is unsupported: {block_type}")
+    if ERROR_COUNT > mark:
+        raise SkipUnit
+    return result
 
 
-def validate_article(path: Path, locale_code: str, known_topics: set[str]) -> dict:
+def validate_article(path: Path, locale_code: str, known_topics: set[str] | None) -> dict:
     article = load_json(path)
-    label = f"{locale_code} article {path.name}"
-    if require_text_value(article.get("locale"), f"{label}.locale") != locale_code:
-        die(f"{label} locale does not match its folder")
-    content_id = require_text_value(article.get("content_id"), f"{label}.content_id")
-    if not ID_RE.fullmatch(content_id):
-        die(f"{label}.content_id is invalid")
-    translation_of = require_text_value(article.get("translation_of"), f"{label}.translation_of")
-    if translation_of != content_id:
-        die(f"{label}.translation_of must equal the shared content_id")
-    slug = require_text_value(article.get("slug"), f"{label}.slug")
-    if not SLUG_RE.fullmatch(slug):
-        die(f"{label}.slug is invalid")
-    if "status" in article:
-        die(f"{label} still contains the obsolete article status field; remove it")
-    robots_policy = article.get("robots", "inherit")
-    if robots_policy not in ("inherit", "index", "noindex"):
-        die(f"{label}.robots must be inherit, index, or noindex")
-    topic_id = require_text_value(article.get("topic_id"), f"{label}.topic_id")
-    if topic_id not in known_topics:
-        die(f"{label} refers to unknown topic {topic_id}")
+    label = path.relative_to(ROOT).as_posix()
+    mark = ERROR_COUNT
 
-    required_fields = (
-        "seo_title", "meta_description", "h1", "dek", "answer_first",
-    )
-    for key in required_fields:
-        require_text_value(article.get(key), f"{label}.{key}")
+    def text(record: dict, key: str, where: str) -> str:
+        return attempt(require_text_value, record.get(key), f"{where}.{key}", default="")
+
+    def declared(records: list, key: str) -> list[str]:
+        # Ids as written, so one bad record does not cause false cross-reference errors.
+        return [
+            item[key].strip() for item in records
+            if isinstance(item, dict) and isinstance(item.get(key), str) and item[key].strip()
+        ]
+
+    locale_value = text(article, "locale", label)
+    if locale_value and locale_value != locale_code:
+        report(f"{label} locale does not match its folder (got {locale_value!r}, expected {locale_code!r})")
+    content_id = text(article, "content_id", label)
+    if content_id and not ID_RE.fullmatch(content_id):
+        report(f"{label}.content_id is invalid: {content_id!r} ({len(content_id)} characters; must match {ID_RE.pattern})")
+    translation_of = text(article, "translation_of", label)
+    if content_id and translation_of and translation_of != content_id:
+        report(f"{label}.translation_of must equal the shared content_id")
+    slug = text(article, "slug", label)
+    if slug and not SLUG_RE.fullmatch(slug):
+        report(f"{label}.slug is invalid: {slug!r}")
+    if slug and path.stem != slug:
+        report(f"{label} filename must match its slug {slug!r}")
+    if "status" in article:
+        report(f"{label} still contains the obsolete article status field; remove it")
+    if article.get("robots", "inherit") not in ("inherit", "index", "noindex"):
+        report(f"{label}.robots must be inherit, index, or noindex")
+    topic_id = text(article, "topic_id", label)
+    if topic_id and known_topics is not None and topic_id not in known_topics:
+        report(f"{label} refers to unknown topic {topic_id!r}; valid topic ids: {', '.join(sorted(known_topics))}")
+
+    for key in ("seo_title", "meta_description", "h1", "dek", "answer_first"):
+        text(article, key, label)
     if "date_published" in article or "date_modified" in article:
-        die(f"{label} contains obsolete article publication date fields; remove them")
+        report(f"{label} contains obsolete article publication date fields; remove them")
 
     source_records = article.get("sources")
-    claims = article.get("claims")
     if not isinstance(source_records, list) or not source_records:
-        die(f"{label}.sources must be a non-empty list")
+        report(f"{label}.sources must be a non-empty list")
+        source_records = []
+    claims = article.get("claims")
     if not isinstance(claims, list) or not claims:
-        die(f"{label}.claims must be a non-empty list")
+        report(f"{label}.claims must be a non-empty list")
+        claims = []
+
+    declared_sources = declared(source_records, "source_id")
+    source_id_set = set(declared_sources)
     sources: list[dict] = []
-    source_id_values: list[str] = []
+    seen_ids: set[str] = set()
     for index, source in enumerate(source_records):
         source_label = f"{label}.sources[{index}]"
         if not isinstance(source, dict):
-            die(f"{source_label} must be an object")
-        source_id = require_text_value(source.get("source_id"), f"{source_label}.source_id")
-        if not ID_RE.fullmatch(source_id) or source_id in source_id_values:
-            die(f"{source_label}.source_id is invalid or duplicated")
-        url = require_text_value(source.get("url"), f"{source_label}.url")
-        if not re.fullmatch(r"https://[^\s]+", url, flags=re.IGNORECASE):
-            die(f"{source_label}.url must be an HTTPS URL")
-        published_at = validate_date(source.get("published_at"), f"{source_label}.published_at")
-        accessed_at = validate_date(source.get("accessed_at"), f"{source_label}.accessed_at", True)
-        supports = require_text_value(source.get("supports"), f"{source_label}.supports")
-        limitations = require_text_value(source.get("limitations"), f"{source_label}.limitations")
+            report(f"{source_label} must be an object")
+            continue
+        source_id = text(source, "source_id", source_label)
+        if source_id and (not ID_RE.fullmatch(source_id) or source_id in seen_ids):
+            report(f"{source_label}.source_id is invalid or duplicated: {source_id!r}")
+        seen_ids.add(source_id)
+        record = {"source_id": source_id}
+        for key in ("title", "publisher", "source_type", "url", "supports", "limitations"):
+            record[key] = text(source, key, source_label)
+        if record["url"] and not re.fullmatch(r"https://[^\s]+", record["url"], flags=re.IGNORECASE):
+            report(f"{source_label}.url must be an HTTPS URL")
+        record["published_at"] = attempt(validate_date, source.get("published_at"), f"{source_label}.published_at")
+        record["accessed_at"] = attempt(validate_date, source.get("accessed_at"), f"{source_label}.accessed_at", True)
         if locale_code.lower() == "zh-tw":
-            for field_name, field_value in (("supports", supports), ("limitations", limitations)):
-                if not re.search(r"[\u3400-\u4dbf\u4e00-\u9fff]", field_value):
-                    die(
-                        f"{source_label}.{field_name} must be written in Traditional Chinese "
-                        "for zh-TW article pages"
-                    )
-        sources.append({
-            "source_id": source_id,
-            "title": require_text_value(source.get("title"), f"{source_label}.title"),
-            "publisher": require_text_value(source.get("publisher"), f"{source_label}.publisher"),
-            "source_type": require_text_value(source.get("source_type"), f"{source_label}.source_type"),
-            "url": url,
-            "published_at": published_at,
-            "accessed_at": accessed_at,
-            "supports": supports,
-            "limitations": limitations,
-        })
-        source_id_values.append(source_id)
+            for key in ("supports", "limitations"):
+                if record[key] and not re.search(r"[\u3400-\u4dbf\u4e00-\u9fff]", record[key]):
+                    report(f"{source_label}.{key} must be written in Traditional Chinese for zh-TW article pages")
+        sources.append(record)
 
-    source_ids = require_id_list(article.get("source_ids"), f"{label}.source_ids", 1)
-    if source_ids != source_id_values:
-        die(
+    source_ids = attempt(require_id_list, article.get("source_ids"), f"{label}.source_ids", 1)
+    if source_ids is not None and source_records and source_ids != declared_sources:
+        report(
             f"{label}.source_ids must match the source records in the same order; "
             "this order defines the visible reference numbers"
         )
-    source_id_set = set(source_ids)
 
     normalized_claims: list[dict] = []
-    claim_id_values: list[str] = []
+    seen_claims: set[str] = set()
+    used_source_ids: set[str] = set()
+    claim_refs_complete = True
     for index, claim in enumerate(claims):
         claim_label = f"{label}.claims[{index}]"
         if not isinstance(claim, dict):
-            die(f"{claim_label} must be an object")
-        claim_id = require_text_value(claim.get("claim_id"), f"{claim_label}.claim_id")
-        if not ID_RE.fullmatch(claim_id) or claim_id in claim_id_values:
-            die(f"{claim_label}.claim_id is invalid or duplicated")
-        risk_level = claim.get("risk_level")
-        if risk_level not in ("GREEN", "YELLOW", "RED"):
-            die(f"{claim_label}.risk_level must be GREEN, YELLOW, or RED")
-        claim_source_ids = require_id_list(claim.get("source_ids"), f"{claim_label}.source_ids", 1)
-        if set(claim_source_ids) - source_id_set:
-            die(f"{claim_label} refers to a source not declared in the article")
+            report(f"{claim_label} must be an object")
+            claim_refs_complete = False
+            continue
+        claim_id = text(claim, "claim_id", claim_label)
+        if claim_id and (not ID_RE.fullmatch(claim_id) or claim_id in seen_claims):
+            report(f"{claim_label}.claim_id is invalid or duplicated: {claim_id!r}")
+        seen_claims.add(claim_id)
+        if claim.get("risk_level") not in ("GREEN", "YELLOW", "RED"):
+            report(f"{claim_label}.risk_level must be GREEN, YELLOW, or RED")
+        refs = attempt(require_id_list, claim.get("source_ids"), f"{claim_label}.source_ids", 1)
+        if refs is None:
+            claim_refs_complete = False
+        elif set(refs) - source_id_set:
+            report(f"{claim_label} refers to a source not declared in the article: {', '.join(sorted(set(refs) - source_id_set))}")
+        used_source_ids.update(refs or [])
         normalized_claims.append({
             "claim_id": claim_id,
-            "text": require_text_value(claim.get("text"), f"{claim_label}.text"),
-            "risk_level": risk_level,
-            "source_ids": claim_source_ids,
-            "supports": require_text_value(claim.get("supports"), f"{claim_label}.supports"),
-            "limitations": require_text_value(claim.get("limitations"), f"{claim_label}.limitations"),
+            "text": text(claim, "text", claim_label),
+            "risk_level": claim.get("risk_level"),
+            "source_ids": refs,
+            "supports": text(claim, "supports", claim_label),
+            "limitations": text(claim, "limitations", claim_label),
         })
-        claim_id_values.append(claim_id)
 
-    claim_ids = require_id_list(article.get("claim_ids"), f"{label}.claim_ids", 1)
-    if set(claim_ids) != set(claim_id_values):
-        die(f"{label}.claim_ids must match the claim records")
-    used_source_ids = {source_id for claim in normalized_claims for source_id in claim["source_ids"]}
-    if used_source_ids != source_id_set:
-        die(f"{label} has source records not linked to any Claim")
+    claim_ids = attempt(require_id_list, article.get("claim_ids"), f"{label}.claim_ids", 1)
+    if claim_ids is not None and claims and set(claim_ids) != set(declared(claims, "claim_id")):
+        report(f"{label}.claim_ids must match the claim records")
+    if claims and claim_refs_complete and source_id_set - used_source_ids:
+        report(f"{label} has source records not linked to any Claim: {', '.join(sorted(source_id_set - used_source_ids))}")
 
     raw_blocks = article.get("content_blocks")
     if not isinstance(raw_blocks, list) or not raw_blocks:
-        die(f"{label}.content_blocks must be a non-empty list")
-    blocks = [
-        validate_article_block(block, f"{label}.content_blocks[{index}]", source_id_set)
-        for index, block in enumerate(raw_blocks)
-    ]
-    source_note_ids = {
-        source_id
-        for block in blocks if block["type"] == "source_note"
-        for source_id in block["source_ids"]
-    }
-    if not source_note_ids:
-        die(f"{label} must include at least one visible source_note near the relevant article content")
-    uncited_sources = source_id_set - source_note_ids
-    if uncited_sources:
-        die(
-            f"{label} sources must be cited in a visible source_note block: "
-            + ", ".join(sorted(uncited_sources))
-        )
-    heading_ids = [block["id"] for block in blocks if block["type"] == "heading"]
-    if len(heading_ids) != len(set(heading_ids)):
-        die(f"{label} contains duplicate heading ids")
-    if not any(block["type"] == "heading" and block["level"] == 2 for block in blocks):
-        die(f"{label} needs at least one H2 heading for article structure")
+        report(f"{label}.content_blocks must be a non-empty list")
+        raw_blocks = []
+    blocks = []
+    for index, raw_block in enumerate(raw_blocks):
+        with guard(label):
+            blocks.append(validate_article_block(raw_block, f"{label}.content_blocks[{index}]", source_id_set))
+    # Whole-article block rules are only meaningful when every block parsed.
+    if raw_blocks and len(blocks) == len(raw_blocks):
+        note_ids = {i for block in blocks if block["type"] == "source_note" for i in block["source_ids"]}
+        if not note_ids:
+            report(f"{label} must include at least one visible source_note near the relevant article content")
+        elif source_id_set - note_ids:
+            report(f"{label} sources must be cited in a visible source_note block: {', '.join(sorted(source_id_set - note_ids))}")
+        heading_ids = [block["id"] for block in blocks if block["type"] == "heading"]
+        if len(heading_ids) != len(set(heading_ids)):
+            report(f"{label} contains duplicate heading ids")
+        if not any(block["type"] == "heading" and block["level"] == 2 for block in blocks):
+            report(f"{label} needs at least one H2 heading for article structure")
 
     related_articles = article.get("related_articles", [])
-    related_topics = article.get("related_topic_ids", [])
-    if not isinstance(related_articles, list) or any(not isinstance(x, str) or not SLUG_RE.fullmatch(x) for x in related_articles):
-        die(f"{label}.related_articles must be a list of article slugs")
-    if len(related_articles) != len(set(related_articles)):
-        die(f"{label}.related_articles contains duplicates")
-    related_topic_ids = require_id_list(related_topics, f"{label}.related_topic_ids", 0)
-    if topic_id not in related_topic_ids:
+    if not isinstance(related_articles, list) or any(
+        not isinstance(x, str) or not SLUG_RE.fullmatch(x) for x in related_articles
+    ):
+        bad = [x for x in related_articles if not isinstance(x, str) or not SLUG_RE.fullmatch(x)] if isinstance(related_articles, list) else related_articles
+        report(f"{label}.related_articles must be a list of article slugs (lowercase words joined by hyphens); got invalid value: {bad!r}")
+    else:
+        if len(related_articles) != len(set(related_articles)):
+            report(f"{label}.related_articles contains duplicates")
+        if slug in related_articles:
+            report(f"{label}.related_articles links to itself")
+    related_topic_ids = attempt(
+        require_id_list, article.get("related_topic_ids", []), f"{label}.related_topic_ids", 0, default=[]
+    )
+    if known_topics is not None and set(related_topic_ids) - known_topics:
+        report(
+            f"{label}.related_topic_ids contains unknown topics: "
+            f"{', '.join(sorted(set(related_topic_ids) - known_topics))}; "
+            f"valid topic ids: {', '.join(sorted(known_topics))}"
+        )
+    if topic_id and topic_id not in related_topic_ids:
         related_topic_ids.insert(0, topic_id)
-    if set(related_topic_ids) - known_topics:
-        die(f"{label}.related_topic_ids contains an unknown topic")
 
+    if ERROR_COUNT > mark:
+        raise SkipUnit
     return {
         **article,
         "content_id": content_id,
@@ -2074,51 +2235,58 @@ def article_block_signature(blocks: list[dict]) -> list[tuple]:
     return signature
 
 
-def load_articles(locale_code: str, known_topics: set[str]) -> list[dict]:
+def article_files(locale_code: str) -> list[Path]:
+    """Non-empty article JSON files (empty slots are reported as content gaps)."""
     folder = SOURCE / "content" / locale_code.lower() / "articles"
-    if not folder.exists():
+    if not folder.is_dir():
         return []
-    paths = sorted(path for path in folder.glob("*.json") if path.is_file())
-    articles = []
-    for path in paths:
-        try:
-            raw = path.read_text(encoding="utf-8")
-        except UnicodeDecodeError as exc:
-            die(f"file is not valid UTF-8 {path.relative_to(ROOT)}: {exc}")
-        if not raw.strip():
+    result = []
+    for path in sorted(path for path in folder.glob("*.json") if path.is_file()):
+        # Undecodable bytes count as content; load_json reports them properly.
+        if path.read_bytes().strip():
+            result.append(path)
+        else:
             note_gap(f"skipping empty article slot {path.relative_to(ROOT).as_posix()}")
-            continue
-        articles.append(validate_article(path, locale_code, known_topics))
-    slugs = [article["slug"] for article in articles]
-    content_ids = [article["content_id"] for article in articles]
-    if len(slugs) != len(set(slugs)) or len(content_ids) != len(set(content_ids)):
-        die(f"{locale_code} article slugs and content_ids must be unique")
-    for article in articles:
-        if article["slug"] in article["related_articles"]:
-            die(f"article {article['content_id']} links to itself")
-    loaded_paths = [
-        path for path in paths
-        if path.read_text(encoding="utf-8").strip()
-    ]
-    for path, article in zip(loaded_paths, articles):
-        if path.stem != article["slug"]:
-            die(f"{locale_code} article filename must match its slug: {path.name}")
+    return result
+
+
+def load_articles(locale_code: str, paths: list[Path], known_topics: set[str] | None) -> list[dict]:
+    articles: list[dict] = []
+    seen: dict[tuple[str, str], str] = {}
+    for path in paths:
+        name = path.relative_to(ROOT).as_posix()
+        with guard(name):
+            article = validate_article(path, locale_code, known_topics)
+            duplicate = False
+            for key in ("slug", "content_id"):
+                first = seen.setdefault((key, article[key]), name)
+                if first != name:
+                    report(f"{name} {key} {article[key]!r} is already used by {first}")
+                    duplicate = True
+            if not duplicate:
+                articles.append(article)
     return articles
 
 
-def validate_bilingual_articles(en_articles: list[dict], zh_articles: list[dict]) -> set[str]:
+def validate_bilingual_articles(
+    en_articles: list[dict], zh_articles: list[dict], failed_slugs: set[str]
+) -> set[str]:
     """Check complete pairs. A missing language is a gap: render the side that exists."""
     en_by_id = {article["content_id"]: article for article in en_articles}
     zh_by_id = {article["content_id"]: article for article in zh_articles}
     paired = set(en_by_id) & set(zh_by_id)
     for content_id in sorted(set(en_by_id) - paired):
         article = en_by_id[content_id]
+        if article["slug"] in failed_slugs:
+            continue
         note_gap(
             f"article {content_id} ({article['slug']}) has no zh-TW counterpart; "
             "rendering en-US only and keeping it out of the sitemap"
         )
     for content_id in sorted(set(zh_by_id) - paired):
         article = zh_by_id[content_id]
+        if article["slug"] in failed_slugs:
+            continue
         note_gap(
             f"article {content_id} ({article['slug']}) has no en-US counterpart; "
             "rendering zh-TW only and keeping it out of the sitemap"
@@ -2128,28 +2296,32 @@ def validate_bilingual_articles(en_articles: list[dict], zh_articles: list[dict]
         en = en_by_id[content_id]
         zh = zh_by_id[content_id]
         if en["slug"] != zh["slug"] or en["topic_id"] != zh["topic_id"]:
-            die(f"article {content_id} slug or topic differs between languages")
+            report(f"article {content_id} slug or topic differs between languages")
         if en.get("robots", "inherit") != zh.get("robots", "inherit"):
-            die(f"article {content_id} robots policy differs between languages")
+            report(f"article {content_id} robots policy differs between languages")
         if en["claim_ids"] != zh["claim_ids"] or en["source_ids"] != zh["source_ids"]:
-            die(f"article {content_id} Claim or Source identifiers differ between languages")
+            report(f"article {content_id} Claim or Source identifiers differ between languages")
         if article_block_signature(en["content_blocks"]) != article_block_signature(zh["content_blocks"]):
-            die(f"article {content_id} content block structure differs between languages")
+            report(f"article {content_id} content block structure differs between languages")
         if en["related_articles"] != zh["related_articles"] or en["related_topic_ids"] != zh["related_topic_ids"]:
-            die(f"article {content_id} related links differ between languages")
+            report(f"article {content_id} related links differ between languages")
 
         en_sources = {source["source_id"]: source for source in en["sources"]}
         zh_sources = {source["source_id"]: source for source in zh["sources"]}
         for source_id in en_sources:
-            a, b = en_sources[source_id], zh_sources[source_id]
+            a, b = en_sources[source_id], zh_sources.get(source_id)
+            if b is None:
+                continue
             for key in ("url", "publisher", "source_type", "published_at", "accessed_at"):
                 if a[key] != b[key]:
-                    die(f"article {content_id} source {source_id} field {key} differs between languages")
+                    report(f"article {content_id} source {source_id} field {key} differs between languages")
         en_claims = {claim["claim_id"]: claim for claim in en["claims"]}
         zh_claims = {claim["claim_id"]: claim for claim in zh["claims"]}
         for claim_id in en_claims:
+            if claim_id not in zh_claims:
+                continue
             if en_claims[claim_id]["source_ids"] != zh_claims[claim_id]["source_ids"] or en_claims[claim_id]["risk_level"] != zh_claims[claim_id]["risk_level"]:
-                die(f"article {content_id} claim {claim_id} evidence mapping differs between languages")
+                report(f"article {content_id} claim {claim_id} evidence mapping differs between languages")
 
     return set(en_by_id) | set(zh_by_id)
 
@@ -2338,8 +2510,8 @@ def validate_content_inventory(locale_code: str, nav_items: list[dict]) -> None:
     pages_dir = content_root / "pages"
     expected_pages = {"home.json", "about.json"} | {f"{item['slug']}.json" for item in nav_items}
     if not pages_dir.is_dir():
-        die(f"missing content pages directory: {pages_dir.relative_to(ROOT)}")
-    actual_page_entries = {item.name for item in pages_dir.iterdir()}
+        report(f"missing content pages directory: {pages_dir.relative_to(ROOT).as_posix()}")
+    actual_page_entries = {item.name for item in pages_dir.iterdir()} if pages_dir.is_dir() else expected_pages
     if actual_page_entries != expected_pages:
         missing = expected_pages - actual_page_entries
         unexpected = actual_page_entries - expected_pages
@@ -2348,17 +2520,18 @@ def validate_content_inventory(locale_code: str, nav_items: list[dict]) -> None:
             details.append("missing " + ", ".join(sorted(missing)))
         if unexpected:
             details.append("unexpected " + ", ".join(sorted(unexpected)))
-        die(f"{locale_code} page data inventory mismatch: {'; '.join(details)}")
+        report(f"{locale_code} page data inventory mismatch: {'; '.join(details)}")
 
     articles_dir = content_root / "articles"
     if not articles_dir.is_dir():
-        die(f"missing articles directory: {articles_dir.relative_to(ROOT)}")
+        report(f"missing articles directory: {articles_dir.relative_to(ROOT).as_posix()}")
+        return
     unexpected_article_files = [
         item.name for item in articles_dir.iterdir()
         if not (item.is_file() and item.suffix.lower() == ".json")
     ]
     if unexpected_article_files:
-        die(
+        report(
             f"{locale_code} articles directory contains unsupported entries: "
             + ", ".join(sorted(unexpected_article_files))
         )
@@ -2464,165 +2637,242 @@ def load_analytics() -> tuple[str, str]:
     return html, inline
 
 
+def read_template(path: Path) -> str:
+    return path.read_text(encoding="utf-8")
+
+
 def main() -> None:
-    self_check_links()
+    attempt(self_check_links)
     if not CONFIG.is_dir():
         die("missing PreservedConfig directory; restore the site's preserved configuration before building")
     legacy_config = SOURCE / "config"
     if legacy_config.exists():
         print("WARNING: Source/config is obsolete and ignored; PreservedConfig is the only active settings location.")
-    site = load_json(CONFIG / "site.json")
-    validate_framework_assets(site)
+    # Invalid settings fall back to neutral values so that content is still checked.
+    site = attempt(load_json, CONFIG / "site.json")
+    site_ok = site is not None
+    site = site or {}
+    if site_ok:
+        attempt(validate_framework_assets, site)
     ads_enabled = site.get("ads_enabled", False)
-    adsense_script, ads_txt_content = adsense_integration(
-        site.get("adsense_publisher_id", ""), ads_enabled
+    adsense_script, ads_txt_content = attempt(
+        adsense_integration, site.get("adsense_publisher_id", ""), ads_enabled, default=("", "")
     )
-    analytics_script, analytics_inline = load_analytics()
-    report_url = validate_report_problem_url(site.get("report_problem_url"))
-    locales_doc = load_json(CONFIG / "locales.json")
-    navigation = load_json(CONFIG / "navigation.json")
-    support = load_json(CONFIG / "support.json")
+    ads_enabled = bool(adsense_script)
+    analytics_script, analytics_inline = attempt(load_analytics, default=("", ""))
+    verification = attempt(load_google_site_verification, default="") if site_ok else ""
+    report_url = "https://github.com/invalid/invalid/issues"
+    if site_ok:
+        report_url = attempt(validate_report_problem_url, site.get("report_problem_url"), default=report_url)
+    locales_doc = attempt(load_json, CONFIG / "locales.json")
+    navigation = attempt(load_json, CONFIG / "navigation.json")
+    support = attempt(load_json, CONFIG / "support.json")
+    locales_ok, navigation_ok, support_ok = (x is not None for x in (locales_doc, navigation, support))
+    locales_doc, navigation, support = locales_doc or {}, navigation or {}, support or {}
     deployment_status = site.get("deployment_status")
     if deployment_status not in ("prototype-noindex", "production-index"):
-        die("site.json deployment_status must be prototype-noindex or production-index")
+        if site_ok:
+            report("site.json deployment_status must be prototype-noindex or production-index")
+        deployment_status = "prototype-noindex"
 
-    configured_base_url = site.get("base_url", "")
-    base_url = validate_site_url(configured_base_url, deployment_status)
-    if deployment_status == "production-index" and not base_url:
-        die(
+    base_url = attempt(validate_site_url, site.get("base_url", ""), deployment_status, default=None)
+    if deployment_status == "production-index" and base_url == "":
+        report(
             "site.json base_url must be set to the official Production HTTPS origin "
             "(https://why-homes-behave.pages.dev); use prototype-noindex only for local previews"
         )
-    names = site.get("brand", {}).get("name", {})
-    taglines = site.get("tagline", {})
+    base_url = base_url or ""
+    brand_doc = site.get("brand")
+    names = brand_doc.get("name") if isinstance(brand_doc, dict) else None
+    taglines = site.get("tagline")
     if not isinstance(names, dict) or not isinstance(taglines, dict):
-        die("site.json brand names and taglines are required")
+        if site_ok:
+            report("site.json brand names and taglines are required")
+    names = dict(names) if isinstance(names, dict) else {}
+    taglines = dict(taglines) if isinstance(taglines, dict) else {}
     for code in ("en-US", "zh-TW"):
         if not str(names.get(code, "")).strip() or not str(taglines.get(code, "")).strip():
-            die(f"site.json is missing the {code} brand name or tagline")
-    enabled = []
-    for locale in locales_doc.get("locales", []):
-        if locale.get("code") == "ja" and locale.get("enabled"):
-            die("Japanese is not part of this build")
-        if locale.get("enabled"):
+            if site_ok:
+                report(f"site.json is missing the {code} brand name or tagline")
+        names[code] = str(names.get(code, "")).strip() or f"Brand-{code}"
+        taglines[code] = str(taglines.get(code, "")).strip() or f"Tagline-{code}"
+    configured = {}
+    enabled_codes = []
+    with guard("PreservedConfig/locales.json"):
+        for locale in locales_doc.get("locales", []):
+            if not locale.get("enabled"):
+                continue
             if locale.get("code") not in ("en-US", "zh-TW"):
-                die(f"unsupported locale {locale.get('code')}")
-            enabled.append(locale)
-    if [item["code"] for item in enabled] != ["en-US", "zh-TW"]:
-        die("enabled locales must be en-US then zh-TW")
+                report(f"locales.json enables unsupported locale {locale.get('code')!r}")
+                continue
+            for key in ("path", "html_lang", "og_locale", "button", "native_name"):
+                attempt(require_text, locale, key, f"locales.json {locale['code']}")
+            configured[locale["code"]] = {k: v for k, v in locale.items() if isinstance(v, str) and v.strip()}
+            enabled_codes.append(locale["code"])
+        if locales_ok and enabled_codes != ["en-US", "zh-TW"]:
+            report("locales.json enabled locales must be en-US then zh-TW")
+    defaults = (
+        {"code": "en-US", "path": "/", "html_lang": "en-US", "og_locale": "en_US", "native_name": "English", "button": "EN"},
+        {"code": "zh-TW", "path": "/zh-tw/", "html_lang": "zh-Hant", "og_locale": "zh_TW", "native_name": "繁體中文", "button": "繁體中文"},
+    )
+    enabled = [{**item, **configured.get(item["code"], {})} for item in defaults]
 
     identity = None
     about_identity = None
     bundles = []
+    expected_routes: set[Path] = set()
+    failed_slugs: set[str] = set()
     for locale in enabled:
         code = locale["code"]
+        content = SOURCE / "content" / code.lower()
+        renderable = True
         nav = navigation.get(code)
-        if not isinstance(nav, list) or not nav:
-            die(f"navigation.json is missing {code}")
-        for item in nav:
-            if not isinstance(item, dict):
-                die(f"{code} navigation item must be an object")
-            require_text(item, "label", f"{code} navigation")
-            item_id = require_text(item, "id", f"{code} navigation")
-            slug = require_text(item, "slug", f"{code} navigation")
-            if not SLUG_RE.fullmatch(item_id) or not SLUG_RE.fullmatch(slug):
-                die(f"{code} navigation id or slug is invalid")
-        pair = [(item["id"], item["slug"]) for item in nav]
-        nav_ids = [item["id"] for item in nav]
-        nav_slugs = [item["slug"] for item in nav]
-        if len(nav_ids) != len(set(nav_ids)):
-            die(f"{code} navigation contains duplicate ids")
-        if len(nav_slugs) != len(set(nav_slugs)):
-            die(f"{code} navigation contains duplicate slugs")
-        validate_content_inventory(code, nav)
-        if identity is None:
-            identity = pair
-        elif pair != identity:
-            die("navigation ids and slugs must match across locales")
-        about_nav = navigation.get("footer", {}).get(code)
+        nav_ok = isinstance(nav, list) and bool(nav)
+        if not nav_ok:
+            if navigation_ok:
+                report(f"navigation.json is missing {code}")
+        else:
+            mark = ERROR_COUNT
+            for index, item in enumerate(nav):
+                with guard("PreservedConfig/navigation.json"):
+                    if not isinstance(item, dict):
+                        die(f"navigation.json {code}[{index}] must be an object")
+                    for key in ("label", "id", "slug"):
+                        attempt(require_text, item, key, f"navigation.json {code}[{index}]")
+                    for key in ("id", "slug"):
+                        if isinstance(item.get(key), str) and not SLUG_RE.fullmatch(item[key]):
+                            report(f"navigation.json {code}[{index}].{key} is invalid: {item[key]!r}")
+            nav_ok = ERROR_COUNT == mark
+        if nav_ok:
+            pair = [(item["id"], item["slug"]) for item in nav]
+            for position, key in ((0, "ids"), (1, "slugs")):
+                values = [entry[position] for entry in pair]
+                if len(values) != len(set(values)):
+                    report(f"navigation.json {code} navigation contains duplicate {key}")
+            attempt(validate_content_inventory, code, nav)
+            if identity is None:
+                identity = pair
+            elif pair != identity:
+                report("navigation.json navigation ids and slugs must match across locales")
+        else:
+            nav, renderable = [], False
+        footer_nav = navigation.get("footer")
+        about_nav = footer_nav.get(code) if isinstance(footer_nav, dict) else None
         if not isinstance(about_nav, dict):
-            die(f"navigation.json is missing the About link for {code}")
-        require_text(about_nav, "label", f"{code} About navigation")
-        about_id = require_text(about_nav, "id", f"{code} About navigation")
-        about_slug = require_text(about_nav, "slug", f"{code} About navigation")
-        if (about_id, about_slug) != ("about", "about"):
-            die(f"{code} footer navigation must point to the About page")
-        if about_identity is None:
-            about_identity = (about_id, about_slug)
-        elif (about_id, about_slug) != about_identity:
-            die("About navigation must match across locales")
-        chrome = load_json(SOURCE / "content" / code.lower() / "chrome.json")
-        for key in (
-            "skip",
-            "nav_label",
-            "menu_label",
-            "lang_label",
-            "explore_heading",
-            "site_heading",
-            "report_problem",
-            "support_title",
-            "support_kofi",
-            "support_crypto",
-            "crypto_heading",
-            "disclaimer_title",
-            "footer_disclaimer",
-            "new_tab",
-            "not_found_title",
-            "not_found_body",
-            "not_found_cta",
-            "not_found_description",
-            "home_label",
-            "breadcrumb_label",
-            "short_answer",
-            "article_on_this_page",
-            "article_related_topics",
-            "article_related_articles",
-            "article_claims_title",
-            "article_references_title",
-            "article_evidence_label",
-            "article_source_published",
-            "article_source_accessed",
-            "article_source_supports",
-            "article_source_limitations",
-            "article_disclaimer_title",
-            "article_disclaimer",
-            "article_source_reference",
-            "topic_articles_title",
-        ):
-            require_text(chrome, key, f"{code} chrome")
-        if code == "zh-TW" and not chrome["footer_disclaimer"].startswith("本站資料僅供教育學習參考。"):
-            die("zh-TW footer_disclaimer must start with '本站資料僅供教育學習參考。'")
-        home = load_json(SOURCE / "content" / code.lower() / "pages" / "home.json")
-        require_text(home, "topic_link", f"{code} home")
+            if navigation_ok:
+                report(f"navigation.json is missing the About link for {code}")
+            renderable = False
+        else:
+            label = f"navigation.json footer.{code}"
+            attempt(require_text, about_nav, "label", label)
+            current = (about_nav.get("id"), about_nav.get("slug"))
+            if current != ("about", "about"):
+                report(f"{label} footer navigation must point to the About page")
+                renderable = False
+            about_identity = current
+        chrome_path = content / "chrome.json"
+        chrome = attempt(load_json, chrome_path)
+        if chrome is None:
+            renderable, chrome = False, {}
+        else:
+            for key in (
+                "skip",
+                "nav_label",
+                "menu_label",
+                "lang_label",
+                "explore_heading",
+                "site_heading",
+                "report_problem",
+                "support_title",
+                "support_kofi",
+                "support_crypto",
+                "crypto_heading",
+                "disclaimer_title",
+                "footer_disclaimer",
+                "new_tab",
+                "not_found_title",
+                "not_found_body",
+                "not_found_cta",
+                "not_found_description",
+                "home_label",
+                "breadcrumb_label",
+                "short_answer",
+                "article_on_this_page",
+                "article_related_topics",
+                "article_related_articles",
+                "article_claims_title",
+                "article_references_title",
+                "article_evidence_label",
+                "article_source_published",
+                "article_source_accessed",
+                "article_source_supports",
+                "article_source_limitations",
+                "article_disclaimer_title",
+                "article_disclaimer",
+                "article_source_reference",
+                "topic_articles_title",
+            ):
+                value = attempt(require_text, chrome, key, chrome_path.relative_to(ROOT).as_posix())
+                if value is None:
+                    chrome[key] = f"({key})"
+            if code == "zh-TW" and not chrome["footer_disclaimer"].startswith("本站資料僅供教育學習參考。"):
+                report(f"{chrome_path.relative_to(ROOT).as_posix()} footer_disclaimer must start with '本站資料僅供教育學習參考。'")
+        home_path = content / "pages" / "home.json"
+        home = attempt(load_json, home_path)
+        if home is not None:
+            attempt(require_text, home, "topic_link", home_path.relative_to(ROOT).as_posix())
         topics = []
         for item in nav:
-            path = SOURCE / "content" / code.lower() / "pages" / f"{item['slug']}.json"
-            topics.append(load_topic(path, item))
-        known = {item["id"] for item in nav}
+            path = content / "pages" / f"{item['slug']}.json"
+            with guard(path.relative_to(ROOT).as_posix()):
+                topics.append(load_topic(path, item))
+        known = {item["id"] for item in nav} if nav_ok else None
         for topic in topics:
             for related in topic["related"]:
                 if related not in known:
-                    die(f"{code} {topic['slug']} related topic {related} is unknown")
-        articles = load_articles(code, known)
-        about_page = load_about_page(code)
-        bundles.append({"locale": locale, "nav": nav, "about_nav": about_nav, "chrome": chrome, "home": home, "topics": topics, "articles": articles, "about_page": about_page})
+                    report(f"{(content / 'pages').relative_to(ROOT).as_posix()}/{topic['slug']}.json related topic {related!r} is unknown")
+                    topic["related"] = [x for x in topic["related"] if x in known]
+        paths = []
+        with guard(f"{code} articles"):
+            paths = article_files(code)
+        articles = load_articles(code, paths, known)
+        failed_slugs |= {path.stem for path in paths} - {article["slug"] for article in articles}
+        about_page = None
+        with guard(f"{code} About page"):
+            about_page = load_about_page(code)
 
-    validate_about_page_pair(bundles[0]["about_page"], bundles[1]["about_page"])
+        routes = [localized(locale["path"], "/")]
+        routes += [localized(locale["path"], f"/{item['slug']}/") for item in nav]
+        routes += [localized(locale["path"], "/about/")]
+        routes += [localized(locale["path"], f"/articles/{path.stem}/") for path in paths]
+        expected_routes |= {output_path(route, "index.html").relative_to(DEPLOY) for route in routes}
+        expected_routes.add(output_path(locale["path"], "404.html").relative_to(DEPLOY))
+        bundles.append({"locale": locale, "nav": nav, "about_nav": about_nav, "chrome": chrome, "home": home, "topics": topics, "articles": articles, "about_page": about_page, "renderable": renderable})
+
+    if bundles[0]["about_page"] and bundles[1]["about_page"]:
+        with guard("About pages"):
+            validate_about_page_pair(bundles[0]["about_page"], bundles[1]["about_page"])
 
     en_topics = {topic["id"]: topic for topic in bundles[0]["topics"]}
     zh_topics = {topic["id"]: topic for topic in bundles[1]["topics"]}
     for topic_id, topic in en_topics.items():
-        other = zh_topics[topic_id]
+        other = zh_topics.get(topic_id)
+        if other is None:
+            continue
         if topic["anchors"] != other["anchors"]:
-            die(f"{topic['slug']} question anchors differ between languages")
+            report(f"{topic['slug']} question anchors differ between languages")
         if len(topic["table_rows"]) != len(other["table_rows"]) or len(topic["table_headers"]) != len(other["table_headers"]):
-            die(f"{topic['slug']} tables differ in shape between languages")
+            report(f"{topic['slug']} tables differ in shape between languages")
         if topic["related"] != other["related"]:
-            die(f"{topic['slug']} related topics differ between languages")
+            report(f"{topic['slug']} related topics differ between languages")
 
-    publish_ids = validate_bilingual_articles(
-        bundles[0]["articles"], bundles[1]["articles"]
-    )
+    publish_ids: set[str] = set()
+    with guard("bilingual article comparison"):
+        publish_ids = validate_bilingual_articles(
+            bundles[0]["articles"], bundles[1]["articles"], failed_slugs
+        )
+    # Lone articles skipped from the gap warning above are still rendered.
+    publish_ids |= {article["content_id"] for bundle in bundles for article in bundle["articles"]}
     for bundle in bundles:
         bundle["available_articles"] = [
             article for article in bundle["articles"]
@@ -2632,25 +2882,42 @@ def main() -> None:
             article["slug"]: article for article in bundle["available_articles"]
         }
 
-    validate_support_root(support)
-    entries = crypto_entries(support)
-    show_support = support_is_visible(support)
+    entries, show_support, kofi = [], False, None
     enabled_locale_codes = [item["code"] for item in enabled]
-    kofi = kofi_settings(support, enabled_locale_codes)
-    logo = (TEMPLATES / "partials" / "logo.svg").read_text(encoding="utf-8").strip()
+    if support_ok:
+        attempt(validate_support_root, support)
+        entries = attempt(crypto_entries, support, default=[])
+        show_support = attempt(support_is_visible, support, default=False)
+        kofi = attempt(kofi_settings, support, enabled_locale_codes)
+    if kofi is None:
+        show_support = False
+        kofi = {"id": "", **{code: "" for code in enabled_locale_codes}}
+
+    logo = attempt(read_template, TEMPLATES / "partials" / "logo.svg", default="").strip()
     build_date = date.today()
     year = str(build_date.year)
     sitemap_changefreq = site.get("sitemap_changefreq", "weekly")
     if sitemap_changefreq not in SITEMAP_CHANGEFREQS:
-        die("site.json sitemap_changefreq must be one of: " + ", ".join(SITEMAP_CHANGEFREQS))
+        report("site.json sitemap_changefreq must be one of: " + ", ".join(SITEMAP_CHANGEFREQS))
+        sitemap_changefreq = "weekly"
     robots = "noindex, nofollow" if deployment_status == "prototype-noindex" else "index, follow"
-    home_template = (TEMPLATES / "home.html").read_text(encoding="utf-8")
-    topic_template = (TEMPLATES / "topic.html").read_text(encoding="utf-8")
-    article_template = (TEMPLATES / "article.html").read_text(encoding="utf-8")
-    about_template = (TEMPLATES / "about.html").read_text(encoding="utf-8")
-    breadcrumb_template = (TEMPLATES / "partials" / "breadcrumb.html").read_text(encoding="utf-8")
-    missing_template = (TEMPLATES / "not-found.html").read_text(encoding="utf-8")
+    home_template = attempt(read_template, TEMPLATES / "home.html")
+    topic_template = attempt(read_template, TEMPLATES / "topic.html")
+    article_template = attempt(read_template, TEMPLATES / "article.html")
+    about_template = attempt(read_template, TEMPLATES / "about.html")
+    breadcrumb_template = attempt(read_template, TEMPLATES / "partials" / "breadcrumb.html")
+    missing_template = attempt(read_template, TEMPLATES / "not-found.html")
     pages: list[tuple[Path, str]] = []
+    flagged: set[Path] = set()
+
+    @contextmanager
+    def page_unit(url_path: str, filename: str = "index.html"):
+        mark = ERROR_COUNT
+        target = output_path(url_path, filename)
+        with guard(target.relative_to(DEPLOY).as_posix()):
+            yield
+        if ERROR_COUNT > mark:
+            flagged.add(target.relative_to(DEPLOY))
     seo_seen = {
         code: {"titles": {}, "descriptions": {}}
         for code in ("en-US", "zh-TW")
@@ -2664,6 +2931,8 @@ def main() -> None:
     }
 
     for bundle in bundles:
+        if not bundle["renderable"]:
+            continue
         locale = bundle["locale"]
         code = locale["code"]
         nav = bundle["nav"]
@@ -2677,10 +2946,9 @@ def main() -> None:
         other = names["zh-TW" if code == "en-US" else "en-US"]
         brand = str(names[code]).strip()
         tagline = str(taglines[code]).strip()
-        topics_by_id = {topic["id"]: topic for topic in topics}
-        pillars = home.get("pillars")
-        if not isinstance(pillars, list) or [item.get("id") for item in nav] != [item.get("id") for item in pillars]:
-            die(f"{code} navigation ids must match pillar ids")
+        # Stubs keep links working for topics whose page data has errors.
+        topics_by_id = {item["id"]: {"id": item["id"], "slug": item["slug"], "anchors": None} for item in nav}
+        topics_by_id.update({topic["id"]: topic for topic in topics})
         kofi_label = kofi[code]
         support_copy = chrome["support_crypto"] if entries else chrome["support_kofi"]
         crypto_block = ""
@@ -2718,491 +2986,514 @@ def main() -> None:
             "report_url": report_url,
         }
 
-        header, footer, links = shell(**shared, content_path="/", use_base=False)
-        home_alternates = {
-            locale_code: localized(locale_by_code[locale_code]["path"], "/")
-            for locale_code in ("en-US", "zh-TW")
-        }
-        facts = ['<ul class="list-unstyled border-top mb-0">']
-        for fact in home["facts"]:
-            facts.append(
-                '<li class="border-bottom py-3">'
-                f'<p class="fact-label text-uppercase mb-1">{esc(fact["label"])}</p>'
-                f'<p class="mb-0">{esc(fact["text"])}</p></li>'
+        with page_unit(locale["path"]):
+            if home is None:
+                raise SkipUnit
+            header, footer, links = shell(**shared, content_path="/", use_base=False)
+            pillars = home.get("pillars")
+            if not isinstance(pillars, list) or [item.get("id") for item in nav] != [item.get("id") for item in pillars]:
+                die(f"{(SOURCE / 'content' / code.lower() / 'pages' / 'home.json').relative_to(ROOT).as_posix()} navigation ids must match pillar ids")
+            home_alternates = {
+                locale_code: localized(locale_by_code[locale_code]["path"], "/")
+                for locale_code in ("en-US", "zh-TW")
+            }
+            facts = ['<ul class="list-unstyled border-top mb-0">']
+            for fact in home["facts"]:
+                facts.append(
+                    '<li class="border-bottom py-3">'
+                    f'<p class="fact-label text-uppercase mb-1">{esc(fact["label"])}</p>'
+                    f'<p class="mb-0">{esc(fact["text"])}</p></li>'
+                )
+            facts.append("</ul>")
+            pillar_html = []
+            for pillar in pillars:
+                slug = topics_by_id[pillar["id"]]["slug"]
+                href = links.to(localized(locale["path"], f"/{slug}/"))
+                pillar_html.append(
+                    f'<div class="col-md-4" id="{esc(pillar["id"])}">'
+                    '<div class="bg-white border rounded-1 p-4 h-100 d-flex flex-column">'
+                    f'{icon(pillar["icon"], "topic")}'
+                    f'<h3 class="h5 fw-bold mt-3 mb-2"><a class="topic-title-link" href="{href}">{esc(pillar["title"])}</a></h3>'
+                    f'<p class="mb-3">{esc(pillar["text"])}</p>'
+                    f'<a class="hero-cta text-decoration-underline link-offset-2 mt-auto" href="{href}">'
+                    f'{esc(home["topic_link"])} <span aria-hidden="true">→</span></a></div></div>'
+                )
+            question_html = []
+            for question in home["questions"]:
+                topic = topics_by_id.get(question["topic"])
+                anchor = question.get("anchor")
+                if topic is not None and topic["anchors"] is None:
+                    continue
+                if topic is None or not isinstance(anchor, str) or anchor not in topic["anchors"]:
+                    report(
+                        f"{(SOURCE / 'content' / code.lower() / 'pages' / 'home.json').relative_to(ROOT).as_posix()} "
+                        f"home question does not match a topic section (topic={question.get('topic')!r}, anchor={anchor!r})"
+                    )
+                    continue
+                href = links.to(f'{localized(locale["path"], "/" + topic["slug"] + "/")}#{anchor}')
+                question_html.append(
+                    '<div class="col-md-6 col-lg-4"><article class="question-card h-100 p-4 d-flex flex-column">'
+                    f'<p class="category-label mb-3">{esc(question["category"])}</p>'
+                    f'<h3 class="h5 fw-bold mb-3">{esc(question["title"])}</h3>'
+                    f'<p class="mb-4">{esc(question["text"])}</p>'
+                    f'<a class="hero-cta text-decoration-underline link-offset-2 mt-auto" href="{href}">'
+                    f'{esc(question["link"])} <span aria-hidden="true">→</span></a></article></div>'
+                )
+            main = fill(
+                home_template,
+                {
+                    "EYEBROW": esc(home["eyebrow"]),
+                    "H1": esc(home["h1"]),
+                    "TAGLINE": esc(tagline),
+                    "LEAD": esc(home["lead"]),
+                    "CTA": esc(home["cta"]),
+                    "CTA_HREF": esc(links.anchor("explore")),
+                    "ASIDE_TITLE": esc(home["aside_title"]),
+                    "ASIDE_BODY": esc(home["aside_body"]),
+                    "FACTS": "\n".join(facts),
+                    "PILLARS_TITLE": esc(home["pillars_title"]),
+                    "PILLARS": "\n".join(pillar_html),
+                    "QUESTIONS_TITLE": esc(home["questions_title"]),
+                    "QUESTIONS_INTRO": esc(home["questions_intro"]),
+                    "QUESTIONS": "\n".join(question_html),
+                },
             )
-        facts.append("</ul>")
-        pillar_html = []
-        for pillar in pillars:
-            slug = topics_by_id[pillar["id"]]["slug"]
-            href = links.to(localized(locale["path"], f"/{slug}/"))
-            pillar_html.append(
-                f'<div class="col-md-4" id="{esc(pillar["id"])}">'
-                '<div class="bg-white border rounded-1 p-4 h-100 d-flex flex-column">'
-                f'{icon(pillar["icon"], "topic")}'
-                f'<h3 class="h5 fw-bold mt-3 mb-2"><a class="topic-title-link" href="{href}">{esc(pillar["title"])}</a></h3>'
-                f'<p class="mb-3">{esc(pillar["text"])}</p>'
-                f'<a class="hero-cta text-decoration-underline link-offset-2 mt-auto" href="{href}">'
-                f'{esc(home["topic_link"])} <span aria-hidden="true">→</span></a></div></div>'
+            home_title, home_description = seo_fields(
+                home, code, f"{code} homepage", seo_seen, brand
             )
-        question_html = []
-        for question in home["questions"]:
-            topic = topics_by_id.get(question["topic"])
-            anchor = question.get("anchor")
-            if topic is None or not isinstance(anchor, str) or anchor not in topic["anchors"]:
-                die(f"{code} home question does not match a topic section")
-            href = links.to(f'{localized(locale["path"], "/" + topic["slug"] + "/")}#{anchor}')
-            question_html.append(
-                '<div class="col-md-6 col-lg-4"><article class="question-card h-100 p-4 d-flex flex-column">'
-                f'<p class="category-label mb-3">{esc(question["category"])}</p>'
-                f'<h3 class="h5 fw-bold mb-3">{esc(question["title"])}</h3>'
-                f'<p class="mb-4">{esc(question["text"])}</p>'
-                f'<a class="hero-cta text-decoration-underline link-offset-2 mt-auto" href="{href}">'
-                f'{esc(question["link"])} <span aria-hidden="true">→</span></a></article></div>'
+            document = render_document(
+                locale=locale,
+                brand=brand,
+                title=home_title,
+                description=home_description,
+                robots=robots,
+                links=links,
+                header=header,
+                main=main,
+                footer=footer,
+                kofi=kofi,
+                kofi_label=kofi_label,
+                verification=verification,
+                skip=chrome["skip"],
+                use_base=False,
+                content_path="/",
+                adsense_script=adsense_script,
+                analytics_script=analytics_script,
+                alternate_routes=home_alternates,
+                base_url=base_url,
+                jsonld=[website_jsonld(
+                    brand, tagline, locale, indexable_url(base_url, robots, home_alternates[code])
+                )],
             )
-        main = fill(
-            home_template,
-            {
-                "EYEBROW": esc(home["eyebrow"]),
-                "H1": esc(home["h1"]),
-                "TAGLINE": esc(tagline),
-                "LEAD": esc(home["lead"]),
-                "CTA": esc(home["cta"]),
-                "CTA_HREF": esc(links.anchor("explore")),
-                "ASIDE_TITLE": esc(home["aside_title"]),
-                "ASIDE_BODY": esc(home["aside_body"]),
-                "FACTS": "\n".join(facts),
-                "PILLARS_TITLE": esc(home["pillars_title"]),
-                "PILLARS": "\n".join(pillar_html),
-                "QUESTIONS_TITLE": esc(home["questions_title"]),
-                "QUESTIONS_INTRO": esc(home["questions_intro"]),
-                "QUESTIONS": "\n".join(question_html),
-            },
-        )
-        home_title, home_description = seo_fields(
-            home, code, f"{code} homepage", seo_seen, brand
-        )
-        document = render_document(
-            locale=locale,
-            brand=brand,
-            title=home_title,
-            description=home_description,
-            robots=robots,
-            links=links,
-            header=header,
-            main=main,
-            footer=footer,
-            kofi=kofi,
-            kofi_label=kofi_label,
-            skip=chrome["skip"],
-            use_base=False,
-            content_path="/",
-            adsense_script=adsense_script,
-            analytics_script=analytics_script,
-            alternate_routes=home_alternates,
-            base_url=base_url,
-            jsonld=[website_jsonld(
-                brand, tagline, locale, indexable_url(base_url, robots, home_alternates[code])
-            )],
-        )
-        check_page(document, code, brand, other, bool(entries), show_support, report_url)
-        pages.append((output_path(locale["path"], "index.html"), document))
+            check_page(document, code, brand, other, bool(entries), show_support, report_url)
+            pages.append((output_path(locale["path"], "index.html"), document))
 
         for topic in topics:
             content_path = f"/{topic['slug']}/"
-            topic_header, topic_footer, topic_links = shell(**shared, content_path=content_path, use_base=False)
-            topic_alternates = {
+            with page_unit(localized(locale["path"], content_path)):
+                topic_header, topic_footer, topic_links = shell(**shared, content_path=content_path, use_base=False)
+                topic_alternates = {
+                    locale_code: localized(
+                        locale_by_code[locale_code]["path"], f"/{topic['slug']}/"
+                    )
+                    for locale_code in ("en-US", "zh-TW")
+                }
+                questions = []
+                for question in topic["questions"]:
+                    body = html_paragraphs(question["body"])
+                    questions.append(
+                        f'<article class="col-lg-8 mb-5" id="{esc(question["anchor"])}">'
+                        f'<h3 class="h4 fw-bold mb-3">{esc(question["title"])}</h3>'
+                        '<div class="answer-panel p-3 p-md-4 mb-3">'
+                        f'<p class="fact-label text-uppercase mb-2">{esc(chrome["short_answer"])}</p>'
+                        f'<p class="mb-0">{esc(question["answer"])}</p></div>'
+                        f"{body}</article>"
+                    )
+                related = []
+                for related_id in topic["related"]:
+                    related_topic = topics_by_id[related_id]
+                    label = next(item["label"] for item in nav if item["id"] == related_id)
+                    href = topic_links.to(localized(locale["path"], f"/{related_topic['slug']}/"))
+                    related.append(
+                        f'<li class="col-md-6"><a class="hero-cta text-decoration-underline link-offset-2" href="{href}">{esc(label)} <span aria-hidden="true">→</span></a></li>'
+                    )
+                topic_articles = [
+                    article for article in locale_articles
+                    if article["topic_id"] == topic["id"]
+                ]
+                topic_articles_html = ""
+                if topic_articles:
+                    article_cards = []
+                    for article in topic_articles:
+                        article_href = topic_links.to(
+                            localized(locale["path"], f"/articles/{article['slug']}/")
+                        )
+                        article_cards.append(
+                            '<li class="col-lg-6"><article class="border rounded-1 p-4 h-100">'
+                            f'<h3 class="h5 fw-bold mb-2"><a class="text-decoration-underline link-offset-2" href="{article_href}">{esc(article["h1"])}</a></h3>'
+                            f'<p class="mb-0">{esc(article["dek"])}</p>'
+                            '</article></li>'
+                        )
+                    topic_articles_html = (
+                        '<section class="border-top py-5" aria-labelledby="topic-articles-title">'
+                        '<div class="container-xl">'
+                        f'<h2 class="fw-bold mb-4" id="topic-articles-title">{esc(chrome["topic_articles_title"])}</h2>'
+                        f'<ul class="list-unstyled row g-3 mb-0">{"".join(article_cards)}</ul>'
+                        '</div></section>'
+                    )
+                breadcrumb = fill(
+                    breadcrumb_template,
+                    {
+                        "BREADCRUMB_LABEL": esc(chrome["breadcrumb_label"]),
+                        "HOME_HREF": topic_links.to(locale["path"]),
+                        "HOME_LABEL": esc(chrome["home_label"]),
+                        "CURRENT": esc(next(item["label"] for item in nav if item["id"] == topic["id"])),
+                    },
+                )
+                topic_main = fill(
+                    topic_template,
+                    {
+                        "BREADCRUMB": breadcrumb,
+                        "EYEBROW": esc(topic["eyebrow"]),
+                        "H1": esc(topic["h1"]),
+                        "LEAD": esc(topic["lead"]),
+                        "INTRO": html_paragraphs(topic["intro"]),
+                        "SCOPE_TITLE": esc(topic["scope_title"]),
+                        "COVERS_TITLE": esc(topic["covers_title"]),
+                        "COVERS": html_list(topic["covers"]),
+                        "EXCLUDES_TITLE": esc(topic["excludes_title"]),
+                        "EXCLUDES": html_list(topic["excludes"]),
+                        "QUESTIONS_TITLE": esc(topic["questions_title"]),
+                        "QUESTIONS_INTRO": esc(topic["questions_intro"]),
+                        "QUESTIONS": "\n".join(questions),
+                        "TOPIC_ARTICLES_SECTION": topic_articles_html,
+                        "TABLE_TITLE": esc(topic["table_title"]),
+                        "TABLE_INTRO": esc(topic["table_intro"]),
+                        "TABLE_CAPTION": esc(topic["table_caption"]),
+                        "TABLE": html_table(topic),
+                        "SELECTION_TITLE": esc(topic["selection_title"]),
+                        "SELECTION": html_paragraphs(topic["selection"]),
+                        "LIMITS_TITLE": esc(topic["limits_title"]),
+                        "LIMITS": html_paragraphs(topic["limits"]),
+                        "RELATED_TITLE": esc(topic["related_title"]),
+                        "RELATED": "".join(related),
+                    },
+                )
+                topic_title, topic_description = seo_fields(
+                    topic, code, f"{code} topic {topic['slug']}", seo_seen, brand
+                )
+                topic_doc = render_document(
+                    locale=locale,
+                    brand=brand,
+                    title=topic_title,
+                    description=topic_description,
+                    robots=robots,
+                    links=topic_links,
+                    header=topic_header,
+                    main=topic_main,
+                    footer=topic_footer,
+                    kofi=kofi,
+                    kofi_label=kofi_label,
+                    verification=verification,
+                    skip=chrome["skip"],
+                    use_base=False,
+                    content_path=content_path,
+                    adsense_script=adsense_script,
+                analytics_script=analytics_script,
+                    alternate_routes=topic_alternates,
+                    base_url=base_url,
+                    jsonld=[breadcrumb_jsonld(
+                        [(chrome["home_label"], locale["path"]),
+                         (next(item["label"] for item in nav if item["id"] == topic["id"]), localized(locale["path"], content_path))],
+                        base_url if indexable_url(base_url, robots, topic_alternates[code]) else "",
+                    )],
+                )
+                for anchor in topic["anchors"]:
+                    if f'id="{anchor}"' not in topic_doc:
+                        report(f"{code} {topic['slug']} did not render #{anchor}")
+                check_page(topic_doc, f"{code} {topic['slug']}", brand, other, bool(entries), show_support, report_url)
+                pages.append((output_path(localized(locale["path"], content_path), "index.html"), topic_doc))
+
+        with page_unit(localized(locale["path"], "/about/")):
+            if about_page is None:
+                raise SkipUnit
+            content_path = f"/{about_page['slug']}/"
+            about_header, about_footer, about_links = shell(
+                **shared, content_path=content_path, use_base=False
+            )
+            about_alternates = {
                 locale_code: localized(
-                    locale_by_code[locale_code]["path"], f"/{topic['slug']}/"
+                    locale_by_code[locale_code]["path"], f"/{about_page['slug']}/"
                 )
                 for locale_code in ("en-US", "zh-TW")
             }
-            questions = []
-            for question in topic["questions"]:
-                body = html_paragraphs(question["body"])
-                questions.append(
-                    f'<article class="col-lg-8 mb-5" id="{esc(question["anchor"])}">'
-                    f'<h3 class="h4 fw-bold mb-3">{esc(question["title"])}</h3>'
-                    '<div class="answer-panel p-3 p-md-4 mb-3">'
-                    f'<p class="fact-label text-uppercase mb-2">{esc(chrome["short_answer"])}</p>'
-                    f'<p class="mb-0">{esc(question["answer"])}</p></div>'
-                    f"{body}</article>"
-                )
-            related = []
-            for related_id in topic["related"]:
-                related_topic = topics_by_id[related_id]
-                label = next(item["label"] for item in nav if item["id"] == related_id)
-                href = topic_links.to(localized(locale["path"], f"/{related_topic['slug']}/"))
-                related.append(
-                    f'<li class="col-md-6"><a class="hero-cta text-decoration-underline link-offset-2" href="{href}">{esc(label)} <span aria-hidden="true">→</span></a></li>'
-                )
-            topic_articles = [
-                article for article in locale_articles
-                if article["topic_id"] == topic["id"]
-            ]
-            topic_articles_html = ""
-            if topic_articles:
-                article_cards = []
-                for article in topic_articles:
-                    article_href = topic_links.to(
-                        localized(locale["path"], f"/articles/{article['slug']}/")
-                    )
-                    article_cards.append(
-                        '<li class="col-lg-6"><article class="border rounded-1 p-4 h-100">'
-                        f'<h3 class="h5 fw-bold mb-2"><a class="text-decoration-underline link-offset-2" href="{article_href}">{esc(article["h1"])}</a></h3>'
-                        f'<p class="mb-0">{esc(article["dek"])}</p>'
-                        '</article></li>'
-                    )
-                topic_articles_html = (
-                    '<section class="border-top py-5" aria-labelledby="topic-articles-title">'
-                    '<div class="container-xl">'
-                    f'<h2 class="fw-bold mb-4" id="topic-articles-title">{esc(chrome["topic_articles_title"])}</h2>'
-                    f'<ul class="list-unstyled row g-3 mb-0">{"".join(article_cards)}</ul>'
-                    '</div></section>'
-                )
             breadcrumb = fill(
                 breadcrumb_template,
                 {
                     "BREADCRUMB_LABEL": esc(chrome["breadcrumb_label"]),
-                    "HOME_HREF": topic_links.to(locale["path"]),
+                    "HOME_HREF": about_links.to(locale["path"]),
                     "HOME_LABEL": esc(chrome["home_label"]),
-                    "CURRENT": esc(next(item["label"] for item in nav if item["id"] == topic["id"])),
+                    "CURRENT": esc(about_nav["label"]),
                 },
             )
-            topic_main = fill(
-                topic_template,
+            about_main = fill(
+                about_template,
                 {
                     "BREADCRUMB": breadcrumb,
-                    "EYEBROW": esc(topic["eyebrow"]),
-                    "H1": esc(topic["h1"]),
-                    "LEAD": esc(topic["lead"]),
-                    "INTRO": html_paragraphs(topic["intro"]),
-                    "SCOPE_TITLE": esc(topic["scope_title"]),
-                    "COVERS_TITLE": esc(topic["covers_title"]),
-                    "COVERS": html_list(topic["covers"]),
-                    "EXCLUDES_TITLE": esc(topic["excludes_title"]),
-                    "EXCLUDES": html_list(topic["excludes"]),
-                    "QUESTIONS_TITLE": esc(topic["questions_title"]),
-                    "QUESTIONS_INTRO": esc(topic["questions_intro"]),
-                    "QUESTIONS": "\n".join(questions),
-                    "TOPIC_ARTICLES_SECTION": topic_articles_html,
-                    "TABLE_TITLE": esc(topic["table_title"]),
-                    "TABLE_INTRO": esc(topic["table_intro"]),
-                    "TABLE_CAPTION": esc(topic["table_caption"]),
-                    "TABLE": html_table(topic),
-                    "SELECTION_TITLE": esc(topic["selection_title"]),
-                    "SELECTION": html_paragraphs(topic["selection"]),
-                    "LIMITS_TITLE": esc(topic["limits_title"]),
-                    "LIMITS": html_paragraphs(topic["limits"]),
-                    "RELATED_TITLE": esc(topic["related_title"]),
-                    "RELATED": "".join(related),
+                    "EYEBROW": esc(about_page["eyebrow"]),
+                    "H1": esc(about_page["h1"]),
+                    "DEK": esc(about_page["dek"]),
+                    "INTRO": html_paragraphs(about_page["intro"]),
+                    "SECTIONS": render_about_sections(about_page["sections"]),
                 },
             )
-            topic_title, topic_description = seo_fields(
-                topic, code, f"{code} topic {topic['slug']}", seo_seen, brand
+            about_title, about_description = seo_fields(
+                about_page, code, f"{code} About page", seo_seen, brand
             )
-            topic_doc = render_document(
+            about_doc = render_document(
                 locale=locale,
                 brand=brand,
-                title=topic_title,
-                description=topic_description,
+                title=about_title,
+                description=about_description,
                 robots=robots,
-                links=topic_links,
-                header=topic_header,
-                main=topic_main,
-                footer=topic_footer,
+                links=about_links,
+                header=about_header,
+                main=about_main,
+                footer=about_footer,
                 kofi=kofi,
                 kofi_label=kofi_label,
+                verification=verification,
                 skip=chrome["skip"],
                 use_base=False,
                 content_path=content_path,
                 adsense_script=adsense_script,
-            analytics_script=analytics_script,
-                alternate_routes=topic_alternates,
+                analytics_script=analytics_script,
+                alternate_routes=about_alternates,
                 base_url=base_url,
                 jsonld=[breadcrumb_jsonld(
-                    [(chrome["home_label"], locale["path"]),
-                     (next(item["label"] for item in nav if item["id"] == topic["id"]), localized(locale["path"], content_path))],
-                    base_url if indexable_url(base_url, robots, topic_alternates[code]) else "",
+                    [(chrome["home_label"], locale["path"]), (about_nav["label"], localized(locale["path"], content_path))],
+                    base_url if indexable_url(base_url, robots, about_alternates[code]) else "",
                 )],
             )
-            for anchor in topic["anchors"]:
-                if f'id="{anchor}"' not in topic_doc:
-                    die(f"{code} {topic['slug']} did not render #{anchor}")
-            check_page(topic_doc, f"{code} {topic['slug']}", brand, other, bool(entries), show_support, report_url)
-            pages.append((output_path(localized(locale["path"], content_path), "index.html"), topic_doc))
-
-        content_path = f"/{about_page['slug']}/"
-        about_header, about_footer, about_links = shell(
-            **shared, content_path=content_path, use_base=False
-        )
-        about_alternates = {
-            locale_code: localized(
-                locale_by_code[locale_code]["path"], f"/{about_page['slug']}/"
-            )
-            for locale_code in ("en-US", "zh-TW")
-        }
-        breadcrumb = fill(
-            breadcrumb_template,
-            {
-                "BREADCRUMB_LABEL": esc(chrome["breadcrumb_label"]),
-                "HOME_HREF": about_links.to(locale["path"]),
-                "HOME_LABEL": esc(chrome["home_label"]),
-                "CURRENT": esc(about_nav["label"]),
-            },
-        )
-        about_main = fill(
-            about_template,
-            {
-                "BREADCRUMB": breadcrumb,
-                "EYEBROW": esc(about_page["eyebrow"]),
-                "H1": esc(about_page["h1"]),
-                "DEK": esc(about_page["dek"]),
-                "INTRO": html_paragraphs(about_page["intro"]),
-                "SECTIONS": render_about_sections(about_page["sections"]),
-            },
-        )
-        about_title, about_description = seo_fields(
-            about_page, code, f"{code} About page", seo_seen, brand
-        )
-        about_doc = render_document(
-            locale=locale,
-            brand=brand,
-            title=about_title,
-            description=about_description,
-            robots=robots,
-            links=about_links,
-            header=about_header,
-            main=about_main,
-            footer=about_footer,
-            kofi=kofi,
-            kofi_label=kofi_label,
-            skip=chrome["skip"],
-            use_base=False,
-            content_path=content_path,
-            adsense_script=adsense_script,
-            analytics_script=analytics_script,
-            alternate_routes=about_alternates,
-            base_url=base_url,
-            jsonld=[breadcrumb_jsonld(
-                [(chrome["home_label"], locale["path"]), (about_nav["label"], localized(locale["path"], content_path))],
-                base_url if indexable_url(base_url, robots, about_alternates[code]) else "",
-            )],
-        )
-        for section_id in about_page["section_ids"]:
-            if f'id="{section_id}"' not in about_doc:
-                die(f"{code} About page is missing section {section_id}")
-        check_page(about_doc, f"{code} About page", brand, other, bool(entries), show_support, report_url)
-        pages.append((output_path(localized(locale["path"], content_path), "index.html"), about_doc))
+            for section_id in about_page["section_ids"]:
+                if f'id="{section_id}"' not in about_doc:
+                    report(f"{code} About page is missing section {section_id}")
+            check_page(about_doc, f"{code} About page", brand, other, bool(entries), show_support, report_url)
+            pages.append((output_path(localized(locale["path"], content_path), "index.html"), about_doc))
 
         nav_by_id = {item["id"]: item for item in nav}
         for article in locale_articles:
             content_path = f"/articles/{article['slug']}/"
-            translated: dict[str, str] = {}
-            for locale_code, locale_articles_by_id in articles_by_locale.items():
-                counterpart = locale_articles_by_id.get(article["content_id"])
-                if counterpart is not None:
-                    translated[locale_code] = f"/articles/{counterpart['slug']}/"
-            has_translation = len(translated) == len(articles_by_locale)
-            article_header, article_footer, article_links = shell(
-                **shared, content_path=content_path, use_base=False, locale_paths=translated
-            )
-            topic = topics_by_id[article["topic_id"]]
-            topic_label = nav_by_id[article["topic_id"]]["label"]
-            topic_path = localized(locale["path"], f"/{topic['slug']}/")
-            article_breadcrumb = (
-                '<nav aria-label="' + esc(chrome["breadcrumb_label"]) + '">'
-                '<ol class="breadcrumb mb-3">'
-                f'<li class="breadcrumb-item"><a href="{article_links.to(locale["path"])}">{esc(chrome["home_label"])}</a></li>'
-                f'<li class="breadcrumb-item"><a href="{article_links.to(topic_path)}">{esc(topic_label)}</a></li>'
-                f'<li class="breadcrumb-item active" aria-current="page">{esc(article["h1"])}</li>'
-                '</ol></nav>'
-            )
-            body_html, headings = render_article_blocks(
-                article["content_blocks"], article["sources"], chrome["article_source_reference"], article_links
-            )
-            toc_items = []
-            for heading in headings:
-                if heading["level"] == 2:
-                    toc_items.append(
-                        f'<li class="mb-2"><a href="{esc(article_links.anchor(heading["id"]))}">{esc(heading["text"])}</a></li>'
+            with page_unit(localized(locale["path"], content_path)):
+                translated: dict[str, str] = {}
+                for locale_code, locale_articles_by_id in articles_by_locale.items():
+                    counterpart = locale_articles_by_id.get(article["content_id"])
+                    if counterpart is not None:
+                        translated[locale_code] = f"/articles/{counterpart['slug']}/"
+                has_translation = len(translated) == len(articles_by_locale)
+                article_header, article_footer, article_links = shell(
+                    **shared, content_path=content_path, use_base=False, locale_paths=translated
+                )
+                topic = topics_by_id[article["topic_id"]]
+                topic_label = nav_by_id[article["topic_id"]]["label"]
+                topic_path = localized(locale["path"], f"/{topic['slug']}/")
+                article_breadcrumb = (
+                    '<nav aria-label="' + esc(chrome["breadcrumb_label"]) + '">'
+                    '<ol class="breadcrumb mb-3">'
+                    f'<li class="breadcrumb-item"><a href="{article_links.to(locale["path"])}">{esc(chrome["home_label"])}</a></li>'
+                    f'<li class="breadcrumb-item"><a href="{article_links.to(topic_path)}">{esc(topic_label)}</a></li>'
+                    f'<li class="breadcrumb-item active" aria-current="page">{esc(article["h1"])}</li>'
+                    '</ol></nav>'
+                )
+                body_html, headings = render_article_blocks(
+                    article["content_blocks"], article["sources"], chrome["article_source_reference"], article_links
+                )
+                toc_items = []
+                for heading in headings:
+                    if heading["level"] == 2:
+                        toc_items.append(
+                            f'<li class="mb-2"><a href="{esc(article_links.anchor(heading["id"]))}">{esc(heading["text"])}</a></li>'
+                        )
+                toc_html = (
+                    '<details class="article-toc border rounded-1 p-3 mb-4">'
+                    f'<summary class="fw-bold">{esc(chrome["article_on_this_page"])}</summary>'
+                    f'<ol class="mt-3 mb-0 ps-3">{"".join(toc_items)}</ol></details>'
+                )
+
+                related_topic_items = []
+                for related_topic_id in article["related_topic_ids"]:
+                    related_topic = topics_by_id[related_topic_id]
+                    related_label = nav_by_id[related_topic_id]["label"]
+                    related_path = localized(locale["path"], f"/{related_topic['slug']}/")
+                    related_topic_items.append(
+                        f'<li class="mb-2"><a href="{article_links.to(related_path)}">{esc(related_label)}</a></li>'
                     )
-            toc_html = (
-                '<details class="article-toc border rounded-1 p-3 mb-4">'
-                f'<summary class="fw-bold">{esc(chrome["article_on_this_page"])}</summary>'
-                f'<ol class="mt-3 mb-0 ps-3">{"".join(toc_items)}</ol></details>'
-            )
-
-            related_topic_items = []
-            for related_topic_id in article["related_topic_ids"]:
-                related_topic = topics_by_id[related_topic_id]
-                related_label = nav_by_id[related_topic_id]["label"]
-                related_path = localized(locale["path"], f"/{related_topic['slug']}/")
-                related_topic_items.append(
-                    f'<li class="mb-2"><a href="{article_links.to(related_path)}">{esc(related_label)}</a></li>'
+                related_topics_html = (
+                    '<section class="mb-4" aria-labelledby="related-topics-title">'
+                    f'<h2 class="h5 fw-bold mb-3" id="related-topics-title">{esc(chrome["article_related_topics"])}</h2>'
+                    f'<ul class="mb-0 ps-3">{"".join(related_topic_items)}</ul></section>'
                 )
-            related_topics_html = (
-                '<section class="mb-4" aria-labelledby="related-topics-title">'
-                f'<h2 class="h5 fw-bold mb-3" id="related-topics-title">{esc(chrome["article_related_topics"])}</h2>'
-                f'<ul class="mb-0 ps-3">{"".join(related_topic_items)}</ul></section>'
-            )
 
-            related_article_items = []
-            for related_slug in article["related_articles"]:
-                related_article = articles_by_slug.get(related_slug)
-                if related_article is None:
-                    note_gap(
-                        f"{code} article {article['slug']} links to missing article {related_slug}; omitting that link"
+                related_article_items = []
+                for related_slug in article["related_articles"]:
+                    related_article = articles_by_slug.get(related_slug)
+                    if related_article is None:
+                        note_gap(
+                            f"{code} article {article['slug']} links to missing article {related_slug}; omitting that link"
+                        )
+                        continue
+                    related_path = f"/articles/{related_slug}/"
+                    related_article_items.append(
+                        '<li class="mb-3">'
+                        f'<a class="fw-semibold" href="{article_links.to(localized(locale["path"], related_path))}">{esc(related_article["h1"])}</a>'
+                        f'<p class="small text-secondary mb-0">{esc(related_article["dek"])}</p>'
+                        '</li>'
                     )
-                    continue
-                related_path = f"/articles/{related_slug}/"
-                related_article_items.append(
-                    '<li class="mb-3">'
-                    f'<a class="fw-semibold" href="{article_links.to(localized(locale["path"], related_path))}">{esc(related_article["h1"])}</a>'
-                    f'<p class="small text-secondary mb-0">{esc(related_article["dek"])}</p>'
-                    '</li>'
-                )
-            related_articles_html = ""
-            if related_article_items:
-                related_articles_html = (
-                    '<section class="mb-4" aria-labelledby="related-articles-title">'
-                    f'<h2 class="h5 fw-bold mb-3" id="related-articles-title">{esc(chrome["article_related_articles"])}</h2>'
-                    f'<ul class="list-unstyled mb-0">{"".join(related_article_items)}</ul></section>'
-                )
+                related_articles_html = ""
+                if related_article_items:
+                    related_articles_html = (
+                        '<section class="mb-4" aria-labelledby="related-articles-title">'
+                        f'<h2 class="h5 fw-bold mb-3" id="related-articles-title">{esc(chrome["article_related_articles"])}</h2>'
+                        f'<ul class="list-unstyled mb-0">{"".join(related_article_items)}</ul></section>'
+                    )
 
-            claims_html, references_html = render_article_references(article, chrome, article_links)
-            disclaimer_html = (
-                '<aside class="limit-note p-4 mt-5" aria-labelledby="article-disclaimer-title">'
-                f'<h2 class="h5 fw-bold mb-2" id="article-disclaimer-title">{esc(chrome["article_disclaimer_title"])}</h2>'
-                f'<p class="mb-0">{esc(chrome["article_disclaimer"])}</p></aside>'
+                claims_html, references_html = render_article_references(article, chrome, article_links)
+                disclaimer_html = (
+                    '<aside class="limit-note p-4 mt-5" aria-labelledby="article-disclaimer-title">'
+                    f'<h2 class="h5 fw-bold mb-2" id="article-disclaimer-title">{esc(chrome["article_disclaimer_title"])}</h2>'
+                    f'<p class="mb-0">{esc(chrome["article_disclaimer"])}</p></aside>'
+                )
+                article_main = fill(
+                    article_template,
+                    {
+                        "BREADCRUMB": article_breadcrumb,
+                        "EYEBROW": esc(topic_label),
+                        "H1": esc(article["h1"]),
+                        "DEK": esc(article["dek"]),
+                        "SHORT_ANSWER": esc(chrome["short_answer"]),
+                        "ANSWER_FIRST": esc(article["answer_first"]),
+                        "CONTENT_BLOCKS": body_html,
+                        "ARTICLE_DISCLAIMER": disclaimer_html,
+                        "CLAIMS": claims_html,
+                        "REFERENCES": references_html,
+                        "TOC": toc_html,
+                        "RELATED_TOPICS": related_topics_html,
+                        "RELATED_ARTICLES": related_articles_html,
+                    },
+                )
+                article_alternates = {
+                    locale_code: localized(locale_by_code[locale_code]["path"], path)
+                    for locale_code, path in translated.items()
+                }
+                article_title, article_description = seo_fields(
+                    article, code, f"{code} article {article['slug']}", seo_seen, brand
+                )
+                article_topic_route = localized(locale["path"], f"/{topic['slug']}/")
+                article_robots = "noindex, nofollow" if article.get("robots") == "noindex" or not has_translation else robots
+                article_url = indexable_url(
+                    base_url, article_robots, localized(locale["path"], content_path)
+                ) if has_translation else ""
+                article_doc = render_document(
+                    locale=locale,
+                    brand=brand,
+                    title=article_title,
+                    description=article_description,
+                    robots=article_robots,
+                    links=article_links,
+                    header=article_header,
+                    main=article_main,
+                    footer=article_footer,
+                    kofi=kofi,
+                    kofi_label=kofi_label,
+                    verification=verification,
+                    skip=chrome["skip"],
+                    use_base=False,
+                    content_path=content_path,
+                    adsense_script=adsense_script,
+                analytics_script=analytics_script,
+                    alternate_routes=article_alternates,
+                    og_type="article",
+                    base_url=base_url,
+                    jsonld=[
+                        article_jsonld(article, topic_label, locale, brand, article_url),
+                        breadcrumb_jsonld(
+                            [
+                                (chrome["home_label"], locale["path"]),
+                                (topic_label, article_topic_route),
+                                (article["h1"], localized(locale["path"], content_path)),
+                            ],
+                            base_url if article_url else "",
+                        ),
+                    ],
+                )
+                if f'id="article-disclaimer-title"' not in article_doc:
+                    report(f"{code} article {article['slug']} is missing its disclaimer")
+                for heading in headings:
+                    if f'id="{heading["id"]}"' not in article_doc:
+                        report(f"{code} article {article['slug']} is missing TOC heading {heading['id']}")
+                for source_number, source in enumerate(article["sources"], start=1):
+                    source_id = source["source_id"]
+                    if f'id="source-{source_id}"' not in article_doc:
+                        report(f"{code} article {article['slug']} is missing source {source_id}")
+                    if f'href="#source-{source_id}"' not in article_doc:
+                        report(f"{code} article {article['slug']} has no direct in-page link to source {source_id}")
+                    expected_number = (
+                        f'<span class="source-number" aria-label="{esc(chrome["article_source_reference"])} '
+                        f'{source_number}">[{source_number}]</span>'
+                    )
+                    if expected_number not in article_doc:
+                        report(
+                            f"{code} article {article['slug']} source {source_id} "
+                            f"is missing its matching reference number [{source_number}]"
+                        )
+                check_page(article_doc, f"{code} article {article['slug']}", brand, other, bool(entries), show_support, report_url)
+                pages.append((output_path(localized(locale["path"], content_path), "index.html"), article_doc))
+
+        with page_unit(locale["path"], "404.html"):
+            missing_header, missing_footer, missing_links = shell(
+                **shared, content_path="/", use_base=True
             )
-            article_main = fill(
-                article_template,
+            missing_page_links = Links(localized(locale["path"], "/404.html"), True)
+            missing_main = fill(
+                missing_template,
                 {
-                    "BREADCRUMB": article_breadcrumb,
-                    "EYEBROW": esc(topic_label),
-                    "H1": esc(article["h1"]),
-                    "DEK": esc(article["dek"]),
-                    "SHORT_ANSWER": esc(chrome["short_answer"]),
-                    "ANSWER_FIRST": esc(article["answer_first"]),
-                    "CONTENT_BLOCKS": body_html,
-                    "ARTICLE_DISCLAIMER": disclaimer_html,
-                    "CLAIMS": claims_html,
-                    "REFERENCES": references_html,
-                    "TOC": toc_html,
-                    "RELATED_TOPICS": related_topics_html,
-                    "RELATED_ARTICLES": related_articles_html,
+                    "NOT_FOUND_TITLE": esc(chrome["not_found_title"]),
+                    "NOT_FOUND_BODY": esc(chrome["not_found_body"]),
+                    "HOME_HREF": missing_links.to(locale["path"]),
+                    "NOT_FOUND_CTA": esc(chrome["not_found_cta"]),
                 },
             )
-            article_alternates = {
-                locale_code: localized(locale_by_code[locale_code]["path"], path)
-                for locale_code, path in translated.items()
-            }
-            article_title, article_description = seo_fields(
-                article, code, f"{code} article {article['slug']}", seo_seen, brand
+            missing_title, missing_description = seo_fields(
+                {
+                    "title": chrome["not_found_title"],
+                    "description": chrome["not_found_description"],
+                },
+                code,
+                f"{code} 404 page",
+                seo_seen,
+                brand,
             )
-            article_topic_route = localized(locale["path"], f"/{topic['slug']}/")
-            article_robots = "noindex, nofollow" if article.get("robots") == "noindex" or not has_translation else robots
-            article_url = indexable_url(
-                base_url, article_robots, localized(locale["path"], content_path)
-            ) if has_translation else ""
-            article_doc = render_document(
+            missing_doc = render_document(
                 locale=locale,
                 brand=brand,
-                title=article_title,
-                description=article_description,
-                robots=article_robots,
-                links=article_links,
-                header=article_header,
-                main=article_main,
-                footer=article_footer,
+                title=missing_title,
+                description=missing_description,
+                robots="noindex, nofollow",
+                links=missing_page_links,
+                header=missing_header,
+                main=missing_main,
+                footer=missing_footer,
                 kofi=kofi,
                 kofi_label=kofi_label,
+                verification=verification,
                 skip=chrome["skip"],
-                use_base=False,
-                content_path=content_path,
+                use_base=True,
+                content_path="/404.html",
                 adsense_script=adsense_script,
-            analytics_script=analytics_script,
-                alternate_routes=article_alternates,
-                og_type="article",
-                base_url=base_url,
-                jsonld=[
-                    article_jsonld(article, topic_label, locale, brand, article_url),
-                    breadcrumb_jsonld(
-                        [
-                            (chrome["home_label"], locale["path"]),
-                            (topic_label, article_topic_route),
-                            (article["h1"], localized(locale["path"], content_path)),
-                        ],
-                        base_url if article_url else "",
-                    ),
-                ],
+                analytics_script=analytics_script,
             )
-            if f'id="article-disclaimer-title"' not in article_doc:
-                die(f"{code} article {article['slug']} is missing its disclaimer")
-            for heading in headings:
-                if f'id="{heading["id"]}"' not in article_doc:
-                    die(f"{code} article {article['slug']} is missing TOC heading {heading['id']}")
-            for source_number, source in enumerate(article["sources"], start=1):
-                source_id = source["source_id"]
-                if f'id="source-{source_id}"' not in article_doc:
-                    die(f"{code} article {article['slug']} is missing source {source_id}")
-                if f'href="#source-{source_id}"' not in article_doc:
-                    die(f"{code} article {article['slug']} has no direct in-page link to source {source_id}")
-                expected_number = (
-                    f'<span class="source-number" aria-label="{esc(chrome["article_source_reference"])} '
-                    f'{source_number}">[{source_number}]</span>'
-                )
-                if expected_number not in article_doc:
-                    die(
-                        f"{code} article {article['slug']} source {source_id} "
-                        f"is missing its matching reference number [{source_number}]"
-                    )
-            check_page(article_doc, f"{code} article {article['slug']}", brand, other, bool(entries), show_support, report_url)
-            pages.append((output_path(localized(locale["path"], content_path), "index.html"), article_doc))
-
-        missing_header, missing_footer, missing_links = shell(
-            **shared, content_path="/", use_base=True
-        )
-        missing_page_links = Links(localized(locale["path"], "/404.html"), True)
-        missing_main = fill(
-            missing_template,
-            {
-                "NOT_FOUND_TITLE": esc(chrome["not_found_title"]),
-                "NOT_FOUND_BODY": esc(chrome["not_found_body"]),
-                "HOME_HREF": missing_links.to(locale["path"]),
-                "NOT_FOUND_CTA": esc(chrome["not_found_cta"]),
-            },
-        )
-        missing_title, missing_description = seo_fields(
-            {
-                "title": chrome["not_found_title"],
-                "description": chrome["not_found_description"],
-            },
-            code,
-            f"{code} 404 page",
-            seo_seen,
-            brand,
-        )
-        missing_doc = render_document(
-            locale=locale,
-            brand=brand,
-            title=missing_title,
-            description=missing_description,
-            robots="noindex, nofollow",
-            links=missing_page_links,
-            header=missing_header,
-            main=missing_main,
-            footer=missing_footer,
-            kofi=kofi,
-            kofi_label=kofi_label,
-            skip=chrome["skip"],
-            use_base=True,
-            content_path="/404.html",
-            adsense_script=adsense_script,
-            analytics_script=analytics_script,
-        )
-        check_page(missing_doc, f"{code} 404", brand, other, bool(entries), show_support, report_url)
-        pages.append((output_path(locale["path"], "404.html"), missing_doc))
+            check_page(missing_doc, f"{code} 404", brand, other, bool(entries), show_support, report_url)
+            pages.append((output_path(locale["path"], "404.html"), missing_doc))
 
     # Build into a staging tree first. The previous Deployment remains intact
     # unless the complete bilingual output passes every static-output check.
@@ -3211,9 +3502,17 @@ def main() -> None:
         shutil.rmtree(staging)
     staging.mkdir(parents=True, exist_ok=True)
     expected_page_paths = {path.relative_to(DEPLOY) for path, _ in pages}
-    previous_state = load_sitemap_state()
+    skipped = expected_routes - expected_page_paths
+    skipped |= {
+        Path("assets") / name
+        for name in ("css/site.css", "css/bootstrap.min.css", "js/site.js", "js/bootstrap.bundle.min.js", "images/favicon.svg")
+        if not (SOURCE / "assets" / name).is_file()
+    }
+    if not (SOURCE / "assets" / "vendor" / "bootstrap" / "LICENSE").is_file():
+        skipped.add(Path("assets/vendor/bootstrap/LICENSE.txt"))
+    previous_state = attempt(load_sitemap_state, default={})
     # Preview builds have an empty sitemap and must not touch the stored dates.
-    publishes_sitemap = bool(base_url) and deployment_status == "production-index"
+    publishes_sitemap = bool(base_url) and deployment_status == "production-index" and not ERRORS
     sitemap_state = (
         resolve_lastmods(pages, base_url, previous_state, build_date.isoformat())
         if publishes_sitemap
@@ -3224,10 +3523,9 @@ def main() -> None:
             staged_path = staging / path.relative_to(DEPLOY)
             staged_path.parent.mkdir(parents=True, exist_ok=True)
             staged_path.write_text(contents, encoding="utf-8")
-            print(f"wrote Deployment/{path.relative_to(DEPLOY).as_posix()}")
         copy_assets(staging)
         write_sitemap(
-            staging, pages, base_url, deployment_status, sitemap_state, sitemap_changefreq
+            staging, pages, "" if ERRORS else base_url, deployment_status, sitemap_state, sitemap_changefreq
         )
         write_cloudflare(staging, base_url, deployment_status)
         if ads_enabled:
@@ -3237,10 +3535,10 @@ def main() -> None:
             expected_page_paths,
             base_url,
             deployment_status,
-            {bundle["locale"]["code"]: bundle["chrome"]["footer_disclaimer"] for bundle in bundles},
+            {bundle["locale"]["code"]: bundle["chrome"].get("footer_disclaimer", "") for bundle in bundles},
             {
                 bundle["locale"]["code"]: report_problem_markup(bundle["chrome"], report_url)
-                for bundle in bundles
+                for bundle in bundles if bundle["renderable"]
             },
             report_url,
             ads_enabled,
@@ -3249,8 +3547,16 @@ def main() -> None:
             analytics_script,
             sitemap_state,
             sitemap_changefreq,
+            skipped,
+            flagged,
         )
+        if ERRORS:
+            # Keep the previous Deployment; run() writes the error list.
+            shutil.rmtree(staging)
+            return
         replace_deployment(staging)
+        for path, _ in pages:
+            print(f"wrote Deployment/{path.relative_to(DEPLOY).as_posix()}")
         # Saved only after a successful build, so a failed build changes no dates.
         if publishes_sitemap:
             save_sitemap_state(sitemap_state)
@@ -3282,5 +3588,21 @@ def main() -> None:
     )
 
 
+def run() -> int:
+    """Build once; write every collected error to BUILDER_ERROR.txt."""
+    ERROR_LOG.unlink(missing_ok=True)
+    with guard():
+        main()
+    if not ERRORS:
+        return 0
+    write_error_log()
+    print(
+        f"\nbuild failed with {len(ERRORS)} error(s); Deployment was not updated.\n"
+        f"full list: {ERROR_LOG}",
+        file=sys.stderr,
+    )
+    return 1
+
+
 if __name__ == "__main__":
-    main()
+    raise SystemExit(run())
