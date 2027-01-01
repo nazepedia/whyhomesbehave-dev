@@ -2985,7 +2985,7 @@ def main() -> None:
             flagged.add(target.relative_to(DEPLOY))
     seo_seen = {
         code: {"titles": {}, "descriptions": {}}
-        for code in ("en-US", "zh-TW")
+        for code in enabled_locale_codes
     }
     locale_by_code = {bundle["locale"]["code"]: bundle["locale"] for bundle in bundles}
     articles_by_locale = {
