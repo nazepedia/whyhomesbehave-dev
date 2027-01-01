@@ -1,0 +1,127 @@
+{
+  "robots": "inherit",
+  "seo_title": "住宅の気密層は何をするのか｜住宅現象研究室",
+  "meta_description": "気密層が空気と空気に含まれる水蒸気の移動をどう抑えるか、また断熱材や防湿層と同じものではない理由を説明します。",
+  "h1": "住宅の気密層は何をするのか？",
+  "dek": "気密層は空気の通過を抑えます。断熱材の別名でも、防湿層の別名でもありません。空気の移動を止めれば、その空気に含まれる水蒸気も一緒に抑えられます。",
+  "answer_first": "気密層の役割は、空調された空間と空調されていない空間の間を空気が移動するのを抑えることです。BSD-106によれば、これは防湿層の典型的な役割ではありません。しかし、水蒸気を含む空気が移動する場合、空気を止めることで、その空気が運ぶ水分も抑えられます。米国エネルギー省の冊子は、まず隙間を密閉して気密性を高め、その次に断熱して住宅を「緊密」にすると説明しています。",
+  "claim_ids": [
+    "ABFN-01",
+    "ABFN-02",
+    "ABFN-03"
+  ],
+  "source_ids": [
+    "BSC-BSD-106",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "ABFN-01",
+      "text": "防湿層は通常、空気を遮断するためのものではありません。空気を遮断するのは気密層の役割です。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106に示された機能の区別です。",
+      "limitations": "市販製品が一つの機能しか持たないという意味ではありません。"
+    },
+    {
+      "claim_id": "ABFN-02",
+      "text": "気密層が湿った空気の移動を制御すると、その空気が運ぶ水蒸気の移動も制御します。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "同文書は、厳密な意味では、気密層は湿った空気を制御することで水蒸気の障壁にもなると説明しています。",
+      "limitations": "これは機能上の結果であり、perm等級ではありません。すべての気密材料をClass Iと表示することはできません。"
+    },
+    {
+      "claim_id": "ABFN-03",
+      "text": "冊子は、空調空間と非空調空間の間の漏気を密閉して有効な気密層を形成するよう求めています。また、密閉で住宅を気密にし、断熱で緊密にするという順序を示しています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "2006年の冊子における第2段階と第3段階の関係です。",
+      "limitations": "冊子でいう「気密」は目標を示す表現であり、漏気が実測でゼロであることを意味しません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106：防湿層を理解する",
+      "publisher": "Building Science Corporation",
+      "source_type": "建築科学の専門ダイジェスト",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2026-12-31",
+      "supports": "空気に対する気密層と、拡散に対する防湿層の機能の違い、および湿った空気を遮断すると水蒸気も同時に抑えられることを裏付けます。",
+      "limitations": "2011年の専門ダイジェストです。気候に応じた構成上の推奨事項は本記事の対象外です。"
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "住宅は一つのシステム（2006年1月）",
+      "publisher": "米国エネルギー省（U.S. Department of Energy）",
+      "source_type": "政府機関の一般向け冊子",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "隙間を密閉して気密層を形成すること、そして断熱より先に行うことを裏付けます。",
+      "limitations": "2006年の冊子における手順の説明であり、気密性能の等級ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "気密層が答える問いは限定的です。空気は一方から他方へ流れるのか。断熱材が答えるのは、熱の移動がどれほど遅いかです。防湿層が答えるのは、水蒸気の拡散がどれほど遅いかです。三つの機能は同じ壁に存在することがありますが、同義語ではありません。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-first",
+      "text": "まず空気"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106によれば、防湿層は通常、空気の移動を抑えるものではありません。それは気密層の役割です。米国エネルギー省の冊子は、空調空間と非空調空間の間にある漏気を丁寧に密閉し、有効な気密層を形成するよう説明しています。密閉によって住宅を気密にし、断熱によって緊密にします。順序は、先に漏気を止め、その後に断熱することです。"
+    },
+    {
+      "type": "source_note",
+      "text": "機能の区別はBSD-106、密閉を断熱より先に行う順序は2006年の冊子に基づきます。",
+      "source_ids": [
+        "BSC-BSD-106",
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moist-air-is-the-overlap",
+      "text": "空気が水分を運ぶときに機能が重なる"
+    },
+    {
+      "type": "paragraph",
+      "text": "同じ専門ダイジェストは、空気中に多くの水蒸気が含まれることが混同の原因だと説明しています。圧力差によって空気が移動すると、水蒸気も一緒に移動します。厳密な意味では、この湿った空気の移動を制御する気密層は、その水蒸気の移動も制御します。しかし、これは拡散試験における特定のperm等級を意味しません。空気の遮断と拡散の抑制は、依然として別の働きです。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "連続して初めて「層」になる",
+      "text": "解説ページでは、住宅全体のドラフトバリアを連続した気密層として説明しています。コンセント周りを密閉しても、隣に開いた配管シャフトがあれば、空気は密閉されていない経路を通ります。この記事では、どの穴を塞ぐべきかまでは列挙しません。"
+    }
+  ],
+  "related_articles": [
+    "what-does-a-vapor-retarder-do-that-an-air-barrier-does-not",
+    "why-does-insulation-not-replace-air-sealing",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "AIR-BARRIER-FUNCTION",
+  "locale": "ja",
+  "slug": "what-does-an-air-barrier-do-in-a-house",
+  "translation_of": "AIR-BARRIER-FUNCTION",
+  "topic_id": "heat-airflow"
+}
