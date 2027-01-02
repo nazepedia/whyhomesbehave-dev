@@ -1,0 +1,170 @@
+{
+  "robots": "inherit",
+  "seo_title": "気密性の高い住宅がシャワーや調理の水分を室内に保つ理由｜住宅現象研究室",
+  "meta_description": "高気密・高効率の住宅で、シャワーや調理による水分が室内に残りやすい理由と、屋外へ排気する換気との違いを説明します。",
+  "h1": "気密性の高い住宅は、なぜシャワーや調理の水分を室内に保つのか？",
+  "dek": "水分が外へ出るには経路が必要です。EPAは気密性の高い高効率住宅では、より多くの水分が室内に残ると説明しています。キッチンや浴室の換気扇、または短時間の窓開けを挙げていますが、万能の処方ではありません。",
+  "answer_first": "シャワー、煮沸、蒸し調理は室内に水蒸気を加えます。住宅の気密性が高いと、その水分は自然に漏れ出しにくくなります。EPAはそのため、気密性の高い高効率住宅ではより多くの水分が室内に残ると説明しています。気密性そのものが水を作るという意味ではありません。",
+  "claim_ids": [
+    "THKV-01",
+    "THKV-02",
+    "THKV-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "EPA-REMODEL-IAQ"
+  ],
+  "claims": [
+    {
+      "claim_id": "THKV-01",
+      "text": "長時間のシャワー、煮沸、蒸し調理は室内の水分を増やします。気密性の高い高効率住宅では、より多くの水分が室内に残ります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAは長時間のシャワーや煮沸・蒸し調理を余分な水分源として挙げ、気密性の高い高効率住宅では水分がより多く残ると述べています。",
+      "limitations": "どの程度の気密性を「高気密」とするかは定義していません。すべての気密住宅で湿度が高くなりすぎるという意味ではありません。"
+    },
+    {
+      "claim_id": "THKV-02",
+      "text": "キッチンと浴室の排気は水分を屋外へ出し、屋根裏へ排出しないようにします。乾燥機も屋外へ排気する必要があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAの住宅内湿気ページは浴室とキッチンの排気を屋外へ出し、屋根裏へ送らないよう明記しています。乾燥機についても屋外へ排気するよう述べています。",
+      "limitations": "これは排気先の原則であり、風量設計ではありません。既存のファンが実際に空気を屋外へ送っていることを保証するものでもありません。"
+    },
+    {
+      "claim_id": "THKV-03",
+      "text": "調理は多くの水分を発生させ、キッチンのレンジフードは燃焼生成物を直接屋外へ排出する必要があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPAの改修・室内空気質ページは、調理で多くの水分やにおいが生じるため換気が必要であり、レンジフードは燃焼生成物を捕集して屋外へ排出すべきだと述べています。",
+      "limitations": "ページは一般的なコンロに100 cfmという引用値も示していますが、それはこの主張の内容ではなく、すべてのキッチンに適用できる値でもありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "気密性の高い高効率住宅では、より多くの水分が室内に残ること、シャワーや調理時の蒸気が水分源となること、キッチン・浴室の排気と乾燥機は屋根裏ではなく屋外へ排気すべきこと。",
+      "limitations": "一般的なガイドです。キッチンや浴室の換気扇を時々運転することや短時間の窓開けを勧めていますが、時間を指定しておらず、屋外空気自体が湿っている場合も扱っていません。"
+    },
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2027-01-02",
+      "supports": "調理によって多くの水分が発生すること、レンジフードは燃焼生成物を直接屋外へ排出すべきこと。",
+      "limitations": "改修時の換気説明であり、既存レンジフードが本当に屋外へ排気しているかを検査するものではありません。大型ファンに補給空気が必要となる場合がある点は、別の箇所で扱われています。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "同じシャワーを浴び、同じ食事を作っても、隙間の多い古い住宅では水蒸気の一部が漏気とともに外へ出ることがあります。気密性の高い住宅では、その水分がより長く室内に残ります。水分を加えるのは日常の活動であり、気密性が変えるのは外へ出る速度です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-sources-are-ordinary",
+      "text": "水分は日常の活動によって加わる"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは、長時間のシャワー、煮沸や蒸し調理を、植物や室内干しとともに、窓に過剰な水分が現れる場合に考慮すべき発生源として挙げています。これらの活動は気密住宅でもそうでない住宅でも起こります。違いは、水蒸気が発生した後にどこへ移動するかです。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tightness-changes-the-exit",
+      "text": "気密性が変えるのは出口であり、水分源ではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "同じページは続けて、気密性の高い高効率住宅ではより多くの水分が室内に残ると述べています。そのため、キッチンや浴室の換気扇を時々運転したり、短時間窓を開けたりする必要がある場合があります。この文は気密化が間違いだとも、窓を開けることが常に正しいとも述べていません。意図しない漏気が減ったなら、水分には意図的な出口が必要だと指摘しています。"
+    },
+    {
+      "type": "source_note",
+      "text": "気密性の高い住宅に水分が残りやすいこと、シャワーや調理が水分源になることはEPAの住宅内湿気ページに記載されています。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-exit-has-to-be-outdoors",
+      "text": "排気先が屋根裏なら、水分は別の部屋へ移っただけ"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは浴室とキッチンの排気を屋外へ出し、屋根裏へ排出しないよう述べています。乾燥機も同様です。改修ガイドは、調理で多くの水分が発生し、レンジフードは燃焼生成物を直接屋外へ排気すべきだと説明しています。ファンの音がしていても、ダクトの終点が屋外にある証拠にはなりません。"
+    },
+    {
+      "type": "source_note",
+      "text": "浴室・キッチンや乾燥機の排気を屋根裏へ送らないこと、レンジフードを屋外へ排気することは、EPAの住宅内湿気ページと改修ガイドにそれぞれ記載されています。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME",
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "気密住宅で水分が残る場合と、外へ出る場合の違い。",
+      "headers": [
+        "状況",
+        "水分の移動",
+        "ここからは分からないこと"
+      ],
+      "rows": [
+        [
+          "シャワーや蒸し調理の後、住宅の気密性が高い",
+          "水蒸気が隙間から自然に出ていきにくい。",
+          "その住宅は気密にすべきではなかったということ。"
+        ],
+        [
+          "排気が屋外につながっている",
+          "ページは水分を外へ出す方法として説明している。",
+          "ファンの実際の風量が十分かどうか。"
+        ],
+        [
+          "排気が屋根裏や室内循環につながっている",
+          "水分は建物内に残り、場所が変わるだけ。",
+          "この事実だけで屋根裏が湿っていると断定すること。"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "窓を開けることが常に正解ではありません",
+      "text": "EPAは短時間の窓開けが必要になる場合があると述べるだけです。屋外の空気が暖かく湿っているなら、取り込む空気が室内より乾燥しているとは限りません。これは別の条件であり、気密住宅への例外的な説明だけでは解決できません。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-tight-house-stay-humid",
+    "why-should-a-range-hood-exhaust-to-the-outdoors",
+    "why-must-bath-and-kitchen-fans-not-dump-air-into-the-attic"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "content_id": "TIGHT-HOUSE-KEEPS-VAPOR",
+  "locale": "ja",
+  "slug": "why-does-a-tight-house-keep-shower-and-cooking-moisture-inside",
+  "translation_of": "TIGHT-HOUSE-KEEPS-VAPOR",
+  "topic_id": "moisture"
+}

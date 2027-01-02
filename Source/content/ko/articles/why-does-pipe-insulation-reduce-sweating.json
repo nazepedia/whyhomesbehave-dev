@@ -1,0 +1,191 @@
+{
+  "robots": "inherit",
+  "seo_title": "배관 단열로 '땀'을 줄일 수 있는 이유 | 주택 현상 연구실",
+  "meta_description": "미국 EPA는 냉수관에 단열재를 씌우도록 권합니다. 단열은 실내를 건조하게 만드는 것이 아니라 실내 공기가 이슬점 이하의 표면에 닿지 않도록 합니다.",
+  "h1": "배관 단열은 왜 결로를 줄일 수 있을까?",
+  "dek": "배관에 물방울이 맺히는 것은 관이 차갑기 때문입니다. 단열한다고 방이 건조해지는 것은 아닙니다. 실내 공기가 차가운 금속 표면에 닿지 않게 하는 것입니다.",
+  "answer_first": "미국 EPA는 냉수관에 단열재를 씌우는 일을 결로 방지에 도움이 되는 방법으로 제시합니다. 배관의 '땀'은 결로입니다. 실내 공기가 관 표면에서 이슬점까지 냉각되기 때문이며, 이슬점은 기상청이 정의하는 온도입니다. 단열은 실내 공기가 접하는 표면을 더 따뜻한 바깥쪽 표면으로 바꿉니다.",
+  "claim_ids": [
+    "PIP-01",
+    "PIP-02",
+    "PIP-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD",
+    "NWS-DEWPOINT"
+  ],
+  "claims": [
+    {
+      "claim_id": "PIP-01",
+      "text": "미국 EPA는 결로 방지에 도움이 되도록 냉수관에 단열재를 씌우라고 권합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "일반 안내서에 이렇게 적혀 있습니다.",
+      "limitations": "R값은 제시하지 않습니다."
+    },
+    {
+      "claim_id": "PIP-02",
+      "text": "공기가 접하는 표면을 이슬점보다 높게 유지하면 배관 결로가 멈춥니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "이슬점 이하의 온도에서 액체가 생긴다는 정의가 근거입니다.",
+      "limitations": "실제로 해당 표면 온도를 바꾸는 경우에만 단열이 도움이 됩니다."
+    },
+    {
+      "claim_id": "PIP-03",
+      "text": "배관을 단열해도 방 자체의 습도가 낮아지는 것은 아닙니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA는 습도를 낮추는 일과 배관 단열을 별개의 관리 방법으로 열거합니다.",
+      "limitations": "실내 공기가 더 건조해지면 단열하지 않은 배관에서도 결로가 멈출 수 있습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "실내 상대습도를 60% 미만, 이상적으로 30~50%로 유지하고, 젖은 곳은 24~48시간 안에 말리며, 창문·벽·배관의 결로를 닦고 수분원을 줄이도록 권합니다. 샤워할 때 욕실 팬이나 창문을 사용하고, 조리 시 환기하며, 건조기는 가능한 한 실외로 배기하고, 필요하면 냉방이나 제습기를 사용하도록 안내합니다. 냉수관 단열이 결로를 줄이는 데 도움이 되며 가능한 경우 공기 순환을 늘릴 수 있다고도 설명합니다.",
+      "limitations": "일반인을 위한 안내이며 주택 검사를 대신하지 않습니다. 얼룩이 누수로 생겼는지 판정하거나 의료 조언을 제공하지 않습니다."
+    },
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "미국 기상청은 이슬점을 기압이 일정할 때 공기를 상대습도 100%까지 냉각시키는 온도로 정의합니다. 이슬점이 높을수록 공기 중 수증기가 많습니다. 페이지 예시는 기온 30·이슬점 30일 때 상대습도 100%, 기온 80·이슬점 60일 때 상대습도 50%입니다. 후자는 이슬점이 더 높아 더 후텁지근하게 느껴집니다.",
+      "limitations": "이 페이지는 실외 체감을 다룹니다. 정의는 실내 공기에도 적용되지만 주택 검사 안내서는 아니며 예시의 수치도 실내 목표값이 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sweat",
+      "text": "배관의 '땀'은 결로다"
+    },
+    {
+      "type": "paragraph",
+      "text": "차가운 물은 관 표면을 습한 실내 공기의 이슬점 아래로 낮춥니다. 수증기는 금속 표면에서 액체가 되어 물방울로 떨어집니다. 이런 설명에 해당한다면 관 안에서 물이 새는 것은 아닐 수 있습니다. 기상청의 이슬점 정의가 이 과정을 설명합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "차가운 관에서 이슬점 때문에 생기는 물은 일반적인 결로입니다.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "wrap",
+      "text": "단열이 바꾸는 것"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA의 지침은 냉수관을 덮는 것입니다. 단열재의 바깥 표면은 노출된 금속보다 따뜻합니다. 차가움이 실내 공기로 전달되기 어려워지기 때문입니다. 바깥 표면이 이슬점보다 높게 유지되면 공기 중 수분이 그곳에서 액체로 변하지 않습니다. 틈, 끝부분의 노출, 젖어 버린 단열재가 있으면 이 원리는 제대로 작동하지 않을 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA는 배관 단열을 결로 방지 방법으로 제시합니다.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-dehu",
+      "text": "제습기가 아니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "방 안의 수증기 양은 그대로입니다. 여러 표면이 젖어 있다면 EPA의 습도 권고(60% 미만, 이상적으로 30~50%)도 여전히 중요합니다. 단열은 국소적인 조치입니다. 땀이 맺히는 배관이 많은 지하실에서는 공기의 이슬점도 살펴야 합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "습도 관리와 배관 단열은 서로 다른 조치입니다.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "install",
+      "text": "브랜드보다 연속적으로 덮는 것이 중요하다"
+    },
+    {
+      "type": "paragraph",
+      "text": "이 글은 두께나 제품을 지정하지 않습니다. 핵심은 차가운 표면에 실내 공기가 직접 닿지 않도록 덮는 것입니다. 느슨하게 감아 맨 구리관이 보이면 그 노출 부분에는 계속 물방울이 맺힙니다."
+    },
+    {
+      "type": "table",
+      "caption": "노출된 배관과 단열된 배관.",
+      "headers": [
+        "상태",
+        "공기가 접하는 표면",
+        "결과"
+      ],
+      "rows": [
+        [
+          "노출된 냉수관",
+          "이슬점보다 낮은 금속 표면",
+          "결로가 생긴다"
+        ],
+        [
+          "연속된 단열재",
+          "더 따뜻한 바깥 표면",
+          "표면이 충분히 따뜻하면 결로가 줄거나 생기지 않는다"
+        ],
+        [
+          "찢어진 부분이나 끝단 노출",
+          "금속 표면이 드러나 있다",
+          "노출 부위에 물방울이 맺힌다"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "손이 닿는 냉수관 전체를 굽은 부분까지 덮습니다.",
+        "압력이 걸린 상태로 물이 새는 관을 단열재로 가리지 마세요. 이는 결로와 다른 문제입니다.",
+        "바깥 표면이 여전히 젖으면 실내 습도를 낮춥니다.",
+        "물을 흡수해 젖은 단열재는 교체를 고려합니다."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "온수관은 다른 상황입니다",
+      "text": "이 글은 이슬점보다 낮은 차가운 표면을 다룹니다. 온수관은 이 이유로 땀이 맺히지 않습니다."
+    }
+  ],
+  "related_articles": [
+    "why-do-cold-water-pipes-sweat",
+    "why-do-cold-surfaces-collect-water-first",
+    "what-is-the-difference-between-humidity-and-dew-point"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "PIPE-INSULATION-SWEAT",
+  "locale": "ko",
+  "slug": "why-does-pipe-insulation-reduce-sweating",
+  "translation_of": "PIPE-INSULATION-SWEAT",
+  "topic_id": "condensation"
+}

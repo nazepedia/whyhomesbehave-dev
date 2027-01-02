@@ -1,0 +1,148 @@
+{
+  "robots": "inherit",
+  "seo_title": "屋根裏の貫通部から空気が断熱層を迂回する理由｜住宅現象研究室",
+  "meta_description": "電線、ダクト、照明器具、屋根裏への出入口などの開口部から空気が断熱材を迂回する仕組みと、天井面で経路を塞ぐ資料上の理由を説明します。",
+  "h1": "屋根裏の貫通部から、なぜ空気が断熱材を迂回するのか？",
+  "dek": "天井に断熱材が敷かれていても、電線、ダクト、屋根裏への出入口などの開口部を通れば、空気は断熱層を通らずに移動できます。エネルギー省の冊子は、このような隠れた通路を「バイパス」と呼んでいます。",
+  "answer_first": "最上階と屋根裏の間にある開口部が密封されていないと、室内の空気は電線、配管、照明器具、ダクト、屋根裏への出入口の周囲を通り、断熱層を迂回できます。2006年の冊子はこの隠れた通路を「バイパス」と呼び、通常は屋根裏の床面で密封すると説明しています。耐久性の高い屋根裏に関するガイドも、これらの箇所を点検するよう挙げています。",
+  "claim_ids": [
+    "ATPB-01",
+    "ATPB-02"
+  ],
+  "source_ids": [
+    "DOE-DURABLE-ATTICS",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "ATPB-01",
+      "text": "多くの住宅では最上階の天井と屋根裏の間の気密性が不十分です。ダクト、電線、配管、照明器具、屋根裏への出入口の周囲に隙間がないか確認します。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ],
+      "supports": "「Consumer Guide to Durable Attics」の気密処理手順が根拠です。",
+      "limitations": "この一覧は点検箇所を示すもので、すべての開口部から実際に漏気していることを証明するものではありません。ガイドは屋根裏への水分侵入の判断を住宅性能の専門業者に依頼することも勧めています。"
+    },
+    {
+      "claim_id": "ATPB-02",
+      "text": "バイパスとは、屋根裏や床下の空気が住宅とつながる、隠れた通路、プレナム、その他の空気空間です。冊子は通常、コーキング、硬質断熱ボード、吹付けフォームなどを使い、屋根裏の床面で密封すると述べています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "2006年の冊子によるバイパスの定義と、一般的な密封位置が根拠です。",
+      "limitations": "密封材は冊子に挙げられた例であり、この記事は施工手順ではありません。構造損傷がある場合は専門のエンジニアへ相談するよう冊子は求めています。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-DURABLE-ATTICS",
+      "title": "Consumer Guide to Durable Attics (DOE/EE-2466)",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guide",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Durable%20Attics_081221.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "最上階と屋根裏の間に気密不足がある住宅が多いこと、ダクト、電線、配管、照明器具、出入口周囲の隙間を点検すること。",
+      "limitations": "DOE/EE-2466の消費者向けガイドです。点検項目は気密試験の結果ではありません。"
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "バイパスの定義と、通常は屋根裏の床面で密封するという説明。",
+      "limitations": "2006年の冊子における定義と材料例であり、工法の許可や施工仕様ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "屋根裏の断熱材が持つ熱抵抗は、熱や空気が実際にその材料を通過するときに働きます。階下につながる穴が一つあれば、断熱材の脇に空気の通り道ができてしまいます。その通路を通る空気は、グラスウールの中を順番に通ってくれるわけではありません。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-guide-lists-the-holes",
+      "text": "ガイドが挙げているのは、天井を貫通する箇所"
+    },
+    {
+      "type": "paragraph",
+      "text": "耐久性の高い屋根裏に関するガイドは、多くの住宅で最上階と屋根裏の間の気密性が不足していると述べています。ダクト、電線、配管、照明器具、屋根裏への出入口の周囲にある隙間を確認するよう求めています。これらは天井面を貫通した部分の周囲に残る縁です。キッチン、浴室、乾燥機からの暖かく湿った空気がここまで来ると、その縁に沿って流れます。"
+    },
+    {
+      "type": "source_note",
+      "text": "貫通部の点検箇所は、エネルギー省の耐久屋根裏ガイドに列挙されています。",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "bypass-is-the-name-for-the-hidden-path",
+      "text": "冊子は隠れた通路を「バイパス」と呼ぶ"
+    },
+    {
+      "type": "paragraph",
+      "text": "2006年の冊子では、バイパスを、屋根裏や床下の空気が住宅内とつながる隠れた通路、プレナム、その他の空気空間と定義しています。これらの通路は通常、屋根裏の床面で密封すると説明しています。つまり、空気が断熱層のある面へ入り込むのを、その面で止めるということです。断熱材の上にもう一層かぶせて、空気が自然に止まることを期待するわけではありません。"
+    },
+    {
+      "type": "table",
+      "caption": "開口部と断熱層の関係。",
+      "headers": [
+        "場所",
+        "空気が通る可能性のある経路",
+        "そこからは断定できないこと"
+      ],
+      "rows": [
+        [
+          "電線、配管、照明器具の周囲",
+          "天井面の断熱材を迂回する。",
+          "その穴が現在必ず漏気しているとは限らない。"
+        ],
+        [
+          "屋根裏への出入口",
+          "点検口のふた自体が天井面の欠損になり得る。",
+          "出入口の断熱性能が十分だとは限らない。"
+        ],
+        [
+          "ダクトの貫通部",
+          "ダクト周囲の隙間が別の通路になる。",
+          "ダクト内部の風量は分からない。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "バイパスの定義と、通常は屋根裏の床面で密封するという説明は、2006年の冊子に記載されています。",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "点検リストは自分で発泡材を吹き付ける指示ではありません",
+      "text": "冊子はコーキングや吹付けフォームを例示していますが、構造上の安全性については専門家に委ねています。この記事は、空気が断熱材を通らずに移動できる理由を説明するものです。"
+    }
+  ],
+  "related_articles": [
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "why-does-heat-move-through-an-attic-floor",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "ATTIC-PENETRATION-BYPASS",
+  "locale": "ja",
+  "slug": "why-can-an-attic-penetration-let-air-bypass-insulation",
+  "translation_of": "ATTIC-PENETRATION-BYPASS",
+  "topic_id": "heat-airflow"
+}

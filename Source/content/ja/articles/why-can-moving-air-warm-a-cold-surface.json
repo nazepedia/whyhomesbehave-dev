@@ -1,0 +1,146 @@
+{
+  "robots": "inherit",
+  "seo_title": "空気の流れが冷たい表面を暖めることがある理由｜住宅現象研究室",
+  "meta_description": "室内の空気循環がどのように冷たい表面へ熱を運び、結露条件を変えるのかを説明します。これは水蒸気を屋外へ排出することとは別の働きです。",
+  "h1": "空気を動かすと、なぜ冷たい表面が暖まることがあるのか？",
+  "dek": "動かない空気は冷たい表面の近くに冷えた層をつくります。EPAは空気を循環させると熱が冷たい表面へ運ばれると説明しています。これは除湿ではなく、熱移動です。",
+  "answer_first": "部屋の中央にある暖かい空気が壁の隅やガラスまで届かなければ、それらの表面は反対側の低温にさらされたままです。EPAは空気の循環が冷たい表面へ熱を運ぶと説明し、ドアを開ける、ファンを使う、家具を壁際から離すことを循環を増やす例に挙げています。移動するのは熱であり、空気中から水分を取り除くことではありません。",
+  "claim_ids": [
+    "MAWS-01",
+    "MAWS-02",
+    "MAWS-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "EPA-MOLD-GUIDE-CH2",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "MAWS-01",
+      "text": "EPAは、空気を循環させると冷たい表面へ熱が運ばれると述べています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "住宅内湿気のページで、ドアを開けること、ファン、家具を移動することを挙げた箇所に、この結果が記載されています。",
+      "limitations": "風速や表面温度の上昇量は示されていません。どのファンでも結露をなくせるという意味ではありません。"
+    },
+    {
+      "claim_id": "MAWS-02",
+      "text": "空気循環を増やすことは、断熱と並んで表面温度を高める方法の一つとして挙げられています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ],
+      "supports": "EPAの防除ガイドにある結露防止の説明が根拠です。",
+      "limitations": "学校や商業建築の文脈であり、住宅用ファンの仕様を定めるものではありません。"
+    },
+    {
+      "claim_id": "MAWS-03",
+      "text": "水分を減らすことと表面温度を上げることは、結露を防ぐための異なる二つの方向です。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "教材は両者を並列に扱い、空気循環を除湿とは説明していません。",
+      "limitations": "ファンが屋外の湿った空気を同時に運び込む可能性については扱っていません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "空気循環は熱を冷たい表面へ運びます。ファン、壁際の家具を移動すること、冷えたクローゼットの扉を開けることが循環を増やす例として挙げられています。",
+      "limitations": "性能データはありません。ファンが水分を屋外へ排出するという意味ではありません。"
+    },
+    {
+      "source_id": "EPA-MOLD-GUIDE-CH2",
+      "title": "Mold Remediation in Schools and Commercial Buildings Guide: Chapter 2",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage (based on EPA 402-K-01-001, reprinted September 2008)",
+      "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-2",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "空気循環を増やすことは表面温度を高める方法の一つです。",
+      "limitations": "住宅用設備の規格ではありません。"
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "結露を防ぐ方向は、相対湿度を下げること、または表面温度を上げることの二つに分かれています。",
+      "limitations": "空気循環を除湿と同一視していません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "濡れた窓に風を当てると、水が少なくなることがあります。しかし、それは風が水蒸気を窓の外へ吹き飛ばしたからとは限りません。暖かい室内空気が再びガラスに触れると、その空気からガラスへ熱が移り、表面温度が上がります。表面が露点を上回れば、新たな結露は起こりにくくなります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-page-says-heat-not-drying",
+      "text": "ページが説明しているのは乾燥ではなく、熱の移動"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAの説明は「空気の循環が冷たい表面へ熱を運ぶ」というものです。循環を増やす方法として、ドアを開ける、ファンを使う、家具を壁際から離すことを挙げています。学校・商業建築向けの防除ガイドも、空気循環を増やすことと断熱を並べ、どちらも表面温度を上げる方法としています。家庭用の循環ファンを除湿機として説明している資料はありません。"
+    },
+    {
+      "type": "source_note",
+      "text": "「循環が冷たい表面へ熱を運ぶ」という説明はEPAの住宅向けページにあり、表面温度を高める方法として循環を挙げる説明は防除ガイドにあります。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME",
+        "EPA-MOLD-GUIDE-CH2"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "keep-the-two-directions-apart",
+      "text": "熱を運ぶことと水分を取り除くことは別の働き"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Techは結露防止を、相対湿度を下げること、または表面温度を上げることに分けています。室内の空気を動かすことが直接作用するのは後者です。もしファンが浴室の湿った空気をより冷たい部屋へ運べば、水蒸気が増えて露点が上がり、前者の条件はかえって悪化することもあります。資料は差し引きの効果を保証していません。"
+    },
+    {
+      "type": "source_note",
+      "text": "結露防止の二つの方向は、相対湿度を下げること、または表面温度を上げることです。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "室内循環ファンを屋外排気の代わりにしない",
+      "text": "水分を住宅の外へ出すには、屋外へつながる排気ダクトが必要です。室内の空気を循環させるだけでは水分は外へ出ません。循環が変えるのは、表面を暖められるかどうかです。"
+    }
+  ],
+  "related_articles": [
+    "why-does-still-air-near-a-cold-wall-stay-wet",
+    "why-can-a-closed-closet-stay-colder-than-the-room",
+    "why-does-a-bathroom-fan-clear-a-fogged-mirror"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "heat-airflow"
+  ],
+  "content_id": "MOVING-AIR-WARMS-SURFACE",
+  "locale": "ja",
+  "slug": "why-can-moving-air-warm-a-cold-surface",
+  "translation_of": "MOVING-AIR-WARMS-SURFACE",
+  "topic_id": "condensation"
+}

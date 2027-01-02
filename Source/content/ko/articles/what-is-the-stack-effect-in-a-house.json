@@ -1,0 +1,185 @@
+{
+  "robots": "inherit",
+  "seo_title": "주택의 굴뚝 효과란 무엇인가? | 주택 현상 연구실",
+  "meta_description": "난방 중인 주택은 굴뚝처럼 작동해 위쪽으로 공기가 나가고 아래쪽으로 들어올 수 있습니다. 건물이 높을수록, 실외가 추울수록 더 강해집니다.",
+  "h1": "주택의 굴뚝 효과란 무엇일까?",
+  "dek": "이름 그대로 굴뚝과 비슷한 움직임입니다. 따뜻한 공기는 위쪽 개구부로 올라가고 실외 공기는 낮은 위치에서 들어옵니다.",
+  "answer_first": "Building Science Corporation에 따르면 '굴뚝 효과'라는 이름은 실제 굴뚝의 작동 방식에서 왔습니다. 난방된 건물에서는 공기가 위쪽으로 빠져나가고 아래쪽으로 들어오는 경향이 있습니다. 건물이 높고 실외가 추울수록 흐름이 강해집니다. 천장에는 다락 점검구, 환풍기, 매립등, 전기 박스, 덕트처럼 위쪽 경로에 놓인 개구부가 많습니다. Building America Solution Center는 이를 연속된 기밀층의 일부로 밀봉하라고 설명합니다. 이런 구멍을 막아도 부력 자체가 사라지는 것은 아니며 공기가 지나던 구멍을 닫는 것입니다.",
+  "claim_ids": [
+    "STK-01",
+    "STK-02",
+    "STK-03"
+  ],
+  "source_ids": [
+    "BSC-STACK",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "STK-01",
+      "text": "굴뚝 효과로 난방된 건물은 위쪽으로 공기가 나가고 아래쪽으로 들어옵니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BSC-STACK"
+      ],
+      "supports": "BSC는 굴뚝과 비슷한 흐름, 건물 높이와 실외 추위의 역할을 설명합니다.",
+      "limitations": "강도는 누기 위치에도 좌우됩니다. 이 글은 특정 주택을 검사한 결과가 아닙니다."
+    },
+    {
+      "claim_id": "STK-02",
+      "text": "점검구, 환풍기, 조명기구, 덕트 주변 천장 개구부는 연속된 기밀층으로 막아야 하는 곳입니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "Building America Solution Center가 이 밀봉 위치들을 열거합니다.",
+      "limitations": "이 안내서는 각 주택에서 어떤 구멍이 가장 중요한지 순위를 매기지 않습니다."
+    },
+    {
+      "claim_id": "STK-03",
+      "text": "이 천장 개구부들은 굴뚝 효과의 공기 배출 쪽에 위치합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-STACK",
+        "BASC-ATTIC"
+      ],
+      "supports": "BSC는 배출 위치를 건물 상부로 설명하고 BASC는 해당 구멍들을 천장에 있는 것으로 열거합니다.",
+      "limitations": "이를 밀봉하면 하나의 경로가 줄어들 뿐입니다. 부력이나 모든 외풍이 사라지는 것은 아닙니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BSC-STACK",
+      "title": "BSI-075: How Do Buildings Stack Up?",
+      "publisher": "Building Science Corporation",
+      "source_type": "Building-science article",
+      "url": "https://buildingscience.com/documents/insights/bsi-075-how-do-buildings-stack-up",
+      "published_at": "2014-02-14",
+      "accessed_at": "2027-01-02",
+      "supports": "Building Science Corporation은 굴뚝 효과라는 이름이 실제 굴뚝에서 유래했다고 설명합니다. 난방된 건물은 굴뚝처럼 작동하며 건물이 높고 실외가 추울수록 효과가 강해집니다. 난방된 건물에서 공기는 위쪽으로 나가고 아래쪽으로 들어오는 경향이 있습니다.",
+      "limitations": "효과의 강도는 높이, 실내외 온도 차, 누기 위치에 따라 달라집니다. 이 글은 특정 주택에서 측정한 결과가 아닙니다."
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "Building America Solution Center는 통기식 다락의 천장 기밀층을 연속적으로 만들고 단열재와 완전히 맞닿게 하라고 설명합니다. 점검구, 환풍기, 매립등, 전기 박스, 덕트 개구부를 밀봉하라고 열거합니다. 통기 서까래 사이에는 통로를 유지하는 배플이 필요합니다. 단열재 매트가 빈틈없이 깔리지 않아 들보가 노출되는 것은 열교의 한 사례입니다. 찢어지기 쉬운 크래프트 종이 등을 기밀층으로 취급해서는 안 됩니다.",
+      "limitations": "필요한 단열 수준은 기후와 적용 규정에 따라 다릅니다. 이 안내서는 모든 주택에 공통으로 적용되는 단일 R값을 제시하지 않습니다. 대상은 통기식 다락 천장이지 지붕판 안쪽 단열이 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "chimney",
+      "text": "굴뚝이라는 이름은 움직임이 굴뚝과 비슷하기 때문이다"
+    },
+    {
+      "type": "paragraph",
+      "text": "굴뚝이 작동하는 이유는 안의 따뜻한 기체가 바깥의 차가운 공기보다 가벼워 위로 올라가고 아래쪽에서 보충 공기를 끌어들이기 때문입니다. BSC는 이 원리를 난방된 건물 전체에 적용합니다. 벽난로가 있어야 하는 것은 아닙니다. 누기가 있는 따뜻한 공기의 수직 경로가 있으면 흐름은 위쪽으로 나가고 낮은 위치에서 들어오는 경향을 보입니다."
+    },
+    {
+      "type": "source_note",
+      "text": "BSC가 강화 요인으로 지목한 것은 건물 높이와 실외의 추위입니다.",
+      "source_ids": [
+        "BSC-STACK"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "direction",
+      "text": "위쪽으로 나가고 아래쪽으로 들어온다"
+    },
+    {
+      "type": "paragraph",
+      "text": "흐름 방향을 알면 주택에서 느끼는 문제를 설명하기 쉽습니다. 위층과 다락에서는 공기가 빠져나갑니다. 지하실, 바닥 아래 공간, 낮은 벽의 틈에서는 공기가 들어옵니다. 추운 날에는 창문을 열지 않아도 들어오는 공기가 외풍처럼 느껴질 수 있습니다. BSC는 이러한 경향을 설명할 뿐 특정 복도의 공기 흐름을 측정한 것은 아닙니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ceiling-holes",
+      "text": "천장은 굴뚝의 꼭대기에 해당한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "Building America의 통기식 다락 안내서는 천장 기밀층을 연속적으로 만들고 단열재와 완전히 접촉시키라고 설명합니다. 점검구, 환풍기, 매립등, 전기 박스, 덕트 개구부를 밀봉하라고 합니다. 이런 구멍들은 건물 높은 위치에 있으며 굴뚝 효과에서 공기가 빠져나가기 쉬운 출구입니다. 찢어지기 쉬운 크래프트 종이는 기밀층이 아니므로 푹신한 단열재만으로 굴뚝의 뚜껑이 자동으로 만들어지지는 않습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "천장을 밀봉하면 사용할 수 있는 출구가 달라진다.",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "limits",
+      "text": "위쪽을 막아도 해결되지 않는 것"
+    },
+    {
+      "type": "paragraph",
+      "text": "주택이 실외보다 따뜻하고 공기 경로가 남아 있는 한 부력은 계속 작용합니다. 가장 큰 천장 구멍을 막으면 출구 일부를 줄일 수 있습니다. 그러나 모든 외풍이 멈춘다고 입증하는 것은 아니며 단열재의 R값을 정하는 것도 아닙니다. 다락 안내서는 통기식 다락 천장과 지붕판 안쪽 단열을 혼동하지 말라고 합니다. 굴뚝 효과를 이유로 처마 밑 통기구를 막아서는 안 됩니다."
+    },
+    {
+      "type": "table",
+      "caption": "난방된 주택에서의 굴뚝 효과.",
+      "headers": [
+        "요소",
+        "자료가 설명하는 내용",
+        "자료가 제시하지 않는 것"
+      ],
+      "rows": [
+        [
+          "구동력",
+          "따뜻한 공기는 높은 곳으로 나가고 실외 공기는 낮은 곳으로 들어온다.",
+          "팬 회전 속도나 압력 수치."
+        ],
+        [
+          "강해지는 조건",
+          "건물이 높고 실외가 추울수록 강해진다.",
+          "바람의 영향. 해당 자료는 정량화하지 않는다."
+        ],
+        [
+          "천장",
+          "높은 위치의 구멍은 밀봉해야 할 출구다.",
+          "단일 R값."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "먼저 주택의 높은 위치에 있는 큰 구멍을 찾습니다. 점검구, 환풍기, 조명기구, 덕트 등입니다.",
+        "단열재를 기밀층으로 취급하지 마세요.",
+        "가장 추운 날에는 효과가 강해질 수 있다고 예상합니다.",
+        "굴뚝 효과를 막는다는 이유로 다락 통기구를 막지 마세요."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "특정 주택의 누기 시험 결과가 아닙니다",
+      "text": "이것은 블로어 도어 시험 결과가 아닙니다. BSC가 설명하는 것은 공기의 흐름 방향입니다. 주택의 누기량이나 기밀 목표는 제시되지 않았습니다."
+    }
+  ],
+  "related_articles": [
+    "why-is-the-upstairs-hotter-than-downstairs",
+    "why-does-a-house-feel-drafty-in-winter",
+    "how-can-air-leaks-carry-moisture-into-an-attic"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "STACK-EFFECT-HOUSE",
+  "locale": "ko",
+  "slug": "what-is-the-stack-effect-in-a-house",
+  "translation_of": "STACK-EFFECT-HOUSE",
+  "topic_id": "heat-airflow"
+}

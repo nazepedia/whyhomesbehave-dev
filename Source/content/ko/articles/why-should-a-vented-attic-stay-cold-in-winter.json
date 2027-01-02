@@ -1,0 +1,185 @@
+{
+  "robots": "inherit",
+  "seo_title": "통기식 다락이 겨울에 차갑게 유지되어야 하는 이유 | 주택 현상 연구실",
+  "meta_description": "ENERGY STAR는 겨울철 공기 흐름이 통기식 다락을 차갑게 유지해 아이스댐 가능성을 낮춘다고 설명합니다. 열은 천장 단열재 아래에 머물러야 합니다.",
+  "h1": "통기식 다락은 왜 겨울에 차갑게 유지되어야 할까?",
+  "dek": "차가운 다락은 천장 구조가 제 역할을 하고 있다는 뜻입니다. 통기구를 막거나 실내 공기를 새게 해 다락을 따뜻하게 만드는 것은 목표가 아닙니다.",
+  "answer_first": "ENERGY STAR는 겨울에 통기식 다락으로 공기가 흐르면 다락을 차갑게 유지하고 아이스댐 가능성을 낮출 수 있다고 설명합니다. 단열과 기밀 처리는 아래 방의 열과 습한 공기가 다락으로 들어가는 것을 막습니다. Building America 안내서는 천장 기밀층을 연속되게 만들고 단열재와 밀착시키며 배플로 통기 경로를 확보하라고 합니다. 따뜻한 통기식 다락은 보통 실내 열이 그곳으로 빠져나가고 있음을 나타냅니다. 이는 비통기식 다락의 시공 설명서가 아니며 통기구를 닫으라는 지시도 아닙니다.",
+  "claim_ids": [
+    "CAW-01",
+    "CAW-02",
+    "CAW-03"
+  ],
+  "source_ids": [
+    "ESTAR-ATTIC",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "CAW-01",
+      "text": "겨울철 공기 흐름은 통기식 다락을 차갑게 유지하고 아이스댐 위험을 줄이기 위한 목적입니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR는 겨울철 통기의 목적이라고 명시합니다.",
+      "limitations": "통기가 있으면 아이스댐이 반드시 사라진다는 보장은 아닙니다."
+    },
+    {
+      "claim_id": "CAW-02",
+      "text": "연속된 천장 기밀층과 열린 배플은 실내 공기와 다락 통기를 분리합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "Building America 안내서는 천장 틈을 밀봉하면서 다락 통기 경로를 확보하라고 요구합니다.",
+      "limitations": "모든 다락 유형에 적용되는 내용은 아닙니다."
+    },
+    {
+      "claim_id": "CAW-03",
+      "text": "겨울에 따뜻한 통기식 다락은 실내 열이 다락으로 도달하고 있다는 신호일 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR는 열과 습한 실내 공기를 단열과 기밀로 막아야 한다고 설명합니다.",
+      "limitations": "일사나 장비가 다락을 데울 수도 있으며 해당 페이지는 모든 열원을 열거하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-ATTIC",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "겨울철 공기 흐름은 통기식 다락을 차갑게 유지하고 아이스댐 위험을 낮춥니다. 단열과 기밀 처리는 실내 열과 습한 공기가 다락으로 들어가지 않도록 합니다. 여름에는 통기가 과열된 공기와 수분을 배출할 수도 있다고 설명합니다. 처마 밑 흡기구를 단열재로 막지 말라고 주의를 줍니다.",
+      "limitations": "일반적인 통기식 다락 안내입니다. 비통기식 또는 실내 환경으로 조절되는 다락에는 그대로 적용할 수 없습니다."
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "통기식 다락의 천장 기밀층을 연속적으로 만들고 단열재와 완전히 접촉시켜야 합니다. 점검구, 팬, 매립등, 전기 박스, 덕트 주변 틈을 밀봉하고 배플로 서까래 사이의 통기 경로를 확보합니다.",
+      "limitations": "기후와 규정에 따라 필요한 R값은 달라지며 공통된 단일 값은 없습니다. 대상은 통기식 다락의 천장이지 지붕판 안쪽이 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-on-purpose",
+      "text": "차가운 것은 겨울철에 의도된 결과다"
+    },
+    {
+      "type": "paragraph",
+      "text": "통기식 다락은 겨울에 차갑게 유지되는 것이 보통입니다. 지붕면은 실외 온도에 가까워집니다. 그러면 지붕 위 눈이 녹기 어려워져 아이스댐 가능성이 낮아집니다. 실내의 열은 천장 단열재 아래에 머물러야 합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "降低冰壩可能的是冷閣樓，不是被加熱的閣樓。",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-heat",
+      "text": "열은 천장 아래에 머물러야 한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "단열재는 열의 이동을 늦추고 기밀 처리는 따뜻하고 습한 실내 공기가 다락으로 새는 것을 막습니다. 이것이 작동하지 않으면 다락이 따뜻해집니다. 지붕의 일부 눈만 녹거나 점검구 주변이 따뜻하다면 실내 열이 위로 빠져나가는 것일 수 있습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "keep-the-channel",
+      "text": "통기 경로는 열린 상태로 유지해야 한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "배플은 겨울철 통기 경로가 단열재로 막히지 않게 합니다. 실외 공기는 다락을 통과하고 실내 공기는 천장에서 차단되어야 합니다. 처마 밑 흡기구를 막아서는 안 됩니다."
+    },
+    {
+      "type": "source_note",
+      "text": "擋板保護通道。它們不是額外的隔熱。",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "unvented",
+      "text": "이 방식을 비통기식 다락에 그대로 적용하지 말 것"
+    },
+    {
+      "type": "paragraph",
+      "text": "비통기식 다락은 지붕판 아래를 단열해 다락을 건물의 열·공기 경계 안에 포함하는 설계일 수 있습니다. 그런 곳에 통기구를 만들면 다른 설계가 됩니다. 집이 어느 방식인지 모른다면 단열재가 천장면에 있는지 지붕판 아래에 있는지 확인합니다."
+    },
+    {
+      "type": "table",
+      "caption": "겨울철 통기식 다락.",
+      "headers": [
+        "상태",
+        "정상적인 설계와 맞는가",
+        "피해야 할 오해"
+      ],
+      "rows": [
+        [
+          "다락이 실외와 비슷한 온도로 차갑다",
+          "천장 단열과 기밀이 작동하고 있을 수 있다.",
+          "차갑기 때문에 통기구를 막는다."
+        ],
+        [
+          "따뜻한 다락이나 눈이 녹은 부분",
+          "실내 열이 빠져나가고 있을 수 있다.",
+          "처마 밑 흡기구를 막는다."
+        ],
+        [
+          "단열재가 처마 통기 경로를 막는다",
+          "통기 경로가 사라진다.",
+          "단열재를 더 채울수록 좋다."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "천장 단열재가 연속되어 있고 장선이나 주변에 틈이 남지 않았는지 확인합니다.",
+        "점검구, 팬, 매립등, 배선 박스, 덕트 주변의 천장 개구부를 확인합니다.",
+        "처마 쪽 배플과 통기 경로가 막히지 않았는지 확인합니다.",
+        "통기식 다락의 환기구를 닫아 따뜻하게 만들려고 하지 마세요."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "차가운 다락, 따뜻한 방",
+      "text": "목표는 차가운 다락과 따뜻한 실내입니다. 겨울에 침실까지 차갑게 만드는 것이 아닙니다."
+    }
+  ],
+  "related_articles": [
+    "why-blocked-soffit-vents-cause-trouble",
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "can-adding-insulation-make-moisture-problems-worse"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "COLD-ATTIC-WINTER",
+  "locale": "ko",
+  "slug": "why-should-a-vented-attic-stay-cold-in-winter",
+  "translation_of": "COLD-ATTIC-WINTER",
+  "topic_id": "heat-airflow"
+}

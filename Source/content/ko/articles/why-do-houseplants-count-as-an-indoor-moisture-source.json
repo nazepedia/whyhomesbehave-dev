@@ -1,0 +1,143 @@
+{
+  "robots": "inherit",
+  "seo_title": "실내 식물도 실내 수분 발생원으로 보는 이유 | 주택 현상 연구실",
+  "meta_description": "미국 EPA는 실내 식물을 과도한 수분의 잠재적 발생원 중 하나로 열거합니다. 이는 수증기를 더할 수 있다는 뜻이지, 수분량을 계산하거나 특정 주택의 습기 원인으로 단정할 근거는 아닙니다.",
+  "h1": "실내 식물도 수분 발생원에 포함되는 이유는 무엇일까?",
+  "dek": "EPA는 식물을 장시간 샤워, 조리 중 발생하는 수증기, 실내 빨래 건조와 함께 과도한 수분 발생원 목록에 올립니다. 다만 화분별 수분량이나 중요도 순위를 제시하지는 않습니다.",
+  "answer_first": "식물은 일부 수분을 실내 공기로 내보냅니다. 따라서 EPA는 창문이나 다른 차가운 표면에 과도한 수분이 나타날 때 식물도 함께 고려할 수 있는 발생원으로 분류합니다. 이는 식물이 수증기에 기여할 수 있다는 의미이며, 특정 주택의 습기 문제를 일으키는 주된 원인이라는 뜻은 아닙니다.",
+  "claim_ids": [
+    "PLNT-01",
+    "PLNT-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "PLNT-01",
+      "text": "가습기 설정이 지나치게 높은 경우뿐 아니라 장시간 샤워, 장시간 물 사용, 끓이거나 찌는 조리, 식물, 실내 빨래 건조도 과도한 수분의 발생원이 될 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA는 '창문에 물기가 생기는 경우' 항목에서 이러한 발생원을 열거합니다.",
+      "limitations": "여러 항목을 나열한 목록일 뿐 각 발생원의 수분량을 제시하지 않습니다. 모든 화분이 결로를 일으킨다고도 말하지 않습니다."
+    },
+    {
+      "claim_id": "PLNT-02",
+      "text": "공기가 보유할 수 있는 수분량은 온도에 따라 달라집니다. 온도가 내려가면 보유량도 줄어들어 차가운 표면에 물이 맺힐 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "같은 EPA 페이지는 온도와 차가운 표면을 통해 창문 안쪽에 물이 생기는 이유를 설명합니다.",
+      "limitations": "식물이 더하는 것은 수증기일 가능성이며, 결로 여부는 표면 온도에도 달려 있습니다. 해당 페이지는 식물에 특화된 이슬점을 제시하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "식물을 샤워, 조리 수증기, 실내 빨래 건조와 함께 과도한 수분의 잠재적 발생원으로 들고, 공기가 차가워지면 보유 가능한 수분량이 줄어 차가운 표면에 결로가 생기는 원리를 설명합니다.",
+      "limitations": "식물의 종류, 화분 수, 물 주기 빈도에 관한 데이터는 없습니다. 이 페이지를 근거로 특정 식물이 주택 전체의 습도를 특정 수준 이상으로 높였다고 입증할 수 없습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "식물이 자라려면 물의 일부를 공기 중으로 돌려보내야 합니다. 문제는 식물이 '비위생적'이라는 데 있지 않습니다. 이 수증기가 다른 발생원의 수분과 더해진 뒤 실내에서 가장 차가운 표면과 만나게 되는 것이 핵심입니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-plants-appear-in-the-guidance",
+      "text": "과도한 수분 목록에 포함되지만 순위표는 아니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 창문에 물이 생기는 이유를 설명하면서 가습기를 지나치게 높게 설정하면 창문과 다른 차가운 표면에 과도한 수분이 모일 수 있다고 씁니다. 이와 함께 장시간 샤워, 장시간 물 사용, 끓이거나 찌는 조리, 식물, 실내 빨래 건조도 과도한 수분의 발생원이 될 수 있다고 설명합니다. 이 문장에서 식물은 다른 항목과 나란히 제시됩니다."
+    },
+    {
+      "type": "source_note",
+      "text": "식물이 과도한 수분의 발생원으로 열거된 내용은 EPA의 주택 습기 안내 페이지에서 창문 수분을 설명하는 부분에 나옵니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vapor-still-needs-a-cold-surface",
+      "text": "발생원이 있다고 해서 반드시 물이 눈에 보이는 것은 아니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "같은 페이지는 먼저 물리적 조건을 설명합니다. 온도가 내려가면 공기가 보유할 수 있는 수분량도 줄어들기 때문에 추운 날에는 차가운 표면에 물이 맺힙니다. 식물이 수증기를 늘리면 이슬점이 올라갈 가능성은 있지만, 유리나 벽 모서리가 충분히 차가운지는 별개의 조건입니다. 물이 보이지 않는다고 해서 식물이 수증기를 더하지 않았다는 뜻은 아닙니다."
+    },
+    {
+      "type": "table",
+      "caption": "목록에 든 각 발생원으로 말할 수 있는 것과 말할 수 없는 것.",
+      "headers": [
+        "EPA가 열거한 항목",
+        "자료가 뒷받침하는 이해",
+        "자료만으로 결론낼 수 없는 것"
+      ],
+      "rows": [
+        [
+          "식물",
+          "실내 수증기의 한 발생원이 될 수 있다.",
+          "화분의 적정 수나 샤워보다 중요한지는 계산할 수 없다."
+        ],
+        [
+          "장시간 샤워, 조리 수증기, 실내 빨래 건조",
+          "모두 과도한 수분의 잠재적 발생원으로 열거된다.",
+          "관찰 없이 특정 항목을 원인으로 지목할 수 없다."
+        ],
+        [
+          "가습기 설정이 지나치게 높은 경우",
+          "차가운 표면에 과도한 수분이 모이는 현상을 가습 설정이 너무 높다는 신호로 본다.",
+          "식물이 있다는 이유만으로 가습기를 철거해야 한다는 결론은 나오지 않는다."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-a-careful-reading-keeps-separate",
+      "text": "문장 속에 '가능성'을 남겨 두기"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "'집에 식물이 있으니 습도가 높다.' 목록은 이런 인과관계를 정량화하지 않습니다.",
+        "'식물을 치우면 결로가 멈춘다.' 차가운 표면, 다른 수증기원, 환기 조건은 그대로 남습니다.",
+        "'페이지가 실내 식물을 반대한다.' 그렇지 않습니다. 식물을 수분 발생원에서 제외하지 않았을 뿐입니다."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "물 주기나 원예에 관한 조언이 아닙니다",
+      "text": "이 글은 어떤 식물이 증산을 더 많이 하는지 다루지 않으며 식물을 없애라고 권하지도 않습니다. 그런 비교에는 실측이 필요하고 EPA 페이지에는 그 자료가 없습니다."
+    }
+  ],
+  "related_articles": [
+    "how-do-everyday-activities-add-water-vapor",
+    "why-does-drying-laundry-indoors-raise-humidity",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "PLANTS-INDOOR-MOISTURE",
+  "locale": "ko",
+  "slug": "why-do-houseplants-count-as-an-indoor-moisture-source",
+  "translation_of": "PLANTS-INDOOR-MOISTURE",
+  "topic_id": "moisture"
+}

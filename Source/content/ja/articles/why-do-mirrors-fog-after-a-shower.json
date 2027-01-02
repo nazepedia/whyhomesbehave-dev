@@ -1,0 +1,209 @@
+{
+  "robots": "inherit",
+  "seo_title": "シャワーの後に鏡が曇る理由｜住宅現象研究室",
+  "meta_description": "シャワーから出た暖かく湿った空気が、冷たい鏡に触れると水滴になります。浴室の排気ファンはその水分を屋外へ出す役割を担います。",
+  "h1": "シャワーの後、なぜ鏡が曇るのか？",
+  "dek": "曇りは薄い結露の膜です。シャワーは空気に水分を加え、鏡はその空気が露点まで冷やされる表面になります。",
+  "answer_first": "シャワーは暖かく湿った空気を浴室に加え、鏡の表面がその空気の露点より低ければ水滴が付きます。ENERGY STARはシャワーの湿気が室内湿度を高め、カビにつながる可能性があると説明しています。EPAはシャワー中に浴室ファンを使うか窓を開けるよう勧めています。鏡を拭くだけでは水蒸気は屋外へ出ません。",
+  "claim_ids": [
+    "MIR-01",
+    "MIR-02",
+    "MIR-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD",
+    "ESTAR-IAQ",
+    "NWS-DEWPOINT"
+  ],
+  "claims": [
+    {
+      "claim_id": "MIR-01",
+      "text": "シャワーから出る暖かく湿った空気は室内湿度を高め、カビの発生につながる可能性があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ],
+      "supports": "ENERGY STARの認証住宅ガイドは、浴室の換気を屋外へ排気するよう説明しています。",
+      "limitations": "これは認証住宅の設備ガイドであり、すべての既存住宅に同じファンがあるという意味ではありません。"
+    },
+    {
+      "claim_id": "MIR-02",
+      "text": "鏡の表面が湿った空気の露点より冷たいと、鏡に水が凝結します。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "米国気象局の露点定義に基づきます。",
+      "limitations": "この定義は鏡だけに限りません。タイルや窓など別の冷たい表面でも結露します。"
+    },
+    {
+      "claim_id": "MIR-03",
+      "text": "シャワー中に浴室ファンを使うか窓を開けることで、水分を減らすようEPAは勧めています。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPAはシャワー中の換気を水分源対策として挙げています。",
+      "limitations": "ページは個別ファンの風量やダクトの性能を測定していません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "室内相対湿度を60%未満、理想的には30～50%に保ち、濡れた表面を乾かして水分源を減らすよう勧めています。シャワー中は浴室ファンまたは窓を使うことも挙げています。",
+      "limitations": "一般向けの湿気管理ガイドで、特定の浴室ファンの風量やダクト性能を検証していません。"
+    },
+    {
+      "source_id": "ESTAR-IAQ",
+      "title": "Indoor Air Quality Features",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/newhomes/features-benefits/indoor-air-quality-features",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "暖かく湿ったシャワーの空気は室内湿度を高め、カビの原因となる可能性があります。認証住宅の浴室ファンは湿気を屋外へ排気します。",
+      "limitations": "認証住宅の設計説明であり、既存住宅のファンが実際に屋外へ排気しているかは示しません。"
+    },
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "露点は、気圧一定のもとで空気を相対湿度100%まで冷却したときの温度です。",
+      "limitations": "屋外気象の説明ですが、定義は室内の鏡やタイルにも当てはまります。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "burst",
+      "text": "シャワーは水分を浴室へ加える"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STARは、シャワーから出る暖かく湿った空気が室内湿度を高め、カビにつながる可能性があると説明しています。認証住宅では、浴室ファンがその湿気を屋外へ排出します。"
+    },
+    {
+      "type": "source_note",
+      "text": "ENERGY STAR 把淋浴濕度和浴室外排連在一起。",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mirror",
+      "text": "鏡は結露が見える場所"
+    },
+    {
+      "type": "paragraph",
+      "text": "曇りは鏡の表面にできた薄い水膜です。米国気象局の定義では、空気が露点まで冷えると飽和し、水蒸気が液体になります。鏡がその空気より冷たければ、水は鏡に付きます。鏡だけの現象ではなく、タイルや窓にも同じことが起こります。"
+    },
+    {
+      "type": "source_note",
+      "text": "露點解釋這層膜；鏡子不是特殊的水源。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "fan",
+      "text": "ファンは水分源を減らす"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAはシャワー中に浴室ファンを使うか窓を開けるよう勧めています。これは水蒸気を浴室から運び出すためです。鏡を拭くことは液体の水を取り除くだけで、空気中の水蒸気はそのまま残ります。"
+    },
+    {
+      "type": "source_note",
+      "text": "美國環保署點名淋浴時的風扇或開窗。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "after",
+      "text": "シャワー後も曇りが続く場合"
+    },
+    {
+      "type": "paragraph",
+      "text": "曇りが長く残る場合、ファンの能力不足、運転時間、ダクトが屋外へつながっているかなどが関係する可能性があります。ただし、資料は現場のダクトを測定していません。ファンが回っている音だけでは、空気が屋外へ排出されている証拠にはなりません。"
+    },
+    {
+      "type": "table",
+      "caption": "シャワー後の鏡の曇り。",
+      "headers": [
+        "段階",
+        "起きること",
+        "水分への影響"
+      ],
+      "rows": [
+        [
+          "シャワー中",
+          "暖かく湿った空気が浴室に加わる。",
+          "空気中の水蒸気が増える。"
+        ],
+        [
+          "鏡が露点以下になる",
+          "水蒸気が鏡に凝結する。",
+          "鏡に水膜ができる。"
+        ],
+        [
+          "ファンで屋外へ排気",
+          "浴室の湿った空気を外へ出す。",
+          "室内に残る水分が減る。"
+        ],
+        [
+          "循環だけ",
+          "空気を室内へ戻す。",
+          "水分を屋外へ運び出さない。"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "シャワー中は浴室ファンを運転します。",
+        "ダクトが屋外へ排気しているか確認します。",
+        "鏡を拭いてもよいですが、換気の代わりにはなりません。",
+        "鏡の曇りだけで窓の密閉不良と判断しないでください。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "曇った鏡そのものはカビではありません",
+      "text": "鏡の曇りは結露した水膜であり、それ自体がカビではありません。ただし、石こうボードや目地などが繰り返し濡れたままなら、後でカビが生える可能性があります。"
+    }
+  ],
+  "related_articles": [
+    "why-does-a-bathroom-stay-humid-after-showering",
+    "why-does-a-bathroom-fan-clear-a-fogged-mirror",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "MIRROR-FOG-SHOWER",
+  "locale": "ja",
+  "slug": "why-do-mirrors-fog-after-a-shower",
+  "translation_of": "MIRROR-FOG-SHOWER",
+  "topic_id": "condensation"
+}

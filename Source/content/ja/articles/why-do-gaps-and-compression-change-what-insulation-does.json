@@ -1,0 +1,159 @@
+{
+  "robots": "inherit",
+  "seo_title": "断熱材の隙間や圧縮で性能が変わる理由｜住宅現象研究室",
+  "meta_description": "断熱材の隙間や圧縮が性能を低下させ、結露につながる可能性がある理由を説明します。吹込み断熱材の厚さだけでは熱抵抗を判断できません。",
+  "h1": "隙間や圧縮によって断熱材の働きが変わるのはなぜ？",
+  "dek": "エネルギー省の冊子は、断熱材を圧縮せず、隙間なく全面を覆うよう求めています。隙間は性能を低下させ、結露につながる可能性があります。吹込み材の厚さだけで熱抵抗を判断することもできません。",
+  "answer_first": "断熱材は設計どおりの厚さと密度で隙間なく施工されて初めて、想定した熱抵抗を発揮します。2006年のエネルギー省冊子は、隙間が性能を低下させ、結露につながる可能性があると述べ、圧縮しないよう求めています。別のページは、吹込み断熱材の厚さだけでは熱抵抗を判断できないと注意しています。",
+  "claim_ids": [
+    "GCIN-01",
+    "GCIN-02",
+    "GCIN-03"
+  ],
+  "source_ids": [
+    "DOE-HOUSE-SYSTEM-2006",
+    "DOE-ADD-INSULATION"
+  ],
+  "claims": [
+    {
+      "claim_id": "GCIN-01",
+      "text": "エネルギー省の2006年冊子は、断熱材を全面に施工し、圧縮しないよう求めています。隙間は性能を低下させ、結露を招く可能性があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "冊子のステップ3「快適性のための断熱」にある施工上の注意が根拠です。",
+      "limitations": "隙間の割合と性能低下の関係を示す計算式はありません。すべての隙間で結露が起きるとも述べていません。"
+    },
+    {
+      "claim_id": "GCIN-02",
+      "text": "吹込み断熱材の厚さは、特に屋根裏では、熱抵抗を判断する唯一の指標にはなりません。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-ADD-INSULATION"
+      ],
+      "supports": "既存住宅への断熱追加に関するエネルギー省ページの注意書きが根拠です。",
+      "limitations": "ページは既存材料の熱抵抗を推定するため、断熱材の資料表を確認するよう案内していますが、その表自体は掲載していません。"
+    },
+    {
+      "claim_id": "GCIN-03",
+      "text": "同ページは、断熱材を追加する前に住宅が適切に気密処理されていることを確認するよう求めています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-ADD-INSULATION"
+      ],
+      "supports": "冒頭でエネルギー評価と気密処理を断熱追加より先に位置づけています。",
+      "limitations": "断熱材を施工した後に気密処理が不要になるという意味ではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "全面を覆い、圧縮しないこと。隙間は性能を低下させ、結露につながる可能性があります。",
+      "limitations": "2006年の消費者向け冊子で、性能低下の定量曲線はありません。結露はリスクとして挙げられており、必ず起きるという予測ではありません。"
+    },
+    {
+      "source_id": "DOE-ADD-INSULATION",
+      "title": "Adding Insulation to an Existing Home",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guidance",
+      "url": "https://www.energy.gov/energysaver/adding-insulation-existing-home",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "吹込み材の厚さだけでは熱抵抗を判断できず、断熱材の追加前に気密処理を行うこと。",
+      "limitations": "熱抵抗の資料表を参照するよう案内する一般ガイドであり、材料一覧や施工マニュアルではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "断熱材に表示された熱抵抗値は、設計どおりの厚さと密度で隙間なく敷かれていることを前提にしています。踏みつけられて潰れたり、狭すぎる空間に押し込まれたり、途中に隙間が残ったりすれば、現場の状態は表示値の前提から外れます。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "coverage-and-compression",
+      "text": "全面を覆うことと圧縮しないこと"
+    },
+    {
+      "type": "paragraph",
+      "text": "2006年の冊子は、気密処理の次の段階として断熱を取り上げ、「全面を覆い、圧縮しない」と述べています。隙間は性能を低下させ、結露につながる可能性があります。圧縮すると、材料内部で熱を遮る役割を担う静止空気が減ります。隙間があれば、熱や空気が材料に遮られない経路を通ります。冊子は、何センチまで圧縮すると性能がどれだけ残るかという数値は示していません。"
+    },
+    {
+      "type": "source_note",
+      "text": "圧縮しないこと、隙間は性能低下や結露につながり得ることは、エネルギー省の2006年冊子に記載されています。",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "thickness-is-not-r-value",
+      "text": "厚さは熱抵抗そのものではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "既存住宅への断熱追加に関するページは、吹込み材の熱抵抗を判断する際、厚さだけを唯一の要素にしてはいけないと特に注意しています。目で見える厚さだけでなく、材料の種類も把握し、エネルギー省の断熱資料を使って熱抵抗を推定する必要があります。同ページは、気密処理を断熱追加より先に行うようにも述べています。隙間や漏気は、材料を厚く敷くだけで自動的に解消されるものではありません。"
+    },
+    {
+      "type": "table",
+      "caption": "表示値から外れる3つの状態。",
+      "headers": [
+        "状態",
+        "資料が説明する変化",
+        "資料が示していないこと"
+      ],
+      "rows": [
+        [
+          "圧縮されている",
+          "圧縮しないよう求めており、完全な施工状態から外れている。",
+          "残存する熱抵抗の割合。"
+        ],
+        [
+          "隙間がある",
+          "性能が低下し、結露する可能性がある。",
+          "どの程度の隙間から問題になるか。"
+        ],
+        [
+          "吹込み材の厚さだけを測る",
+          "厚さだけでは熱抵抗を判断できない。",
+          "材料の種類を無視してよいということ。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "吹込み材の厚さだけでは熱抵抗を判断できず、断熱追加前には気密処理が必要だという注意は、エネルギー省の既存住宅向けガイドにあります。",
+      "source_ids": [
+        "DOE-ADD-INSULATION"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "屋根裏の施工手順を示す記事ではありません",
+      "text": "冊子は施工品質と規定の熱抵抗にも触れていますが、詳細な作業手順は示していません。圧縮された材料を見ても、この記事だけで追加量を計算することはできません。"
+    }
+  ],
+  "related_articles": [
+    "why-does-insulation-not-replace-air-sealing",
+    "can-adding-insulation-make-moisture-problems-worse",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "GAPS-COMPRESSION-INSULATION",
+  "locale": "ja",
+  "slug": "why-do-gaps-and-compression-change-what-insulation-does",
+  "translation_of": "GAPS-COMPRESSION-INSULATION",
+  "topic_id": "heat-airflow"
+}

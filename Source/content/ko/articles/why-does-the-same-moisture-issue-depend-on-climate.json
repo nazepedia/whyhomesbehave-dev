@@ -1,0 +1,168 @@
+{
+  "robots": "inherit",
+  "seo_title": "같은 습기 문제가 기후에 따라 달라지는 이유 | 주택 현상 연구실",
+  "meta_description": "EPA가 기후에 따라 수분 문제의 형태가 달라진다고 설명하는 이유를 살펴봅니다. 증발식 냉각기와 에어컨 가동 시간이 그 예로 제시됩니다.",
+  "h1": "같은 습기 문제가 왜 기후에 따라 달라질까?",
+  "dek": "EPA는 미국의 대략적인 네 지역을 예로 들어 한랭·습윤, 고온·건조, 고온·습윤, 한랭·건조한 곳 모두 수분 문제가 생길 수 있다고 설명합니다. 다만 문제의 형태는 서로 다릅니다. 증발식 냉각과 에어컨 가동 시간이 그 예입니다.",
+  "answer_first": "수분 문제의 형태는 기후에 따라 달라집니다. EPA는 미국 북동부의 한랭·습윤, 남서부의 고온·건조, 남부의 고온·습윤, 서부 산악지대의 한랭·건조를 예로 듭니다. 또한 남서부의 증발식 냉각기와 다른 더운 지역에서 공기를 너무 빨리 냉각하는 에어컨이 서로 다른 수분 문제를 일으킬 수 있다고 설명합니다. 이는 예시이지 기후 구역 지도는 아닙니다.",
+  "claim_ids": [
+    "CMDP-01",
+    "CMDP-02",
+    "CMDP-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "BSC-BSD-106"
+  ],
+  "claims": [
+    {
+      "claim_id": "CMDP-01",
+      "text": "EPA는 수분 문제와 해결 방식이 기후에 따라 달라진다고 설명하며 북동부는 한랭·습윤, 남서부는 고온·건조, 남부는 고온·습윤, 서부 산악지대는 한랭·건조한 지역의 예로 듭니다. 모든 지역에서 수분 문제가 생길 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 주택 습기 페이지는 관리 목록 뒤에서 이 지역 사례를 제시합니다.",
+      "limitations": "페이지의 대략적인 지역 표현이지 ASHRAE나 에너지부의 공식 기후 구분이 아닙니다. 해당 지역의 모든 주택에 적용되는 것도 아닙니다."
+    },
+    {
+      "claim_id": "CMDP-02",
+      "text": "페이지의 예시에서 남서부의 증발식 냉각기는 생물학적 오염물질을 늘릴 수 있으며, 다른 더운 지역에서는 에어컨이 공기를 너무 빨리 냉각하면 충분히 오래 가동되지 않아 과도한 수분을 제거하지 못할 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "기후 차이에 관한 문장 바로 뒤에 두 장비 사례가 나옵니다.",
+      "limitations": "생물학적 오염물질의 종류나 농도는 정의하지 않습니다. 모든 증발식 냉각기나 모든 에어컨이 반드시 그런 것은 아닙니다. 건강 조언으로 확대하지 않습니다."
+    },
+    {
+      "claim_id": "CMDP-03",
+      "text": "구조체의 차가운 쪽이 계절과 기후에 따라 달라지기 때문에 기후별로 다른 수증기 전략이 필요합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106은 수증기가 일반적으로 따뜻한 쪽에서 차가운 쪽으로 이동하므로 기후와 겨울·여름에 따라 다른 전략이 필요하다고 설명합니다.",
+      "limitations": "해당 문서의 구체적인 구조 설계 권고는 인용하지 않습니다. 지역명만으로 방습층 위치를 결정할 수 없습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "기후에 따라 수분 문제의 형태가 달라진다는 내용과 미국 네 지역의 예시, 증발식 냉각기 및 에어컨 가동 시간이라는 두 장비 사례입니다.",
+      "limitations": "지역 표현은 대략적인 예시이지 공식 구분이 아닙니다. 장비 사례는 가능성이지 발생률이 아니며 건강 지침도 포함하지 않습니다."
+    },
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2027-01-02",
+      "supports": "차가운 쪽이 달라지므로 기후와 계절(겨울·여름)에 맞춰 서로 다른 수증기 전략이 필요하다는 내용입니다.",
+      "limitations": "원칙을 설명한 문장입니다. 이 글은 해당 문서 후반의 구조 설계 목록을 채택하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "'집이 습하다'는 상태는 추운 겨울과 습한 여름에 거의 같은 물리적 현상이 아닙니다. 겨울에는 실내 수증기가 매우 차가운 표면에 닿는 경우가 많고 여름에는 실외 공기 자체가 많은 수분을 포함할 수 있습니다. EPA는 그래서 문제와 해결책이 기후에 따라 달라진다고 먼저 설명합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-page-names-regions-as-examples",
+      "text": "페이지에 나온 지역은 예시다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 수분 문제와 해결 방식이 기후에 따라 다르다고 설명합니다. 북동부는 한랭·습윤, 남서부는 고온·건조, 남부는 고온·습윤, 서부 산악지대는 한랭·건조한 예로 들며 어느 지역에서든 수분 문제가 생길 수 있다고 합니다. 건축 방식과 기밀·단열 접근 방식이 다르면 문제와 대응도 달라집니다. 이는 페이지의 예시 표현이지 우편번호로 찾아볼 수 있는 공식 구역 지도는 아닙니다."
+    },
+    {
+      "type": "source_note",
+      "text": "네 지역 설명은 EPA 주택 습기 페이지의 예시이며 공식 지도는 아닙니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "equipment-changes-the-story",
+      "text": "장비는 지역 차이를 더 구체적으로 드러낸다"
+    },
+    {
+      "type": "paragraph",
+      "text": "같은 단락에는 장비 사례 두 가지가 나옵니다. 남서부에서 사용하는 증발식 냉각기는 생물학적 오염물질을 늘릴 수 있습니다. 다른 더운 지역에서는 에어컨이 공기를 너무 빨리 냉각하면 가동 시간이 충분하지 않아 과도한 수분을 제거하지 못할 수 있습니다. 첫 번째 사례는 '냉각 방식 자체가 수분 추가와 관련된다'는 것이고 두 번째는 '너무 빠르게 냉각되어 제습 시간이 부족하다'는 것입니다. 원인이 다른 두 사례를 다른 기후에 그대로 적용해서는 안 됩니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "assemblies-also-change-with-the-cold-side",
+      "text": "건물 구조의 층도 일 년 내내 같은 방향을 유지하지 않는다"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106은 수증기의 이동 방향으로 같은 문제를 설명합니다. 일반적으로 따뜻한 쪽에서 차가운 쪽으로 이동하지만 어느 쪽이 차가운지는 달라지므로 기후와 겨울·여름에 따라 전략도 달라져야 합니다. 이는 EPA의 지역 사례와는 다른 층위입니다. 하나는 집이 놓인 기후를 다루고 다른 하나는 구조체 양쪽 중 어느 쪽이 차가운지를 다룹니다."
+    },
+    {
+      "type": "table",
+      "caption": "'집이 습하다'는 같은 말이 조건에 따라 의미하는 것.",
+      "headers": [
+        "조건",
+        "자료가 연결하는 내용",
+        "다른 기후에 그대로 적용할 수 없는 것"
+      ],
+      "rows": [
+        [
+          "실외가 매우 춥다",
+          "차가운 표면에 결로가 더 쉽게 생기며 EPA의 다른 표에서는 습도 상한이 낮아진다.",
+          "고온다습한 여름의 끈적함을 설명하는 것."
+        ],
+        [
+          "남서부의 증발식 냉각",
+          "생물학적 오염물질을 늘릴 수 있는 지역 장비의 예로 제시된다.",
+          "압축 냉동식 에어컨을 설명하는 것."
+        ],
+        [
+          "더운 지역에서 에어컨이 빠르게 꺼진다",
+          "수분을 제거할 가동 시간이 부족할 수 있다.",
+          "추운 기후에서 냉방을 사용하지 않을 때 창문에 맺힌 물방울을 설명하는 것."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "차가운 쪽이 달라지므로 기후와 계절인 겨울·여름에 따라 수증기 전략을 달리해야 합니다.",
+      "source_ids": [
+        "BSC-BSD-106"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "지역 이름만으로 자기 집의 기후를 분류하지 마세요",
+      "text": "페이지는 기후 구역의 경계를 제공하지 않습니다. 산악, 해안, 도시 열섬 때문에 같은 주 안의 두 주택도 같은 예시에 해당하지 않을 수 있습니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-short-cycling-air-conditioner-leave-humidity-behind",
+    "why-does-water-vapor-tend-to-move-toward-the-colder-side",
+    "why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "MOISTURE-DEPENDS-ON-CLIMATE",
+  "locale": "ko",
+  "slug": "why-does-the-same-moisture-issue-depend-on-climate",
+  "translation_of": "MOISTURE-DEPENDS-ON-CLIMATE",
+  "topic_id": "moisture"
+}

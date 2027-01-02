@@ -1,0 +1,192 @@
+{
+  "robots": "inherit",
+  "seo_title": "방은 건조하게 느껴지는데 창문이 젖는 이유 | 주택 현상 연구실",
+  "meta_description": "유리는 이슬점보다 차가워질 수 있지만 방의 상대습도는 평범하게 느껴질 수 있습니다. EPA는 창문의 물기를 수분원을 줄여야 한다는 신호로 봅니다.",
+  "h1": "방은 건조하게 느껴지는데 왜 창문은 젖어 있을까?",
+  "dek": "공기가 어떻게 느껴지는지와 유리에 닿았을 때의 상태는 서로 다른 측정입니다. 이슬점을 넘어야 하는 것은 그중 하나뿐입니다.",
+  "answer_first": "표면이 접촉하는 공기의 이슬점보다 차가워지면 결로가 생깁니다. 미국 기상청은 이슬점을 정의하고 상대습도만으로는 오해가 생길 수 있다고 설명합니다. 방의 공기는 그다지 습하게 느껴지지 않아도 겨울철 유리는 물이 맺힐 만큼 차가울 수 있습니다. EPA는 물기를 닦고 수분원을 줄이라고 안내합니다.",
+  "claim_ids": [
+    "WWR-01",
+    "WWR-02",
+    "WWR-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "WWR-01",
+      "text": "공기가 이슬점까지 냉각되면 액체 물이 생깁니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "이는 기상청의 이슬점 정의입니다.",
+      "limitations": "이 페이지는 창문 제품의 성능을 평가하지 않습니다."
+    },
+    {
+      "claim_id": "WWR-02",
+      "text": "상대습도가 평범하게 느껴지는 범위여도 이슬점이 높으면 차가운 표면에 물이 맺힐 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "같은 페이지는 상대습도가 오해를 일으킬 수 있으며 이슬점이 높을수록 공기 중 수분이 많다고 설명합니다.",
+      "limitations": "수치 예시는 실외 상황입니다."
+    },
+    {
+      "claim_id": "WWR-03",
+      "text": "창문 결로는 실내 수분을 줄여야 한다는 신호입니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA는 표면을 말리고 수분원을 줄이라고 하며 실내 습도의 이상적인 범위를 30~50%로 제시합니다.",
+      "limitations": "유리 표면 온도는 지정하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "미국 기상청은 이슬점을 기압이 일정할 때 공기를 상대습도 100%까지 냉각시키는 온도로 정의합니다. 이슬점이 높을수록 공기 중 수증기가 많습니다. 페이지 예시는 기온 30·이슬점 30일 때 상대습도 100%, 기온 80·이슬점 60일 때 상대습도 50%입니다. 후자는 이슬점이 더 높아 더 후텁지근하게 느껴집니다.",
+      "limitations": "이 페이지는 실외 체감을 다룹니다. 정의는 실내 공기에도 적용되지만 주택 검사 안내서는 아니며 예시의 수치도 실내 목표값이 아닙니다."
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "실내 상대습도를 60% 미만, 이상적으로 30~50%로 유지하고, 젖은 곳은 24~48시간 안에 말리며, 창문·벽·배관의 결로를 닦고 수분원을 줄이도록 권합니다. 샤워할 때 욕실 팬이나 창문을 사용하고, 조리 시 환기하며, 건조기는 가능한 한 실외로 배기하고, 필요하면 냉방이나 제습기를 사용하도록 안내합니다. 냉수관 단열이 결로를 줄이는 데 도움이 되며 가능한 경우 공기 순환을 늘릴 수 있다고도 설명합니다.",
+      "limitations": "일반인을 위한 안내이며 주택 검사를 대신하지 않습니다. 얼룩이 누수로 생겼는지 판정하거나 의료 조언을 제공하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-measurements",
+      "text": "방과 유리는 같은 온도계로 측정하는 것이 아니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "방 중앙의 습도계는 그 위치의 공기 상태를 보여 줍니다. 창문은 실외에 더 가까워 대개 더 차갑습니다. 이슬점은 기압이 일정할 때 공기가 포화되기 위해 도달해야 하는 온도입니다. 유리가 그 온도 이하라면 방이 찜통처럼 느껴지지 않아도 공기 중 수분이 유리에 맺힙니다."
+    },
+    {
+      "type": "source_note",
+      "text": "기상청의 정의에 따르면 표면 온도가 결로를 일으키는 조건이 됩니다.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "percentage",
+      "text": "평범한 습도 비율이어도 유리 표면에서는 이미 포화 상태일 수 있다"
+    },
+    {
+      "type": "paragraph",
+      "text": "기상청은 차갑게 포화된 공기와 상대습도 50%의 더 따뜻한 공기를 비교하며 비율만으로는 오해가 생길 수 있다고 설명합니다. 겨울철 실내 공기는 열대처럼 느껴지지 않는 상대습도에서도 이슬점이 단판 유리 온도보다 높을 수 있습니다. 젖은 유리는 국소적인 포화를 뜻할 뿐 방 전체에 대한 판정은 아닙니다."
+    },
+    {
+      "type": "source_note",
+      "text": "표면 온도를 모르면 상대습도만으로 유리 결로를 예측할 수 없습니다.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-epa-asks",
+      "text": "눈에 보이는 물기에 대처하는 방법"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 창문 결로를 표면을 말리고 수분원을 줄여야 한다는 신호로 봅니다. 실내 상대습도는 60% 미만, 이상적으로 30~50%를 권합니다. 가습기 설정을 낮추거나 샤워 중 환풍기를 켜는 방법이 있을 수 있으며 수분이 여전히 많다면 매우 차가운 유리에 다시 물이 맺힐 수 있음을 이해해야 합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA는 눈에 보이는 결로와 습도를 낮추는 조치를 연결합니다.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-failure",
+      "text": "유리가 젖었다고 해서 창문이 고장 난 것은 아니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "이 글은 U값이나 창문의 기밀 성능을 측정하지 않습니다. 차가운 표면과 이슬점으로 실내 쪽 물기를 설명합니다. 벽 내부의 누수는 다른 현상입니다. 물이 두 장의 유리 사이에 있다면 밀폐 유닛의 문제이며 여기서는 진단하지 않습니다."
+    },
+    {
+      "type": "table",
+      "caption": "느낌과 유리 상태가 일치하지 않는 이유.",
+      "headers": [
+        "관찰한 현상",
+        "실제로 비교하는 것",
+        "잘못된 결론"
+      ],
+      "rows": [
+        [
+          "방 안 공기는 쾌적하게 느껴진다",
+          "피부가 느끼는 공기 온도",
+          "창문으로 빗물이 들어온 것이 분명하다"
+        ],
+        [
+          "유리가 젖어 있다",
+          "유리 온도와 이슬점",
+          "습도계가 고장 났다"
+        ],
+        [
+          "습도 비율이 평범해 보인다",
+          "상대습도이지 이슬점이 아니다",
+          "실내에 수분이 추가되지 않았다"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "실내 습도를 읽고 유리 상태는 별도로 살펴봅니다.",
+        "창문을 교체하기 전에 가습기와 실외로 배출되지 않는 수분원을 줄입니다.",
+        "창턱을 닦아 물이 창틀에 고이지 않게 합니다.",
+        "이 페이지를 창문 성능 평가로 사용하지 마세요."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "유리 사이에 맺힌 물은 다른 현상입니다",
+      "text": "밀폐 유닛의 유리 사이에 있는 물은 실내 표면 결로와 다릅니다. 이 글은 방 쪽 표면을 다룹니다."
+    }
+  ],
+  "related_articles": [
+    "why-do-windows-get-condensation-on-the-inside",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-can-a-humidifier-and-wet-windows-happen-together"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "WINDOW-WET-ROOM-DRY",
+  "locale": "ko",
+  "slug": "why-can-windows-be-wet-when-the-room-feels-dry",
+  "translation_of": "WINDOW-WET-ROOM-DRY",
+  "topic_id": "condensation"
+}

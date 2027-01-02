@@ -1,0 +1,148 @@
+{
+  "robots": "inherit",
+  "seo_title": "다락 관통부로 공기가 단열층을 우회하는 이유 | 주택 현상 연구실",
+  "meta_description": "전선, 덕트, 조명기구, 다락 출입구 등의 구멍을 통해 공기가 단열재를 우회하는 방식과 천장 바닥면에서 이러한 통로를 막아야 하는 이유를 설명합니다.",
+  "h1": "다락의 관통부로 왜 공기가 단열재를 우회할까?",
+  "dek": "천장 바닥에 단열재가 깔려 있어도 전선, 덕트, 다락 출입구의 틈으로 공기가 지나가면 단열층을 통과하지 않고 이동합니다. 에너지부 안내서는 이런 숨은 통로를 바이패스라고 부릅니다.",
+  "answer_first": "최상층과 다락 사이의 구멍이 밀봉되지 않으면 실내 공기는 전선, 배관, 조명기구, 덕트, 다락 출입구 주변으로 이동해 단열층을 우회할 수 있습니다. 2006년 안내서는 이런 숨은 통로를 바이패스라고 부르며 보통 다락 바닥면에서 밀봉한다고 설명합니다. 내구성 있는 다락에 관한 안내서도 이러한 위치를 점검하라고 명시합니다.",
+  "claim_ids": [
+    "ATPB-01",
+    "ATPB-02"
+  ],
+  "source_ids": [
+    "DOE-DURABLE-ATTICS",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "ATPB-01",
+      "text": "많은 주택은 최상층 천장과 다락 사이의 기밀성이 충분하지 않습니다. 덕트, 전선, 배관, 조명기구, 다락 출입구 주변의 틈을 확인해야 합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ],
+      "supports": "'Consumer Guide to Durable Attics'의 기밀 처리 단계가 근거입니다.",
+      "limitations": "이 목록은 점검 위치를 알려줄 뿐 모든 구멍에서 실제 누기가 발생한다는 증거는 아닙니다. 안내서는 다락으로 수분이 유입되는지 주택 성능 전문가에게 확인받으라고도 권합니다."
+    },
+    {
+      "claim_id": "ATPB-02",
+      "text": "바이패스는 다락이나 바닥 아래 공간의 공기가 주택과 연결되는 숨은 통로, 플레넘 또는 기타 공기 공간입니다. 안내서는 일반적으로 코킹, 경질 단열 보드, 스프레이 폼 등으로 다락 바닥면에서 밀봉한다고 설명합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "2006년 안내서의 바이패스 정의와 일반적인 밀봉 위치가 근거입니다.",
+      "limitations": "밀봉 재료는 안내서에 나온 예시이며 이 글은 시공 지침이 아닙니다. 구조 손상이 있으면 전문 엔지니어에게 문의하라고 안내서는 명시합니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-DURABLE-ATTICS",
+      "title": "Consumer Guide to Durable Attics (DOE/EE-2466)",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guide",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Durable%20Attics_081221.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "최상층과 다락 사이의 기밀성이 부족한 주택이 많으며 덕트, 전선, 배관, 조명기구, 출입구 주변의 틈을 점검해야 한다는 내용입니다.",
+      "limitations": "DOE/EE-2466 소비자 안내서입니다. 점검 목록은 기밀 시험 결과가 아닙니다."
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "바이패스의 정의와 일반적으로 다락 바닥면에서 밀봉한다는 설명입니다.",
+      "limitations": "2006년 안내서의 정의 및 재료 예시이지 시공 허가나 시방서는 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "다락 단열재의 열저항은 열이나 공기가 실제로 그 재료를 통과할 때 작용합니다. 아래층으로 이어지는 구멍 하나만 있어도 단열재 옆에 공기 통로가 생깁니다. 그 통로의 공기는 유리섬유 단열재 안을 차례대로 지나가는 것이 아닙니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-guide-lists-the-holes",
+      "text": "안내서가 지목하는 것은 천장을 관통하는 구멍이다"
+    },
+    {
+      "type": "paragraph",
+      "text": "내구성 있는 다락 안내서는 많은 주택에서 최상층과 다락 사이의 기밀성이 부족하다고 설명합니다. 덕트, 전선, 배관, 조명기구, 다락 출입구 주변의 틈을 확인하라고 안내합니다. 이곳은 천장 바닥을 관통한 뒤 가장자리에 남는 틈입니다. 주방, 욕실, 건조기에서 나온 따뜻하고 습한 공기가 이곳에 도달하면 이러한 가장자리를 따라 이동할 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "관통부 점검 목록은 에너지부의 내구성 다락 안내서에 나옵니다.",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "bypass-is-the-name-for-the-hidden-path",
+      "text": "안내서는 숨은 통로를 바이패스라고 부른다"
+    },
+    {
+      "type": "paragraph",
+      "text": "2006년 안내서는 바이패스를 다락이나 바닥 아래 공간의 공기가 주택과 연결되는 숨은 통로, 플레넘 또는 다른 공기 공간으로 정의합니다. 이러한 통로는 보통 다락 바닥면에서 밀봉한다고 설명합니다. 즉, 공기가 단열층이 놓인 면으로 들어오는 것을 그 면에서 막는 것입니다. 단열재 위에 또 다른 층을 덮고 공기가 저절로 멈추기를 기대하는 방식이 아닙니다."
+    },
+    {
+      "type": "table",
+      "caption": "구멍과 단열층의 관계.",
+      "headers": [
+        "위치",
+        "공기가 이동할 수 있는 방식",
+        "이것만으로 단정할 수 없는 것"
+      ],
+      "rows": [
+        [
+          "전선, 배관, 조명기구 주변",
+          "천장 바닥의 단열재를 우회한다.",
+          "그 구멍이 현재 반드시 새고 있다고 단정할 수 없다."
+        ],
+        [
+          "다락 출입구",
+          "점검구 덮개 자체가 천장 바닥의 빈틈일 수 있다.",
+          "출입구의 단열 성능이 충분하다고 볼 수 없다."
+        ],
+        [
+          "덕트 관통부",
+          "덕트 주변 틈이 또 다른 통로가 된다.",
+          "덕트 내부의 풍량은 알 수 없다."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "바이패스의 정의와 보통 다락 바닥면에서 밀봉한다는 설명은 2006년 안내서에 나옵니다.",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "점검 목록은 직접 폼을 뿌리라는 지시가 아닙니다",
+      "text": "안내서는 코킹과 스프레이 폼을 예로 들지만 구조적 안전은 전문가에게 맡기라고 합니다. 이 글은 공기가 왜 단열재를 통과하지 않고 이동할 수 있는지 설명할 뿐입니다."
+    }
+  ],
+  "related_articles": [
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "why-does-heat-move-through-an-attic-floor",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "ATTIC-PENETRATION-BYPASS",
+  "locale": "ko",
+  "slug": "why-can-an-attic-penetration-let-air-bypass-insulation",
+  "translation_of": "ATTIC-PENETRATION-BYPASS",
+  "topic_id": "heat-airflow"
+}

@@ -1,0 +1,209 @@
+{
+  "robots": "inherit",
+  "seo_title": "샤워 후 거울에 김이 서리는 이유 | 주택 현상 연구실",
+  "meta_description": "샤워에서 나온 따뜻하고 습한 공기가 차가운 거울에 닿으면 물방울이 됩니다. 욕실 배기팬은 그 수분을 실외로 내보내는 역할을 합니다.",
+  "h1": "샤워 후 거울에는 왜 김이 서릴까?",
+  "dek": "김은 얇은 결로막입니다. 샤워는 공기에 수분을 더하고 거울은 그 공기가 이슬점까지 냉각되는 표면이 됩니다.",
+  "answer_first": "샤워는 따뜻하고 습한 공기를 욕실에 더하며 거울 표면이 그 공기의 이슬점보다 낮으면 물방울이 맺힙니다. ENERGY STAR는 샤워에서 나온 습한 공기가 실내 습도를 높여 곰팡이로 이어질 수 있다고 설명합니다. EPA는 샤워 중 욕실 팬을 사용하거나 창문을 열라고 권합니다. 거울을 닦는 것만으로는 수증기가 실외로 나가지 않습니다.",
+  "claim_ids": [
+    "MIR-01",
+    "MIR-02",
+    "MIR-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD",
+    "ESTAR-IAQ",
+    "NWS-DEWPOINT"
+  ],
+  "claims": [
+    {
+      "claim_id": "MIR-01",
+      "text": "샤워에서 발생한 따뜻하고 습한 공기는 실내 습도를 높여 곰팡이 발생으로 이어질 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ],
+      "supports": "ENERGY STAR 인증 주택 안내서는 욕실 환기를 실외로 배기하도록 설명합니다.",
+      "limitations": "이는 인증 주택의 설비 안내이지 기존 모든 주택에 같은 팬이 있다는 뜻은 아닙니다."
+    },
+    {
+      "claim_id": "MIR-02",
+      "text": "거울 표면이 습한 공기의 이슬점보다 차가우면 거울에 물이 응결됩니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "미국 기상청의 이슬점 정의에 근거합니다.",
+      "limitations": "이 정의는 거울에만 해당하지 않습니다. 타일과 창문 등 다른 차가운 표면에서도 결로가 생깁니다."
+    },
+    {
+      "claim_id": "MIR-03",
+      "text": "샤워 중 욕실 팬을 사용하거나 창문을 열어 수분을 줄이라고 EPA는 권합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA는 샤워 중 환기를 수분원 관리 방법으로 제시합니다.",
+      "limitations": "페이지는 개별 팬의 풍량이나 덕트 성능을 측정하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "실내 상대습도를 60% 미만, 이상적으로 30~50%로 유지하고 젖은 표면을 말리며 수분원을 줄이라고 권합니다. 샤워 중 욕실 팬이나 창문을 사용하는 것도 제시합니다.",
+      "limitations": "일반 습기 관리 안내이며 특정 욕실 팬의 풍량이나 덕트 성능을 검증하지 않습니다."
+    },
+    {
+      "source_id": "ESTAR-IAQ",
+      "title": "Indoor Air Quality Features",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/newhomes/features-benefits/indoor-air-quality-features",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "따뜻하고 습한 샤워 공기는 실내 습도를 높여 곰팡이로 이어질 수 있습니다. 인증 주택의 욕실 팬은 습기를 실외로 배출합니다.",
+      "limitations": "인증 주택 설계 설명이며 기존 주택의 팬이 실제로 실외 배기 중인지 보여 주지는 않습니다."
+    },
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "이슬점은 기압이 일정할 때 공기를 상대습도 100%까지 냉각시키는 온도입니다.",
+      "limitations": "실외 기상 설명이지만 이 정의는 실내 거울과 타일에도 적용됩니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "burst",
+      "text": "샤워는 욕실에 수분을 더한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR는 샤워에서 나온 따뜻하고 습한 공기가 실내 습도를 높여 곰팡이로 이어질 수 있다고 설명합니다. 인증 주택에서는 욕실 팬이 그 습기를 실외로 배출합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "ENERGY STAR 把淋浴濕度和浴室外排連在一起。",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mirror",
+      "text": "거울은 결로가 눈에 보이는 장소다"
+    },
+    {
+      "type": "paragraph",
+      "text": "김은 거울 표면에 생긴 얇은 물막입니다. 미국 기상청의 정의에 따르면 공기가 이슬점까지 냉각되면 포화되고 수증기는 액체가 됩니다. 거울이 그 공기보다 차가우면 물이 거울에 맺힙니다. 거울에만 생기는 현상이 아니라 타일이나 창문에도 같은 일이 일어납니다."
+    },
+    {
+      "type": "source_note",
+      "text": "露點解釋這層膜；鏡子不是特殊的水源。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "fan",
+      "text": "팬은 수분원을 줄인다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 샤워 중 욕실 팬을 사용하거나 창문을 열라고 권합니다. 이는 수증기를 욕실 밖으로 내보내기 위한 것입니다. 거울을 닦으면 액체 물은 제거되지만 공기 중 수증기는 그대로 남습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "美國環保署點名淋浴時的風扇或開窗。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "after",
+      "text": "샤워 후에도 김이 오래 남는다면"
+    },
+    {
+      "type": "paragraph",
+      "text": "김이 오래 남는다면 팬 용량, 작동 시간, 덕트가 실외로 연결되어 있는지 등이 관련될 수 있습니다. 다만 자료는 현장의 덕트를 측정하지 않습니다. 팬이 돌아가는 소리만으로 공기가 실외로 배출된다는 증거가 되지는 않습니다."
+    },
+    {
+      "type": "table",
+      "caption": "샤워 후 거울의 김.",
+      "headers": [
+        "단계",
+        "일어나는 일",
+        "수분에 미치는 영향"
+      ],
+      "rows": [
+        [
+          "샤워 중",
+          "따뜻하고 습한 공기가 욕실에 더해진다.",
+          "공기 중 수증기가 증가한다."
+        ],
+        [
+          "거울이 이슬점 아래가 됨",
+          "수증기가 거울에 응결된다.",
+          "거울에 물막이 생긴다."
+        ],
+        [
+          "팬으로 실외 배기",
+          "욕실의 습한 공기를 밖으로 보낸다.",
+          "실내에 남는 수분이 줄어든다."
+        ],
+        [
+          "순환만 함",
+          "공기를 실내로 되돌린다.",
+          "수분을 실외로 내보내지 않는다."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "샤워 중에는 욕실 팬을 켭니다.",
+        "덕트가 실외로 배기하는지 확인합니다.",
+        "거울을 닦아도 되지만 환기를 대신하지는 않습니다.",
+        "거울의 김만으로 창문의 밀폐 불량을 판단하지 마세요."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "김 서린 거울 자체는 곰팡이가 아닙니다",
+      "text": "거울의 김은 결로로 생긴 물막이며 그 자체가 곰팡이는 아닙니다. 다만 석고보드나 줄눈 등이 반복해서 젖은 채 남아 있으면 나중에 곰팡이가 자랄 수 있습니다."
+    }
+  ],
+  "related_articles": [
+    "why-does-a-bathroom-stay-humid-after-showering",
+    "why-does-a-bathroom-fan-clear-a-fogged-mirror",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "MIRROR-FOG-SHOWER",
+  "locale": "ko",
+  "slug": "why-do-mirrors-fog-after-a-shower",
+  "translation_of": "MIRROR-FOG-SHOWER",
+  "topic_id": "condensation"
+}

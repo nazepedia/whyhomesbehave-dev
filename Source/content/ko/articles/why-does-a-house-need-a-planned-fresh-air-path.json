@@ -1,0 +1,146 @@
+{
+  "robots": "inherit",
+  "seo_title": "주택에 계획된 신선 공기 유입 경로가 필요한 이유 | 주택 현상 연구실",
+  "meta_description": "주택은 수분을 배출하는 동시에 의도적으로 설계된 외기 유입 경로도 필요합니다. 우연히 생긴 틈에만 의존해서는 안 되는 이유를 설명합니다.",
+  "h1": "주택에는 왜 계획된 신선 공기 경로가 필요할까?",
+  "dek": "수분과 오염물질을 밖으로 내보내려면 외부 공기가 들어올 경로도 필요합니다. 경로를 계획하지 않으면 공기는 남아 있는 틈으로 유입됩니다. EPA는 신선한 공기의 공급원과 과도한 수분을 배출할 능력을 모두 요구합니다.",
+  "answer_first": "EPA는 주택에 신선한 공기의 공급원이 있고 과도한 수분을 배출할 수 있어야 한다고 설명합니다. 다른 안내서는 기계 환기가 벽이나 창문의 구멍에 의존하지 않고 덕트와 팬을 이용해 신선한 공기를 끌어들인다고 말합니다. 배기량이 큰데 보충 공기가 부족하면 주택이 지나치게 감압될 수 있다는 경고도 있습니다.",
+  "claim_ids": [
+    "PFAP-01",
+    "PFAP-02",
+    "PFAP-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "EPA-CARE-AIR",
+    "EPA-REMODEL-IAQ"
+  ],
+  "claims": [
+    {
+      "claim_id": "PFAP-01",
+      "text": "주택에는 신선한 공기의 공급원이 있어야 하며 과도한 수분을 배출할 수 있어야 합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 주택 습기 안내 페이지에서 공기 순환에 관한 설명 뒤에 나옵니다.",
+      "limitations": "공급원의 형태나 필요한 풍량은 규정하지 않습니다."
+    },
+    {
+      "claim_id": "PFAP-02",
+      "text": "기계 환기는 벽과 창문의 틈에 의존하지 않고 덕트와 팬으로 신선한 공기를 끌어들입니다. 외부로 배출되는 주방·욕실 팬도 환기를 늘립니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-CARE-AIR"
+      ],
+      "supports": "'Care for Your Air'의 환기 및 기계 환기 설명이 근거입니다.",
+      "limitations": "해당 페이지는 오염물질 희석도 다룹니다. 이 글은 오염물질 목록이나 건강 영향을 추가하지 않습니다."
+    },
+    {
+      "claim_id": "PFAP-03",
+      "text": "배기량이 큰 경우 과도한 감압을 막기 위해 보충 공기가 필요할 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "주방 환기 부분에 제시된 제한 사항입니다.",
+      "limitations": "모든 주택에 특정한 외기 공급 장치를 설치해야 한다는 뜻은 아닙니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "신선한 공기의 공급원과 과도한 수분을 배출할 수 있는 능력이 모두 필요하다는 내용입니다.",
+      "limitations": "원칙을 설명한 문장으로 풍량 기준은 없습니다."
+    },
+    {
+      "source_id": "EPA-CARE-AIR",
+      "title": "Care for Your Air: A Guide to Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/care-your-air-guide-indoor-air-quality",
+      "published_at": "2026-08-17",
+      "accessed_at": "2027-01-02",
+      "supports": "기계 환기는 덕트와 팬을 사용하며 틈에 의존하지 않는다는 내용입니다. 외부 배기식 주방·욕실 팬은 환기를 늘립니다.",
+      "limitations": "실내 공기질에 관한 일반 안내로 특정 환기 시스템을 지정하지 않습니다."
+    },
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2027-01-02",
+      "supports": "배기량이 큰 경우 과도한 감압을 피하도록 보충 공기를 고려해야 한다는 내용입니다.",
+      "limitations": "제한 사항에 관한 설명이지 장비 목록은 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "주택을 기밀하게 만들면 수분과 냄새가 저절로 밖으로 새어 나가기 어려워집니다. 외부 공기도 원하는 곳으로 저절로 들어오지 않습니다. 환기는 이 두 가지를 함께 해결해야 하므로, 밖으로 나가는 경로와 계획된 유입 경로가 모두 필요합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "both-directions-are-named",
+      "text": "나가는 공기와 들어오는 공기를 모두 언급한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA의 주택 습기 페이지는 신선한 공기의 공급원을 확보하고 과도한 수분을 배출하라고 안내합니다. 실내 공기 가이드는 창문을 여는 방법과 기계 환기를 구분합니다. 기계 환기는 벽이나 창문의 틈에 의존하지 않고 덕트와 팬으로 신선한 공기를 들여옵니다. 외부로 배출되는 욕실·주방 팬도 환기를 늘려 오염물질을 제거하는 데 도움이 된다고 설명합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "신선한 공기 공급과 수분 배출은 주택 습기 페이지에, 틈에 의존하지 않는 기계 환기는 실내 공기 가이드에 나옵니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME",
+        "EPA-CARE-AIR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "unplanned-paths-are-the-leftover-cracks",
+      "text": "계획이 없으면 남은 틈이 공기 경로가 된다"
+    },
+    {
+      "type": "paragraph",
+      "text": "큰 배기 팬에 보충 공기가 없으면 주택이 지나치게 감압될 수 있다고 EPA의 리모델링 안내서는 경고합니다. 감압되어도 공기는 유입되지만, 그때 가장 통과하기 쉬운 틈을 이용합니다. 그 틈이 건조하거나 연소 기기에서 멀리 떨어져 있다는 보장은 없습니다. '신선한 공기가 있는가'와 '공기가 어디에서 들어오는가'는 서로 다른 질문입니다."
+    },
+    {
+      "type": "source_note",
+      "text": "배기량이 큰 경우 과도한 감압을 피하도록 보충 공기를 고려해야 합니다.",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "이 글은 환기 장비를 선정하지 않습니다",
+      "text": "세 자료 모두 특정 모델을 구매하라고 하지 않으며 주택의 환기 횟수도 제시하지 않습니다. 모든 틈을 막으면서 의도된 유입·배출 경로를 마련하지 않으면 왜 문제가 되는지 설명할 뿐입니다."
+    }
+  ],
+  "related_articles": [
+    "how-is-whole-house-ventilation-different-from-a-window",
+    "why-can-a-large-exhaust-fan-depressurize-a-house",
+    "how-does-ventilation-remove-indoor-moisture"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "PLANNED-FRESH-AIR-PATH",
+  "locale": "ko",
+  "slug": "why-does-a-house-need-a-planned-fresh-air-path",
+  "translation_of": "PLANNED-FRESH-AIR-PATH",
+  "topic_id": "heat-airflow"
+}

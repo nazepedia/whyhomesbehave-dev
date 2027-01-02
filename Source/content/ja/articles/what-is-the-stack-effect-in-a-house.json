@@ -1,0 +1,185 @@
+{
+  "robots": "inherit",
+  "seo_title": "住宅の煙突効果とは？｜住宅現象研究室",
+  "meta_description": "暖房中の住宅は煙突のように働き、上部から空気が出て下部から入ることがあります。建物が高いほど、また外気が冷たいほど強くなります。",
+  "h1": "住宅の煙突効果とは何か？",
+  "dek": "名前のとおり煙突のような動きです。暖かい空気は上部の開口部へ上がり、外気は低い位置から補われます。",
+  "answer_first": "Building Science Corporationによると、「煙突効果」という名前は実際の煙突の動きに由来します。暖房された建物では、空気は上部から出て下部から入る傾向があります。建物が高く、屋外が寒いほど流れは強くなります。天井には、その上部経路に位置する開口部が多くあります。屋根裏点検口、換気扇、ダウンライト、配線箱、ダクトなどです。Building America Solution Centerはこれらを連続した気密層の一部として密封するよう述べています。開口部を塞いでも浮力そのものは消えず、空気が通っていた穴を閉じるだけです。",
+  "claim_ids": [
+    "STK-01",
+    "STK-02",
+    "STK-03"
+  ],
+  "source_ids": [
+    "BSC-STACK",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "STK-01",
+      "text": "煙突効果によって、暖房された建物では空気が上部から出て、下部から入ります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BSC-STACK"
+      ],
+      "supports": "BSCは煙突に似た流れと、建物の高さおよび屋外の寒さが果たす役割を説明しています。",
+      "limitations": "強さは漏気箇所にも左右されます。この記事は特定の住宅の検査ではありません。"
+    },
+    {
+      "claim_id": "STK-02",
+      "text": "点検口、換気扇、照明器具、ダクトの天井開口部は、連続した気密層として閉じるべき箇所です。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "Building America Solution Centerがこれらの密封を列挙しています。",
+      "limitations": "このガイドは各住宅でどの開口部が最も重要か順位付けしていません。"
+    },
+    {
+      "claim_id": "STK-03",
+      "text": "それらの天井開口部は、煙突効果における空気の出口側に位置します。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-STACK",
+        "BASC-ATTIC"
+      ],
+      "supports": "BSCは出口を建物上部に置き、BASCはそれらの穴を天井面にあるものとして挙げています。",
+      "limitations": "密封は一つの経路を減らすだけです。浮力やすべてのすきま風をなくすものではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BSC-STACK",
+      "title": "BSI-075: How Do Buildings Stack Up?",
+      "publisher": "Building Science Corporation",
+      "source_type": "Building-science article",
+      "url": "https://buildingscience.com/documents/insights/bsi-075-how-do-buildings-stack-up",
+      "published_at": "2014-02-14",
+      "accessed_at": "2027-01-02",
+      "supports": "Building Science Corporationは、煙突効果という名称が実際の煙突に由来すると説明しています。暖房された建物は煙突のように働き、建物が高く屋外が寒いほど効果が強くなります。暖房された建物では空気が上部から出て下部から入る傾向があります。",
+      "limitations": "効果の強さは高さ、内外の温度差、漏気箇所によって変わります。この記事は特定住宅での実測ではありません。"
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "Building America Solution Centerは、通気屋根裏の天井気密層を連続させ、断熱材と完全に接するようにすることを説明しています。点検口、換気扇、ダウンライト、電気ボックス、ダクトの開口部を密封するよう挙げています。通気垂木間には通気路を保つバッフルが必要です。断熱マットが不完全に敷かれ、梁が露出していることは熱橋の例です。クラフト紙など破れやすい材料を気密層とみなしてはいけません。",
+      "limitations": "必要な断熱量は気候と適用される規則によって異なります。このガイドはすべての住宅に共通する単一のR値を示していません。対象は通気屋根裏の天井であり、屋根板の内側の断熱ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "chimney",
+      "text": "名前が煙突なのは、その動きが煙突に似ているから"
+    },
+    {
+      "type": "paragraph",
+      "text": "煙突が機能するのは、内部の暖かい気体が外の冷たい空気より軽いため、上昇し、下部から補給空気を引き込むからです。BSCはこの仕組みを暖房された建物全体に当てはめています。暖炉は必要ありません。漏気する暖かい空気の縦方向の経路があれば、流れは上部へ出て、低い位置から入る傾向になります。"
+    },
+    {
+      "type": "source_note",
+      "text": "BSCが強くなる要因として挙げるのは、建物の高さと屋外の寒さです。",
+      "source_ids": [
+        "BSC-STACK"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "direction",
+      "text": "上から出て、下から入る"
+    },
+    {
+      "type": "paragraph",
+      "text": "流れの方向を理解すると、住宅の不具合を説明しやすくなります。上階や屋根裏では空気が外へ出ていきます。地下室、床下空間、低い位置の壁の隙間では空気が入ってきます。寒い日には、窓が開いていなくても流入する空気がすきま風のように感じられます。BSCが説明しているのはこの傾向であり、あなたの廊下の空気を測定したものではありません。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ceiling-holes",
+      "text": "天井は煙突の頂部にあたる"
+    },
+    {
+      "type": "paragraph",
+      "text": "Building Americaの通気屋根裏ガイドは、天井の気密層を連続させ、断熱材と完全に接触させるよう説明しています。点検口、換気扇、ダウンライト、電気ボックス、ダクトの開口部を密封するよう求めています。これらの穴は建物の高い位置にあり、煙突効果で空気が出やすい場所です。破れやすいクラフト紙は気密層として使えないため、ふわふわした断熱材だけで煙突のふたになるわけではありません。"
+    },
+    {
+      "type": "source_note",
+      "text": "天井の密封で変わるのは、利用できる出口です。",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "limits",
+      "text": "上部を閉じても、できないことがある"
+    },
+    {
+      "type": "paragraph",
+      "text": "住宅が屋外より暖かく、空気の経路が残っている限り、浮力は働き続けます。最も大きな天井開口部を閉じると、出口の一部を減らせます。しかし、すべてのすきま風が止まると証明するものではなく、断熱材のR値を決めるものでもありません。屋根裏ガイドは、通気屋根裏の天井と屋根板の内側の断熱を混同しないよう述べています。煙突効果を理由に軒裏の給気口を塞いではいけません。"
+    },
+    {
+      "type": "table",
+      "caption": "暖房された住宅の煙突効果。",
+      "headers": [
+        "要素",
+        "資料が述べること",
+        "資料が示していないこと"
+      ],
+      "rows": [
+        [
+          "駆動力",
+          "暖かい空気は高い位置から出て、外気は低い位置から入る。",
+          "ファンの回転速度や圧力の数値。"
+        ],
+        [
+          "強くなる条件",
+          "建物が高いこと、屋外が寒いこと。",
+          "風の影響。これらのページは定量化していない。"
+        ],
+        [
+          "天井",
+          "上部の開口部は密封すべき出口である。",
+          "単一のR値。"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "まず住宅の高い位置にある大きな穴を探します。点検口、換気扇、照明器具、ダクトなどです。",
+        "断熱材を気密層として扱わないでください。",
+        "最も寒い日には効果が強くなると考えます。",
+        "煙突効果を止める目的で屋根裏の給気口を塞がないでください。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "特定住宅の漏気試験結果ではありません",
+      "text": "これはブロワードア試験の結果ではありません。BSCが説明するのは空気の流れる方向です。住宅の漏気量や気密目標値は示されていません。"
+    }
+  ],
+  "related_articles": [
+    "why-is-the-upstairs-hotter-than-downstairs",
+    "why-does-a-house-feel-drafty-in-winter",
+    "how-can-air-leaks-carry-moisture-into-an-attic"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "STACK-EFFECT-HOUSE",
+  "locale": "ja",
+  "slug": "what-is-the-stack-effect-in-a-house",
+  "translation_of": "STACK-EFFECT-HOUSE",
+  "topic_id": "heat-airflow"
+}

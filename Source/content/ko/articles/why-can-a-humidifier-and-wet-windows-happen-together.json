@@ -1,0 +1,193 @@
+{
+  "robots": "inherit",
+  "seo_title": "가습기와 젖은 창문이 동시에 나타나는 이유 | 주택 현상 연구실",
+  "meta_description": "가습기는 공기에 수분을 더합니다. 차가운 유리는 그 공기의 이슬점보다 낮아질 수 있으므로 방 전체가 포화된 것처럼 느껴지지 않아도 창문은 젖을 수 있습니다.",
+  "h1": "왜 가습기와 젖은 창문이 동시에 나타날까?",
+  "dek": "기기는 설계된 대로 작동하고 있습니다. 창문은 추가된 수증기가 차가운 표면과 만나는 위치를 보여 줍니다.",
+  "answer_first": "가습기는 실내 공기의 수분을 늘립니다. 미국 기상청은 이슬점을 그 공기가 포화되는 온도로 정의합니다. 유리가 이슬점보다 차가우면 물이 유리에 맺힙니다. EPA는 창문 결로를 수분원을 줄여야 한다는 신호로 제시합니다.",
+  "claim_ids": [
+    "HUM-01",
+    "HUM-02",
+    "HUM-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "HUM-01",
+      "text": "가습기가 공기에 수분을 더하면 이슬점이 올라가고, 공기가 그 온도까지 냉각되면 수증기는 액체가 됩니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "미국 기상청은 이슬점을 기압이 일정할 때 공기가 상대습도 100%에 도달하는 온도로 정의합니다.",
+      "limitations": "기상청의 예시는 실외 날씨에 관한 것입니다. 가습기 설정이나 실내에서 안전한 작동 시간을 제시하지 않습니다."
+    },
+    {
+      "claim_id": "HUM-02",
+      "text": "창문에 결로가 보이면 표면을 말리고 수분원을 줄입니다. 실내 상대습도는 60% 미만, 이상적으로 30~50%가 기준입니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA는 결로가 생긴 표면을 말리고 수분원을 줄이라고 안내하며 실내 습도의 이상적인 범위를 제시합니다.",
+      "limitations": "특정 가습기 브랜드나 겨울철 설정값은 지정하지 않습니다."
+    },
+    {
+      "claim_id": "HUM-03",
+      "text": "공기를 가습하면 이슬점이 올라가 차가운 창유리에 결로가 생기기 쉬워집니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "NWS-DEWPOINT",
+        "EPA-MOLD"
+      ],
+      "supports": "이슬점 정의와 EPA의 결로·습도 관리 설명을 결합한 내용입니다.",
+      "limitations": "자료는 특정 창문에 대한 가습기의 최대 설정값을 계산하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "미국 기상청은 이슬점을 기압이 일정할 때 공기를 상대습도 100%까지 냉각시키는 온도로 정의합니다. 이슬점이 높을수록 공기 중 수증기가 많습니다.",
+      "limitations": "이 페이지는 실외 체감을 다룹니다. 정의는 실내 공기에도 적용되지만 실내 가습기 설정이나 창문 성능을 지정하는 자료는 아닙니다."
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "실내 상대습도를 60% 미만, 이상적으로 30~50%로 유지하고 젖은 표면을 말리며 수분원을 줄이라고 권합니다.",
+      "limitations": "일반적인 습기 관리 안내서입니다. 특정 가습기나 창문의 최대 습도를 제시하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "adding",
+      "text": "가습기의 역할은 수분을 더하는 것이다"
+    },
+    {
+      "type": "paragraph",
+      "text": "배기 팬과 반대로 가습기는 물을 공기에 더합니다. 그러면 이슬점이 올라갑니다. 겨울에는 난방된 실내 공기가 건조하게 느껴져 가습기를 켜는 경우가 많습니다. 그러나 수분을 더하면 차가운 유리에 물이 맺히는 조건에도 가까워집니다."
+    },
+    {
+      "type": "source_note",
+      "text": "공기에 수분을 더하면 이슬점이 올라갑니다.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "glass",
+      "text": "창문은 방 안 공기보다 차가울 수 있다"
+    },
+    {
+      "type": "paragraph",
+      "text": "기상청의 예시는 상대습도 비율만으로 상태를 오해할 수 있음을 보여 줍니다. 차가운 공기는 상대습도가 높더라도 따뜻한 공기보다 수분량이 적을 수 있습니다. 겨울의 유리는 실내에서 가장 차가운 표면이 될 수 있으며 가습기로 올라간 이슬점보다 낮아질 수 있습니다. 반면 방 중앙은 평범하게 느껴질 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "결로는 공기를 이슬점까지 냉각할 때 생기며 차가운 유리는 국소적으로 그 조건을 만듭니다.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "turn-down",
+      "text": "EPA가 제시하는 대응은 수분원을 낮추는 것이다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 창문에 결로가 보이면 표면을 말리고 수분원을 줄이라고 안내합니다. 가습기는 즉시 출력을 낮출 수 있는 수분원입니다. 같은 페이지는 습도를 60% 미만, 이상적으로 30~50%로 유지하라고 권합니다. 기기가 의도적으로 물을 더하면 이 범위를 넘기 쉬워집니다."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA는 창문 결로를 계속 닦기만 할 일이 아니라 수분을 줄여야 한다는 신호로 봅니다.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "balance",
+      "text": "쾌적함과 젖은 유리는 양립하지 않을 수 있다"
+    },
+    {
+      "type": "paragraph",
+      "text": "건조한 공기가 불편하게 느껴질 수 있지만 이 페이지는 의학적 최소 습도를 정하지 않습니다. 가습기로 실내 습도를 더 높이면 유리가 차가운 경우 창문이 젖습니다. 출력을 낮추거나 창문이 더 젖는 것을 받아들여야 합니다. 자료에는 이슬점을 무시하고 유리를 젖지 않게 하는 세 번째 방법이 없습니다."
+    },
+    {
+      "type": "table",
+      "caption": "가습기가 켜져 있는데 창문이 젖어 있을 때.",
+      "headers": [
+        "바꾸는 행동",
+        "수분에 미치는 영향",
+        "나타날 수 있는 변화"
+      ],
+      "rows": [
+        [
+          "가습기 켜기",
+          "실내 공기의 이슬점이 올라간다",
+          "유리에 결로가 생긴다"
+        ],
+        [
+          "출력 낮추기",
+          "추가되는 수증기가 줄어든다",
+          "유리 온도가 새 이슬점보다 높으면 마를 수 있다"
+        ],
+        [
+          "물방울만 닦기",
+          "액체 물을 한 번 제거한다",
+          "기기가 계속 작동하면 물막이 다시 생긴다"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "창문이 젖으면 먼저 가습기 출력을 낮추고 창문의 단열 상태도 생각합니다.",
+        "가습기 배출구에서 떨어진 곳에서 습도를 측정합니다.",
+        "EPA의 이상적인 범위는 30~50%이지 '쾌적할수록 더 높게'가 아닙니다.",
+        "기기 설정을 바꾸지 않고 유리만 닦으면 증상을 잠시 없앨 뿐입니다."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "물을 숨기려고 창문을 가리지 마세요",
+      "text": "유리를 가리면 차가운 표면이 창틀이나 벽으로 옮겨갈 수 있습니다. EPA가 제시하는 대응은 수분을 줄이는 것이지 이슬점 현상을 숨기는 것이 아닙니다."
+    }
+  ],
+  "related_articles": [
+    "why-do-windows-get-condensation-on-the-inside",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-does-indoor-humidity-rise-during-winter"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "HUMIDIFIER-WET-WINDOWS",
+  "locale": "ko",
+  "slug": "why-can-a-humidifier-and-wet-windows-happen-together",
+  "translation_of": "HUMIDIFIER-WET-WINDOWS",
+  "topic_id": "moisture"
+}

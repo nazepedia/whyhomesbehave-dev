@@ -1,0 +1,193 @@
+{
+  "robots": "inherit",
+  "seo_title": "加湿器と濡れた窓が同時に起こる理由｜住宅現象研究室",
+  "meta_description": "加湿器は空気に水分を加えます。冷たいガラスはその空気の露点より低くなるため、部屋全体が飽和していると感じなくても窓は濡れます。",
+  "h1": "なぜ加湿器と濡れた窓が同時に起こるのか？",
+  "dek": "機器は設計どおりに働いています。窓は、加えられた水蒸気が冷たい表面に触れる場所を示しています。",
+  "answer_first": "加湿器は室内空気の水分を増やします。米国気象局は露点を、その空気が飽和する温度と定義しています。ガラスが露点より冷たければ、水はガラスに現れます。EPAは窓の結露を、水分源を減らすべき合図として挙げています。",
+  "claim_ids": [
+    "HUM-01",
+    "HUM-02",
+    "HUM-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "HUM-01",
+      "text": "加湿器が空気に水分を加えると露点が上がり、空気がその温度まで冷えると水蒸気が液体になります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "米国気象局は露点を、気圧一定のもとで空気が相対湿度100%になる温度と定義しています。",
+      "limitations": "気象局の例は屋外の天候を扱っています。加湿器の設定値や室内の安全な運転時間を示していません。"
+    },
+    {
+      "claim_id": "HUM-02",
+      "text": "窓に結露が見られる場合、表面を乾かし、水分源を減らします。室内相対湿度は60%未満、理想的には30～50%が目安です。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPAは結露した表面を乾かし、水分源を減らすよう案内し、室内湿度の理想範囲を示しています。",
+      "limitations": "特定の加湿器のブランドや冬季の設定値は指定していません。"
+    },
+    {
+      "claim_id": "HUM-03",
+      "text": "空気を加湿すると露点が上がり、冷たい窓ガラスでは結露しやすくなります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "NWS-DEWPOINT",
+        "EPA-MOLD"
+      ],
+      "supports": "露点の定義とEPAの結露・湿度管理の説明を合わせたものです。",
+      "limitations": "資料は特定の窓に対する加湿器の最大設定値を計算していません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "米国気象局は露点を、気圧一定のもとで空気を相対湿度100%まで冷却したときの温度と定義しています。露点が高いほど空気中の水蒸気が多くなります。",
+      "limitations": "このページは屋外の体感を扱っています。定義は室内空気にも当てはまりますが、室内の加湿器設定や窓の性能を指定する資料ではありません。"
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "室内相対湿度を60%未満、理想的には30～50%に保ち、濡れた表面を乾かして水分源を減らすよう勧めています。",
+      "limitations": "一般向けの湿気管理ガイドです。特定の加湿器や窓の最大湿度を示すものではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "adding",
+      "text": "加湿器の役割は水分を加えること"
+    },
+    {
+      "type": "paragraph",
+      "text": "排気ファンとは逆に、加湿器は水を空気へ加えます。それによって露点が上がります。冬には暖房された室内空気が乾燥して感じられるため、加湿器を使う人がいます。しかし水分を追加すると、冷たいガラスに液体が現れる条件にも近づきます。"
+    },
+    {
+      "type": "source_note",
+      "text": "空気に水分を加えると露点が上昇します。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "glass",
+      "text": "窓は部屋の空気より冷たいことがある"
+    },
+    {
+      "type": "paragraph",
+      "text": "気象局の例は、相対湿度の割合だけでは状態を誤解しやすいことを示しています。冷たい空気は相対湿度が高くても、暖かい空気より水分量が少ない場合があります。冬のガラスは室内で最も冷たい表面になることがあり、加湿器で上がった露点以下になる一方、部屋の中央は普通に感じられることがあります。"
+    },
+    {
+      "type": "source_note",
+      "text": "結露は空気を露点まで冷やすと起こり、冷たいガラスは局所的にその条件を作ります。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "turn-down",
+      "text": "EPAが示す対応は水分源を減らすこと"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは窓に結露が見られたら、表面を乾かして水分源を減らすよう案内しています。加湿器は、その場で出力を下げられる水分源です。同ページは湿度を60%未満、理想的には30～50%に保つ目安を示しています。機器が意図的に水を加えると、この範囲を超えやすくなります。"
+    },
+    {
+      "type": "source_note",
+      "text": "EPAは窓の結露を、単に拭き続けるのではなく水分を減らすべき合図として扱っています。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "balance",
+      "text": "快適さと濡れたガラスは両立しない場合がある"
+    },
+    {
+      "type": "paragraph",
+      "text": "乾燥した空気が不快に感じられることはありますが、このページは医学的な最低湿度を定めていません。加湿器で室内湿度をさらに上げると、ガラスが冷たい場合には窓が濡れます。出力を下げるか、窓が濡れることを受け入れるかです。資料には、露点を無視してガラスを濡らさない第三の方法は示されていません。"
+    },
+    {
+      "type": "table",
+      "caption": "加湿器を使っていて窓が濡れている場合。",
+      "headers": [
+        "変えること",
+        "水分への影響",
+        "見られる可能性のある変化"
+      ],
+      "rows": [
+        [
+          "加湿器をつける",
+          "室内空気の露点が上がる",
+          "ガラスが結露する"
+        ],
+        [
+          "出力を下げる",
+          "加わる水蒸気が減る",
+          "ガラス温度が新しい露点より高ければ乾く可能性がある"
+        ],
+        [
+          "水滴だけ拭き取る",
+          "液体の水を一度取り除く",
+          "加湿器が運転し続ければ水膜が戻る"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "窓が濡れている場合は、まず加湿器の出力を下げ、窓の断熱状態も考えます。",
+        "加湿器の吹き出し口から離れた場所で湿度を測ります。",
+        "EPAの理想範囲は30～50%であり、「心地よく感じるほど高くする」という意味ではありません。",
+        "機器の設定を変えずにガラスだけを拭くと、症状を一時的に取り除くだけです。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "水を隠すために窓を覆わない",
+      "text": "ガラスを覆うと、冷たい表面が窓枠や壁へ移る場合があります。EPAの対応は水分を減らすことであり、露点現象を隠すことではありません。"
+    }
+  ],
+  "related_articles": [
+    "why-do-windows-get-condensation-on-the-inside",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-does-indoor-humidity-rise-during-winter"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "HUMIDIFIER-WET-WINDOWS",
+  "locale": "ja",
+  "slug": "why-can-a-humidifier-and-wet-windows-happen-together",
+  "translation_of": "HUMIDIFIER-WET-WINDOWS",
+  "topic_id": "moisture"
+}

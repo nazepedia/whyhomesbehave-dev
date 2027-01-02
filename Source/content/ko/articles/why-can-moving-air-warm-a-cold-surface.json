@@ -1,0 +1,146 @@
+{
+  "robots": "inherit",
+  "seo_title": "공기 흐름이 차가운 표면을 데울 수 있는 이유 | 주택 현상 연구실",
+  "meta_description": "실내 공기 순환이 어떻게 차가운 표면으로 열을 전달해 결로 조건을 바꾸는지 설명합니다. 이는 수증기를 실외로 배출하는 것과는 다른 작용입니다.",
+  "h1": "공기를 움직이면 왜 차가운 표면이 따뜻해질 수 있을까?",
+  "dek": "정체된 공기는 차가운 표면 가까이에 더 차가운 층을 만듭니다. EPA는 공기를 순환시키면 열이 차가운 표면으로 전달된다고 설명합니다. 이는 제습이 아니라 열전달입니다.",
+  "answer_first": "방 중앙의 따뜻한 공기가 벽 모서리나 유리까지 닿지 않으면 그 표면은 반대편의 낮은 온도에 계속 노출됩니다. EPA는 공기 순환이 차가운 표면으로 열을 전달한다고 설명하며, 문 열기, 팬 사용, 가구를 벽에서 떼어 놓는 것을 순환을 늘리는 예로 듭니다. 움직이는 것은 열이지 공기에서 수분을 제거하는 과정이 아닙니다.",
+  "claim_ids": [
+    "MAWS-01",
+    "MAWS-02",
+    "MAWS-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "EPA-MOLD-GUIDE-CH2",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "MAWS-01",
+      "text": "EPA는 공기 순환이 차가운 표면으로 열을 전달한다고 설명합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "주택 습기 안내에서 문 열기, 팬 사용, 가구 이동을 언급한 부분에 이 효과가 나옵니다.",
+      "limitations": "풍속이나 표면 온도 상승량은 제시하지 않습니다. 어떤 팬이든 결로를 없앨 수 있다는 뜻은 아닙니다."
+    },
+    {
+      "claim_id": "MAWS-02",
+      "text": "공기 순환 증가는 단열과 함께 표면 온도를 높이는 방법 중 하나로 열거됩니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ],
+      "supports": "EPA 예방 안내서의 결로 방지 설명이 근거입니다.",
+      "limitations": "학교와 상업용 건물에 관한 문맥이며 주택용 팬의 사양을 정하지 않습니다."
+    },
+    {
+      "claim_id": "MAWS-03",
+      "text": "수분을 줄이는 것과 표면 온도를 높이는 것은 결로를 방지하는 서로 다른 두 방향입니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "자료는 두 방법을 나란히 설명하며 공기 순환을 제습이라고 부르지 않습니다.",
+      "limitations": "팬이 실외의 습한 공기를 동시에 들여올 가능성은 다루지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "공기 순환은 열을 차가운 표면으로 전달합니다. 팬 사용, 벽 모서리의 가구 이동, 차가운 옷장 문 열기가 순환을 늘리는 예로 제시됩니다.",
+      "limitations": "성능 데이터는 없습니다. 팬이 수분을 실외로 배출한다는 뜻은 아닙니다."
+    },
+    {
+      "source_id": "EPA-MOLD-GUIDE-CH2",
+      "title": "Mold Remediation in Schools and Commercial Buildings Guide: Chapter 2",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage (based on EPA 402-K-01-001, reprinted September 2008)",
+      "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-2",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "공기 순환 증가는 표면 온도를 높이는 방법 중 하나입니다.",
+      "limitations": "주택용 장비 기준은 아닙니다."
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "결로를 방지하는 두 방향은 상대습도를 낮추거나 표면 온도를 높이는 것입니다.",
+      "limitations": "공기 순환을 제습과 동일시하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "젖은 창문에 바람을 쏘이면 물기가 줄어들 때가 있습니다. 그렇다고 바람이 수증기를 창밖으로 날려 보냈다는 뜻은 아닙니다. 따뜻한 실내 공기가 다시 유리에 닿으면 공기에서 유리로 열이 전달되어 표면 온도가 올라갑니다. 표면 온도가 이슬점보다 높아지면 새로운 결로가 줄어들 수 있습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-page-says-heat-not-drying",
+      "text": "자료가 설명하는 것은 건조가 아니라 열의 이동이다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA의 설명은 '공기 순환이 열을 차가운 표면으로 전달한다'는 것입니다. 순환을 늘리는 방법으로 문 열기, 팬 사용, 가구를 벽에서 떨어뜨리는 것을 듭니다. 학교·상업용 건물 예방 안내서도 공기 순환 증가와 단열을 나란히 놓고, 둘 다 표면 온도를 높이는 방법이라고 설명합니다. 가정용 순환 팬을 제습기로 설명하는 자료는 없습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "공기 순환이 차가운 표면으로 열을 전달한다는 설명은 EPA 주택 안내에, 표면 온도를 높이는 방법으로 순환을 제시한 내용은 예방 안내서에 나옵니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME",
+        "EPA-MOLD-GUIDE-CH2"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "keep-the-two-directions-apart",
+      "text": "열을 전달하는 것과 수분을 제거하는 것은 다른 작용이다"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Tech는 결로 방지를 상대습도를 낮추거나 표면 온도를 높이는 두 방법으로 나눕니다. 실내 공기를 움직이는 것은 두 번째 방법에 작용합니다. 팬이 욕실의 습한 공기를 더 차가운 방으로 보내면 수증기가 늘고 이슬점이 올라가 첫 번째 조건은 오히려 나빠질 수도 있습니다. 자료는 전체적인 순효과를 보장하지 않습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "결로를 방지하는 두 방향은 상대습도를 낮추거나 표면 온도를 높이는 것입니다.",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "실내 순환 팬을 실외 배기의 대체품으로 사용하지 마세요",
+      "text": "수분을 집 밖으로 보내려면 실외로 연결된 배기 덕트가 필요합니다. 실내 공기를 순환시키는 것만으로는 수분이 밖으로 나가지 않습니다. 순환이 바꾸는 것은 표면을 데울 수 있는지 여부입니다."
+    }
+  ],
+  "related_articles": [
+    "why-does-still-air-near-a-cold-wall-stay-wet",
+    "why-can-a-closed-closet-stay-colder-than-the-room",
+    "why-does-a-bathroom-fan-clear-a-fogged-mirror"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "heat-airflow"
+  ],
+  "content_id": "MOVING-AIR-WARMS-SURFACE",
+  "locale": "ko",
+  "slug": "why-can-moving-air-warm-a-cold-surface",
+  "translation_of": "MOVING-AIR-WARMS-SURFACE",
+  "topic_id": "condensation"
+}

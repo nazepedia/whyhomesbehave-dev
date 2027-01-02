@@ -1,0 +1,169 @@
+{
+  "robots": "inherit",
+  "seo_title": "水蒸気の拡散と空気が運ぶ水分の違い｜住宅現象研究室",
+  "meta_description": "拡散と空気による移動を区別します。後者は水蒸気を含む空気のかたまりを壁内へ運びます。Virginia Techの教材は、壁の空洞では拡散の50～100倍の水分量になる可能性を示しています。",
+  "h1": "水蒸気の拡散と空気が運ぶ水分はどう違うのか？",
+  "dek": "水蒸気は透湿性のある材料をゆっくり通過することも、流れる空気に乗って移動することもあります。Virginia Techは、壁の空洞への空気侵入が拡散の50～100倍の水分を運ぶ場合があると記しています。",
+  "answer_first": "拡散とは、水蒸気が濃度の高い側から低い側へ透湿性のある材料を通って移動することです。空気による移動では、圧力差によって水蒸気を含む空気のかたまりが開口部を通ります。Virginia Techの教材は、壁の空洞に入る空気が拡散の約50～100倍の水分を運ぶ場合があるとしています。これは一般的な比較であり、あなたの家の測定値ではありません。",
+  "claim_ids": [
+    "DVAM-01",
+    "DVAM-02",
+    "DVAM-03"
+  ],
+  "source_ids": [
+    "VT-EXT-MOISTURE-2020",
+    "BSC-BSD-106"
+  ],
+  "claims": [
+    {
+      "claim_id": "DVAM-01",
+      "text": "密封されていない貫通部や継ぎ目から、水蒸気を含む空気が壁の空洞へ入り込むことがあります。空気侵入は、拡散より50～100倍の水分を壁の空洞へ運ぶ場合があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Techの教材は、壁の空洞への空気侵入による水分量を拡散と比較しています。",
+      "limitations": "50～100倍は一般的な比較であり、特定の壁の測定結果ではありません。気候や圧力条件をすべて示した試験記録も含まれていません。"
+    },
+    {
+      "claim_id": "DVAM-02",
+      "text": "水蒸気は透湿性のある材料を通り、高濃度側から低濃度側へ拡散します。一般に空気流が運ぶ水分より少ない場合がありますが、水蒸気圧や熱の駆動力が強い条件では異なります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Techの教材は拡散の方向と空気移動との比較を説明しています。",
+      "limitations": "すべての壁や季節に当てはまる絶対的な上限ではありません。"
+    },
+    {
+      "claim_id": "DVAM-03",
+      "text": "防湿層は水蒸気の移動を遅らせますが、通常はそれだけで空気を遮断する気密層にはなりません。湿った空気の流れは水蒸気も運びます。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106は防湿層と気密層の機能を区別しています。",
+      "limitations": "同文書は気候による防湿層の配置も扱いますが、既存の特定壁に適用した診断ではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "水蒸気は高濃度側から低濃度側へ透湿材料を通って拡散すること、湿った空気の侵入は壁の空洞に拡散の50～100倍の水分を運ぶ場合があること。",
+      "limitations": "一般教材の比較であり、50～100倍は個別の壁の測定値ではありません。"
+    },
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2026-12-31",
+      "supports": "防湿層は水蒸気拡散を遅らせ、気密層は空気の流れを止めるという機能の違い。湿った空気の流れも水蒸気を運びます。",
+      "limitations": "建築科学の一般資料であり、個別住宅の壁の漏気試験ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "壁の中に入る水は、雨だけが原因ではありません。水蒸気は材料をゆっくり通って移動することも、水蒸気を含む空気のかたまりが穴を通って流れ込むこともあります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "diffusion-is-through-the-material",
+      "text": "拡散は材料を通るゆっくりした移動"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Techは水蒸気が高濃度側から低濃度側へ透湿性のある材料を通って移動すると説明しています。シャワーや調理で生じた水蒸気が壁・天井の仕上げを通る場合や、夏の屋外の水蒸気が室内方向へ移動する場合があります。通常は空気流が運ぶ水分より少ないと説明されていますが、水蒸気圧や熱の駆動力が大きい条件は別です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-carries-a-parcel",
+      "text": "空気が水分をまとめて運ぶ"
+    },
+    {
+      "type": "paragraph",
+      "text": "貫通部や継ぎ目が密封されていないと、室内外や暖冷房空間の間で湿った空気が流れ込みます。Virginia Techは壁の空洞に入る空気が拡散の50～100倍の水分を運ぶ場合があると記載しています。経路には、室内空気から壁内、室内空気から屋根裏、夏の屋外空気から室内、床下空間から居室への移動が含まれます。"
+    },
+    {
+      "type": "source_note",
+      "text": "50 到 100 倍是這份 2020 年延伸教材對牆體空腔的一般比較，不是氣密檢測報告。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "names-are-not-interchangeable",
+      "text": "名称が違えば、役割も違う"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106は防湿層と気密層を区別しています。防湿層は水蒸気の拡散を遅らせ、気密層は空気の流れを止めます。湿った空気の流れは水蒸気を運ぶため、拡散だけを抑える層に穴が残っていれば、より大きな水分移動を止められない場合があります。"
+    },
+    {
+      "type": "source_note",
+      "text": "緩阻層不負責擋空氣、氣密層才負責，出自 BSD-106。",
+      "source_ids": [
+        "BSC-BSD-106"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "二つの移動メカニズム。",
+      "headers": [
+        "メカニズム",
+        "水分の移動方法",
+        "資料にある規模"
+      ],
+      "rows": [
+        [
+          "水蒸気の拡散",
+          "水蒸気が透湿性材料を通って移動する。",
+          "空気による移動より少ない場合がある。"
+        ],
+        [
+          "空気が運ぶ水分",
+          "湿った空気が隙間を通ってまとまって移動する。",
+          "壁の空洞では拡散の50～100倍となる場合がある。"
+        ],
+        [
+          "防湿層だけを追加",
+          "水蒸気の拡散を遅らせる。",
+          "穴を通る空気流を止めるとは限らない。"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "倍率はあなたの壁の測定値ではありません",
+      "text": "50～100倍という倍率は、あなたの壁の成績表ではありません。煙ペン、ブロワードア試験、壁を開ける調査の代わりにはなりません。この数字だけで防湿層をどちら側に置くべきか判断することもできません。"
+    }
+  ],
+  "related_articles": [
+    "what-does-a-vapor-retarder-do-that-an-air-barrier-does-not",
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "what-does-an-air-barrier-do-in-a-house"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "content_id": "DIFFUSION-VS-AIR-MOISTURE",
+  "locale": "ja",
+  "slug": "what-is-the-difference-between-vapor-diffusion-and-air-carried-moisture",
+  "translation_of": "DIFFUSION-VS-AIR-MOISTURE",
+  "topic_id": "moisture"
+}

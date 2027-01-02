@@ -1,0 +1,172 @@
+{
+  "robots": "inherit",
+  "seo_title": "湿った外気で換気すると室内の水分が増えることがある理由｜住宅現象研究室",
+  "meta_description": "換気は外の空気を室内へ入れます。外が乾いているときだけ水分を減らせます。暖かく湿った外気の場合、EPAは除湿を挙げています。",
+  "h1": "湿った外気で換気すると、なぜ室内がさらに湿ることがあるのか？",
+  "dek": "換気は外気を室内へ取り込みます。外が冷たく乾燥していれば換気で水分を運び出せますが、暖かく湿っていれば、取り込む空気そのものが水分を含みます。EPAはこの二つの条件に異なる対処を示しています。",
+  "answer_first": "換気によって水分を外へ出せるのは、取り込む空気が室内より乾燥している場合です。EPAのカビ対策ガイドは、外気が冷たく乾燥しているときは換気を増やして水分を減らし、暖かく湿っているときは除湿するよう説明しています。別のページも、外気が湿っていないときに限って窓開けを湿度低減策として挙げています。",
+  "claim_ids": [
+    "HOAV-01",
+    "HOAV-02",
+    "HOAV-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD-GUIDE-CH2",
+    "EPA-CARE-AIR",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "HOAV-01",
+      "text": "空気中の水分を減らすには、外気が冷たく乾燥しているときは換気を増やし、外気が暖かく湿っているときは除湿します。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ],
+      "supports": "EPAの学校・商業建築向けカビ対策章は、空気中の水分を減らす異なる方法として、この二つの条件を並べています。",
+      "limitations": "対象は学校・商業建築のガイドであり、住宅の換気量基準ではありません。冷たい・乾燥した・暖かい・湿った状態の数値しきい値も示していません。"
+    },
+    {
+      "claim_id": "HOAV-02",
+      "text": "室内湿度を下げるため、EPAの室内空気ガイドは、外気が湿っていないときは窓を開け、暖かい天候ではエアコンを使うと説明しています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-CARE-AIR"
+      ],
+      "supports": "「Care for Your Air」の湿度調整の項は、窓開けとエアコンの使用をこのように区別しています。",
+      "limitations": "同ページは室内相対湿度を30～50%に保つことも勧めています。これは一般的な室内空気の推奨であり、換気量でも健康診断でもありません。"
+    },
+    {
+      "claim_id": "HOAV-03",
+      "text": "夏に屋外空気が住宅内へ漏れ込むと、室内空気に湿度が加わります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Techは、夏に屋外空気が室内へ浸入することを、湿度を室内空気へ加える経路の一つとして挙げています。",
+      "limitations": "これは夏の条件に関する経路であり、年間を通した結論ではありません。漏気量も定量化していません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD-GUIDE-CH2",
+      "title": "Mold Remediation in Schools and Commercial Buildings Guide: Chapter 2",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage (based on EPA 402-K-01-001, reprinted September 2008)",
+      "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-2",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "冷たく乾燥した外気は換気によって水分を減らすことができ、暖かく湿った外気の場合は除湿するという説明です。",
+      "limitations": "学校・商業建築向けのガイド（EPA 402-K-01-001、2008年9月再版）です。住宅の換気回数や湿度の数値しきい値はありません。"
+    },
+    {
+      "source_id": "EPA-CARE-AIR",
+      "title": "Care for Your Air: A Guide to Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/care-your-air-guide-indoor-air-quality",
+      "published_at": "2026-08-17",
+      "accessed_at": "2027-01-02",
+      "supports": "外気が湿っていないときは窓開けで湿度を下げ、暖かい天候ではエアコンを使うという説明です。",
+      "limitations": "一般的な室内空気ガイドです。30～50%は同ページの湿度推奨であり、特定の窓を評価する基準ではありません。"
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "夏に外気が漏れ込むと、室内空気へ湿度が加わるという説明です。",
+      "limitations": "経路一覧の一つであり、気密試験の結果ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "窓を開けたり排気を行ったりすると、その時点の外気と入れ替わります。「新鮮な空気」が抽象的に入るわけではありません。その空気が暖かく湿っていれば、室内の水分は減るのではなく増えることがあります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ventilation-swaps-parcels",
+      "text": "換気は外の空気のかたまりと入れ替える"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAの対策ガイドは、水漏れを修理したうえで、外気が冷たく乾燥している場合は換気を増やし、暖かく湿っている場合は除湿すると説明しています。同じ空気の入れ替えでも、天候によって二つの異なる対処に分けています。"
+    },
+    {
+      "type": "source_note",
+      "text": "冷たく乾燥しているときは換気、暖かく湿っているときは除湿という説明は、EPAの学校・商業建築向けカビ対策章にあります。住宅の設計基準ではありません。",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-home-guide-says-the-same-split",
+      "text": "住宅向けの空気ガイドも窓開けに条件を付けている"
+    },
+    {
+      "type": "paragraph",
+      "text": "「Care for Your Air」は、湿度を下げるには外気が湿っていないときに窓を開け、暖かい天候ではエアコンを使うと説明しています。年間を通じて窓を開けるのが正しいとは述べていません。Virginia Techは漏気の方向から説明し、夏に外気が室内へ入ると室内空気に湿度が加わると述べています。この季節には、意図的な窓開けも意図しない漏気も、同じように湿った空気を運び込むことがあります。"
+    },
+    {
+      "type": "source_note",
+      "text": "窓開けの条件と夏の浸入による湿度追加は、EPAの室内空気ガイドとVirginia Techの湿気資料にそれぞれ記載されています。",
+      "source_ids": [
+        "EPA-CARE-AIR",
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "外気の状態によって換気の水分への影響は変わる。",
+      "headers": [
+        "外気の状態",
+        "資料が示す水分への対応",
+        "誤って解釈してはいけないこと"
+      ],
+      "rows": [
+        [
+          "冷たく乾燥している",
+          "換気を増やすことで空気中の水分を減らせる。",
+          "どの冬の日でも窓を長時間開けるよう求めているわけではない。"
+        ],
+        [
+          "暖かく湿っている",
+          "ガイドは換気で乾燥させるのではなく、除湿を挙げる。",
+          "窓を絶対に開けてはいけないという意味ではなく、窓開けを除湿とみなせないということ。"
+        ],
+        [
+          "夏に隙間から浸入する",
+          "教材はこの経路が室内の湿度を増やすと説明する。",
+          "この住宅の漏気量を示すものではない。"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "この記事は窓を開ける時刻表ではありません",
+      "text": "この資料は、窓を開ける時間の表を示していません。相対湿度や露点に基づく開閉のしきい値もありません。外気が乾燥しているかは、その時点の屋外の状態で判断し、月の名前で決めるものではありません。"
+    }
+  ],
+  "related_articles": [
+    "how-does-ventilation-remove-indoor-moisture",
+    "why-do-basements-feel-damp-in-summer",
+    "why-can-a-short-cycling-air-conditioner-leave-humidity-behind"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "content_id": "HUMID-OUTDOOR-AIR-VENT",
+  "locale": "ja",
+  "slug": "why-can-ventilating-with-humid-outdoor-air-raise-indoor-moisture",
+  "translation_of": "HUMID-OUTDOOR-AIR-VENT",
+  "topic_id": "moisture"
+}

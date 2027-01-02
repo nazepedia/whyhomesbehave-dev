@@ -1,0 +1,192 @@
+{
+  "robots": "inherit",
+  "seo_title": "部屋は乾いて感じるのに窓が濡れる理由｜住宅現象研究室",
+  "meta_description": "ガラスは露点より冷たくなる一方で、部屋の相対湿度は普通に感じられることがあります。EPAは窓の水分を水分源を減らす合図としています。",
+  "h1": "部屋は乾いて感じるのに、なぜ窓は濡れているのか？",
+  "dek": "空気の感じ方とガラスに触れることは、別の測定です。露点を超える必要があるのは、そのうち一方だけです。",
+  "answer_first": "表面が接している空気の露点より冷たくなると、結露が起こります。米国気象局は露点を定義し、相対湿度だけでは誤解を招くことがあると説明しています。部屋の空気はそれほど湿って感じなくても、冬のガラスは水を集めるほど冷たくなることがあります。EPAは水を拭き取り、水分源を減らすよう案内しています。",
+  "claim_ids": [
+    "WWR-01",
+    "WWR-02",
+    "WWR-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "WWR-01",
+      "text": "空気が露点まで冷えると、液体の水が生じます。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "これは気象局による露点の定義です。",
+      "limitations": "このページは窓製品の性能評価をしていません。"
+    },
+    {
+      "claim_id": "WWR-02",
+      "text": "相対湿度が普通に感じられる範囲でも、露点が高ければ冷たい表面に水が付くことがあります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "同ページは相対湿度が誤解を招く場合があり、露点が高いほど空気中の水分が多いと説明しています。",
+      "limitations": "数値例は屋外の例です。"
+    },
+    {
+      "claim_id": "WWR-03",
+      "text": "窓の結露は、室内の水分を減らす必要があることを示す合図です。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPAは表面を乾かして水分源を減らすよう述べ、室内湿度の理想範囲を30～50%としています。",
+      "limitations": "ガラスの表面温度は指定していません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "米国気象局は露点を、気圧一定のもとで空気を相対湿度100%まで冷却したときの温度と定義しています。露点が高いほど空気中の水蒸気が多くなります。ページの例は、気温30・露点30で相対湿度100%、気温80・露点60で相対湿度50%です。後者のほうが露点が高いため、より蒸し暑く感じます。",
+      "limitations": "このページは屋外の体感を扱っています。定義は室内空気にも当てはまりますが、住宅検査のガイドではなく、例の数値も室内の目標値ではありません。"
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "室内相対湿度を60%未満、理想的には30～50%に保つこと、濡れた場所を24～48時間以内に乾かすこと、窓・壁・配管の結露を拭き取り水分源を減らすこと、シャワー時に浴室ファンや窓を使うこと、調理時に換気すること、乾燥機を可能な限り屋外へ排気すること、必要に応じて冷房や除湿機を使うことを勧めています。また、冷水管の保温が結露の低減に役立ち、可能であれば空気循環を増やすことも説明しています。",
+      "limitations": "一般向けの説明であり、住宅検査の代わりにはなりません。汚れが漏水によるものかどうかの判定や、医療上の助言は行っていません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-measurements",
+      "text": "部屋とガラスは、同じ温度計では測れない"
+    },
+    {
+      "type": "paragraph",
+      "text": "部屋の中央にある湿度計が示すのは、その場所の空気の状態です。窓は屋外に近く、より冷たくなりやすい場所です。露点とは、気圧が一定のとき空気が飽和するために到達しなければならない温度です。ガラスがその温度以下なら、部屋が蒸し風呂のように感じられなくても、空気中の水分がガラスに付きます。"
+    },
+    {
+      "type": "source_note",
+      "text": "気象局の定義では、表面温度が結露を起こす条件になります。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "percentage",
+      "text": "普通の湿度の割合でも、ガラスの表面ではすでに飽和していることがある"
+    },
+    {
+      "type": "paragraph",
+      "text": "気象局は、冷たく飽和した空気と、相対湿度50%の暖かい空気を比較し、割合だけでは誤解を招くと説明しています。冬の室内空気は熱帯のように感じられない相対湿度でも、露点が単板ガラスの温度を上回る場合があります。濡れたガラスは局所的な飽和を示すもので、部屋全体への判定ではありません。"
+    },
+    {
+      "type": "source_note",
+      "text": "表面温度が分からなければ、相対湿度だけでガラスの結露は予測できません。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-epa-asks",
+      "text": "目に見える水分への対処"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは窓の結露を、表面を乾かして水分源を減らす合図としています。室内相対湿度は60%未満、理想的には30～50%が目安です。加湿器の設定を下げる、シャワー中に換気扇を回す、または水分が多いままなら非常に冷たいガラスには再び水が付くと理解することが考えられます。"
+    },
+    {
+      "type": "source_note",
+      "text": "EPAは目に見える結露と湿度を下げる対策を結び付けています。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-failure",
+      "text": "濡れたガラスが、窓の故障を意味するとは限らない"
+    },
+    {
+      "type": "paragraph",
+      "text": "この記事はU値や窓の気密性能を測定しません。冷たい表面と露点で室内側の水分を説明しています。壁内への漏水は別の現象です。水が二枚のガラスの間にある場合も、密閉ガラスユニットの問題であり、ここでは診断しません。"
+    },
+    {
+      "type": "table",
+      "caption": "感じ方とガラスの状態が一致しない理由。",
+      "headers": [
+        "気付いたこと",
+        "実際に比較しているもの",
+        "誤った結論"
+      ],
+      "rows": [
+        [
+          "部屋の空気は快適に感じる",
+          "皮膚が感じる空気温度",
+          "窓から雨水が入っているに違いない"
+        ],
+        [
+          "ガラスが濡れている",
+          "ガラス温度と露点",
+          "湿度計が壊れている"
+        ],
+        [
+          "湿度の割合は普通に見える",
+          "相対湿度であり、露点ではない",
+          "水分は室内に加わっていない"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "室内の湿度を測り、ガラスの状態は別に確認します。",
+        "窓を交換する前に、加湿器や屋外へ排気されない水分源を減らします。",
+        "窓台を拭き、水が窓枠にたまらないようにします。",
+        "この記事を窓の性能評価として使わないでください。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "ガラスの層間にある水は別の現象です",
+      "text": "密閉ガラスユニットの内部にある水分は、室内側表面の結露とは異なります。この記事が扱うのは部屋側の表面です。"
+    }
+  ],
+  "related_articles": [
+    "why-do-windows-get-condensation-on-the-inside",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-can-a-humidifier-and-wet-windows-happen-together"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "WINDOW-WET-ROOM-DRY",
+  "locale": "ja",
+  "slug": "why-can-windows-be-wet-when-the-room-feels-dry",
+  "translation_of": "WINDOW-WET-ROOM-DRY",
+  "topic_id": "condensation"
+}

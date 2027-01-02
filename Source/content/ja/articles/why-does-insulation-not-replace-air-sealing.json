@@ -1,0 +1,146 @@
+{
+  "robots": "inherit",
+  "seo_title": "断熱材が気密処理の代わりにならない理由｜住宅現象研究室",
+  "meta_description": "断熱と気密は別の役割です。米国エネルギー省が断熱材を追加する前の気密処理を重視し、隙間が性能を下げ、結露につながる可能性がある理由を説明します。",
+  "h1": "断熱材はなぜ気密処理の代わりにならないのか？",
+  "dek": "断熱は熱の流れを遅くし、気密処理は空気の移動を抑えます。エネルギー省の資料は、断熱材を追加する前に気密処理を行う順序を示し、隙間は性能を低下させ、結露を招く可能性があると説明しています。",
+  "answer_first": "断熱材は気密層そのものではありません。既存住宅に断熱材を追加する前に、適切な気密処理が済んでいることを確認するよう、エネルギー省のページは述べています。2006年の冊子は「気密処理で家を気密にし、断熱で家を快適にする」という順序を示し、隙間は性能を低下させて結露を招く可能性があると説明しています。材料で塞がれていない経路があれば、空気はそこを通り続けます。",
+  "claim_ids": [
+    "INAS-01",
+    "INAS-02",
+    "INAS-03"
+  ],
+  "source_ids": [
+    "DOE-ADD-INSULATION",
+    "DOE-HOUSE-SYSTEM-2006",
+    "BSC-BSD-106"
+  ],
+  "claims": [
+    {
+      "claim_id": "INAS-01",
+      "text": "断熱材を追加する前に、住宅が適切に気密処理されていることを確認する必要があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-ADD-INSULATION"
+      ],
+      "supports": "既存住宅への断熱追加に関するエネルギー省のページは冒頭でこの点を求め、エネルギー評価が気密処理すべき箇所の特定に役立つと述べています。",
+      "limitations": "「適切」とされる漏気量の数値基準は示されていません。"
+    },
+    {
+      "claim_id": "INAS-02",
+      "text": "気密処理は家を気密にし、断熱は家を快適にします。順序は、先に漏気を塞ぎ、その後に断熱材を施工することです。隙間は性能を下げ、結露を招く可能性があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "冊子のステップ2とステップ3の対比が根拠です。",
+      "limitations": "「気密」は漏気がゼロであるという実測結果を意味しません。結露は起こり得る結果として記載されています。"
+    },
+    {
+      "claim_id": "INAS-03",
+      "text": "気密層の役割は空気を遮断することであり、通常、水蒸気を遅らせる層や断熱材だけでその役割を代替することはできません。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106は、空気を遮断する役割を気密層に割り当てています。",
+      "limitations": "熱抵抗と気密性の両方を持つ材料が存在する可能性は否定していません。すべての断熱材が漏気するという意味ではなく、役割を混同してはいけないという説明です。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-ADD-INSULATION",
+      "title": "Adding Insulation to an Existing Home",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guidance",
+      "url": "https://www.energy.gov/energysaver/adding-insulation-existing-home",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "断熱材を追加する前に気密処理を行うこと。",
+      "limitations": "漏気量の数値基準は示されていません。"
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "先に気密処理を行い、その後に断熱すること。隙間は性能を低下させ、結露を招く可能性があります。",
+      "limitations": "2006年の手順説明であり、特定の材料を禁止する一覧ではありません。"
+    },
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2027-01-02",
+      "supports": "空気を遮断するのは気密層の役割であり、層の名称だけで機能を置き換えることはできません。",
+      "limitations": "特定の断熱製品の通気性を試験した資料ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "壁に断熱材を入れると、材料を通る熱の移動は遅くなります。しかし、塞がれていない隙間を空気が見つければ、熱や水蒸気を伴ってその脇を通り抜けます。その経路は、断熱材の熱抵抗値だけでは説明できません。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-order-is-the-argument",
+      "text": "施工の順序そのものが重要な論点"
+    },
+    {
+      "type": "paragraph",
+      "text": "既存住宅への断熱追加に関するページは、断熱する前に住宅が適切に気密処理されていることを確認するよう最初に述べています。エネルギー評価は、密閉すべき箇所を見つける助けになります。2006年の冊子は「気密処理で家を気密にし、断熱で家を快適にする」と対比しています。先に漏気を塞ぎ、その後に断熱します。隙間を残して材料だけを敷けば、性能が落ち、結露につながる可能性もあります。"
+    },
+    {
+      "type": "source_note",
+      "text": "先に気密処理を行うという順序は、エネルギー省の断熱ページと2006年の冊子の両方に記載されています。",
+      "source_ids": [
+        "DOE-ADD-INSULATION",
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "names-are-not-substitutes",
+      "text": "名称が違う機能の代わりにはならない"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106は水蒸気を遅らせる層と気密層を区別しています。この区別は断熱材にも当てはまります。空気を遮断するのは気密層の役割です。熱抵抗を持つ材料であっても、連続した空気遮断層として施工し、継ぎ目を密封しない限り、空洞を「埋めた」という理由だけで気密層とはみなせません。冊子がいうバイパスは、充填後も残り得る隠れた通路です。"
+    },
+    {
+      "type": "source_note",
+      "text": "空気を遮断するのは気密層の役割であり、名称だけで機能を置き換えられないという区別はBSD-106に基づきます。",
+      "source_ids": [
+        "BSC-BSD-106"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "断熱材そのものを否定する記事ではありません",
+      "text": "冊子は断熱を家を快適にする段階として位置づけていますが、気密処理より先に、または単独で行うことを勧めてはいません。ここで明確にしているのは、熱抵抗と気密性は同じではないという点です。"
+    }
+  ],
+  "related_articles": [
+    "why-seal-air-leaks-before-adding-insulation",
+    "what-does-an-air-barrier-do-in-a-house",
+    "why-do-gaps-and-compression-change-what-insulation-does"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "INSULATION-NOT-AIR-SEAL",
+  "locale": "ja",
+  "slug": "why-does-insulation-not-replace-air-sealing",
+  "translation_of": "INSULATION-NOT-AIR-SEAL",
+  "topic_id": "heat-airflow"
+}

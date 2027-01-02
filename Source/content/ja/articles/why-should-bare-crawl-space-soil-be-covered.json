@@ -1,0 +1,147 @@
+{
+  "robots": "inherit",
+  "seo_title": "床下のむき出しの土を覆うべき理由｜住宅現象研究室",
+  "meta_description": "EPAが床下の土をプラスチックシートで覆い、地面からの水分を防ぐよう勧める理由を説明します。同じ文にある換気の記述だけで、設計全体を説明できるわけではありません。",
+  "h1": "床下のむき出しの土は、なぜ覆う必要があるのか？",
+  "dek": "土壌は床下の空気へ水分を供給します。EPAは地面から水分が入るのを防ぐため、土の上をプラスチックシートで覆う方法を挙げています。同じ文は床下を十分に換気することも求めていますが、現代の設計全体を説明するものではありません。",
+  "answer_first": "EPAは、床下の土の上にプラスチックシートを敷くのは地面からの水分を防ぐためだと説明し、同時に床下を十分に換気するよう述べています。シートは土壌という水分源を対象にしています。このページは密閉・非換気型の床下空間について説明していないため、この一文をあらゆる床下工法の全体像とみなすことはできません。",
+  "claim_ids": [
+    "CRCV-01",
+    "CRCV-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "CRCV-01",
+      "text": "床下の土にプラスチックシートを敷くのは、地面から水分が入るのを防ぐためです。EPAは同じ文で床下を十分に換気することも求めています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAの住宅内湿気に関するページの対策一覧に記載されています。",
+      "limitations": "この文はシートによる被覆と換気を併記していますが、非換気で室内環境に調整された床下空間については扱っていません。シートの厚さや重ね幅も示していません。"
+    },
+    {
+      "claim_id": "CRCV-02",
+      "text": "湿った床下の空気は、空気の漏れによって室内に入り込むことも、拡散によって建物内へ移動することもあります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Techは、床下空間と室内の間の漏気を空気が水分を運ぶ経路として挙げ、湿った床下空気が建物へ拡散することも説明しています。",
+      "limitations": "これは水分の移動経路の一覧です。プラスチックシートを敷けば両方の経路がなくなるとも、どちらが大きいとも述べていません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "地面からの水分を防ぐために土をプラスチックシートで覆うこと、同じページで床下を十分に換気することが述べられています。",
+      "limitations": "一般的な対策一覧の一項目です。密閉型の床下空間の設計には触れていないため、その工法を評価する記述と読むことはできません。"
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "床下の空気は漏気によって室内へ入り込み、湿った床下の空気は拡散によって建物内へ移動する可能性があります。",
+      "limitations": "量は示されておらず、被覆材の効果を試験した資料でもありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "床下がむき出しの土であれば、土の表面は継続的な水分源になります。上の部屋に水たまりが見えなくても、床下の空気は屋外や室内より湿っていることがあり、隙間や材料を通って上へ移動する場合があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-cover-is-aimed-at-the-ground",
+      "text": "シートが対象にするのは地面という水分源"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAの対策一覧は、床下の土にプラスチックシートを敷いて地面からの水分を防ぎ、床下を十分に換気するよう述べています。前半は土壌と空気の間に層を設け、地面からその空間へ直接水分が入るのを減らす方法です。後半も同じページにある記述であり、この記事が独自に付け加えた条件ではありません。"
+    },
+    {
+      "type": "source_note",
+      "text": "プラスチックシートによる被覆と「十分な換気」は、EPAの同じ対策項目に記載されています。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-that-air-can-leave-the-crawl-space",
+      "text": "床下の湿った空気には、上階へ移動する経路もある"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Techは、液体の水にならなくても起こる二つの経路を挙げています。床下空間と室内の間に漏れがあれば、水蒸気を含む空気が室内へ入ります。また、湿った床下の空気は拡散によって建物内へ移動することもあります。土を覆うことは発生源への対策ですが、この教材はそれによって二つの経路が消えるとは述べていません。"
+    },
+    {
+      "type": "table",
+      "caption": "EPAのこの対策文に含まれること、含まれないこと。",
+      "headers": [
+        "記載されていること",
+        "意味すること",
+        "そこからは言えないこと"
+      ],
+      "rows": [
+        [
+          "土をプラスチックシートで覆う",
+          "床下へ入る地面由来の水分を減らす。",
+          "特定の厚さ、継ぎ目テープ、排水の代替を指定すること。"
+        ],
+        [
+          "同時に十分な換気を保つ",
+          "同じページで換気と被覆を併記している。",
+          "非換気で調整された床下空間を評価すること。"
+        ],
+        [
+          "別資料にある上向きの経路",
+          "湿った空気が漏気や拡散で上階へ移動する可能性がある。",
+          "被覆後に問題が必ず解消すること。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "床下の空気が漏気によって室内へ入り、湿った床下の空気が拡散でも建物へ移動し得ることは、Virginia Techの資料に記載されています。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "一般的な一覧を床下工事の仕様書にしないでください",
+      "text": "既存の地面排水、屋外地盤の勾配、すでにシートが敷かれているかどうかによって、この説明の意味は変わります。EPAのページは点検手順を示していません。この記事は、むき出しの土がなぜ水分源として挙げられるのかを説明するものです。"
+    }
+  ],
+  "related_articles": [
+    "what-does-a-crawl-space-vapor-retarder-do",
+    "why-can-a-crawl-space-make-a-house-damp",
+    "how-can-crawl-space-air-reach-the-rooms-above"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "COVER-CRAWL-SOIL",
+  "locale": "ja",
+  "slug": "why-should-bare-crawl-space-soil-be-covered",
+  "translation_of": "COVER-CRAWL-SOIL",
+  "topic_id": "moisture"
+}
