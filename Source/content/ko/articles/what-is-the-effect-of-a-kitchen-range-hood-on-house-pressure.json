@@ -1,0 +1,229 @@
+{
+  "robots": "inherit",
+  "seo_title": "레인지 후드가 주택 내부 압력에 미치는 영향｜보충 공기와 역류 주의사항",
+  "meta_description": "레인지 후드가 실내 공기를 실외로 배출하면 주택 내부가 음압이 될 수 있습니다. 보충 공기 부족과 연소기기 배기 역류에 주의해야 합니다.",
+  "h1": "주방 레인지 후드는 주택 내부 압력에 어떤 영향을 줄까?",
+  "dek": "배기 팬은 실내 공기를 밖으로 내보냅니다. 보충 공기가 충분히 들어오지 않으면 주택 내부 압력이 낮아지고 다른 틈에서 공기를 끌어들일 수 있습니다.",
+  "answer_first": "레인지 후드가 공기를 실외로 배출하면 주택 내부 압력이 실외보다 낮아질 수 있습니다. 공기는 다른 개구부나 틈으로 들어오며 급기가 부족하면 연소기기의 배기가 역류할 위험도 생깁니다. DOE와 EPA는 배기 팬을 설계할 때 보충 공기와 연소 안전을 고려하라고 설명합니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "실외 배기식 레인지 후드는 주택에서 공기를 빼내며 보충 공기가 부족하면 실내를 음압 상태로 만들 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOE 주방 배기 안내와 EPA 개보수 안내는 대풍량 배기와 보충 공기의 관계를 설명합니다.",
+      "limitations": "주택 압력 차이는 누기, 다른 환기 설비, 바람, 굴뚝 효과에도 영향을 받습니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "보충 공기는 배기로 빠져나간 공기를 대체하는 데 필요합니다. 공급량이 부족하면 공기는 건물 외피의 틈이나 다른 개구부에서 들어올 수 있습니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOE와 EPA 자료는 풍량이 큰 주방 팬과 보충 공기의 필요성을 다룹니다.",
+      "limitations": "자료는 개별 주택의 필요 보충 풍량을 계산하지 않습니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "음압은 연소기기의 배기가 연도를 통해 실내로 되돌아오는 역류를 일으킬 수 있으며 일산화탄소 등 연소 생성물이 실내에 들어올 위험이 있습니다.",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "EPA 개보수 안내는 대풍량 배기로 인한 감압과 연소기기 역류 가능성을 경고합니다.",
+      "limitations": "모든 주택이나 장비에서 역류가 발생하는 것은 아닙니다. 현장 안전 시험이 필요합니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "HVAC Kitchen Exhaust",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/hvac-kitchen-exhaust",
+      "source_type": "Government technical resource",
+      "supports": "주방 배기의 목적, 일반적인 레인지 후드 풍량 참고값, 대형 팬에 보충 공기가 필요할 수 있는 상황과 연소기기 역류 위험을 설명합니다.",
+      "limitations": "일반 개보수 안내이며 개별 주택의 압력 측정이나 설계 풍량을 제공하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Best Practices for Indoor Air Quality when Remodeling Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/best-practices-indoor-air-quality-when-remodeling-your-home",
+      "source_type": "Government technical resource",
+      "supports": "조리 중 환기, 실외 배기, 연소기기와 배기 팬 사이의 안전상 상호작용을 설명합니다.",
+      "limitations": "실내 공기질 일반 안내이며 개별 설비의 연소 안전 시험을 대신하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "RR-1401: Design Challenges of the NIST Net Zero Energy Residential Test Facility",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/reports/rr-1401-design-challenges-nist-net-zero-energy-residential-test-facility/view",
+      "source_type": "Building-science technical resource",
+      "supports": "건물 압력, 공기 누설, 보충 공기 경로, 연소기기와의 상호작용을 다룹니다.",
+      "limitations": "연구 보고서에 기반한 설계 자료이며 특정 주택의 현황을 측정한 것은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "레인지 후드는 공기를 실외로 배출하므로 실내 공기량을 줄입니다. 충분한 보충 공기가 없다면 주택 내부 압력은 실외보다 낮아집니다. 이것을 음압이라고 합니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-hood-changes-pressure",
+      "text": "배출된 공기는 어디에서 보충될까?"
+    },
+    {
+      "type": "paragraph",
+      "text": "주택은 완전히 밀폐되어 있지 않으므로 배기로 공기가 빠져나가면 외벽 틈, 창틀, 문, 다른 급기구 등을 통해 공기가 들어올 수 있습니다. 어떤 경로가 사용되는지는 건물의 기밀성, 바람, 다른 팬, 굴뚝 효과에 따라 달라집니다. 의도된 보충 공기 경로가 없으면 공기는 예상하지 못한 위치에서 들어올 수 있습니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "combustion-safety",
+      "text": "보충 공기가 부족하면 연소기기에 영향을 줄 수 있다"
+    },
+    {
+      "type": "paragraph",
+      "text": "주택 내부 압력이 낮아지면 온수기, 보일러, 벽난로 등 연소기기의 배기가 연도를 통해 실외로 나가기 어려워지고 경우에 따라 실내로 역류할 수 있습니다. 연소 생성물에는 일산화탄소가 포함될 수 있으므로 이는 단순한 쾌적성 문제가 아닙니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "factors-that-change-outcome",
+      "text": "哪些因素會影響結果？",
+      "caption": "배기 팬과 보충 공기의 관계",
+      "headers": [
+        "상태",
+        "공기 이동",
+        "가능한 영향"
+      ],
+      "rows": [
+        [
+          "배기량에 맞는 보충 공기가 있음",
+          "배출된 공기가 계획된 경로로 보충된다",
+          "실내 압력 변화를 줄이기 쉽다"
+        ],
+        [
+          "보충 공기가 부족함",
+          "틈이나 다른 개구부에서 공기를 끌어들인다",
+          "음압이나 예상하지 못한 공기 흐름"
+        ],
+        [
+          "연소기기가 동시에 작동함",
+          "연도 배기가 압력 조건의 영향을 받는다",
+          "배기 역류 위험이 생길 수 있다"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "油煙機的實際排氣量與風管長度、彎頭及阻力。",
+        "住宅的氣密程度，以及門窗、壁爐和其他開口能否提供補氣。",
+        "是否同時使用浴室排風扇、乾衣機或其他排氣設備。",
+        "住宅內是否有自然排氣式燃燒設備，以及設備的進氣與煙道設計。"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "style": "unordered",
+      "text": "레인지 후드 풍량만으로 주택 압력이나 안전을 판단할 수는 없습니다. 주택 기밀성, 급기 경로, 다른 배기 팬, 연소기기 종류와 설치 조건을 함께 확인해야 합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "대풍량 레인지 후드를 추가하거나 교체할 때는 보충 공기 설계와 연소기기 역류 시험을 검토하세요. 팬 소리나 창문 개폐만으로 일산화탄소 안전을 확인할 수는 없습니다.",
+      "title": "연소기기가 있는 주택은 전문가의 안전 확인이 필요합니다",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    }
+  ],
+  "related_articles": [
+    "how-does-a-clothes-dryer-vent-affect-indoor-air",
+    "why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "WHB-ZHTW-009-004",
+  "locale": "ko",
+  "slug": "what-is-the-effect-of-a-kitchen-range-hood-on-house-pressure",
+  "translation_of": "WHB-ZHTW-009-004",
+  "topic_id": "heat-airflow"
+}
