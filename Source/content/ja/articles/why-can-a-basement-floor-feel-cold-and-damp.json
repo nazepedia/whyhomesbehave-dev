@@ -71,7 +71,7 @@
       "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
       "supports": "地下室の湿気が雨水や地下水、室内活動、湿った屋外空気から生じる可能性を説明し、コンクリートの毛細吸水と夏季の冷たい表面での結露について解説しています。",
       "limitations": "内容は主にミネソタ州の住宅環境を背景としています。他地域の住宅で、症状だけから実際の水の経路を断定することはできません。",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "university",
       "published_at": ""
     },
@@ -82,7 +82,7 @@
       "url": "https://bsesc.energy.gov/energy-basics/insulating-existing-slabs",
       "supports": "断熱されていない床スラブは寒冷地で熱損失を生じさせ、適切な断熱と床システムを追加すると快適性が改善する可能性があると説明しています。",
       "limitations": "床スラブの断熱概念を扱うページであり、すべての地下室に共通する施工詳細は示していません。実施前に床の乾燥状態と構造を確認する必要があります。",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government",
       "published_at": ""
     },
@@ -93,7 +93,7 @@
       "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
       "supports": "液体水の流れ、毛細作用、空気による水分移動、水蒸気拡散を区別して説明しています。",
       "limitations": "一般的な建築物理の説明であり、ひび割れ、排水、防水層の現場調査に代わるものではありません。",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government",
       "published_at": ""
     }
@@ -255,5 +255,6 @@
     "how-does-relative-humidity-change-with-temperature"
   ],
   "related_topic_ids": [],
-  "robots": "inherit"
+  "robots": "inherit",
+  "answer_first": "床が冷たく感じるのは、コンクリートが地面に接していることや断熱不足が関係する場合があります。湿気は地下水、毛細管現象、または湿った空気が冷たい表面で結露することなどが原因です。"
 }

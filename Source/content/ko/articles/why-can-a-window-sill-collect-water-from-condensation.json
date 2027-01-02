@@ -72,7 +72,7 @@
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "실내 공기의 이슬점보다 창문 안쪽 표면 온도가 낮으면 결로가 생기며, 실내 습도 관리와 창 표면의 공기 흐름이 중요하다고 설명합니다.",
       "limitations": "일반적인 주택 창문 안내이며 개별 창턱의 배수 홈이나 설치 세부사항을 설명하지 않습니다.",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government_program",
       "published_at": ""
     },
@@ -83,7 +83,7 @@
       "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
       "supports": "창문의 결로 저항성과 제품의 열 성능 간 관계를 설명하며, 결로 저항값이 높을수록 추운 조건에서 실내 표면 결로를 줄일 수 있다고 안내합니다.",
       "limitations": "제품 선택과 에너지 성능에 초점을 둔 자료로, 결로만으로 창문 누수를 판정할 수 없습니다.",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government",
       "published_at": ""
     },
@@ -94,7 +94,7 @@
       "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
       "supports": "창문, 벽, 배관에 생긴 결로수를 신속하게 닦고 수분 공급원을 줄이라고 권합니다.",
       "limitations": "일반적인 실내 습기와 곰팡이 예방 자료이며 창턱 누수 점검 안내서는 아닙니다.",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government",
       "published_at": ""
     }
@@ -208,5 +208,6 @@
     "how-does-a-dehumidifier-affect-window-condensation"
   ],
   "related_topic_ids": [],
-  "robots": "inherit"
+  "robots": "inherit",
+  "answer_first": "창 표면 온도가 실내 공기의 이슬점보다 낮아지면 결로가 생깁니다. 물방울이 유리를 따라 흘러 창틀에 모일 수 있지만, 창틀에 물이 고여 있다는 모습만으로 결로가 원인이라고 단정할 수는 없습니다."
 }

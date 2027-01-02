@@ -61,7 +61,7 @@
       "url": "https://van.physics.illinois.edu/ask/listing/2191",
       "supports": "車窓の内側または外側が曇る共通条件として、ガラス表面温度が近くの空気の露点を下回ると結露することを説明しています。乗員、天候、暖房・空調の影響にも触れています。",
       "limitations": "大学の科学解説記事であり、車両の曇り止め装置の工学試験ではありません。特定車種の故障診断にも使えません。",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "university",
       "published_at": ""
     },
@@ -72,7 +72,7 @@
       "url": "https://handbook.ashrae.org/Handbooks/S16/IP/S16_Ch22/s16_ch22_ip.aspx",
       "supports": "接触する空気の露点より表面温度が低い場合に可視結露が生じること、建物の熱性能や内外の条件が結露リスクに影響することを説明しています。",
       "limitations": "章の主題は建築の加湿と外皮ですが、ここでは一般的な露点・結露の原理を参照しています。",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "professional_association",
       "published_at": ""
     },
@@ -83,7 +83,7 @@
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "湿った室内空気が露点より低い窓の内表面に触れると結露し、室内湿度と窓面の空気の流れがリスクに影響すると説明しています。",
       "limitations": "住宅の窓を対象とした指針です。車のガラスは室内容積、換気、空調制御が異なります。",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government",
       "published_at": ""
     }

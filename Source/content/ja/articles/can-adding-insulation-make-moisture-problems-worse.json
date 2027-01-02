@@ -97,7 +97,7 @@
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch25/F25_Ch25_ip.aspx",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "熱・空気・水分の移動が相互に関係することを説明しています。建物全体の構成を考慮しないと、外皮の省エネルギー改修が水分問題につながる可能性があります。",
       "limitations": "建築外皮に関する技術資料であり、主に原理を扱っています。構造の詳細や気候データがなければ、特定の改修結果を予測することはできません。"
     },
@@ -108,7 +108,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/vapor-barriers",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "防湿層の要否や等級が気候区分と外装材によって異なることを説明しています。透湿性の低い層が、別の季節には乾燥を妨げる場合もあります。",
       "limitations": "米国の気候区分と建築規範を概説したページです。他国の地域規範や壁体構成にそのまま適用できるとは限りません。"
     },
@@ -119,7 +119,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-air-barriers-vs-vapor-barriers-continuous-sealed-wrb-walls",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "気密層と防湿層の役割を区別し、空気が運ぶ水分を制御するには連続した気密層が必要であることを説明しています。防湿層の位置は気候と構造によって決まります。",
       "limitations": "米国の壁体構成を中心とした説明であり、すべての気候や屋根構成に共通する層構成図ではありません。"
     },
@@ -130,7 +130,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/building-envelope-building-science-intro-heat-flow",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "熱の移動と断熱の役割に加え、隙間、圧縮、圧力差、気密層とのずれが実際の性能を低下させることを説明しています。",
       "limitations": "入門的な概説です。断熱材の選定を示すものでも、特定の構造の水分リスクを判定するものでもありません。"
     },
@@ -141,7 +141,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "液体水の移動、毛細管作用、空気による水分輸送、水蒸気拡散を区別し、水分制御の方法が気候、断熱、建物の構造によって異なることを説明しています。",
       "limitations": "入門資料です。詳細な改修判断には、雨水対策、排水、気密層、防湿対策、既存構造の評価が別途必要です。"
     }

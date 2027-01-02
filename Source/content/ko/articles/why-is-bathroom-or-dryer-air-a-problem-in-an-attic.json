@@ -17,33 +17,33 @@
   "claims": [
     {
       "claim_id": "BDAA-01",
-      "text": "廚房、浴室及烘衣機排出的暖濕空氣會威脅閣樓耐久性；許多住宅的天花板與閣樓之間氣密不足。",
+      "text": "주방·욕실·의류건조기에서 배출되는 따뜻하고 습한 공기는 다락의 내구성에 악영향을 줄 수 있으며, 많은 주택에서는 천장과 다락 사이의 기밀이 충분하지 않습니다.",
       "risk_level": "YELLOW",
       "source_ids": [
         "DOE-DURABLE-ATTICS"
       ],
-      "supports": "DOE 指南中關於氣密的說明。",
-      "limitations": "「威脅耐久」是一般性陳述，不代表某個屋頂已經受損。"
+      "supports": "DOE 지침에 설명된 기밀 관련 내용입니다.",
+      "limitations": "‘내구성에 위협이 된다’는 일반적인 설명이며, 특정 지붕이 이미 손상되었다는 뜻은 아닙니다."
     },
     {
       "claim_id": "BDAA-02",
-      "text": "將居住空間排風排入閣樓，被指南稱為主要水分來源及不良做法，可能造成閣樓黴菌與潮濕問題，也可能違反當地建築規範。",
+      "text": "생활공간의 배기를 다락으로 배출하는 것은 지침에서 주요 수분원이자 바람직하지 않은 방식으로 지적됩니다. 다락의 곰팡이와 습기 문제를 일으킬 수 있으며, 지역 건축 규정에 어긋날 수도 있습니다.",
       "risk_level": "YELLOW",
       "source_ids": [
         "DOE-DURABLE-ATTICS"
       ],
-      "supports": "DOE 指南中「排至室外」段落。",
-      "limitations": "可能違反法規是指南提醒。本文不解釋特定地區法規，也不判定個別管路終點。"
+      "supports": "DOE 지침의 실외 배출 관련 설명입니다.",
+      "limitations": "규정 위반 가능성은 지침에서 주의를 주는 내용입니다. 이 글은 특정 지역의 법규를 해설하지 않으며 개별 덕트의 배출 위치를 판정하지도 않습니다."
     },
     {
       "claim_id": "BDAA-03",
-      "text": "浴室、廚房排風及烘衣機應排至室外，而不是閣樓。",
+      "text": "욕실·주방 배기와 의류건조기 배기는 다락이 아니라 실외로 배출해야 합니다.",
       "risk_level": "YELLOW",
       "source_ids": [
         "EPA-MOISTURE-HOME"
       ],
-      "supports": "EPA 住宅水分管理清單中的排氣終點要求。",
-      "limitations": "未提供管路改造方法。"
+      "supports": "EPA 주택 수분 관리 안내에서 요구하는 배기 종점에 관한 내용입니다.",
+      "limitations": "덕트 개조 방법을 안내하는 자료는 아닙니다."
     }
   ],
   "sources": [
@@ -54,20 +54,20 @@
       "source_type": "Government consumer guide",
       "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Durable%20Attics_081221.pdf",
       "published_at": "",
-      "accessed_at": "2027-01-02",
-      "supports": "暖濕空氣會威脅閣樓；排入閣樓的廚房、浴室及烘衣排風是主要水分來源。",
-      "limitations": "消費者指南。提及黴菌與法規，但不是法規彙編或健康建議。"
+      "accessed_at": "2026-12-31",
+      "supports": "따뜻하고 습한 공기는 다락의 내구성을 해칠 수 있으며, 주방·욕실·의류건조기 배기가 다락으로 유입되는 것은 주요 수분원이 될 수 있다고 설명합니다.",
+      "limitations": "일반 소비자용 안내로 곰팡이와 규정 관련 주의를 언급하지만, 종합적인 법규 해설이나 건강 관련 권고 자료는 아닙니다."
     },
     {
       "source_id": "EPA-MOISTURE-HOME",
       "title": "What are the main ways to control moisture in your home?",
       "publisher": "U.S. Environmental Protection Agency",
       "source_type": "Government guidance webpage",
-      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-in-your-home",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
       "published_at": "2026-02-18",
-      "accessed_at": "2027-01-02",
-      "supports": "廚房、浴室排風及烘衣機應排至室外，而非閣樓。",
-      "limitations": "一般原則，未提供風量或管路設計。"
+      "accessed_at": "2026-12-31",
+      "supports": "주방과 욕실의 배기 및 의류건조기 배기는 다락이 아니라 실외로 배출해야 한다고 안내합니다.",
+      "limitations": "일반적인 원칙을 제시할 뿐 풍량이나 덕트 설계값은 제공하지 않습니다."
     }
   ],
   "content_blocks": [

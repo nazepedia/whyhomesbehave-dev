@@ -72,7 +72,7 @@
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "室内空気の露点より窓の内表面温度が低いと結露が起こること、室内湿度の管理や窓面の空気の流れが重要であることを説明しています。",
       "limitations": "一般的な住宅窓の指針であり、個々の窓台の排水溝や設置詳細は扱っていません。",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government_program",
       "published_at": ""
     },
@@ -83,7 +83,7 @@
       "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
       "supports": "窓の結露抵抗性能と製品の熱性能の関係を説明し、結露抵抗値が高いほど寒冷時の室内表面結露を減らせるとしています。",
       "limitations": "製品選定とエネルギー性能が中心であり、結露だけで窓の漏水を判定することはできません。",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government",
       "published_at": ""
     },
@@ -94,7 +94,7 @@
       "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
       "supports": "窓、壁、配管の結露水を速やかに拭き取り、水分源を減らすよう勧めています。",
       "limitations": "一般的な室内の湿気とカビ予防資料であり、窓台の浸水を検査する手引きではありません。",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government",
       "published_at": ""
     }
@@ -208,5 +208,6 @@
     "how-does-a-dehumidifier-affect-window-condensation"
   ],
   "related_topic_ids": [],
-  "robots": "inherit"
+  "robots": "inherit",
+  "answer_first": "窓の表面温度が室内空気の露点を下回ると結露します。水滴がガラスを伝って窓台に流れることがありますが、窓台に水がたまっているという外観だけで、結露が原因だとは断定できません。"
 }

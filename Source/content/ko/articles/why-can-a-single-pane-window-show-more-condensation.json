@@ -62,7 +62,7 @@
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "창문 안쪽 표면 온도가 실내 공기의 이슬점보다 낮으면 결로가 생기며, 결로 저항 성능, 실내 습도, 창 표면의 공기 흐름이 결과에 영향을 준다고 설명합니다.",
       "limitations": "일반적인 주택 창문 안내이며 모든 기후에서의 실제 표면 온도를 제시하지 않습니다.",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government",
       "published_at": ""
     },
@@ -73,7 +73,7 @@
       "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
       "supports": "창문의 U-factor와 결로 저항값을 열 성능 및 추운 날씨의 실내 표면 결로 가능성을 이해하는 지표로 설명합니다. 유리 층수를 두 장 이상으로 늘리는 것도 열관류율을 낮추는 특성으로 제시합니다.",
       "limitations": "제품 사양 비교는 특정 주택의 결로를 예측하는 자료가 아닙니다. 설치, 창틀, 실내 습도도 결과에 영향을 줍니다.",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government",
       "published_at": ""
     },
@@ -84,7 +84,7 @@
       "url": "https://fgiaonline.org/resources/homeowner-resources/understanding-indoor-condensation/",
       "supports": "창문 표면 온도가 주변 공기의 이슬점보다 낮아지는 현상, 실내 습도와 실외 저온이 실내 창문의 결로와 관련된다고 설명합니다.",
       "limitations": "주택 소유자를 위한 교육 자료이며 특정 제품의 독립적인 성능 시험은 아닙니다.",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "professional_association",
       "published_at": ""
     }

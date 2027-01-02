@@ -61,7 +61,7 @@
       "url": "https://van.physics.illinois.edu/ask/listing/2191",
       "supports": "차량 유리 안쪽 또는 바깥쪽이 흐려지는 공통 조건으로, 유리 표면 온도가 주변 공기의 이슬점보다 낮으면 결로가 생긴다고 설명합니다. 탑승자, 날씨, 난방·에어컨의 영향도 다룹니다.",
       "limitations": "대학의 과학 해설 자료이며 차량 김서림 제거 장치의 공학 시험은 아닙니다. 특정 차종의 고장을 진단하는 데 사용할 수 없습니다.",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "university",
       "published_at": ""
     },
@@ -72,7 +72,7 @@
       "url": "https://handbook.ashrae.org/Handbooks/S16/IP/S16_Ch22/s16_ch22_ip.aspx",
       "supports": "접촉하는 공기의 이슬점보다 표면 온도가 낮으면 눈에 보이는 결로가 생기며, 건물의 열 성능과 실내외 조건이 결로 위험에 영향을 준다고 설명합니다.",
       "limitations": "이 장은 건물 가습과 외피를 주로 다루지만 여기서는 일반적인 이슬점·결로 원리를 참고합니다.",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "professional_association",
       "published_at": ""
     },
@@ -83,7 +83,7 @@
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "습한 실내 공기가 이슬점보다 낮은 창문 안쪽 표면에 닿으면 결로가 생기며, 실내 습도와 창 표면의 공기 흐름이 위험에 영향을 준다고 설명합니다.",
       "limitations": "주택 창문을 대상으로 한 안내입니다. 자동차 유리는 실내 체적, 환기, 공조 제어 조건이 다릅니다.",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government",
       "published_at": ""
     }

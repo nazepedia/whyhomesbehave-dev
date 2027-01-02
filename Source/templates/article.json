@@ -4,7 +4,7 @@
   "meta_description": "__REPLACE_WITH_LOCALIZED_META_DESCRIPTION__",
   "h1": "__REPLACE_WITH_LOCALIZED_ARTICLE_HEADING__",
   "dek": "__REPLACE_WITH_LOCALIZED_INTRODUCTION__",
-  "answer_first": "__REPLACE_WITH_A_CLEAR_DIRECT_ANSWER__",
+  "answer_first": "__REQUIRED_NON_EMPTY_DIRECT_ANSWER__",
   "claim_ids": [
     "__CLAIM_ID_001__"
   ],

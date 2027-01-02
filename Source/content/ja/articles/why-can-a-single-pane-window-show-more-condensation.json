@@ -62,7 +62,7 @@
       "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
       "supports": "窓の内表面温度が室内空気の露点を下回ると結露すること、結露抵抗性能、室内湿度、窓面の空気の流れが結果に影響することを説明しています。",
       "limitations": "一般的な住宅窓の指針であり、すべての気候における実際の表面温度は示していません。",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government",
       "published_at": ""
     },
@@ -73,7 +73,7 @@
       "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
       "supports": "窓のU-factorと結露抵抗値を、熱性能や寒冷時の室内表面結露の傾向を理解する指標として説明しています。ガラスの枚数を二枚以上に増やすことも熱貫流率を下げる特徴として挙げています。",
       "limitations": "製品仕様の比較は、特定の住宅での結露を予測するものではありません。設置方法、窓枠、室内湿度も結果に影響します。",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "government",
       "published_at": ""
     },
@@ -84,7 +84,7 @@
       "url": "https://fgiaonline.org/resources/homeowner-resources/understanding-indoor-condensation/",
       "supports": "窓の表面温度が周囲の空気の露点を下回ること、室内湿度や屋外の低温が室内窓の結露に関係することを説明しています。",
       "limitations": "住宅所有者向けの教育資料であり、特定製品の独立した性能試験ではありません。",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "source_type": "professional_association",
       "published_at": ""
     }

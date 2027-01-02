@@ -95,7 +95,7 @@
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch25/F25_Ch25_ip.aspx",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "風圧、機械設備の圧力、煙突効果が外皮の隙間を通る空気の流れを生むこと、空気漏れが水分を運び局所的な構造内結露を引き起こす可能性を説明しています。",
       "limitations": "一般的な建築外皮に関する技術章です。実際の気流の方向と大きさは、建物の高さ、天候、換気設備、漏気経路によって異なります。"
     },
@@ -106,7 +106,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/air-sealing-existing-attics",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "既存の通気屋根裏に断熱材を追加する前に、屋根裏床の貫通部を密閉するよう勧め、水分問題の予防にも気密化が役立つと説明しています。",
       "limitations": "一般的な既存の通気屋根裏を想定した説明です。防火、燃焼機器、電気設備との離隔には適切な材料を使い、有資格者が施工する必要があります。"
     },
@@ -117,7 +117,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/air-barriers-ventilated-attics",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "一般的な通気屋根裏では天井が気密層となること、配線、照明、ダクトなどの貫通部を密閉する必要があることを説明しています。",
       "limitations": "断熱層が天井面にある一般的な通気屋根裏に適用されます。屋根面に断熱材を設ける屋根裏や非通気型の屋根裏では、制御境界が異なります。"
     },
@@ -128,7 +128,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "空気が運ぶ水分を独立した水分移動経路として扱い、気密化、ダクトの密閉、圧力バランスが関連する対策であると説明しています。",
       "limitations": "入門的な指針です。空気漏れ量を計算したり、特定の屋根裏表面で結露するかどうかを予測したりするものではありません。"
     },
@@ -139,7 +139,7 @@
       "source_type": "Government energy-efficiency guidance",
       "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "通気屋根裏では、適切な断熱と気密化によって下階からの熱と水分の流入を抑え、換気によって屋根裏の熱と水分を排出する考え方を説明しています。",
       "limitations": "一般的な通気屋根裏の戦略を説明しています。換気量や詳細は屋根の設計と気候によって異なり、換気だけで天井の大きな漏気を補うことはできません。"
     }

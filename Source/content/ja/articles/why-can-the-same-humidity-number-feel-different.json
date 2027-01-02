@@ -53,7 +53,7 @@
       "source_type": "Meteorological explainer",
       "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2026-12-30",
       "supports": "国立気象局は露点を、一定気圧で空気を冷却して相対湿度が100%になる温度と定義しています。露点が高いほど空気中の水蒸気量が多くなります。ページの例では、気温30°F・露点30°Fで相対湿度100%、気温80°F・露点60°Fで相対湿度50%となり、後者のほうが露点が高いため蒸し暑く感じられます。",
       "limitations": "同ページは屋外の体感を扱っています。定義は室内空気にも適用できますが、住宅点検ガイドではなく、例の数値も室内の目標値ではありません。"
     }
