@@ -1,0 +1,171 @@
+{
+  "robots": "inherit",
+  "seo_title": "キッチンのレンジフードを屋外へ排気すべき理由｜住宅現象研究室",
+  "meta_description": "調理による水分や燃焼生成物を、なぜレンジフードで直接屋外へ排出すべきなのかを説明します。引用されている100 cfmは、すべてのキッチンに当てはまる仕様ではありません。",
+  "h1": "キッチンのレンジフードは、なぜ屋外へ排気すべきなのか？",
+  "dek": "調理は水蒸気を生み、調理機器によっては燃焼生成物も発生します。EPAはレンジフードで捕集し、直接屋外へ排気するよう説明し、一般的なコンロの推奨値として約100 cfmを引用しています。この数値はすべてのキッチンの設計値ではありません。",
+  "answer_first": "EPAは、調理で多くの水分が発生するため、レンジフードは燃焼生成物を捕集して屋外へ直接排出すべきだと述べています。室内に戻したり屋根裏へ送ったりするものではありません。同ページは一般的なコンロの推奨風量として100 cfmを引用する一方、大型ファンには補給空気が必要になる場合があると注意しています。",
+  "claim_ids": [
+    "RGHD-01",
+    "RGHD-02",
+    "RGHD-03",
+    "RGHD-04"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "RGHD-01",
+      "text": "調理は大量の水分やにおいを発生させるため、キッチンには換気が必要です。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPAの改修ガイドのキッチン換気に関する段落に記載されています。",
+      "limitations": "一回の調理で発生する水分量や、調理機器ごとの差は数値化されていません。"
+    },
+    {
+      "claim_id": "RGHD-02",
+      "text": "レンジフードは燃焼生成物を捕集し、屋外へ直接排出するために使用します。EPAのページは一般的なコンロについて、ASHRAEとHVIの推奨値として100 cfmを引用しています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "ページは燃焼生成物を直接屋外へ排出するよう述べ、一般的なコンロについてASHRAEとHVIが100 cfmを推奨すると記載しています。",
+      "limitations": "100 cfmは同ページが「一般的なコンロ」について引用した値であり、本文が標準規格の原文を再検証したものではありません。大型コンロ、アイランド型フード、あらゆるダクト長に適用できるわけではありません。ページはASHRAEと記していますが、この文に規格の年版や章番号はありません。"
+    },
+    {
+      "claim_id": "RGHD-03",
+      "text": "浴室とキッチンの排気は水分を屋外へ出し、屋根裏へ排出しないようにします。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAの住宅内湿気ページは、キッチンと浴室の排気先を屋外とし、屋根裏を明確に除外しています。",
+      "limitations": "既存ダクトの排気先を確認する方法は説明していません。"
+    },
+    {
+      "claim_id": "RGHD-04",
+      "text": "大型ファンでは補給空気が必要になる場合があり、住宅の過度な減圧や燃焼機器の逆流を防ぐことが重要です。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPAは同じキッチン換気の段落で、100 cfmに続けてこの制限を記しています。",
+      "limitations": "これは安全検査ではなく、すべてのレンジフードで逆流が起きるという意味でもありません。補給空気の設置方法を説明するものではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2027-01-02",
+      "supports": "調理は大量の水分を発生させること、レンジフードは燃焼生成物を直接屋外へ排出すること、一般的なコンロについて100 cfmが引用されていること、大型ファンでは過度な減圧や燃焼機器の逆流を避けるため補給空気が必要になる場合があること。",
+      "limitations": "改修ガイド内の換気に関する説明です。100 cfmはページ上の引用であり、特定のキッチンについて計算された値ではありません。逆流の記述はリスクの注意であり、検査報告ではありません。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "キッチンの排気は水分を屋外へ出し、屋根裏へ排出しないようにすること。",
+      "limitations": "風量は示されておらず、循環式のフィルター付きフードが屋外排気の代わりになるとも述べていません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "レンジフードは、空気を吸い込み、ろ過してキッチンへ戻すだけの場合があります。水分や燃焼生成物を除去するという点では、それは家の外へ排出することではありません。EPAが説明するレンジフードの働きは、捕集して屋外へ直接排気することです。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cooking-adds-vapor",
+      "text": "最初に発生するのは水分であり、においだけの問題ではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "改修ガイドは、調理によってキッチンに大量の水分やにおいが発生するため換気が必要だと説明しています。住宅内湿気のページはキッチンと浴室の排気を並べ、屋根裏ではなく屋外へ排出するよう求めています。機器から音が出ているかどうかより、排気の行き先が重要です。"
+    },
+    {
+      "type": "source_note",
+      "text": "調理による水分と、浴室・キッチンの排気を屋根裏へ送らないという説明は、EPAの改修ガイドと住宅内湿気ページにそれぞれ記載されています。",
+      "source_ids": [
+        "EPA-REMODEL-IAQ",
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-the-100-cfm-sentence-is",
+      "text": "100 cfmは引用値であり、あなたの家に対する答えではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "同じページは、一般的なコンロについてASHRAEと住宅換気機関HVIが100 cfmを推奨するとし、レンジフードを適切なサイズにするよう述べています。直後には、大型ファンは住宅の過度な減圧を避けるため補給空気が必要になる場合があり、それを怠ると燃焼機器の逆流につながる可能性があると注意しています。したがって、この数値を「大きいほどよい」や「どの家も100」と切り取ることはできません。"
+    },
+    {
+      "type": "source_note",
+      "text": "100 cfmの引用と、大型ファンには補給空気が必要になる場合があるという制限は、EPA改修ガイドのキッチン換気の段落にあります。",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "レンジフードに関する各記述の範囲。",
+      "headers": [
+        "記述",
+        "理解に使えること",
+        "そこからは判断できないこと"
+      ],
+      "rows": [
+        [
+          "屋外へ直接排気する",
+          "キッチンへ空気を戻す循環方式は、このページがいう屋外排気とは異なる。",
+          "既存のダクトがどこにつながっているかを遠隔で確定すること。"
+        ],
+        [
+          "一般的なコンロで100 cfm",
+          "ページが引用している一般的な状況での推奨値。",
+          "ダクト長、コンロの大きさ、補給空気の設計を代替すること。"
+        ],
+        [
+          "大型ファンには補給空気が必要な場合がある",
+          "風量が増えると住宅の圧力が別の問題になり得る。",
+          "既存の給湯器やコンロで逆流が発生しているかどうか。"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "機種選定や燃焼安全の判定は行いません",
+      "text": "逆流は燃焼機器の排気が室内へ戻るかどうかに関わり、この記事の範囲を超えます。ここでは、EPAが補給空気と大風量の排気を関連づけている理由だけを残し、100 cfmを唯一の安全な数値として扱わないようにしています。"
+    }
+  ],
+  "related_articles": [
+    "why-does-cooking-raise-indoor-humidity",
+    "why-can-a-large-exhaust-fan-depressurize-a-house",
+    "why-must-bath-and-kitchen-fans-not-dump-air-into-the-attic"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "content_id": "RANGE-HOOD-OUTDOORS",
+  "locale": "ja",
+  "slug": "why-should-a-range-hood-exhaust-to-the-outdoors",
+  "translation_of": "RANGE-HOOD-OUTDOORS",
+  "topic_id": "moisture"
+}
