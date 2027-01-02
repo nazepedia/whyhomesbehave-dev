@@ -1,0 +1,169 @@
+{
+  "robots": "inherit",
+  "seo_title": "수증기 확산과 공기가 운반하는 수분의 차이 | 주택 현상 연구실",
+  "meta_description": "확산과 공기에 의한 이동을 구분합니다. 후자는 수증기를 포함한 공기 덩어리를 벽체 안으로 운반합니다. Virginia Tech 자료는 벽체 공동에 확산의 50~100배에 달하는 수분이 들어갈 수 있다고 설명합니다.",
+  "h1": "수증기 확산과 공기가 운반하는 수분은 어떻게 다를까?",
+  "dek": "수증기는 투습성 자재를 천천히 통과할 수도 있고 흐르는 공기를 타고 이동할 수도 있습니다. Virginia Tech는 벽체 공동으로 들어가는 공기가 확산의 50~100배에 이르는 수분을 운반할 수 있다고 적습니다.",
+  "answer_first": "확산은 수증기가 농도가 높은 쪽에서 낮은 쪽으로 투습성 자재를 통과하는 이동입니다. 공기에 의한 이동은 압력 차이로 수증기를 포함한 공기 덩어리가 구멍을 통과하는 것입니다. Virginia Tech 자료는 벽체 공동으로 들어가는 공기가 확산의 약 50~100배에 해당하는 수분을 운반할 수 있다고 설명합니다. 이는 일반적인 비교이지 여러분 집의 측정값은 아닙니다.",
+  "claim_ids": [
+    "DVAM-01",
+    "DVAM-02",
+    "DVAM-03"
+  ],
+  "source_ids": [
+    "VT-EXT-MOISTURE-2020",
+    "BSC-BSD-106"
+  ],
+  "claims": [
+    {
+      "claim_id": "DVAM-01",
+      "text": "밀봉되지 않은 관통부나 이음부를 통해 수증기를 포함한 공기가 벽체 공동으로 들어갈 수 있습니다. 공기 침투는 확산보다 50~100배 많은 수분을 벽체 공동으로 운반할 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech 자료는 벽체 공동으로 침투하는 공기의 수분량을 확산과 비교합니다.",
+      "limitations": "50~100배는 일반적인 비교이지 특정 벽의 측정 결과가 아닙니다. 모든 기후와 압력 조건을 기록한 실험 자료도 포함되어 있지 않습니다."
+    },
+    {
+      "claim_id": "DVAM-02",
+      "text": "수증기는 투습성 자재를 통과해 농도가 높은 쪽에서 낮은 쪽으로 확산합니다. 일반적으로 공기 흐름이 운반하는 수분보다 적을 수 있지만 수증기압이나 열의 구동력이 강한 조건에서는 다를 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech 자료는 확산 방향과 공기 이동과의 비교를 설명합니다.",
+      "limitations": "모든 벽이나 계절에 적용되는 절대적인 상한은 아닙니다."
+    },
+    {
+      "claim_id": "DVAM-03",
+      "text": "방습층은 수증기 이동을 늦추지만 일반적으로 그것만으로 공기를 차단하는 기밀층이 되지는 않습니다. 습한 공기의 흐름도 수증기를 운반합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106은 방습층과 기밀층의 기능을 구분합니다.",
+      "limitations": "해당 문서는 기후별 방습층 배치도 다루지만 기존의 특정 벽을 진단한 것은 아닙니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "수증기는 고농도에서 저농도 쪽으로 투습성 자재를 통과해 확산하며 습한 공기의 침투는 벽체 공동에 확산의 50~100배에 해당하는 수분을 운반할 수 있다는 내용입니다.",
+      "limitations": "일반 자료의 비교이며 50~100배는 개별 벽의 측정값이 아닙니다."
+    },
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2026-12-31",
+      "supports": "방습층은 수증기 확산을 늦추고 기밀층은 공기 흐름을 막는다는 기능 차이입니다. 습한 공기의 흐름도 수증기를 운반합니다.",
+      "limitations": "건축과학 일반 자료이며 개별 주택의 누기 시험은 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "벽 안으로 들어가는 물의 원인은 비만이 아닙니다. 수증기는 자재를 천천히 통과할 수도 있고 수증기를 포함한 공기 덩어리가 구멍을 통과해 들어올 수도 있습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "diffusion-is-through-the-material",
+      "text": "확산은 자재를 통과하는 느린 이동이다"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Tech는 수증기가 농도가 높은 쪽에서 낮은 쪽으로 투습성 자재를 통과해 이동한다고 설명합니다. 샤워와 조리에서 발생한 수증기가 벽이나 천장 마감을 통과할 수 있고 여름에는 실외 수증기가 실내 방향으로 이동할 수 있습니다. 일반적으로 공기 흐름이 운반하는 수분보다 적지만 수증기압이나 열의 구동력이 큰 조건은 다릅니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-carries-a-parcel",
+      "text": "공기는 수분을 덩어리째 운반한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "관통부나 이음부가 밀봉되지 않으면 실내외 또는 냉난방 공간 사이로 습한 공기가 들어옵니다. Virginia Tech는 벽체 공동으로 들어가는 공기가 확산의 50~100배에 해당하는 수분을 운반할 수 있다고 적습니다. 경로에는 실내 공기가 벽 안으로, 실내 공기가 다락으로, 여름철 실외 공기가 실내로, 바닥 아래 공간의 공기가 거실로 이동하는 경우가 포함됩니다."
+    },
+    {
+      "type": "source_note",
+      "text": "50 到 100 倍是這份 2020 年延伸教材對牆體空腔的一般比較，不是氣密檢測報告。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "names-are-not-interchangeable",
+      "text": "이름이 다르면 기능도 다르다"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106은 방습층과 기밀층을 구분합니다. 방습층은 수증기 확산을 늦추고 기밀층은 공기 흐름을 막습니다. 습한 공기의 흐름은 수증기를 운반하므로 확산만 줄이는 층에 구멍이 남아 있으면 더 큰 수분 이동을 막지 못할 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "緩阻層不負責擋空氣、氣密層才負責，出自 BSD-106。",
+      "source_ids": [
+        "BSC-BSD-106"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "두 가지 이동 메커니즘.",
+      "headers": [
+        "메커니즘",
+        "수분 이동 방식",
+        "자료에 제시된 규모"
+      ],
+      "rows": [
+        [
+          "수증기 확산",
+          "수증기가 투습성 자재를 통과해 이동한다.",
+          "공기에 의한 이동보다 적을 수 있다."
+        ],
+        [
+          "공기가 운반하는 수분",
+          "습한 공기가 틈을 통해 덩어리째 이동한다.",
+          "벽체 공동에서는 확산의 50~100배가 될 수 있다."
+        ],
+        [
+          "방습층만 추가",
+          "수증기 확산을 늦춘다.",
+          "틈을 통한 공기 흐름을 막는다고 볼 수 없다."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "배수는 여러분 벽의 측정값이 아닙니다",
+      "text": "50~100배라는 배수는 여러분 벽의 성적표가 아닙니다. 연기 펜, 블로어 도어 시험, 벽체 개방 조사를 대신할 수 없습니다. 이 수치만으로 방습층을 어느 쪽에 설치해야 하는지도 판단할 수 없습니다."
+    }
+  ],
+  "related_articles": [
+    "what-does-a-vapor-retarder-do-that-an-air-barrier-does-not",
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "what-does-an-air-barrier-do-in-a-house"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "content_id": "DIFFUSION-VS-AIR-MOISTURE",
+  "locale": "ko",
+  "slug": "what-is-the-difference-between-vapor-diffusion-and-air-carried-moisture",
+  "translation_of": "DIFFUSION-VS-AIR-MOISTURE",
+  "topic_id": "moisture"
+}
