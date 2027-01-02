@@ -1,0 +1,345 @@
+{
+  "robots": "inherit",
+  "seo_title": "多層住宅の煙突効果とは？上下階の空気移動と圧力差｜住宅現象研究室",
+  "meta_description": "煙突効果は室内外の温度差によって暖かい空気が上昇し、建物上部から出て下部から入る圧力差を生みます。",
+  "h1": "多層住宅の煙突効果とは何か？",
+  "dek": "暖房期には暖かい室内空気が上階へ上がり、上部の隙間から出る一方、冷たい外気は低い位置から入りやすくなります。建物が高く、温度差が大きいほど流れが強くなる場合があります。",
+  "answer_first": "煙突効果は、建物内外の温度差によって空気の密度が変わり、建物の上下に圧力差が生じる現象です。冬は暖かい空気が上昇して上部から漏れ、低い位置から外気が入る傾向があります。夏は流れが弱まったり、条件によって方向が逆転したりします。多層住宅では、階段室、エレベーターシャフト、配管・配線の縦穴が空気の通り道になる場合があります。",
+  "claim_ids": [
+    "clm-b06-06-01",
+    "clm-b06-06-02",
+    "clm-b06-06-03",
+    "clm-b06-06-04",
+    "clm-b06-06-05"
+  ],
+  "source_ids": [
+    "src-ashrae-fundamentals",
+    "src-nrcan-keeping-heat-in",
+    "src-nist-airflow",
+    "src-doe-energysaver-air-sealing",
+    "src-bsc-pressures-airflow",
+    "src-epa-iaq"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-06-01",
+      "statement": "煙囪效應是由室內外空氣密度（溫度）差異與建築垂直高度共同產生的浮力壓差；溫差越大、室內垂直連通高度越高，潛在驅動壓差就越大。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-nrcan-keeping-heat-in"
+      ],
+      "text": "煙突効果は、室内外の温度差による空気密度の違いが、建物の高さ方向に圧力差を生み出す現象です。",
+      "supports": "ASHRAEとBuilding Science Corporationの資料は、温度差、建物高さ、上下方向の空気移動の関係を説明しています。",
+      "limitations": "風圧、機械換気、建物の漏気分布も圧力に影響します。"
+    },
+    {
+      "claim_id": "clm-b06-06-02",
+      "statement": "在正向（冬季供暖）煙囪效應下，建築高處通常相對室外呈正壓並排出暖空氣（exfiltration），低處相對呈負壓並吸入冷空氣（infiltration），兩者之間存在室內外壓差接近零的「中性壓力面」（neutral pressure plane）。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-nrcan-keeping-heat-in",
+        "src-ashrae-fundamentals",
+        "src-nist-airflow"
+      ],
+      "text": "冬の暖房時には、暖かい室内空気が上昇し上部から出て、外気が低い位置から入る傾向があります。",
+      "supports": "NRCanとBSCは、暖房期の煙突効果による空気の流れを説明しています。",
+      "limitations": "個別住宅で必ず同じ量や位置から漏気するとは限りません。"
+    },
+    {
+      "claim_id": "clm-b06-06-03",
+      "statement": "當室內比室外涼爽時（如夏季開冷氣），會發生方向相反的「反向煙囪效應」：高層相對負壓而可能吸入室外濕熱空氣，低層相對正壓並向外滲出冷空氣；其強弱通常視室內外溫差而異，在溫差較小時比嚴寒冬季緩和。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-bsc-pressures-airflow"
+      ],
+      "text": "建物の高さと室内外の温度差が大きいほど、煙突効果による圧力差が強くなる場合があります。",
+      "supports": "NISTの建物気流資料とASHRAEの原理説明がこの関係を支えています。",
+      "limitations": "実際の圧力は風、開口部、気密性、換気設備にも左右されます。"
+    },
+    {
+      "claim_id": "clm-b06-06-04",
+      "statement": "樓梯間、管道間、電梯井、閣樓檢修口與樓板穿孔會放大垂直連通性，並與外部風壓及排氣扇疊加；因此僅靠修補單一窗縫未必能明顯消除全屋的煙囪滲風。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in",
+        "src-nist-airflow"
+      ],
+      "text": "階段室、エレベーターシャフト、配管・配線の縦穴は、階をまたぐ空気移動を助ける経路になる場合があります。",
+      "supports": "BSCとDOEの気密処理資料は、縦方向の空気経路や貫通部の密封を扱っています。",
+      "limitations": "すべての縦穴が同程度の漏気経路になるわけではありません。"
+    },
+    {
+      "claim_id": "clm-b06-06-05",
+      "statement": "煙囪效應可能將溫暖潮濕的室內空氣推入寒冷的屋頂或閣樓構造而造成冷凝與黴菌風險；同時在低層形成的負壓若與抽油煙機或排氣扇疊加，可能干擾開放式／大氣式燃燒設備（如某些瓦斯熱水器或壁爐）的排煙，產生一氧化碳回煙倒灌風險。",
+      "risk_level": "RED",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-nrcan-keeping-heat-in",
+        "src-bsc-pressures-airflow"
+      ],
+      "text": "気密処理は制御されない空気移動を減らす助けになりますが、計画換気や燃焼機器の安全も合わせて考える必要があります。",
+      "supports": "DOEとEPAの資料は、気密改善、換気、補給空気、燃焼機器の逆流リスクの関係を説明しています。",
+      "limitations": "気密処理だけで住宅の換気設計や燃焼安全を確保できるわけではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "supports": "煙突効果の基本原理、建物の高さ、温度差、上下方向の圧力差を説明しています。",
+      "limitations": "空気力学と建築環境の一般原則であり、個別住宅の圧力測定ではありません。",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-nrcan-keeping-heat-in",
+      "title": "Keeping the Heat In — Air Leakage and Stack Effect",
+      "organization": "加拿大自然資源部（Natural Resources Canada, NRCan）",
+      "source_type": "government",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html",
+      "supports": "暖房期の建物における上部排気と下部給気の傾向を説明しています。",
+      "limitations": "住宅向けの一般ガイドであり、特定の建物の気流分布を測定していません。",
+      "accessed_at": "2027-01-01",
+      "publisher": "Natural Resources Canada (NRCan)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-nist-airflow",
+      "title": "A Tool for Modeling Airflow & Contaminant Transport",
+      "organization": "美國國家標準與技術研究院（National Institute of Standards and Technology, NIST）",
+      "source_type": "government",
+      "url": "https://www.nist.gov/publications/tool-modeling-airflow-contaminant-transport",
+      "supports": "建物の気流と圧力を評価するための工学的な枠組みを示しています。",
+      "limitations": "モデルや計算法は前提条件を持ち、個別建物の現場試験を代替しません。",
+      "accessed_at": "2027-01-01",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "published_at": "2001-03-01"
+    },
+    {
+      "source_id": "src-doe-energysaver-air-sealing",
+      "title": "Guide to Air Sealing",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "source_type": "government",
+      "url": "https://www.energy.gov/sites/prod/files/guide_to_air_sealing.pdf#page=1",
+      "supports": "建物外皮の隙間や貫通部を通る空気移動を減らす方法を説明しています。",
+      "limitations": "一般的な気密処理ガイドであり、すべての漏気経路を列挙したものではありません。",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-bsc-pressures-airflow",
+      "title": "BSD-014: Air Flow Control in Buildings",
+      "organization": "Building Science Corporation（專業建築物理研究機構）",
+      "source_type": "professional_organization",
+      "url": "https://buildingscience.com/documents/digests/bsd-014-air-flow-control-in-buildings",
+      "supports": "気密化と換気、補給空気、燃焼機器の安全上の関係を説明しています。",
+      "limitations": "改修時の一般的な室内空気質ガイドであり、個別住宅の燃焼安全試験ではありません。",
+      "accessed_at": "2027-01-01",
+      "publisher": "Building Science Corporation",
+      "published_at": "2007-10-14"
+    },
+    {
+      "source_id": "src-epa-iaq",
+      "title": "Best Practices for Indoor Air Quality when Remodeling Your Home",
+      "organization": "美國環境保護署（U.S. Environmental Protection Agency, EPA）",
+      "source_type": "government",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/best-practices-indoor-air-quality-when-remodeling-your-home",
+      "supports": "大風量排気ファンが住宅の圧力に与える影響と、補給空気が不足した場合の注意点を説明しています。",
+      "limitations": "一般的な改修資料であり、個別住宅の圧力や燃焼機器の排気状態を測定していません。",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "buoyancy-physics",
+      "text": "煙突効果は、建物の上下で空気が動く圧力差です。暖房期には暖かい室内空気が上昇し、屋根裏や上階の隙間から外へ出やすくなります。その分、冷たい外気は下階や低い位置から入りやすくなります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "高さと温度差が流れの強さに影響する"
+    },
+    {
+      "type": "paragraph",
+      "text": "建物が高いほど、また室内と屋外の温度差が大きいほど、上下の圧力差が強くなる傾向があります。ただし、実際の空気の流れは風圧、ドアや窓の開閉、機械換気、建物外皮の漏気位置によって変わります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-nrcan-keeping-heat-in",
+        "src-nist-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-06-01",
+        "clm-b06-06-02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "caption": "暖房期と冷房期の煙突効果の傾向",
+      "headers": [
+        "条件",
+        "空気の流れの傾向",
+        "注意点"
+      ],
+      "rows": [
+        [
+          "冬・室内が暖かい",
+          "上部から空気が出て、低い位置から外気が入る",
+          "上階と下階で圧力差が生じる場合がある"
+        ],
+        [
+          "夏・室内が屋外より冷たい",
+          "流れが弱まるか、方向が逆になる場合がある",
+          "屋外の温度と建物の運転条件による"
+        ],
+        [
+          "中間期・温度差が小さい",
+          "煙突効果は比較的弱くなる",
+          "風やファンが支配的になる場合がある"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "winter-vs-summer-stack",
+      "text": "多層住宅では階段室やエレベーターシャフト、配管・配線の縦穴が、階をまたぐ空気経路になる場合があります。これらの経路が開放されていると、煙突効果による空気移動が強まり、上階の空気漏れや下階のすきま風に影響することがあります。"
+    },
+    {
+      "type": "table",
+      "caption": "多層住宅正向煙囪效應與反向煙囪效應比較",
+      "headers": [
+        "比較項目",
+        "正向煙囪效應（常見於冬季供暖）",
+        "反向煙囪效應（常見於夏季冷房）"
+      ],
+      "rows": [
+        [
+          "室內外溫度關係",
+          "室內明顯比室外溫暖",
+          "室內比室外涼爽"
+        ],
+        [
+          "高層／頂樓壓力",
+          "相對正壓（暖空氣傾向從高處縫隙逸出）",
+          "相對負壓（傾向從高處或閣樓縫隙吸入熱濕空氣）"
+        ],
+        [
+          "低層／地下室壓力",
+          "相對負壓（冷空氣傾向從底層門縫、管線孔吸入）",
+          "相對正壓（較涼空氣傾向從低處縫隙滲出）"
+        ],
+        [
+          "常見相對強度",
+          "在嚴寒地區因室內外溫差很大，驅動力往往非常明顯",
+          "當室內外溫差較小時通常較弱，但仍會影響濕氣滲入與悶熱感"
+        ],
+        [
+          "常見體感線索",
+          "一樓腳邊常感覺冷風竄入，樓上卻偏熱",
+          "高層樓梯間與頂樓更容易積聚熱氣或潮濕空氣"
+        ]
+      ],
+      "text": "気密処理は縦方向の空気経路を減らす助けになる"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-bsc-pressures-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-06-03"
+      ],
+      "text": "天井、床、壁の貫通部や縦シャフトの隙間を適切に密封すると、制御されない空気移動を抑えられます。ただし、必要な換気経路を塞いではいけません。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pathways-and-wind",
+      "text": "垂直通道與外部風壓如何放大現象",
+      "items": [
+        "上階の天井、屋根裏への出入口、配管・配線の縦穴を確認します。",
+        "下階の外壁、床の取り合い、窓やドア周辺で空気の流れを確認します。",
+        "風や換気ファンの運転が気流を変えていないか観察します。",
+        "気密改善後は換気と燃焼機器の安全性も評価します。"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "煙囪效應的「強弱」不只看溫差，也看室內上下層是否真的連通，以及上下外殼有沒有足夠的縫隙讓空氣進出。開放式挑高客廳、樓梯井、管道間、未密封的閣樓檢修口與樓板電線穿孔，都會讓這部浮力驅動泵浦運作得更順暢。"
+    },
+    {
+      "type": "paragraph",
+      "text": "建物の高さと温度差は圧力差の一因ですが、風、機械換気、開口部、漏気分布も影響します。燃焼機器がある住宅では、大風量排気との組み合わせで逆流が起きないか専門家の確認が必要です。",
+      "title": "煙突効果だけで漏気量や安全性は判断できません"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in",
+        "src-nist-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-06-04"
+      ],
+      "text": "依據美國能源部氣密指引、加拿大自然資源部與 NIST 研究，建築頂部與底部的隱蔽孔隙以及風壓疊加是影響煙囪氣流強弱的關鍵條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-and-combustion-risks",
+      "text": "除了冷熱不均，還需要留意濕氣與燃燒排氣安全"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "建築濕氣與回煙安全提醒",
+      "text": "在寒冷氣候下，冬季煙囪效應持續將室內溫暖濕潤的空氣推向屋頂與閣樓，一旦碰到冰冷構材可能發生冷凝、受潮或黴菌問題（夏季反向效應則可能在特定條件下把高濕外氣拉入冷牆或天花板夾層）。另一方面，若低層原本就處於煙囪負壓狀態，又同時開啟強力抽油煙機或排氣扇，可能干擾非密閉式燃燒設備（例如大氣式瓦斯熱水器、鍋爐或壁爐）的正常排煙，造成廢氣與一氧化碳回煙風險。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "改善順序與專業評估",
+      "text": "建築物理實務通常建議優先從「頂部與底部」的非預期大漏洞（如閣樓蓋板氣密、管線井封堵與底層邊樑縫隙）著手理解氣密問題，同時確認住宅具備足夠且受控的新風換氣與燃燒設備補風條件。涉及瓦斯排氣安全或大範圍氣密施工時，應尋求專業檢測（如鼓風門測試與排煙安全評估）。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-nrcan-keeping-heat-in",
+        "src-bsc-pressures-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-06-05"
+      ],
+      "text": "依據美國 EPA、加拿大自然資源部與 Building Science Corporation 指南，煙囪效應帶動的跨界面空氣流動可能引起冷凝黴菌風險，低層負壓則需防範燃燒設備排氣回煙。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-house-feel-drafty-even-when-windows-are-closed",
+    "why-can-a-forced-air-system-create-uneven-temperatures",
+    "why-can-a-return-air-vent-location-matter",
+    "why-can-a-room-with-a-closed-door-overheat"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "whb-b06-06",
+  "locale": "ja",
+  "slug": "what-is-the-stack-effect-in-a-multi-story-house",
+  "translation_of": "whb-b06-06",
+  "topic_id": "heat-airflow"
+}
