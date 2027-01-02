@@ -1,0 +1,128 @@
+{
+  "robots": "inherit",
+  "seo_title": "작은 틈이 모이면 왜 눈에 보이는 큰 개구부만큼 중요할 수 있을까요?｜주택 현상 연구실",
+  "meta_description": "DOE의 2006년 자료는 집 안의 작은 틈을 한곳에 모으면 열린 창문과 맞먹을 수 있다고 비유합니다. 이는 실측값이 아닙니다.",
+  "h1": "작은 틈이 많으면 왜 눈에 보이는 개구부만큼 중요할 수 있을까요?",
+  "dek": "2006년 DOE 자료는 집 안의 틈을 한곳에 모으면 열린 창문과 맞먹을 수 있다는 비유를 사용합니다. 이는 비유일 뿐 실제 누기량 측정값이 아닙니다.",
+  "answer_first": "DOE 자료는 겨울에 창문을 활짝 열어 두겠느냐고 묻고, 집 안의 작은 틈을 하나로 모으면 열린 창문과 맞먹을 수 있다고 설명합니다. 이는 틈의 총면적을 무시하지 말라는 비유이지 특정 주택의 기밀 측정 결과가 아닙니다. 누기는 외풍을 만들고 냉난방 부하를 늘릴 수 있습니다.",
+  "claim_ids": [
+    "MSGP-01",
+    "MSGP-02",
+    "MSGP-03"
+  ],
+  "source_ids": [
+    "DOE-HOUSE-SYSTEM-2006",
+    "DOE-BSESC-WIND-WASH"
+  ],
+  "claims": [
+    {
+      "claim_id": "MSGP-01",
+      "text": "2006 年能源部手冊指出，若將家中細小縫隙集中在一處，可能相當於一扇敞開的窗。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "手冊原文為「could be equal to an open window」，並以冬天是否會敞開窗戶作對照。",
+      "limitations": "這是比喻，不是鼓風門測試；沒有提供面積或換氣次數，不能用於個別住宅能源計算。"
+    },
+    {
+      "claim_id": "MSGP-02",
+      "text": "漏氣會造成穿堂風，並增加供暖與供冷費用。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "同一節對漏氣後果的說明。",
+      "limitations": "未提供金額；費用影響取決於氣候與設備。"
+    },
+    {
+      "claim_id": "MSGP-03",
+      "text": "自然滲入由風與溫差驅動，因此細縫不會持續以固定流量漏風。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ],
+      "supports": "DOE 建築科學教育頁面說明自然滲入的驅動因素。",
+      "limitations": "這項說明只指出流量會變化，不計算變化幅度。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "細縫合計可能相當於一扇窗的比喻，以及漏氣造成穿堂風與冷暖費用增加。",
+      "limitations": "2006 年消費者手冊中的比喻，明確不是實測值。"
+    },
+    {
+      "source_id": "DOE-BSESC-WIND-WASH",
+      "title": "Soffit and Fascia are Installed: Reducing Wind Washing",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Government building science education page",
+      "url": "https://bsesc.energy.gov/energy-basics/soffit-and-fascia-are-installed-reducing-wind-washing",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "風與溫差會驅動自然滲入，用來避免誤解為縫隙永遠等量漏風。",
+      "limitations": "未提供流量數據。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "문 아래의 틈 하나는 작아 보입니다. 그러나 콘센트, 배관, 다락 출입구 등에 있는 여러 틈을 합치면 DOE 자료의 비유처럼 열린 창문과 맞먹을 수 있습니다. 이 비유의 핵심은 총합이며 실제로 측정했다는 뜻은 아닙니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-sentence-is-a-picture",
+      "text": "그 문장은 상황을 보여 주는 비유입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "원문은 질문과 상상으로 구성됩니다. 겨울에 창문을 활짝 열어 두겠느냐고 묻고, 집 안의 작은 틈을 한곳에 모으면 열린 창문과 맞먹을 수 있다고 말합니다. 영어 표현 'could be'는 가능성을 나타냅니다. 주소, 풍속, 측정 장비는 제시되지 않았습니다. 이를 '당신의 집은 창문 하나만큼 누기된다'고 바꾸면 자료의 범위를 벗어납니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 비유의 원문은 2006년 미국 에너지부 자료에 있으며 기밀 측정 보고서가 아닙니다.",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-still-follows",
+      "text": "비유와 별개로 누기의 영향은 구체적입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "같은 절에서는 누기가 건물 내구성을 낮추고 벌레 유입과 외풍을 일으키며 습도와 냉난방 비용을 높일 수 있다고 설명합니다. 외풍과 비용 영향은 창문 비유가 없어도 설명할 수 있습니다. 공기 교환으로 이미 데우거나 식힌 공기가 밖으로 빠져나가기 때문입니다. 다만 누기량은 바람과 온도 차이에 따라 달라지므로 상상 속 창문과 항상 같지는 않습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "자연 누기가 바람과 온도 차이에 의해 발생한다는 내용은 DOE 건축 과학 교육 페이지에 설명되어 있습니다.",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "이 글을 에너지 요금 추정에 사용하지 마세요",
+      "text": "틈의 면적을 측정하지 않았다면 열 손실 수치를 계산할 수 없습니다. 이 비유는 작은 틈을 무시해도 된다는 생각에 주의를 주기 위한 것입니다."
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "MANY-SMALL-GAPS",
+  "locale": "ko",
+  "slug": "why-can-many-small-gaps-matter-as-much-as-a-visible-opening",
+  "translation_of": "MANY-SMALL-GAPS",
+  "topic_id": "heat-airflow"
+}

@@ -1,0 +1,141 @@
+{
+  "robots": "inherit",
+  "seo_title": "창문 결로가 표면 온도를 알려 주는 단서인 이유｜주택 현상 연구실",
+  "meta_description": "창문 유리의 물방울은 표면 온도가 주변 공기의 이슬점보다 낮았다는 단서입니다. 그러나 이것만으로 고장이나 빗물 누수를 입증하지는 않습니다.",
+  "h1": "창문에 맺힌 물방울은 왜 표면 온도의 단서가 될까요?",
+  "dek": "유리에 물기가 생겼다는 것은 표면이 주변 공기의 수증기를 액체로 바꿀 만큼 차가웠다는 뜻입니다. 창문 고장이나 빗물 누수를 입증하는 것은 아닙니다.",
+  "answer_first": "EPA는 창문 유리에 생기는 수분을 유리가 차가운 현상과 연결합니다. 이슬점 정의와 함께 보면 표면 온도가 주변 공기의 이슬점보다 낮아졌다는 단서입니다. 그러나 이것만으로 창문 교체가 필요한지 또는 실외에서 물이 들어왔는지는 판단할 수 없습니다.",
+  "claim_ids": [
+    "WCCL-01",
+    "WCCL-02",
+    "WCCL-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "NWS-DEWPOINT-RH",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "WCCL-01",
+      "text": "窗玻璃上凝結過多水分，是因為玻璃很冷。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 原文說明。",
+      "limitations": "未排除同時存在漏水的可能；此處只解釋結露這一種水。"
+    },
+    {
+      "claim_id": "WCCL-02",
+      "text": "空氣冷卻至露點以下時，水蒸氣會變成液體。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT-RH",
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "氣象局與 Virginia Tech 的露點定義。",
+      "limitations": "適用於達到該溫度的空氣，不代表整個房間的平均溫度。"
+    },
+    {
+      "claim_id": "WCCL-03",
+      "text": "讓室內側玻璃表面較暖的措施，可能減少該處結露。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 關於防風窗與填縫的說明。",
+      "limitations": "這只能支持水分與玻璃溫度有關，不能證明特定窗戶的實際溫度。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-in-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "窗上水分與玻璃冷有關；讓室內側玻璃較暖可減少凝結。",
+      "limitations": "不是故障判定或漏水測試。"
+    },
+    {
+      "source_id": "NWS-DEWPOINT-RH",
+      "title": "Dew Point vs Humidity",
+      "publisher": "National Weather Service",
+      "source_type": "Government weather explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "達到露點後水蒸氣轉為液態的定義。",
+      "limitations": "此為戶外霧或降水的氣象說明，並非窗戶規格資料。"
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "露點是飽和溫度，多出的水蒸氣會凝結成液體。",
+      "limitations": "未提供窗戶種類或性能資料。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "유리에 맺힌 물방울은 하나의 비교 결과를 보여 줍니다. 표면 온도가 주변 공기의 이슬점보다 낮았다는 뜻입니다. 물방울만으로는 창문의 사용 연수, 제조사 또는 고장 여부를 알 수 없습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-the-clue-contains",
+      "text": "이 단서가 알려 주는 것"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 창문 유리에 과도한 수분이 맺히는 이유를 유리가 차갑기 때문이라고 설명합니다. 이슬점 정의에 따르면 공기가 포화 온도까지 냉각되면 수증기가 액체가 됩니다. 방풍창이나 코킹으로 실내측 유리가 더 따뜻해지면 같은 안내서의 설명처럼 결로가 줄어들 수 있습니다. 이는 수분을 온도와 연결하는 설명이지 고장 코드를 뜻하지 않습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "유리의 차가움과 실내측 유리를 따뜻하게 해 결로를 줄이는 내용은 EPA에, 이슬점 조건은 미국 국립기상청과 Virginia Tech 자료에 근거합니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME",
+        "NWS-DEWPOINT-RH",
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-the-clue-does-not-contain",
+      "text": "이 단서만으로는 알 수 없는 것"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "물이 실내측, 실외측 또는 복층 유리 사이 중 어디에 있는지 알려 주지 않습니다. 위치에 따라 수분을 공급하는 공기가 다릅니다.",
+        "빗물 유입을 배제하지 않습니다. 결로와 누수는 순차적으로 또는 동시에 발생할 수 있습니다.",
+        "유리 표면이 이슬점보다 몇 도 낮았는지는 알려 주지 않습니다. 측정 없이 수치를 덧붙일 수 없습니다."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "단서는 원인을 좁히기 위한 것이지 수리 결론이 아닙니다",
+      "text": "물을 닦아 낸 뒤 다시 나타나더라도 같은 온도 관련 단서가 반복된 것일 뿐입니다. 누수와 구분하려면 물의 위치, 날씨, 액체 상태의 물이 이동하는 경로를 확인해야 합니다."
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "WINDOW-CONDENSATION-CLUE",
+  "locale": "ko",
+  "slug": "why-is-window-condensation-a-clue-about-surface-temperature",
+  "translation_of": "WINDOW-CONDENSATION-CLUE",
+  "topic_id": "condensation"
+}

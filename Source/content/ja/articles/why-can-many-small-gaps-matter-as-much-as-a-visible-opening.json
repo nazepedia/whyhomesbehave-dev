@@ -1,0 +1,128 @@
+{
+  "robots": "inherit",
+  "seo_title": "小さな隙間が集まると、なぜ大きな開口部に匹敵することがあるのか｜住まいの現象研究室",
+  "meta_description": "DOEの2006年資料は、家中の小さな隙間を一か所に集めると開いた窓に相当する可能性があると例えています。これは測定値ではありません。",
+  "h1": "多くの小さな隙間が、なぜ目に見える開口部と同じくらい重要になることがあるのか？",
+  "dek": "2006年のDOE資料は、家の隙間を一か所に集めれば開いた窓に相当するかもしれない、というイメージを使っています。これは比喩であり、漏気量の実測値ではありません。",
+  "answer_first": "DOEの資料は、冬に窓を開けたままにするかと問いかけ、家中の小さな隙間を一つにまとめると開いた窓に相当する可能性があると説明しています。これは隙間の合計面積を軽視しないための比喩であり、特定の住宅の気密測定結果ではありません。漏気はすきま風を生み、冷暖房負荷を増やすことがあります。",
+  "claim_ids": [
+    "MSGP-01",
+    "MSGP-02",
+    "MSGP-03"
+  ],
+  "source_ids": [
+    "DOE-HOUSE-SYSTEM-2006",
+    "DOE-BSESC-WIND-WASH"
+  ],
+  "claims": [
+    {
+      "claim_id": "MSGP-01",
+      "text": "2006年のDOE資料は、家中の小さな隙間を一か所に集めると、開いた窓に相当する可能性があると述べています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "資料の原文は「could be equal to an open window」とし、冬に窓を開けたままにするかという問いと対比しています。",
+      "limitations": "これは比喩であり、ブロワードア試験ではありません。面積や換気回数も示されておらず、個別住宅のエネルギー計算には使えません。"
+    },
+    {
+      "claim_id": "MSGP-02",
+      "text": "漏気はすきま風を生み、暖房費や冷房費を増やすことがあります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "同じ節に記載された漏気の影響です。",
+      "limitations": "金額は示されていません。費用への影響は気候や設備に左右されます。"
+    },
+    {
+      "claim_id": "MSGP-03",
+      "text": "自然漏気は風と温度差によって変化するため、小さな隙間から常に一定量の空気が漏れるわけではありません。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ],
+      "supports": "DOEの建築科学教育ページは、自然漏気を駆動する要因を説明しています。",
+      "limitations": "この説明は流量の変動を示すものであり、変化量を計算するものではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "小さな隙間の合計が開いた窓に相当する可能性があるという比喩、および漏気によるすきま風と冷暖房費の増加。",
+      "limitations": "2006年の消費者向け資料による比喩であり、明確な実測値ではありません。"
+    },
+    {
+      "source_id": "DOE-BSESC-WIND-WASH",
+      "title": "Soffit and Fascia are Installed: Reducing Wind Washing",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Government building science education page",
+      "url": "https://bsesc.energy.gov/energy-basics/soffit-and-fascia-are-installed-reducing-wind-washing",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "風と温度差が自然漏気を駆動すること。「隙間から常に同じ量が漏れる」という誤解を避けるための説明。",
+      "limitations": "流量データは示していません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "ドアの下の隙間一つは小さく見えます。しかし、コンセント、配管、屋根裏の出入口などにある多数の隙間を合わせると、DOEの資料が示すように、開いた窓に相当する可能性があります。この例えの要点は合計であり、資料が実際に測定したという意味ではありません。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-sentence-is-a-picture",
+      "text": "その一文はイメージを伝える比喩です"
+    },
+    {
+      "type": "paragraph",
+      "text": "原文は問いかけと想像で構成されています。冬に窓を大きく開けたままにするか。そして、家中の小さな隙間を一か所に集めれば、開いた窓に相当するかもしれないと述べます。英語の「could be」は可能性を表します。住所、風速、測定装置は示されていません。「あなたの家は窓一枚分の漏気がある」と言い換えると、資料の範囲を超えます。"
+    },
+    {
+      "type": "source_note",
+      "text": "この比喩の原文は2006年の米国エネルギー省資料にあり、気密測定報告ではありません。",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-still-follows",
+      "text": "比喩であっても、漏気の影響は具体的です"
+    },
+    {
+      "type": "paragraph",
+      "text": "同じ節は、漏気が建物の耐久性を低下させ、虫の侵入やすきま風を招き、湿度や冷暖房費を増やす可能性にも触れています。すきま風や費用への影響は、窓の比喩がなくても説明できます。空気の入れ替わりは、すでに暖めたり冷やしたりした空気を外へ逃がすからです。ただし漏気量は風や温度差で変化し、想像上の窓と常に同じではありません。"
+    },
+    {
+      "type": "source_note",
+      "text": "自然漏気が風と温度差によって駆動されることは、DOEの建築科学教育ページに記載されています。",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "この記事を光熱費の試算に使わないでください",
+      "text": "隙間の面積が測定されていなければ、熱損失の数値は算出できません。この比喩は、小さな隙間を無視できるという考えに注意を促すためのものです。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "MANY-SMALL-GAPS",
+  "locale": "ja",
+  "slug": "why-can-many-small-gaps-matter-as-much-as-a-visible-opening",
+  "translation_of": "MANY-SMALL-GAPS",
+  "topic_id": "heat-airflow"
+}

@@ -1,0 +1,138 @@
+{
+  "robots": "inherit",
+  "seo_title": "水蒸気はなぜ冷たい側へ移動する傾向があるのか｜住まいの現象研究室",
+  "meta_description": "水蒸気は一般に構造体の暖かい側から冷たい側へ移動します。ただし季節や気候によって冷たい側は入れ替わります。",
+  "h1": "水蒸気はなぜ冷たい側へ移動する傾向があるのか？",
+  "dek": "暖かい空気はより多くの水蒸気を含むことができ、冷たい側は濃度が低い側になりやすくなります。BSD-106は、水蒸気は一般に構造体の暖かい側から冷たい側へ移動すると説明しています。難しいのは、冷たい側が入れ替わることです。",
+  "answer_first": "一般に、水蒸気は建築構造の暖かい側から冷たい側へ移動します。これはBSD-106が示す原則です。同資料は、どちらが冷たい側かを判断するのは簡単ではなく、気候や夏冬の違いを考慮する必要があるとも述べています。",
+  "claim_ids": [
+    "VTCS-01",
+    "VTCS-02",
+    "VTCS-03"
+  ],
+  "source_ids": [
+    "BSC-BSD-106",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "VTCS-01",
+      "text": "一般に、水蒸気は建築構造体の暖かい側から冷たい側へ移動します。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106に記載された一般原則です。",
+      "limitations": "「一般に」という表現は、すべての壁で常に同じ方向に移動するという意味ではありません。"
+    },
+    {
+      "claim_id": "VTCS-02",
+      "text": "冷たい側を特定するのは容易ではないため、気候や夏冬の違いに応じて異なる対策が必要です。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "同じ資料にある原則の限定条件です。",
+      "limitations": "本文は、同資料に続く気候別の構造一覧を採用していません。"
+    },
+    {
+      "claim_id": "VTCS-03",
+      "text": "水蒸気拡散は一般に高濃度側から低濃度側へ起こり、暖かい空気は冷たい空気より多くの水蒸気を含むことができます。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Techの資料は、濃度の方向と温度による保持可能量の違いを説明しています。",
+      "limitations": "保持可能量の違いは一般的な説明であり、特定の壁の水蒸気圧計算ではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2026-12-31",
+      "supports": "構造体の暖かい側から冷たい側への一般的な移動方向、および冷たい側が気候や季節によって変わること。",
+      "limitations": "この原則は具体的な壁構成図ではありません。誤った防湿層の使用に関する警告はありますが、本文は撤去手順を示しません。"
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "拡散は高濃度から低濃度へ進み、暖かい空気はより多くの水蒸気を含めること。",
+      "limitations": "水蒸気圧の具体的な数値は示していません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "水蒸気の拡散に風やファンは必要ありません。水蒸気は濃度の高い側から低い側へ移動します。冷たい空気が気体のまま保持できる水分は少ないため、冷たい側が濃度の低い側になりやすく、「冷たい方へ移動する」ように見えます。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "warm-to-cold-is-the-general-rule",
+      "text": "一般則は暖かい側から冷たい側へ"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106は、水蒸気は一般に構造体の暖かい側から冷たい側へ移動すると述べています。この説明は、壁のどちら側が冷たいのかを決めようとすると複雑になります。同資料は、気候ごとに異なる対策が必要で、夏と冬の違いも考慮すべきだと説明しています。Virginia Techは基礎となる濃度の考え方を示し、水蒸気は高濃度から低濃度へ移動し、暖かい空気は冷たい空気より多くの水蒸気を含めるとしています。"
+    },
+    {
+      "type": "source_note",
+      "text": "暖側から冷側への原則はBSD-106、濃度と温度による保持量の違いはVirginia Techの資料に基づきます。",
+      "source_ids": [
+        "BSC-BSD-106",
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "方向を一年中同じ矢印で示せない理由",
+      "headers": [
+        "時期",
+        "暖かい側になりやすい場所",
+        "固定してはいけない仮定"
+      ],
+      "rows": [
+        [
+          "暖房を使う冬",
+          "室内。",
+          "水蒸気は一年中、常に屋外へ向かう。"
+        ],
+        [
+          "室内を冷房する高温多湿の夏",
+          "屋外の方が暖かい場合がある。",
+          "冬に使った室内側の防湿層の位置が、そのまま正しい。"
+        ],
+        [
+          "同じ日の昼と夜",
+          "日射や放射で表面温度も変化する。",
+          "一度触れただけで構造全体の状態を判断できる。"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "この資料だけでは防湿層の位置を決められません",
+      "text": "冷たい側が季節によって変わるため、BSD-106は寒冷地の防湿方法を他の気候へ無条件に適用することに警告しています。どちら側に設けるかは、壁の材料と気候を踏まえて判断する必要があります。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "VAPOR-TOWARD-COLD-SIDE",
+  "locale": "ja",
+  "slug": "why-does-water-vapor-tend-to-move-toward-the-colder-side",
+  "translation_of": "VAPOR-TOWARD-COLD-SIDE",
+  "topic_id": "moisture"
+}

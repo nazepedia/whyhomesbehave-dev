@@ -1,0 +1,128 @@
+{
+  "robots": "inherit",
+  "seo_title": "浴室や乾燥機の排気が屋根裏に入ると問題になる理由｜住まいの現象研究室",
+  "meta_description": "浴室、キッチン、乾燥機から出る暖かく湿った空気が屋根裏へ入ると、建物の耐久性を損なうおそれがあります。排気は屋外へ出す必要があります。",
+  "h1": "浴室や乾燥機の空気が屋根裏に入ると、なぜ問題なのか？",
+  "dek": "浴室や乾燥機からの空気は暖かく、水分を含んでいます。DOEの耐久性の高い屋根裏ガイドは、これらが屋根裏の耐久性を脅かし、屋根裏へ直接排気することを主要な水分源としています。",
+  "answer_first": "キッチン、浴室、乾燥機からの暖かく湿った空気が屋根裏へ入ると、室内より低温になりやすい空間へ水分を運び込みます。DOEのガイドはこれが屋根裏の耐久性を脅かし、屋根裏への排気を主要な水分源であり不適切な方法と説明しています。",
+  "claim_ids": [
+    "BDAA-01",
+    "BDAA-02",
+    "BDAA-03"
+  ],
+  "source_ids": [
+    "DOE-DURABLE-ATTICS",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "BDAA-01",
+      "text": "キッチン、浴室、乾燥機からの暖かく湿った空気は屋根裏の耐久性を脅かします。多くの住宅では、天井と屋根裏の間の気密性が不十分です。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ],
+      "supports": "DOEガイドの気密に関する説明です。",
+      "limitations": "「耐久性を脅かす」は一般的な説明であり、特定の屋根がすでに損傷している証拠ではありません。"
+    },
+    {
+      "claim_id": "BDAA-02",
+      "text": "居住空間の排気を屋根裏へ出すことは、主要な水分源であり不適切な方法とされ、カビや湿気の問題を招き、地域の建築規則に違反する可能性もあります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ],
+      "supports": "DOEガイドの「屋外へ排気する」節です。",
+      "limitations": "法規違反の可能性はガイドの注意事項です。本文は地域の法規を解説せず、個別のダクト経路も判定しません。"
+    },
+    {
+      "claim_id": "BDAA-03",
+      "text": "浴室・キッチンの換気扇と乾燥機の排気は、屋根裏ではなく屋外へ排出すべきです。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAの住宅水分管理リストにある排気先の要件です。",
+      "limitations": "ダクトの改修方法は説明していません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-DURABLE-ATTICS",
+      "title": "Consumer Guide to Durable Attics (DOE/EE-2466)",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guide",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Durable%20Attics_081221.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "暖かく湿った空気が屋根裏の耐久性を脅かすこと、屋根裏へ排出されるキッチン・浴室・乾燥機の排気が主要な水分源であること。",
+      "limitations": "消費者向けガイドです。カビや法規に触れていますが、法規集でも健康上の助言でもありません。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-in-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "浴室・キッチンの換気と乾燥機の排気先は屋外であり、屋根裏ではないこと。",
+      "limitations": "一般的な原則であり、風量やダクト設計は示していません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "浴室の換気扇のダクトが屋根裏で終わっていても、ファンは動き、浴室が一時的に乾くことがあります。しかし水分は建物の外へ出ず、天井の上へ移動しただけです。暖房期の屋根裏は室内より冷たいことが多く、暖かく湿った空気は冷たい屋根面に触れやすくなります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-guide-names-the-source",
+      "text": "ガイドが挙げるのは、この三つの発生源です"
+    },
+    {
+      "type": "paragraph",
+      "text": "DOEの耐久性の高い屋根裏ガイドは、キッチン、浴室、乾燥機からの暖かく湿った空気が屋根裏の耐久性を脅かし、多くの住宅で天井と屋根裏の間の気密性が不十分だと説明しています。さらに、排気を屋根裏へ出すことは主要な水分源であり不適切な方法で、カビや湿気の問題を招き、地域の建築規則に違反する可能性もあると述べています。"
+    },
+    {
+      "type": "source_note",
+      "text": "暖かく湿った空気と屋根裏へ排出される排気については、米国エネルギー省の耐久性の高い屋根裏ガイドに記載されています。",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-destination-is-the-whole-point",
+      "text": "重要なのは、排気の行き先です"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは同じ問題を簡潔な原則で説明しています。浴室とキッチンの排気は屋根裏ではなく屋外へ出し、乾燥機も屋外へ排気します。つまり、「換気扇があること」と「水分が家の外へ出ること」は同じではありません。ダクトは見えない場所で屋根裏へ向かっている場合があります。"
+    },
+    {
+      "type": "source_note",
+      "text": "浴室・キッチンの換気扇と乾燥機の排気先が屋外であるべきことは、EPAの住宅水分管理ページに記載されています。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "この記事だけで屋根裏の損傷を判定しないでください",
+      "text": "ガイドは、濡れた断熱材、木材の変形、水染みを水分侵入の兆候として挙げていますが、これらは浴室排気だけに特有のものではありません。この記事は個別の屋根裏の状態を断定しません。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "BATH-DRYER-AIR-IN-ATTIC",
+  "locale": "ja",
+  "slug": "why-is-bathroom-or-dryer-air-a-problem-in-an-attic",
+  "translation_of": "BATH-DRYER-AIR-IN-ATTIC",
+  "topic_id": "moisture"
+}

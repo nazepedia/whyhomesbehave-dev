@@ -1,0 +1,117 @@
+{
+  "robots": "inherit",
+  "seo_title": "地下室のカーペットが床スラブを冷たく湿った状態にすることがある理由｜住まいの現象研究室",
+  "meta_description": "カーペットがコンクリートと室内空気を隔てることで、スラブがさらに冷え、結露水がカーペットに触れることがあります。スラブ下からの水の侵入は別の問題です。",
+  "h1": "地下室のカーペットは、なぜ床をより冷たく湿らせることがあるのか？",
+  "dek": "カーペットはコンクリートと室内空気を隔てます。EPAによると、その結果スラブがさらに冷え、空気中の水分が表面で結露し、カーペットが水分にさらされることがあります。",
+  "answer_first": "下部に断熱材のないコンクリートスラブは、地下室の空気より冷たいことがよくあります。EPAは、カーペットがスラブをさらに冷やし、空気中の水分が冷たい表面で結露してカーペットを濡らす可能性を説明しています。スラブ下から水が上がる問題は、これとは別に考える必要があります。",
+  "claim_ids": [
+    "CCSB-01",
+    "CCSB-02"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "CCSB-01",
+      "text": "カーペットはスラブを断熱して室内空気から隔てるため、コンクリートスラブをさらに冷やし、空気中の水分が結露してカーペットを濡らすことがあります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPAの地下室床に関する説明は、この一連の仕組みを明記しています。",
+      "limitations": "「可能性がある」という説明であり、すべてのカーペットや気候に当てはまるわけではありません。特定の床材を禁止する規定でもありません。"
+    },
+    {
+      "claim_id": "CCSB-02",
+      "text": "EPAは別の住宅向け水分管理ページで、コンクリート上のカーペットが水分を吸収すること、洗える小型ラグを使うことを勧めています。気候によっては、固定カーペットの下に防湿層と浮かせた下地が必要になる場合もあるとしています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAの水分管理ページにあるカーペットの説明です。",
+      "limitations": "「一部の気候では」「必要な場合がある」という条件付きの記述です。施工手順として解釈してはいけません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2026-12-31",
+      "supports": "カーペットがスラブをさらに冷やし、結露水がカーペットを濡らす可能性があること。スラブ下からの水の侵入は別の問題であること。",
+      "limitations": "カーペットの種類や試験結果は示されておらず、床材の推奨を構成するものではありません。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-in-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "コンクリート上のカーペットが水分を吸収すること、一部の気候では防湿層と下地が必要になる可能性があること、洗える小型ラグを勧めていること。",
+      "limitations": "条件付きの説明であり、標準的な施工図ではありません。既存床の検査基準にもなりません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "カーペットの感触が柔らかくても、その下のコンクリートが室内と同じ温度とは限りません。カーペットが室内空気とスラブを隔てると、スラブは下側の温度に近づきます。スラブが冷えると、カーペットの下で結露が起こり、その場所は乾きにくくなります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "insulation-works-both-ways",
+      "text": "断熱の影響は、何を隔てるかによって変わります"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAによると、下部に断熱材のないスラブは空気より冷たいことが多く、カーペットがその状態をさらに強める場合があります。カーペットがスラブを冷やすと、空気中の水分がスラブ上で結露し、カーペットが濡れることがあります。ここでの断熱は、室内の熱をスラブから遠ざける働きをしています。"
+    },
+    {
+      "type": "source_note",
+      "text": "カーペットがスラブを冷やし、結露によって濡らす可能性についてはEPAの住宅改修ページが説明しています。",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-other-page-talks-about-absorption",
+      "text": "別のEPAページは、カーペットが水分を保持する点を説明しています"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAの住宅向け水分管理ページは、コンクリート上のカーペットが水分を吸収し、生物汚染物質が増える場所になり得ると説明しています。洗って乾かせる小型ラグを勧め、気候によってはコンクリート上にプラスチック製の防湿層を設け、断熱材を含む下地で覆う必要がある場合にも触れています。ここには二つの条件があります。スラブが冷たいことと、材料が水分を保持することです。さらにスラブ下から水が上がる可能性も別にあります。"
+    },
+    {
+      "type": "source_note",
+      "text": "コンクリート上のカーペットによる吸水、一部の気候での防湿層と下地、洗えるラグの推奨はEPAの水分管理ページに記載されています。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "この記事は床改修の施工説明ではありません",
+      "text": "資料には施工手順、厚さ、合格基準は示されていません。カーペットがスラブを冷やし、結露水を乾きにくい場所に保持することがある理由を説明するものです。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "CARPET-COLDER-SLAB",
+  "locale": "ja",
+  "slug": "why-can-carpet-make-a-basement-slab-colder-and-wetter",
+  "translation_of": "CARPET-COLDER-SLAB",
+  "topic_id": "condensation"
+}
