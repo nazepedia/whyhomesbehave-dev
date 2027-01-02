@@ -1,0 +1,184 @@
+{
+  "robots": "inherit",
+  "seo_title": "주택의 열교란 무엇인가? | 주택 현상 연구실",
+  "meta_description": "열교는 단열재로 덮이지 않은 구조재를 통해 열이 이동하는 경로입니다. 비난방 공간 위의 바닥이나 단열재에서 드러난 다락 장선이 그 예입니다.",
+  "h1": "주택의 열교란 무엇일까?",
+  "dek": "공간에 단열재를 채워도 공간 사이의 목재까지 단열한 것은 아닙니다. 그 목재가 차가운 쪽에서 따뜻한 쪽으로 열을 전달하는 다리가 됩니다.",
+  "answer_first": "Building Science Corporation과 Building America 자료는 목재 같은 구조재를 통한 열 이동을 열교로 설명합니다. 비난방 지하실이나 바닥 아래 공간 위의 바닥은 구조재와 공기 누설을 통해 열을 잃을 수 있습니다. 다락에서도 단열재가 장선을 완전히 덮지 않으면 드러난 부분이 열교가 됩니다. 이는 공기 누설과는 다른 고체를 통한 열 이동 경로입니다.",
+  "claim_ids": [
+    "BRG-01",
+    "BRG-02",
+    "BRG-03"
+  ],
+  "source_ids": [
+    "BASC-FLOOR",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "BRG-01",
+      "text": "열교는 단열층을 우회해 구조재 등을 통해 열이 이동하는 경로입니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "Building America의 바닥 및 다락 안내서는 바닥 장선이나 드러난 목재가 열을 전달하는 사례를 제시합니다.",
+      "limitations": "특정 주택의 열손실량을 측정한 것은 아닙니다."
+    },
+    {
+      "claim_id": "BRG-02",
+      "text": "비난방 지하실이나 통기식 바닥 아래 공간 위의 바닥은 바닥 장선을 통해 열을 잃을 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "Building America 바닥 안내서는 바닥 아래가 차가운 조건에서 장선을 통한 열 이동을 설명합니다.",
+      "limitations": "바닥 아래 공기 누설과 고체를 통한 열전도는 서로 다른 경로입니다."
+    },
+    {
+      "claim_id": "BRG-03",
+      "text": "통기식 다락에서 단열 매트가 장선을 완전히 덮지 않아 구조재가 드러나면 열교가 됩니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "Building America 다락 안내서는 단열재로 덮이지 않은 장선을 열교의 사례로 설명합니다.",
+      "limitations": "모든 노출 부위에서 같은 온도 차가 생긴다는 측정값은 없습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BASC-FLOOR",
+      "title": "Floor Above Unconditioned Basement or Vented Crawlspace",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/floor-above-unconditioned-basement-or-vented-crawlspace",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "비난방 지하실 또는 통기식 바닥 아래 공간 위의 바닥에서 바닥 장선을 통한 열 이동과 공기 누설이 열손실에 관련된다는 내용입니다.",
+      "limitations": "건물 바닥과 바닥 아래 공간에 관한 안내서이며 특정 바닥의 열손실량을 측정하지 않습니다."
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "통기식 다락의 천장 단열재가 장선을 완전히 덮지 않아 구조재가 노출되면 열교가 된다는 내용입니다.",
+      "limitations": "일반 시공 안내서이며 개별 주택의 온도나 R값을 측정하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "name",
+      "text": "열교의 개념"
+    },
+    {
+      "type": "paragraph",
+      "text": "벽이나 바닥의 빈 공간에 단열재를 채워도 그 공간을 가로지르는 목재까지 같은 방식으로 단열한 것은 아닙니다. 목재나 금속 구조재는 단열재보다 열을 더 잘 전달하는 고체 경로가 됩니다."
+    },
+    {
+      "type": "source_note",
+      "text": "열교는 공기가 통과하는 구멍이 아니라 구조재를 따라 열이 이동하는 경로입니다.",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "floor",
+      "text": "바닥 아래가 차가울 때"
+    },
+    {
+      "type": "paragraph",
+      "text": "난방되지 않는 지하실이나 통기식 바닥 아래 공간 위에 바닥이 있으면 바닥 장선을 통해 실내 열이 빠져나갈 수 있습니다. 바닥 공간에 단열재가 있어도 나무 장선은 별도의 전도 경로로 남습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "바닥 장선을 통한 열 이동은 Building America 바닥 안내서에 설명되어 있습니다.",
+      "source_ids": [
+        "BASC-FLOOR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-hole",
+      "text": "구멍이 아니라 고체 경로"
+    },
+    {
+      "type": "paragraph",
+      "text": "열교는 공기 누설과 다릅니다. 틈으로 공기가 흐르지 않아도 연속된 목재나 금속은 따뜻한 쪽에서 차가운 쪽으로 열을 전달합니다. 즉 단열재가 공간을 채워도 구조재가 그 층을 가로지르면 열은 그 경로를 통과합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "feel",
+      "text": "집 안에서 느낄 수 있는 현상"
+    },
+    {
+      "type": "paragraph",
+      "text": "열교가 있는 부분은 주변의 단열된 부분보다 표면 온도가 낮을 수 있습니다. 겨울에는 벽이나 천장의 특정한 선 모양 부분이 차갑게 느껴질 수 있습니다. 다만 차가운 부분만으로 구조적인 열교라고 확정할 수는 없습니다."
+    },
+    {
+      "type": "table",
+      "caption": "열교와 공기 누설의 차이.",
+      "headers": [
+        "경로",
+        "열 또는 공기의 이동",
+        "확인해야 할 차이"
+      ],
+      "rows": [
+        [
+          "열교",
+          "구조재 같은 고체를 통해 열이 이동한다.",
+          "공기 누설이 없어도 발생할 수 있다."
+        ],
+        [
+          "공기 누설",
+          "틈을 통해 공기가 이동한다.",
+          "기밀 처리로 경로를 줄인다."
+        ],
+        [
+          "단열재 틈",
+          "단열층이 연속되지 않아 열이 우회할 수 있다.",
+          "자재 두께만으로 평가할 수 없다."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "바닥이나 천장의 단열재뿐 아니라 장선과 구조재가 어디까지 노출되는지도 확인합니다.",
+        "열교와 공기 누설을 같은 현상으로 취급하지 마세요.",
+        "차가운 부분은 결로 가능성도 있지만 온도만으로 원인을 단정할 수 없습니다.",
+        "개별 R값이나 열손실량은 현장 구조와 측정이 필요합니다."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "목재인지 금속인지보다 연속된 경로가 중요하다",
+      "text": "목재인지 강재인지와 관계없이 중요한 것은 고체 경로가 단열층을 가로지른다는 점입니다."
+    }
+  ],
+  "related_articles": [
+    "why-is-one-room-colder-than-the-rest-of-the-house",
+    "why-does-heat-move-through-an-attic-floor",
+    "why-do-rooms-over-garages-feel-cold"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "THERMAL-BRIDGING",
+  "locale": "ko",
+  "slug": "what-is-thermal-bridging-in-a-house",
+  "translation_of": "THERMAL-BRIDGING",
+  "topic_id": "heat-airflow"
+}

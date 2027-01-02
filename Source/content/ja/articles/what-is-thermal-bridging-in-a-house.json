@@ -1,0 +1,184 @@
+{
+  "robots": "inherit",
+  "seo_title": "住宅における熱橋とは？｜住宅現象研究室",
+  "meta_description": "熱橋とは、断熱材で覆われていない構造材を通って熱が伝わる経路です。床下空間の上の床や、断熱材から露出した屋根裏の梁が例です。",
+  "h1": "住宅における熱橋とは何か？",
+  "dek": "空洞に断熱材を入れても、空洞の間にある木材まで断熱したことにはなりません。その木材が冷たい側から暖かい側へ熱を渡す橋になります。",
+  "answer_first": "Building Science CorporationとBuilding Americaの資料は、木材などの構造材を通る熱の移動を熱橋として説明しています。床下空間や非暖房の地下室の上にある床は、構造材と漏気を通じて熱を失うことがあります。屋根裏でも、断熱材が梁を完全に覆っていないと露出した部分が熱橋になります。これは空気漏れとは別の、固体を通る熱の経路です。",
+  "claim_ids": [
+    "BRG-01",
+    "BRG-02",
+    "BRG-03"
+  ],
+  "source_ids": [
+    "BASC-FLOOR",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "BRG-01",
+      "text": "熱橋は、断熱層を迂回して構造材などを通じて熱が移動する経路です。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "Building Americaの床・屋根裏ガイドは、床組や露出した梁が熱を伝える例を示しています。",
+      "limitations": "特定の住宅で熱損失量を測定したものではありません。"
+    },
+    {
+      "claim_id": "BRG-02",
+      "text": "非暖房の地下室や通気された床下空間の上にある床は、床組を通じて熱を失う場合があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "Building Americaの床ガイドは、床下側が冷たい条件で床組を通る熱移動を説明しています。",
+      "limitations": "床下の漏気と固体を通る熱伝導は異なる経路です。"
+    },
+    {
+      "claim_id": "BRG-03",
+      "text": "通気屋根裏で断熱マットが梁を完全に覆わず、構造材が露出すると熱橋になります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "Building Americaの屋根裏ガイドは、断熱材で覆われていない梁を熱橋の例として説明しています。",
+      "limitations": "すべての露出箇所で同じ温度差が生じるという測定値はありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BASC-FLOOR",
+      "title": "Floor Above Unconditioned Basement or Vented Crawlspace",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/floor-above-unconditioned-basement-or-vented-crawlspace",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "非暖房の地下室または通気された床下空間の上にある床では、床組を通じた熱移動と空気漏れが熱損失に関係すること。",
+      "limitations": "建物の床・床下に関するガイドであり、特定の床の熱損失量を測定したものではありません。"
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "通気屋根裏の天井断熱材が梁を完全に覆わず、構造材が露出すると熱橋になること。",
+      "limitations": "一般的な施工ガイドであり、個別住宅の温度やR値を測定していません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "name",
+      "text": "熱橋の考え方"
+    },
+    {
+      "type": "paragraph",
+      "text": "壁や床の空洞に断熱材を入れても、その空洞を横切る木材まで同じように断熱したことにはなりません。木材や金属の構造材は、断熱材より熱を伝えやすい固体の経路になります。"
+    },
+    {
+      "type": "source_note",
+      "text": "熱橋は空気が通る穴ではなく、構造材を通る熱の経路です。",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "floor",
+      "text": "床の下側が冷たいとき"
+    },
+    {
+      "type": "paragraph",
+      "text": "暖房されていない地下室や通気された床下空間の上に床があると、床組を通じて室内の熱が失われることがあります。床の空洞に断熱材があっても、木の梁は別の伝導経路として残ります。"
+    },
+    {
+      "type": "source_note",
+      "text": "床組を通る熱移動は、Building Americaの床ガイドに説明されています。",
+      "source_ids": [
+        "BASC-FLOOR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-hole",
+      "text": "穴ではなく、固体の経路"
+    },
+    {
+      "type": "paragraph",
+      "text": "熱橋は空気漏れとは異なります。隙間から空気が流れなくても、連続した木材や金属は暖かい側から冷たい側へ熱を伝えます。つまり、断熱材が空洞を埋めていても、構造材がその層を横切れば熱はその経路を通ります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "feel",
+      "text": "家の中で気付くこと"
+    },
+    {
+      "type": "paragraph",
+      "text": "熱橋の部分は、隣接する断熱された部分より表面温度が低くなることがあります。冬には壁や天井の特定の線状部分が冷たく感じられる場合があります。ただし、冷たい場所だけで構造上の熱橋だと確定することはできません。"
+    },
+    {
+      "type": "table",
+      "caption": "熱橋と空気漏れの違い。",
+      "headers": [
+        "経路",
+        "熱や空気の動き",
+        "確認すべき違い"
+      ],
+      "rows": [
+        [
+          "熱橋",
+          "構造材などの固体を通って熱が移動する。",
+          "空気漏れがなくても起こり得る。"
+        ],
+        [
+          "空気漏れ",
+          "隙間を通って空気が移動する。",
+          "気密処理で経路を減らす。"
+        ],
+        [
+          "断熱材の隙間",
+          "断熱層が連続せず、熱が迂回できる。",
+          "材料の厚さだけでは評価できない。"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "床や天井の断熱材だけでなく、梁や構造材がどこまで露出しているかも確認します。",
+        "熱橋と空気漏れを同じ現象として扱わないでください。",
+        "冷たい部分は結露の可能性もありますが、温度だけで原因を断定できません。",
+        "個別のR値や熱損失量は現地の構造と測定が必要です。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "木材か金属かより、連続した経路が重要",
+      "text": "木材か鋼材かにかかわらず、重要なのは固体の経路が断熱層を横切ることです。"
+    }
+  ],
+  "related_articles": [
+    "why-is-one-room-colder-than-the-rest-of-the-house",
+    "why-does-heat-move-through-an-attic-floor",
+    "why-do-rooms-over-garages-feel-cold"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "THERMAL-BRIDGING",
+  "locale": "ja",
+  "slug": "what-is-thermal-bridging-in-a-house",
+  "translation_of": "THERMAL-BRIDGING",
+  "topic_id": "heat-airflow"
+}
