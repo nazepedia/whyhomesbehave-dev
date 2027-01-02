@@ -1,0 +1,238 @@
+{
+  "slug": "why-can-a-closed-crawl-space-still-have-moisture-issues",
+  "topic_id": "moisture",
+  "seo_title": "密閉型床下空間でも湿気の問題が起きるのはなぜ？",
+  "meta_description": "換気口を塞いでも、土壌水蒸気、地下水、雨水、配管からの漏水はなくなりません。密閉型床下空間で湿気が残る原因と、地面の防湿、排水、湿度管理について解説します。",
+  "h1": "密閉型床下空間でも湿気の問題が起きるのはなぜ？",
+  "dek": "密閉することで変わるのは空気の交換方法です。地面、基礎、配管から水分が供給され続ける可能性は残ります。",
+  "answer_first": "密閉型の床下空間でも、湿った状態になることがあります。外部への換気口を塞いでも、土壌水蒸気、雨水、地下水、配管からの漏水の侵入までは防げないためです。地面の防湿層が連続していない、排水が不十分、または密閉後の断熱や温湿度管理が設計どおりに行われていない場合、水分が蓄積する可能性があります。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "床下空間を密閉しても、屋外と直接空気を交換する経路が減るだけで、土壌水蒸気、地下水、雨水、配管からの漏水の侵入が自動的に止まるわけではありません。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Crawlspace: Capillary Break at Crawlspace Floors」と「Building Enclosure: Building Science - Intro Moisture Flow」は、この主張に関係する原理や実務上の課題を扱っており、一般的な説明の根拠となります。裏付けの範囲は資料に実際に記載された内容に限られます。",
+      "limitations": "資料は、この記事が対象とする個別住宅について現地調査や測定を行ったものではありません。実際の結果は、建築構造、材料、気候、設備、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "地面の防湿層が連続していない、継ぎ目が密閉されていない、または壁や柱に適切に接続されていない場合、土壌水蒸気が床下空間へ入り込む可能性があります。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Crawlspace: Capillary Break at Crawlspace Floors」は、この主張に関係する原理や実務上の課題を扱っており、一般的な説明の根拠となります。裏付けの範囲は資料に実際に記載された内容に限られます。",
+      "limitations": "資料は、この記事が対象とする個別住宅について現地調査や測定を行ったものではありません。実際の結果は、建築構造、材料、気候、設備、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "密閉型の床下空間でも、排水、気密化、断熱、適切な温湿度管理が必要です。換気口を塞ぐだけでは、湿気を十分に制御できない場合があります。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "「Info-512: Crawlspace Insulation」と「Building Enclosure: Building Science - Intro Moisture Flow」は、この主張に関係する原理や実務上の課題を扱っており、一般的な説明の根拠となります。裏付けの範囲は資料に実際に記載された内容に限られます。",
+      "limitations": "資料は、この記事が対象とする個別住宅について現地調査や測定を行ったものではありません。実際の結果は、建築構造、材料、気候、設備、使用条件によって異なります。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Crawlspace: Capillary Break at Crawlspace Floors",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/crawlspace-capillary-break-crawlspace-floors",
+      "source_type": "Government technical resource",
+      "supports": "土壌水蒸気が床下空間へ入り込む可能性があることを説明しています。地面には、継ぎ目を密閉し、壁や柱まで連続して立ち上げた防湿層を設ける必要があり、地表水と排水も別途管理する必要があります。",
+      "limitations": "資料は地面からの水蒸気対策を説明するものであり、現場での排水調査や漏水診断の代わりにはなりません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Info-512: Crawlspace Insulation",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/information-sheets/crawlspace-insulation",
+      "source_type": "Building-science technical resource",
+      "supports": "密閉型の床下空間でも、カビや材料劣化のリスクを抑えるには、地面からの水蒸気の制御、気密化、断熱、室内空気による温湿度調整が必要であることを説明しています。",
+      "limitations": "専門機関が示す設計上の考え方であり、実際の施工は地域の法規と住宅の条件に応じて決定する必要があります。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "source_type": "Government technical resource",
+      "supports": "建物内の水分には、液体の水、毛細管現象、空気の流れによって運ばれる湿気、水蒸気拡散など複数の経路があり、それぞれに応じた対策が必要であることを説明しています。",
+      "limitations": "原理を説明する資料であり、個別の密閉型床下空間を測定したものではありません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "密閉型床下空間の「密閉」とは、通常、外部への換気口を減らす、またはなくすことを意味し、すべての水分源を取り除くことではありません。土壌からは水蒸気が放出される可能性があり、雨水や地下水が基礎の周囲から入り込むこともあります。地面の防湿層、排水、配管の処理が不十分であれば、空間は依然として湿った状態になることがあります。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "この段落で確認可能な情報は、列挙した資料に基づいています。実際の結果は、建築構造、気候、設備の条件によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-sources",
+      "text": "密閉後も残る可能性がある水分の発生源"
+    },
+    {
+      "type": "list",
+      "items": [
+        "土壌水蒸気が露出した地面や防湿層の継ぎ目を通って入り込む。",
+        "敷地の排水勾配が不十分、雨どいの排水、地下水などによって液体の水が侵入する。",
+        "給水・排水管、凝縮水配管、設備の排水部分から漏水する。",
+        "密閉されていない貫通部、点検口、基礎のひび割れから屋外の湿った空気が入る。"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S02"
+      ],
+      "text": "この段落で確認可能な情報は、列挙した資料に基づいています。実際の結果は、建築構造、気候、設備の条件によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ground-vapor-control",
+      "text": "地面の防湿層が重要なのはなぜか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "地面の防湿層は、土壌水蒸気が蒸発して床下空間へ入るのを抑えるためのものです。プラスチックシートを地面に敷いただけで継ぎ目を密閉していなかったり、配管貫通部の周囲を塞いでいなかったりすると、水蒸気がその部分を通って防湿層を迂回する可能性があります。米国エネルギー省の建築科学教育資料は、地面を連続して覆い、その端部を壁や柱まで立ち上げて固定・密閉することを推奨しています。液体の水については、別途排水対策が必要です。",
+      "claim_ids": [
+        "C02",
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "この段落で確認可能な情報は、列挙した資料に基づいています。実際の結果は、建築構造、気候、設備の条件によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidity-management",
+      "text": "密閉空間にも温湿度管理が必要"
+    },
+    {
+      "type": "paragraph",
+      "text": "建築科学の専門資料では、密閉型床下空間は一体的な設計が必要な空間として扱われています。地面からの水蒸気を遮断し、壁と空気境界を密閉し、設計に応じて断熱と温湿度調整を行う必要があります。外壁の換気口だけを塞いでも、地面からの水蒸気を処理せず、十分な湿度管理も行わなければ、水分が蓄積する可能性があります。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "この段落で確認可能な情報は、列挙した資料に基づいています。実際の結果は、建築構造、気候、設備の条件によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "inspection-sequence",
+      "text": "合理的な点検の順序"
+    },
+    {
+      "type": "list",
+      "items": [
+        "まず液体の水を確認します。敷地の勾配、雨どい、周辺の排水、基礎からの浸水、配管の漏水を点検します。",
+        "次に、地面の防湿層が連続しているか、継ぎ目が密閉されているか、貫通部や壁・柱との取り合いが適切に処理されているかを確認します。",
+        "密閉後の空間が設計どおりに断熱・気密化され、温湿度が管理されているか確認します。",
+        "木材が継続的に湿っている、カビや異臭がある場合は、除湿機を増やして問題を覆い隠すのではなく、水分の発生源を特定します。"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "この段落で確認可能な情報は、列挙した資料に基づいています。実際の結果は、建築構造、気候、設備の条件によって異なります。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "密閉型床下空間に、あらゆる気候や住宅に共通する単一の施工手順があるわけではありません。地域の法規、洪水リスク、土壌条件、設備配置に特別な事情がある場合は、全体設計に基づいて評価する必要があります。「換気口を塞げば乾燥する」という単純化した説明をそのまま適用しないでください。",
+      "title": "密閉するだけで自動的に除湿されるわけではありません",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S02"
+      ],
+      "text": "この段落で確認可能な情報は、列挙した資料に基づいています。実際の結果は、建築構造、気候、設備の条件によって異なります。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air",
+    "how-does-a-vapor-retarder-on-the-wrong-side-cause-problems"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-009",
+  "translation_of": "WHB-ZHTW-009-009",
+  "locale": "ja"
+}

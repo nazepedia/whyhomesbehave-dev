@@ -1,0 +1,238 @@
+{
+  "slug": "why-can-a-closed-crawl-space-still-have-moisture-issues",
+  "topic_id": "moisture",
+  "seo_title": "밀폐형 바닥 밑 공간에도 습기 문제가 생기는 이유는?",
+  "meta_description": "환기구를 막아도 토양 수증기, 지하수, 빗물 또는 배관 누수까지 사라지지는 않습니다. 밀폐형 바닥 밑 공간에 습기가 남는 원인과 지면 방습, 배수 및 습도 관리 방법을 알아봅니다.",
+  "h1": "밀폐형 바닥 밑 공간에도 습기 문제가 생기는 이유는?",
+  "dek": "밀폐는 공기 교환 방식을 바꿀 뿐입니다. 지면, 기초 및 배관에서 수분이 계속 공급될 가능성은 남아 있습니다.",
+  "answer_first": "밀폐형 바닥 밑 공간도 여전히 습해질 수 있습니다. 외부 환기구를 막더라도 토양 수증기, 빗물, 지하수 또는 배관 누수가 들어오는 것을 막지는 못하기 때문입니다. 지면 방습층이 끊겨 있거나 배수가 불량하거나, 밀폐 후 설계에 맞는 단열 및 온습도 관리가 이루어지지 않으면 수분이 축적될 수 있습니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "바닥 밑 공간을 밀폐하면 실외와 직접 공기를 교환하는 경로가 줄어들 뿐, 토양 수증기, 지하수, 빗물 또는 배관 누수가 자동으로 차단되는 것은 아닙니다.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Crawlspace: Capillary Break at Crawlspace Floors」와 「Building Enclosure: Building Science - Intro Moisture Flow」 자료는 이 주장과 관련된 원리와 실무 문제를 다루며 일반적인 설명의 근거가 됩니다. 뒷받침 범위는 자료에 실제로 수록된 내용에 한정됩니다.",
+      "limitations": "자료는 이 글에서 다루는 개별 주택을 현장 조사하거나 측정하지 않았습니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "지면 방습층이 끊겨 있거나 이음부가 밀봉되지 않았거나 벽과 기둥에 적절히 연결되지 않으면 토양 수증기가 공간 안으로 들어올 수 있습니다.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Crawlspace: Capillary Break at Crawlspace Floors」 자료는 이 주장과 관련된 원리와 실무 문제를 다루며 일반적인 설명의 근거가 됩니다. 뒷받침 범위는 자료에 실제로 수록된 내용에 한정됩니다.",
+      "limitations": "자료는 이 글에서 다루는 개별 주택을 현장 조사하거나 측정하지 않았습니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "밀폐형 바닥 밑 공간에도 배수, 기밀 시공, 단열 및 적절한 온습도 관리가 필요합니다. 환기구만 막는 것으로는 습기를 충분히 제어하지 못할 수 있습니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "「Info-512: Crawlspace Insulation」과 「Building Enclosure: Building Science - Intro Moisture Flow」 자료는 이 주장과 관련된 원리와 실무 문제를 다루며 일반적인 설명의 근거가 됩니다. 뒷받침 범위는 자료에 실제로 수록된 내용에 한정됩니다.",
+      "limitations": "자료는 이 글에서 다루는 개별 주택을 현장 조사하거나 측정하지 않았습니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Crawlspace: Capillary Break at Crawlspace Floors",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/crawlspace-capillary-break-crawlspace-floors",
+      "source_type": "Government technical resource",
+      "supports": "토양 수증기가 바닥 밑 공간으로 들어올 수 있음을 설명합니다. 지면에는 이음부를 밀봉하고 벽과 기둥까지 연속적으로 올려 마감한 방습층이 필요하며, 지표수와 배수도 별도로 관리해야 합니다.",
+      "limitations": "이 자료는 지면 수증기 제어를 설명하며 현장의 배수 조사나 누수 진단을 대신할 수 없습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Info-512: Crawlspace Insulation",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/information-sheets/crawlspace-insulation",
+      "source_type": "Building-science technical resource",
+      "supports": "밀폐형 바닥 밑 공간에서도 곰팡이와 자재 열화 위험을 줄이려면 지면 수증기 제어, 기밀 시공, 단열 및 실내 공기를 이용한 온습도 조절이 필요하다고 설명합니다.",
+      "limitations": "전문 기관이 제시한 설계 방향이며 실제 시공은 현지 법규와 주택 조건에 따라 결정해야 합니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "source_type": "Government technical resource",
+      "supports": "건물 내부의 수분은 액체 상태의 물, 모세관 현상, 공기 흐름에 실려 이동하는 습기, 수증기 확산 등 여러 경로로 유입될 수 있으며 각각에 맞는 제어 방법이 필요하다고 설명합니다.",
+      "limitations": "원리를 설명하는 자료로, 개별 밀폐형 바닥 밑 공간을 측정한 것은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "밀폐형 바닥 밑 공간에서 '밀폐'란 일반적으로 외부 환기구를 줄이거나 없앤다는 뜻이지 모든 수분 발생원을 제거한다는 뜻은 아닙니다. 토양에서는 여전히 수증기가 방출될 수 있고 빗물이나 지하수가 기초 주변으로 들어올 수도 있습니다. 지면 방습층, 배수 또는 배관 처리가 완전하지 않으면 공간은 여전히 습해질 수 있습니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "이 단락에서 확인 가능한 정보는 열거한 자료에 근거합니다. 실제 결과는 건물 구조, 기후 및 설비 조건에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-sources",
+      "text": "밀폐한 뒤에도 남을 수 있는 수분 발생원"
+    },
+    {
+      "type": "list",
+      "items": [
+        "토양 수증기가 노출된 지면이나 방습층 이음부를 통해 들어오는 경우.",
+        "지형의 배수가 불량하거나 빗물받이 배수 또는 지하수로 인해 액체 상태의 물이 스며드는 경우.",
+        "급수·배수관, 응축수 배관 또는 설비 배수부에서 누수가 발생하는 경우.",
+        "밀봉되지 않은 관통부, 점검문 또는 기초 균열을 통해 외부의 습한 공기가 들어오는 경우."
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S02"
+      ],
+      "text": "이 단락에서 확인 가능한 정보는 열거한 자료에 근거합니다. 실제 결과는 건물 구조, 기후 및 설비 조건에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ground-vapor-control",
+      "text": "지면 방습층은 왜 중요할까?"
+    },
+    {
+      "type": "paragraph",
+      "text": "지면 방습층은 토양 수증기가 증발해 바닥 밑 공간으로 들어오는 것을 줄이기 위한 것입니다. 비닐막을 지면에 깔기만 하고 이음부를 밀봉하지 않거나 배관 관통부 주변을 막지 않으면 수증기가 그 부분을 통해 방습층을 우회할 수 있습니다. 미국 에너지부의 건축과학 교육 자료는 지면을 연속적으로 덮고 가장자리를 벽과 기둥까지 올려 고정하고 밀봉할 것을 권고합니다. 액체 상태의 물은 별도의 배수 대책으로 처리해야 합니다.",
+      "claim_ids": [
+        "C02",
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "이 단락에서 확인 가능한 정보는 열거한 자료에 근거합니다. 실제 결과는 건물 구조, 기후 및 설비 조건에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidity-management",
+      "text": "밀폐된 공간에도 온습도 관리가 필요하다"
+    },
+    {
+      "type": "paragraph",
+      "text": "건축과학 전문 자료는 밀폐형 바닥 밑 공간을 종합적인 설계가 필요한 공간으로 봅니다. 지면 수증기를 차단하고 벽체와 공기 경계를 밀봉하며 설계에 따라 단열과 온습도 조절을 해야 합니다. 외벽 환기구만 막고 지면 수증기를 처리하지 않거나 습도 제어가 충분하지 않으면 수분이 계속 축적될 수 있습니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "이 단락에서 확인 가능한 정보는 열거한 자료에 근거합니다. 실제 결과는 건물 구조, 기후 및 설비 조건에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "inspection-sequence",
+      "text": "합리적인 점검 순서"
+    },
+    {
+      "type": "list",
+      "items": [
+        "먼저 액체 상태의 물을 확인합니다. 지면 경사, 빗물받이, 주변 배수, 기초 누수 및 배관 누수를 점검합니다.",
+        "그다음 지면 방습층이 연속적인지, 이음부가 밀봉되었는지, 관통부와 벽·기둥 접합부가 제대로 처리되었는지 확인합니다.",
+        "밀폐 후 공간이 설계에 따라 단열·기밀 처리되고 온습도가 관리되는지 확인합니다.",
+        "목재가 계속 젖어 있거나 곰팡이 또는 악취가 나타난다면 제습 장비만 추가해 문제를 덮지 말고 수분 발생 원인을 찾아야 합니다."
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "이 단락에서 확인 가능한 정보는 열거한 자료에 근거합니다. 실제 결과는 건물 구조, 기후 및 설비 조건에 따라 달라집니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "밀폐형 바닥 밑 공간에는 모든 기후와 주택에 공통으로 적용할 수 있는 단 하나의 시공 방법이 있는 것은 아닙니다. 현지 법규, 홍수 위험, 토양 조건 또는 설비 배치가 특별한 경우에는 전체 설계를 바탕으로 평가해야 합니다. '환기구를 막으면 저절로 건조해진다'는 단순화된 설명을 그대로 적용해서는 안 됩니다.",
+      "title": "밀폐한다고 자동으로 제습되는 것은 아닙니다",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S02"
+      ],
+      "text": "이 단락에서 확인 가능한 정보는 열거한 자료에 근거합니다. 실제 결과는 건물 구조, 기후 및 설비 조건에 따라 달라집니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air",
+    "how-does-a-vapor-retarder-on-the-wrong-side-cause-problems"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-009",
+  "translation_of": "WHB-ZHTW-009-009",
+  "locale": "ko"
+}
