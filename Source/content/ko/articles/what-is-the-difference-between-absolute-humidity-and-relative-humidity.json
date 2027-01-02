@@ -1,0 +1,244 @@
+{
+  "robots": "inherit",
+  "seo_title": "절대습도와 상대습도의 차이는? 이슬점과의 관계까지 설명｜주택 현상 연구실",
+  "meta_description": "절대습도는 공기 중 수증기의 실제 양이고 상대습도는 같은 온도에서 포화 상태와 비교한 비율입니다. 온도가 바뀌면 상대습도도 달라집니다.",
+  "h1": "절대습도와 상대습도는 어떻게 다를까?",
+  "dek": "'습도 70%'라는 수치만으로 공기 중에 실제 수증기가 얼마나 들어 있는지 알 수는 없습니다. 보통 이 수치는 절대량이 아니라 상대습도를 뜻합니다.",
+  "answer_first": "절대습도는 공기 중에 들어 있는 수증기의 실제 양을 나타내며 보통 공기 1세제곱미터당 수증기 질량으로 표시합니다. 상대습도는 현재 수증기 상태를 같은 온도에서의 포화 상태와 비교한 비율입니다. 수증기량이 그대로여도 공기를 데우면 상대습도는 낮아지고 식히면 높아질 수 있습니다. 이슬점은 공기가 수분량을 바꾸지 않고 포화될 때까지 냉각되는 온도입니다.",
+  "claim_ids": [
+    "WHB-MOI-004-C01",
+    "WHB-MOI-004-C02",
+    "WHB-MOI-004-C03",
+    "WHB-MOI-004-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-004-S01",
+    "WHB-MOI-004-S02",
+    "WHB-MOI-004-S03",
+    "WHB-MOI-004-S04"
+  ],
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-004-C01",
+      "text": "절대습도는 공기 중 수증기의 실제 함량을 나타내며 일반적으로 단위 부피당 수증기 질량으로 정의됩니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-004-S01"
+      ],
+      "supports": "NOAA의 습도 설명은 공기 중 수증기량을 나타내는 지표를 설명합니다.",
+      "limitations": "공학과 기상 분야에서는 비습이나 혼합비 등 다른 지표도 사용합니다. 단위 부피당 질량과 혼동하지 않아야 합니다."
+    },
+    {
+      "claim_id": "WHB-MOI-004-C02",
+      "text": "상대습도는 현재 수증기압을 같은 온도에서의 포화 수증기압과 비교한 비율이며 백분율로 나타냅니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-004-S02",
+        "WHB-MOI-004-S03"
+      ],
+      "supports": "NWS와 ASHRAE는 상대습도를 현재 수증기 상태와 같은 온도의 포화 상태 사이의 비율로 정의합니다.",
+      "limitations": "상대습도만으로 공기 중 실제 수분 질량을 알 수는 없습니다."
+    },
+    {
+      "claim_id": "WHB-MOI-004-C03",
+      "text": "수증기량이 같다면 공기를 데울 때 상대습도는 보통 낮아지고 식힐 때는 높아집니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-004-S01",
+        "WHB-MOI-004-S02"
+      ],
+      "supports": "NOAA와 NWS는 온도가 포화 수증기량과 상대습도에 미치는 영향을 설명합니다.",
+      "limitations": "수증기량이 일정하다는 조건의 일반 원리입니다. 수분을 더하거나 제거하면 결과가 달라집니다."
+    },
+    {
+      "claim_id": "WHB-MOI-004-C04",
+      "text": "이슬점은 수증기량을 바꾸지 않고 공기를 냉각할 때 포화에 도달하는 온도입니다. 표면이 주변 공기의 이슬점 근처나 그 이하가 되면 결로가 생길 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-004-S03",
+        "WHB-MOI-004-S04"
+      ],
+      "supports": "ASHRAE 용어 정의와 NWS 이슬점 설명은 이슬점과 포화·결로의 관계를 설명합니다.",
+      "limitations": "표면 결로에는 국소 표면 온도와 공기 흐름도 영향을 줍니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-004-S01",
+      "title": "What Is Humidity?",
+      "publisher": "NOAA National Environmental Satellite, Data, and Information Service",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-humidity",
+      "supports": "절대습도, 비습, 상대습도 등 습도 표현을 소개하고 공기 중 수증기량이 무엇을 뜻하는지 설명합니다.",
+      "limitations": "기상 교육 자료이며 건물 내부 습도 측정 절차나 결로 현장 진단을 제공하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-004-S02",
+      "title": "Discussion on Humidity",
+      "publisher": "National Weather Service, Louisville",
+      "url": "https://www.weather.gov/lmk/humidity",
+      "supports": "상대습도 개념과 온도가 포화 수증기량에 미치는 영향을 설명합니다.",
+      "limitations": "일반 기상 해설이며 건축 자재 표면의 결로 조건을 개별 평가하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-004-S03",
+      "title": "ASHRAE Terminology - relative humidity",
+      "publisher": "ASHRAE",
+      "url": "https://terminology.ashrae.org/?entry=relative+humidity+%28rh%2C+RH%29",
+      "supports": "상대습도를 현재 수증기압과 같은 온도에서의 포화 수증기압의 비율로 정의합니다.",
+      "limitations": "전문 용어 정의이며 실내 측정값이나 주택 권장 습도를 제시하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-004-S04",
+      "title": "Dew Point vs Humidity",
+      "publisher": "National Weather Service, La Crosse",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "supports": "이슬점은 일정한 수증기량의 공기가 포화되는 온도이며 이슬점이 높을수록 공기 중 수증기량도 많다고 설명합니다.",
+      "limitations": "실외 기상을 중심으로 한 설명이며 주택 내부의 모든 표면 온도를 측정하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "'습도 70%'라는 수치만으로 공기 중에 실제 수증기가 얼마나 있는지 알 수는 없습니다. 이 비율은 보통 상대습도를 뜻하며 절대적인 수증기량은 아닙니다. 절대습도와 상대습도는 서로 다른 관점을 나타내므로 같은 단위처럼 바꾸어 사용할 수 없습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-004-S01",
+        "WHB-MOI-004-S02",
+        "WHB-MOI-004-S03"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "absolute-humidity",
+      "text": "절대습도: 공기 중에 실제로 들어 있는 수증기량"
+    },
+    {
+      "type": "paragraph",
+      "text": "절대습도는 보통 공기 1세제곱미터에 포함된 수증기 질량으로 나타내며 g/m³ 같은 단위를 사용합니다. 실제 수증기량을 나타내는 것이지 포화 상태까지 얼마나 여유가 있는지를 뜻하지는 않습니다. 공학과 기상 분야에서는 비습이나 혼합비처럼 분모 정의가 다른 지표도 쓰이므로 단위와 정의를 확인해야 합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-004-S01",
+        "WHB-MOI-004-S02"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "relative-humidity",
+      "text": "상대습도: 같은 온도의 포화 상태와 비교한 비율"
+    },
+    {
+      "type": "paragraph",
+      "text": "상대습도는 현재 수증기 상태를 같은 온도에서의 포화 상태와 비교한 비율이며 백분율로 표시합니다. 공기 온도가 바뀌면 포화 수증기량도 바뀝니다. 따라서 실제 수증기량이 거의 일정해도 공기를 데우면 습도계의 상대습도 값은 보통 낮아지고 식히면 높아집니다. 이는 반드시 공기 중 수증기가 늘거나 줄었다는 뜻은 아닙니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-004-S01",
+        "WHB-MOI-004-S02",
+        "WHB-MOI-004-S03"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "같은 공기를 데우고 수분을 더하지 않음",
+          "보통 낮아진다",
+          "거의 변하지 않는다"
+        ],
+        [
+          "같은 공기를 식히고 수분을 제거하지 않음",
+          "보통 높아진다",
+          "거의 변하지 않는다"
+        ],
+        [
+          "온도를 거의 일정하게 유지하며 수증기를 추가함",
+          "보통 높아진다",
+          "증가한다"
+        ]
+      ],
+      "caption": "절대습도, 상대습도, 이슬점의 주요 차이",
+      "headers": [
+        "관찰 상황",
+        "상대습도 변화",
+        "수증기의 실제 양"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-004-S01",
+        "WHB-MOI-004-S02"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-and-condensation",
+      "text": "이슬점: 표면 결로를 판단하는 중요한 단서"
+    },
+    {
+      "type": "paragraph",
+      "text": "이슬점은 수증기량을 바꾸지 않고 공기를 냉각할 때 포화에 도달하는 온도입니다. 창문, 배관, 벽 등의 표면 온도가 주변 공기의 이슬점 근처나 그 이하가 되면 수증기가 표면에서 응결할 수 있습니다. 결로 위험을 판단할 때는 공기 온도, 상대습도 또는 이슬점, 표면 온도를 함께 확인하고 상대습도 비율 하나만으로 판단하지 않는 것이 중요합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-004-S03",
+        "WHB-MOI-004-S04"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "상대습도는 '현재 포화 상태에 얼마나 가까운가'를 나타냅니다. 이슬점과 실제 수증기량은 '공기 중에 수분이 얼마나 있는가'를 더 직접적으로 보여 줍니다. 이 차이는 차가운 창문의 결로, 지하실 습기, 계절에 따른 습도 변화를 이해하는 데 중요합니다.",
+      "title": "상대습도 비율은 수증기 총량과 같지 않다"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-004-S01",
+        "WHB-MOI-004-S02",
+        "WHB-MOI-004-S04"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-stay-damp-after-dehumidifying",
+    "why-can-an-unvented-bathroom-stay-humid-longer",
+    "why-can-laundry-in-a-closed-room-raise-humidity-quickly"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "whb-moisture-zh-tw-004",
+  "locale": "ko",
+  "slug": "what-is-the-difference-between-absolute-humidity-and-relative-humidity",
+  "translation_of": "whb-moisture-zh-tw-004",
+  "topic_id": "moisture",
+  "risk_level": "GREEN"
+}
