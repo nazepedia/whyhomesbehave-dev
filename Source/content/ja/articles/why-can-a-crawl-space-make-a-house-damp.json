@@ -1,0 +1,204 @@
+{
+  "robots": "inherit",
+  "seo_title": "床下空間が家を湿っぽくすることはある？｜住宅現象研究室",
+  "meta_description": "通気された床下空間では、湿った空気が冷えた床梁に触れ、床を通じて空気が上方へ漏れることがあります。米国エネルギー省は地面をシートで覆い、壁で断熱する非通気方式も説明していますが、すべての住宅にそのまま適用できるわけではありません。",
+  "h1": "床下空間が家を湿っぽくするのはなぜ？",
+  "dek": "建物の下の土壌は水分を蓄える場所であり、その上の床には隙間があることも少なくありません。浸水しなくても、空気の流れによって湿気が上階へ運ばれることがあります。",
+  "answer_first": "通気された床下空間は、屋外の空気と土壌の両方に接しています。Building Americaは、熱と空気が床を通過することを説明しています。別の方式では、地面をポリエチレンシートで覆い、床下の天井ではなく壁を断熱します。米国環境保護庁の湿気管理ガイドも、基礎を水分管理の対象に含めています。これらは一般的な構造の説明であり、個々の住宅の診断ではありません。",
+  "claim_ids": [
+    "CRW-01",
+    "CRW-02",
+    "CRW-03"
+  ],
+  "source_ids": [
+    "BASC-CRAWL",
+    "BASC-FLOOR",
+    "EPA-GUIDE"
+  ],
+  "claims": [
+    {
+      "claim_id": "CRW-01",
+      "text": "壁で断熱する非通気型床下空間の目的の一つは、湿った空気が床梁に触れて結露するのを抑えることです。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-CRAWL"
+      ],
+      "supports": "Building Americaのガイドはこの目的を記載し、地面をポリエチレンで覆うよう求めています。",
+      "limitations": "これは、すべての通気型床下空間に対して改修を命じるものではありません。"
+    },
+    {
+      "claim_id": "CRW-02",
+      "text": "床下空間の上にある床は、構造材を通る熱伝導と隙間からの漏気によって熱を失います。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "床に関するガイドは、構造材を通じた伝導と空気漏れを二つの経路として挙げています。",
+      "limitations": "特定の住宅でどちらの経路が主な原因かは、このガイドだけでは判断できません。"
+    },
+    {
+      "claim_id": "CRW-03",
+      "text": "基礎からの水分は建物全体の水分管理の一部であり、切り離して考えるものではありません。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-GUIDE"
+      ],
+      "supports": "米国環境保護庁のガイドの概要には、基礎と敷地の排水が含まれています。",
+      "limitations": "概要ページには、特定の床下空間に対する具体的な改修手順は示されていません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BASC-CRAWL",
+      "title": "Unvented, Insulated Crawlspaces",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/unvented-insulated-crawlspaces",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "このガイドは、壁で断熱する非通気型床下空間について説明しています。この方式では床下の温度を比較的安定させ、湿った空気が床梁に結露するのを抑え、床や配管を寒さから守ることができます。硬質フォームの前に、地面から壁に立ち上げるポリエチレン防湿層を設けることを求め、その厚さを6 milとしています。この設計では床下の天井を断熱境界にしません。地域の法規を先に確認する必要があります。",
+      "limitations": "法規への適合が必要な構造方式であり、既存の通気型床下空間すべてをそのまま改修できるわけではありません。地下水の状態や地域の規制によっては適用できません。"
+    },
+    {
+      "source_id": "BASC-FLOOR",
+      "title": "Floor Above Unconditioned Basement or Vented Crawlspace",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/floor-above-unconditioned-basement-or-vented-crawlspace",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "このガイドは、非空調の地下室または通気型床下空間の上にある床が、構造材を通る伝導（熱橋）と漏気の両方で熱を失うことを説明しています。合板やOSBの床下地は、継ぎ目と貫通部を適切に処理すれば気密層として機能します。気候によっては、特に床下に配管やダクトがある場合、床だけでなく地下室や床下空間の壁を断熱して、その空間を熱境界内に含める方法も示されています。",
+      "limitations": "床と下側の壁のどちらを断熱するかは、気候、空間の用途、設備の位置によって異なります。特定の部屋が寒い理由を診断する資料ではありません。"
+    },
+    {
+      "source_id": "EPA-GUIDE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government building guidance",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "米国環境保護庁は、設計、建設、維持管理の各段階で水分を管理するためのガイドを公開しています。対象には敷地排水、基礎、壁、屋根と天井、給排水設備、空調システムが含まれます。",
+      "limitations": "これは専門ガイドの概要ページであり、このページだけで特定の住宅の湿気の原因を判断することはできません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "open-to-soil",
+      "text": "土壌と屋外の空気は、どちらも床梁に触れる"
+    },
+    {
+      "type": "paragraph",
+      "text": "従来の通気型床下空間では、基礎の換気口から屋外の空気が入り、地面はむき出しか、簡単に覆われているだけの場合があります。湿った空気が比較的冷たい木材に触れると、地下室の壁で起こる露点の問題と同じ現象が、歩いている床の下で発生することがあります。Building Americaの非通気型床下空間ガイドは、壁の断熱と地面の被覆によって床梁の結露を抑えられると説明しています。"
+    },
+    {
+      "type": "source_note",
+      "text": "このガイドは、湿った空気による床梁の結露を、非通気方式を採用する理由の一つとして挙げています。",
+      "source_ids": [
+        "BASC-CRAWL"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "floor-leaks",
+      "text": "床は蓋ではなく、空気の通り道になることがある"
+    },
+    {
+      "type": "paragraph",
+      "text": "床に関するガイドは、熱が構造材を通じた伝導と漏気によって失われると説明しています。合板やOSBは、貫通部と継ぎ目を実際に密閉した場合にのみ気密層として機能します。床下空間で終わっている浴室換気扇のダクト、配管、電線は、梁の間に湿気を持ち込み、隙間を通じて室内へ運ぶことがあります。"
+    },
+    {
+      "type": "source_note",
+      "text": "床の漏気と熱橋は、どちらも熱損失の経路として説明されています。",
+      "source_ids": [
+        "BASC-FLOOR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "epa-scope",
+      "text": "基礎も水分管理の対象になる"
+    },
+    {
+      "type": "paragraph",
+      "text": "米国環境保護庁の湿気管理ガイドは、敷地排水と基礎に加え、壁、屋根、給排水設備、空調も対象としています。湿った床下空間の問題は、室内湿度だけの問題ではありません。地面の整備、雨どい、地下水は基礎に関わる課題ですが、この記事ではガイド全体を転載していません。"
+    },
+    {
+      "type": "source_note",
+      "text": "米国環境保護庁のページでは、基礎がガイドの対象分野の一つとして挙げられています。",
+      "source_ids": [
+        "EPA-GUIDE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-recipe",
+      "text": "床下空間を変更する前に、地域の法規を確認する"
+    },
+    {
+      "type": "paragraph",
+      "text": "非通気型床下空間のガイドは、まず地域の法規を確認し、硬質フォームの前に6 milのポリエチレン防湿層を設け、この設計では床下の天井を断熱層にしないよう説明しています。これは建物の構造方式の一つです。住宅に水がたまっていたり、床下空間から空気を吸い込む燃焼機器があったりする場合は、図解どおりの条件とは異なる検討が必要です。"
+    },
+    {
+      "type": "table",
+      "caption": "混同されやすい二つの床下空間の方式",
+      "headers": [
+        "方式",
+        "エネルギー省のガイドが説明する内容",
+        "ガイドが保証していないこと"
+      ],
+      "rows": [
+        [
+          "通気する",
+          "屋外の空気が通気型床下空間を流れる",
+          "夏の空気が床梁より必ず乾燥していること"
+        ],
+        [
+          "地面を覆い、壁を断熱する",
+          "6 milのポリエチレンと壁断熱を用い、床下の天井は断熱境界にしない",
+          "既存住宅すべてで今週末に改修すべきということ"
+        ],
+        [
+          "床を気密化する",
+          "継ぎ目を適切に処理すれば床下地が気密層になり得る",
+          "新しい除湿機が地面の被覆の代わりになること"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "湿った天候のときに基礎の換気口が開いているか確認します。",
+        "浴室や乾燥機のダクトが床下空間で終わっていないか確認します。",
+        "薄く破れたプラスチックシートを土の上に置いただけで、防湿層と呼ばないでください。",
+        "換気口を塞いだりフォーム断熱材を追加したりする前に、地域の法規を確認します。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "床下の換気口を記事だけを根拠に塞がないでください",
+      "text": "非通気型の構造は、防湿層、壁の断熱、排水、法規を含む設計全体に左右されます。換気口だけを塞ぐと、水分を内部に閉じ込めてしまうことがあります。"
+    }
+  ],
+  "related_articles": [
+    "what-does-a-crawl-space-vapor-retarder-do",
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "content_id": "CRAWL-SPACE-DAMP-HOUSE",
+  "locale": "ja",
+  "slug": "why-can-a-crawl-space-make-a-house-damp",
+  "translation_of": "CRAWL-SPACE-DAMP-HOUSE",
+  "topic_id": "moisture"
+}

@@ -1,0 +1,204 @@
+{
+  "robots": "inherit",
+  "seo_title": "바닥 밑 공간이 집을 눅눅하게 만들 수 있을까?｜주택 현상 연구실",
+  "meta_description": "통풍되는 바닥 밑 공간은 습한 공기를 차가운 장선으로 보내고 바닥 틈을 통해 공기가 위로 새게 할 수 있습니다. 미국 에너지부는 지면을 시트로 덮고 벽을 단열하는 비통풍 방식을 설명하지만 모든 주택에 그대로 적용할 수 있는 것은 아닙니다.",
+  "h1": "바닥 밑 공간이 집을 눅눅하게 만드는 이유는?",
+  "dek": "집 아래의 토양은 수분 저장고이며, 그 위의 바닥에는 틈이 있는 경우가 많습니다. 침수가 없어도 공기는 습기를 위층으로 운반할 수 있습니다.",
+  "answer_first": "통풍형 바닥 밑 공간은 외부 공기와 토양에 동시에 노출됩니다. Building America는 열과 공기가 바닥을 통과한다고 설명합니다. 다른 방식에서는 지면을 폴리에틸렌 시트로 덮고 바닥 밑 천장이 아니라 벽을 단열합니다. 미국 환경보호청의 습기 관리 지침도 기초를 수분 관리 대상에 포함합니다. 이는 일반적인 구조 설명이지 개별 주택의 진단은 아닙니다.",
+  "claim_ids": [
+    "CRW-01",
+    "CRW-02",
+    "CRW-03"
+  ],
+  "source_ids": [
+    "BASC-CRAWL",
+    "BASC-FLOOR",
+    "EPA-GUIDE"
+  ],
+  "claims": [
+    {
+      "claim_id": "CRW-01",
+      "text": "벽체를 단열하는 비통풍형 바닥 밑 공간의 목적 중 하나는 습한 공기가 장선에 닿아 결로가 생기는 것을 줄이는 것입니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-CRAWL"
+      ],
+      "supports": "Building America 지침은 이 목적을 설명하고 지면에 폴리에틸렌을 덮도록 요구합니다.",
+      "limitations": "이는 모든 통풍형 바닥 밑 공간을 개조하라는 지시가 아닙니다."
+    },
+    {
+      "claim_id": "CRW-02",
+      "text": "바닥 밑 공간 위의 바닥은 구조재를 통한 전도와 틈새 누설을 통해 열과 공기를 잃습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "바닥 지침은 구조재를 통한 전도와 공기 누설을 두 가지 경로로 제시합니다.",
+      "limitations": "특정 주택에서 어느 경로가 주된 원인인지는 이 지침만으로 판단할 수 없습니다."
+    },
+    {
+      "claim_id": "CRW-03",
+      "text": "기초의 수분은 건물 전체 수분 관리의 일부이지 별개의 문제가 아닙니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-GUIDE"
+      ],
+      "supports": "미국 환경보호청 지침의 소개에는 기초와 부지 배수가 포함되어 있습니다.",
+      "limitations": "소개 페이지에는 특정 바닥 밑 공간에 대한 단계별 수리 방법이 제시되어 있지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BASC-CRAWL",
+      "title": "Unvented, Insulated Crawlspaces",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/unvented-insulated-crawlspaces",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "이 지침은 벽을 단열하는 비통풍형 바닥 밑 공간을 설명합니다. 이 방식은 바닥 밑 공간의 온도를 보다 안정적으로 유지하고 습한 공기가 장선에 결로를 일으키는 것을 줄이며 바닥과 배관을 추위로부터 보호할 수 있습니다. 경질 폼을 설치하기 전에 지면에서 벽 위쪽까지 폴리에틸렌 방습층을 깔도록 요구하며 두께는 6 mil로 명시합니다. 이 설계는 바닥 밑 공간의 천장을 단열하지 않습니다. 먼저 현지 법규를 확인해야 합니다.",
+      "limitations": "현지 법규를 충족해야 하는 구조 방식으로 모든 기존 통풍형 바닥 밑 공간에 그대로 적용할 수는 없습니다. 지하수 상태나 현지 규정에 따라 적합하지 않을 수 있습니다."
+    },
+    {
+      "source_id": "BASC-FLOOR",
+      "title": "Floor Above Unconditioned Basement or Vented Crawlspace",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/floor-above-unconditioned-basement-or-vented-crawlspace",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "이 지침은 비난방 지하실이나 통풍형 바닥 밑 공간 위의 바닥이 구조재를 통한 전도(열교)와 공기 누설로 열을 잃는다고 설명합니다. 합판이나 OSB 바닥 밑판은 이음부와 관통부를 제대로 처리하면 기밀층으로 사용할 수 있습니다. 기후에 따라, 특히 아래 공간에 배관이나 덕트가 있는 경우 바닥만 단열하는 대신 지하실이나 바닥 밑 공간의 벽을 단열해 그 공간을 열 경계 안에 포함하는 방법도 제시합니다.",
+      "limitations": "바닥과 아래쪽 벽 중 어느 곳을 단열할지는 기후, 공간의 용도 및 설비 위치에 따라 달라집니다. 특정 방이 차가운 이유를 진단하는 자료는 아닙니다."
+    },
+    {
+      "source_id": "EPA-GUIDE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government building guidance",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "미국 환경보호청은 설계, 시공 및 유지관리 단계에서 수분을 제어하기 위한 지침을 발행했습니다. 범위에는 부지 배수, 기초, 벽, 지붕과 천장, 급배수 설비 및 공조 시스템이 포함됩니다.",
+      "limitations": "전문 지침의 소개 페이지로, 이 페이지만으로 특정 주택의 습기 원인을 판단할 수 없습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "open-to-soil",
+      "text": "토양과 외부 공기는 모두 장선에 닿을 수 있다"
+    },
+    {
+      "type": "paragraph",
+      "text": "전통적인 통풍형 바닥 밑 공간은 기초 환기구로 외부 공기가 들어오며, 토양은 노출되어 있거나 간단히 덮여 있는 경우가 많습니다. 습한 공기가 더 차가운 목재에 닿으면 지하실 벽의 이슬점 문제와 같은 현상이 사람이 걷는 바닥 아래에서 발생할 수 있습니다. Building America의 비통풍형 바닥 밑 공간 지침은 벽 단열과 지면 덮개가 습한 공기로 인한 장선 결로를 줄인다고 설명합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 지침은 습한 공기로 인해 장선에 결로가 생기는 것을 비통풍 방식을 채택하는 이유 중 하나로 제시합니다.",
+      "source_ids": [
+        "BASC-CRAWL"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "floor-leaks",
+      "text": "바닥은 뚜껑이 아니라 공기 통로가 될 수 있다"
+    },
+    {
+      "type": "paragraph",
+      "text": "바닥 지침은 열이 구조재를 통한 전도와 공기 누설로 손실된다고 설명합니다. 합판이나 OSB는 관통부와 이음부를 실제로 밀봉했을 때만 기밀층으로 기능할 수 있습니다. 바닥 밑 공간에서 끝나는 욕실 환풍기 덕트, 배관 및 전선은 장선 사이로 습기를 들여보내고 틈을 통해 실내로 이동시킬 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "바닥의 공기 누설과 열교는 모두 열 손실 경로로 설명됩니다.",
+      "source_ids": [
+        "BASC-FLOOR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "epa-scope",
+      "text": "기초도 수분 관리 대상이다"
+    },
+    {
+      "type": "paragraph",
+      "text": "미국 환경보호청의 습기 관리 지침은 부지 배수와 기초뿐 아니라 벽, 지붕, 급배수 및 공조도 다룹니다. 눅눅한 바닥 밑 공간은 실내 습도만의 문제가 아닙니다. 지면 정리, 빗물받이 및 지하수는 기초와 관련된 주제이지만 이 글에서는 지침 전체를 재현하지 않습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "미국 환경보호청 페이지는 기초를 지침의 주제 중 하나로 명시합니다.",
+      "source_ids": [
+        "EPA-GUIDE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-recipe",
+      "text": "바닥 밑 공간을 바꾸기 전에 현지 법규를 확인해야 한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "비통풍형 지침은 먼저 현지 법규를 확인하고, 경질 폼을 설치하기 전에 6 mil 폴리에틸렌 방습층을 사용하며, 이 설계에서는 바닥 밑 공간의 천장을 단열층으로 삼지 말라고 설명합니다. 이는 하나의 건축 방식입니다. 집에 물이 고이거나 바닥 밑 공간에서 공기를 끌어 쓰는 연소 장비가 있다면 예시와는 다른 검토가 필요합니다."
+    },
+    {
+      "type": "table",
+      "caption": "혼동하기 쉬운 두 가지 바닥 밑 공간 개념",
+      "headers": [
+        "방식",
+        "에너지부 지침이 설명하는 내용",
+        "지침이 보장하지 않는 것"
+      ],
+      "rows": [
+        [
+          "통풍 방식",
+          "외부 공기가 통풍형 바닥 밑 공간을 통과함",
+          "여름철 외부 공기가 장선보다 반드시 건조하다는 것"
+        ],
+        [
+          "지면을 덮고 벽을 단열하는 방식",
+          "6 mil 폴리에틸렌과 벽 단열을 적용하며 천장은 단열 경계가 아님",
+          "모든 기존 주택을 이번 주말에 개조해야 한다는 것"
+        ],
+        [
+          "바닥 기밀화",
+          "이음부를 제대로 메우면 바닥 밑판이 기밀층이 될 수 있음",
+          "새 제습기가 지면 덮개를 대신할 수 있다는 것"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "습한 날씨에 기초 환기구가 열려 있는지 확인합니다.",
+        "욕실이나 건조기 덕트가 바닥 밑 공간에서 끝나지 않는지 살펴봅니다.",
+        "얇고 찢어진 비닐 한 장을 흙 위에 덮었다고 방습층이라고 부르지 마세요.",
+        "환기구를 막거나 폼 단열재를 추가하기 전에 현지 법규를 확인하세요."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "바닥 밑 환기구를 글 하나만 읽고 막지 마세요",
+      "text": "비통풍 구조는 방습층, 벽 단열, 배수 및 법규를 포함한 전체 설계에 달려 있습니다. 환기구만 막으면 수분을 안에 가둘 수 있습니다."
+    }
+  ],
+  "related_articles": [
+    "what-does-a-crawl-space-vapor-retarder-do",
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "content_id": "CRAWL-SPACE-DAMP-HOUSE",
+  "locale": "ko",
+  "slug": "why-can-a-crawl-space-make-a-house-damp",
+  "translation_of": "CRAWL-SPACE-DAMP-HOUSE",
+  "topic_id": "moisture"
+}
