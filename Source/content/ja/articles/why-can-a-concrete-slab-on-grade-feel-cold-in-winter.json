@@ -1,0 +1,212 @@
+{
+  "slug": "why-can-a-concrete-slab-on-grade-feel-cold-in-winter",
+  "topic_id": "heat-airflow",
+  "seo_title": "土間コンクリートの床が冬に冷たく感じるのはなぜ？",
+  "meta_description": "断熱されていないコンクリート床は、より冷たい地面へ熱を伝えます。特にスラブ端部では熱橋が生じやすくなります。床の体感温度、断熱、既存床の改善方法を解説します。",
+  "h1": "土間コンクリートの床が冬に冷たく感じるのはなぜ？",
+  "dek": "足元の冷たさは室温だけで決まるわけではありません。コンクリート表面の温度と、接触した熱を奪う性質にも左右されます。",
+  "answer_first": "冬に土間コンクリートの床が冷たく感じられるのは、断熱されていない床から、より冷たい地面へ熱が伝わるためであることがよくあります。特にスラブ端部は熱橋になりやすい部分です。足が冷たいコンクリートに触れると熱が足から床へ移動するため、室内の空気温度が低くなくても床は冷たく感じられます。スラブ端部や下側の断熱で熱移動を改善できますが、既存の構造や防湿条件に合わせる必要があります。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "断熱されていない土間コンクリートスラブは地面との間に熱移動経路をつくり、特にスラブ端部では室内の熱をより冷たい土壌へ伝えることがあります。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「High-R Foundations」と「Slab Edge Insulation Process/Requirements」は、この主張に関係する原理や実務上の課題を扱っており、一般的な説明の根拠となります。",
+      "limitations": "資料は個別住宅の現地調査や測定を行ったものではありません。実際の結果は建築構造、材料、気候、設備、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "コンクリート表面温度が低いと、足が床に触れた際に熱を奪われる感覚が強くなるため、室内の空気温度が許容範囲でも床が冷たく感じられることがあります。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「High-R Foundations」と「Insulating Existing Slabs」は、この主張に関係する原理や実務上の課題を扱っており、一般的な説明の根拠となります。",
+      "limitations": "資料は個別住宅の現地調査や測定を行ったものではありません。実際の結果は建築構造、材料、気候、設備、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "スラブ端部やスラブ下に適切な断熱を施すと熱移動を減らし、快適性を改善できます。ただし改修方法は既存床、排水、防湿、構造の条件によって異なります。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Slab Edge Insulation Process/Requirements」と「Insulating Existing Slabs」は、この主張に関係する原理や実務上の課題を扱っており、一般的な説明の根拠となります。",
+      "limitations": "資料は個別住宅の現地調査や測定を行ったものではありません。実際の結果は建築構造、材料、気候、設備、使用条件によって異なります。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "High-R Foundations",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/high-r-foundations",
+      "source_type": "Government technical resource",
+      "supports": "断熱されていないコンクリートスラブと冷たい地面の間に熱橋が生じ、室内の熱が土壌へ伝わることを説明しています。床や基礎の断熱はエネルギー性能の改善に役立ちます。",
+      "limitations": "省エネルギーと基礎断熱に重点を置いており、床材ごとの足裏の体感温度の差を定量化していません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Slab Edge Insulation Process/Requirements",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/slab-edge-insulation-processrequirements",
+      "source_type": "Government technical resource",
+      "supports": "スラブ端部から周囲の土壌へ熱が伝わること、端部断熱によって熱橋を減らし、低い表面温度に関連する湿気問題を抑えられることを説明しています。",
+      "limitations": "実際の施工方法と断熱材の深さは、地域の法規、基礎形式、施工条件によって異なります。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Insulating Existing Slabs",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/insulating-existing-slabs",
+      "source_type": "Government technical resource",
+      "supports": "既存の断熱されていない床に断熱層や浮き床を追加することで、エネルギー性能と快適性を改善できることを説明しています。",
+      "limitations": "特定の改修方法を説明するガイドであり、あらゆる床に共通する施工詳細を示すものではありません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "冬に土間コンクリートの床を歩いて冷たく感じても、必ずしも室内の空気温度が低すぎるとは限りません。コンクリートは接触した熱を伝えやすく、断熱されていない床は地面とつながっています。寒い季節には、特に外壁に近い床の端部から、熱がより冷たい土壌へ継続的に移動することがあります。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "この段落で確認できる情報は、列挙した資料に基づいています。実際の結果は、建築構造、気候、設備の条件によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-concrete-feels-cold",
+      "text": "コンクリートはなぜカーペットより冷たく感じるのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "足の裏から、触れている表面へ熱が移動します。コンクリートはカーペット、木の床、コルクなどとは熱の伝わり方が異なります。床面温度が低く、材料が接触した熱を継続して奪うと、より冷たく感じやすくなります。この感覚は室内の空気温度と関係しますが、同じものではありません。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "資料は、断熱されていない床での熱移動と、断熱による快適性の改善を裏付けています。足裏と床面の接触による熱移動は体感を説明する基本的な物理現象であり、実際の感じ方は靴下、接触時間、個人の状態によっても変わります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "slab-edge-thermal-bridge",
+      "text": "スラブ端部は重要な熱橋になりやすい"
+    },
+    {
+      "type": "paragraph",
+      "text": "床スラブと外周基礎が接する部分には、連続した熱伝導経路ができやすくなります。スラブ端部に適切な断熱がないと、熱が端部を通って周囲の土壌へ流れ、外壁に近い床面が部屋の中央より冷たくなることがあります。表面温度が下がると局所的な相対湿度が上がり、条件によっては結露リスクも高まります。",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "この段落で確認できる情報は、列挙した資料に基づいています。実際の結果は、建築構造、気候、設備の条件によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "improve-slab-comfort",
+      "text": "既存の床はどのように改善できるか？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "短期的には、ラグや断熱性のある床マットを使い、足が冷たい硬い表面に直接触れるのを減らします。",
+        "新築や大規模改修では、地域の気候と法規に合わせてスラブ下と端部の断熱を検討します。",
+        "既存の床に断熱層と浮き床を追加すると快適性が改善する可能性がありますが、床の含水状態、排水、敷居の高さ、床面の平坦性を事前に確認する必要があります。",
+        "床に湿り、白華、水染みも見られる場合は、床材を重ねて覆うだけにせず、まず液体の水の発生源を調べてください。"
+      ],
+      "claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "text": "この段落で確認できる情報は、列挙した資料に基づいています。実際の結果は、建築構造、気候、設備の条件によって異なります。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "「冬に床が冷たく感じる」という事実だけでは、床の断熱が機能していないとは判断できません。日射、室内の設定温度、地中温度、床の構造、表面材など、複数の要因が結果に影響します。",
+      "title": "体感だけでは単独の診断指標になりません",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "この段落で確認できる情報は、列挙した資料に基づいています。実際の結果は、建築構造、気候、設備の条件によって異なります。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-window-air-conditioner-create-local-cold-spots",
+    "how-does-air-leakage-at-electrical-outlets-affect-comfort"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-007",
+  "translation_of": "WHB-ZHTW-009-007",
+  "locale": "ja"
+}

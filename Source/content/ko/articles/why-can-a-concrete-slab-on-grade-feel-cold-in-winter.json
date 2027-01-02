@@ -1,0 +1,212 @@
+{
+  "slug": "why-can-a-concrete-slab-on-grade-feel-cold-in-winter",
+  "topic_id": "heat-airflow",
+  "seo_title": "바닥 콘크리트 슬래브가 겨울에 차갑게 느껴지는 이유는?",
+  "meta_description": "단열되지 않은 콘크리트 바닥은 더 차가운 토양으로 열을 전달하며, 특히 슬래브 가장자리에서 열교가 생기기 쉽습니다. 바닥의 체감 온도, 단열 및 기존 바닥의 개선 방법을 알아봅니다.",
+  "h1": "바닥 콘크리트 슬래브가 겨울에 차갑게 느껴지는 이유는?",
+  "dek": "발밑의 차가움은 실내 공기 온도뿐 아니라 콘크리트 표면 온도와 접촉한 열을 빼앗는 능력에도 영향을 받습니다.",
+  "answer_first": "겨울에 바닥 콘크리트 슬래브가 차갑게 느껴지는 것은 단열되지 않은 바닥을 통해 더 차가운 토양으로 열이 전달되기 때문인 경우가 많습니다. 특히 슬래브 가장자리는 열교가 생기기 쉬운 부분입니다. 발이 차가운 콘크리트에 닿으면 열이 발에서 바닥으로 이동하므로 실내 공기 온도가 낮지 않아도 바닥은 차갑게 느껴질 수 있습니다. 슬래브 가장자리나 아래쪽 단열로 열 전달을 개선할 수 있지만 기존 구조와 방습 조건을 고려해야 합니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "단열되지 않은 바닥 콘크리트 슬래브는 지면과 열 전달 경로를 형성하며, 특히 슬래브 가장자리를 통해 실내 열이 더 차가운 토양으로 빠져나갈 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「High-R Foundations」와 「Slab Edge Insulation Process/Requirements」 자료는 이 주장과 관련된 원리와 실무 문제를 다루며 일반적인 설명의 근거가 됩니다.",
+      "limitations": "자료는 개별 주택을 현장 조사하거나 측정하지 않았습니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "콘크리트 표면 온도가 낮으면 발이 바닥에 닿을 때 열을 더 빨리 빼앗기는 느낌이 들기 때문에 실내 공기 온도가 적당해도 바닥이 차갑게 느껴질 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「High-R Foundations」와 「Insulating Existing Slabs」 자료는 이 주장과 관련된 원리와 실무 문제를 다루며 일반적인 설명의 근거가 됩니다.",
+      "limitations": "자료는 개별 주택을 현장 조사하거나 측정하지 않았습니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "슬래브 가장자리나 슬래브 아래에 적절한 단열을 하면 열 전달을 줄이고 쾌적성을 개선할 수 있습니다. 다만 개선 방법은 기존 바닥, 배수, 방습 및 구조 조건에 따라 달라집니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Slab Edge Insulation Process/Requirements」와 「Insulating Existing Slabs」 자료는 이 주장과 관련된 원리와 실무 문제를 다루며 일반적인 설명의 근거가 됩니다.",
+      "limitations": "자료는 개별 주택을 현장 조사하거나 측정하지 않았습니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "High-R Foundations",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/high-r-foundations",
+      "source_type": "Government technical resource",
+      "supports": "단열되지 않은 콘크리트 슬래브와 차가운 지면 사이에 열교가 생겨 실내 열이 토양으로 전달될 수 있음을 설명합니다. 바닥과 기초 단열은 에너지 성능 개선에 도움이 됩니다.",
+      "limitations": "에너지 절약과 기초 단열에 중점을 두며 바닥재별 발바닥 체감 온도 차이를 정량화하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Slab Edge Insulation Process/Requirements",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/slab-edge-insulation-processrequirements",
+      "source_type": "Government technical resource",
+      "supports": "슬래브 가장자리에서 주변 토양으로 열이 전달될 수 있으며, 가장자리 단열로 열교를 줄이고 낮은 표면 온도와 관련된 습기 문제를 줄일 수 있음을 설명합니다.",
+      "limitations": "실제 시공 방법과 단열 깊이는 지역 법규, 기초 형식 및 시공 조건에 따라 달라집니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Insulating Existing Slabs",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/insulating-existing-slabs",
+      "source_type": "Government technical resource",
+      "supports": "기존의 단열되지 않은 바닥에 단열층과 뜬바닥 구조를 추가해 에너지 성능과 쾌적성을 개선할 수 있음을 설명합니다.",
+      "limitations": "특정 개보수 방법을 다루는 안내서로 모든 바닥에 적용할 수 있는 보편적인 시공 세부 사항을 제공하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "겨울에 바닥 콘크리트 슬래브를 밟았을 때 차갑다고 해서 반드시 실내 공기 온도가 너무 낮다는 뜻은 아닙니다. 콘크리트는 접촉한 열을 잘 전달하며 단열되지 않은 바닥은 지면과 연결되어 있습니다. 추운 계절에는 특히 외벽에 가까운 바닥 가장자리에서 열이 더 차가운 토양으로 계속 빠져나갈 수 있습니다.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "이 단락에서 확인할 수 있는 정보는 열거한 자료에 근거합니다. 실제 결과는 건물 구조, 기후 및 설비 조건에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-concrete-feels-cold",
+      "text": "콘크리트는 왜 카펫보다 차갑게 느껴질까?"
+    },
+    {
+      "type": "paragraph",
+      "text": "발바닥에서는 접촉한 표면으로 열이 전달됩니다. 콘크리트는 카펫, 목재 바닥 또는 코르크와 열 전달 특성이 다릅니다. 바닥 표면이 더 차갑고 자재가 접촉한 열을 계속 빼앗으면 더욱 차갑게 느껴질 수 있습니다. 이러한 느낌은 실내 공기 온도와 관련은 있지만 서로 같은 것은 아닙니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "자료는 단열되지 않은 바닥의 열 전달과 단열을 통한 쾌적성 개선을 뒷받침합니다. 발바닥과 바닥 표면 사이의 접촉 열 전달은 체감을 설명하는 기본 물리 개념이며 실제 느낌은 양말, 접촉 시간, 개인 상태에도 영향을 받습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "slab-edge-thermal-bridge",
+      "text": "슬래브 가장자리는 중요한 열교가 되기 쉽다"
+    },
+    {
+      "type": "paragraph",
+      "text": "바닥 슬래브와 외곽 기초가 만나는 부분에는 연속적인 열 전달 경로가 생기기 쉽습니다. 슬래브 가장자리에 적절한 단열이 없으면 열이 가장자리를 따라 주변 토양으로 이동해 외벽에 가까운 바닥 표면이 방 중앙보다 더 차가워질 수 있습니다. 표면 온도가 낮아지면 국부 상대습도가 높아지고 특정 조건에서는 결로 위험도 커질 수 있습니다.",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "이 단락에서 확인할 수 있는 정보는 열거한 자료에 근거합니다. 실제 결과는 건물 구조, 기후 및 설비 조건에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "improve-slab-comfort",
+      "text": "기존 바닥은 어떻게 개선할 수 있을까?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "단기적으로는 러그나 단열 바닥 매트를 사용해 발이 차갑고 딱딱한 표면에 직접 닿는 것을 줄일 수 있습니다.",
+        "신축이나 대규모 개보수에서는 지역 기후와 법규에 맞춰 슬래브 아래와 가장자리 단열을 검토합니다.",
+        "기존 바닥 위에 단열층과 뜬바닥을 추가하면 쾌적성이 좋아질 수 있지만, 먼저 바닥의 수분 상태, 배수, 문턱 높이, 바닥 평탄도를 확인해야 합니다.",
+        "바닥에 습기, 백화 또는 물 얼룩이 함께 나타난다면 바닥재를 덧씌워 가리는 데 그치지 말고 먼저 액체 상태의 물이 들어오는 원인을 조사해야 합니다."
+      ],
+      "claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "text": "이 단락에서 확인할 수 있는 정보는 열거한 자료에 근거합니다. 실제 결과는 건물 구조, 기후 및 설비 조건에 따라 달라집니다."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "'겨울에 바닥이 차갑게 느껴진다'는 사실만으로 바닥 단열이 제대로 작동하지 않는다고 판단할 수는 없습니다. 일사량, 실내 설정 온도, 지중 온도, 바닥 구조 및 표면 자재 등 여러 요소가 결과에 영향을 줍니다.",
+      "title": "체감만으로는 단독 진단 지표가 될 수 없다",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "이 단락에서 확인할 수 있는 정보는 열거한 자료에 근거합니다. 실제 결과는 건물 구조, 기후 및 설비 조건에 따라 달라집니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-window-air-conditioner-create-local-cold-spots",
+    "how-does-air-leakage-at-electrical-outlets-affect-comfort"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-007",
+  "translation_of": "WHB-ZHTW-009-007",
+  "locale": "ko"
+}
