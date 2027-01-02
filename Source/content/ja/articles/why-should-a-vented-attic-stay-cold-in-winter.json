@@ -1,0 +1,185 @@
+{
+  "robots": "inherit",
+  "seo_title": "通気屋根裏が冬に冷たく保たれるべき理由｜住宅現象研究室",
+  "meta_description": "ENERGY STARは、冬の通気によって通気屋根裏を冷たく保ち、アイスダムの可能性を減らすと説明しています。熱は天井断熱の下に保つ必要があります。",
+  "h1": "通気屋根裏はなぜ冬に冷たく保つべきなのか？",
+  "dek": "冷たい屋根裏は、天井が働いているサインです。通気口を塞いだり、室内の空気を漏らして屋根裏を暖めたりすることは目標ではありません。",
+  "answer_first": "ENERGY STARは、冬に通気屋根裏へ空気を流すことで屋根裏を冷たく保ち、アイスダムの可能性を減らせると説明しています。断熱と気密処理は、下の部屋からの熱と湿った空気を遮ります。Building Americaのガイドは天井の気密層を連続させ、断熱材と密着させ、バッフルで通気路を確保するよう述べています。暖かい通気屋根裏は、通常、室内の熱がそこへ逃げていることを示します。これは非通気屋根裏の施工説明書ではなく、通気口を閉じる指示でもありません。",
+  "claim_ids": [
+    "CAW-01",
+    "CAW-02",
+    "CAW-03"
+  ],
+  "source_ids": [
+    "ESTAR-ATTIC",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "CAW-01",
+      "text": "冬の気流は通気屋根裏を冷たく保ち、アイスダムのリスクを低減する目的があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STARは冬の通気の目的として明記しています。",
+      "limitations": "通気があればアイスダムが必ずなくなるという保証ではありません。"
+    },
+    {
+      "claim_id": "CAW-02",
+      "text": "連続した天井気密層と開いたバッフルにより、室内空気と屋根裏の通気を分けます。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "Building Americaのガイドは、天井の隙間を密封しながら屋根裏の通気路を確保するよう求めています。",
+      "limitations": "すべての屋根裏形式に当てはまるわけではありません。"
+    },
+    {
+      "claim_id": "CAW-03",
+      "text": "冬に暖かい通気屋根裏は、室内の熱が屋根裏へ届いている兆候となる場合があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STARは、熱と湿った室内空気を断熱・気密で遮る必要があると説明しています。",
+      "limitations": "日射や設備などで屋根裏が暖まる場合もあり、このページはすべての熱源を列挙していません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-ATTIC",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "冬の気流は通気屋根裏を冷たく保ち、アイスダムのリスクを下げます。断熱と気密処理は室内の熱や湿った空気を屋根裏へ入れない役割です。夏には通気が過熱した空気や水分を排出することも説明しています。軒裏給気口を断熱材で塞がないよう注意しています。",
+      "limitations": "一般的な通気屋根裏のガイドです。非通気または室内環境に調整された屋根裏にはそのまま適用できません。"
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "通気屋根裏の天井気密層を連続させ、断熱材と完全に接触させること。点検口、ファン、ダウンライト、電気ボックス、ダクト周囲の隙間を密封し、バッフルで垂木間の通気路を確保します。",
+      "limitations": "気候と規則によって必要なR値は異なり、共通の単一値はありません。対象は通気屋根裏の天井で、屋根板の内側ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-on-purpose",
+      "text": "冷たいことは冬の想定結果"
+    },
+    {
+      "type": "paragraph",
+      "text": "通気屋根裏は冬には冷たく保たれるのが通常です。屋根面は外気に近い温度になります。これによって屋根上の雪が溶けにくくなり、アイスダムの可能性が低くなります。室内の熱は天井断熱の下にとどまるべきです。"
+    },
+    {
+      "type": "source_note",
+      "text": "降低冰壩可能的是冷閣樓，不是被加熱的閣樓。",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-heat",
+      "text": "熱は天井の下に保つ"
+    },
+    {
+      "type": "paragraph",
+      "text": "断熱材は熱の移動を遅らせ、気密処理は暖かく湿った室内空気が屋根裏へ漏れるのを防ぎます。これが機能しなければ屋根裏は暖かくなります。雪が屋根の一部だけで溶ける場合や、点検口の周囲が暖かい場合は、室内の熱が上へ逃げている可能性があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "keep-the-channel",
+      "text": "通気路は開いたままにする"
+    },
+    {
+      "type": "paragraph",
+      "text": "バッフルは冬の通気が断熱材で塞がれないようにします。屋外の空気は屋根裏を通り、室内の空気は天井で遮られるべきです。軒裏の給気口を塞いではいけません。"
+    },
+    {
+      "type": "source_note",
+      "text": "擋板保護通道。它們不是額外的隔熱。",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "unvented",
+      "text": "この仕組みを非通気屋根裏へそのまま当てはめない"
+    },
+    {
+      "type": "paragraph",
+      "text": "非通気屋根裏では、屋根板の下側を断熱して屋根裏を建物の熱・空気の境界内に含める設計があります。そこに通気口を開けると、別の設計になります。自宅がどちらか分からない場合は、断熱材が天井面にあるか、屋根板の下側にあるかを見分けます。"
+    },
+    {
+      "type": "table",
+      "caption": "冬の通気屋根裏。",
+      "headers": [
+        "状態",
+        "正常な設計と整合するか",
+        "避けるべき誤解"
+      ],
+      "rows": [
+        [
+          "屋根裏が外気に近い温度で冷たい",
+          "天井断熱と気密が機能している可能性がある。",
+          "冷たいから通気口を塞ぐ。"
+        ],
+        [
+          "暖かい屋根裏や雪が溶ける部分",
+          "室内の熱が逃げている可能性がある。",
+          "軒裏給気口を塞ぐ。"
+        ],
+        [
+          "断熱材が軒先の通気路を塞ぐ",
+          "通気経路が失われる。",
+          "断熱材を詰めるほどよい。"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "天井の断熱材が連続し、梁や周囲の隙間を残していないか確認します。",
+        "点検口、ファン、ダウンライト、配線箱、ダクト周りの天井開口部を確認します。",
+        "軒先のバッフルと通気経路が塞がれていないか確認します。",
+        "通気屋根裏の換気口を閉じて暖めようとしないでください。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "冷たい屋根裏、暖かい部屋",
+      "text": "目標は、冷たい屋根裏と暖かい居室です。冬に寝室まで寒くすることではありません。"
+    }
+  ],
+  "related_articles": [
+    "why-blocked-soffit-vents-cause-trouble",
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "can-adding-insulation-make-moisture-problems-worse"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "COLD-ATTIC-WINTER",
+  "locale": "ja",
+  "slug": "why-should-a-vented-attic-stay-cold-in-winter",
+  "translation_of": "COLD-ATTIC-WINTER",
+  "topic_id": "heat-airflow"
+}
