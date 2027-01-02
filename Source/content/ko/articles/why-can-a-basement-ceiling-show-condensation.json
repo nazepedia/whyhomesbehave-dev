@@ -1,0 +1,269 @@
+{
+  "robots": "inherit",
+  "seo_title": "지하실 천장에 결로가 생기는 이유는?｜주택 현상 연구실",
+  "meta_description": "지하실 천장, 바닥 장선, 배관은 차가운 표면이 될 수 있으며 따뜻하고 습한 공기가 닿으면 결로가 생길 수 있습니다. 누수와 구분하는 것도 중요합니다.",
+  "h1": "지하실 천장에는 왜 결로가 생길까?",
+  "dek": "지하실 천장은 차가운 바닥 슬래브나 장선, 배관 근처에서 이슬점보다 낮아질 수 있습니다. 따뜻하고 습한 공기가 닿으면 표면에 물방울이 맺힐 수 있습니다.",
+  "answer_first": "지하실 천장에 물방울이 생기는 원인 중 하나는 따뜻하고 습한 공기가 차가운 천장면, 바닥 장선, 배관에 닿아 이슬점 이하로 냉각되는 것입니다. 다만 물자국은 배관 누수, 위층 욕실이나 주방의 누수, 외부 침수로도 생길 수 있습니다. 결로인지 누수인지 판단하려면 발생 시기, 범위, 위층 설비, 표면 온도, 습도를 함께 살펴야 합니다.",
+  "claim_ids": [
+    "C07-01",
+    "C07-02",
+    "C07-03",
+    "C07-04"
+  ],
+  "source_ids": [
+    "UMN_BASEMENT",
+    "ASHRAE16",
+    "DOE_INSUL",
+    "EPA_MOISTURE",
+    "EPA_BATH"
+  ],
+  "claims": [
+    {
+      "claim_id": "C07-01",
+      "text": "지하실 습기는 지면과 기초의 수분, 배관 누수, 위층의 물 사용, 실내 공기 결로 등 여러 경로로 발생합니다.",
+      "source_ids": [
+        "UMN_BASEMENT"
+      ],
+      "risk_level": "GREEN",
+      "supports": "University of Minnesota와 EPA의 지하실 습기 자료는 지면 수분, 누수, 결로 등의 발생원을 설명합니다.",
+      "limitations": "물자국만으로 어떤 경로가 원인인지 특정할 수 없습니다."
+    },
+    {
+      "claim_id": "C07-02",
+      "text": "지하실 천장면과 바닥 장선, 슬래브 가장자리, 차가운 배관은 주변의 따뜻하고 습한 공기보다 온도가 낮을 수 있습니다.",
+      "source_ids": [
+        "ASHRAE16",
+        "DOE_INSUL"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOE 지하실 단열 안내와 ASHRAE 결로 자료는 차가운 표면과 이슬점의 관계를 설명합니다.",
+      "limitations": "모든 지하실 천장이 항상 차가운 것은 아니며 온도는 계절과 구조에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C07-03",
+      "text": "따뜻하고 습한 공기가 지하실의 차가운 표면에 닿으면 표면 온도가 이슬점 이하로 내려가 결로가 생길 수 있습니다.",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE와 EPA 습기 관리 자료는 이슬점과 표면 온도에 따른 결로 조건을 설명합니다.",
+      "limitations": "공기가 들어오는 경로나 습기 양은 현장에서 확인해야 합니다."
+    },
+    {
+      "claim_id": "C07-04",
+      "text": "지하실 천장의 물기가 넓은 범위에 있는지, 특정 배관·설비 주변에만 있는지, 비나 물 사용 후 나타나는지 확인하면 원인을 구분하는 데 도움이 됩니다.",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "EPA_BATH"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "University of Minnesota 지하실 자료와 EPA 습기 안내는 누수, 배수, 결로를 확인하라고 권합니다.",
+      "limitations": "관찰만으로 숨은 누수나 구조 내부의 수분을 완전히 배제할 수는 없습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "UMN_BASEMENT",
+      "title": "Moisture in basements: causes and solutions",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-basements-causes-and-solutions",
+      "supports": "지하실의 습기원으로 지면 수분, 빗물, 누수, 표면 결로 등을 설명합니다.",
+      "limitations": "일반 지하실 습기 안내이며 개별 주택의 천장을 검사한 것은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "university_extension",
+      "published_at": ""
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "따뜻하고 습한 공기가 차가운 표면에 닿을 때의 결로 조건과 이슬점 개념을 설명합니다.",
+      "limitations": "건축 환경의 일반 원리이며 특정 지하실의 표면 온도를 측정하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
+    },
+    {
+      "source_id": "DOE_INSUL",
+      "title": "Building America Best Practices Series: Volume 12. Energy Renovations—Insulation: A Guide for Contractors to Share With Homeowners",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/insulation_guide.pdf#page=71",
+      "supports": "지하실 바닥·천장·벽의 단열과 차가운 표면에서 물이 응결할 가능성을 설명합니다.",
+      "limitations": "일반 단열 안내이며 개별 주택의 단열 시공이나 수분원을 진단하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "supports": "창문, 벽, 배관의 결로를 줄이고 실내 습도와 수분원을 관리하는 방법을 설명합니다.",
+      "limitations": "일반 주택 습기 안내이며 지하실 전용 진단 절차는 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_BATH",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "supports": "욕실과 주방에서 발생한 수분을 배기해 실외로 내보내는 중요성을 설명합니다.",
+      "limitations": "일반 실내 습기 자료이며 개별 덕트 연결 상태를 검사하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-basement-moisture-comes-from",
+      "text": "지하실의 수분원은 한 가지가 아니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "지하실 습기는 지면이나 기초에서 올라오는 수분, 빗물, 배관 누수, 위층에서 내려오는 물, 실내 공기의 결로 등 여러 원인으로 생깁니다. 천장의 물방울은 결로일 수 있지만 위층의 급수 설비나 외부 침수도 고려해야 합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-ceiling-surfaces",
+      "text": "천장면이 차가운 표면이 될 수 있다"
+    },
+    {
+      "type": "paragraph",
+      "text": "지하실 천장 안쪽, 바닥 슬래브 아래, 바닥 장선, 차가운 배관은 주변 공기보다 온도가 낮을 수 있습니다. 따뜻하고 습한 공기가 이러한 표면에 닿으면 이슬점 이하로 냉각되어 물방울이 생길 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "DOE_INSUL"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "차가운 표면과 이슬점의 관계를 확인한다"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_INSUL",
+        "ASHRAE16"
+      ],
+      "text": "DOE 지하실 단열 자료는 슬래브 가장자리와 바닥 장선 같은 차가운 표면에 결로가 생길 수 있다고 설명합니다. 표면이 이슬점 이하인지 판단하려면 실내 온습도와 표면 온도를 함께 살펴야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "season-and-ventilation",
+      "text": "季節與通風方式會改變結果"
+    },
+    {
+      "type": "paragraph",
+      "text": "계절과 환기 조건에 따라 결로 가능성이 달라진다"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "EPA_MOISTURE"
+      ],
+      "text": "여름에 실외 공기가 따뜻하고 습하면 그 공기가 차가운 지하실로 들어오면서 수분을 가져와 천장이나 배관에 결로를 일으킬 수 있습니다. 겨울에는 실외 공기가 차고 건조한 경우가 많아 같은 환기라도 결과가 달라질 수 있습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-or-leak",
+      "text": "怎麼區分結露與漏水？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "觀察水珠是否大範圍出現在多個冷表面，並與潮濕天氣或室內高濕時段同步。",
+        "檢查濕痕是否集中在給排水管、空調排水管、浴室或廚房上方。",
+        "留意下雨後是否加重、是否有局部滴水或材料變色；這些情況需要排查外部或管線水源。",
+        "量測空氣露點與天花板表面溫度，確認是否具備結露條件，但不要把量測結果當成唯一診斷。"
+      ],
+      "style": "unordered",
+      "text": "결로인지 누수인지 구분하기"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "ASHRAE16",
+        "EPA_BATH"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "items": [
+        "넓은 범위의 차가운 표면에 동시에 물방울이 생기면 결로 가능성을 생각합니다.",
+        "배관, 배수관, 공조 드레인, 위층 욕실이나 주방 바로 아래에만 나타나면 누수를 확인합니다.",
+        "비가 온 뒤 커지는 얼룩이나 국소적인 변색은 외부 수분 유입도 고려합니다.",
+        "실내 온습도와 천장 표면 온도를 기록해 이슬점과 비교합니다. 다만 이 비교만으로 누수를 배제할 수는 없습니다."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要只用加強通風作為固定解法",
+      "text": "在室外暖濕、地下室偏冷的時段，未經判斷就開窗可能增加濕氣。應依室內外露點、排水狀況與建築設計選擇除濕或受控通風方式。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "EPA_MOISTURE"
+      ],
+      "text": "지하실 천장에 결로가 생길 때 환기량을 늘리면 반드시 마르는 것은 아닙니다. 실외 공기가 따뜻하고 습하면 실내로 수분을 들여올 수 있습니다. 환기, 제습, 배수, 누수 수리를 상황에 맞게 조합해야 합니다.",
+      "title": "따뜻하고 습한 외기를 들이는 것만으로 해결되지 않을 수 있습니다"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "判斷重點"
+    },
+    {
+      "type": "paragraph",
+      "text": "지하실 천장에 물이 보이면 결로는 여러 가능성 중 하나입니다. 수분원, 위층 설비, 외부 배수, 실내외 온습도, 표면 온도를 함께 확인하고 겉모습만으로 원인을 단정하지 않는 것이 중요합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "DOE_INSUL",
+        "ASHRAE16"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    }
+  ],
+  "related_articles": [
+    "what-happens-when-warm-moist-air-hits-a-cold-surface",
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "how-does-air-sealing-affect-condensation-on-windows"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "whb-zh-why-can-a-basement-ceiling-show-condensation",
+  "locale": "ko",
+  "slug": "why-can-a-basement-ceiling-show-condensation",
+  "translation_of": "whb-zh-why-can-a-basement-ceiling-show-condensation",
+  "topic_id": "condensation"
+}

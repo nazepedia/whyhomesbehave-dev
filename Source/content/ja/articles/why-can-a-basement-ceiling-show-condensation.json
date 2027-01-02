@@ -1,0 +1,269 @@
+{
+  "robots": "inherit",
+  "seo_title": "地下室の天井に結露が起こる理由とは？｜住宅現象研究室",
+  "meta_description": "地下室の天井、床組、配管は冷たい表面になり、暖かく湿った空気が触れると結露する場合があります。漏水との見分けも重要です。",
+  "h1": "地下室の天井に結露が起こるのはなぜ？",
+  "dek": "地下室の天井は、冷たい床スラブや床組、配管の近くで露点を下回ることがあります。暖かく湿った空気が届くと、表面に水滴が現れる場合があります。",
+  "answer_first": "地下室の天井に水滴ができる原因の一つは、暖かく湿った空気が冷たい天井面、床組、配管に触れて露点以下まで冷やされることです。ただし、水の跡は配管漏れ、上階の浴室やキッチンからの漏水、外部からの浸水でも起こります。結露か漏水かを判断するには、発生時期、広がり方、上階設備、表面温度、湿度を合わせて確認します。",
+  "claim_ids": [
+    "C07-01",
+    "C07-02",
+    "C07-03",
+    "C07-04"
+  ],
+  "source_ids": [
+    "UMN_BASEMENT",
+    "ASHRAE16",
+    "DOE_INSUL",
+    "EPA_MOISTURE",
+    "EPA_BATH"
+  ],
+  "claims": [
+    {
+      "claim_id": "C07-01",
+      "text": "地下室の湿気は、地面や基礎からの水分、配管漏れ、上階の水使用、室内空気の結露など複数の経路で生じます。",
+      "source_ids": [
+        "UMN_BASEMENT"
+      ],
+      "risk_level": "GREEN",
+      "supports": "University of MinnesotaとEPAの地下室湿気資料は、地面由来水分、漏水、結露などの発生源を説明しています。",
+      "limitations": "水の跡だけでは、どの経路が原因か特定できません。"
+    },
+    {
+      "claim_id": "C07-02",
+      "text": "地下室の天井面や床組、スラブ端部、冷たい配管は、周囲の暖かく湿った空気より低温になる場合があります。",
+      "source_ids": [
+        "ASHRAE16",
+        "DOE_INSUL"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOEの地下室断熱ガイドとASHRAEの結露資料は、冷たい表面と露点の関係を説明しています。",
+      "limitations": "すべての地下室天井が常に冷たいわけではなく、温度は季節や構造で変わります。"
+    },
+    {
+      "claim_id": "C07-03",
+      "text": "暖かく湿った空気が地下室の冷たい表面へ届くと、表面温度が露点以下になり結露する可能性があります。",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAEとEPAの湿気管理資料は、露点と表面温度による結露条件を説明しています。",
+      "limitations": "空気の流入経路や湿度の量は現地で確認する必要があります。"
+    },
+    {
+      "claim_id": "C07-04",
+      "text": "地下室天井の水分が広い範囲にあるか、特定の配管・設備周辺に限られるか、雨や水使用の後に現れるかを確認すると原因の切り分けに役立ちます。",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "EPA_BATH"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "University of Minnesotaの地下室資料とEPAの湿気ガイドは、漏水・排水・結露の確認を勧めています。",
+      "limitations": "観察だけで隠れた漏水や構造内部の水分を完全に除外することはできません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "UMN_BASEMENT",
+      "title": "Moisture in basements: causes and solutions",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-basements-causes-and-solutions",
+      "supports": "地下室の湿気源として地面由来の水分、雨水、漏水、表面結露などを説明しています。",
+      "limitations": "一般向けの地下室湿気ガイドであり、個別住宅の天井を検査したものではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "university_extension",
+      "published_at": ""
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "暖かく湿った空気が冷たい表面に触れたときの結露条件と、露点の考え方を説明しています。",
+      "limitations": "建築環境の一般原則であり、特定地下室の表面温度を測定していません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
+    },
+    {
+      "source_id": "DOE_INSUL",
+      "title": "Building America Best Practices Series: Volume 12. Energy Renovations—Insulation: A Guide for Contractors to Share With Homeowners",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/insulation_guide.pdf#page=71",
+      "supports": "地下室の床・天井・壁の断熱と、冷たい表面で水が凝結する可能性を説明しています。",
+      "limitations": "一般的な断熱ガイドであり、個別住宅の断熱施工や水分源を診断しません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "supports": "窓、壁、配管などの結露を減らし、室内湿度や水分源を管理する方法を説明しています。",
+      "limitations": "一般的な住宅湿気ガイドであり、地下室専用の診断手順ではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_BATH",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "supports": "浴室やキッチンから発生する水分を排気し、屋外へ排出する重要性を説明しています。",
+      "limitations": "一般向けの室内湿気資料であり、個別ダクトの接続状態を検査していません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-basement-moisture-comes-from",
+      "text": "地下室の水分源は一つではありません"
+    },
+    {
+      "type": "paragraph",
+      "text": "地下室の湿気は地面や基礎からの水分、雨水、配管漏れ、上階からの水、室内空気の結露など複数の原因で起こります。天井の水滴は結露の可能性がありますが、上階の水設備や外部からの浸水も考える必要があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-ceiling-surfaces",
+      "text": "天井面が冷たい表面になることがある"
+    },
+    {
+      "type": "paragraph",
+      "text": "地下室の天井裏側や床スラブの下面、床組の梁、冷たい配管は、周囲の空気より低温になる場合があります。暖かく湿った空気がこれらの表面に触れると、露点以下まで冷やされて水滴が生じることがあります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "DOE_INSUL"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷たい表面と露点の関係を確認する"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_INSUL",
+        "ASHRAE16"
+      ],
+      "text": "DOEの地下室断熱資料は、スラブ端部や床組などの冷たい表面で結露が起こり得ることを説明しています。表面が露点以下かどうかは、室内温湿度と表面温度を合わせて考える必要があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "season-and-ventilation",
+      "text": "季節與通風方式會改變結果"
+    },
+    {
+      "type": "paragraph",
+      "text": "季節と換気条件によって結露の可能性が変わる"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "EPA_MOISTURE"
+      ],
+      "text": "夏に外気が暖かく湿っていると、その空気が冷たい地下室へ入ることで水分を持ち込み、天井や配管に結露する場合があります。冬は外気が冷たく乾燥していることが多く、同じ換気でも結果が異なることがあります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-or-leak",
+      "text": "怎麼區分結露與漏水？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "觀察水珠是否大範圍出現在多個冷表面，並與潮濕天氣或室內高濕時段同步。",
+        "檢查濕痕是否集中在給排水管、空調排水管、浴室或廚房上方。",
+        "留意下雨後是否加重、是否有局部滴水或材料變色；這些情況需要排查外部或管線水源。",
+        "量測空氣露點與天花板表面溫度，確認是否具備結露條件，但不要把量測結果當成唯一診斷。"
+      ],
+      "style": "unordered",
+      "text": "結露か漏水かを区別する"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "ASHRAE16",
+        "EPA_BATH"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "items": [
+        "広い範囲の冷たい表面に同時に水滴が現れる場合は、結露の可能性を考えます。",
+        "配管、排水管、空調ドレン、上階の浴室やキッチンの直下に限られる場合は、漏水を確認します。",
+        "雨の後に増える染みや局所的な変色は、外部からの水の侵入も考えます。",
+        "室内温湿度と天井表面温度を記録し、露点と比較します。ただし、この比較だけで漏水を除外することはできません。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要只用加強通風作為固定解法",
+      "text": "在室外暖濕、地下室偏冷的時段，未經判斷就開窗可能增加濕氣。應依室內外露點、排水狀況與建築設計選擇除濕或受控通風方式。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "EPA_MOISTURE"
+      ],
+      "text": "地下室の天井が結露しているとき、換気量を増やせば必ず乾くとは限りません。外気が暖かく湿っていれば室内へ水分を持ち込む場合があります。換気、除湿、排水、漏水修理を状況に合わせて組み合わせる必要があります。",
+      "title": "暖かく湿った外気を入れるだけでは改善しない場合があります"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "判斷重點"
+    },
+    {
+      "type": "paragraph",
+      "text": "地下室の天井に水が見える場合、結露は一つの可能性です。水分源、上階設備、外部排水、室内外の温湿度、表面温度を合わせて確認し、見た目だけで原因を決めつけないことが重要です。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "UMN_BASEMENT",
+        "DOE_INSUL",
+        "ASHRAE16"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    }
+  ],
+  "related_articles": [
+    "what-happens-when-warm-moist-air-hits-a-cold-surface",
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "how-does-air-sealing-affect-condensation-on-windows"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "whb-zh-why-can-a-basement-ceiling-show-condensation",
+  "locale": "ja",
+  "slug": "why-can-a-basement-ceiling-show-condensation",
+  "translation_of": "whb-zh-why-can-a-basement-ceiling-show-condensation",
+  "topic_id": "condensation"
+}
