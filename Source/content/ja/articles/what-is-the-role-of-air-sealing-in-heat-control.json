@@ -1,0 +1,283 @@
+{
+  "robots": "inherit",
+  "seo_title": "気密処理は住宅の熱管理にどう役立つ？｜住宅現象研究室",
+  "meta_description": "気密処理は窓や壁の隙間からの空気移動を減らし、暖房・冷房の熱負荷を抑えます。断熱や計画換気と組み合わせることが重要です。",
+  "h1": "気密処理は住宅の熱管理にどんな役割を果たす？",
+  "dek": "断熱材は材料を通る熱移動を遅らせ、気密処理は隙間を通る空気の移動を抑えます。両者は別の経路を扱い、どちらも熱管理に重要です。",
+  "answer_first": "気密処理は、窓枠、ドア、配線・配管貫通部、壁と天井の継ぎ目などから出入りする空気を減らします。これにより暖房・冷房した空気が意図せず逃げるのを抑え、外気が無制御に入ることによる熱負荷も減らせます。ただし、気密性を高めた後も適切な換気が必要です。",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "気密処理は、建物外皮の隙間を通る空気の移動を減らし、暖冷房した空気の流出と外気の無制御な流入を抑えます。",
+      "supports": "DOEの気密処理資料は、隙間からの空気移動とエネルギー損失の関係を説明しています。",
+      "limitations": "気密処理だけで材料を通る熱伝導がなくなるわけではありません。"
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "断熱は材料を通る熱移動を遅らせ、気密処理は隙間を通る空気の移動を抑えます。両者は異なる役割を持ちます。",
+      "supports": "ENERGY STARとDOEは、断熱と気密処理を組み合わせることを勧めています。",
+      "limitations": "一方だけの改善で建物外皮全体の性能が決まるわけではありません。"
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ],
+      "text": "気密処理はすきま風、局所的な冷気、暖冷房負荷を減らす助けになります。",
+      "supports": "PNNL Building AmericaとASHRAE資料は、気密層の連続性と熱・空気の移動を扱っています。",
+      "limitations": "効果は施工品質、気候、住宅の高さ、圧力差によって変わります。"
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "気密性が高い住宅では、必要な外気を計画的に取り入れる換気設備が重要になります。",
+      "supports": "EPAの改修時室内空気質ガイドは、気密化と適切な換気を組み合わせる必要性を説明しています。",
+      "limitations": "必要換気量は住宅の規模、居住人数、地域の規則によって異なります。"
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "RED",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "燃焼機器がある住宅では、大風量排気と気密改善による圧力変化が排気の逆流に影響する場合があります。",
+      "supports": "EPAの改修ガイドは、補給空気が不足すると燃焼機器の逆流が起こる可能性に注意しています。",
+      "limitations": "すべての住宅で逆流が起きるわけではなく、現場の安全試験が必要です。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "Consumer Guide to Air Sealing Your Home",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Air%20Sealing_080421.pdf",
+      "source_type": "government",
+      "supports": "建物外皮の隙間を塞ぎ、窓・ドア・配線・配管・天井の接合部などからの空気移動を減らすことを説明しています。",
+      "limitations": "一般的な気密処理ガイドであり、個別住宅の漏気量を測定していません。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-04"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "Seal and Insulate with ENERGY STAR",
+      "organization": "美國環保署／能源部（U.S. EPA / DOE ENERGY STAR）",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate",
+      "source_type": "government_program",
+      "supports": "断熱と気密処理を組み合わせ、住宅のエネルギー効率を改善する原則を説明しています。",
+      "limitations": "一般向けの省エネガイドであり、特定住宅の熱損失を計算するものではありません。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency (EPA) and U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "organization": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "source_type": "national_lab",
+      "supports": "天井、屋根裏、壁の気密層を連続させ、隙間や貫通部を密封する建築外皮の原則を説明しています。",
+      "limitations": "一般的な建築科学資料で、個別住宅の施工品質を評価したものではありません。",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-03",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "organization": "美國冷凍空調工程師學會（ASHRAE）",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx",
+      "source_type": "professional_association",
+      "supports": "気密化や省エネ改修と同時に適切な換気を確保し、室内汚染物質や湿気の蓄積を避ける必要性を説明しています。",
+      "limitations": "一般的な室内空気質ガイドであり、特定住宅の必要換気量を計算しません。",
+      "claim_ids": [
+        "CLM-03"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-sealing-vs-insulation",
+      "text": "気密処理は、住宅の隙間を通って無制御に出入りする空気を減らす作業です。窓やドアの周囲、配管・配線の穴、壁と床・天井の接合部などが対象になります。空気が隙間を通って移動すると、暖冷房した空気が失われ、外気の熱や湿気が室内へ入る場合があります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "気密処理と断熱は同じ働きではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "断熱材は壁、屋根、床などの材料を通る熱移動を遅らせます。気密処理は空気の流れを抑えます。断熱材が厚くても継ぎ目に隙間があれば空気が移動します。一方、気密性を高めても材料内部の熱伝導は残ります。"
+    },
+    {
+      "type": "table",
+      "caption": "熱管理での役割比較",
+      "headers": [
+        "対策",
+        "主に抑えるもの",
+        "住宅内での例"
+      ],
+      "rows": [
+        [
+          "断熱",
+          "固体材料を通る熱移動",
+          "壁・屋根・床の断熱層"
+        ],
+        [
+          "気密処理",
+          "隙間を通る空気移動",
+          "窓枠、ドア、配線・配管貫通部"
+        ],
+        [
+          "計画換気",
+          "必要な外気の取り入れと排気",
+          "浴室ファン、キッチンフード、全館換気"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "気密処理を行うと、冬の冷気の流入や暖房空気の流出を減らし、夏も外の暖かい空気が隙間から入るのを抑える助けになります。煙突効果や風圧による空気の移動も、連続した気密層で制御しやすくなります。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-drives-air-leakage",
+      "text": "ただし、気密化した住宅では計画換気が重要になる"
+    },
+    {
+      "type": "paragraph",
+      "text": "隙間からの自然な空気交換が減ると、シャワー、調理、居住者、家具などから生じる水分や汚染物質が室内に残りやすくなります。EPAは改修時に換気と室内空気質を合わせて考えるよう勧めています。気密処理は換気口をすべて塞ぐことではありません。"
+    },
+    {
+      "type": "paragraph",
+      "text": "燃焼機器の排気にも注意が必要"
+    },
+    {
+      "type": "source_note",
+      "text": "大風量のレンジフードや排気ファンを運転すると、住宅内の圧力が下がる場合があります。燃焼機器がある住宅では、補給空気が不足すると排気が逆流する可能性があります。気密改善と排気設備の変更は、燃焼安全を含めて評価する必要があります。",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tight-and-ventilate-right",
+      "text": "強化氣密不是「把房子密封起來不換氣」",
+      "items": [
+        "窓、ドア、床・天井の取り合い、配線・配管貫通部を確認します。",
+        "断熱材と気密層の連続性を別々に確認します。",
+        "気密改善後の浴室、キッチン、全館換気の動作を確認します。",
+        "燃焼機器がある場合は、大風量排気との相互作用を専門家に確認してもらいます。"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "氣密的目的並不是讓室內變得密不透風，而是把原本「不受控、不知從哪裡鑽進來、帶著灰塵與濕氣」的滲漏，轉換成「可以規劃、能過濾且知道換氣量」的受控通風（常被稱為「建得緊密、正確通風」的原則）。"
+    },
+    {
+      "type": "paragraph",
+      "text": "目に見える隙間を塞ぐだけで、住宅の熱・湿気・空気質の問題がすべて解決するわけではありません。気密処理、断熱、計画換気、燃焼安全をひとつの建物システムとして考える必要があります。",
+      "title": "隙間を塞ぐことと換気を止めることは違います"
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於氣密與受控通風必須配套執行的原則，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "成效取決於房屋現況與壓差條件",
+      "text": "同一套氣密改善在不同房子帶來的節能與舒適改變可能差很大：漏氣嚴重且位於強風或高溫差地區的建築，改善空間通常較大；若房子原本就相當緊密或常需要長時間開窗，氣密對熱負荷的影響比重便會相對降低。實務上常透過專業氣密測試（如鼓風門測試）輔助判斷，而非僅憑肉眼猜測。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "重要安全警示：燃燒設備與廢氣逆流風險",
+      "text": "如果屋內安裝了自然排氣式燃氣設備（如部分傳統瓦斯熱水器、鍋爐、壁爐或未獨立進氣的燃燒裝置），加強氣密又同時開啟強力排油煙機或浴室抽風扇，可能造成室內負壓並引發排煙管「廢氣逆流」（backdrafting），帶來一氧化碳等嚴重安全風險。涉及此類設備的住宅，在進行氣密工程或加裝排風設備前，務必交由合格專業人員進行通風與燃氣安全評估，切勿自行封閉設備專用補氣或排氣開口。"
+    },
+    {
+      "type": "source_note",
+      "text": "關於負壓引發燃燒設備廢氣逆流風險及安全評估必要性之依據，參考以下來源。",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-closed-attic-hatch-cause-heat-problems",
+    "why-can-a-house-with-good-insulation-still-feel-cold",
+    "how-does-wind-affect-heat-loss-from-a-house",
+    "why-can-a-duct-in-an-unconditioned-space-lose-heat"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "whb-what-is-the-role-of-air-sealing-in-heat-control",
+  "locale": "ja",
+  "slug": "what-is-the-role-of-air-sealing-in-heat-control",
+  "translation_of": "whb-what-is-the-role-of-air-sealing-in-heat-control",
+  "topic_id": "heat-airflow",
+  "risk_level": "YELLOW"
+}
