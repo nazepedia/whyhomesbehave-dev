@@ -1,0 +1,184 @@
+{
+  "content_id": "whb-moisture-zh-tw-003",
+  "locale": "ja",
+  "slug": "why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp",
+  "translation_of": "whb-moisture-zh-tw-003",
+  "topic_id": "moisture",
+  "seo_title": "防湿シートを敷いた床下空間でも湿気が残るのはなぜ？",
+  "meta_description": "床下空間の防湿シートは主に土壌水蒸気を抑えるものです。水たまり、基礎からの浸水、継ぎ目を通る空気、水蒸気を含む空気の移動、冷たい表面での結露まですべてを防ぐとは限りません。防湿層の役割と限界を解説します。",
+  "h1": "防湿シートを敷いた床下空間でも湿気が残るのはなぜ？",
+  "dek": "防湿シートに隙間があったり、端部の納まりが適切でなかったりすると、水蒸気が迂回して入り込むことがあります。液体の水と結露も別の問題です。",
+  "answer_first": "床下空間に防湿層を設けても湿った状態が続くことがあります。防湿シートは主に土壌水分が上方へ移動するのを抑えるもので、あらゆる液体の水、壁際からの浸水、空気が運ぶ水分まで自動的に処理するわけではありません。シートの継ぎ目、壁際、柱の根元、配管貫通部が連続して密閉されていなければ、水蒸気が隙間を迂回して入ります。敷地の排水が悪ければ、水たまりも別の経路から入り込む可能性があります。",
+  "claim_ids": [
+    "WHB-MOI-003-C01",
+    "WHB-MOI-003-C02",
+    "WHB-MOI-003-C03",
+    "WHB-MOI-003-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-003-S01",
+    "WHB-MOI-003-S02"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-003-C01",
+      "text": "床下空間の地面を覆う層は、土壌水分が水蒸気として空間に入るのを抑えますが、その効果は材料の連続性と周辺部の密閉状態によって異なります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-003-S01"
+      ],
+      "supports": "引用資料「Crawlspace: Capillary Break at Crawlspace Floors」は、この主張に関係する熱・水分移動や住宅構造の原則を扱っており、ここで説明する基本的な仕組みを裏付けています。",
+      "limitations": "資料は一般的な技術原則や指針を示すものであり、個々の住宅について現地調査や数値シミュレーションを行ったものではありません。実際の結果は構造、気候、法規、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "WHB-MOI-003-C02",
+      "text": "防湿シートの継ぎ目、壁際、柱の根元、配管貫通部は適切に重ね合わせて密閉する必要があります。連続していない部分から水蒸気が入り込む可能性があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-003-S01"
+      ],
+      "supports": "引用資料「Crawlspace: Capillary Break at Crawlspace Floors」は、この主張に関係する熱・水分移動や住宅構造の原則を扱っており、ここで説明する基本的な仕組みを裏付けています。",
+      "limitations": "資料は一般的な技術原則や指針を示すものであり、個々の住宅について現地調査や数値シミュレーションを行ったものではありません。実際の結果は構造、気候、法規、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "WHB-MOI-003-C03",
+      "text": "床下空間の液体の水の問題には、敷地の勾配、周辺の排水、散水・灌水の管理などを組み合わせて対処する必要があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-003-S01",
+        "WHB-MOI-003-S02"
+      ],
+      "supports": "引用資料「Crawlspace: Capillary Break at Crawlspace Floors」「Building Enclosure: Building Science - Intro Moisture Flow」は、この主張に関係する熱・水分移動や住宅構造の原則を扱っており、ここで説明する基本的な仕組みを裏付けています。",
+      "limitations": "資料は一般的な技術原則や指針を示すものであり、個々の住宅について現地調査や数値シミュレーションを行ったものではありません。実際の結果は構造、気候、法規、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "WHB-MOI-003-C04",
+      "text": "建物内の水分は、空気の流れ、毛細管現象、水蒸気拡散などの経路でも移動します。防湿シートがあるからといって、すべての水分移動経路が遮断されたわけではありません。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-003-S02"
+      ],
+      "supports": "引用資料「Building Enclosure: Building Science - Intro Moisture Flow」は、この主張に関係する熱・水分移動や住宅構造の原則を扱っており、ここで説明する基本的な仕組みを裏付けています。",
+      "limitations": "資料は一般的な技術原則や指針を示すものであり、個々の住宅について現地調査や数値シミュレーションを行ったものではありません。実際の結果は構造、気候、法規、使用条件によって異なります。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-003-S01",
+      "title": "Crawlspace: Capillary Break at Crawlspace Floors",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/crawlspace-capillary-break-crawlspace-floors",
+      "supports": "地面に敷くポリエチレンシートは、地面全体を覆い、継ぎ目を重ねて密閉し、配管を避けながら壁や柱の周囲まで立ち上げる必要があることを説明しています。液体の水は敷地排水によって別途管理する必要があることも示しています。",
+      "limitations": "一般的な施工原則を示すページです。材料の厚さ、重ね幅、固定方法は、地域の基準と設計図書に従う必要があります。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-003-S02",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "supports": "液体の水、毛細管現象、空気が運ぶ湿気、水蒸気拡散など、建物内の水分移動の仕組みを整理しています。",
+      "limitations": "原理を説明する資料であり、特定の床下空間の具体的な湿気の原因を、この資料だけで判断することはできません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "床下空間（crawl space）に防湿シートを敷く主な目的は、土壌水分が蒸発して空間に入り込む量を減らすことです。しかし防湿シートは、あらゆる水の侵入を防ぐ万能の箱ではありません。役割、設置位置、密閉の品質には限界があります。地面の中央部分がきれいに覆われていても、周辺の継ぎ目や別の水の経路から湿気が入り、空間が湿ったままになることがあります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-003-S01",
+        "WHB-MOI-003-S02"
+      ],
+      "text": "この段落の説明は「Crawlspace: Capillary Break at Crawlspace Floors」と「Building Enclosure: Building Science - Intro Moisture Flow」を参考にしています。資料は一般的な技術原則や実務上の指針を示しており、実際の状態は住宅の構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-vapor-barrier-does",
+      "text": "防湿層は主にどのような水分を遮るのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "地面の防湿シートは、土壌中の水分が水蒸気となって床下空間へ上昇するのを主に抑えます。シート状の材料を使う場合、継ぎ目を適切に重ねて密閉し、壁際、柱、配管の周囲で端部を適切に納める必要があります。こうした細部によって、シートが連続した制御層になるかどうかが決まります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-003-S01"
+      ],
+      "text": "この段落の説明は「Crawlspace: Capillary Break at Crawlspace Floors」を参考にしています。資料は一般的な技術原則や実務上の指針を示しており、実際の状態は住宅の構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-paths-around-barrier",
+      "text": "防湿シート以外に、どのような湿気の発生源があるか？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**継ぎ目と貫通部：**シートの破損、未密閉の継ぎ目、配管周囲の隙間があると、土壌水蒸気が被覆層を迂回することがあります。",
+        "**液体の水の流入：**地面の水たまり、敷地の勾配が家に向いていること、周辺の排水不足などによって、床の端部や基礎から水が入る場合があります。",
+        "**ほかの水分移動：**水分は空気の流れや材料の細孔を通って移動したり、水蒸気として建物構造を通過したりします。地面のシート一枚ですべての経路に対処できるわけではありません。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-003-S01",
+        "WHB-MOI-003-S02"
+      ],
+      "text": "この段落の説明は「Crawlspace: Capillary Break at Crawlspace Floors」と「Building Enclosure: Building Science - Intro Moisture Flow」を参考にしています。資料は一般的な技術原則や実務上の指針を示しており、実際の状態は住宅の構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-to-think-about-damp-crawlspace",
+      "text": "床下空間の湿気を判断するときは、防湿と排水を分けて考える"
+    },
+    {
+      "type": "paragraph",
+      "text": "シートの上に水滴や水たまりがある場合は、まず外部からの液体の水、配管漏水、冷たい表面での結露、シートの下から隙間を通って上がる水蒸気のどれなのかを区別します。シートが連続しているか、継ぎ目が密閉されているか、屋外の地面や排水が水を建物から遠ざけているかは、それぞれ別の、しかし相互に補完する点検項目です。湿度計の数値だけを唯一の指標にすると、実際の水分源を見落とすことがあります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-003-S01",
+        "WHB-MOI-003-S02"
+      ],
+      "text": "この段落の説明は「Crawlspace: Capillary Break at Crawlspace Floors」と「Building Enclosure: Building Science - Intro Moisture Flow」を参考にしています。資料は一般的な技術原則や実務上の指針を示しており、実際の状態は住宅の構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "床下空間に目立つ水たまりがある、木部が長期間湿っている、異臭が繰り返し発生する場合は、現地調査を手配してください。防湿シートの穴を補修したり厚くしたりするだけでは、排水や基礎からの浸水の問題を解決できない場合があります。",
+      "title": "床下空間に目立つ水たまりがある場合"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-003-S01"
+      ],
+      "text": "この段落の説明は「Crawlspace: Capillary Break at Crawlspace Floors」を参考にしています。資料は一般的な技術原則や実務上の指針を示しており、実際の状態は住宅の構造、気候、施工の詳細によって異なります。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-stay-damp-after-dehumidifying",
+    "what-role-does-soil-moisture-play-under-a-slab",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

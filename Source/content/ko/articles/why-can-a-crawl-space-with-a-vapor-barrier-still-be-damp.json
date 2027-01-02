@@ -1,0 +1,184 @@
+{
+  "content_id": "whb-moisture-zh-tw-003",
+  "locale": "ko",
+  "slug": "why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp",
+  "translation_of": "whb-moisture-zh-tw-003",
+  "topic_id": "moisture",
+  "seo_title": "방습막을 설치한 바닥 밑 공간이 여전히 눅눅한 이유는?",
+  "meta_description": "바닥 밑 공간의 방습막은 주로 토양 수증기를 제한합니다. 고인 물, 기초 누수, 이음부의 공기 흐름, 공기가 운반하는 수분, 차가운 표면의 결로까지 모두 막지는 못할 수 있습니다. 방습층의 역할과 한계를 알아봅니다.",
+  "h1": "방습막을 설치한 바닥 밑 공간이 여전히 눅눅한 이유는?",
+  "dek": "방습막이 끊겨 있거나 가장자리 마감이 제대로 되지 않으면 수증기가 막을 우회할 수 있습니다. 액체 상태의 물과 결로도 서로 다른 문제입니다.",
+  "answer_first": "바닥 밑 공간에 방습층을 설치한 뒤에도 습기가 남을 수 있습니다. 방습막은 주로 토양 수분이 위로 이동하는 것을 제한하며, 모든 액체 상태의 물이나 벽 가장자리의 침수, 공기가 운반하는 수분까지 자동으로 처리하지는 않습니다. 막의 이음부, 벽 가장자리, 기둥 밑동, 배관 관통부가 연속적으로 밀봉되지 않으면 수증기가 틈을 우회해 들어올 수 있습니다. 부지 배수가 불량하면 고인 물도 다른 경로로 유입될 수 있습니다.",
+  "claim_ids": [
+    "WHB-MOI-003-C01",
+    "WHB-MOI-003-C02",
+    "WHB-MOI-003-C03",
+    "WHB-MOI-003-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-003-S01",
+    "WHB-MOI-003-S02"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-003-C01",
+      "text": "바닥 밑 공간의 지면 덮개는 토양 수분이 수증기 형태로 공간에 들어오는 것을 줄일 수 있지만, 효과는 자재의 연속성과 주변부 밀봉 상태에 달려 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-003-S01"
+      ],
+      "supports": "인용 자료인 「Crawlspace: Capillary Break at Crawlspace Floors」는 이 주장과 관련된 열·습기 이동 및 주택 구조 원리를 다루며 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "자료는 일반적인 기술 원리와 지침을 제공할 뿐 개별 주택의 현장 검사나 수치 시뮬레이션을 수행한 것은 아닙니다. 실제 결과는 구조, 기후, 법규 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "WHB-MOI-003-C02",
+      "text": "방습막의 이음부, 벽 가장자리, 기둥 밑동 및 배관 관통부는 적절히 겹치고 밀봉해야 합니다. 연속되지 않은 부분으로 수증기가 들어올 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-003-S01"
+      ],
+      "supports": "인용 자료인 「Crawlspace: Capillary Break at Crawlspace Floors」는 이 주장과 관련된 열·습기 이동 및 주택 구조 원리를 다루며 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "자료는 일반적인 기술 원리와 지침을 제공할 뿐 개별 주택의 현장 검사나 수치 시뮬레이션을 수행한 것은 아닙니다. 실제 결과는 구조, 기후, 법규 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "WHB-MOI-003-C03",
+      "text": "바닥 밑 공간의 액체 상태의 물 문제는 지면 경사, 주변 배수 및 관수 관리 등을 함께 적용해 해결해야 합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-003-S01",
+        "WHB-MOI-003-S02"
+      ],
+      "supports": "인용 자료인 「Crawlspace: Capillary Break at Crawlspace Floors」와 「Building Enclosure: Building Science - Intro Moisture Flow」는 이 주장과 관련된 열·습기 이동 및 주택 구조 원리를 다루며 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "자료는 일반적인 기술 원리와 지침을 제공할 뿐 개별 주택의 현장 검사나 수치 시뮬레이션을 수행한 것은 아닙니다. 실제 결과는 구조, 기후, 법규 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "WHB-MOI-003-C04",
+      "text": "건물 내부의 수분은 공기 흐름, 모세관 현상, 수증기 확산 등의 경로로도 이동할 수 있습니다. 방습막이 있다고 해서 모든 수분 이동 경로가 차단된 것은 아닙니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-003-S02"
+      ],
+      "supports": "인용 자료인 「Building Enclosure: Building Science - Intro Moisture Flow」는 이 주장과 관련된 열·습기 이동 및 주택 구조 원리를 다루며 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "자료는 일반적인 기술 원리와 지침을 제공할 뿐 개별 주택의 현장 검사나 수치 시뮬레이션을 수행한 것은 아닙니다. 실제 결과는 구조, 기후, 법규 및 사용 조건에 따라 달라집니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-003-S01",
+      "title": "Crawlspace: Capillary Break at Crawlspace Floors",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/crawlspace-capillary-break-crawlspace-floors",
+      "supports": "지면의 폴리에틸렌 막은 지면을 덮고 이음부를 겹쳐 밀봉하며 배관을 피해 벽과 기둥 주변까지 마감해야 한다고 설명합니다. 액체 상태의 물은 부지 배수로 별도 관리해야 한다고도 명시합니다.",
+      "limitations": "일반적인 시공 원칙을 제공하는 페이지입니다. 자재 두께, 겹침 폭, 고정 방식은 현지 기준과 설계 문서를 따라야 합니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-003-S02",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "supports": "액체 상태의 물, 모세관 현상, 공기에 실려 이동하는 습기, 수증기 확산 등 건물 내부의 수분 이동 메커니즘을 정리합니다.",
+      "limitations": "원리를 설명하는 자료로, 특정 바닥 밑 공간의 구체적인 습기 원인을 이것만으로 판단할 수 없습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "바닥 밑 공간(crawl space)에 방습막을 까는 주된 목적은 토양 수분이 증발해 공간으로 들어오는 양을 줄이는 것입니다. 그러나 방습막이 모든 물을 막는 만능 방수 상자는 아닙니다. 방습막의 기능, 설치 위치, 밀봉 품질에는 한계가 있습니다. 지면 중앙이 멀쩡하게 덮여 있어도 가장자리 이음부나 다른 유입 경로로 습기가 들어와 공간이 계속 눅눅할 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-003-S01",
+        "WHB-MOI-003-S02"
+      ],
+      "text": "이 단락의 설명은 「Crawlspace: Capillary Break at Crawlspace Floors」와 「Building Enclosure: Building Science - Intro Moisture Flow」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-vapor-barrier-does",
+      "text": "방습층은 주로 어떤 종류의 수분을 막을까?"
+    },
+    {
+      "type": "paragraph",
+      "text": "지면 방습막은 주로 토양의 수분이 수증기 형태로 바닥 밑 공간에 올라오는 것을 제한합니다. 시트형 자재를 사용한다면 이음부를 적절히 겹쳐 밀봉하고 벽, 기둥, 배관 주변의 끝단도 제대로 마감해야 합니다. 이러한 세부 사항에 따라 막이 연속적인 제어층을 형성할 수 있는지가 결정됩니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-003-S01"
+      ],
+      "text": "이 단락의 설명은 「Crawlspace: Capillary Break at Crawlspace Floors」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-paths-around-barrier",
+      "text": "방습막 외에 어떤 습기 발생원이 있을까?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**이음부와 관통부:** 막이 찢어졌거나 이음부가 밀봉되지 않았거나 배관 주변에 틈이 있으면 토양 수증기가 덮개층을 우회할 수 있습니다.",
+        "**액체 상태의 물 유입:** 지면에 물이 고이거나 지면 경사가 집 쪽을 향하거나 주변 배수가 부족하면 바닥 가장자리나 기초를 통해 물이 들어올 수 있습니다.",
+        "**다른 수분 이동 경로:** 수분은 공기 흐름이나 자재의 공극을 따라 이동하거나 수증기 형태로 건물 구조를 통과할 수 있습니다. 지면의 방습막 한 장으로 모든 경로를 처리할 수는 없습니다."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-003-S01",
+        "WHB-MOI-003-S02"
+      ],
+      "text": "이 단락의 설명은 「Crawlspace: Capillary Break at Crawlspace Floors」와 「Building Enclosure: Building Science - Intro Moisture Flow」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-to-think-about-damp-crawlspace",
+      "text": "바닥 밑 공간의 습기를 판단할 때는 방습과 배수를 구분해야 한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "막 위에 물방울이나 고인 물이 있다면 먼저 외부에서 액체 상태의 물이 들어오는지, 배관 누수인지, 차가운 표면의 결로인지, 막 아래 수증기가 틈으로 올라오는지 구분해야 합니다. 막이 연속적인지, 이음부가 밀봉되었는지, 실외 지면과 배수가 물을 건물에서 멀리 보내는지는 서로 다르지만 보완적인 점검 항목입니다. 습도계 숫자만 유일한 지표로 삼으면 실제 수분원을 놓칠 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-003-S01",
+        "WHB-MOI-003-S02"
+      ],
+      "text": "이 단락의 설명은 「Crawlspace: Capillary Break at Crawlspace Floors」와 「Building Enclosure: Building Science - Intro Moisture Flow」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "바닥 밑 공간에 물이 뚜렷하게 고여 있거나 목재 부재가 장기간 젖어 있거나 악취가 반복되면 현장 점검을 준비해야 합니다. 방습막의 구멍을 메우거나 두껍게 하는 것만으로는 배수 또는 기초 침수 문제를 해결하지 못할 수 있습니다.",
+      "title": "바닥 밑 공간에 눈에 띄게 물이 고여 있다면"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-003-S01"
+      ],
+      "text": "이 단락의 설명은 「Crawlspace: Capillary Break at Crawlspace Floors」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-stay-damp-after-dehumidifying",
+    "what-role-does-soil-moisture-play-under-a-slab",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}
