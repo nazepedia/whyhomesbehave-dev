@@ -1,0 +1,245 @@
+{
+  "content_id": "whb-zh-what-is-the-dew-point-and-why-does-it-matter-indoors",
+  "translation_of": "whb-zh-what-is-the-dew-point-and-why-does-it-matter-indoors",
+  "slug": "what-is-the-dew-point-and-why-does-it-matter-indoors",
+  "topic_id": "condensation",
+  "claim_ids": [
+    "C02-01",
+    "C02-02",
+    "C02-03",
+    "C02-04"
+  ],
+  "source_ids": [
+    "NWS_DEW",
+    "EPA_MOISTURE",
+    "ASHRAE16"
+  ],
+  "robots": "inherit",
+  "sources": [
+    {
+      "source_id": "NWS_DEW",
+      "title": "Dew Point vs. Humidity",
+      "publisher": "National Weather Service",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "source_type": "government",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "露点の定義、実際の水蒸気量との関係、相対湿度に対する温度の影響を説明しています。",
+      "limitations": "気象現象を中心とした説明であり、建築表面では材料や局所温度も考慮する必要があります。"
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency (U.S. EPA)",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "source_type": "government",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "室内の露点と結露条件を湿り空気線図などで説明し、表面温度との比較を示しています。",
+      "limitations": "建築の設計・施工・維持管理向けの資料であり、例示値をすべての住宅に適用できるわけではありません。"
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment: Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "source_type": "standards_body",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "接触する空気の露点より表面温度が低い場合に表面結露が生じる原理を扱っています。",
+      "limitations": "空調・建築環境に関する専門資料で、一般的な湿度計の操作説明ではありません。"
+    }
+  ],
+  "locale": "ja",
+  "seo_title": "露点とは？室内の結露・湿度・表面温度との関係",
+  "meta_description": "露点は、空気が水蒸気量をほぼ保ったまま冷却され、飽和に達する温度です。窓・壁・配管で結露が起きる条件を理解しましょう。",
+  "h1": "露点とは何か？室内環境で重要な理由",
+  "dek": "露点とは、水蒸気量と気圧がほぼ一定の空気を冷却したとき、相対湿度が100％に達する温度です。室内の表面温度が接している空気の露点を下回ると、水蒸気が表面で凝結することがあります。",
+  "answer_first": "相対湿度は、同じ温度で空気が飽和状態にどれほど近いかを示します。一方、露点は空気中の水蒸気の状態をより直接的に表します。室内の結露を判断する際は、空気の露点と窓・壁・配管などの表面温度を併せて確認します。",
+  "claims": [
+    {
+      "claim_id": "C02-01",
+      "text": "露点とは、水蒸気量と気圧がほぼ一定の条件で、空気を飽和状態にするまで冷却したときの温度です。",
+      "source_ids": [
+        "NWS_DEW"
+      ],
+      "risk_level": "GREEN",
+      "supports": "米国国立気象局は露点の定義と、露点・実際の水蒸気量・相対湿度の関係を説明しています。",
+      "limitations": "気象解説が中心であり、建築表面の結露には材料や局所的な表面温度も関係します。"
+    },
+    {
+      "claim_id": "C02-02",
+      "text": "相対湿度は、実際の水蒸気圧と同じ温度における飽和水蒸気圧の比率です。そのため温度によって変化し、相対湿度だけでは異なる温度の空気に含まれる水蒸気量を比較できない場合があります。",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "国立気象局は露点と水蒸気量および温度の関係を説明し、EPAは室内の露点と結露条件を示しています。",
+      "limitations": "気象資料と建築向け指針は一般原理を示すもので、個々の住宅の固定的な数値を定めるものではありません。"
+    },
+    {
+      "claim_id": "C02-03",
+      "text": "室内表面の温度が、その表面に接する空気の露点を下回ると、表面結露が生じる可能性があります。",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPAの資料は、空気の露点が接触する表面温度を上回る場合に結露が始まる条件を説明しています。",
+      "limitations": "実際の発生状況は局所的な温度や材料条件にも左右されます。"
+    },
+    {
+      "claim_id": "C02-04",
+      "text": "露点は室内空気温度や表面温度と組み合わせることで、窓・冷水管・外壁の局所的な結露条件を判断する助けになります。",
+      "source_ids": [
+        "EPA_MOISTURE",
+        "NWS_DEW"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPAの建築向け資料と国立気象局の露点解説は、露点と表面温度を比較する考え方を支えています。",
+      "limitations": "一般的な判断方法であり、特定住宅の現地測定や漏水調査の代わりにはなりません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-definition",
+      "text": "露点が表すもの"
+    },
+    {
+      "type": "paragraph",
+      "text": "露点は「現在の水蒸気状態にある空気を冷やしたとき、飽和に達する温度」と考えると分かりやすいでしょう。水蒸気を加えたり取り除いたりせずに空気を冷却すると、相対湿度は上昇します。露点に達すると相対湿度はおよそ100％となり、さらに冷却すれば水蒸気の一部が液体の水に変わることがあります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "text": "この節は、米国国立気象局による露点の定義と水蒸気量の説明、および米国環境保護庁による室内結露の解説に基づいています。気象資料は建築表面の局所温度を扱うものではなく、建築向け資料の例示値も個々の住宅にそのまま適用できません。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-vs-rh",
+      "text": "露点と相対湿度の違い"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "指標",
+        "主に示すもの",
+        "影響する要因"
+      ],
+      "rows": [
+        [
+          "露点",
+          "現在の水蒸気状態で空気が飽和する温度",
+          "水蒸気量が変わると変化します。水蒸気量が一定なら、単なる加熱・冷却だけでは基本的に変わりません。"
+        ],
+        [
+          "相対湿度",
+          "現在の水蒸気圧と同じ温度での飽和水蒸気圧との割合",
+          "水蒸気量と空気温度の両方に左右されます。"
+        ]
+      ],
+      "caption": "相対湿度と露点が示す空気の状態"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "text": "この節は、米国国立気象局と米国環境保護庁の資料に基づいています。相対湿度は温度に左右されるため、異なる温度の空気を比較する際は露点なども確認する必要があります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "例えば、水蒸気を加えずに同じ空気を暖めると、相対湿度は通常低下しますが、露点はほぼ変わりません。反対に、相対湿度が同じ二つの部屋でも、空気温度が異なれば水蒸気の状態や露点が異なることがあります。そのため、湿度の百分率だけを見ると温度条件を見落とすおそれがあります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW"
+      ],
+      "text": "この説明は、米国国立気象局による露点と相対湿度の関係の解説に基づいています。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-and-condensation",
+      "text": "露点を結露の判断にどう使うか"
+    },
+    {
+      "type": "paragraph",
+      "text": "室内空気の露点を、窓ガラス・外壁・金属配管などの表面温度と比較すると、結露の可能性を理解しやすくなります。表面温度が接触する空気の露点を下回れば表面結露の条件が成立します。一方、表面温度が露点より高くても、漏水・毛細管吸水など別の水分経路が存在する可能性はあります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ],
+      "text": "この節は、EPAの室内結露に関する説明を参照しています。露点と表面温度の比較は結露条件を理解するための一般原理であり、住宅ごとの現地調査に代わるものではありません。"
+    },
+    {
+      "type": "list",
+      "style": "ordered",
+      "items": [
+        "朝に窓に水滴が見られた場合は、室温・相対湿度・ガラス室内側の表面温度を併せて記録します。",
+        "金属製の冷水管に水滴が付く場合は、管の表面温度と周囲の空気の露点を比較し、断熱材が途切れていないか確認します。",
+        "壁が継続的に湿っている場合は、結露の可能性だけでなく、配管漏水や外部からの水分侵入も調べます。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ],
+      "text": "この節は、EPAおよびASHRAEの結露に関する技術資料を参考にしています。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "露点だけで結露の原因を特定することはできません",
+      "text": "露点の比較は、空気と表面の間に結露条件があるかを示しますが、水分が必ず結露によって生じたと証明するものではありません。実際の建物では、雨水・配管・地面からの水分や材料内部の含水も確認する必要があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE"
+      ],
+      "text": "この注意点は、EPAの建築における水分管理指針を踏まえています。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "practical-summary",
+      "text": "実際の確認方法"
+    },
+    {
+      "type": "paragraph",
+      "text": "室内空気の水蒸気状態を把握するには、露点と相対湿度を併せて確認します。特定の場所で結露が起きる可能性を判断するには、露点とその場所の表面温度を比較します。この方法は、湿度の百分率だけを見るよりも、窓・壁の隅・冷水管に水滴が生じる現象を理解するうえで役立ちます。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ],
+      "text": "このまとめは、米国国立気象局、ASHRAE、米国環境保護庁の資料に基づく一般原理です。実際の住宅では構造・気候・現場測定を踏まえて判断してください。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-relationship-between-relative-humidity-and-condensation-risk",
+    "what-happens-when-warm-moist-air-hits-a-cold-surface",
+    "why-can-a-glass-door-to-an-unheated-space-sweat"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ]
+}

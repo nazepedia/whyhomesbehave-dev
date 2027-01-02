@@ -1,0 +1,245 @@
+{
+  "content_id": "whb-zh-what-is-the-dew-point-and-why-does-it-matter-indoors",
+  "translation_of": "whb-zh-what-is-the-dew-point-and-why-does-it-matter-indoors",
+  "slug": "what-is-the-dew-point-and-why-does-it-matter-indoors",
+  "topic_id": "condensation",
+  "claim_ids": [
+    "C02-01",
+    "C02-02",
+    "C02-03",
+    "C02-04"
+  ],
+  "source_ids": [
+    "NWS_DEW",
+    "EPA_MOISTURE",
+    "ASHRAE16"
+  ],
+  "robots": "inherit",
+  "sources": [
+    {
+      "source_id": "NWS_DEW",
+      "title": "Dew Point vs. Humidity",
+      "publisher": "National Weather Service",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "source_type": "government",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "이슬점의 정의, 실제 수증기량과의 관계, 상대습도에 대한 온도의 영향을 설명합니다.",
+      "limitations": "기상 현상을 중심으로 한 설명으로 건축 표면에서는 재료와 국부 온도도 고려해야 합니다."
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency (U.S. EPA)",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "source_type": "government",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "실내 이슬점과 결로 조건을 습공기선도 등을 통해 설명하고 표면 온도와의 비교를 제시합니다.",
+      "limitations": "건축 설계·시공·유지관리를 위한 자료이며 예시 수치를 모든 주택에 그대로 적용할 수 없습니다."
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment: Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "source_type": "standards_body",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "접촉하는 공기의 이슬점보다 표면 온도가 낮을 때 표면 결로가 발생하는 원리를 다룹니다.",
+      "limitations": "공조 및 건축 환경에 관한 전문 자료로 일반 가정용 습도계의 사용 설명서는 아닙니다."
+    }
+  ],
+  "locale": "ko",
+  "seo_title": "이슬점이란? 실내 결로·습도·표면 온도의 관계",
+  "meta_description": "이슬점은 공기가 수증기량을 거의 유지한 채 냉각되어 포화되는 온도입니다. 창문·벽·배관에 결로가 생기는 조건을 알아봅니다.",
+  "h1": "이슬점이란 무엇이며 실내에서 왜 중요할까요?",
+  "dek": "이슬점은 수증기량과 기압이 거의 일정한 공기를 냉각했을 때 상대습도가 100%에 도달하는 온도입니다. 실내 표면 온도가 접촉하는 공기의 이슬점보다 낮으면 수증기가 표면에 응결할 수 있습니다.",
+  "answer_first": "상대습도는 같은 온도에서 공기가 포화 상태에 얼마나 가까운지를 나타냅니다. 이슬점은 공기 중 수증기 상태를 보다 직접적으로 보여 줍니다. 실내 결로를 판단할 때는 공기의 이슬점과 창문·벽·배관의 표면 온도를 함께 확인해야 합니다.",
+  "claims": [
+    {
+      "claim_id": "C02-01",
+      "text": "이슬점은 수증기량과 기압이 거의 일정한 조건에서 공기를 포화 상태에 이르게 할 때까지 냉각한 온도입니다.",
+      "source_ids": [
+        "NWS_DEW"
+      ],
+      "risk_level": "GREEN",
+      "supports": "미국 국립기상청 자료는 이슬점의 정의와 실제 수증기량 및 상대습도와의 관계를 설명합니다.",
+      "limitations": "기상 설명이 중심이므로 건축 표면의 결로를 판단할 때는 재료와 국부 표면 온도도 고려해야 합니다."
+    },
+    {
+      "claim_id": "C02-02",
+      "text": "상대습도는 실제 수증기압을 같은 온도에서의 포화 수증기압과 비교한 비율입니다. 따라서 온도에 따라 달라지며, 상대습도만으로 온도가 다른 공기의 실제 수증기량을 비교하기 어려울 수 있습니다.",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "국립기상청은 이슬점·수증기량·온도의 관계를 설명하고, EPA는 실내 이슬점과 결로 조건을 안내합니다.",
+      "limitations": "기상 자료와 건축 지침은 일반 원리를 제공하며 모든 주택에 적용되는 고정 수치를 정하지 않습니다."
+    },
+    {
+      "claim_id": "C02-03",
+      "text": "실내 표면 온도가 그 표면에 접한 공기의 이슬점보다 낮으면 표면 결로가 발생할 수 있습니다.",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPA 자료는 공기의 이슬점이 접촉 표면 온도보다 높을 때 결로가 시작될 수 있음을 설명합니다.",
+      "limitations": "실제 발생 여부는 국부 온도와 재료 조건에도 영향을 받습니다."
+    },
+    {
+      "claim_id": "C02-04",
+      "text": "이슬점을 실내 공기 온도 및 표면 온도와 함께 확인하면 창문·차가운 배관·외벽 일부의 결로 조건을 판단하는 데 도움이 됩니다.",
+      "source_ids": [
+        "EPA_MOISTURE",
+        "NWS_DEW"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPA의 건축 수분 관리 자료와 국립기상청의 이슬점 설명은 이슬점과 표면 온도를 비교하는 접근을 뒷받침합니다.",
+      "limitations": "일반적인 판단 방법이며 특정 주택의 현장 측정이나 누수 조사를 대신하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-definition",
+      "text": "이슬점이 의미하는 것"
+    },
+    {
+      "type": "paragraph",
+      "text": "이슬점은 현재 수증기 상태의 공기를 냉각했을 때 포화에 도달하는 온도라고 이해하면 쉽습니다. 수증기를 더하거나 빼지 않고 공기를 냉각하면 상대습도는 높아집니다. 이슬점에 도달하면 상대습도는 약 100%가 되며, 더 냉각하면 일부 수증기가 액체 물로 응결할 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "text": "이 절은 미국 국립기상청의 이슬점 정의와 수증기량 설명, 미국 환경보호청의 실내 결로 안내를 참고합니다. 기상 자료는 건축 표면의 국부 온도를 다루지 않으며, 건축 지침의 예시 수치도 개별 주택에 그대로 적용할 수 없습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-vs-rh",
+      "text": "이슬점과 상대습도의 차이"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "지표",
+        "주로 나타내는 것",
+        "영향을 주는 요인"
+      ],
+      "rows": [
+        [
+          "이슬점",
+          "현재 수증기 상태에서 공기가 포화되는 온도",
+          "수증기량이 변하면 달라집니다. 수증기량이 일정하다면 단순한 가열·냉각만으로는 기본적으로 변하지 않습니다."
+        ],
+        [
+          "상대습도",
+          "현재 수증기압과 같은 온도에서의 포화 수증기압의 비율",
+          "수증기량과 공기 온도 모두 영향을 줍니다."
+        ]
+      ],
+      "caption": "상대습도와 이슬점이 나타내는 공기 상태"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "text": "이 절은 미국 국립기상청과 미국 환경보호청 자료를 참고합니다. 상대습도는 온도에 영향을 받으므로 온도가 다른 공기를 비교할 때는 이슬점 등도 함께 확인해야 합니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "예를 들어 수증기를 더하지 않고 같은 공기를 데우면 상대습도는 보통 낮아지지만 이슬점은 거의 변하지 않습니다. 반대로 상대습도가 같은 두 방이라도 공기 온도가 다르면 실제 수증기 상태와 이슬점이 다를 수 있습니다. 따라서 습도 백분율만 보면 온도 조건을 놓칠 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW"
+      ],
+      "text": "이 설명은 미국 국립기상청의 이슬점과 상대습도 관계에 관한 자료를 참고합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-and-condensation",
+      "text": "이슬점으로 결로를 판단하는 방법"
+    },
+    {
+      "type": "paragraph",
+      "text": "실내 공기의 이슬점을 창유리·외벽·금속 배관 등의 표면 온도와 비교하면 결로 가능성을 이해하기 쉽습니다. 표면 온도가 접촉하는 공기의 이슬점보다 낮으면 표면 결로 조건이 성립합니다. 반면 표면 온도가 이슬점보다 높더라도 누수나 모세관 흡수 등 다른 수분 경로가 있을 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ],
+      "text": "이 절은 EPA의 실내 결로 설명을 참고합니다. 이슬점과 표면 온도의 비교는 결로 조건을 이해하는 일반 원리이며 개별 주택의 현장 조사를 대신하지 않습니다."
+    },
+    {
+      "type": "list",
+      "style": "ordered",
+      "items": [
+        "아침에 창문에 물방울이 보이면 실내 온도·상대습도·유리 안쪽 표면 온도를 함께 기록합니다.",
+        "금속 냉수관 바깥에 물방울이 맺히면 배관 표면 온도와 주변 공기의 이슬점을 비교하고 단열재가 끊기지 않았는지 확인합니다.",
+        "벽이 계속 축축하다면 결로 가능성뿐 아니라 배관 누수나 외부 수분 유입도 점검합니다."
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ],
+      "text": "이 절은 EPA와 ASHRAE의 결로 관련 기술 자료를 참고합니다."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "이슬점만으로 결로 원인을 확정할 수는 없습니다",
+      "text": "이슬점 비교는 공기와 표면 사이에 결로 조건이 있는지를 보여 주지만, 수분이 반드시 결로 때문에 생겼음을 입증하지는 않습니다. 실제 건물에서는 빗물·배관·지면의 수분과 재료 내부의 함수 상태도 확인해야 합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE"
+      ],
+      "text": "이 주의사항은 EPA의 건축 수분 관리 지침을 바탕으로 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "practical-summary",
+      "text": "실제로 확인하는 방법"
+    },
+    {
+      "type": "paragraph",
+      "text": "실내 공기의 수증기 상태를 파악하려면 이슬점과 상대습도를 함께 확인합니다. 특정 표면에서 결로가 생길 가능성을 판단하려면 이슬점과 해당 위치의 표면 온도를 비교합니다. 이 방법은 습도 백분율만 보는 것보다 창문·벽 모서리·차가운 배관에 물방울이 생기는 현상을 더 잘 설명합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ],
+      "text": "이 요약은 미국 국립기상청, ASHRAE, 미국 환경보호청 자료에 근거한 일반 원리입니다. 실제 주택은 구조·기후·현장 측정을 바탕으로 판단해야 합니다."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-relationship-between-relative-humidity-and-condensation-risk",
+    "what-happens-when-warm-moist-air-hits-a-cold-surface",
+    "why-can-a-glass-door-to-an-unheated-space-sweat"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ]
+}
