@@ -1,0 +1,244 @@
+{
+  "robots": "inherit",
+  "seo_title": "住宅における外気取入口の役割とは？｜住宅現象研究室",
+  "meta_description": "外気取入口は、換気システムが屋外の空気を住宅へ取り込むための経路です。位置、ろ過、排気とのバランスが室内空気質に影響します。",
+  "h1": "住宅に外気取入口が必要なのはなぜ？",
+  "dek": "住宅内の空気を排出するだけでは、安定した換気にはなりません。外気取入口は、排気で失われた空気を計画的に補う経路になります。",
+  "answer_first": "外気取入口は、換気システムが屋外の空気を住宅へ取り込むための開口部またはダクトです。計画された給気は、排気ファンが空気を外へ出すときに補給空気を確保し、意図しない隙間から空気を引き込むことを減らす助けになります。ただし、外気の質、取入口の位置、ろ過、排気との風量バランスを考慮する必要があります。",
+  "claim_ids": [
+    "C6-01",
+    "C6-02",
+    "C6-03"
+  ],
+  "source_ids": [
+    "S-FRESH-EPA-ENTER",
+    "S-FRESH-EPA-REMODEL"
+  ],
+  "claims": [
+    {
+      "claim_id": "C6-01",
+      "text": "外気取入口は屋外の空気を住宅へ導き、機械換気や排気ファンと組み合わせて補給空気を確保する経路です。",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPAの住宅換気資料は、屋外空気の導入経路と機械換気の役割を説明しています。",
+      "limitations": "すべての住宅に独立した外気取入口があるわけではなく、既存住宅では自然漏気や別の給気方式が使われる場合があります。"
+    },
+    {
+      "claim_id": "C6-02",
+      "text": "外気取入口の位置は、車庫、排気口、煙突、廃棄物置場などの汚染源から離し、屋外空気の質を考慮する必要があります。",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER",
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPAの改修時室内環境ガイドは、外気取入口の位置と屋外汚染源の関係を扱っています。",
+      "limitations": "安全な離隔距離は設備、規則、地域条件によって異なります。"
+    },
+    {
+      "claim_id": "C6-03",
+      "text": "給気と排気の量が適切に計画されていないと、住宅内の圧力差や予期しない空気の流れが生じる可能性があります。",
+      "source_ids": [
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "EPAの換気資料は、補給空気と排気の関係を説明しています。",
+      "limitations": "個別住宅の必要風量や圧力を計算したものではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-FRESH-EPA-ENTER",
+      "title": "How does outdoor air enter a building?",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/how-does-outdoor-air-enter-building",
+      "supports": "外気が建物へ入る経路、機械換気、排気ファンと給気の役割を説明しています。",
+      "limitations": "一般向け換気ガイドであり、個別住宅の換気量を計算していません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-FRESH-EPA-REMODEL",
+      "title": "Addressing Indoor Environmental Concerns During Remodeling",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/addressing-indoor-environmental-concerns-during-remodeling",
+      "supports": "改修時に外気取入口の場所を確認し、車庫や排気などの汚染源の近くから空気を取り込まないようにする考え方を示しています。",
+      "limitations": "改修時の室内環境ガイドであり、あらゆる敷地に共通する距離の数値を指定していません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "外気取入口は、屋外の空気を計画的に住宅へ入れるための経路です。排気ファンが空気を外へ出す場合、同じ量の空気がどこかから補われなければなりません。専用の給気経路を設けると、空気が予期しない隙間から入ることを減らす助けになります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER",
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "外気取入口は排気の反対側にある給気経路"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "outdoor-air-entry-paths",
+      "text": "浴室やキッチンの排気ファンは室内空気を屋外へ送ります。外気取入口や計画された給気経路がなければ、空気は窓枠、ドア、配線貫通部などの隙間から入る場合があります。どこから空気が入るかは住宅の気密性や圧力差によって変わります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "取入口の位置は外気の質に影響する"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER",
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "給気口が車庫の排気、煙突、屋外のごみ置場、調理排気の近くにあると、望ましくない空気を室内へ取り込む可能性があります。外気を取り込む場所は、屋外の汚染源や建物周辺の状況を考慮して決める必要があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "role-of-fresh-air-intake",
+      "text": "新風進氣口扮演什麼角色？",
+      "caption": "外気取入口を評価するときの確認点",
+      "headers": [
+        "項目",
+        "確認すること",
+        "注意点"
+      ],
+      "rows": [
+        [
+          "位置",
+          "車庫、排気口、煙突、ごみ置場からの距離",
+          "安全な距離は地域規則や設備条件で異なる"
+        ],
+        [
+          "空気の流れ",
+          "給気が居室へ届き、排気とバランスしているか",
+          "ファンの運転で負圧が生じる場合がある"
+        ],
+        [
+          "ろ過・保守",
+          "フィルターの有無、清掃、交換",
+          "すべての取入口に同じろ過装置があるわけではない"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "外気取入口は、換気設備の一部として設計される必要があります。開口部を追加するだけで十分な換気や空気質が保証されるわけではありません。外気の質、給排気のバランス、フィルター、ダクトの清掃を合わせて確認します。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "items": [
+        "取入口が車庫や排気口の近くにないか確認します。",
+        "フィルターがある場合は、説明書に沿って清掃・交換します。",
+        "給気と排気が同時に運転したとき、ドアが開きにくくなるなどの圧力変化がないか観察します。",
+        "換気設備を変更する場合は、必要風量と地域の規則を確認します。"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "住宅全体の換気性能は、給気量、排気量、気密性、ダクト経路、フィルター、屋外空気の質によって変わります。取入口の存在だけをもって、適切な室内空気質が確保されていると判断しないでください。",
+      "title": "外気取入口の場所だけで換気性能は決まりません"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "本段「新風的價值在於更新室內空氣，稀釋部分室內污染物，並配合排風把」的說明參照 Addressing Indoor Environmental Concerns During Remodeling；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-intake-is-not-universal",
+      "text": "為什麼不是每棟房子都有新風進氣口？"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 指出，多數住宅的供暖與冷房設備並不會自動機械引入新鮮室外空氣。傳統系統可能主要循環室內空氣，住宅的換氣則依賴開窗、縫隙滲透或局部排風。當房屋經過氣密改善後，原本依賴縫隙的空氣交換可能減少，因此需要重新檢查通風是否足夠。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER",
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "本段「EPA 指出，多數住宅的供暖與冷房設備並不會自動機械引入新鮮」的說明參照 How does outdoor air enter a building?、Addressing Indoor Environmental Concerns During Remodeling；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "list",
+      "items": [
+        "確認設備是否真的有室外空氣管路與進氣閥，而非只看到室內回風口。",
+        "了解進氣是否經過濾，以及濾網和風口是否依設計維護。",
+        "確認浴室、廚房等局部排風是否排到室外，並考慮補風路徑。",
+        "氣密改善、換窗或裝修後，重新評估通風量與室內空氣品質。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "本段「EPA 指出，多數住宅的供暖與冷房設備並不會自動機械引入新鮮」的說明參照 Addressing Indoor Environmental Concerns During Remodeling；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "不要自行把室外進氣管接到任意回風位置，或封住既有進氣口。不同 HVAC 系統對風量、壓力與過濾的要求不同，改動前應由合格 HVAC 專業人員確認。",
+      "title": "不要自行把室外進氣管接到任意回風位置"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER",
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "本段「EPA 指出，多數住宅的供暖與冷房設備並不會自動機械引入新鮮」的說明參照 How does outdoor air enter a building?、Addressing Indoor Environmental Concerns During Remodeling；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-fresh-air",
+      "text": "重點整理"
+    },
+    {
+      "type": "paragraph",
+      "text": "新風進氣口讓室外空氣以機械方式進入住宅或 HVAC 系統，是整體通風策略的一部分。它與回風、排風、過濾及濕度控制共同運作；判斷住宅是否有足夠新風，不能只看是否裝有中央空調。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER",
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "本段「新風進氣口讓室外空氣以機械方式進入住宅或 HVAC 系統，是」的說明參照 How does outdoor air enter a building?、Addressing Indoor Environmental Concerns During Remodeling；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    }
+  ],
+  "related_articles": [
+    "how-does-a-decentralized-ventilation-system-work",
+    "what-is-the-combined-effect-of-air-sealing-and-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "what-is-the-role-of-a-fresh-air-intake-in-a-house",
+  "locale": "ja",
+  "slug": "what-is-the-role-of-a-fresh-air-intake-in-a-house",
+  "translation_of": "what-is-the-role-of-a-fresh-air-intake-in-a-house",
+  "topic_id": "heat-airflow",
+  "risk_level": "YELLOW"
+}
