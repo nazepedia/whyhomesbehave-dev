@@ -1,0 +1,263 @@
+{
+  "robots": "inherit",
+  "seo_title": "軒裏換気口は屋根裏換気でどんな役割を果たす？｜住宅現象研究室",
+  "meta_description": "軒裏換気口は屋根裏換気の低い位置にある給気口です。棟換気口や高所の排気口と組み合わせ、連続した空気の流れをつくります。",
+  "h1": "軒裏換気口は屋根裏換気でなぜ重要なのか？",
+  "dek": "軒裏換気口は屋根裏の低い位置から外気を取り込みます。棟や高所の排気口と組み合わせることで、屋根裏を通る換気経路を形成します。",
+  "answer_first": "軒裏換気口は通気屋根裏の低い位置にある給気口です。外気は軒先から入り、屋根裏の空間を通って棟換気口や高所の排気口から出ます。この経路は屋根裏の熱や湿気を排出する助けになりますが、天井面の気密処理や断熱材の配置を代替するものではありません。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "軒裏換気口は屋根裏換気システムの給気側にあたり、低い位置から外気を取り込みます。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ENERGY STARとBuilding Americaの屋根裏ガイドは、軒裏給気と棟・高所排気を組み合わせた通気経路を説明しています。",
+      "limitations": "すべての屋根裏が軒裏換気方式を採用するわけではありません。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "給気と高所排気が連続していれば、屋根裏を通る空気の流れが熱や水分の排出を助けます。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOEとENERGY STARの資料は、屋根裏換気の目的と通気経路を説明しています。",
+      "limitations": "実際の換気量は開口面積、風、浮力、通気路の障害物によって異なります。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "軒裏換気口は断熱材やバッフルで塞がれないようにし、天井面の気密層とは別の経路として維持する必要があります。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "Building Americaのガイドは、バッフルで軒先の通気路を確保し、断熱材で吸気経路を塞がないよう説明しています。",
+      "limitations": "通気屋根裏の説明であり、非通気屋根裏の設計へそのまま適用できません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Wind Dams",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/wind-dams",
+      "source_type": "Government technical resource",
+      "supports": "通気屋根裏の軒裏給気口と棟・高所排気の関係、屋根裏換気の一般的な目的を説明しています。",
+      "limitations": "一般向けの屋根裏換気資料であり、個別屋根の必要換気面積を算定しません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "source_type": "Government technical resource",
+      "supports": "屋根裏の通気路、軒先バッフル、断熱材と給気経路の分離を説明しています。",
+      "limitations": "通気屋根裏向けの施工ガイドであり、すべての屋根形式に適用するものではありません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "ETW: Building Profile: New - Albuquerque",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/profiles/etw-hot-dry-mixed-dry-climate-profile-albuquerque",
+      "source_type": "Building-science technical resource",
+      "supports": "屋根裏換気により熱や水分を排出する考え方を説明しています。",
+      "limitations": "住宅向けの一般ガイドで、個別屋根の風量や圧力を測定していません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "軒裏換気口は、通気屋根裏に外気を取り込む低い位置の開口部です。屋根の高い位置にある棟換気口や排気口と組み合わせることで、屋根裏を通る空気の経路をつくります。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "低い位置から給気し、高い位置から排気する"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "low-intake-high-exhaust",
+      "text": "外気は軒裏換気口から入り、屋根裏を通って棟換気口や高所の排気口へ向かいます。風や温度差による浮力がこの流れを助ける場合があります。給気口と排気口の両方が確保されていなければ、期待する空気の流れはできません。"
+    },
+    {
+      "type": "paragraph",
+      "text": "當低位進氣與高位排氣互相配合時，風力與溫差可能促進閣樓空氣交換，協助管理屋頂下方的熱與水氣。若只有屋簷進氣卻缺乏適當出口，或高位出口與進氣配置不協調，空氣流動未必會依預期通過整個屋頂空間。",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ],
+      "caption": "軒裏換気口の役割と関連する部材",
+      "headers": [
+        "部材",
+        "役割",
+        "確認点"
+      ],
+      "rows": [
+        [
+          "軒裏換気口",
+          "低い位置から外気を取り入れる",
+          "塗装、網、汚れで塞がれていないか"
+        ],
+        [
+          "バッフル",
+          "断熱材が軒先の通気路を塞がないようにする",
+          "通気路が屋根面まで連続しているか"
+        ],
+        [
+          "棟・高所排気口",
+          "屋根裏の空気を高い位置から排出する",
+          "排気口が閉塞していないか"
+        ],
+        [
+          "天井の気密層",
+          "室内の暖かく湿った空気が屋根裏へ漏れるのを抑える",
+          "点検口、照明、配線貫通部の隙間"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S03",
+        "S01",
+        "S02"
+      ],
+      "text": "軒裏換気口があっても、天井面から暖かく湿った室内空気が漏れ続けると屋根裏の湿気問題が起こる場合があります。屋根裏換気と天井の気密処理は、別々の役割を持つため両方が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-baffles-matter",
+      "text": "断熱材が軒先の給気経路を塞がないようにする"
+    },
+    {
+      "type": "paragraph",
+      "text": "屋根裏の断熱材が軒裏換気口の上に押し込まれると、外気が屋根裏へ流れにくくなります。バッフルは断熱材と屋根板の間に通気路を保つために使われます。換気口を追加しても、その先の通路が塞がれていれば十分な換気になりません。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "items": [
+        "軒裏換気口に塗料、ほこり、巣、断熱材が詰まっていないか確認します。",
+        "断熱材が軒先のバッフルを押しつぶしていないか確認します。",
+        "棟換気口や高所の排気口が塞がれていないか確認します。",
+        "天井の点検口や照明器具、配線貫通部の気密も確認します。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ventilation-is-a-system",
+      "text": "通風口不是越多越好"
+    },
+    {
+      "type": "paragraph",
+      "text": "夏の熱気や冬の冷えを理由に軒裏換気口を塞ぐと、設計された通気経路が失われる可能性があります。屋根裏の方式が通気型か非通気型かを確認し、屋根全体の熱・湿気制御を評価せずに換気口を塞がないでください。",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "title": "軒裏換気口を塞ぐだけで屋根裏の問題は解決しません"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "list",
+      "items": [
+        "確認屋簷進氣口沒有被保溫材、灰塵、昆蟲巢或施工材料遮住。",
+        "確認每個需要通風的椽間空腔有連續氣流通道，並設置合適導流板。",
+        "檢查高位排氣口是否與低位進氣口配套，而不是只增加單一位置的開口。",
+        "先辨認屋頂屬於通風式或非通風式構造，再決定是否需要新增開口。"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "屋簷通風口的角色是提供設計好的進氣路徑，不是單獨保證閣樓乾燥。屋頂漏水、天花板空氣滲漏及室內排氣管錯接等問題，仍須分別處理。",
+      "title": "通風不能取代其他防潮措施",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-bathroom-fan-that-vents-into-the-attic-cause-problems",
+    "why-can-a-closed-crawl-space-still-have-moisture-issues"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "WHB-ZHTW-009-008",
+  "locale": "ja",
+  "slug": "what-is-the-role-of-soffit-vents-in-attic-ventilation",
+  "translation_of": "WHB-ZHTW-009-008",
+  "topic_id": "heat-airflow"
+}

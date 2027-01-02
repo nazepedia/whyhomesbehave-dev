@@ -1,0 +1,345 @@
+{
+  "robots": "inherit",
+  "seo_title": "다층 주택의 굴뚝 효과란? 상하층 공기 이동과 압력 차｜주택 현상 연구실",
+  "meta_description": "굴뚝 효과는 실내외 온도 차로 따뜻한 공기가 상승하고 건물 상부로 나가며 하부로 공기가 들어오는 압력 차를 만듭니다.",
+  "h1": "다층 주택의 굴뚝 효과란 무엇일까?",
+  "dek": "난방철에는 따뜻한 실내 공기가 위층으로 올라가 상부 틈으로 빠져나가고 차가운 외기는 낮은 위치에서 들어오기 쉽습니다. 건물이 높고 온도 차가 클수록 흐름이 강해질 수 있습니다.",
+  "answer_first": "굴뚝 효과는 건물 안팎의 온도 차로 공기 밀도가 달라지면서 건물 높이 방향으로 압력 차가 생기는 현상입니다. 겨울에는 따뜻한 공기가 상승해 위쪽으로 빠져나가고 낮은 위치에서 외기가 들어오는 경향이 있습니다. 여름에는 흐름이 약해지거나 조건에 따라 방향이 반대가 될 수 있습니다. 다층 주택에서는 계단실, 엘리베이터 샤프트, 배관·배선 수직 통로가 층간 공기 경로가 될 수 있습니다.",
+  "claim_ids": [
+    "clm-b06-06-01",
+    "clm-b06-06-02",
+    "clm-b06-06-03",
+    "clm-b06-06-04",
+    "clm-b06-06-05"
+  ],
+  "source_ids": [
+    "src-ashrae-fundamentals",
+    "src-nrcan-keeping-heat-in",
+    "src-nist-airflow",
+    "src-doe-energysaver-air-sealing",
+    "src-bsc-pressures-airflow",
+    "src-epa-iaq"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-06-01",
+      "statement": "煙囪效應是由室內外空氣密度（溫度）差異與建築垂直高度共同產生的浮力壓差；溫差越大、室內垂直連通高度越高，潛在驅動壓差就越大。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-nrcan-keeping-heat-in"
+      ],
+      "text": "굴뚝 효과는 실내외 온도 차에 따른 공기 밀도 차이가 건물 높이 방향으로 압력 차를 만드는 현상입니다.",
+      "supports": "ASHRAE와 Building Science Corporation 자료는 온도 차, 건물 높이, 상하 방향 공기 이동의 관계를 설명합니다.",
+      "limitations": "바람 압력, 기계 환기, 건물의 누기 분포도 압력에 영향을 줍니다."
+    },
+    {
+      "claim_id": "clm-b06-06-02",
+      "statement": "在正向（冬季供暖）煙囪效應下，建築高處通常相對室外呈正壓並排出暖空氣（exfiltration），低處相對呈負壓並吸入冷空氣（infiltration），兩者之間存在室內外壓差接近零的「中性壓力面」（neutral pressure plane）。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-nrcan-keeping-heat-in",
+        "src-ashrae-fundamentals",
+        "src-nist-airflow"
+      ],
+      "text": "겨울철 난방 시 따뜻한 실내 공기는 위로 올라가 상부로 나가고 외기는 낮은 위치에서 들어오는 경향이 있습니다.",
+      "supports": "NRCan과 BSC는 난방철 굴뚝 효과에 따른 공기 흐름을 설명합니다.",
+      "limitations": "개별 주택에서 항상 같은 양과 위치로 누기가 발생한다는 뜻은 아닙니다."
+    },
+    {
+      "claim_id": "clm-b06-06-03",
+      "statement": "當室內比室外涼爽時（如夏季開冷氣），會發生方向相反的「反向煙囪效應」：高層相對負壓而可能吸入室外濕熱空氣，低層相對正壓並向外滲出冷空氣；其強弱通常視室內外溫差而異，在溫差較小時比嚴寒冬季緩和。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-bsc-pressures-airflow"
+      ],
+      "text": "건물이 높고 실내외 온도 차가 클수록 굴뚝 효과에 따른 압력 차가 강해질 수 있습니다.",
+      "supports": "NIST 건물 기류 자료와 ASHRAE 원리 설명이 이 관계를 뒷받침합니다.",
+      "limitations": "실제 압력은 바람, 개구부, 기밀성, 환기 설비에도 영향을 받습니다."
+    },
+    {
+      "claim_id": "clm-b06-06-04",
+      "statement": "樓梯間、管道間、電梯井、閣樓檢修口與樓板穿孔會放大垂直連通性，並與外部風壓及排氣扇疊加；因此僅靠修補單一窗縫未必能明顯消除全屋的煙囪滲風。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in",
+        "src-nist-airflow"
+      ],
+      "text": "계단실, 엘리베이터 샤프트, 배관·배선 수직 통로는 층을 연결하는 공기 이동 경로가 될 수 있습니다.",
+      "supports": "BSC와 DOE 기밀 시공 자료는 수직 공기 경로와 관통부 밀봉을 다룹니다.",
+      "limitations": "모든 수직 통로가 같은 정도의 누기 경로가 되는 것은 아닙니다."
+    },
+    {
+      "claim_id": "clm-b06-06-05",
+      "statement": "煙囪效應可能將溫暖潮濕的室內空氣推入寒冷的屋頂或閣樓構造而造成冷凝與黴菌風險；同時在低層形成的負壓若與抽油煙機或排氣扇疊加，可能干擾開放式／大氣式燃燒設備（如某些瓦斯熱水器或壁爐）的排煙，產生一氧化碳回煙倒灌風險。",
+      "risk_level": "RED",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-nrcan-keeping-heat-in",
+        "src-bsc-pressures-airflow"
+      ],
+      "text": "기밀 시공은 통제되지 않는 공기 이동을 줄이는 데 도움이 되지만 계획 환기와 연소기기 안전도 함께 고려해야 합니다.",
+      "supports": "DOE와 EPA 자료는 기밀 개선, 환기, 보충 공기, 연소기기 역류 위험의 관계를 설명합니다.",
+      "limitations": "기밀 시공만으로 주택 환기 설계나 연소 안전을 확보할 수는 없습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "supports": "굴뚝 효과의 기본 원리, 건물 높이, 온도 차, 상하 방향 압력 차를 설명합니다.",
+      "limitations": "공기역학과 건축 환경의 일반 원리이며 개별 주택의 압력 측정 결과는 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-nrcan-keeping-heat-in",
+      "title": "Keeping the Heat In — Air Leakage and Stack Effect",
+      "organization": "加拿大自然資源部（Natural Resources Canada, NRCan）",
+      "source_type": "government",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html",
+      "supports": "난방철 건물에서 상부 배기와 하부 급기가 일어나는 경향을 설명합니다.",
+      "limitations": "주택 일반 안내이며 특정 건물의 기류 분포를 측정하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Natural Resources Canada (NRCan)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-nist-airflow",
+      "title": "A Tool for Modeling Airflow & Contaminant Transport",
+      "organization": "美國國家標準與技術研究院（National Institute of Standards and Technology, NIST）",
+      "source_type": "government",
+      "url": "https://www.nist.gov/publications/tool-modeling-airflow-contaminant-transport",
+      "supports": "건물 기류와 압력을 평가하기 위한 공학적 틀을 제공합니다.",
+      "limitations": "모델과 계산법에는 전제 조건이 있으며 개별 건물의 현장 시험을 대신하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "published_at": "2001-03-01"
+    },
+    {
+      "source_id": "src-doe-energysaver-air-sealing",
+      "title": "Guide to Air Sealing",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "source_type": "government",
+      "url": "https://www.energy.gov/sites/prod/files/guide_to_air_sealing.pdf#page=1",
+      "supports": "건물 외피의 틈과 관통부를 통한 공기 이동을 줄이는 방법을 설명합니다.",
+      "limitations": "일반 기밀 시공 안내이며 모든 누기 경로를 열거한 것은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-bsc-pressures-airflow",
+      "title": "BSD-014: Air Flow Control in Buildings",
+      "organization": "Building Science Corporation（專業建築物理研究機構）",
+      "source_type": "professional_organization",
+      "url": "https://buildingscience.com/documents/digests/bsd-014-air-flow-control-in-buildings",
+      "supports": "기밀화와 환기, 보충 공기, 연소기기 안전의 관계를 설명합니다.",
+      "limitations": "개보수 시 일반적인 실내 공기질 안내이며 개별 주택의 연소 안전 시험은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Building Science Corporation",
+      "published_at": "2007-10-14"
+    },
+    {
+      "source_id": "src-epa-iaq",
+      "title": "Best Practices for Indoor Air Quality when Remodeling Your Home",
+      "organization": "美國環境保護署（U.S. Environmental Protection Agency, EPA）",
+      "source_type": "government",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/best-practices-indoor-air-quality-when-remodeling-your-home",
+      "supports": "대풍량 배기 팬이 주택 압력에 미치는 영향과 보충 공기가 부족할 때의 주의점을 설명합니다.",
+      "limitations": "일반 개보수 자료이며 개별 주택의 압력이나 연소기기 배기 상태를 측정하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "buoyancy-physics",
+      "text": "굴뚝 효과는 건물 위아래에서 공기가 움직이도록 만드는 압력 차입니다. 난방철에는 따뜻한 실내 공기가 상승해 다락이나 위층의 틈으로 빠져나가기 쉽습니다. 그만큼 차가운 외기는 아래층이나 낮은 위치에서 들어오기 쉽습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "건물 높이와 온도 차가 흐름의 강도에 영향을 준다"
+    },
+    {
+      "type": "paragraph",
+      "text": "건물이 높을수록, 실내외 온도 차가 클수록 상하 압력 차가 강해지는 경향이 있습니다. 다만 실제 공기 흐름은 바람 압력, 문과 창문의 개폐, 기계 환기, 건물 외피의 누기 위치에 따라 달라집니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-nrcan-keeping-heat-in",
+        "src-nist-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-06-01",
+        "clm-b06-06-02"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "caption": "난방철과 냉방철 굴뚝 효과의 경향",
+      "headers": [
+        "조건",
+        "공기 흐름의 경향",
+        "주의할 점"
+      ],
+      "rows": [
+        [
+          "겨울·실내가 따뜻함",
+          "상부에서 공기가 빠져나가고 낮은 위치에서 외기가 들어온다",
+          "위층과 아래층 사이에 압력 차가 생길 수 있다"
+        ],
+        [
+          "여름·실내가 실외보다 시원함",
+          "흐름이 약해지거나 방향이 반대가 될 수 있다",
+          "실외 온도와 건물 운전 조건에 달려 있다"
+        ],
+        [
+          "중간기·온도 차가 작음",
+          "굴뚝 효과가 비교적 약해진다",
+          "바람이나 팬이 더 큰 영향을 줄 수 있다"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "winter-vs-summer-stack",
+      "text": "다층 주택에서는 계단실, 엘리베이터 샤프트, 배관·배선 수직 통로가 층을 잇는 공기 경로가 될 수 있습니다. 이 경로가 열려 있으면 굴뚝 효과에 따른 공기 이동이 강해져 위층의 공기 누설이나 아래층 외풍에 영향을 줄 수 있습니다."
+    },
+    {
+      "type": "table",
+      "caption": "多層住宅正向煙囪效應與反向煙囪效應比較",
+      "headers": [
+        "比較項目",
+        "正向煙囪效應（常見於冬季供暖）",
+        "反向煙囪效應（常見於夏季冷房）"
+      ],
+      "rows": [
+        [
+          "室內外溫度關係",
+          "室內明顯比室外溫暖",
+          "室內比室外涼爽"
+        ],
+        [
+          "高層／頂樓壓力",
+          "相對正壓（暖空氣傾向從高處縫隙逸出）",
+          "相對負壓（傾向從高處或閣樓縫隙吸入熱濕空氣）"
+        ],
+        [
+          "低層／地下室壓力",
+          "相對負壓（冷空氣傾向從底層門縫、管線孔吸入）",
+          "相對正壓（較涼空氣傾向從低處縫隙滲出）"
+        ],
+        [
+          "常見相對強度",
+          "在嚴寒地區因室內外溫差很大，驅動力往往非常明顯",
+          "當室內外溫差較小時通常較弱，但仍會影響濕氣滲入與悶熱感"
+        ],
+        [
+          "常見體感線索",
+          "一樓腳邊常感覺冷風竄入，樓上卻偏熱",
+          "高層樓梯間與頂樓更容易積聚熱氣或潮濕空氣"
+        ]
+      ],
+      "text": "기밀 시공은 수직 공기 경로를 줄이는 데 도움이 된다"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-bsc-pressures-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-06-03"
+      ],
+      "text": "천장, 바닥, 벽 관통부와 수직 샤프트의 틈을 적절히 밀봉하면 통제되지 않는 공기 이동을 줄일 수 있습니다. 다만 필요한 환기 경로까지 막아서는 안 됩니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pathways-and-wind",
+      "text": "垂直通道與外部風壓如何放大現象",
+      "items": [
+        "위층 천장, 다락 출입구, 배관·배선 수직 통로를 확인합니다.",
+        "아래층 외벽, 바닥 접합부, 창문과 문 주변에서 공기 흐름을 살펴봅니다.",
+        "바람이나 환기 팬 작동이 기류를 바꾸는지 관찰합니다.",
+        "기밀 개선 후에는 환기와 연소기기 안전도 평가합니다."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "煙囪效應的「強弱」不只看溫差，也看室內上下層是否真的連通，以及上下外殼有沒有足夠的縫隙讓空氣進出。開放式挑高客廳、樓梯井、管道間、未密封的閣樓檢修口與樓板電線穿孔，都會讓這部浮力驅動泵浦運作得更順暢。"
+    },
+    {
+      "type": "paragraph",
+      "text": "건물 높이와 온도 차는 압력 차의 한 요인이지만 바람, 기계 환기, 개구부, 누기 분포도 영향을 줍니다. 연소기기가 있는 주택에서는 대풍량 배기와 함께 작동할 때 역류가 생기지 않는지 전문가의 확인이 필요합니다.",
+      "title": "굴뚝 효과만으로 누기량이나 안전성을 판단할 수 없습니다"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in",
+        "src-nist-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-06-04"
+      ],
+      "text": "依據美國能源部氣密指引、加拿大自然資源部與 NIST 研究，建築頂部與底部的隱蔽孔隙以及風壓疊加是影響煙囪氣流強弱的關鍵條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-and-combustion-risks",
+      "text": "除了冷熱不均，還需要留意濕氣與燃燒排氣安全"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "建築濕氣與回煙安全提醒",
+      "text": "在寒冷氣候下，冬季煙囪效應持續將室內溫暖濕潤的空氣推向屋頂與閣樓，一旦碰到冰冷構材可能發生冷凝、受潮或黴菌問題（夏季反向效應則可能在特定條件下把高濕外氣拉入冷牆或天花板夾層）。另一方面，若低層原本就處於煙囪負壓狀態，又同時開啟強力抽油煙機或排氣扇，可能干擾非密閉式燃燒設備（例如大氣式瓦斯熱水器、鍋爐或壁爐）的正常排煙，造成廢氣與一氧化碳回煙風險。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "改善順序與專業評估",
+      "text": "建築物理實務通常建議優先從「頂部與底部」的非預期大漏洞（如閣樓蓋板氣密、管線井封堵與底層邊樑縫隙）著手理解氣密問題，同時確認住宅具備足夠且受控的新風換氣與燃燒設備補風條件。涉及瓦斯排氣安全或大範圍氣密施工時，應尋求專業檢測（如鼓風門測試與排煙安全評估）。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-nrcan-keeping-heat-in",
+        "src-bsc-pressures-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-06-05"
+      ],
+      "text": "依據美國 EPA、加拿大自然資源部與 Building Science Corporation 指南，煙囪效應帶動的跨界面空氣流動可能引起冷凝黴菌風險，低層負壓則需防範燃燒設備排氣回煙。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-house-feel-drafty-even-when-windows-are-closed",
+    "why-can-a-forced-air-system-create-uneven-temperatures",
+    "why-can-a-return-air-vent-location-matter",
+    "why-can-a-room-with-a-closed-door-overheat"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "whb-b06-06",
+  "locale": "ko",
+  "slug": "what-is-the-stack-effect-in-a-multi-story-house",
+  "translation_of": "whb-b06-06",
+  "topic_id": "heat-airflow"
+}

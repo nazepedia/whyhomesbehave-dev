@@ -1,0 +1,236 @@
+{
+  "robots": "inherit",
+  "seo_title": "따뜻하고 습한 공기가 차가운 표면에 닿으면 어떻게 될까? 결로 원리｜주택 현상 연구실",
+  "meta_description": "따뜻하고 습한 공기가 차가운 표면에 닿으면 표면 근처의 공기가 냉각됩니다. 이슬점 아래로 내려가면 수증기가 물방울로 바뀌고 자재가 젖을 수 있습니다.",
+  "h1": "따뜻하고 습한 공기가 차가운 표면에 닿으면 어떤 일이 생길까?",
+  "dek": "따뜻하고 습한 공기가 차가운 표면에 닿으면 표면 가까이의 공기가 식습니다. 이슬점 아래로 내려가면 수증기의 일부가 액체가 되어 물방울이나 얇은 물막을 만듭니다. 이는 창문, 차가운 배관, 건물 구조 내부에서 결로가 생기는 공통된 물리 원리입니다.",
+  "answer_first": "결로 여부를 결정하는 것은 표면이 눈으로 차갑게 보이는지가 아니라 표면 온도가 접촉하는 공기의 이슬점보다 낮은지 여부입니다. 자재 표면이나 구조 내부에 수분이 오래 쌓이면 표면 손상, 곰팡이 및 다른 습기 문제로 이어질 수 있습니다.",
+  "claim_ids": [
+    "C06-01",
+    "C06-02",
+    "C06-03"
+  ],
+  "source_ids": [
+    "DOE_VENT",
+    "ASHRAE16",
+    "EPA_MOISTURE",
+    "EPA_MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "C06-01",
+      "text": "공기 중 수증기가 차가운 표면에 닿으면 표면 가까이의 공기가 냉각됩니다. 표면 온도가 그 공기의 이슬점 아래로 내려가면 수증기가 액체 물로 응결할 수 있습니다.",
+      "source_ids": [
+        "DOE_VENT",
+        "ASHRAE16"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOE 가정 환기 안내는 습한 공기가 차가운 음료 컵에 닿는 사례로 결로를 설명합니다.",
+      "limitations": "가정용 개념 설명이며 자재별 결로 계산이나 위험 예측은 제시하지 않습니다."
+    },
+    {
+      "claim_id": "C06-02",
+      "text": "결로는 창문, 벽, 지붕, 배관과 같은 차가운 표면뿐 아니라 건물 구조 내부에서도 발생할 수 있으며 직접 보이지 않을 수 있습니다.",
+      "source_ids": [
+        "EPA_MOISTURE",
+        "ASHRAE16"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPA 수분 관리 안내와 ASHRAE 자료는 이슬점, 표면 온도, 공기 누설과 구조 내부 결로의 관계를 다룹니다.",
+      "limitations": "일반적인 건축 안내이며 개별 주택의 현장 진단은 아닙니다."
+    },
+    {
+      "claim_id": "C06-03",
+      "text": "습기나 결로가 오래 지속되면 표면 자재가 손상되고 곰팡이가 자랄 가능성이 커집니다. 따라서 수분원을 줄이고 차가운 표면 조건도 관리해야 합니다.",
+      "source_ids": [
+        "EPA_MOLD",
+        "ASHRAE16"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "EPA 곰팡이 안내는 습기 관리, 수분원 수리, 차가운 표면 결로 억제를 권합니다.",
+      "limitations": "모든 결로가 곰팡이나 건강 증상으로 이어지는 것은 아닙니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE_VENT",
+      "title": "Consumer Guide to Home Ventilation",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf#page=2",
+      "supports": "습한 공기가 차가운 표면에 닿으면 수분이 응결할 수 있다는 예를 가정 환기 안내에서 설명합니다.",
+      "limitations": "개념 중심의 가정용 안내이며 자재별 결로 계산이나 위험 예측을 제공하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "실내 표면의 결로 조건을 정의하고 냉점, 국소 표면 온도, 숨은 결로 위험을 설명합니다.",
+      "limitations": "전문 공학 자료이며 특정 벽체의 결로 여부는 자재 층, 온습도, 시공 세부 사항을 분석해야 합니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency (U.S. EPA)",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "supports": "이슬점, 표면 온도, 공기 누설, 건물 내부 결로의 관계를 설명합니다.",
+      "limitations": "건물 설계·시공·유지관리에 관한 자료이며 개별 주택의 현장 진단은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOLD",
+      "title": "Ten Things You Should Know about Mold",
+      "publisher": "U.S. Environmental Protection Agency (U.S. EPA)",
+      "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
+      "supports": "습기 관리, 수분원 수리, 차가운 표면의 결로 방지가 실내 곰팡이 문제를 줄이는 데 도움이 된다고 설명합니다.",
+      "limitations": "일반 곰팡이 관리 안내이며 모든 결로가 곰팡이나 건강 증상을 일으킨다고 말하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "surface-cooling-and-dew-point",
+      "text": "첫 번째 단계: 표면 근처의 공기가 냉각된다"
+    },
+    {
+      "type": "paragraph",
+      "text": "공기에는 눈에 보이지 않는 수증기가 들어 있습니다. 공기가 차가운 유리, 금속 배관, 외벽 표면을 지나면 표면에 가까운 얇은 공기층이 냉각됩니다. 수분량이 함께 줄지 않으면 온도가 내려갈수록 상대습도는 올라갑니다. 국소 공기가 이슬점까지 냉각되면 포화 상태에 도달합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "ASHRAE16"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-forms",
+      "text": "두 번째 단계: 수증기가 액체 물로 바뀐다"
+    },
+    {
+      "type": "paragraph",
+      "text": "표면 온도가 접촉하는 공기의 이슬점보다 낮으면 수증기가 표면에서 응결해 작은 물방울이나 얇은 물막을 만듭니다. 차가운 음료 컵 바깥, 겨울철 창문 안쪽, 냉수관 외부에서 흔히 볼 수 있습니다. 벽이나 지붕의 내부 층에서도 생길 수 있습니다. ASHRAE는 표면 온도가 이슬점보다 낮은 것을 눈에 보이는 결로의 기본 조건으로 설명합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-hidden-condensation-matters",
+      "text": "보이지 않는 결로도 영향을 줄 수 있다"
+    },
+    {
+      "type": "paragraph",
+      "text": "수증기는 실내에서 보이는 표면에만 응결하는 것이 아닙니다. 습한 공기가 틈을 통해 벽, 천장, 지붕 구조 안으로 들어가 이슬점보다 낮은 자재와 접촉하면 내부에 수분이 쌓일 수 있습니다. 실내에 물방울이 바로 나타나지 않더라도 목재, 종이 표면재, 단열재가 오랫동안 젖어 있을 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE",
+        "ASHRAE16"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 실내 곰팡이를 관리하려면 수분원을 통제하고 습기나 누수를 조기에 처리하는 것이 중요하다고 설명합니다. 자재가 오랫동안 젖어 있으면 손상되고 곰팡이가 자랄 가능성도 커집니다. 다만 실제 곰팡이 발생 여부는 자재, 시간, 환경 조건에 따라 달라집니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOLD"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "three-ways-to-reduce-risk",
+      "text": "결로 위험을 낮추는 세 가지 방향"
+    },
+    {
+      "type": "list",
+      "items": [
+        "불필요한 수분원 줄이기: 실외 배기식 욕실·주방 환풍기를 사용하고 건조기의 습한 배기를 실내로 내보내지 않습니다.",
+        "차가운 표면 온도 높이기: 적절한 위치의 단열을 개선하고 열교나 차가운 배관을 관리합니다.",
+        "공기 경로 관리하기: 습한 공기가 차가운 구조 내부로 들어가는 것을 줄이면서 필요한 환기는 확보합니다."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOLD",
+        "DOE_VENT",
+        "EPA_MOISTURE"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "결로와 누수는 동시에 존재할 수 있다",
+      "text": "물방울이나 젖은 자국을 발견하면 이슬점과 비교해 결로 조건이 있는지 확인할 수 있습니다. 그러나 배관, 지붕, 외벽, 배수 시스템을 점검하는 일을 대신하지는 않습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "판단의 핵심"
+    },
+    {
+      "type": "paragraph",
+      "text": "따뜻하고 습한 공기가 차가운 표면에 닿으면 표면 근처의 공기가 냉각되어 이슬점 아래로 내려갈 수 있습니다. 이 원리를 이해하면 창문 물방울, 차가운 배관의 결로, 건물 구조 내부 습기를 같은 물리적 틀에서 살펴볼 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "why-can-a-basement-ceiling-show-condensation",
+    "what-is-the-relationship-between-relative-humidity-and-condensation-risk"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "whb-zh-what-happens-when-warm-moist-air-hits-a-cold-surface",
+  "locale": "ko",
+  "slug": "what-happens-when-warm-moist-air-hits-a-cold-surface",
+  "translation_of": "whb-zh-what-happens-when-warm-moist-air-hits-a-cold-surface",
+  "topic_id": "condensation"
+}

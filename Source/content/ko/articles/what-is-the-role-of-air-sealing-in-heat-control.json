@@ -1,0 +1,283 @@
+{
+  "robots": "inherit",
+  "seo_title": "기밀 시공은 주택의 열 관리에 어떤 역할을 할까?｜주택 현상 연구실",
+  "meta_description": "기밀 시공은 창문과 벽 틈을 통한 공기 이동을 줄여 냉난방 열부하를 낮춥니다. 단열 및 계획 환기와 함께 적용하는 것이 중요합니다.",
+  "h1": "기밀 시공은 주택의 열 관리에 어떤 역할을 할까?",
+  "dek": "단열재는 자재를 통한 열 이동을 늦추고 기밀 시공은 틈을 통한 공기 이동을 제한합니다. 두 방법은 서로 다른 경로를 다루며 모두 열 관리에 중요합니다.",
+  "answer_first": "기밀 시공은 창틀, 문, 배선·배관 관통부, 벽과 천장의 접합부 등에서 공기가 드나드는 것을 줄입니다. 이를 통해 냉난방된 공기가 의도치 않게 빠져나가는 것을 억제하고 외기가 통제 없이 들어오면서 생기는 열부하도 낮출 수 있습니다. 다만 기밀성을 높인 뒤에도 적절한 환기가 필요합니다.",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "기밀 시공은 건물 외피의 틈을 통한 공기 이동을 줄여 냉난방된 공기의 유출과 외기의 통제되지 않은 유입을 억제합니다.",
+      "supports": "DOE 기밀 시공 자료는 틈을 통한 공기 이동과 에너지 손실의 관계를 설명합니다.",
+      "limitations": "기밀 시공만으로 자재를 통한 열전도가 없어지는 것은 아닙니다."
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "단열은 자재를 통한 열 이동을 늦추고 기밀 시공은 틈을 통한 공기 이동을 제한합니다. 두 방법은 서로 다른 기능을 가집니다.",
+      "supports": "ENERGY STAR와 DOE는 단열과 기밀 시공을 함께 적용할 것을 권합니다.",
+      "limitations": "한 가지 개선만으로 건물 외피 전체 성능이 결정되지는 않습니다."
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ],
+      "text": "기밀 시공은 외풍, 국소 냉기, 냉난방 부하를 줄이는 데 도움이 됩니다.",
+      "supports": "PNNL Building America와 ASHRAE 자료는 연속된 기밀층과 열·공기 이동을 다룹니다.",
+      "limitations": "효과는 시공 품질, 기후, 건물 높이, 압력 차이에 따라 달라집니다."
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "기밀성이 높은 주택에서는 필요한 외기를 계획적으로 공급하는 환기 설비가 중요해집니다.",
+      "supports": "EPA 개보수 실내 공기질 안내는 기밀화와 적절한 환기를 함께 고려해야 한다고 설명합니다.",
+      "limitations": "필요 환기량은 주택 규모, 거주자 수, 지역 규정에 따라 다릅니다."
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "RED",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "연소 기기가 있는 주택에서는 대풍량 배기와 기밀 개선으로 인한 압력 변화가 배기 역류에 영향을 줄 수 있습니다.",
+      "supports": "EPA 개보수 안내는 보충 공기가 부족하면 연소기기 역류가 생길 수 있다고 경고합니다.",
+      "limitations": "모든 주택에서 역류가 발생하는 것은 아니며 현장 안전 시험이 필요합니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "Consumer Guide to Air Sealing Your Home",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Air%20Sealing_080421.pdf",
+      "source_type": "government",
+      "supports": "건물 외피의 틈을 막아 창문·문·배선·배관·천장 접합부 등에서 공기 이동을 줄이는 방법을 설명합니다.",
+      "limitations": "일반 기밀 시공 안내이며 개별 주택의 누기량을 측정하지 않습니다.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-04"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "Seal and Insulate with ENERGY STAR",
+      "organization": "美國環保署／能源部（U.S. EPA / DOE ENERGY STAR）",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate",
+      "source_type": "government_program",
+      "supports": "단열과 기밀 시공을 결합해 주택 에너지 효율을 개선하는 원칙을 설명합니다.",
+      "limitations": "일반 에너지 절약 안내이며 특정 주택의 열손실을 계산하지 않습니다.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency (EPA) and U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "organization": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "source_type": "national_lab",
+      "supports": "천장, 다락, 벽의 기밀층을 연속되게 만들고 틈과 관통부를 밀봉하는 건물 외피 원칙을 설명합니다.",
+      "limitations": "일반 건축과학 자료이며 개별 주택의 시공 품질을 평가한 것은 아닙니다.",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-03",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "organization": "美國冷凍空調工程師學會（ASHRAE）",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx",
+      "source_type": "professional_association",
+      "supports": "기밀화나 에너지 개보수와 함께 적절한 환기를 확보해 실내 오염물질과 습기 축적을 피해야 한다고 설명합니다.",
+      "limitations": "일반 실내 공기질 안내이며 특정 주택의 필요 환기량을 계산하지 않습니다.",
+      "claim_ids": [
+        "CLM-03"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-sealing-vs-insulation",
+      "text": "기밀 시공은 주택의 틈을 통해 통제 없이 드나드는 공기를 줄이는 작업입니다. 창문과 문 주변, 배관·배선 구멍, 벽과 바닥·천장 접합부 등이 대상입니다. 공기가 틈으로 이동하면 냉난방된 공기가 빠져나가고 외기의 열과 습기가 실내로 들어올 수 있습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "기밀 시공과 단열은 같은 기능이 아니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "단열재는 벽, 지붕, 바닥 등 자재를 통과하는 열 이동을 늦춥니다. 기밀 시공은 공기 흐름을 줄입니다. 단열재가 두꺼워도 이음부에 틈이 있으면 공기가 이동합니다. 반대로 기밀성을 높여도 자재 내부의 열전도는 남습니다."
+    },
+    {
+      "type": "table",
+      "caption": "열 관리에서 각 방법의 역할",
+      "headers": [
+        "대책",
+        "주로 줄이는 것",
+        "주택의 사례"
+      ],
+      "rows": [
+        [
+          "단열",
+          "고체 자재를 통한 열 이동",
+          "벽·지붕·바닥 단열층"
+        ],
+        [
+          "기밀 시공",
+          "틈을 통한 공기 이동",
+          "창틀, 문, 배선·배관 관통부"
+        ],
+        [
+          "계획 환기",
+          "필요한 외기 공급과 배기",
+          "욕실 팬, 주방 후드, 전 주택 환기"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "기밀 시공을 하면 겨울철 찬 공기의 유입과 난방 공기의 유출을 줄이고 여름에도 외부의 따뜻한 공기가 틈으로 들어오는 것을 줄이는 데 도움이 됩니다. 굴뚝 효과와 풍압에 따른 공기 이동도 연속된 기밀층으로 제어하기 쉬워집니다.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-drives-air-leakage",
+      "text": "하지만 기밀한 주택에서는 계획 환기가 중요해진다"
+    },
+    {
+      "type": "paragraph",
+      "text": "틈을 통한 자연적인 공기 교환이 줄어들면 샤워, 조리, 거주자, 가구에서 생긴 수분과 오염물질이 실내에 더 오래 남을 수 있습니다. EPA는 개보수 시 환기와 실내 공기질을 함께 고려하라고 권합니다. 기밀 시공은 환기구를 모두 막는 일이 아닙니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "연소 기기의 배기도 주의해야 한다"
+    },
+    {
+      "type": "source_note",
+      "text": "대풍량 레인지 후드나 배기 팬을 작동하면 주택 내부 압력이 낮아질 수 있습니다. 연소 기기가 있는 주택에서 보충 공기가 부족하면 배기가 역류할 수 있습니다. 기밀 개선과 배기 설비 변경은 연소 안전까지 포함해 평가해야 합니다.",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tight-and-ventilate-right",
+      "text": "強化氣密不是「把房子密封起來不換氣」",
+      "items": [
+        "창문, 문, 바닥·천장 접합부, 배선·배관 관통부를 확인합니다.",
+        "단열재와 기밀층의 연속성을 서로 구분해 확인합니다.",
+        "기밀 개선 후 욕실, 주방, 전 주택 환기 시스템이 작동하는지 확인합니다.",
+        "연소 기기가 있다면 대풍량 배기와의 상호작용을 전문가에게 점검받습니다."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "氣密的目的並不是讓室內變得密不透風，而是把原本「不受控、不知從哪裡鑽進來、帶著灰塵與濕氣」的滲漏，轉換成「可以規劃、能過濾且知道換氣量」的受控通風（常被稱為「建得緊密、正確通風」的原則）。"
+    },
+    {
+      "type": "paragraph",
+      "text": "눈에 보이는 틈을 막는 것만으로 주택의 열·습기·공기질 문제가 모두 해결되지는 않습니다. 기밀 시공, 단열, 계획 환기, 연소 안전을 하나의 건물 시스템으로 고려해야 합니다.",
+      "title": "틈을 막는 것과 환기를 멈추는 것은 다릅니다"
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於氣密與受控通風必須配套執行的原則，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "成效取決於房屋現況與壓差條件",
+      "text": "同一套氣密改善在不同房子帶來的節能與舒適改變可能差很大：漏氣嚴重且位於強風或高溫差地區的建築，改善空間通常較大；若房子原本就相當緊密或常需要長時間開窗，氣密對熱負荷的影響比重便會相對降低。實務上常透過專業氣密測試（如鼓風門測試）輔助判斷，而非僅憑肉眼猜測。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "重要安全警示：燃燒設備與廢氣逆流風險",
+      "text": "如果屋內安裝了自然排氣式燃氣設備（如部分傳統瓦斯熱水器、鍋爐、壁爐或未獨立進氣的燃燒裝置），加強氣密又同時開啟強力排油煙機或浴室抽風扇，可能造成室內負壓並引發排煙管「廢氣逆流」（backdrafting），帶來一氧化碳等嚴重安全風險。涉及此類設備的住宅，在進行氣密工程或加裝排風設備前，務必交由合格專業人員進行通風與燃氣安全評估，切勿自行封閉設備專用補氣或排氣開口。"
+    },
+    {
+      "type": "source_note",
+      "text": "關於負壓引發燃燒設備廢氣逆流風險及安全評估必要性之依據，參考以下來源。",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-closed-attic-hatch-cause-heat-problems",
+    "why-can-a-house-with-good-insulation-still-feel-cold",
+    "how-does-wind-affect-heat-loss-from-a-house",
+    "why-can-a-duct-in-an-unconditioned-space-lose-heat"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "whb-what-is-the-role-of-air-sealing-in-heat-control",
+  "locale": "ko",
+  "slug": "what-is-the-role-of-air-sealing-in-heat-control",
+  "translation_of": "whb-what-is-the-role-of-air-sealing-in-heat-control",
+  "topic_id": "heat-airflow",
+  "risk_level": "YELLOW"
+}

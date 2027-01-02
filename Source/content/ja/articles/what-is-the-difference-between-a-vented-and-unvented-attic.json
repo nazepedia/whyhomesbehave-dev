@@ -1,0 +1,288 @@
+{
+  "robots": "inherit",
+  "seo_title": "通気屋根裏と非通気屋根裏の違い｜住宅現象研究室",
+  "meta_description": "通気屋根裏と非通気（調整）屋根裏について、熱・気密境界、ダクト環境、水分管理、法規条件を比較します。",
+  "h1": "通気屋根裏と非通気屋根裏はどう違う？",
+  "dek": "根本的な違いは通気口の有無だけではありません。熱・気密境界を天井面に置くか、屋根板の下に置くかです。",
+  "answer_first": "通気屋根裏は天井面に熱・気密境界を置いて屋根裏を外気とつなげます。非通気屋根裏は境界を屋根板の下へ移し、屋根裏を住宅外皮の内側に含めます。どちらが常に優れているわけではなく、気候、設備配置、湿気管理、法規によって適否が変わります。",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "通気屋根裏は通常、屋根裏床または最上階天井面に熱・気密境界を置きます。非通気屋根裏は境界を屋根板の内側へ移し、屋根裏を調整された建物外皮に含めます。",
+      "supports": "PNNLとDOEの資料は、通気・非通気屋根裏の境界位置と断熱の基本を説明しています。",
+      "limitations": "個別の屋根構造や地域の法規を評価したものではありません。"
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "通気屋根裏は設計された給気・排気経路で夏の熱の蓄積を抑え、条件によって屋根裏に入った水分を排出します。ただし、換気は天井面の気密処理の代わりにはなりません。",
+      "supports": "PNNLとASHRAEは屋根裏通気経路や空気・水分の移動原理を説明しています。",
+      "limitations": "換気性能は開口面積、風、浮力、障害物や施工状態に左右されます。"
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "非通気屋根裏では、気候と屋根構成に応じて連続した空気制御、断熱、水分管理を設計し、敏感な屋根層を適切な温度に保ちながら湿った空気の侵入を抑える必要があります。",
+      "supports": "PNNLとDOEの資料は屋根裏の断熱、気密、水分管理を説明しています。",
+      "limitations": "特定の材料構成がすべての気候で適切という意味ではありません。"
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "非通気屋根構成の可否と必要な断熱配置は、採用される住宅規範、気候区分、材料特性によって制限される場合があります。所在地の現行法規と屋根全体の構成に基づいて判断する必要があります。",
+      "supports": "2021 IRC Chapter 8は屋根・天井構造の法規枠組みを示しています。",
+      "limitations": "法規の断熱比率、防火被覆、条文は版や自治体の採用状況によって異なります。"
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "適切な屋根の熱湿気制御を設計せずに既存の通気口を塞ぐと、乾燥・換気経路が変わり、水分がたまるリスクが高まる可能性があります。改修前に地域の規則に詳しい専門家の評価が必要です。",
+      "supports": "PNNLとIRCの資料は、通気屋根裏の空気経路と非通気屋根構成の要件を説明しています。",
+      "limitations": "特定の住宅で改修が安全かどうかを判定するものではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "organization": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "source_type": "national_lab",
+      "supports": "通気・非通気屋根裏の境界定義、軒裏・棟換気の経路、ダクト位置、結露面の管理、通気口をむやみに塞がない原則を説明しています。",
+      "limitations": "北米の木造傾斜屋根と気候区分を前提とするガイドです。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "Types of Insulation",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "url": "https://bsesc.energy.gov/energy-basics/types-insulation",
+      "source_type": "government",
+      "supports": "屋根裏の断熱と換気が冷暖房負荷や屋根裏設備の温度環境に与える基本的な影響を説明しています。",
+      "limitations": "住宅向けの一般教育資料で、気候別の工学計算や屋根の法規検査を細分化していません。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-03"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE), Building Science Education",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "2021 International Residential Code — Chapter 8: Roof-Ceiling Construction",
+      "organization": "國際法規委員會（International Code Council, ICC）",
+      "url": "https://codes.iccsafe.org/content/IRC2021P2/chapter-8-roof-ceiling-construction",
+      "source_type": "model_code",
+      "supports": "非通気屋根構成に関するIRC/IECCの法規枠組み、結露管理、気候区分、火災保護の考え方を支えます。",
+      "limitations": "断熱R値、防火被覆、条文は法規の版と自治体の採用状況によって異なり、施工前に現行法規の確認が必要です。",
+      "claim_ids": [
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "International Code Council (ICC)"
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 25: Heat, Air, and Moisture Control in Building Assemblies",
+      "organization": "美國冷凍空調工程師學會（ASHRAE）",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch25/F25_Ch25_si.aspx",
+      "source_type": "professional_association",
+      "supports": "屋根裏換気の熱・湿気移動、浮力や風圧による通気、湿気が冷たい屋根板に触れた際の結露原理を説明しています。",
+      "limitations": "工学的な原則とモデルを扱う資料であり、個別住宅の漏水履歴や施工不良を調査するものではありません。",
+      "claim_ids": [
+        "CLM-02"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "boundary-location",
+      "text": "通気口の数より重要なのは「熱境界をどこに置くか」"
+    },
+    {
+      "type": "paragraph",
+      "text": "傾斜屋根の屋根裏設計では、通気屋根裏（vented attic）と非通気屋根裏（unvented attic、密閉または調整屋根裏とも呼ばれる）が代表的な二つの方式です。違いを理解するには、住宅の断熱・気密境界をどこに置くかを考えると分かりやすくなります。"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "通気屋根裏：境界線を最上階の天井面に置きます。居住空間は天井の下に守られ、屋根裏は軒裏の給気口と棟または高所の排気口を通じて外気につながる非調整空間です。",
+        "非通気屋根裏：境界線を屋根板の内側へ移します。外部への通気口を設けず、屋根裏全体を住宅の熱・気密境界の内側に含め、温湿度を室内に近づけます。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "side-by-side-comparison",
+      "text": "通気屋根裏と非通気屋根裏の主な違い"
+    },
+    {
+      "type": "table",
+      "caption": "通気屋根裏と非通気屋根裏の特徴比較",
+      "headers": [
+        "比較項目",
+        "通気屋根裏（Vented）",
+        "非通気屋根裏（Unvented / Conditioned）"
+      ],
+      "rows": [
+        [
+          "熱・気密境界",
+          "天井面",
+          "屋根板の内側"
+        ],
+        [
+          "屋根裏の温湿度",
+          "外気に近い（夏は高温、冬は低温）",
+          "室内の調整条件に近く、温度変化が比較的小さい"
+        ],
+        [
+          "屋根裏内の空調ダクト",
+          "大きな温度差にさらされ、熱損失や結露リスクが高くなりやすい",
+          "熱境界内に置かれ、ダクトの温度負荷を減らしやすい"
+        ],
+        [
+          "水分の排出方法",
+          "連続した外気の給排気で乾燥を促す",
+          "気密性のある断熱層で屋根板温度と水蒸気移動を管理する"
+        ],
+        [
+          "屋根形状への適応",
+          "給排気経路を連続させやすい単純な傾斜屋根に向く",
+          "複雑な屋根形状で通気経路を設けにくい場合に利点がある"
+        ],
+        [
+          "主な管理上の注意",
+          "照明や点検口を含む天井面の気密を確保し、軒裏給気を塞がない",
+          "法規の断熱比率と防火被覆要件を守り、屋根漏水を目視で発見しにくい点に注意する"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-and-climate-rules",
+      "text": "なぜ非通気屋根裏では水分管理と法規条件が重要なのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "通気屋根裏では、給気と排気の経路が確保されていれば、夏の熱気を自然換気や風で排出できます。寒冷地では冬に屋内から漏れた少量の湿気を排出し、屋根板を冷たく保つことで、融雪と再凍結によるアイスダムのリスクを下げる場合もあります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "非通気屋根裏にすると、屋外空気が屋根板の内側を乾かすために流れ込むことはありません。そのため、建築物理の設計にはより高い精度が必要です。暖かく湿った室内空気が透湿性のある断熱材を通って冬の冷たい屋根板に触れると、板の裏側で結露することがあります。IRCなどの規範は、気候区分に応じて屋根板の結露面側に十分な割合の気密・防湿性断熱材を設け、表面温度を室内露点より高く保つ枠組みを示しています。必要比率や防火被覆は法規の版と地域の採用規定によって異なります。"
+    },
+    {
+      "type": "source_note",
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "どちらか一方が常に優れているわけではありません",
+      "text": "通気・非通気の選択は、地域の気候と湿度、屋根裏に空調設備やダクトを置く必要性、屋根形状、防水の維持管理、予算、現行の建築規範によって変わります。設計と施工が適切なら、どちらの方式も安定して機能します。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "既存の屋根裏通気口を評価せずに塞がないでください",
+      "text": "夏の屋根裏が暑い、冬に寒いという理由で軒裏や棟の通気口を自分で塞ぎたくなる場合があります。しかし、屋根板側に法規に適合した気密・断熱・水蒸気制御を設計していないまま通気口だけを塞ぐと、水分が滞留し、屋根板の結露、腐朽、カビにつながる可能性があります。屋根内側にスプレーフォームを施工する場合も、将来の漏水発見、防火・着火防止被覆、地域の建築規範を事前に確認する必要があります。"
+    },
+    {
+      "type": "source_note",
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-duct-in-an-unconditioned-space-lose-heat",
+    "why-can-a-closed-attic-hatch-cause-heat-problems",
+    "why-can-an-upstairs-bedroom-be-hotter-at-night"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "whb-what-is-the-difference-between-a-vented-and-unvented-attic",
+  "locale": "ja",
+  "slug": "what-is-the-difference-between-a-vented-and-unvented-attic",
+  "translation_of": "whb-what-is-the-difference-between-a-vented-and-unvented-attic",
+  "topic_id": "heat-airflow",
+  "risk_level": "YELLOW"
+}

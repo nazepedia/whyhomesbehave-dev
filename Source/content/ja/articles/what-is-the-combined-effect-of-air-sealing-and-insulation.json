@@ -1,0 +1,244 @@
+{
+  "robots": "inherit",
+  "seo_title": "気密処理と断熱を組み合わせるとどんな効果がある？｜住宅現象研究室",
+  "meta_description": "断熱は材料を通る熱移動を減らし、気密処理は隙間風を抑えます。両者は補完し合いますが、気密改善後も適切な換気と湿気管理が必要です。",
+  "h1": "気密処理と断熱を組み合わせるとどんな効果があるのか？",
+  "dek": "気密処理は空気の流れを抑え、断熱は熱の移動を抑えます。両者を一体で設計し、換気と水分のバランスも考える必要があります。",
+  "answer_first": "気密処理と断熱を同時に改善すると、隙間風と建材を通る熱移動をそれぞれ減らし、住宅の熱境界をより連続させることができます。ただし、気密性を高めた後も換気を計画し、汚染物質や水分が室内に蓄積しないようにする必要があります。",
+  "claim_ids": [
+    "C10-01",
+    "C10-02",
+    "C10-03"
+  ],
+  "source_ids": [
+    "S-SEAL-DOE-BARRIER",
+    "S-SEAL-DOE-HEAT",
+    "S-SEAL-DOE-TIGHT",
+    "S-SEAL-EPA"
+  ],
+  "claims": [
+    {
+      "claim_id": "C10-01",
+      "text": "断熱は壁、屋根、床などの外皮を通る熱移動を減らします。気密処理は隙間からの空気の出入りを減らします。両者は異なるものの、互いに補完する熱移動経路を扱います。",
+      "source_ids": [
+        "S-SEAL-DOE-HEAT",
+        "S-SEAL-DOE-BARRIER",
+        "S-SEAL-DOE-TIGHT"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOE資料は熱が伝導、対流、放射で移動することと、断熱材が壁・天井・床を通る熱を減らすことを説明します。気密層の連続性と気密住宅の効果も別途説明されています。",
+      "limitations": "基礎的な建築物理の説明であり、特定住宅の省エネ量を数値化するものではありません。"
+    },
+    {
+      "claim_id": "C10-02",
+      "text": "連続した気密層は住宅の熱境界を囲み、断熱層と適切につながる必要があります。継ぎ目、穴、配管貫通部が未密封だと、全体の性能が損なわれる可能性があります。",
+      "source_ids": [
+        "S-SEAL-DOE-BARRIER"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOE Building Science Educationは、連続した外壁の気密層と継ぎ目・貫通部の密封を説明しています。",
+      "limitations": "一般原則であり、個別住宅の施工詳細や熱計算は示していません。"
+    },
+    {
+      "claim_id": "C10-03",
+      "text": "気密性の改善は制御されない自然漏気を減らしますが、同時に適切な換気を計画しないと、室内の水分や汚染物質が蓄積しやすくなる可能性があります。",
+      "source_ids": [
+        "S-SEAL-EPA",
+        "S-SEAL-DOE-TIGHT"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "EPAは気密化・省エネ改修に適切な換気を組み合わせる必要性を説明し、DOEは気密住宅の特徴と試験方法を紹介しています。",
+      "limitations": "個々の住宅の必要換気量を計算した資料ではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-SEAL-DOE-BARRIER",
+      "title": "Continuous Air Barrier in Exterior Walls",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/continuous-air-barrier-exterior-walls",
+      "supports": "連続した気密層を住宅の熱境界に沿って設け、断熱層と接続すること、継ぎ目や貫通部を塞いで制御されない空気の移動を減らすことを説明しています。",
+      "limitations": "建物外皮の一般原則であり、特定住宅の施工手順や熱工計算は提供していません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-SEAL-DOE-HEAT",
+      "title": "Heat Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/heat-flow",
+      "supports": "住宅の熱は伝導、対流、放射によって移動し、断熱材は壁、天井、床を通る熱移動を減らすと説明しています。",
+      "limitations": "基礎的な建築物理の説明であり、特定住宅の省エネ量を単独で算定できません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-SEAL-DOE-TIGHT",
+      "title": "Tight Air-Sealed Homes",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/tight-air-sealed-homes",
+      "supports": "気密住宅は隙間風、冷気感、水分移動を減らし、ブロワードア試験で気密性を評価できると説明しています。",
+      "limitations": "一般的な設計ガイドです。実際の効果は施工品質、気候、既存構造、設備の状態によって異なります。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-SEAL-EPA",
+      "title": "Energy, Weatherization and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality",
+      "supports": "気密化や省エネ改修に適切な換気が伴わないと、汚染物質や水分が蓄積する可能性があるため、改修設計に換気と室内空気質を含めるよう説明しています。",
+      "limitations": "室内空気質のリスクと管理原則を扱う資料であり、各住宅の換気量計算は示していません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "気密処理と断熱は一緒に語られることが多く、どちらも住宅外皮と屋外の間で熱と空気がどう移動するかを左右します。ただし、同じものではありません。断熱材は壁、屋根、床を通る熱移動を遅らせ、気密層は継ぎ目や穴を通る空気の流れを抑えます。両方を適切に組み合わせると、片方だけを改善するより室内環境を安定させやすくなります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-SEAL-DOE-BARRIER",
+        "S-SEAL-DOE-HEAT",
+        "S-SEAL-DOE-TIGHT",
+        "S-SEAL-EPA"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "insulation-vs-air-sealing",
+      "text": "断熱と気密処理はそれぞれ何を制御するのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "断熱は建材内部の熱移動を抑え、室内外の温度差による熱流を減らします。気密処理は連続した空気遮断層によって、外気が隙間から入ることや室内空気が継ぎ目から抜けることを制限します。断熱層に隙間、圧縮、ずれがあったり、配管や継ぎ目で気密層が途切れたりすると、住宅外皮全体の性能に影響します。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-SEAL-DOE-BARRIER",
+        "S-SEAL-DOE-TIGHT"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "combined-benefits",
+      "text": "両方を同時に改善すると何が変わるのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "断熱層が材料を通る熱移動を減らし、気密層が隙間風を抑えると、住宅の熱境界がより連続します。冷気の流入や局所的な冷点を減らし、暖房・冷房が補う必要のある熱負荷を下げる助けになります。気密層は制御されない空気が水分を建物内へ運ぶことも減らしますが、水分管理には適切な排水、水蒸気制御、乾燥経路も必要です。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-SEAL-DOE-BARRIER",
+        "S-SEAL-DOE-TIGHT"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-ventilation-still-matters",
+      "text": "気密性を高めた後も、なぜ換気が必要なのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "気密性を改善すると、隙間から自然に出入りしていた空気が減ります。これは省エネや制御されない漏気の抑制に役立ちますが、暮らしの中では水蒸気や室内汚染物質が発生し続けます。EPAは、省エネ改修と同時に適切な換気を保たないと、汚染物質や湿気が蓄積する可能性があると注意しています。したがって、気密処理で空気交換をすべて止めるのではなく、計画された機械換気や自然換気で必要な換気量を確保します。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-SEAL-EPA",
+        "S-SEAL-DOE-TIGHT"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "planning-the-envelope-upgrade",
+      "text": "改善を計画するときは、どのように統合すればよいか？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "屋根、壁、床、基礎に漏水や長期的な湿気がないか、まず確認します。",
+        "連続した気密層を設け、壁と天井の接合部、床の取り合い、配管貫通部、ダクト、屋根裏への出入口に注意します。",
+        "断熱層を連続させ、適切な厚さを確保し、隙間、圧縮、熱橋を避けます。",
+        "気密改善後は浴室、キッチン、全館換気システムが実際に機能しているか確認します。",
+        "必要に応じてブロワードア試験と専門家の評価を行い、改善前後の気密性と燃焼機器の安全性を確認します。"
+      ],
+      "style": "ordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-SEAL-DOE-BARRIER",
+        "S-SEAL-DOE-TIGHT",
+        "S-SEAL-EPA"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "水分源、燃焼機器、換気の必要性を確認せずに、見える隙間をすべて塞いではいけません。気候や構造によって乾燥の方向は異なり、気密・断熱・水蒸気制御の配置を誤ると、壁体内部の水分バランスが変わる可能性があります。",
+      "title": "気密改善では換気と湿気管理も忘れない"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-SEAL-EPA",
+        "S-SEAL-DOE-BARRIER"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-air-sealing-insulation",
+      "text": "要点のまとめ"
+    },
+    {
+      "type": "paragraph",
+      "text": "断熱は材料内部の熱移動を減らし、気密処理は制御されない空気交換を減らします。両者は補完し合い、住宅のエネルギー効率と快適性を高めます。ただし、住宅の気密性が高いほど、計画的な換気と室内の水分・汚染源への対応が重要になります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-SEAL-DOE-BARRIER",
+        "S-SEAL-DOE-HEAT",
+        "S-SEAL-DOE-TIGHT",
+        "S-SEAL-EPA"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-role-of-a-fresh-air-intake-in-a-house",
+    "how-does-a-thermal-camera-reveal-heat-loss"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "what-is-the-combined-effect-of-air-sealing-and-insulation",
+  "locale": "ja",
+  "slug": "what-is-the-combined-effect-of-air-sealing-and-insulation",
+  "translation_of": "what-is-the-combined-effect-of-air-sealing-and-insulation",
+  "topic_id": "heat-airflow",
+  "risk_level": "YELLOW"
+}

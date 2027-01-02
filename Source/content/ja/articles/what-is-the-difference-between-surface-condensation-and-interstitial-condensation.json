@@ -1,0 +1,401 @@
+{
+  "robots": "inherit",
+  "seo_title": "表面結露と壁体内結露の違いとは？｜住宅現象研究室",
+  "meta_description": "表面結露は窓など目に見える表面に水滴ができる現象です。壁体内結露は構造層の内部で起こり、外から見えない場合があります。",
+  "h1": "表面結露と壁体内結露はどう違う？",
+  "dek": "表面結露は室内から見える窓や壁の表面で起こります。壁体内結露は壁、屋根、床などの層の内部で起こり、材料が長く湿った状態になる可能性があります。",
+  "answer_first": "表面結露は、空気の露点より冷たい窓や壁などの表面で水蒸気が液体になる現象です。壁体内結露は、建物の層や空洞の内部で水分が凝結する現象で、室内から直接見えないことがあります。原因を調べるには、空気漏れ、水蒸気拡散、液体水の侵入、材料が乾燥できる方向を区別する必要があります。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "NISTIR-4821"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "statement": "表面結露發生於可見的室內表面，當表面溫度低於或等於鄰近空氣露點溫度時出現；一般較容易被及時察覺並擦拭乾燥（U.S. EPA 建議受潮材料宜於 24–48 小時內乾透以抑制黴菌）。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S06"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle",
+      "text": "表面結露は、空気の露点より低い窓、壁、配管などの表面で水蒸気が凝結して水滴になる現象です。",
+      "risk_level": "GREEN",
+      "supports": "ASHRAEとEPAは、表面温度が接触する空気の露点を下回ると結露する条件になると説明しています。",
+      "limitations": "表面の水滴だけでは、結露と漏水を確実に区別できません。"
+    },
+    {
+      "claim_id": "C02",
+      "statement": "構造內結露（亦稱壁體內或屋頂構造內結露）發生於牆體、屋頂、樓板等多層圍護結構內部不可見的空腔或材料界面；由於難以目視發現且乾燥速度慢，若持續發生，可能導致保溫材受潮劣化、金屬件腐蝕、隱藏黴菌與木質構件腐朽。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "壁体内結露は、壁や屋根などの建物構造層の内部で水分が液体になる現象です。室内側に水滴が見えない場合もあります。",
+      "risk_level": "GREEN",
+      "supports": "BSCとPNNLの資料は、構造内部の結露や隠れた水分移動を扱っています。",
+      "limitations": "個別の壁体で結露が発生したかは、構成と測定に基づいて評価する必要があります。"
+    },
+    {
+      "claim_id": "C03",
+      "statement": "在多數住宅案例中，經由牆體縫隙與穿孔處之「空氣滲漏（對流搬運）」進入構造內部的水氣量，往往遠大於單純透過完整建材之「水氣擴散（diffusion）」；因此氣密層連續性通常比單獨挑選防潮膜更為關鍵。",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "水分は空気漏れ、水蒸気拡散、液体水の浸入、毛細管移動など、複数の経路で建物内へ移動する場合があります。",
+      "risk_level": "GREEN",
+      "supports": "BSC BSD-012とPNNLの水分移動資料は、これらの異なる経路を説明しています。",
+      "limitations": "経路の重要性は気候、圧力差、材料、施工状態によって異なります。"
+    },
+    {
+      "claim_id": "C04",
+      "statement": "空氣滲漏與傳導性熱橋是不同的水分與熱量傳輸機制；但窗牆接點等構造交界可能同時存在氣密不連續與保溫缺陷，因此需要分別評估空氣路徑及固體熱流路徑。",
+      "source_ids": [
+        "S02",
+        "S04",
+        "NISTIR-4821"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "壁体内の水分リスクは、材料層、熱抵抗、透湿性、空気制御層の位置、室内外の温湿度、乾燥できる方向に左右されます。",
+      "supports": "ISO 13788とASHRAEの資料は、構造層内の温湿度条件と結露評価を扱っています。",
+      "limitations": "簡易計算手法は、雨水や空気漏れなどすべての水分移動を完全に再現するものではありません。",
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C05",
+      "statement": "ISO 13788 提供的穩態 Glaser 計算方法可用於初步檢視構造層內的結露傾向，但因採用月平均穩態假設，忽略了毛細傳導、建材調濕緩衝、雨水滲入與空氣滲漏，故不可單憑簡易計算推定現場完全不會出現受潮風險。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline",
+      "text": "壁体内結露や湿潤が長く続くと、材料の劣化やカビの発生につながる可能性があります。水分源の管理と乾燥経路の確保が重要です。",
+      "risk_level": "GREEN",
+      "supports": "WHOとEPAのカビ資料は、継続的な湿気と建材のカビ・劣化リスクを説明しています。",
+      "limitations": "すべての湿潤がカビや健康影響を引き起こすわけではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "ISO 13788 — Hygrothermal performance of building components and building elements",
+      "publisher": "International Organization for Standardization (ISO)",
+      "url": "https://www.iso.org/standard/51615.html",
+      "source_type": "standard",
+      "supports": "壁体内結露を評価する簡易計算の枠組みと、層構成や温湿度条件が内部結露に与える影響を説明しています。",
+      "limitations": "簡易計算は特定条件を前提とします。雨水、空気漏れ、毛細管移動などを完全に扱うものではありません。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance",
+      "source_type": "government",
+      "supports": "室内の余分な水分、冷たい表面の結露、住宅内湿気の発生源を説明しています。",
+      "limitations": "一般向けの住宅湿気ガイドであり、特定の壁体を検査したものではありません。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "熱伝導、水蒸気移動、湿気の収支など建築外皮の熱湿気挙動を説明しています。",
+      "limitations": "専門的な工学資料であり、個別住宅の現場診断ではありません。",
+      "claim_ids": [
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S04",
+      "title": "BSD-012: Moisture Control for New Residential Buildings",
+      "publisher": "Building Science Corporation",
+      "url": "https://buildingscience.com/documents/digests/bsd-012-moisture-control-for-new-residential-buildings",
+      "source_type": "technical_institution",
+      "supports": "空気漏れ、水蒸気拡散、液体水、毛細管移動など、建物内の水分移動経路を区別しています。",
+      "limitations": "建築科学の一般原則であり、個別材料の性能を測定したものではありません。",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S05",
+      "title": "WHO Guidelines for Indoor Air Quality: Dampness and Mould",
+      "publisher": "World Health Organization (WHO)",
+      "url": "https://www.who.int/publications/i/item/9789289041683",
+      "source_type": "intergovernmental",
+      "supports": "室内環境と壁体の水蒸気移動、乾燥方向、季節や気候に応じた設計上の考え方を説明しています。",
+      "limitations": "構造設計の一般原則であり、特定住宅の壁構成を指定するものではありません。",
+      "claim_ids": [
+        "C02"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S06",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government",
+      "supports": "湿った材料やカビが生える条件、湿気を早く取り除く必要性を説明しています。",
+      "limitations": "健康と室内環境の一般ガイドであり、建築物の個別検査やカビの種類判定は行いません。",
+      "claim_ids": [
+        "C01"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "NISTIR-4821",
+      "title": "NISTIR 4821: Envelope Design Guidelines for Federal Office Buildings: Thermal Integrity and Airtightness",
+      "publisher": "National Institute of Standards and Technology (NIST), U.S. Department of Commerce",
+      "source_type": "government",
+      "url": "https://www.wbdg.org/FFC/NIST/nist4821.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "建物内部の結露を評価する方法と、材料層の温湿度条件を検討する際の限界を扱っています。",
+      "limitations": "報告書のモデルと前提は特定の条件に基づき、現場の水分源をすべて診断するものではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "core-difference",
+      "text": "二つの現象は、どちらも水蒸気が液体になる点では共通しています。しかし、表面結露は窓ガラスなど目に見える面に現れ、壁体内結露は壁、屋根、床などの層の内側で起こります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "表面結露と壁体内結露の主な違い"
+    },
+    {
+      "type": "table",
+      "caption": "結露が起こる場所と見つけやすさ",
+      "headers": [
+        "比較項目",
+        "表面結露",
+        "壁体内結露"
+      ],
+      "rows": [
+        [
+          "発生場所",
+          "窓、壁、配管など室内から見える表面",
+          "壁、屋根、床の構造層や空洞の内部"
+        ],
+        [
+          "主な条件",
+          "表面温度が接触空気の露点より低い",
+          "内部の温湿度と材料層の構成が結露条件に達する"
+        ],
+        [
+          "見つけやすさ",
+          "水滴や水膜として目に見えることが多い",
+          "材料内部に隠れ、室内から見えない場合がある"
+        ],
+        [
+          "対処の考え方",
+          "表面温度と室内湿度、水分源を確認する",
+          "空気漏れ、水蒸気移動、液体水、乾燥経路を評価する"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05",
+        "S06"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-leakage-vs-diffusion",
+      "text": "壁体内の湿気は一つの経路だけで移動するわけではありません。水蒸気は材料を通って拡散し、湿った空気は隙間や継ぎ目から流れ込み、液体水は雨水や配管漏れ、地面からの移動によって入る場合があります。経路が異なれば、必要な対策も異なります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "談到構造內結露，一般人最先想到的是「水蒸氣穿過牆壁」，也就是水氣擴散（vapor diffusion）。但建築科學研究與實務一再指出，真正把大量濕氣送進牆體或屋頂空腔的，往往不是透過完整石膏板或塗料的擴散作用，而是經由插座盒、管線穿孔、天花板燈具、窗框接縫等細小裂縫鑽入的「空氣滲漏（air leakage）」。",
+      "caption": "主な水分移動経路",
+      "headers": [
+        "経路",
+        "移動の仕組み",
+        "考慮する点"
+      ],
+      "rows": [
+        [
+          "空気漏れ",
+          "水蒸気を含む空気が隙間から移動する",
+          "気密層と圧力差"
+        ],
+        [
+          "水蒸気拡散",
+          "水蒸気が材料を通って移動する",
+          "材料の透湿性と水蒸気圧差"
+        ],
+        [
+          "液体水の浸入",
+          "雨水や配管水が構造へ入る",
+          "防水、排水、配管の状態"
+        ],
+        [
+          "毛細管移動",
+          "水が多孔質材料の細孔を通って移動する",
+          "地面、基礎、コンクリートとの接触"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "濕氣進入構造內部的兩種主要途徑對照",
+      "headers": [
+        "傳輸機制",
+        "驅動力量",
+        "典型進入路徑",
+        "相對影響與控制重點"
+      ],
+      "rows": [
+        [
+          "空氣滲漏（對流搬運）",
+          "室內外風壓、煙囪效應（溫差浮力）、機械換氣壓差",
+          "窗框與牆體接縫、插座與開關盒、管線穿孔、閣樓檢修口",
+          "攜帶的水氣量通常遠高於純擴散；關鍵在於連續的氣密層"
+        ],
+        [
+          "水氣擴散（Vapor Diffusion）",
+          "構造兩側的水氣分壓差（高濃度向低濃度）",
+          "穿過石膏板、木材、保溫材、塗料等材料本體",
+          "速率相對慢，但仍須依當地氣候配置適當透濕層並保留乾燥方向"
+        ]
+      ],
+      "text": "壁体の乾燥方向と気候も重要"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "drying-balance-and-climate",
+      "text": "為什麼「能不能乾」比「有沒有進水氣」更關鍵？"
+    },
+    {
+      "type": "paragraph",
+      "text": "簡易計算だけではすべての水分移動を予測できない"
+    },
+    {
+      "type": "paragraph",
+      "text": "ISO 13788などの簡易評価手法は、一定の温湿度条件を用いて層内の結露リスクを検討します。しかし、空気漏れ、雨水の浸入、毛細管移動、施工時の水分など、現実の壁体で起こるすべての現象を必ずしも再現しません。疑わしい構造では材料、気候、施工状態を含む専門的な評価が必要です。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S04",
+        "NISTIR-4821"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "窓の水滴は表面結露の手がかりになりますが、壁の中の湿気や漏水を直接示すものではありません。壁の変色、臭い、柔らかくなった材料などがある場合は、結露だけと決めつけず、水分源を調べる必要があります。",
+      "title": "目に見える水滴だけで壁体内部の状態は分かりません"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "modeling-limits",
+      "text": "計算工具與現場的落差：ISO 13788（Glaser 法）的限制"
+    },
+    {
+      "type": "paragraph",
+      "text": "在建築設計階段，工程師常會參考國際標準 ISO 13788 中的 Glaser 計算方法，用月平均溫濕度與材料透濕率來檢核牆體內部是否可能達到露點。這是一個有用的基礎篩檢工具，但它屬於簡化穩態模型：它並不納入空氣滲漏帶入的對流水氣、材料的毛細吸水與調濕緩衝、外牆雨水侵入，以及日照造成的水氣反向驅動。因此即使紙面計算未顯示結露，實務上仍取決於施工氣密品質、雨水管理與室內空調使用方式。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "高風險特徵應交由專業評估",
+      "text": "若建築物出現難以用表面結露解釋的徵兆，例如內牆表面大片起泡剝落、持續性霉味但找不到可見水滴、或冬季以外季節冷氣房外牆內側異常濕冷，可能涉及隱藏式構造內受潮或滲漏。切勿自行貿然加貼不透氣的防潮壁紙或密封塗料覆蓋表面，以免反而切斷構造向室內乾燥的路徑；建議由具建築外殼經驗的專業人員以儀器（如濕度計、紅外線熱影像或局部檢視）確認。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C05"
+      ],
+      "text": "ISO 13788 Glaser 方法之適用範圍與假設限制整理自 ISO 標準與 ASHRAE 基礎手冊；不同構造系統須視氣候與施工細節進一步評估。"
+    }
+  ],
+  "related_articles": [
+    "what-role-does-thermal-bridging-play-in-window-condensation",
+    "why-can-a-skylight-collect-more-condensation",
+    "why-can-a-closet-door-show-condensation"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "whb-cond-03-04",
+  "locale": "ja",
+  "slug": "what-is-the-difference-between-surface-condensation-and-interstitial-condensation",
+  "translation_of": "whb-cond-03-04",
+  "topic_id": "condensation",
+  "risk_level": "RED"
+}

@@ -1,0 +1,241 @@
+{
+  "robots": "inherit",
+  "seo_title": "湿った空気が冷たいダクトに触れるとどうなる？露点と結露｜住宅現象研究室",
+  "meta_description": "ダクト表面が周囲の空気の露点より低いと、水蒸気が水滴になることがあります。断熱の切れ目、継ぎ目の漏気、高湿度はダクトの結露リスクを高めます。",
+  "h1": "湿った空気が冷たいダクトに触れると何が起きる？",
+  "dek": "ダクトの外側に結露するかどうかは、冷房の設定温度だけではなく、表面温度と周囲の空気の露点で決まります。",
+  "answer_first": "湿った空気が露点より低いダクト表面に触れると、水蒸気が凝結します。断熱、気密、凝結水の排水を適切に行うと、ダクトや周辺材料への水分の影響を抑えられます。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "湿った空気が、その空気の露点より低いダクト外表面に触れると、水蒸気が液体の水に凝結することがあります。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPAとDOEの資料は、表面温度が周囲の空気の露点を下回ると結露が起こることを説明しています。",
+      "limitations": "個別住宅のダクト温度や水滴の発生原因を測定したものではありません。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "断熱や密封が不十分な冷風ダクトは、暖かく湿った非空調空間で結露しやすくなります。水分はダクト、断熱材、周囲の材料に影響する可能性があります。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "DOE Building AmericaのガイドとEPAの資料は、断熱が不十分な冷たいダクトの結露と周辺材料への影響を説明しています。",
+      "limitations": "実際のリスクはダクトの位置、断熱、継ぎ目、周囲の湿度などによって異なります。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "ダクト外面の結露リスクを下げるには、断熱材の連続性、継ぎ目の気密性、周囲の空気湿度を合わせて確認する必要があります。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "参照資料は、ダクトの断熱・密封と凝結水の管理を扱っています。",
+      "limitations": "個別住宅の検査や数値設計の代わりにはなりません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Sufficient Cavity Space for Flex Ducts",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/resource-guides/sufficient-cavity-space-flex-ducts",
+      "supports": "暖かく湿った空気が冷房用の低温ダクト表面に触れると結露する可能性があり、断熱不足のダクトが錆や周囲材料のカビにつながる場合があると説明しています。",
+      "limitations": "ダクトの配置と施工を主題とする資料であり、すべてのダクトシステムに共通する露点や断熱厚さの数値は示していません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Should You Have the Air Ducts in Your Home Cleaned?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned",
+      "supports": "表面温度が周囲の空気の露点を下回ると結露すること、非空調空間にあるダクトの密封・断熱、冷却コイルの凝結水排水について説明しています。",
+      "limitations": "住宅ダクトの湿気と維持管理を扱う資料であり、ダクトから出る水がすべて同じ原因とは限りません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "空気が水分を運び、湿った空気が露点より低い表面を流れると結露する一般的な仕組みを説明しています。",
+      "limitations": "水分移動の一般原理であり、具体的な結露量は空気の含湿量、表面温度、気流によって変わります。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "冷房運転中は、送風ダクトの内部温度が下がります。ダクトの外側の空気が暖かく湿っていると、湿気が冷たい外壁面に触れることがあります。表面温度が周囲の空気の露点より低ければ、水蒸気の一部が水滴に変わります。冷たい飲み物のグラスの外側に水滴が付くのと同じ仕組みです。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-condensation-appears",
+      "text": "結露水はどこに現れる可能性がある？"
+    },
+    {
+      "type": "paragraph",
+      "text": "ダクトが屋根裏、床下空間、車庫などの非空調空間にあると、周囲の空気はダクト表面より暖かく湿っている場合があります。断熱不足、継ぎ目の漏気、断熱材の破損があると、冷たいダクト表面が湿った空気にさらされやすくなります。水滴は金属面に残ることも、断熱材に吸収されることもあり、最終的に天井、木材、近くの材料に影響する可能性があります。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-insulation-matters",
+      "text": "なぜダクトの断熱と気密が重要なのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "断熱材はダクト外表面が過度に冷たくなるのを抑えます。継ぎ目の密封は、湿った空気が冷たい表面に触れる機会を減らします。断熱材の継ぎ目が連続していない場合や、壁を貫通する箇所に隙間がある場合は、局所的な冷点が残ることがあります。断熱材を厚くするだけで、破損、漏気、周囲の高湿度をすべて解決できるとは限りません。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "distinguish-normal-condensate",
+      "text": "すべての水をダクト外面の結露と考えない"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷却コイルは通常、空気中の水分を取り除きます。凝結水はドレンパンと排水管を通って適切に排出される必要があります。パンに水がたまる、排水管が詰まる、ダクト接続部から漏れる場合は、システムの別の箇所から水が現れることがあります。水跡の位置、ダクト外側の水滴、断熱材の湿りを観察すると、原因を絞り込みやすくなります。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "断熱材が水を吸っている、天井に水染みがある、ダクト内に水がたまり続ける、異臭がする場合は、外側に材料を貼り足すだけではなく、資格を持つHVAC技術者にシステムを点検してもらってください。",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "title": "注意点"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "要点のまとめ"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷たいダクトに結露するかどうかは、周囲の空気の露点とダクト表面温度で決まります。断熱と気密の連続性を確保し、冷却コイルの凝結水が正しく排水されていることも確認します。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "how-does-relative-humidity-change-with-temperature",
+    "what-is-the-role-of-ventilation-in-moisture-control",
+    "why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low"
+  ],
+  "related_topic_ids": [],
+  "content_id": "what-happens-when-humid-air-meets-a-cold-duct",
+  "locale": "ja",
+  "slug": "what-happens-when-humid-air-meets-a-cold-duct",
+  "translation_of": "what-happens-when-humid-air-meets-a-cold-duct",
+  "topic_id": "moisture"
+}

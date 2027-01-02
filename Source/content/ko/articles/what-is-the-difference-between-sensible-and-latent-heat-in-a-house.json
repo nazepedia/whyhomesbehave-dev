@@ -1,0 +1,265 @@
+{
+  "robots": "inherit",
+  "seo_title": "주택의 현열과 잠열 차이는?｜주택 현상 연구실",
+  "meta_description": "현열은 온도를 바꾸는 열이고 잠열은 물의 상태 변화와 관련된 열입니다. 공조는 실내 온도뿐 아니라 습도도 다루므로 두 부하를 함께 고려합니다.",
+  "h1": "주택에서 현열과 잠열은 어떻게 다를까?",
+  "dek": "현열은 공기와 자재의 온도를 바꿉니다. 잠열은 물이 증발하거나 응결할 때 이동하며 온도계 수치를 크게 바꾸지 않고도 습도를 늘리거나 줄일 수 있습니다.",
+  "answer_first": "현열은 공기나 물체의 온도를 바꾸는 열입니다. 잠열은 물이 증발하거나 응결할 때 이동하는 열로 공기 중 수분량과 관련됩니다. 냉방 설비는 실내 온도를 낮출 뿐 아니라 공기에서 수분을 제거하기도 하므로 주택의 냉방 부하에는 두 가지가 모두 포함됩니다.",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "현열은 물질의 온도를 바꾸는 열이며 온도계로 측정하는 온도 변화로 나타납니다.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE Fundamentals는 현열과 잠열을 공조 부하의 서로 다른 요소로 다룹니다.",
+      "limitations": "같은 온도 변화라도 질량과 비열에 따라 필요한 열량은 달라집니다."
+    },
+    {
+      "claim_id": "CL02",
+      "text": "잠열은 물의 증발이나 응결 등 상변화에 따라 이동하는 열입니다. 물이 증발하면 주변에서 열을 흡수하고 응결하면 열을 방출합니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE와 Michigan State University의 습공기·심리 계산 자료는 증발과 응결에 따른 잠열을 설명합니다.",
+      "limitations": "실내 습도 변화를 온도 변화만으로 추정할 수는 없습니다."
+    },
+    {
+      "claim_id": "CL03",
+      "text": "주택 냉방 부하에는 일사와 외기 온도 등에 따른 현열 부하와 사람, 조리, 샤워, 외기 침입 등에 따른 잠열 부하가 모두 포함됩니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE 공조 설계 자료는 실내 현열·잠열 부하를 나누어 평가합니다.",
+      "limitations": "개별 부하 비율은 주택, 기후, 설비, 거주 행동에 따라 달라집니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "CHAPTER 18. NONRESIDENTIAL COOLING AND HEATING LOAD CALCULATIONS",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch18/F25_Ch18_ip.aspx",
+      "source_type": "professional_technical_reference",
+      "supports": "현열과 잠열을 공조 부하의 서로 다른 요소로 정의하고 실내 온도와 습도를 모두 관리해야 하는 이유를 설명합니다.",
+      "limitations": "전문 공조 설계 자료이며 일반 주택의 부하 비율을 고정값으로 제시하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "CHAPTER 23S. AIR-COOLING AND DEHUMIDIFYING COILS",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/S24/SI/s24_ch23/s24_ch23_si.aspx",
+      "source_type": "professional_technical_reference",
+      "supports": "냉각 코일이 공기를 식히는 동시에 수분을 응결시키는 과정과 제습 능력의 평가를 설명합니다.",
+      "limitations": "장비 설계 기술 자료이며 개별 주택의 냉방 부하 계산은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Electrical Tech Note — 386: Psychrometrics",
+      "publisher": "Michigan State University, Biosystems & Agricultural Engineering",
+      "url": "https://www.maec.msu.edu/application/files/6716/4555/7411/Tech_Note_386_Psychrometrics.pdf#page=4",
+      "source_type": "professional_technical_reference",
+      "supports": "습공기 상태, 온도, 수분 함량, 증발·응결에 따른 열 이동을 설명합니다.",
+      "limitations": "교육용 심리 계산 자료이며 특정 주택이나 공조 설비를 평가하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "현열과 잠열은 열이 어떤 변화와 관련되는지를 구분하는 용어입니다. 현열은 온도를 바꾸고 잠열은 물의 상변화와 함께 이동합니다. 주택 공조에서는 방을 차갑게 하는 것뿐 아니라 공기 중 과도한 수분도 제거해야 하므로 두 가지 모두 중요합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "현열: 온도를 바꾸는 열"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sensible-heat-temperature",
+      "text": "방 안 공기, 벽, 가구의 온도를 올리거나 내리는 열이 현열입니다. 온도계 수치에 반영되므로 실내 온도를 설정값까지 낮추는 냉방 부하로 생각할 수 있습니다. 일사, 외기 온도, 사람과 가전제품의 발열 등이 현열 부하에 영향을 줍니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "잠열: 수분의 상태 변화와 함께 이동하는 열"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "물이 증발할 때 액체에서 수증기로 바뀌기 위해 주변에서 열을 흡수합니다. 반대로 수증기가 응결해 액체가 되면 열을 방출합니다. 이 열 이동이 잠열입니다. 샤워, 조리, 실내 빨래 건조, 습한 외기의 유입은 실내 잠열 부하와 관련됩니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "latent-heat-moisture",
+      "text": "什麼是潛熱？",
+      "caption": "현열 부하와 잠열 부하의 사례",
+      "headers": [
+        "부하 유형",
+        "주로 변하는 것",
+        "주택의 사례"
+      ],
+      "rows": [
+        [
+          "현열",
+          "공기나 물체의 온도",
+          "일사, 따뜻한 외기, 사람·가전제품의 발열"
+        ],
+        [
+          "잠열",
+          "공기 중 수분량 또는 물의 상태",
+          "샤워, 조리, 실내 건조, 습한 외기 유입"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "실내 온도가 목표값에 도달해도 공기 중 수분이 많이 남아 있으면 후텁지근하게 느껴질 수 있습니다. 이는 현열 부하는 줄었지만 잠열 부하가 남아 있는 상태로 이해할 수 있습니다. 온도 표시만 보고 냉방이 충분하다고 판단할 수 없는 이유 중 하나입니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "공조 설비는 현열과 잠열을 모두 처리한다"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "home-examples",
+      "text": "냉방 코일 표면이 공기의 이슬점보다 낮아지면 수증기가 응결해 배수됩니다. 이 과정에서는 공기 온도가 내려가는 동시에 수분도 제거됩니다. 설비 능력은 실내 온도를 낮추는 능력뿐 아니라 습기를 얼마나 제거할 수 있는지에도 영향을 받습니다."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "住宅情境",
+        "主要涉及的負荷",
+        "原因"
+      ],
+      "rows": [
+        [
+          "陽光照進窗戶、屋頂受日照",
+          "顯熱為主",
+          "日射讓室內表面與空氣升溫。"
+        ],
+        [
+          "烹調、淋浴、室內晾衣",
+          "顯熱與潛熱都可能存在",
+          "設備與熱水釋熱，水分蒸發也增加室內含濕量。"
+        ],
+        [
+          "多人在室內活動",
+          "顯熱與潛熱",
+          "人體會向環境釋放熱量與水蒸氣。"
+        ],
+        [
+          "冷氣盤管除濕",
+          "同時移除顯熱與潛熱",
+          "盤管冷卻空氣，也可能使水蒸氣凝結排出。"
+        ]
+      ],
+      "caption": "住宅常見活動與設備涉及的顯熱及潛熱負荷比較"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "주택의 냉방 부하를 생각할 때는 실내 온도뿐 아니라 수분원, 실외 습도, 환기, 코일의 제습 능력도 함께 고려해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-temperature-is-not-enough",
+      "text": "실내 온도가 설정값에 도달해도 잠열 부하가 크면 습도가 높게 남을 수 있습니다. 반대로 제습이 진행되어도 실내 온도가 높으면 쾌적하지 않을 수 있습니다. 온도와 수분을 함께 관리하는 것이 중요합니다.",
+      "title": "현열만 보고 냉방 쾌적성을 판단하지 마세요"
+    },
+    {
+      "type": "paragraph",
+      "text": "兩個房間即使溫度相同，若相對濕度不同，人體蒸發散熱的條件也可能不同，因此舒適感未必一樣。冷房設備若只快速降低空氣溫度，卻沒有足夠時間或能力移除水分，室內可能仍然潮濕。相反地，在濕度負荷很低時，設備的除濕需求可能比較小。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "ASHRAE 的顯熱／潛熱負荷與盤管資料，以及心理濕圖原理，支持溫度與含濕量需要分開考慮。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-systems-handle-both",
+      "text": "空調系統如何處理兩種負荷？"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷卻盤管會降低空氣溫度；當盤管表面足夠冷、低於進氣空氣的露點時，也會使一部分水蒸氣凝結，從而移除潛熱。設備的顯熱能力與潛熱能力會受到盤管溫度、空氣流量、運轉時間和室內外濕度影響。不同機型與運轉模式並不完全相同。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "ASHRAE 對除濕盤管表面溫度與凝結條件的說明支持此節。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "簡單記憶方式",
+      "text": "顯熱主要回答「溫度變了多少」；潛熱則關乎「水分增加或移除了多少」。住宅冷房常需同時處理兩者。"
+    },
+    {
+      "type": "paragraph",
+      "text": "理解顯熱與潛熱，有助於解釋為什麼室溫已經下降，房間卻仍可能感到潮濕；也能看出冷房設備不只是把空氣降溫，還可能需要透過凝結作用控制室內水氣。實際負荷比例則應依氣候、住宅與使用行為計算，不能用單一比例套用所有家庭。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本文採用 ASHRAE 與大學教材的基本熱力學定義；未提供特定住宅的負荷比例或設備選型建議。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "content_id": "whb-heat-sensible-latent-01",
+  "locale": "ko",
+  "slug": "what-is-the-difference-between-sensible-and-latent-heat-in-a-house",
+  "translation_of": "whb-heat-sensible-latent-01",
+  "topic_id": "heat-airflow"
+}

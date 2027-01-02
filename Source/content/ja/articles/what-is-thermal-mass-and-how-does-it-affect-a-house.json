@@ -1,0 +1,333 @@
+{
+  "robots": "inherit",
+  "seo_title": "熱容量（サーマルマス）とは？住宅の温度変化に与える影響｜住宅現象研究室",
+  "meta_description": "熱容量の大きい材料は熱を蓄え、温度変化を遅らせます。断熱とは異なり、気候や日射、断熱層との位置関係によって効果が変わります。",
+  "h1": "熱容量（サーマルマス）は住宅にどう影響する？",
+  "dek": "コンクリートやレンガなどの重い材料は熱を蓄え、室内温度の変化を遅らせる場合があります。ただし、熱容量は断熱性能と同じではありません。",
+  "answer_first": "熱容量（サーマルマス）は、材料が熱を蓄えてから放出する能力です。コンクリート、レンガ、石などは温度変化を遅らせることがありますが、熱が通り抜けるのを止める断熱材とは役割が異なります。効果は気候、日射、換気、材料が断熱層の内側にあるか外側にあるかによって変わります。",
+  "claim_ids": [
+    "clm-b06-10-01",
+    "clm-b06-10-02",
+    "clm-b06-10-03",
+    "clm-b06-10-04",
+    "clm-b06-10-05"
+  ],
+  "source_ids": [
+    "src-ashrae-fundamentals",
+    "src-doe-energysaver-thermal-mass",
+    "src-ornl-envelope",
+    "src-bsc-pressures-airflow",
+    "src-abri-building-physics"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-10-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-thermal-mass"
+      ],
+      "text": "熱容量の大きい材料は、多くの熱を蓄え、温度変化を遅らせることがあります。",
+      "supports": "ASHRAE FundamentalsとDOEの高熱容量建築に関する資料は、材料の熱容量と温度変化の時間遅れを説明しています。",
+      "limitations": "熱容量は材料の厚さ、密度、比熱、境界条件によって変わります。"
+    },
+    {
+      "claim_id": "clm-b06-10-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-ornl-envelope"
+      ],
+      "text": "熱容量は断熱とは異なり、熱の移動そのものを必ずしも抑えません。",
+      "supports": "DOEとASHRAEの資料は、熱容量と熱抵抗を異なる熱的性質として扱っています。",
+      "limitations": "重い材料があるだけで熱損失が小さくなるとは限りません。"
+    },
+    {
+      "claim_id": "clm-b06-10-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-doe-energysaver-thermal-mass",
+        "src-ashrae-fundamentals"
+      ],
+      "text": "熱容量の効果は、昼夜の温度差や日射がある気候で現れやすく、材料が室内側に配置されているかにも左右されます。",
+      "supports": "DOEの高熱容量設計資料は、気候と材料の配置が熱容量の効果に関係することを説明しています。",
+      "limitations": "高温多湿で夜間も暖かい気候では、日中の熱を夜に放出できない場合があります。"
+    },
+    {
+      "claim_id": "clm-b06-10-04",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-thermal-mass",
+        "src-ornl-envelope",
+        "src-bsc-pressures-airflow"
+      ],
+      "text": "熱容量のある材料は、室内温度のピークを遅らせたり、日中の温度変動を和らげたりする場合があります。",
+      "supports": "ORNLおよびASHRAEの資料は、熱容量が温度変化の振幅や時間に与える影響を説明しています。",
+      "limitations": "効果は建物の設計、日射遮蔽、換気、断熱によって変わります。"
+    },
+    {
+      "claim_id": "clm-b06-10-05",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-abri-building-physics",
+        "src-doe-energysaver-thermal-mass",
+        "src-bsc-pressures-airflow"
+      ],
+      "text": "湿った材料や屋根・壁体の構成では、熱容量だけでなく湿気の移動と乾燥能力も考慮する必要があります。",
+      "supports": "BSCの水分管理資料は、建物の熱と水分の動きを一体として評価する必要性を示しています。",
+      "limitations": "特定の壁構成の安全性を熱容量だけで判断することはできません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "professional_association",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
+      "supports": "熱容量の概念、重い材料が熱を蓄えて温度変化を遅らせる仕組みを説明しています。",
+      "limitations": "専門的な建築物理資料であり、特定住宅の温度変化を実測したものではありません。",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-doe-energysaver-thermal-mass",
+      "title": "High-Thermal-Mass Construction",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "source_type": "national_lab",
+      "url": "https://basc.pnnl.gov/resource-guides/high-thermal-mass-construction",
+      "supports": "高熱容量材料を住宅設計に利用する考え方と、断熱や日射制御との組み合わせを説明しています。",
+      "limitations": "一般的な設計資料であり、すべての気候で同じ効果を保証しません。",
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-ornl-envelope",
+      "title": "Variables Influenced by Thermal Mass and Its Impact on Energy Performance in Buildings",
+      "organization": "橡樹嶺國家實驗室（Oak Ridge National Laboratory, ORNL）",
+      "source_type": "national_lab",
+      "url": "https://www.ornl.gov/publication/variables-influenced-thermal-mass-and-its-impact-energy-performance-buildings",
+      "supports": "熱容量と室内温度変化、材料の配置、気候の相互作用を説明しています。",
+      "limitations": "研究資料の結果は特定の材料・気候条件に基づき、別の住宅にそのまま適用できません。",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Oak Ridge National Laboratory (ORNL)"
+    },
+    {
+      "source_id": "src-bsc-pressures-airflow",
+      "title": "BSD-012: Moisture Control for New Residential Buildings",
+      "organization": "Building Science Corporation（專業建築物理研究機構）",
+      "source_type": "professional_organization",
+      "url": "https://buildingscience.com/documents/digests/bsd-012-moisture-control-for-new-residential-buildings",
+      "supports": "熱容量が温度変動のピークや時間差に与える影響を説明しています。",
+      "limitations": "研究報告であり、特定住宅の省エネ量を算定したものではありません。",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Building Science Corporation"
+    },
+    {
+      "source_id": "src-abri-building-physics",
+      "title": "屋頂綠化隔熱效能影響因子及組合最適化研究",
+      "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
+      "source_type": "government_research",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39363",
+      "supports": "建物外皮における熱と水分の移動、材料層の乾燥経路を説明しています。",
+      "limitations": "一般的な建築科学資料であり、個別住宅の壁体構成を設計するものではありません。",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Architecture and Building Research Institute, Ministry of the Interior, Taiwan"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-thermal-mass-is",
+      "text": "熱容量の大きい材料は、温度が変わるまでに多くの熱を吸収または放出します。コンクリート、レンガ、石などの重い材料は、室内温度の変化を遅らせる場合があります。これを熱容量、またはサーマルマスと呼びます。"
+    },
+    {
+      "type": "paragraph",
+      "text": "熱容量は断熱と同じではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "断熱材は熱が材料を通り抜ける速度を遅らせます。一方、熱容量の大きい材料は熱を蓄え、後で放出します。重いコンクリート壁が熱を蓄えても、断熱されていなければ熱は外へ移動し続ける場合があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-thermal-mass"
+      ],
+      "claim_ids": [
+        "clm-b06-10-01"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "caption": "熱容量と断熱の違い",
+      "headers": [
+        "性質",
+        "主な役割",
+        "材料の例"
+      ],
+      "rows": [
+        [
+          "熱容量",
+          "熱を蓄え、温度変化を遅らせる",
+          "コンクリート、レンガ、石"
+        ],
+        [
+          "断熱",
+          "熱の移動を遅らせる",
+          "グラスウール、硬質フォーム、セルロース"
+        ],
+        [
+          "熱容量＋断熱",
+          "熱を蓄えつつ外への熱移動を抑える",
+          "断熱層の内側に配置した重い床や壁"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "thermal-lag-and-not-insulation",
+      "text": "熱容量の効果は、日中に太陽や外気から熱を受け取り、夜間に温度が下がると蓄えた熱を放出できる場合に現れやすくなります。昼夜の温度差が小さい地域では、材料が冷える時間が足りず、熱が蓄積して室内を暑くすることもあります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "材料をどこに置くかも重要"
+    },
+    {
+      "type": "paragraph",
+      "text": "熱容量のある床や壁が断熱層の内側にあると、室内温度の変化を緩和しやすくなります。重い材料が断熱層の外側にある場合は、室内の温度変動に対する効果が小さくなることがあります。日射遮蔽、夜間換気、断熱の連続性も合わせて考える必要があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-ornl-envelope"
+      ],
+      "claim_ids": [
+        "clm-b06-10-02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "caption": "気候と設計条件による熱容量の効果",
+      "headers": [
+        "条件",
+        "期待される効果",
+        "注意点"
+      ],
+      "rows": [
+        [
+          "昼夜の温度差が大きい",
+          "夜間に熱を放出し、日中のピークを遅らせる場合がある",
+          "夜間に外気で冷やせる経路が必要"
+        ],
+        [
+          "日中の日射が強い",
+          "日射熱を蓄えて温度上昇を遅らせる場合がある",
+          "遮蔽がなければ蓄熱量が大きくなる"
+        ],
+        [
+          "夜も高温多湿",
+          "蓄えた熱を放出できず、室内に熱が残る場合がある",
+          "熱容量だけでは快適性を改善できない"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-thermal-mass",
+        "src-ashrae-fundamentals"
+      ],
+      "claim_ids": [
+        "clm-b06-10-03"
+      ],
+      "text": "熱容量は単独で住宅の快適性を決めません。材料、気候、日射、換気、断熱層の位置を組み合わせて評価します。高温多湿の地域では、夜間に冷やせるか、室内へ湿気を入れずに熱を逃がせるかも重要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "depends-on-climate-and-design",
+      "text": "重い材料は温度変化を遅らせますが、熱を遮断するものではありません。気候に合わない配置や不十分な断熱では、蓄えた熱が室内に残る場合もあります。",
+      "title": "熱容量の大きい材料を追加するだけで省エネになるとは限りません"
+    },
+    {
+      "type": "table",
+      "caption": "不同氣候與設計條件下，熱質量對住宅的可能影響",
+      "headers": [
+        "氣候與使用條件",
+        "典型熱物理互動",
+        "對室內的可能結果"
+      ],
+      "rows": [
+        [
+          "晝夜溫差大、乾燥氣候＋外隔熱＋外遮陽＋夜間換氣",
+          "日間吸收室內多餘熱量（或冬季被動吸收可控日照），夜間靠涼爽空氣帶走儲熱",
+          "溫度起伏明顯平緩，通常有助於減少冷暖氣尖峰需求"
+        ],
+        [
+          "亞熱帶／熱帶高濕、晝夜溫差小＋未遮陽西曬牆或混凝土平屋頂",
+          "日間強烈吸收太陽熱，但夜晚室外依然悶熱且濕度偏高，熱量難以迅速排出",
+          "傍晚與深夜牆面天花板持續放熱，延長室內悶熱並增加空調負荷"
+        ],
+        [
+          "只有晚上回家短時間開冷氣的間歇使用住宅",
+          "已蓄熱的混凝土牆面在開機時持續向外放熱，空調必須同時冷卻空氣與牆體",
+          "初期降溫體感較慢，表面輻射溫度仍可能偏高"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "也因為如此，隔熱層裝在熱質量的哪一側十分關鍵：在多數講求穩定室溫的設計中，將隔熱放在高熱質量構造的「外側」，可以擋住室外太陽與極端氣溫直接加熱牆體，同時讓內側牆體穩定調節室內溫度。但在只有短暫回家才需要開空調或暖氣的空間裡，過大的裸露內側熱質量有時反而讓房間變涼或變暖的速度變慢。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-thermal-mass",
+        "src-ornl-envelope",
+        "src-bsc-pressures-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-10-04"
+      ],
+      "text": "依據美國能源部、橡樹嶺國家實驗室與 Building Science Corporation 原則，熱質量效益仰賴晝夜溫差、外隔熱配置、遮陽與夜間通風條件互相配合。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-abri-building-physics",
+        "src-doe-energysaver-thermal-mass",
+        "src-bsc-pressures-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-10-05"
+      ],
+      "text": "依據內政部建築研究所亞熱帶建築物理原則及美國能源部／BSC 指南，在溫差小且高濕未遮陽的條件下，高熱質量外殼可能延長夜間悶熱。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "台灣公寓與老屋的常見體感",
+      "text": "台灣常見的鋼筋混凝土公寓或頂樓空間，夏天太陽下山後明明室外稍稍降溫，牆壁摸起來卻依然溫熱、不開冷氣就很難散去，正是「高熱質量外殼＋日間蓄熱＋夜間散熱條件不足」的典型展現。同時在濕熱氣候夜晚若想靠開窗「夜間排熱」，也須留意當時戶外濕度是否偏高，避免雖帶走了部分顯熱卻引入過多水氣，結果仍取決於當天氣候條件。"
+    }
+  ],
+  "related_articles": [
+    "why-can-an-attic-stay-hot-even-after-sunset",
+    "how-does-insulation-in-a-wall-change-heat-flow",
+    "how-does-roof-color-affect-attic-temperature",
+    "what-is-the-difference-between-conduction-convection-and-radiation-in-a-house"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "whb-b06-10",
+  "locale": "ja",
+  "slug": "what-is-thermal-mass-and-how-does-it-affect-a-house",
+  "translation_of": "whb-b06-10",
+  "topic_id": "heat-airflow"
+}

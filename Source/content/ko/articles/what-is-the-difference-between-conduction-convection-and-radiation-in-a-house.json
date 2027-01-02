@@ -1,0 +1,305 @@
+{
+  "robots": "inherit",
+  "seo_title": "주택의 전도·대류·복사 차이는?｜주택 현상 연구실",
+  "meta_description": "주택의 열은 주로 고체를 통한 전도, 공기 이동에 따른 대류, 전자기파를 통한 복사로 이동합니다. 각 원리와 집 안의 사례를 설명합니다.",
+  "h1": "주택에서 전도, 대류, 복사는 어떻게 다를까?",
+  "dek": "열은 벽과 지붕 자재를 통과하고 공기 흐름을 타고 이동하며 떨어진 표면 사이의 복사로도 전달됩니다. 세 가지 메커니즘을 구분하면 실내의 더위와 추위의 원인을 이해하기 쉽습니다.",
+  "answer_first": "주택의 열은 주로 세 가지 방식으로 이동합니다. 전도는 목재, 금속, 유리, 단열재 같은 고체 내부를 통과하는 열 이동입니다. 대류는 따뜻하거나 차가운 공기가 움직이며 열을 운반하는 현상입니다. 복사는 공기를 거치지 않고 표면 사이에서 전자기파로 열을 주고받는 방식입니다. 실제 주택에서는 세 가지가 동시에 작용해 쾌적성, 에너지 사용, 결로 조건에 영향을 줍니다.",
+  "claim_ids": [
+    "clm-b06-02-01",
+    "clm-b06-02-02",
+    "clm-b06-02-03",
+    "clm-b06-02-04",
+    "clm-b06-02-05"
+  ],
+  "source_ids": [
+    "src-ashrae-fundamentals",
+    "src-doe-energysaver-insulation",
+    "src-ashrae-55",
+    "src-ornl-envelope",
+    "src-abri-building-physics"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-02-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-insulation"
+      ],
+      "text": "전도는 고체 자재 내부를 통해 열이 이동하는 현상입니다. 벽, 바닥, 지붕 자재와 단열층을 가로지르는 구조재를 통해 발생합니다.",
+      "supports": "ASHRAE Fundamentals와 DOE 단열 자료는 자재를 통한 열 이동과 단열의 역할을 설명합니다.",
+      "limitations": "자재의 열전도율과 실제 열손실은 두께, 온도 차, 구성에 따라 달라집니다."
+    },
+    {
+      "claim_id": "clm-b06-02-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-insulation"
+      ],
+      "text": "대류는 공기와 같은 유체가 움직이며 열을 운반하는 현상입니다. 온도 차에 의한 자연대류와 팬이나 기계 설비가 만드는 강제대류가 있습니다.",
+      "supports": "ASHRAE Fundamentals와 건축 물리 자료는 자연대류와 강제대류를 설명합니다.",
+      "limitations": "공기 흐름은 개구부, 압력 차, 팬, 실내 배치에 따라 달라집니다."
+    },
+    {
+      "claim_id": "clm-b06-02-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-ashrae-55"
+      ],
+      "text": "복사는 표면 사이에서 전자기파를 통해 열이 이동하는 현상입니다. 표면이 직접 접촉하거나 공기가 흐를 필요가 없습니다.",
+      "supports": "ASHRAE와 건물 외피 자료는 복사 열교환과 실내외 표면의 열수지를 설명합니다.",
+      "limitations": "복사열의 크기는 표면 온도, 방사율, 보이는 면적과 위치 관계에 따라 달라집니다."
+    },
+    {
+      "claim_id": "clm-b06-02-04",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-ornl-envelope",
+        "src-doe-energysaver-insulation",
+        "src-abri-building-physics"
+      ],
+      "text": "주택에서는 전도, 대류, 복사가 동시에 일어나며 각 경로의 비중은 기후, 자재, 공기 누설, 설비 운전 조건에 따라 달라집니다.",
+      "supports": "ASHRAE 55와 건축과학 자료는 열 이동과 실내 열적 쾌적성의 관계를 다룹니다.",
+      "limitations": "세 메커니즘만 따로 살펴보는 것으로 특정 주택의 쾌적성이나 에너지 성능을 진단할 수는 없습니다."
+    },
+    {
+      "claim_id": "clm-b06-02-05",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-ashrae-55"
+      ],
+      "text": "차가운 표면과 습한 공기가 만나면 대류로 운반된 수증기가 표면에서 응결할 수 있습니다. 열교나 공기 누설은 그 조건에 영향을 줄 수 있습니다.",
+      "supports": "ASHRAE와 건물 외피 자료는 표면 온도, 공기 이동, 결로의 관계를 설명합니다.",
+      "limitations": "결로 여부는 이슬점과 표면 온도를 비교해야 하며 열 이동의 종류만으로 결정되지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "professional_association",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
+      "supports": "전도, 대류, 복사를 포함한 건축 물리의 기본 열 이동을 설명하고 주택 벽·지붕·바닥에 적용되는 원리를 제시합니다.",
+      "limitations": "전문 교재이며 특정 주택의 현장 측정값이나 진단 결과는 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-doe-energysaver-insulation",
+      "title": "Heat Flow",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "source_type": "government",
+      "url": "https://bsesc.energy.gov/energy-basics/heat-flow",
+      "supports": "단열재가 건물 외피를 통한 열 이동을 어떻게 줄이는지, 자재 두께와 열저항이 중요하다는 점을 설명합니다.",
+      "limitations": "일반 에너지 절약 자료이며 개별 주택의 모든 열 이동 경로를 정량 평가하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE), Building Science Education",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-ashrae-55",
+      "title": "ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy",
+      "supports": "실내의 열적 쾌적성은 공기 온도뿐 아니라 표면 온도, 기류, 복사 환경에도 영향을 받는다고 설명합니다.",
+      "limitations": "쾌적성 평가 체계이며 특정 주택 거주자의 느낌을 예측하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-ornl-envelope",
+      "title": "Variables Influenced by Thermal Mass and Its Impact on Energy Performance in Buildings",
+      "organization": "橡樹嶺國家實驗室（Oak Ridge National Laboratory, ORNL）",
+      "source_type": "national_lab",
+      "url": "https://www.ornl.gov/publication/variables-influenced-thermal-mass-and-its-impact-energy-performance-buildings",
+      "supports": "건물 외피의 전도, 대류, 복사 상호작용과 열교·공기 누설 등의 영향을 다룹니다.",
+      "limitations": "건물 외피의 일반 원칙이며 개별 주택의 열손실을 측정한 것은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Oak Ridge National Laboratory (ORNL)"
+    },
+    {
+      "source_id": "src-abri-building-physics",
+      "title": "建築物屋頂單一建材之隔熱性能研究與檢測方法分析",
+      "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
+      "source_type": "government_research",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38065",
+      "supports": "건물의 열·습기 거동과 실내 열 이동에 관한 원리를 설명합니다.",
+      "limitations": "일반 건축 물리 자료이며 특정 주택의 설계나 성능을 보장하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Architecture and Building Research Institute (ABRI), Ministry of the Interior, Taiwan"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "three-modes-overview",
+      "text": "주택의 열은 고체 자재, 움직이는 공기, 표면 사이의 복사라는 서로 다른 경로로 이동합니다. 세 메커니즘은 따로 정의할 수 있지만 실제 방에서는 동시에 작용합니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "세 가지 열 이동 메커니즘 비교"
+    },
+    {
+      "type": "table",
+      "caption": "주택에서 일어나는 세 가지 열 이동",
+      "headers": [
+        "메커니즘",
+        "열이 이동하는 방식",
+        "주택 안의 사례"
+      ],
+      "rows": [
+        [
+          "전도(Conduction)",
+          "고체 자재 내부를 통해 열이 이동한다.",
+          "지붕, 벽, 바닥, 창유리, 구조재를 통한 열 이동."
+        ],
+        [
+          "대류(Convection)",
+          "공기와 같은 유체가 움직이며 열을 운반한다.",
+          "창가의 차가운 공기 하강, 난방 송풍, 틈새로 들어오는 외기."
+        ],
+        [
+          "복사(Radiation)",
+          "표면에서 전자기파 형태로 열을 방출하고 흡수한다.",
+          "햇빛으로 데워진 창과 지붕, 차가운 유리로 향하는 실내 복사열."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "conduction-in-homes",
+      "text": "전도는 자재의 온도가 높은 쪽에서 낮은 쪽으로 열이 이동하는 현상입니다. 금속, 목재, 석고보드, 유리, 단열재는 모두 열을 전달하지만 그 정도는 다릅니다. 단열재는 열전도를 늦춥니다. 반면 장선이나 금속 부재가 단열층을 가로지르면 열교라는 별도의 전도 경로가 남을 수 있습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "대류에서는 공기의 이동 자체가 열을 운반합니다. 따뜻한 공기는 밀도가 낮아져 상승하고 차가운 공기는 내려오므로 실내에 자연 순환이 생길 수 있습니다. 팬, 송풍기, 환기 시스템은 강제적인 공기 이동을 만듭니다. 틈새 누기도 열과 수증기를 함께 운반할 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-insulation"
+      ],
+      "claim_ids": [
+        "clm-b06-02-01"
+      ],
+      "text": "복사는 공기를 거치지 않고 열을 전달합니다. 햇빛은 지붕, 창문, 바닥, 가구를 데우고 따뜻해진 표면은 주변으로 적외선을 방출합니다. 반대로 차가운 창이나 외벽을 향한 표면은 실내 사람이나 물체로부터 복사열을 받아들이므로 공기 온도가 같아도 차갑게 느껴질 수 있습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "convection-in-homes",
+      "text": "예를 들어 겨울철 창가에서는 유리를 통한 전도, 창 근처에서 냉각된 공기의 대류, 사람 몸에서 차가운 유리로 향하는 복사가 동시에 일어납니다. 체감 온도는 실내 공기 온도만으로 결정되지 않습니다. 표면 온도, 기류, 복사 환경도 쾌적성에 영향을 줍니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "어떤 메커니즘을 개선할지는 원인에 따라 달라집니다. 벽과 지붕을 통한 열 이동에는 단열과 열교 대책, 공기 흐름에는 기밀 처리와 계획 환기, 복사로 인한 불쾌감에는 일사 차단과 표면 온도 개선이 관련됩니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-insulation"
+      ],
+      "claim_ids": [
+        "clm-b06-02-02"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "items": [
+        "벽과 지붕을 통한 열 이동이 크다면 연속된 단열층과 열교 대책을 살펴봅니다.",
+        "공기 흐름이나 외풍이 문제라면 기밀 처리, 급·배기 경로, 설비 기류를 확인합니다.",
+        "일사나 차가운 표면의 복사가 불쾌하다면 창 차양, 표면 온도, 가구 배치를 고려합니다.",
+        "결로가 있다면 표면 온도와 공기의 이슬점, 수분원을 함께 확인합니다."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "radiation-in-homes",
+      "text": "주택의 열 문제는 전도, 대류, 복사의 여러 경로가 겹쳐 나타납니다. 단열재를 추가하거나 팬을 돌리거나 커튼을 닫는 한 가지 조치만으로 모든 열 이동을 해결할 수는 없습니다.",
+      "title": "세 가지 메커니즘을 하나의 원인으로 단정하지 마세요"
+    },
+    {
+      "type": "paragraph",
+      "text": "許多人容易把「輻射」與核能或電磁波安全疑慮混為一談，其實在建築物理中，熱輻射只是所有高於絕對零度的物體都在進行的表面能量交換。夏天正午曬得發燙的鐵皮屋頂底面，會向閣樓地板與下方空間發出大量紅外線熱輻射；即使閣樓裡完全沒有風，熱能一樣可以跨越空氣層傳遞下去。相反地，冬天若站在面積很大的單層冷玻璃旁，即使溫度計顯示室內空氣是溫暖的，你的皮膚仍會淨輻射熱量給冷玻璃，因而產生涼意。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-ashrae-55"
+      ],
+      "claim_ids": [
+        "clm-b06-02-03"
+      ],
+      "text": "依據 ASHRAE Fundamentals 與 ASHRAE Standard 55，表面間的熱輻射交換不需介質且會影響人體熱平衡。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "combined-action-and-comfort",
+      "text": "真實住宅幾乎總是三種機制同時合作"
+    },
+    {
+      "type": "paragraph",
+      "text": "以一間常見的住宅外牆為例：太陽先透過輻射加熱外牆表面（同時部分熱量經由室外空氣對流帶走），熱再以傳導穿過外牆板與保溫層；如果牆內中空層有孔隙或溫差，空氣會出現微小的對流循環，並同時在內外表面間進行輻射交換；最後熱量抵達室內壁面，再透過自然對流與輻射進入房間、影響人體的冷暖感受。"
+    },
+    {
+      "type": "paragraph",
+      "text": "這也解釋了為什麼建築熱舒適評估（如 ASHRAE Standard 55）不會只看溫度計上的空氣溫度，而是同時納入平均輻射溫度、空氣流速與濕度等因素。改變了其中一種機制（例如加上遮陽降低玻璃表面溫度），有時比單純調低冷氣設定溫度更能改善靠近窗邊的體感。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "材料與工法的對應條件",
+      "text": "不同的隔熱材料並非「萬用」。多數蓬鬆纖維狀隔熱材主要靠困住靜止空氣來降低傳導與牆內對流；輻射阻隔層（如低放射率鋁箔）則必須面對「空氣層」才能有效抑制輻射交換——若直接緊貼夾在固體層之間，熱量仍會經由傳導越過它。實際效果永遠取決於安裝位置與周邊構造條件。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ornl-envelope",
+        "src-doe-energysaver-insulation",
+        "src-abri-building-physics"
+      ],
+      "claim_ids": [
+        "clm-b06-02-04"
+      ],
+      "text": "依據橡樹嶺國家實驗室建築外殼研究、美國能源部指南與內政部建築研究所外殼熱傳原則，牆體、屋頂與窗戶中常同時存在傳導、對流與輻射三種路徑。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-55"
+      ],
+      "claim_ids": [
+        "clm-b06-02-05"
+      ],
+      "text": "依據 ANSI/ASHRAE Standard 55，室內熱舒適由空氣溫度、平均輻射溫度、空氣流速、濕度、衣著與代謝率共同決定。"
+    }
+  ],
+  "related_articles": [
+    "how-does-insulation-in-a-wall-change-heat-flow",
+    "how-does-roof-color-affect-attic-temperature",
+    "why-can-a-house-feel-drafty-even-when-windows-are-closed",
+    "what-is-thermal-mass-and-how-does-it-affect-a-house"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "whb-b06-02",
+  "locale": "ko",
+  "slug": "what-is-the-difference-between-conduction-convection-and-radiation-in-a-house",
+  "translation_of": "whb-b06-02",
+  "topic_id": "heat-airflow"
+}

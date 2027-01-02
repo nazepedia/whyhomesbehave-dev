@@ -1,0 +1,235 @@
+{
+  "robots": "inherit",
+  "seo_title": "슬래브 아래 토양 수분은 주택에 어떤 영향을 줄까?｜주택 현상 연구실",
+  "meta_description": "슬래브 아래 토양 수분은 모세관 이동과 수증기 확산을 통해 콘크리트나 실내에 영향을 줄 수 있습니다. 배수와 모세관 차단도 중요합니다.",
+  "h1": "슬래브 아래 토양 수분은 어떤 역할을 할까?",
+  "dek": "콘크리트 슬래브 아래의 흙은 수분원이 될 수 있습니다. 물은 공극이나 균열을 통해 올라오고 수증기 형태로 슬래브를 통과할 수도 있습니다.",
+  "answer_first": "슬래브 아래 토양은 수분원이 될 수 있으며 지면의 수분은 모세관 이동, 액체 물 침투, 수증기 확산 등의 경로로 콘크리트와 실내에 영향을 줄 수 있습니다. 슬래브 아래 배수, 자갈층, 모세관 차단층, 방습 시트는 서로 다른 역할을 합니다. 실내 습기나 바닥재 손상을 조사할 때는 토양 수분뿐 아니라 배수, 균열, 슬래브 구성을 확인해야 합니다.",
+  "claim_ids": [
+    "WHB-MOI-008-C01",
+    "WHB-MOI-008-C02",
+    "WHB-MOI-008-C03",
+    "WHB-MOI-008-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-008-S01",
+    "WHB-MOI-008-S02",
+    "WHB-MOI-008-S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-008-C01",
+      "text": "슬래브 아래의 젖은 토양은 콘크리트나 바닥 구조로 수분을 공급할 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S01",
+        "WHB-MOI-008-S02"
+      ],
+      "supports": "DOE 수분 이동 자료는 지면에서 건물 내부로 수분이 이동하는 경로를 설명합니다.",
+      "limitations": "토양 수분의 양과 이동 속도는 지반, 지하수위, 배수, 슬래브 구성에 따라 달라집니다."
+    },
+    {
+      "claim_id": "WHB-MOI-008-C02",
+      "text": "모세관 이동은 다공성 자재의 공극을 따라 액체 물이 이동하는 현상입니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S02"
+      ],
+      "supports": "BSC 건축과학 자료는 콘크리트와 기초에서의 모세관 이동 및 차단층의 역할을 설명합니다.",
+      "limitations": "모세관 이동은 수증기 확산이나 공기 누설과 다른 경로입니다."
+    },
+    {
+      "claim_id": "WHB-MOI-008-C03",
+      "text": "슬래브 아래 자갈이나 모세관 차단층은 지면에서 액체 물이 올라오는 것을 줄이는 데 사용됩니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S02",
+        "WHB-MOI-008-S03"
+      ],
+      "supports": "DOE 바닥·슬래브 자료는 입상층과 모세관 차단의 원리를 설명합니다.",
+      "limitations": "자갈층만으로 수증기 확산이나 모든 수분 이동이 막히는 것은 아닙니다."
+    },
+    {
+      "claim_id": "WHB-MOI-008-C04",
+      "text": "방습 시트나 슬래브 하부의 수분 제어층은 수증기 이동을 줄이는 목적으로 사용됩니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S02"
+      ],
+      "supports": "DOE와 BSC 자료는 슬래브 아래 방습층과 수분 관리의 역할을 다룹니다.",
+      "limitations": "자재, 이음부, 관통부, 시공 상태가 불충분하면 성능이 떨어집니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-008-S01",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "supports": "지면에서 건물로 수분이 이동하는 방식과 공기·수증기·액체 물의 서로 다른 경로를 설명합니다.",
+      "limitations": "일반 건축과학 자료이며 개별 주택의 슬래브를 검사한 것은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-008-S02",
+      "title": "BSI-125: Concrete Basement Foundations",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
+      "supports": "콘크리트와 기초의 수분 이동, 모세관 현상, 방습층의 역할을 설명합니다.",
+      "limitations": "건축과학 원리를 다루며 특정 현장의 지하수위나 수분량을 측정하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": "2021-07-20",
+      "source_type": "professional_organization"
+    },
+    {
+      "source_id": "WHB-MOI-008-S03",
+      "title": "Crawlspace: Capillary Break at Crawlspace Floors",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/crawlspace-capillary-break-crawlspace-floors",
+      "supports": "바닥과 슬래브 아래에 설치하는 입상층, 모세관 차단, 배수의 기본을 설명합니다.",
+      "limitations": "일반 시공 안내이며 특정 주택의 지반이나 배수 설계를 지정하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "콘크리트 슬래브 아래의 흙은 주택의 수분원이 될 수 있습니다. 빗물이나 지하수로 토양이 젖어 있으면 물이 슬래브 균열이나 접합부를 통해 액체 상태로 들어오거나 공극을 따라 모세관 이동할 수 있습니다. 수증기가 콘크리트를 통과해 확산할 수도 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S01",
+        "WHB-MOI-008-S02"
+      ],
+      "text": "액체 물, 모세관 이동, 수증기 확산은 서로 다른 경로다"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-soil-moisture-moves",
+      "text": "액체 물은 균열과 접합부를 통해 들어옵니다. 모세관 이동은 자재의 공극을 따라 액체 물이 이동하는 현상입니다. 수증기 확산은 수증기압 차이로 자재 내부를 통과합니다. 서로 다른 메커니즘이므로 한 가지 대책으로 모두 막을 수는 없습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "土壤中的水分可透過不同方式移動。液態水可能受重力或水壓影響而流向基礎；毛細作用可讓水沿著細小孔隙移動；水蒸氣則可能透過材料擴散。混凝土具有孔隙，板與牆的接縫、裂縫或穿管位置也可能成為局部傳濕路徑。這些機制的相對重要性，會隨土壤、地下水位、材料及施工細節改變。",
+      "caption": "슬래브 아래에서 사용되는 주요 수분 관리층",
+      "headers": [
+        "층·부품",
+        "주요 역할",
+        "이것만으로 해결할 수 없는 것"
+      ],
+      "rows": [
+        [
+          "배수·입상층",
+          "물이 잘 빠지게 하고 슬래브 아래 물 고임을 줄인다",
+          "수증기 확산을 완전히 막는 것"
+        ],
+        [
+          "모세관 차단층",
+          "공극을 통한 액체 물의 상승을 줄인다",
+          "균열이나 배관 누수를 수리하는 것"
+        ],
+        [
+          "방습 시트",
+          "지면에서 올라오는 수증기 이동을 줄인다",
+          "불완전한 이음부나 관통부의 물 유입을 모두 막는 것"
+        ],
+        [
+          "콘크리트 슬래브",
+          "바닥의 구조면을 만든다",
+          "그 자체가 완전한 방수층이 되는 것"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S01",
+        "WHB-MOI-008-S02"
+      ],
+      "text": "토양 수분의 영향을 줄이려면 배수, 입상층, 모세관 차단, 방습 시트가 각각의 목적에 맞아야 합니다. 시트에 구멍이 있거나 이음부가 열려 있거나 배관 주변 처리가 불완전하면 다른 경로로 수분이 이동할 수 있습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "layers-under-concrete-slab",
+      "text": "슬래브 표면의 습기를 보면 원인을 구분해야 한다"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**排水層：**碎石或專用排水材料可協助水分移動至設計的排水位置，減少水在板下滯留。",
+        "**毛細斷開層：**粒徑與材料配置可降低液態水沿細小孔隙向上移動的機會。",
+        "**水蒸氣控制層：**連續且妥善接合的防潮膜可限制土壤水蒸氣進入板體或室內。",
+        "**裂縫與穿孔處理：**接縫及穿透位置需要符合設計的密封與水分控制要求。"
+      ],
+      "style": "unordered",
+      "text": "바닥재 변색, 곰팡이 냄새, 젖은 마감재가 있어도 원인이 반드시 토양 수분인 것은 아닙니다. 배관 누수, 외부 배수, 표면 결로, 빗물 침투도 고려해야 합니다. 발생 시기, 비와의 관계, 젖은 위치, 슬래브 주변 배수 상태를 확인합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S02",
+        "WHB-MOI-008-S03"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "items": [
+        "비가 온 뒤 젖는다면 지붕·외벽에서 들어오는 물과 건물 주변 배수를 확인합니다.",
+        "바닥의 넓은 범위에서 습기가 계속되면 지면 수분과 슬래브 아래 층 구성을 확인합니다.",
+        "배관 근처 등 국소적으로 젖으면 누수 가능성을 별도로 조사합니다.",
+        "새 바닥재나 방습재를 설치하기 전에 습기가 어느 방향으로 건조될 수 있는지 확인합니다."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "slab-surface-condensation",
+      "text": "板面潮濕也可能是結露，而非直接滲水"
+    },
+    {
+      "type": "paragraph",
+      "text": "슬래브 아래 토양 수분은 한 가지 가능성일 뿐이며 액체 물, 모세관 이동, 수증기 확산, 누수, 결로 등 여러 경로가 있습니다. 배수와 슬래브 구성을 확인하고 표면만 덮어 수분을 가두지 않도록 해야 합니다.",
+      "title": "바닥 표면의 습기만으로 슬래브 아래 수분원을 특정할 수 없습니다"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S02"
+      ],
+      "text": "本段「板面潮濕也可能是結露，而非直接滲水」參照Building Science Corporation資料；來源涵蓋說明地下室地坪下的塑膠防潮層、碎石層、混凝土板水分傳輸，以及板面低溫和材料受潮的關係。。適用限制為文章是建築科學技術說明，實際構造性能取決於施工年代、材料、地下水位與接縫細節。；個別住宅仍須依現場條件判斷。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "若混凝土地坪持續滲水或出現裂縫出水，應由具相關經驗的專業人員檢查。板下防潮層、排水系統與表面塗層各自處理不同問題，不能視為可任意互換。",
+      "title": "防潮、排水與表面塗層處理不同問題"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S02",
+        "WHB-MOI-008-S03"
+      ],
+      "text": "本段「板面潮濕也可能是結露，而非直接滲水」參照Building Science Corporation、U.S. Department of Energy, Building Science Education資料；來源涵蓋說明地下室地坪下的塑膠防潮層、碎石層、混凝土板水分傳輸，以及板面低溫和材料受潮的關係。；說明土壤水分可能以液態水或水蒸氣形式進入地板下空間，並介紹地面覆蓋層及排水管理。。適用限制為文章是建築科學技術說明，實際構造性能取決於施工年代、材料、地下水位與接縫細節。；內容針對地板下空間，與不同形式的地坪底板細節並非完全相同。；個別住宅仍須依現場條件判斷。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-stay-damp-after-dehumidifying",
+    "why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "whb-moisture-zh-tw-008",
+  "locale": "ko",
+  "slug": "what-role-does-soil-moisture-play-under-a-slab",
+  "translation_of": "whb-moisture-zh-tw-008",
+  "topic_id": "moisture",
+  "risk_level": "YELLOW"
+}

@@ -1,0 +1,305 @@
+{
+  "robots": "inherit",
+  "seo_title": "住宅における熱伝導・対流・放射の違いとは？｜住宅現象研究室",
+  "meta_description": "住宅の熱移動は、主に固体を通る伝導、空気の移動による対流、電磁波による放射の三つで起こります。それぞれの仕組みと住宅内の例を説明します。",
+  "h1": "住宅における熱伝導、対流、放射はどう違う？",
+  "dek": "熱は壁や屋根の材料を通り、空気の流れに乗り、離れた表面との放射によって移動します。三つの仕組みを区別すると、室内の暑さや冷えの原因を理解しやすくなります。",
+  "answer_first": "住宅の熱は、主に三つの方法で移動します。熱伝導は木材、金属、ガラス、断熱材などの固体内部を通る熱の移動です。対流は暖かい空気や冷たい空気が動くことで熱を運びます。放射は、空気を介さず表面から電磁波として熱をやり取りする仕組みです。実際の住宅では三つが同時に作用し、快適性、エネルギー使用、結露条件に影響します。",
+  "claim_ids": [
+    "clm-b06-02-01",
+    "clm-b06-02-02",
+    "clm-b06-02-03",
+    "clm-b06-02-04",
+    "clm-b06-02-05"
+  ],
+  "source_ids": [
+    "src-ashrae-fundamentals",
+    "src-doe-energysaver-insulation",
+    "src-ashrae-55",
+    "src-ornl-envelope",
+    "src-abri-building-physics"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-02-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-insulation"
+      ],
+      "text": "熱伝導は、固体材料の内部を通って熱が移動する現象です。壁、床、屋根の材料や、断熱層を横切る構造材を通じて起こります。",
+      "supports": "ASHRAE FundamentalsとDOEの断熱資料は、材料を通る熱移動と断熱の役割を説明しています。",
+      "limitations": "材料の熱伝導率や実際の熱損失は、厚さ、温度差、構成によって異なります。"
+    },
+    {
+      "claim_id": "clm-b06-02-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-insulation"
+      ],
+      "text": "対流は、空気などの流体が動いて熱を運ぶ現象です。温度差による自然対流と、ファンや機械設備が起こす強制対流があります。",
+      "supports": "ASHRAE Fundamentalsと建築物理資料は、自然対流と強制対流の仕組みを説明しています。",
+      "limitations": "空気の流れは、開口部、圧力差、ファン、室内レイアウトによって変わります。"
+    },
+    {
+      "claim_id": "clm-b06-02-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-ashrae-55"
+      ],
+      "text": "熱放射は、表面間で電磁波を介して熱が移動する現象です。表面同士が直接接触したり、空気が流れたりする必要はありません。",
+      "supports": "ASHRAEと建築外皮に関する資料は、放射熱交換と室内外表面の熱収支を説明しています。",
+      "limitations": "放射熱の大きさは表面温度、放射率、見える面積や位置関係によって変わります。"
+    },
+    {
+      "claim_id": "clm-b06-02-04",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-ornl-envelope",
+        "src-doe-energysaver-insulation",
+        "src-abri-building-physics"
+      ],
+      "text": "住宅では伝導、対流、放射が同時に起こり、各経路の寄与は気候、材料、空気漏れ、設備の運転条件によって変わります。",
+      "supports": "ASHRAE 55と建築科学資料は、熱移動と室内の熱的快適性の関係を扱っています。",
+      "limitations": "三つの仕組みを単独で見ても、特定住宅の快適性やエネルギー性能を診断することはできません。"
+    },
+    {
+      "claim_id": "clm-b06-02-05",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-ashrae-55"
+      ],
+      "text": "冷たい表面と湿った空気が接すると、対流で運ばれた水蒸気が表面で凝結する場合があります。熱橋や空気漏れは、その条件に影響することがあります。",
+      "supports": "ASHRAEおよび建築外皮資料は、表面温度、空気移動、結露の関係を説明しています。",
+      "limitations": "結露の有無は露点と表面温度の比較が必要で、熱移動の種類だけでは決まりません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "professional_association",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
+      "supports": "熱伝導、対流、放射を含む建築物理の基本的な熱移動を説明し、住宅の壁・屋根・床に適用する原理を示しています。",
+      "limitations": "専門的な教科書であり、特定住宅の現場測定値や診断結果ではありません。",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-doe-energysaver-insulation",
+      "title": "Heat Flow",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "source_type": "government",
+      "url": "https://bsesc.energy.gov/energy-basics/heat-flow",
+      "supports": "断熱材が建物外皮を通る熱移動をどのように減らすか、材料の厚さや熱抵抗が重要であることを説明しています。",
+      "limitations": "一般的な省エネ資料であり、個別住宅のすべての熱移動経路を定量評価していません。",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE), Building Science Education",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-ashrae-55",
+      "title": "ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy",
+      "supports": "室内の熱的快適性は、空気温度だけでなく表面温度、気流、放射環境などにも左右されることを説明しています。",
+      "limitations": "快適性の評価枠組みであり、特定住宅の居住者の感覚を予測するものではありません。",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-ornl-envelope",
+      "title": "Variables Influenced by Thermal Mass and Its Impact on Energy Performance in Buildings",
+      "organization": "橡樹嶺國家實驗室（Oak Ridge National Laboratory, ORNL）",
+      "source_type": "national_lab",
+      "url": "https://www.ornl.gov/publication/variables-influenced-thermal-mass-and-its-impact-energy-performance-buildings",
+      "supports": "建物外皮での熱伝導、対流、放射の相互作用と、熱橋・空気漏れなどの影響を扱っています。",
+      "limitations": "建築外皮の一般原則であり、個別住宅の熱損失を測定したものではありません。",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Oak Ridge National Laboratory (ORNL)"
+    },
+    {
+      "source_id": "src-abri-building-physics",
+      "title": "建築物屋頂單一建材之隔熱性能研究與檢測方法分析",
+      "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
+      "source_type": "government_research",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38065",
+      "supports": "建物の熱・湿気挙動と室内の熱移動に関する原則を説明しています。",
+      "limitations": "一般的な建築物理資料であり、特定住宅の設計や性能を保証するものではありません。",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Architecture and Building Research Institute (ABRI), Ministry of the Interior, Taiwan"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "three-modes-overview",
+      "text": "住宅の熱は、固体材料、動く空気、表面間の放射という異なる経路で移動します。三つの仕組みは別々に定義できますが、実際の部屋では同時に作用します。"
+    },
+    {
+      "type": "paragraph",
+      "text": "三つの熱移動メカニズムを比較する"
+    },
+    {
+      "type": "table",
+      "caption": "住宅で起きる三つの熱移動",
+      "headers": [
+        "仕組み",
+        "熱が移動する方法",
+        "住宅内の例"
+      ],
+      "rows": [
+        [
+          "熱伝導（Conduction）",
+          "固体材料の内部を通って熱が移動する。",
+          "屋根、壁、床、窓ガラス、構造材を通る熱移動。"
+        ],
+        [
+          "対流（Convection）",
+          "空気などの流体が動いて熱を運ぶ。",
+          "窓際の冷たい空気の下降、暖房の送風、隙間から入る外気。"
+        ],
+        [
+          "放射（Radiation）",
+          "表面から電磁波として熱が放出・吸収される。",
+          "日射で暖まった窓や屋根、冷たいガラスに向かう室内の放射熱。"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "conduction-in-homes",
+      "text": "熱伝導は、材料の高温側から低温側へ熱が移動する現象です。金属、木材、石こうボード、ガラス、断熱材はいずれも熱を伝えますが、伝えやすさは異なります。断熱材は熱伝導を遅らせます。一方、梁や金属部材が断熱層を横切ると、熱橋として別の伝導経路が残る場合があります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "対流では空気の移動そのものが熱を運びます。暖かい空気は密度が低くなって上昇し、冷たい空気は下降するため、室内に自然な循環が生まれることがあります。ファン、送風機、換気システムは強制的な空気移動を起こします。隙間からの空気漏れも、熱と水蒸気を一緒に運ぶ場合があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-insulation"
+      ],
+      "claim_ids": [
+        "clm-b06-02-01"
+      ],
+      "text": "放射は空気を通さずに熱を伝えます。日射は屋根、窓、床、家具を暖め、暖まった表面は周囲へ赤外線を放出します。反対に、冷たい窓や外壁に面した表面は、室内の人や物体から放射熱を受け取るため、空気温度が同じでも冷たく感じることがあります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "convection-in-homes",
+      "text": "例えば冬の窓際では、ガラスを通る熱伝導、窓近くで冷やされた空気の対流、人体から冷たいガラスへの放射が同時に起こります。体感温度は室内の空気温度だけでは決まりません。表面温度や気流、放射環境も快適性に影響します。"
+    },
+    {
+      "type": "paragraph",
+      "text": "どの仕組みを改善するかは原因によって異なります。壁や屋根を通る熱移動には断熱や熱橋対策、空気の流れには気密処理と計画換気、放射の不快感には日射遮蔽や表面温度の改善が関係します。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-insulation"
+      ],
+      "claim_ids": [
+        "clm-b06-02-02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "items": [
+        "壁や屋根を通る熱移動が大きい場合は、連続した断熱層と熱橋への対処を検討します。",
+        "空気の流れや隙間風が問題なら、気密処理、給排気経路、設備の気流を確認します。",
+        "日射や冷たい表面からの放射が不快なら、窓の日よけ、表面温度、配置を考えます。",
+        "結露がある場合は、表面温度と空気の露点、水分源を合わせて確認します。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "radiation-in-homes",
+      "text": "住宅の熱問題は、伝導、対流、放射の複数の経路が重なって起こります。断熱材を追加するだけ、ファンを回すだけ、カーテンを閉めるだけで、すべての熱移動を解決できるわけではありません。",
+      "title": "三つの仕組みを一つの原因と決めつけない"
+    },
+    {
+      "type": "paragraph",
+      "text": "許多人容易把「輻射」與核能或電磁波安全疑慮混為一談，其實在建築物理中，熱輻射只是所有高於絕對零度的物體都在進行的表面能量交換。夏天正午曬得發燙的鐵皮屋頂底面，會向閣樓地板與下方空間發出大量紅外線熱輻射；即使閣樓裡完全沒有風，熱能一樣可以跨越空氣層傳遞下去。相反地，冬天若站在面積很大的單層冷玻璃旁，即使溫度計顯示室內空氣是溫暖的，你的皮膚仍會淨輻射熱量給冷玻璃，因而產生涼意。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-ashrae-55"
+      ],
+      "claim_ids": [
+        "clm-b06-02-03"
+      ],
+      "text": "依據 ASHRAE Fundamentals 與 ASHRAE Standard 55，表面間的熱輻射交換不需介質且會影響人體熱平衡。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "combined-action-and-comfort",
+      "text": "真實住宅幾乎總是三種機制同時合作"
+    },
+    {
+      "type": "paragraph",
+      "text": "以一間常見的住宅外牆為例：太陽先透過輻射加熱外牆表面（同時部分熱量經由室外空氣對流帶走），熱再以傳導穿過外牆板與保溫層；如果牆內中空層有孔隙或溫差，空氣會出現微小的對流循環，並同時在內外表面間進行輻射交換；最後熱量抵達室內壁面，再透過自然對流與輻射進入房間、影響人體的冷暖感受。"
+    },
+    {
+      "type": "paragraph",
+      "text": "這也解釋了為什麼建築熱舒適評估（如 ASHRAE Standard 55）不會只看溫度計上的空氣溫度，而是同時納入平均輻射溫度、空氣流速與濕度等因素。改變了其中一種機制（例如加上遮陽降低玻璃表面溫度），有時比單純調低冷氣設定溫度更能改善靠近窗邊的體感。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "材料與工法的對應條件",
+      "text": "不同的隔熱材料並非「萬用」。多數蓬鬆纖維狀隔熱材主要靠困住靜止空氣來降低傳導與牆內對流；輻射阻隔層（如低放射率鋁箔）則必須面對「空氣層」才能有效抑制輻射交換——若直接緊貼夾在固體層之間，熱量仍會經由傳導越過它。實際效果永遠取決於安裝位置與周邊構造條件。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ornl-envelope",
+        "src-doe-energysaver-insulation",
+        "src-abri-building-physics"
+      ],
+      "claim_ids": [
+        "clm-b06-02-04"
+      ],
+      "text": "依據橡樹嶺國家實驗室建築外殼研究、美國能源部指南與內政部建築研究所外殼熱傳原則，牆體、屋頂與窗戶中常同時存在傳導、對流與輻射三種路徑。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-55"
+      ],
+      "claim_ids": [
+        "clm-b06-02-05"
+      ],
+      "text": "依據 ANSI/ASHRAE Standard 55，室內熱舒適由空氣溫度、平均輻射溫度、空氣流速、濕度、衣著與代謝率共同決定。"
+    }
+  ],
+  "related_articles": [
+    "how-does-insulation-in-a-wall-change-heat-flow",
+    "how-does-roof-color-affect-attic-temperature",
+    "why-can-a-house-feel-drafty-even-when-windows-are-closed",
+    "what-is-thermal-mass-and-how-does-it-affect-a-house"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "whb-b06-02",
+  "locale": "ja",
+  "slug": "what-is-the-difference-between-conduction-convection-and-radiation-in-a-house",
+  "translation_of": "whb-b06-02",
+  "topic_id": "heat-airflow"
+}

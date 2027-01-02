@@ -1,0 +1,219 @@
+{
+  "robots": "inherit",
+  "seo_title": "처마 밑 통기구가 막히면 문제가 생기는 이유｜주택 현상 연구실",
+  "meta_description": "처마 밑 통기구는 통기식 다락의 급기 경로입니다. 페인트, 먼지, 단열재 등으로 막히면 다락 환기와 습기 배출이 방해받을 수 있습니다.",
+  "h1": "처마 밑 통기구가 막히면 왜 문제가 될까?",
+  "dek": "처마 밑 통기구는 다락으로 외기를 들이는 낮은 위치의 개구부입니다. 이곳이 막히면 용마루 통기구 같은 배기구가 있어도 계획된 통기 경로가 제대로 작동하기 어렵습니다.",
+  "answer_first": "처마 밑 통기구는 통기식 다락의 급기 측입니다. 페인트, 먼지, 둥지, 단열재, 보관 물품 등으로 막히면 다락으로 들어오는 외기가 줄어들고 설계된 환기 경로가 약해집니다. 이는 다락의 열과 수분이 배출되지 않는 원인 중 하나지만 모든 습기 문제를 설명하지는 않습니다. 천장 기밀 처리, 용마루 통기구, 배플도 함께 확인해야 합니다.",
+  "claim_ids": [
+    "SOF-01",
+    "SOF-02",
+    "SOF-03"
+  ],
+  "source_ids": [
+    "ESTAR-ATTIC",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "SOF-01",
+      "text": "처마 밑 통기구가 막히면 통기식 다락으로 들어가는 급기가 줄어들어 설계된 급·배기 경로가 약해질 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR와 Building America 다락 환기 안내는 처마 급기와 상부 배기 경로를 설명합니다.",
+      "limitations": "처마 밑 통기구가 있다는 사실만으로 필요한 환기량이 확보되는 것은 아닙니다."
+    },
+    {
+      "claim_id": "SOF-02",
+      "text": "단열재나 배플을 부적절하게 배치하면 처마 통로가 막혀 다락 환기가 방해받을 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "Building America 통기식 다락 안내는 배플로 단열재와 지붕면 사이의 통기 경로를 확보하라고 설명합니다.",
+      "limitations": "모든 다락이 통기식인 것은 아닙니다. 비통기식 다락은 별도의 설계가 필요합니다."
+    },
+    {
+      "claim_id": "SOF-03",
+      "text": "다락 환기가 방해되면 열과 습기가 다락에 남기 쉬워지지만 천장 공기 누설과 누수도 별도로 확인해야 합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR와 DOE는 다락 통기, 단열, 기밀 처리를 서로 다른 요소로 다룹니다.",
+      "limitations": "통기구가 막혔다는 사실만으로 다락 온도나 습기 상태를 확정할 수 없습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-ATTIC",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "처마 급기와 용마루·상부 배기를 결합한 다락 환기의 역할을 설명합니다.",
+      "limitations": "일반 안내이며 개별 주택의 환기량을 측정하지 않습니다."
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "배플, 단열재, 처마 급기의 연속성을 유지하는 방법을 설명합니다.",
+      "limitations": "통기식 다락 시공 안내이며 비통기식 다락에 그대로 적용할 수 없습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "intake",
+      "text": "처마 밑 통기구는 다락으로 외기를 들이는 급기 경로입니다. 페인트, 먼지, 둥지, 단열재 등으로 막히면 다락으로 들어가는 공기가 줄고 용마루나 상부 배기구로 이어지는 통기 경로가 약해질 수 있습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "급기가 막히면 통기 경로가 불완전해진다"
+    },
+    {
+      "type": "source_note",
+      "text": "통기식 다락에서는 낮은 위치의 처마에서 공기를 들이고 높은 위치의 용마루 통기구 등으로 내보내는 설계가 흔합니다. 흡기 쪽이 막히면 배기구가 열려 있어도 설계된 공기 흐름이 형성되지 않을 수 있습니다.",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "seasons",
+      "text": "兩個季節都用那個進氣口",
+      "caption": "처마 밑 통기구를 막는 주요 원인",
+      "headers": [
+        "원인",
+        "통기에 미치는 영향",
+        "확인할 점"
+      ],
+      "rows": [
+        [
+          "페인트나 먼지",
+          "개구 면적이 작아진다",
+          "바깥쪽 통기 슬롯이나 망"
+        ],
+        [
+          "둥지나 쓰레기",
+          "공기 유입구가 부분 또는 전체적으로 막힌다",
+          "해충·새 침입 흔적"
+        ],
+        [
+          "단열재가 밀려 들어옴",
+          "처마 통기 경로가 막힌다",
+          "배플과 단열재 위치"
+        ],
+        [
+          "보관 물품이나 추가 덮개",
+          "외부 또는 내부 개구부를 막는다",
+          "다락 보관물과 시공 후 덮개"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "다락 환기가 약해지면 여름철 열기가 남기 쉽고 조건에 따라 습기 배출도 방해받습니다. 다만 다락 온도와 습기는 단열, 천장 공기 누설, 지붕 색, 일사, 누수 등에도 영향을 받습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "baffles",
+      "text": "단열재와 배플도 함께 확인한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "처마 쪽 단열재가 급기 슬롯을 덮으면 통기구 자체가 열려 있어도 공기가 다락으로 들어가지 못합니다. 배플은 지붕면을 따라 공기 통로를 유지하고 단열재가 그 경로로 밀려 들어오는 것을 막습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "items": [
+        "외부에서 처마 통기 슬롯이 페인트나 먼지로 막혔는지 확인합니다.",
+        "다락 안에서 단열재가 처마 쪽으로 밀려 들어갔는지 확인합니다.",
+        "배플이 지붕면까지 이어져 통기 경로를 유지하는지 확인합니다.",
+        "용마루나 상부 배기구도 막히지 않았는지 확인합니다."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "fan",
+      "text": "堵住的屋簷改變了風扇抽到的東西"
+    },
+    {
+      "type": "paragraph",
+      "text": "다락이 덥거나 춥거나 습하다는 이유만으로 처마 통기구를 막으면 통기 설계를 훼손할 수 있습니다. 다락이 통기식인지 비통기식인지 확인하고 천장 기밀, 단열, 배기, 지붕 전체의 습기 제어를 함께 평가하세요.",
+      "title": "처마 밑 통기구를 막는 것은 습기 대책이 아닙니다"
+    },
+    {
+      "type": "table",
+      "caption": "被堵住的屋簷進氣口",
+      "headers": [
+        "季節或設備",
+        "屋簷暢通時",
+        "屋簷被埋住時"
+      ],
+      "rows": [
+        [
+          "冬天",
+          "室外空氣幫助閣樓保持較冷",
+          "閣樓更容易和房間分享熱"
+        ],
+        [
+          "夏天",
+          "過熱空氣有屋簷餵給的出口路徑",
+          "熱空氣停滯，或被房間空氣取代"
+        ],
+        [
+          "閣樓風扇",
+          "可以讓室外空氣通過",
+          "可以把已調節的空氣往上抽"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "在加更多隔熱之前，從室外和閣樓兩邊找出屋簷進氣口。",
+        "加上擋板，讓新的隔熱在通風口前停住。",
+        "密封天花漏氣，讓閣樓和房間不要變成同一團空氣。",
+        "不要只靠在堵住的屋簷上裝風扇來回應熱閣樓。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要為了讓通風閣樓變暖而關上屋簷",
+      "text": "ENERGY STAR 的冬天圖像是一個較冷的通風閣樓。堵住進氣來留住熱，和那個描述相反，也不是這些頁面裡的修理。"
+    }
+  ],
+  "related_articles": [
+    "why-an-attic-fan-can-raise-energy-use",
+    "why-should-a-vented-attic-stay-cold-in-winter",
+    "why-is-the-attic-so-hot"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "BLOCKED-SOFFIT-VENTS",
+  "locale": "ko",
+  "slug": "why-blocked-soffit-vents-cause-trouble",
+  "translation_of": "BLOCKED-SOFFIT-VENTS",
+  "topic_id": "heat-airflow"
+}

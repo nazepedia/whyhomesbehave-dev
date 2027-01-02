@@ -1,0 +1,235 @@
+{
+  "robots": "inherit",
+  "seo_title": "土間スラブ下の地面の水分は住宅にどう影響する？｜住宅現象研究室",
+  "meta_description": "スラブ下の土壌水分は、毛細管移動や水蒸気拡散を通じてコンクリートや室内へ影響する場合があります。排水と毛細管遮断も重要です。",
+  "h1": "スラブ下の地面の水分はどんな役割を果たす？",
+  "dek": "コンクリートスラブの下にある土は、水分源になる場合があります。水は細孔や亀裂を通って上昇し、水蒸気としてスラブを通過することもあります。",
+  "answer_first": "スラブ下の土壌は水分源になる場合があり、地面の水分は毛細管移動、液体水の浸入、水蒸気拡散などの経路でコンクリートや室内へ影響することがあります。スラブ下の排水、砂利層、毛細管遮断層、防湿シートなどは異なる働きを持ちます。室内の湿気や床材の劣化を調べるときは、土壌水分だけでなく排水、亀裂、スラブ構成を確認する必要があります。",
+  "claim_ids": [
+    "WHB-MOI-008-C01",
+    "WHB-MOI-008-C02",
+    "WHB-MOI-008-C03",
+    "WHB-MOI-008-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-008-S01",
+    "WHB-MOI-008-S02",
+    "WHB-MOI-008-S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-008-C01",
+      "text": "スラブ下の湿った土壌は、コンクリートや床構造へ水分を供給する可能性があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S01",
+        "WHB-MOI-008-S02"
+      ],
+      "supports": "DOEの水分移動資料は、地面由来の水分が建物内部へ移動する経路を説明しています。",
+      "limitations": "土壌水分の量や移動速度は、地盤、地下水位、排水、スラブ構成によって異なります。"
+    },
+    {
+      "claim_id": "WHB-MOI-008-C02",
+      "text": "毛細管移動は、多孔質材料の細孔を通じて液体水が移動する現象です。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S02"
+      ],
+      "supports": "BSCの建築科学資料は、コンクリートや基礎での毛細管移動と遮断層の役割を説明しています。",
+      "limitations": "毛細管移動は水蒸気拡散や空気漏れとは異なる経路です。"
+    },
+    {
+      "claim_id": "WHB-MOI-008-C03",
+      "text": "スラブ下の砂利や毛細管遮断層は、地面から液体水が上昇するのを抑えるために使われます。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S02",
+        "WHB-MOI-008-S03"
+      ],
+      "supports": "DOEの床・スラブ資料は、粒状層や毛細管遮断の考え方を説明しています。",
+      "limitations": "砂利層だけで水蒸気拡散やすべての水分移動が止まるとは限りません。"
+    },
+    {
+      "claim_id": "WHB-MOI-008-C04",
+      "text": "防湿シートやスラブ下の水分制御層は、水蒸気の移動を抑える目的で使われます。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-008-S02"
+      ],
+      "supports": "DOEとBSCの資料は、スラブ下の防湿層と水分管理の役割を扱っています。",
+      "limitations": "材料、継ぎ目、貫通部、施工状態が不十分なら性能は低下します。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-008-S01",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "supports": "地面から建物へ水分が移動する仕組みと、空気・水蒸気・液体水の異なる経路を説明しています。",
+      "limitations": "一般的な建築科学資料であり、個別住宅のスラブを検査したものではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-008-S02",
+      "title": "BSI-125: Concrete Basement Foundations",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
+      "supports": "コンクリートや基礎における水分移動、毛細管現象、防湿層の役割を説明しています。",
+      "limitations": "建築科学の原則を扱う資料であり、特定現場の地下水位や水分量を測定していません。",
+      "accessed_at": "2027-01-01",
+      "published_at": "2021-07-20",
+      "source_type": "professional_organization"
+    },
+    {
+      "source_id": "WHB-MOI-008-S03",
+      "title": "Crawlspace: Capillary Break at Crawlspace Floors",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/crawlspace-capillary-break-crawlspace-floors",
+      "supports": "床やスラブの下に設ける粒状層、毛細管遮断、排水の基本を説明しています。",
+      "limitations": "一般的な施工ガイドであり、特定住宅の地盤や排水設計を指定するものではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "コンクリートスラブの下にある土は、住宅の水分源になる場合があります。雨水や地下水で土壌が湿っていると、水分はスラブの亀裂や接合部から液体として入ることも、細孔を通って毛細管移動することもあります。水蒸気がコンクリートを通って拡散する場合もあります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S01",
+        "WHB-MOI-008-S02"
+      ],
+      "text": "液体水、毛細管移動、水蒸気拡散は別の経路"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-soil-moisture-moves",
+      "text": "液体水は亀裂や接合部を通って流れ込みます。毛細管移動は材料の細孔を通じた液体水の移動です。水蒸気拡散は水蒸気圧差によって材料内部を移動します。これらは異なる仕組みなので、一つの対策ですべてを止められるとは限りません。"
+    },
+    {
+      "type": "paragraph",
+      "text": "土壤中的水分可透過不同方式移動。液態水可能受重力或水壓影響而流向基礎；毛細作用可讓水沿著細小孔隙移動；水蒸氣則可能透過材料擴散。混凝土具有孔隙，板與牆的接縫、裂縫或穿管位置也可能成為局部傳濕路徑。這些機制的相對重要性，會隨土壤、地下水位、材料及施工細節改變。",
+      "caption": "スラブ下で使われる主な水分管理層",
+      "headers": [
+        "層・部材",
+        "主な役割",
+        "単独ではできないこと"
+      ],
+      "rows": [
+        [
+          "排水・粒状層",
+          "水を流しやすくし、スラブ下に水がたまるのを減らす",
+          "水蒸気拡散を完全に止める"
+        ],
+        [
+          "毛細管遮断層",
+          "細孔を通じて液体水が上昇するのを抑える",
+          "亀裂や配管漏れを修理する"
+        ],
+        [
+          "防湿シート",
+          "地面からの水蒸気移動を抑える",
+          "不十分な継ぎ目や貫通部からの浸水を防ぐとは限らない"
+        ],
+        [
+          "コンクリートスラブ",
+          "床の構造面を形成する",
+          "それ自体が完全な防水層になるとは限らない"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S01",
+        "WHB-MOI-008-S02"
+      ],
+      "text": "土壌水分の影響を減らすには、排水、粒状層、毛細管遮断、防湿シートがそれぞれの目的に合っている必要があります。シートに穴がある、継ぎ目が開いている、配管周りが未処理などの場合は、水分が別の経路で移動する可能性があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "layers-under-concrete-slab",
+      "text": "スラブ表面の湿気を見たら原因を分けて考える"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**排水層：**碎石或專用排水材料可協助水分移動至設計的排水位置，減少水在板下滯留。",
+        "**毛細斷開層：**粒徑與材料配置可降低液態水沿細小孔隙向上移動的機會。",
+        "**水蒸氣控制層：**連續且妥善接合的防潮膜可限制土壤水蒸氣進入板體或室內。",
+        "**裂縫與穿孔處理：**接縫及穿透位置需要符合設計的密封與水分控制要求。"
+      ],
+      "style": "unordered",
+      "text": "床材の変色、カビ臭、湿った仕上げ材があっても、原因が必ず土壌水分とは限りません。配管漏れ、外部排水、表面結露、雨水の侵入も考えられます。発生時期、雨との関係、湿りの場所、スラブ周辺の排水状況を確認します。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S02",
+        "WHB-MOI-008-S03"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "items": [
+        "雨の後に湿る場合は、屋根・外壁からの水や建物周囲の排水を確認します。",
+        "床の広い範囲で湿りが続く場合は、地面由来の水分やスラブ下の層構成を確認します。",
+        "配管の近くなど局所的に湿る場合は、漏水を別に調べます。",
+        "新しい床材や防湿材を設置する前に、湿気がどの方向へ乾燥できるか確認します。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "slab-surface-condensation",
+      "text": "板面潮濕也可能是結露，而非直接滲水"
+    },
+    {
+      "type": "paragraph",
+      "text": "スラブ下の土壌水分は一つの可能性ですが、液体水、毛細管移動、水蒸気拡散、漏水、結露など複数の経路があります。排水とスラブ構成を確認し、表面だけを覆って水分を閉じ込めないようにしてください。",
+      "title": "床面の湿気だけでスラブ下の水分源を特定できません"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S02"
+      ],
+      "text": "本段「板面潮濕也可能是結露，而非直接滲水」參照Building Science Corporation資料；來源涵蓋說明地下室地坪下的塑膠防潮層、碎石層、混凝土板水分傳輸，以及板面低溫和材料受潮的關係。。適用限制為文章是建築科學技術說明，實際構造性能取決於施工年代、材料、地下水位與接縫細節。；個別住宅仍須依現場條件判斷。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "若混凝土地坪持續滲水或出現裂縫出水，應由具相關經驗的專業人員檢查。板下防潮層、排水系統與表面塗層各自處理不同問題，不能視為可任意互換。",
+      "title": "防潮、排水與表面塗層處理不同問題"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-008-S02",
+        "WHB-MOI-008-S03"
+      ],
+      "text": "本段「板面潮濕也可能是結露，而非直接滲水」參照Building Science Corporation、U.S. Department of Energy, Building Science Education資料；來源涵蓋說明地下室地坪下的塑膠防潮層、碎石層、混凝土板水分傳輸，以及板面低溫和材料受潮的關係。；說明土壤水分可能以液態水或水蒸氣形式進入地板下空間，並介紹地面覆蓋層及排水管理。。適用限制為文章是建築科學技術說明，實際構造性能取決於施工年代、材料、地下水位與接縫細節。；內容針對地板下空間，與不同形式的地坪底板細節並非完全相同。；個別住宅仍須依現場條件判斷。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-stay-damp-after-dehumidifying",
+    "why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "whb-moisture-zh-tw-008",
+  "locale": "ja",
+  "slug": "what-role-does-soil-moisture-play-under-a-slab",
+  "translation_of": "whb-moisture-zh-tw-008",
+  "topic_id": "moisture",
+  "risk_level": "YELLOW"
+}

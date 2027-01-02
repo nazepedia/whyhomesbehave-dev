@@ -1,0 +1,229 @@
+{
+  "robots": "inherit",
+  "seo_title": "レンジフードは住宅内の気圧にどう影響する？補給空気と逆流の注意点｜住宅現象研究室",
+  "meta_description": "レンジフードが室内の空気を屋外へ排出すると、住宅内は負圧になる場合があります。補給空気の不足や燃焼機器の排気逆流に注意が必要です。",
+  "h1": "キッチンのレンジフードは住宅内の圧力にどう影響する？",
+  "dek": "排気ファンは室内の空気を外へ送り出します。補給空気が十分に入らなければ、住宅内の圧力が下がり、別の隙間から空気を引き込む場合があります。",
+  "answer_first": "レンジフードが屋外へ空気を排出すると、住宅内の圧力は屋外に対して低くなる場合があります。空気はほかの開口部や隙間から入り、給気が不足すると燃焼機器の排気が逆流するリスクも生じます。DOEとEPAは、排気ファンを設計する際に補給空気と燃焼安全を考慮するよう説明しています。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "屋外へ排気するレンジフードは住宅から空気を取り除き、補給空気が足りなければ室内を負圧にする場合があります。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOEのキッチン排気ガイドとEPAの改修ガイドは、大風量排気と補給空気の関係を説明しています。",
+      "limitations": "住宅の圧力差は漏気、他の換気設備、風、煙突効果によっても変わります。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "補給空気は、排気で外へ出た空気を置き換えるために必要です。補給が不足すると、空気は建物外皮の隙間やほかの開口部から入る場合があります。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOEとEPAの資料は、排気量の大きいキッチンファンと補給空気の必要性を扱っています。",
+      "limitations": "資料は個別住宅の必要補給風量を計算していません。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "負圧は、燃焼機器の排気を煙道から室内へ引き戻す逆流を起こす場合があり、一酸化炭素などの燃焼生成物が室内へ入るリスクにつながります。",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "EPAの改修ガイドは、大風量排気による減圧と燃焼機器の逆流の可能性に注意しています。",
+      "limitations": "すべての住宅や機器で逆流が起こるわけではありません。現場での安全試験が必要です。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "HVAC Kitchen Exhaust",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/hvac-kitchen-exhaust",
+      "source_type": "Government technical resource",
+      "supports": "キッチン排気の目的、一般的なレンジフード風量の参考値、大風量ファンに補給空気が必要となる場合や燃焼機器の逆流リスクを説明しています。",
+      "limitations": "一般的な改修ガイドであり、個別住宅の圧力測定や設計風量を提供していません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Best Practices for Indoor Air Quality when Remodeling Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/best-practices-indoor-air-quality-when-remodeling-your-home",
+      "source_type": "Government technical resource",
+      "supports": "調理時の換気、屋外への排気、燃焼機器と排気ファンの安全上の相互作用を説明しています。",
+      "limitations": "室内空気質の一般ガイドであり、個別設備の燃焼安全試験の代わりにはなりません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "RR-1401: Design Challenges of the NIST Net Zero Energy Residential Test Facility",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/reports/rr-1401-design-challenges-nist-net-zero-energy-residential-test-facility/view",
+      "source_type": "Building-science technical resource",
+      "supports": "建物の圧力、空気漏れ、補給空気の経路、燃焼機器との相互作用を扱っています。",
+      "limitations": "研究報告に基づく設計資料であり、特定住宅の現状を測定したものではありません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "レンジフードは屋外へ空気を排出するため、室内の空気量を減らします。十分な補給空気がなければ、住宅内の圧力が屋外より低くなります。この状態が負圧です。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-hood-changes-pressure",
+      "text": "排気した空気はどこから補われるのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "住宅は完全に密閉されていないため、排気によって空気が減ると、外壁の隙間、窓枠、ドア、ほかの給気口などから空気が入る場合があります。どの経路が使われるかは、建物の気密性、風、ほかのファン、煙突効果によって異なります。意図された補給空気経路がなければ、空気は予期しない場所から引き込まれる可能性があります。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "combustion-safety",
+      "text": "補給空気が不足すると燃焼機器に影響することがある"
+    },
+    {
+      "type": "paragraph",
+      "text": "住宅内の圧力が下がると、給湯器、炉、暖炉などの燃焼機器の排気が煙道を通って屋外へ出にくくなり、場合によっては室内へ逆流する可能性があります。燃焼生成物には一酸化炭素が含まれる場合があるため、これは単なる快適性の問題ではありません。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "factors-that-change-outcome",
+      "text": "哪些因素會影響結果？",
+      "caption": "排気ファンと補給空気の関係",
+      "headers": [
+        "状態",
+        "空気の動き",
+        "考えられる影響"
+      ],
+      "rows": [
+        [
+          "排気量に見合う補給空気がある",
+          "排気した空気が計画された経路から補われる",
+          "室内圧力の変化を抑えやすい"
+        ],
+        [
+          "補給空気が不足する",
+          "隙間や別の開口部から空気を引き込む",
+          "負圧や予期しない空気の流れ"
+        ],
+        [
+          "燃焼機器が同時に運転する",
+          "煙道の排気が圧力条件の影響を受ける",
+          "排気の逆流リスクが生じる場合がある"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "油煙機的實際排氣量與風管長度、彎頭及阻力。",
+        "住宅的氣密程度，以及門窗、壁爐和其他開口能否提供補氣。",
+        "是否同時使用浴室排風扇、乾衣機或其他排氣設備。",
+        "住宅內是否有自然排氣式燃燒設備，以及設備的進氣與煙道設計。"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "style": "unordered",
+      "text": "レンジフードの風量だけで住宅の圧力や安全性を判断することはできません。住宅の気密性、給気経路、ほかの排気ファン、燃焼機器の種類と設置条件を合わせて確認する必要があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "大風量レンジフードを追加・交換する場合、補給空気の設計と燃焼機器の逆流試験を検討してください。ファンの音や窓の開閉だけでは、一酸化炭素の安全性を確認できません。",
+      "title": "燃焼機器がある住宅では専門家の安全確認が必要です",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    }
+  ],
+  "related_articles": [
+    "how-does-a-clothes-dryer-vent-affect-indoor-air",
+    "why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "WHB-ZHTW-009-004",
+  "locale": "ja",
+  "slug": "what-is-the-effect-of-a-kitchen-range-hood-on-house-pressure",
+  "translation_of": "WHB-ZHTW-009-004",
+  "topic_id": "heat-airflow"
+}

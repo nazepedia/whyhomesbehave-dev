@@ -1,0 +1,263 @@
+{
+  "robots": "inherit",
+  "seo_title": "처마 밑 통기구는 다락 환기에서 어떤 역할을 할까?｜주택 현상 연구실",
+  "meta_description": "처마 밑 통기구는 다락 환기 경로의 낮은 위치에 있는 급기구입니다. 용마루 또는 높은 위치의 배기구와 연결해 연속적인 공기 흐름을 만듭니다.",
+  "h1": "처마 밑 통기구는 다락 환기에서 왜 중요할까?",
+  "dek": "처마 밑 통기구는 다락의 낮은 위치에서 외기를 들입니다. 용마루나 높은 위치의 배기구와 함께 다락을 통과하는 환기 경로를 형성합니다.",
+  "answer_first": "처마 밑 통기구는 통기식 다락의 낮은 위치에 있는 급기구입니다. 외기는 처마에서 들어와 다락 공간을 지나 용마루 통기구나 높은 위치의 배기구로 나갑니다. 이 경로는 다락의 열과 수분을 배출하는 데 도움이 되지만 천장 기밀 처리나 단열재 배치를 대신하지는 않습니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "처마 밑 통기구는 다락 환기 시스템의 급기 측이며 낮은 위치에서 외기를 들입니다.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ENERGY STAR와 Building America 다락 안내는 처마 급기와 용마루·상부 배기를 결합한 통기 경로를 설명합니다.",
+      "limitations": "모든 다락이 처마 흡기 방식을 사용하는 것은 아닙니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "급기와 상부 배기가 연속되면 다락을 통과하는 공기 흐름이 열과 수분을 내보내는 데 도움이 됩니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOE와 ENERGY STAR 자료는 다락 환기의 목적과 통기 경로를 설명합니다.",
+      "limitations": "실제 환기량은 개구 면적, 바람, 부력, 통기 경로의 장애물에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "처마 밑 통기구는 단열재나 배플로 막히지 않게 해야 하며 천장 기밀층과는 별도의 경로로 유지해야 합니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "Building America 안내는 배플로 처마 통기 경로를 확보하고 단열재가 흡기 경로를 막지 않게 하라고 설명합니다.",
+      "limitations": "통기식 다락 안내이며 비통기식 지붕 설계에 그대로 적용할 수 없습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Wind Dams",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/wind-dams",
+      "source_type": "Government technical resource",
+      "supports": "통기식 다락에서 처마 급기구와 용마루·상부 배기의 관계, 다락 환기의 일반적인 목적을 설명합니다.",
+      "limitations": "일반 다락 환기 자료이며 개별 지붕의 필요 환기 면적을 계산하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "source_type": "Government technical resource",
+      "supports": "다락 통기 경로, 처마 배플, 단열재와 급기 경로의 분리를 설명합니다.",
+      "limitations": "통기식 다락 시공 안내이며 모든 지붕 형태에 적용되는 것은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "ETW: Building Profile: New - Albuquerque",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/profiles/etw-hot-dry-mixed-dry-climate-profile-albuquerque",
+      "source_type": "Building-science technical resource",
+      "supports": "다락 환기로 열과 수분을 배출하는 원리를 설명합니다.",
+      "limitations": "주택 일반 안내이며 개별 지붕의 풍량이나 압력을 측정하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "처마 밑 통기구는 통기식 다락에 외기를 들이는 낮은 위치의 개구부입니다. 지붕의 높은 위치에 있는 용마루 통기구나 배기구와 연결하면 다락을 통과하는 공기 경로가 만들어집니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "낮은 곳에서 들어오고 높은 곳으로 빠져나간다"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "low-intake-high-exhaust",
+      "text": "외기는 처마 밑 통기구로 들어와 다락을 지나 용마루 통기구나 상부 배기구로 이동합니다. 바람과 온도 차에 따른 부력이 이 흐름을 도울 수 있습니다. 급기와 배기 양쪽 경로가 확보되지 않으면 기대한 공기 흐름이 형성되지 않습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "當低位進氣與高位排氣互相配合時，風力與溫差可能促進閣樓空氣交換，協助管理屋頂下方的熱與水氣。若只有屋簷進氣卻缺乏適當出口，或高位出口與進氣配置不協調，空氣流動未必會依預期通過整個屋頂空間。",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ],
+      "caption": "처마 밑 통기구와 관련 부품의 역할",
+      "headers": [
+        "부품",
+        "역할",
+        "확인할 점"
+      ],
+      "rows": [
+        [
+          "처마 밑 통기구",
+          "낮은 위치에서 외기를 들인다",
+          "페인트, 먼지, 망, 오염으로 막히지 않았는지"
+        ],
+        [
+          "배플",
+          "단열재가 처마 통기 경로를 막지 않게 한다",
+          "통기 경로가 지붕면까지 이어지는지"
+        ],
+        [
+          "용마루·상부 배기구",
+          "다락 공기를 높은 위치에서 배출한다",
+          "배기구가 막히지 않았는지"
+        ],
+        [
+          "천장 기밀층",
+          "실내의 따뜻하고 습한 공기가 다락으로 새는 것을 줄인다",
+          "점검구, 조명, 배선 관통부의 틈"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S03",
+        "S01",
+        "S02"
+      ],
+      "text": "처마 밑 통기구가 있어도 천장면에서 따뜻하고 습한 실내 공기가 계속 새면 다락 습기 문제가 생길 수 있습니다. 다락 환기와 천장 기밀 처리는 서로 다른 역할이므로 둘 다 필요합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-baffles-matter",
+      "text": "단열재가 처마 급기 경로를 막지 않게 해야 한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "다락 단열재가 처마 통기구 위로 밀려 들어가면 외기가 다락으로 흐르기 어려워집니다. 배플은 단열재와 지붕판 사이에 통기 경로를 유지하기 위해 사용됩니다. 통기구를 추가해도 그 뒤쪽 통로가 막혀 있으면 충분한 환기가 이루어지지 않습니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "items": [
+        "처마 밑 통기구에 페인트, 먼지, 둥지, 단열재가 막혀 있지 않은지 확인합니다.",
+        "단열재가 처마 배플을 눌러 통기 경로를 막는지 살펴봅니다.",
+        "용마루 통기구나 높은 위치의 배기구가 막히지 않았는지 확인합니다.",
+        "천장 점검구, 조명기구, 배선 관통부의 기밀 상태도 확인합니다."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ventilation-is-a-system",
+      "text": "通風口不是越多越好"
+    },
+    {
+      "type": "paragraph",
+      "text": "여름철 열기나 겨울철 추위를 이유로 처마 통기구를 막으면 설계된 통기 경로가 사라질 수 있습니다. 다락이 통기식인지 비통기식인지 확인하고 지붕 전체의 열·습기 제어를 평가하지 않은 채 통기구를 막지 마세요.",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "title": "처마 밑 통기구를 막는 것만으로 다락 문제가 해결되지는 않습니다"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "list",
+      "items": [
+        "確認屋簷進氣口沒有被保溫材、灰塵、昆蟲巢或施工材料遮住。",
+        "確認每個需要通風的椽間空腔有連續氣流通道，並設置合適導流板。",
+        "檢查高位排氣口是否與低位進氣口配套，而不是只增加單一位置的開口。",
+        "先辨認屋頂屬於通風式或非通風式構造，再決定是否需要新增開口。"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "屋簷通風口的角色是提供設計好的進氣路徑，不是單獨保證閣樓乾燥。屋頂漏水、天花板空氣滲漏及室內排氣管錯接等問題，仍須分別處理。",
+      "title": "通風不能取代其他防潮措施",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-bathroom-fan-that-vents-into-the-attic-cause-problems",
+    "why-can-a-closed-crawl-space-still-have-moisture-issues"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "WHB-ZHTW-009-008",
+  "locale": "ko",
+  "slug": "what-is-the-role-of-soffit-vents-in-attic-ventilation",
+  "translation_of": "WHB-ZHTW-009-008",
+  "topic_id": "heat-airflow"
+}

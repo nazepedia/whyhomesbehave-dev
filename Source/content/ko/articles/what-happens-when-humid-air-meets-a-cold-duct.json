@@ -1,0 +1,241 @@
+{
+  "robots": "inherit",
+  "seo_title": "습한 공기가 차가운 덕트에 닿으면 어떻게 될까? 이슬점과 결로｜주택 현상 연구실",
+  "meta_description": "덕트 표면이 주변 공기의 이슬점보다 낮으면 수증기가 물방울로 바뀔 수 있습니다. 단열의 끊김, 이음부 누기, 높은 습도는 덕트 결로 위험을 높입니다.",
+  "h1": "습한 공기가 차가운 덕트에 닿으면 어떤 일이 생길까?",
+  "dek": "덕트 바깥에 결로가 생기는지는 냉방 설정 온도만이 아니라 표면 온도와 주변 공기의 이슬점에 따라 결정됩니다.",
+  "answer_first": "습한 공기가 이슬점보다 낮은 덕트 표면에 닿으면 수증기가 응결합니다. 단열, 기밀, 응축수 배수를 적절히 관리하면 덕트와 주변 자재에 미치는 수분 영향을 줄일 수 있습니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "습한 공기가 그 공기의 이슬점보다 낮은 덕트 외부 표면에 닿으면 수증기가 액체 물로 응결할 수 있습니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPA와 DOE 자료는 표면 온도가 주변 공기의 이슬점보다 낮으면 결로가 생긴다고 설명합니다.",
+      "limitations": "개별 주택의 덕트 온도나 물방울의 발생 원인을 측정한 자료는 아닙니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "단열이나 밀봉이 충분하지 않은 냉방 덕트는 따뜻하고 습한 비공조 공간에서 결로가 생기기 쉽습니다. 수분은 덕트, 단열재, 주변 자재에 영향을 줄 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "DOE Building America 안내와 EPA 자료는 단열이 부족한 차가운 덕트의 결로와 주변 자재에 대한 영향을 설명합니다.",
+      "limitations": "실제 위험은 덕트 위치, 단열, 이음부, 주변 습도 등에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "덕트 외부의 결로 위험을 낮추려면 단열재의 연속성, 이음부의 기밀성, 주변 공기의 습도를 함께 확인해야 합니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "참고 자료는 덕트 단열·밀봉과 응축수 관리를 다룹니다.",
+      "limitations": "개별 주택 검사나 수치 설계를 대신하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Sufficient Cavity Space for Flex Ducts",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/resource-guides/sufficient-cavity-space-flex-ducts",
+      "supports": "따뜻하고 습한 공기가 냉방용 저온 덕트 표면에 닿으면 결로가 생길 수 있고 단열이 부족한 덕트는 녹이나 주변 자재의 곰팡이로 이어질 수 있다고 설명합니다.",
+      "limitations": "덕트 배치와 시공을 다루는 자료이며 모든 덕트 시스템에 적용되는 이슬점이나 단열 두께의 수치는 제시하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Should You Have the Air Ducts in Your Home Cleaned?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned",
+      "supports": "표면 온도가 주변 공기의 이슬점보다 낮으면 결로가 생기는 원리, 비공조 공간의 덕트 밀봉·단열, 냉각 코일의 응축수 배수를 설명합니다.",
+      "limitations": "주택 덕트의 습기와 유지관리를 다루는 자료이며 덕트에서 나오는 모든 물이 같은 원인이라는 뜻은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "공기가 수분을 운반하며 습한 공기가 이슬점보다 낮은 표면을 지나면 결로가 생기는 일반 원리를 설명합니다.",
+      "limitations": "수분 이동의 일반 원리이며 실제 결로량은 공기 중 수분량, 표면 온도, 기류에 따라 달라집니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "냉방이 작동하면 송풍 덕트 내부 온도가 낮아집니다. 덕트 바깥 공기가 따뜻하고 습하면 수분이 차가운 외벽에 닿을 수 있습니다. 표면 온도가 주변 공기의 이슬점보다 낮으면 수증기의 일부가 물방울로 바뀝니다. 차가운 음료 잔 바깥에 물방울이 맺히는 것과 같은 원리입니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-condensation-appears",
+      "text": "응축수는 어디에 나타날 수 있을까?"
+    },
+    {
+      "type": "paragraph",
+      "text": "덕트가 다락, 바닥 아래 공간, 차고 등 비공조 공간에 있으면 주변 공기가 덕트 표면보다 따뜻하고 습할 수 있습니다. 단열 부족, 이음부 누기, 단열재 손상이 있으면 차가운 덕트 표면이 습한 공기에 더 쉽게 노출됩니다. 물방울은 금속 표면에 남거나 단열재에 흡수될 수 있으며, 결국 천장, 목재, 인접 자재에 영향을 줄 수 있습니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-insulation-matters",
+      "text": "덕트 단열과 기밀이 중요한 이유"
+    },
+    {
+      "type": "paragraph",
+      "text": "단열재는 덕트 바깥 표면이 지나치게 차가워지는 것을 줄입니다. 이음부 밀봉은 습한 공기가 차가운 표면에 닿을 기회를 줄입니다. 단열재 이음부가 연속되지 않거나 벽 관통부에 틈이 있으면 국소적인 냉점이 남을 수 있습니다. 단열재 두께만 늘려서는 손상, 누기, 주변의 높은 습도를 모두 해결하지 못할 수 있습니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "distinguish-normal-condensate",
+      "text": "모든 물을 덕트 외부 결로라고 단정하지 말 것"
+    },
+    {
+      "type": "paragraph",
+      "text": "냉각 코일은 보통 공기에서 수분을 제거합니다. 응축수는 드레인 팬과 배수관을 통해 제대로 빠져나가야 합니다. 팬에 물이 고이거나 배수관이 막히거나 덕트 연결부에서 새면 시스템의 다른 위치에서 물이 나타날 수 있습니다. 물자국의 위치, 덕트 바깥의 물방울, 단열재의 젖음 상태를 살펴보면 원인을 좁히는 데 도움이 됩니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "단열재가 물을 흡수했거나 천장에 물자국이 생겼거나 덕트 안에 물이 계속 고이거나 냄새가 난다면 외부에 자재를 덧붙이는 데 그치지 말고 자격을 갖춘 HVAC 기술자에게 시스템 점검을 받으세요.",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "title": "주의 사항"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "핵심 정리"
+    },
+    {
+      "type": "paragraph",
+      "text": "차가운 덕트의 결로 여부는 주변 공기의 이슬점과 덕트 표면 온도에 따라 결정됩니다. 단열과 기밀이 끊기지 않도록 하고 냉각 코일의 응축수가 올바르게 배수되는지도 확인해야 합니다.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "how-does-relative-humidity-change-with-temperature",
+    "what-is-the-role-of-ventilation-in-moisture-control",
+    "why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low"
+  ],
+  "related_topic_ids": [],
+  "content_id": "what-happens-when-humid-air-meets-a-cold-duct",
+  "locale": "ko",
+  "slug": "what-happens-when-humid-air-meets-a-cold-duct",
+  "translation_of": "what-happens-when-humid-air-meets-a-cold-duct",
+  "topic_id": "moisture"
+}
