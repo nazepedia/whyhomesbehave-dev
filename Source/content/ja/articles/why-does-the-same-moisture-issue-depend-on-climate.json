@@ -1,0 +1,168 @@
+{
+  "robots": "inherit",
+  "seo_title": "同じ湿気の問題が気候によって異なる理由｜住宅現象研究室",
+  "meta_description": "EPAが、気候によって水分問題の現れ方が異なると説明する理由を紹介します。蒸発冷却とエアコンの運転時間が、その例として挙げられています。",
+  "h1": "同じ湿気の問題が、なぜ気候によって異なるのか？",
+  "dek": "EPAは米国の大まかな4地域を例に、寒冷湿潤、暑熱乾燥、暑熱湿潤、寒冷乾燥のいずれにも水分問題が起こり得ると説明します。ただし、問題の形はそれぞれ異なります。蒸発冷却とエアコンの運転時間がその例です。",
+  "answer_first": "水分問題の現れ方は気候によって変わります。EPAは、米国北東部の寒冷・湿潤、南西部の高温・乾燥、南部の高温・湿潤、西部山岳地帯の寒冷・乾燥を例に挙げています。また、南西部の蒸発冷却器や、ほかの暑い地域で空気を急速に冷やすエアコンが、それぞれ異なる水分問題につながる場合があると説明しています。これは例示であり、気候区分地図ではありません。",
+  "claim_ids": [
+    "CMDP-01",
+    "CMDP-02",
+    "CMDP-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "BSC-BSD-106"
+  ],
+  "claims": [
+    {
+      "claim_id": "CMDP-01",
+      "text": "EPAは水分問題とその解決方法は気候によって異なると述べ、北東部を寒冷・湿潤、南西部を高温・乾燥、南部を高温・湿潤、西部山岳地帯を寒冷・乾燥の例として挙げています。いずれの地域でも水分問題が起こり得ます。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAの住宅内湿気ページは、対策一覧の後でこのような地域例を挙げています。",
+      "limitations": "ページ内の大まかな地域表現であり、ASHRAEやエネルギー省の公式な気候区分ではありません。地域内のすべての住宅に当てはまるものでもありません。"
+    },
+    {
+      "claim_id": "CMDP-02",
+      "text": "ページの例では、南西部で使われる蒸発冷却器は生物由来の汚染物質を増やす可能性があり、ほかの暑い地域ではエアコンが空気を急速に冷やすと十分に長く運転せず、余分な水分を除去できない場合があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "気候差についての説明の直後に、この二つの機器例が記載されています。",
+      "limitations": "生物由来汚染物質の種類や濃度は定義されていません。すべての蒸発冷却器やエアコンが必ずそうなるという意味ではありません。健康上の助言には広げません。"
+    },
+    {
+      "claim_id": "CMDP-03",
+      "text": "構造体の冷側が季節や気候によって変わるため、気候ごとに異なる水蒸気対策が必要です。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106は、水蒸気は一般に暖かい側から冷たい側へ移動するため、気候や冬・夏によって異なる戦略が必要だと述べています。",
+      "limitations": "同文書の具体的な構造設計の推奨は引用していません。地域名だけで防湿層の位置を決めることはできません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "気候によって水分問題の現れ方が異なること、挙げられた米国4地域の例、蒸発冷却器とエアコンの運転時間という二つの機器例。",
+      "limitations": "地域の説明は大まかな例であり、公式な区分ではありません。機器の例は可能性であり発生率ではなく、健康上の指導も含みません。"
+    },
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2027-01-02",
+      "supports": "冷側が変わるため、気候や季節（冬と夏）に応じて異なる水蒸気対策が必要であること。",
+      "limitations": "原則を示す説明です。この記事は同文書の後半にある構造設計の一覧を採用していません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "「家の中が湿っている」という状態は、寒い冬と湿った夏では、ほとんど同じ物理現象ではありません。冬は室内の水蒸気が非常に冷たい表面に触れることが多く、夏は屋外の空気そのものが多くの水分を含むことがあります。EPAはそのため、問題も解決策も気候によって異なるとまず説明しています。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-page-names-regions-as-examples",
+      "text": "ページの地域名は例示である"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは水分問題とその解決方法が気候によって異なると述べています。北東部を寒冷・湿潤、南西部を高温・乾燥、南部を高温・湿潤、西部山岳地帯を寒冷・乾燥として例示し、どの地域にも水分問題があり得ると説明しています。建築方法や気密・断熱のやり方の違いも、異なる問題や対処につながります。これらはページ内の例示表現であり、郵便番号から地域を調べられる正式な区分地図ではありません。"
+    },
+    {
+      "type": "source_note",
+      "text": "4地域の説明はEPAの住宅内湿気ページにある例示であり、正式な地図ではありません。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "equipment-changes-the-story",
+      "text": "設備によって地域差がさらに具体的に現れる"
+    },
+    {
+      "type": "paragraph",
+      "text": "同じ段落には設備の例が二つあります。南西部で使われる蒸発冷却器は、生物由来の汚染物質を増やす可能性があります。ほかの暑い地域では、エアコンが空気を急速に冷やすと運転時間が短くなり、余分な水分を除去しきれない場合があります。一つ目は「冷却方式自体が水分を加えることに関係する」例で、二つ目は「冷却が速すぎて除湿時間が足りない」例です。原因が違うのに、別の気候へ同じ説明を当てはめることはできません。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "assemblies-also-change-with-the-cold-side",
+      "text": "構造体の層も、年間を通して同じ方向を向くわけではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106は水蒸気の移動方向から同じ問題を説明します。一般に暖かい側から冷たい側へ移動しますが、どちらが冷側かは変化するため、気候や冬・夏に応じて戦略を変える必要があります。これはEPAの地域例とは別の視点です。一方は住宅が置かれた気候を扱い、もう一方は構造体の両側のどちらが冷たいかを扱います。"
+    },
+    {
+      "type": "table",
+      "caption": "「家の中が湿っている」という同じ言葉が条件によって意味すること。",
+      "headers": [
+        "条件",
+        "資料が関連づけていること",
+        "別の気候へそのまま当てはめられないこと"
+      ],
+      "rows": [
+        [
+          "屋外が非常に寒い",
+          "冷たい表面で結露しやすくなり、EPAの別の表では湿度上限が下がる。",
+          "高温多湿の夏の蒸し暑さを説明すること。"
+        ],
+        [
+          "南西部の蒸発冷却",
+          "生物由来の汚染物質を増やす可能性のある地域設備の例として挙げられている。",
+          "圧縮冷凍方式のエアコンを説明すること。"
+        ],
+        [
+          "暑い地域でエアコンがすぐ停止する",
+          "水分を除去する運転時間が十分でない可能性がある。",
+          "寒冷地で冷房を使わないときの窓の水滴を説明すること。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "冷側が変わるため、気候や季節（冬と夏）に応じて水蒸気対策を変える必要があります。",
+      "source_ids": [
+        "BSC-BSD-106"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "地域名だけで自宅の気候を分類しないでください",
+      "text": "ページは気候区分の境界を示していません。山岳地帯、海岸、都市のヒートアイランドによって、同じ州にある二つの住宅でも同じ例が当てはまらないことがあります。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-short-cycling-air-conditioner-leave-humidity-behind",
+    "why-does-water-vapor-tend-to-move-toward-the-colder-side",
+    "why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "MOISTURE-DEPENDS-ON-CLIMATE",
+  "locale": "ja",
+  "slug": "why-does-the-same-moisture-issue-depend-on-climate",
+  "translation_of": "MOISTURE-DEPENDS-ON-CLIMATE",
+  "topic_id": "moisture"
+}
