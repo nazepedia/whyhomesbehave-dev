@@ -1,0 +1,213 @@
+{
+  "content_id": "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture",
+  "locale": "ko",
+  "slug": "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture",
+  "translation_of": "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture",
+  "topic_id": "condensation",
+  "seo_title": "벽 속 냉수관이 숨은 습기를 일으키는 이유는?",
+  "meta_description": "냉수관 표면 온도가 주변 공기의 이슬점보다 낮으면 배관 결로가 생길 수 있습니다. 외벽의 낮은 온도, 공기 누설, 단열의 불연속이 위험에 어떤 영향을 미치는지 설명합니다.",
+  "h1": "벽 속 냉수관이 숨은 습기를 일으킬 수 있는 이유는?",
+  "dek": "벽 속 냉수관은 관 표면 온도가 주변 공기의 이슬점보다 낮아지면 결로가 생길 수 있습니다. 적절한 단열, 벽체 빈 공간의 공기 누설 차단, 수분 발생 원인의 구분이 중요합니다.",
+  "answer_first": "벽 속 냉수관의 표면이 지나치게 차가워지면 수증기가 응결해 주변 자재에 흡수될 수 있습니다. 외벽 단열, 배관 보온 및 기밀 처리 상태에 따라 위험이 달라집니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "냉수관 바깥 표면 온도가 주변 공기의 이슬점보다 낮으면 관 외부에 물방울이 맺힐 수 있습니다. 수분은 실내 공기에서 공급될 수도 있고 벽체 틈을 통해 배관 주변으로 들어올 수도 있습니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "인용 자료인 「Building Science Introduction — Moisture Flow」와 「Biological Contaminants and Indoor Air Quality」는 이 주장과 관련된 열·습기 이동 및 주택 구조 원리를 다루며 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "자료는 일반적인 기술 원리나 지침을 제공할 뿐 개별 주택의 현장 검사나 수치 시뮬레이션을 수행한 것은 아닙니다. 실제 결과는 구조, 기후, 법규 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "배관이 외벽이나 차가운 벽체 공간에 있으면 차가운 표면, 공기 누설, 국부적인 단열의 불연속이 동시에 존재해 배관 외부에 결로가 생길 가능성이 커질 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "인용 자료인 「Pipes in Exterior Walls」와 「Building Science Introduction — Moisture Flow」는 이 주장과 관련된 열·습기 이동 및 주택 구조 원리를 다루며 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "자료는 일반적인 기술 원리나 지침을 제공할 뿐 개별 주택의 현장 검사나 수치 시뮬레이션을 수행한 것은 아닙니다. 실제 결과는 구조, 기후, 법규 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "배관을 보온하면 보온재 바깥 표면이 주변 공기의 이슬점보다 낮아질 가능성을 줄일 수 있습니다. 외벽 안의 배관은 배관 뒤쪽의 단열과 벽체 공간의 기밀도 함께 고려해야 합니다.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "인용 자료인 「Pipes in Exterior Walls」는 이 주장과 관련된 열·습기 이동 및 주택 구조 원리를 다루며 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "자료는 일반적인 기술 원리나 지침을 제공할 뿐 개별 주택의 현장 검사나 수치 시뮬레이션을 수행한 것은 아닙니다. 실제 결과는 구조, 기후, 법규 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C04",
+      "text": "벽 안의 장기적인 습기는 주변 자재에 영향을 줄 수 있지만 물 얼룩이나 악취는 배관 누수, 빗물 또는 다른 수분원에서 비롯될 수도 있습니다. 증거를 바탕으로 원인을 구분해야 합니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "인용 자료인 「Building Science Introduction — Moisture Flow」와 「Biological Contaminants and Indoor Air Quality」는 이 주장과 관련된 열·습기 이동 및 주택 구조 원리를 다루며 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "자료는 일반적인 기술 원리나 지침을 제공할 뿐 개별 주택의 현장 검사나 수치 시뮬레이션을 수행한 것은 아닙니다. 실제 결과는 구조, 기후, 법규 및 사용 조건에 따라 달라집니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Pipes in Exterior Walls",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/pipes-exterior-walls",
+      "supports": "결로 가능성이 있는 경우 냉수관에 보온재를 적용해야 한다는 점을 뒷받침합니다. 외벽 배관은 배관 뒤쪽 단열과 벽체 공간의 기밀을 고려해 찬 공기가 단열층을 우회하지 않도록 해야 합니다.",
+      "limitations": "주로 외벽 배관 설계와 단열을 다루며 모든 배관 자재, 기후 및 사용 조건에 대한 결로 계산을 제공하지는 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "습한 공기가 틈과 개구부를 통해 건물 구조 안으로 들어올 수 있고 이슬점보다 낮은 표면에서 응결할 수 있음을 뒷받침합니다.",
+      "limitations": "개론 자료로 특정 배관 보온 시스템이나 개별 사례를 진단하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Biological Contaminants and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
+      "supports": "습기의 원인에는 배관 누수와 차가운 표면의 결로가 포함되며, 제어되지 않은 실내 수분은 원치 않는 생물학적 성장을 촉진할 수 있음을 뒷받침합니다.",
+      "limitations": "실내 공기질과 습기 관리에 중점을 두며 특정 벽 속 배관에서 결로가 발생했는지 판단하는 데 사용할 수는 없습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pipe-sweating",
+      "text": "냉수관은 왜 벽 안에서 수분을 만들 수 있을까?"
+    },
+    {
+      "type": "paragraph",
+      "text": "냉수관 안을 흐르는 물은 주변 공기보다 온도가 낮을 수 있습니다. 관 바깥 표면 온도가 주변 공기의 이슬점보다 낮아지면 공기 중 수증기가 관 표면에 응결해 흔히 '배관에 땀이 맺힌다'고 표현하는 물방울이 생깁니다. 배관이 벽 안에 숨겨져 있으면 물방울이 단열재, 목재 또는 벽판에 흡수되어 실내 표면에는 바로 나타나지 않을 수 있습니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "이 단락의 설명은 「Building Science Introduction — Moisture Flow」와 「Biological Contaminants and Indoor Air Quality」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exterior-wall-pipe",
+      "text": "외벽 배관은 결로 조건이 더 복잡할 수 있다"
+    },
+    {
+      "type": "paragraph",
+      "text": "배관이 외벽 안에 있으면 외부의 낮은 온도 때문에 배관 주변도 더 차가워질 수 있습니다. 벽체 이음부나 배관 관통부로 습한 공기가 들어오면 그 공기가 차가운 배관에 닿을 수 있습니다. 배관 보온이 끊겨 있거나 이음부가 밀봉되지 않았거나 벽체 빈 공간에 찬 공기가 돌아 들어오면 국부 표면 온도가 낮게 유지될 수도 있습니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "이 단락의 설명은 「Pipes in Exterior Walls」와 「Building Science Introduction — Moisture Flow」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "insulation-and-air-sealing",
+      "text": "배관 보온과 벽체 기밀을 함께 고려해야 한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "냉수관 보온의 목적 중 하나는 보온재 바깥 표면의 온도를 높여 주변 공기의 이슬점보다 낮아질 가능성을 줄이는 것입니다. 미국 에너지부의 외벽 배관 권고에서는 배관을 외벽 안에 설치해야 한다면 배관과 외측 사이에 적절한 단열층을 두고 틈을 막아 찬 공기가 단열층을 우회하지 않도록 해야 한다고 설명합니다. 구체적인 자재와 두께는 배관 지름, 환경 및 시공 방식에 맞춰야 합니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "이 단락의 설명은 「Pipes in Exterior Walls」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "other-moisture-sources",
+      "text": "숨은 습기가 모두 결로인 것은 아니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "벽 속 습기는 배관 연결부 누수, 외벽으로 스며든 빗물 또는 다른 수분원에서 비롯될 수도 있습니다. 결로는 보통 차가운 배관 표면과 주변 공기의 이슬점에 관련됩니다. 반면 누수는 배관 사용을 중단하거나 날씨가 바뀐 뒤에도 계속될 수 있습니다. 국부적인 물 얼룩이나 악취만으로 원인을 확정할 수는 없으므로 필요하면 배관, 벽체 내부의 물 이동 경로 및 공기 누설 위치를 점검해야 합니다.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "이 단락의 설명은 「Building Science Introduction — Moisture Flow」와 「Biological Contaminants and Indoor Air Quality」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "벽 속에 습기가 반복해서 생긴다면 실내 표면에 방수 페인트를 칠해 가리는 것만으로 해결해서는 안 됩니다. 먼저 수분이 배관 누수, 배관 표면의 결로 또는 외부 침수 중 어디에서 비롯되는지 확인해야 합니다.",
+      "title": "벽 속 습기가 반복해서 나타나는 경우"
+    }
+  ],
+  "related_articles": [
+    "what-is-interstitial-condensation-in-a-wall",
+    "how-does-exterior-insulation-change-interior-condensation-risk"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

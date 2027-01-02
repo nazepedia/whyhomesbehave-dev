@@ -1,0 +1,213 @@
+{
+  "content_id": "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture",
+  "locale": "ja",
+  "slug": "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture",
+  "translation_of": "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture",
+  "topic_id": "condensation",
+  "seo_title": "壁の中の冷水管が隠れた湿気を引き起こすのはなぜ？",
+  "meta_description": "冷水管の表面温度が周囲の空気の露点を下回ると、配管の結露が起きることがあります。外壁の低温、空気漏れ、断熱の不連続がリスクにどう影響するかを解説します。",
+  "h1": "壁の中の冷水管が隠れた湿気を引き起こすことがあるのはなぜ？",
+  "dek": "壁内の冷水管は、管の表面温度が周囲の空気の露点を下回ると結露することがあります。適切な断熱、壁内空間への空気漏れの封止、そして水分源の見分けが重要です。",
+  "answer_first": "壁内の冷水管の表面が冷えすぎると、水蒸気がそこで結露し、周囲の材料に吸収されることがあります。外壁の断熱、配管の保温、気密処理の状態によってリスクは変わります。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "冷水管の外表面温度が周囲の空気の露点を下回ると、管の外側に水滴が生じることがあります。水分は室内の空気から供給される場合もあれば、壁の隙間を通って配管周辺に入り込む場合もあります。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用資料「Building Science Introduction — Moisture Flow」「Biological Contaminants and Indoor Air Quality」は、この主張に関係する熱・水分移動や住宅構造の原則を扱っており、ここで説明する基本的な仕組みを裏付けています。",
+      "limitations": "資料は一般的な技術原則や指針を示すものであり、個々の住宅について現地調査や数値シミュレーションを行ったものではありません。実際の結果は、構造、気候、法規、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "配管が外壁や冷たい壁内空間にある場合、冷たい表面、空気漏れ、断熱の不連続が同時に存在し、配管外面で結露する可能性が高まることがあります。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用資料「Pipes in Exterior Walls」「Building Science Introduction — Moisture Flow」は、この主張に関係する熱・水分移動や住宅構造の原則を扱っており、ここで説明する基本的な仕組みを裏付けています。",
+      "limitations": "資料は一般的な技術原則や指針を示すものであり、個々の住宅について現地調査や数値シミュレーションを行ったものではありません。実際の結果は、構造、気候、法規、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "配管を保温すると、保温材の外表面が周囲の空気の露点を下回りにくくなります。外壁内の配管では、配管の背面にある断熱材と壁内空間の気密性も考慮する必要があります。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用資料「Pipes in Exterior Walls」は、この主張に関係する熱・水分移動や住宅構造の原則を扱っており、ここで説明する基本的な仕組みを裏付けています。",
+      "limitations": "資料は一般的な技術原則や指針を示すものであり、個々の住宅について現地調査や数値シミュレーションを行ったものではありません。実際の結果は、構造、気候、法規、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C04",
+      "text": "壁内の長期的な湿潤は周囲の材料に影響する可能性がありますが、水染みや異臭は配管の漏水、雨水、その他の水分源によっても生じます。証拠に基づいて原因を区別する必要があります。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用資料「Building Science Introduction — Moisture Flow」「Biological Contaminants and Indoor Air Quality」は、この主張に関係する熱・水分移動や住宅構造の原則を扱っており、ここで説明する基本的な仕組みを裏付けています。",
+      "limitations": "資料は一般的な技術原則や指針を示すものであり、個々の住宅について現地調査や数値シミュレーションを行ったものではありません。実際の結果は、構造、気候、法規、使用条件によって異なります。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Pipes in Exterior Walls",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/pipes-exterior-walls",
+      "supports": "結露が起こり得る場合は冷水管に保温材を設けることを裏付けています。外壁内の配管では、配管の背面の断熱と壁内空間の気密性を考慮し、冷気が断熱層を迂回しないようにする必要があります。",
+      "limitations": "主に外壁内の配管設計と断熱を扱っており、すべての配管材、気候、使用条件に対する結露計算を示しているわけではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "湿った空気が隙間や開口部を通って建物の構造内に入り込み、露点を下回る表面で結露する可能性があることを裏付けています。",
+      "limitations": "概要資料であり、特定の配管保温システムや個別事例の診断を行うものではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Biological Contaminants and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
+      "supports": "湿気の発生源には配管の漏水や冷たい表面での結露が含まれ、制御されない室内の水分が望ましくない生物の増殖を促す可能性があることを裏付けています。",
+      "limitations": "室内空気質と湿気管理に重点を置いており、壁内の特定の配管で結露が起きているかどうかを判定するための資料ではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pipe-sweating",
+      "text": "冷水管はなぜ壁の中で水分を生じさせるのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷水管の中を流れる水は、周囲の空気より低温であることがあります。管の外表面温度が周囲の空気の露点を下回ると、空気中の水蒸気が管の表面で結露し、いわゆる「配管の汗」と呼ばれる水滴が生じます。配管が壁の中に隠れている場合、その水滴は断熱材、木部、壁材に吸収され、室内側の表面にすぐ現れないことがあります。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "この段落の説明は、「Building Science Introduction — Moisture Flow」と「Biological Contaminants and Indoor Air Quality」を参考にしています。資料は一般的な技術原則や実務上の指針を示しており、実際の状態は住宅の構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exterior-wall-pipe",
+      "text": "外壁内の配管では結露条件がさらに複雑になることがある"
+    },
+    {
+      "type": "paragraph",
+      "text": "配管が外壁内にあると、外気の低温によって配管の周囲も冷えやすくなります。壁の継ぎ目や配管貫通部から湿った空気が入り込むと、その空気が冷たい配管に触れる可能性があります。配管の保温が途切れていたり、継ぎ目が密閉されていなかったり、壁内空間に冷気が回り込んだりすると、局所的な表面温度が低いままになることもあります。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "この段落の説明は、「Pipes in Exterior Walls」と「Building Science Introduction — Moisture Flow」を参考にしています。資料は一般的な技術原則や実務上の指針を示しており、実際の状態は住宅の構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "insulation-and-air-sealing",
+      "text": "配管の保温と壁の気密性を併せて考える"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷水管を保温する目的の一つは、保温材の外表面温度を高め、周囲の空気の露点を下回る可能性を低くすることです。米国エネルギー省の外壁配管に関する推奨では、配管を外壁内に設置する必要がある場合、配管と外側の間に適切な断熱層を設け、隙間を塞いで冷気が断熱層を迂回しないようにすることも指摘されています。具体的な材料や厚さは、配管径、環境、施工方法に合わせて選ぶ必要があります。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "この段落の説明は、「Pipes in Exterior Walls」を参考にしています。資料は一般的な技術原則や実務上の指針を示しており、実際の状態は住宅の構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "other-moisture-sources",
+      "text": "隠れた湿気がすべて結露とは限らない"
+    },
+    {
+      "type": "paragraph",
+      "text": "壁内の湿気は、配管継手からの漏水、外壁への雨水の浸入、その他の水分源によっても生じます。結露は通常、冷たい配管表面と周囲の空気の露点に関係します。一方、漏水は配管の使用が止まった後や天候が変わった後も続くことがあります。局所的な水染みや異臭だけでは原因を特定できないため、必要に応じて配管、壁内の水の経路、空気漏れの位置を点検してください。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "この段落の説明は、「Building Science Introduction — Moisture Flow」と「Biological Contaminants and Indoor Air Quality」を参考にしています。資料は一般的な技術原則や実務上の指針を示しており、実際の状態は住宅の構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "壁内に湿気が繰り返し発生する場合、室内側の表面に防水塗料を塗って覆い隠すだけではいけません。まず、水分の原因が配管の漏水、配管表面の結露、外部からの浸水のどれなのかを確認する必要があります。",
+      "title": "壁内の湿気が繰り返し発生する場合"
+    }
+  ],
+  "related_articles": [
+    "what-is-interstitial-condensation-in-a-wall",
+    "how-does-exterior-insulation-change-interior-condensation-risk"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}
