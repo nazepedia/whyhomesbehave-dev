@@ -1,0 +1,333 @@
+{
+  "robots": "inherit",
+  "seo_title": "상대습도와 결로 위험의 관계는? 이슬점·표면 온도 확인법｜주택 현상 연구실",
+  "meta_description": "상대습도는 결로 위험과 관련되지만 그것만으로 결정되지는 않습니다. 이슬점, 차가운 표면의 온도, 실내 수분원을 함께 확인해야 합니다.",
+  "h1": "상대습도는 결로 위험과 어떤 관계가 있을까?",
+  "dek": "상대습도가 높을수록 결로가 생기기 쉬울 수 있지만 실제 물방울이 맺히는지는 표면 온도와 이슬점의 관계로 결정됩니다.",
+  "answer_first": "상대습도가 높으면 공기가 포화 상태에 가까워집니다. 하지만 결로 발생 여부는 창문이나 벽 등의 표면 온도가 접촉하는 공기의 이슬점보다 낮아지는지에 달려 있습니다. 실내 습도, 공기 온도, 표면 온도를 함께 살펴보고 상대습도 비율 하나만으로 판단하지 않는 것이 중요합니다.",
+  "claim_ids": [
+    "C10-01",
+    "C10-02",
+    "C10-03",
+    "C10-04"
+  ],
+  "source_ids": [
+    "NWS_DEW",
+    "EPA_MOISTURE",
+    "ASHRAE16",
+    "ENERGYSTAR",
+    "EPA_MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "C10-01",
+      "text": "상대습도는 현재 수증기압을 같은 온도에서의 포화 수증기압과 비교한 비율입니다. 값이 높을수록 해당 온도에서 공기가 포화 상태에 가까워집니다.",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "NWS와 ASHRAE 정의는 상대습도가 현재와 같은 온도의 포화 수증기 상태 사이의 비율이라고 설명합니다.",
+      "limitations": "상대습도가 높다는 사실만으로 특정 창문이나 벽에 결로가 발생했다고 볼 수는 없습니다."
+    },
+    {
+      "claim_id": "C10-02",
+      "text": "공기 온도가 내려가면 같은 수분량이어도 상대습도는 보통 올라가고, 따뜻해지면 내려갑니다.",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "NWS의 습도·이슬점 자료는 온도가 상대습도와 포화 수증기량에 미치는 영향을 설명합니다.",
+      "limitations": "수분을 더하거나 제거하지 않는 조건에서의 일반 원리입니다."
+    },
+    {
+      "claim_id": "C10-03",
+      "text": "표면 온도가 접촉하는 공기의 이슬점보다 낮아지면 해당 표면에 결로가 생길 수 있습니다.",
+      "source_ids": [
+        "ASHRAE16",
+        "ENERGYSTAR"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE와 EPA 자료는 표면 온도와 이슬점의 관계를 결로 조건으로 다룹니다.",
+      "limitations": "실제 현상은 표면 온도, 국소 공기 상태, 자재 구성에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C10-04",
+      "text": "실내 습도가 높다는 것은 수분원이 많거나 환기가 부족하거나 제습이 충분하지 않을 가능성을 나타냅니다.",
+      "source_ids": [
+        "EPA_MOLD"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPA 습기 관리 자료는 실내 습도를 관리하고 수분원을 줄이라고 권합니다.",
+      "limitations": "습도계 한 번의 수치만으로 수분원이나 환기 성능을 특정할 수 없습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS_DEW",
+      "title": "Dew Point vs. Humidity",
+      "publisher": "U.S. National Weather Service",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "supports": "이슬점과 공기 온도, 상대습도의 관계를 설명하고 이슬점이 높을수록 공기 중 수증기량이 많다는 점을 보여 줍니다.",
+      "limitations": "실외 기상 중심의 설명이며 개별 주택의 표면 온도를 측정하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0",
+      "supports": "실내 습기 관리와 결로 판단을 설명하고 습도가 높은 상태와 차가운 표면의 수분을 줄이는 방법을 제시합니다.",
+      "limitations": "일반 안내이며 모든 주택에 같은 습도 목표를 설정하는 것은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "상대습도와 표면 결로의 관계를 건축 환경의 열·습기 원리로 설명합니다.",
+      "limitations": "전문 건축 자료이며 개별 주택 진단이나 측정 결과는 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
+    },
+    {
+      "source_id": "ENERGYSTAR",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR, the energy-efficiency program jointly administered by the U.S. Environmental Protection Agency and Department of Energy",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "창문 성능 지표와 표면 온도가 결로 가능성과 관련된다고 설명합니다.",
+      "limitations": "제품 평가와 일반 창호 성능 안내이며 특정 창에 실제 결로가 생기는지는 현장 조건에 달려 있습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOLD",
+      "title": "Ten Things You Should Know about Mold",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
+      "supports": "실내 습도 관리, 수분원 감소, 젖은 표면을 말리는 중요성을 설명합니다.",
+      "limitations": "일반 곰팡이·습기 관리 안내이며 개별 주택의 건강 영향이나 결로 원인을 진단하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-rh-tells-us",
+      "text": "상대습도는 공기가 해당 온도에서 얼마나 포화 상태에 가까운지를 보여 줍니다. 값이 높을수록 표면이 차가워질 때 결로 조건에 가까워질 수 있습니다. 하지만 상대습도만으로 결로 여부를 판단할 수는 없습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "온도가 바뀌면 상대습도도 달라진다"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "text": "공기 중 수증기량이 같아도 공기를 데우면 상대습도는 낮아지고 식히면 높아집니다. 따라서 상대습도가 같더라도 공기 온도가 다르면 실제 수분량과 이슬점은 다를 수 있습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-temperature-matters",
+      "text": "為什麼相同相對濕度不一定代表相同水氣量？"
+    },
+    {
+      "type": "paragraph",
+      "text": "표면 온도와 이슬점 비교가 직접적인 판단 기준이다"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "text": "창문이나 벽 표면 온도가 주변 공기의 이슬점보다 낮아지면 그 표면에서 수증기가 응결할 수 있습니다. 반대로 표면 온도가 이슬점보다 높으면 이 메커니즘에 의한 결로는 생기기 어렵습니다. 실내 상대습도뿐 아니라 차가운 유리나 배관의 표면 온도도 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "surface-temperature-controls-condensation",
+      "text": "結露還要看表面溫度"
+    },
+    {
+      "type": "paragraph",
+      "text": "結露不會只因室內濕度計顯示某個百分比就必然發生。ASHRAE 與 ENERGY STAR 都指出，當室內表面溫度低於接觸空氣的露點時，表面才具備結露條件。因此，相同房間濕度下，隔熱較差的玻璃、金屬窗框或熱橋位置，可能比溫暖的牆面更早出現水珠。",
+      "caption": "상대습도, 이슬점, 표면 온도의 역할",
+      "headers": [
+        "확인할 값",
+        "알 수 있는 내용",
+        "결로와의 관계"
+      ],
+      "rows": [
+        [
+          "상대습도",
+          "공기가 같은 온도에서 얼마나 포화에 가까운지",
+          "높을수록 이슬점에 가까워질 수 있다"
+        ],
+        [
+          "이슬점",
+          "공기가 수증기를 응결하기 시작하는 온도",
+          "표면이 이슬점 이하이면 결로 조건이 된다"
+        ],
+        [
+          "표면 온도",
+          "창문과 벽 등 실제 표면의 온도",
+          "이슬점과 비교해 표면 결로 가능성을 판단한다"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "ENERGYSTAR"
+      ],
+      "text": "EPA는 실내 습도를 관리하고 수분원을 줄이라고 권합니다. 샤워와 조리에서 나온 습기를 실외로 배출하고 젖은 창문과 배관을 말리면 결로 재발을 줄이는 데 도움이 됩니다."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "觀察項目",
+        "能回答的問題",
+        "不能單獨回答的問題"
+      ],
+      "rows": [
+        [
+          "相對濕度（RH）",
+          "空氣距離同溫度飽和狀態有多近？",
+          "不能單獨判斷哪個表面會結露。"
+        ],
+        [
+          "露點",
+          "目前空氣冷卻到什麼溫度會達到飽和？",
+          "不能單獨說明表面是否已經低於露點。"
+        ],
+        [
+          "表面溫度",
+          "窗、牆或管線表面有多冷？",
+          "不提供空氣水氣狀態，需與露點比較。"
+        ]
+      ],
+      "caption": "相對濕度、露點與表面溫度各自能回答的問題"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE",
+        "ASHRAE16"
+      ],
+      "text": "실내 습도를 확인할 때는 습도계를 창문이나 가습기 출구에 너무 가까이 두지 말고 대표적인 위치에서 실내 온도와 상대습도를 기록합니다. 결로가 보이면 표면 온도도 확인하고 수분원, 환기, 제습 상태를 함께 살펴봅니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidity-management",
+      "text": "室內濕度應該控制在多少？",
+      "items": [
+        "실내 온도와 상대습도를 같은 시간에 기록합니다.",
+        "결로가 생긴 창문이나 배관의 표면 온도를 별도로 확인합니다.",
+        "습도가 높다면 샤워, 조리, 실내 빨래, 가습기 등 수분원을 살펴봅니다.",
+        "습기가 계속되면 환기와 제습뿐 아니라 누수나 외부 수분 유입도 확인합니다."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 的黴菌預防資料建議降低室內過高濕度，並提出 30% 至 60% 相對濕度作為減少黴菌風險的管理範圍；同時建議將浴室、烘衣與其他濕氣來源排到室外，必要時使用空調或除濕設備。這是一般性管理建議，不代表只要低於某個百分比，就能保證所有窗戶與牆面都不結露。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOLD"
+      ],
+      "text": "같은 상대습도라도 공기 온도와 표면 온도가 다르면 결로 가능성은 달라집니다. EPA의 일반 습도 권고를 모든 주택, 기후, 자재에 적용되는 고정 임계값으로 취급할 수는 없습니다.",
+      "title": "상대습도 수치 하나로 결로 위험을 확정하지 마세요"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "濕度百分比不是萬用安全線",
+      "text": "寒冷天氣、單層玻璃、金屬窗框或局部保溫不足時，即使室內相對濕度不算特別高，冷表面仍可能低於露點。反之，表面較暖時，較高的室內相對濕度也不一定立即形成可見水珠。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "ENERGYSTAR",
+        "EPA_MOLD"
+      ],
+      "text": "EPA 的濕度建議與 ASHRAE、ENERGY STAR 的表面結露原理須合併理解：室內濕度管理不能取代局部冷表面的檢查。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "practical-check",
+      "text": "較完整的觀察方式"
+    },
+    {
+      "type": "list",
+      "items": [
+        "記錄房間溫度與相對濕度，並計算或讀取露點。",
+        "量測容易結露位置的表面溫度，例如窗玻璃下緣、窗框或外牆角落。",
+        "若表面溫度低於露點，便有結露條件；若沒有，仍需考慮漏水或其他濕氣來源。",
+        "觀察潮濕是否隨季節、烹飪、淋浴或通風操作而改變。"
+      ],
+      "style": "ordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE",
+        "ASHRAE16"
+      ],
+      "text": "此處的觀察步驟依據 NWS、EPA 與 ASHRAE 所述露點及表面溫度原理；測量結果仍需結合漏水等其他可能原因。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "判斷重點"
+    },
+    {
+      "type": "paragraph",
+      "text": "相對濕度有助於掌握室內空氣狀態，露點則有助於理解空氣需要冷卻到何種程度才會飽和。真正的結露判斷必須把露點與局部表面溫度放在一起看，不能只依單一濕度百分比下結論。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "ASHRAE16",
+        "EPA_MOLD"
+      ],
+      "text": "本文結論依據 NWS 對露點的解釋、ASHRAE 的表面結露條件及 EPA 的室內濕度管理建議。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "what-happens-when-warm-moist-air-hits-a-cold-surface",
+    "why-can-a-cold-wall-in-a-corner-show-mold"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "whb-cond-relative-humidity-risk-01",
+  "locale": "ko",
+  "slug": "what-is-the-relationship-between-relative-humidity-and-condensation-risk",
+  "translation_of": "whb-cond-relative-humidity-risk-01",
+  "topic_id": "condensation"
+}
