@@ -1,0 +1,219 @@
+{
+  "robots": "inherit",
+  "seo_title": "軒裏換気口が塞がれると問題が起こる理由｜住宅現象研究室",
+  "meta_description": "軒裏換気口は通気屋根裏の給気経路です。塗料、ほこり、断熱材などで塞がれると、屋根裏の換気と湿気排出が妨げられる場合があります。",
+  "h1": "軒裏換気口が塞がれると、なぜ問題になる？",
+  "dek": "軒裏換気口は屋根裏へ外気を取り入れる低い位置の開口部です。ここが塞がれると、棟換気口などの排気口があっても、計画された通気経路が働きにくくなります。",
+  "answer_first": "軒裏換気口は通気屋根裏の給気側です。塗料、ほこり、巣、断熱材、保管物などで塞がれると、屋根裏へ入る外気が減り、設計された換気経路が弱まります。これは屋根裏の熱や水分が排出されにくくなる原因の一つですが、湿気問題のすべてを説明するものではありません。天井面の気密処理、棟換気口、バッフルも合わせて確認する必要があります。",
+  "claim_ids": [
+    "SOF-01",
+    "SOF-02",
+    "SOF-03"
+  ],
+  "source_ids": [
+    "ESTAR-ATTIC",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "SOF-01",
+      "text": "軒裏換気口が塞がれると通気屋根裏への給気が減り、設計された給排気経路が弱まる場合があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STARとBuilding Americaの屋根裏換気ガイドは、軒裏給気と高所排気の経路を説明しています。",
+      "limitations": "軒裏換気口があるだけで必要な換気量が確保されるわけではありません。"
+    },
+    {
+      "claim_id": "SOF-02",
+      "text": "断熱材やバッフルの不適切な配置は、軒先の通気路を塞ぎ、屋根裏換気を妨げる場合があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "Building Americaの通気屋根裏ガイドは、バッフルで断熱材と屋根面の間に通気路を確保するよう説明しています。",
+      "limitations": "すべての屋根裏が通気式とは限りません。非通気屋根裏では別の設計が必要です。"
+    },
+    {
+      "claim_id": "SOF-03",
+      "text": "屋根裏換気が妨げられると、熱や湿気が屋根裏に残りやすくなりますが、天井面の空気漏れや漏水も別に確認する必要があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STARとDOEは屋根裏の通気、断熱、気密処理を別々の要素として扱っています。",
+      "limitations": "換気口の閉塞だけで屋根裏の温度や湿気の状態を確定することはできません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-ATTIC",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "軒裏給気と棟・高所排気を組み合わせた屋根裏換気の役割を説明しています。",
+      "limitations": "一般向けガイドであり、個別住宅の換気量を測定するものではありません。"
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "バッフル、断熱材、軒先給気の連続性を保つ方法を説明しています。",
+      "limitations": "通気屋根裏向けの施工ガイドであり、非通気屋根裏にはそのまま適用できません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "intake",
+      "text": "軒裏換気口は屋根裏へ外気を入れる給気経路です。塗料、ほこり、巣、断熱材などで塞がれると、屋根裏へ入る空気が減り、棟や高所の排気口まで続く通気経路が弱くなる場合があります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "給気が塞がれると通気経路が不完全になる"
+    },
+    {
+      "type": "source_note",
+      "text": "通気屋根裏では、低い位置の軒裏から空気を取り込み、高い位置の棟換気口などから排出する設計がよく使われます。吸気側が閉塞すると、排気口が開いていても設計どおりの空気の流れが生まれない場合があります。",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "seasons",
+      "text": "兩個季節都用那個進氣口",
+      "caption": "軒裏換気口を塞ぐ主な原因",
+      "headers": [
+        "原因",
+        "通気への影響",
+        "確認すること"
+      ],
+      "rows": [
+        [
+          "塗料やほこり",
+          "開口面積が小さくなる",
+          "外側の換気スロットや網"
+        ],
+        [
+          "巣やごみ",
+          "空気の入口が部分的または完全に塞がる",
+          "害虫・鳥の侵入跡"
+        ],
+        [
+          "断熱材の押し込み",
+          "軒先の通気路が塞がる",
+          "バッフルと断熱材の位置"
+        ],
+        [
+          "保管物や追加の覆い",
+          "外側または内側の開口を塞ぐ",
+          "屋根裏の荷物や施工後の覆い"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "屋根裏の通気が弱くなると、夏は熱が残りやすくなり、条件によっては湿気の排出も妨げられます。ただし、屋根裏の温度や湿気は断熱、天井の空気漏れ、屋根の色、日射、漏水などにも左右されます。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "baffles",
+      "text": "断熱材とバッフルも同時に確認する"
+    },
+    {
+      "type": "paragraph",
+      "text": "軒先の断熱材が給気スロットを覆うと、通気口そのものが開いていても空気が屋根裏へ進めません。バッフルは屋根面に沿った空気の通り道を保ち、断熱材がその経路へ入り込むのを防ぎます。"
+    },
+    {
+      "type": "source_note",
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "items": [
+        "屋外から軒裏の換気スロットが塗料や汚れで塞がれていないか確認します。",
+        "屋根裏側で断熱材が軒先へ押し込まれていないか確認します。",
+        "バッフルが屋根面まで連続し、通気路を維持しているか確認します。",
+        "棟や高所の排気口も塞がれていないか確認します。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "fan",
+      "text": "堵住的屋簷改變了風扇抽到的東西"
+    },
+    {
+      "type": "paragraph",
+      "text": "屋根裏が暑い、寒い、湿っているという理由だけで軒裏換気口を塞ぐと、通気設計を損なう可能性があります。屋根裏が通気式か非通気式かを確認し、天井の気密、断熱、排気、屋根全体の湿気制御を合わせて評価してください。",
+      "title": "軒裏換気口を塞ぐことは湿気対策ではありません"
+    },
+    {
+      "type": "table",
+      "caption": "被堵住的屋簷進氣口",
+      "headers": [
+        "季節或設備",
+        "屋簷暢通時",
+        "屋簷被埋住時"
+      ],
+      "rows": [
+        [
+          "冬天",
+          "室外空氣幫助閣樓保持較冷",
+          "閣樓更容易和房間分享熱"
+        ],
+        [
+          "夏天",
+          "過熱空氣有屋簷餵給的出口路徑",
+          "熱空氣停滯，或被房間空氣取代"
+        ],
+        [
+          "閣樓風扇",
+          "可以讓室外空氣通過",
+          "可以把已調節的空氣往上抽"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "在加更多隔熱之前，從室外和閣樓兩邊找出屋簷進氣口。",
+        "加上擋板，讓新的隔熱在通風口前停住。",
+        "密封天花漏氣，讓閣樓和房間不要變成同一團空氣。",
+        "不要只靠在堵住的屋簷上裝風扇來回應熱閣樓。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要為了讓通風閣樓變暖而關上屋簷",
+      "text": "ENERGY STAR 的冬天圖像是一個較冷的通風閣樓。堵住進氣來留住熱，和那個描述相反，也不是這些頁面裡的修理。"
+    }
+  ],
+  "related_articles": [
+    "why-an-attic-fan-can-raise-energy-use",
+    "why-should-a-vented-attic-stay-cold-in-winter",
+    "why-is-the-attic-so-hot"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "BLOCKED-SOFFIT-VENTS",
+  "locale": "ja",
+  "slug": "why-blocked-soffit-vents-cause-trouble",
+  "translation_of": "BLOCKED-SOFFIT-VENTS",
+  "topic_id": "heat-airflow"
+}
