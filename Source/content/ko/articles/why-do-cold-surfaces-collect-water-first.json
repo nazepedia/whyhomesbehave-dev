@@ -1,0 +1,191 @@
+{
+  "robots": "inherit",
+  "seo_title": "차가운 표면에 물이 먼저 맺히는 이유 | 주택 현상 연구실",
+  "meta_description": "가장 먼저 젖는 표면은 이슬점에 먼저 도달하는 표면입니다. EPA는 창문, 벽, 차가운 배관을 살펴볼 위치로 제시합니다.",
+  "h1": "왜 차가운 표면에 물이 먼저 모일까?",
+  "dek": "물은 아무 표면에나 무작위로 맺히지 않습니다. 공기가 이슬점까지 냉각되는 곳에 나타납니다.",
+  "answer_first": "미국 기상청에 따르면 공기는 이슬점까지 냉각되면 포화되고, 더 냉각되면 수증기가 액체로 바뀝니다. 실내에서 가장 차가운 표면이 가장 먼저 그 온도에 도달합니다. EPA는 창문, 벽, 배관에 생긴 결로를 닦으라고 안내하며 냉수관을 단열하면 결로 방지에 도움이 된다고 특별히 언급합니다.",
+  "claim_ids": [
+    "CSF-01",
+    "CSF-02",
+    "CSF-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "CSF-01",
+      "text": "가장 차가운 표면이 가장 먼저 포화 상태에 도달합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "이슬점은 포화에 도달하는 온도이며 더 차가운 표면이 먼저 그 온도에 도달합니다.",
+      "limitations": "해당 페이지는 건축 자재의 종류를 열거하지 않습니다."
+    },
+    {
+      "claim_id": "CSF-02",
+      "text": "냉수관 단열은 배관 결로를 줄이는 방법으로 명시되어 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA는 냉수관을 단열재로 덮으라고 설명합니다.",
+      "limitations": "단열재 두께는 제시하지 않습니다."
+    },
+    {
+      "claim_id": "CSF-03",
+      "text": "창문, 벽, 배관이 함께 젖어 있다면 실내 습도가 높을 가능성이 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA는 이러한 결로를 습도가 높다는 신호로 다룹니다.",
+      "limitations": "배관 하나만 젖었다면 일반적인 공기와 접하는 국소적인 냉점일 수도 있습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "미국 기상청은 이슬점을 기압이 일정할 때 공기를 상대습도 100%까지 냉각시키는 온도로 정의합니다. 이슬점이 높을수록 공기 중 수증기가 많습니다. 페이지 예시는 기온 30·이슬점 30일 때 상대습도 100%, 기온 80·이슬점 60일 때 상대습도 50%입니다. 후자는 이슬점이 더 높아 더 후텁지근하게 느껴집니다.",
+      "limitations": "이 페이지는 실외 체감을 다룹니다. 정의는 실내 공기에도 적용되지만 주택 검사 안내서는 아니며 예시의 수치도 실내 목표값이 아닙니다."
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "실내 상대습도를 60% 미만, 이상적으로 30~50%로 유지하고, 젖은 곳은 24~48시간 안에 말리며, 창문·벽·배관의 결로를 닦고 수분원을 줄이도록 권합니다. 샤워할 때 욕실 팬이나 창문을 사용하고, 조리 시 환기하며, 건조기는 가능한 한 실외로 배기하고, 필요하면 냉방이나 제습기를 사용하도록 안내합니다. 냉수관 단열이 결로를 줄이는 데 도움이 되며 가능한 경우 공기 순환을 늘릴 수 있다고도 설명합니다.",
+      "limitations": "일반인을 위한 안내이며 주택 검사를 대신하지 않습니다. 얼룩이 누수로 생겼는지 판정하거나 의료 조언을 제공하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "order",
+      "text": "순서는 온도로 결정된다"
+    },
+    {
+      "type": "paragraph",
+      "text": "한 덩어리의 공기에서 이슬점은 하나의 온도입니다. 그보다 차가운 표면에는 액체 물이 맺힐 수 있지만 더 따뜻한 표면에는 그렇지 않습니다. 유리, 타일, 금속은 페인트칠한 실내 벽보다 열을 빨리 잃는 경우가 많아 벽이 마른 것처럼 보일 때 이미 물이 생길 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 정의는 자재에 대한 선입견이 아니라 온도를 기준으로 표면을 비교합니다.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pipes",
+      "text": "배관은 EPA가 명시한 사례다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 냉수관에 단열재를 씌우면 결로 방지에 도움이 된다고 설명합니다. 관이 차가운 것은 내부에 냉수가 흐르기 때문입니다. 단열은 습도 자체를 없애지 않습니다. 실내 공기가 이슬점보다 낮은 표면에 닿는 것을 막습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "배관 단열은 표면 온도에 대한 조치이지 제습기가 아닙니다.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-everywhere",
+      "text": "여러 곳에 물이 생기면 이슬점이 높을 수 있다"
+    },
+    {
+      "type": "paragraph",
+      "text": "많은 표면이 젖어 있다면 방의 여러 위치에 비해 공기의 이슬점이 높을 수 있으며, 이는 EPA가 설명하는 높은 습도 상황과 일치합니다. EPA는 젖은 곳을 말리고 샤워, 조리, 실외로 배기되지 않는 장비에서 나오는 수분을 줄여 상대습도를 60% 미만으로 유지하라고 안내합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "넓은 범위의 결로는 습도 문제로 다뤄진다.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "limits",
+      "text": "차가운 표면의 물을 처음부터 누수로 단정하지 말 것"
+    },
+    {
+      "type": "paragraph",
+      "text": "균열로 들어온 빗물과 배관 표면의 결로는 사진에서 비슷해 보일 수 있습니다. 여기서 설명하는 것은 결로 메커니즘입니다. 건조한 계절에도 커지는 얼룩이나 압력이 걸린 물의 누수는 다른 설명이 필요합니다."
+    },
+    {
+      "type": "table",
+      "caption": "어떤 표면이 먼저 젖는가.",
+      "headers": [
+        "표면",
+        "먼저 젖기 쉬운 이유",
+        "단열로 달라지는 점"
+      ],
+      "rows": [
+        [
+          "창유리",
+          "실외에 가까워 차가워지기 쉽다.",
+          "EPA의 배관 단열 권고 대상은 아니다."
+        ],
+        [
+          "냉수관",
+          "내부에 찬물이 흐른다.",
+          "EPA는 단열이 도움이 된다고 설명한다."
+        ],
+        [
+          "내벽",
+          "대체로 더 따뜻하다.",
+          "이슬점이 매우 높을 때 젖을 수 있다."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "방 전체를 조치하기 전에 가장 차갑고 젖은 표면을 찾습니다.",
+        "EPA 권고에 따라 결로가 생기는 배관을 단열합니다.",
+        "여러 표면이 동시에 젖으면 수분원을 줄입니다.",
+        "모든 물방울을 지붕 누수라고 부르지 마세요."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "금속은 실제보다 더 차갑게 느껴진다",
+      "text": "금속은 손에서 열을 빠르게 빼앗기 때문에 실제보다 더 차갑게 느껴집니다. 결로 여부를 판단하는 기준은 표면 온도가 이슬점보다 낮은지입니다."
+    }
+  ],
+  "related_articles": [
+    "why-do-cold-water-pipes-sweat",
+    "why-can-windows-be-wet-when-the-room-feels-dry",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "COLD-SURFACES-FIRST",
+  "locale": "ko",
+  "slug": "why-do-cold-surfaces-collect-water-first",
+  "translation_of": "COLD-SURFACES-FIRST",
+  "topic_id": "condensation"
+}

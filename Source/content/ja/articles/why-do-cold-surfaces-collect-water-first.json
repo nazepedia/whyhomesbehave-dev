@@ -1,0 +1,191 @@
+{
+  "robots": "inherit",
+  "seo_title": "冷たい表面に最初に水が付く理由｜住宅現象研究室",
+  "meta_description": "最初に濡れるのは、先に露点へ達した表面です。EPAは窓、壁、冷たい配管を確認すべき場所として挙げています。",
+  "h1": "なぜ冷たい表面に最初に水が集まるのか？",
+  "dek": "水は無作為に表面を選びません。空気が露点まで冷やされる場所に現れます。",
+  "answer_first": "米国気象局によると、空気は露点まで冷えると飽和し、さらに冷えると水蒸気が液体になります。室内で最も冷たい表面が最初にその温度へ達します。EPAは窓、壁、配管に生じる結露を拭き取るよう案内し、冷水管を保温すると結露防止に役立つと特に述べています。",
+  "claim_ids": [
+    "CSF-01",
+    "CSF-02",
+    "CSF-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "CSF-01",
+      "text": "最も冷たい表面が最初に飽和に達します。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "露点は飽和に達する温度であり、冷たい表面ほど先にその温度へ達します。",
+      "limitations": "このページは建材の種類を列挙していません。"
+    },
+    {
+      "claim_id": "CSF-02",
+      "text": "冷水管の保温は、配管の結露を減らす方法として明記されています。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPAは冷水管を保温材で覆うよう述べています。",
+      "limitations": "保温材の厚さは指定していません。"
+    },
+    {
+      "claim_id": "CSF-03",
+      "text": "窓、壁、配管が同時に濡れている場合、室内湿度が高い可能性があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPAはこのような結露を高湿度の兆候として扱っています。",
+      "limitations": "一本の配管だけが濡れているなら、通常の空気に接した局所的な冷たい部分である可能性もあります。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "米国気象局は露点を、気圧一定のもとで空気を相対湿度100%まで冷却したときの温度と定義しています。露点が高いほど空気中の水蒸気が多くなります。ページの例は、気温30・露点30で相対湿度100%、気温80・露点60で相対湿度50%です。後者のほうが露点が高いため、より蒸し暑く感じます。",
+      "limitations": "このページは屋外の体感を扱っています。定義は室内空気にも当てはまりますが、住宅検査のガイドではなく、例の数値も室内の目標値ではありません。"
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "室内相対湿度を60%未満、理想的には30～50%に保つこと、濡れた場所を24～48時間以内に乾かすこと、窓・壁・配管の結露を拭き取り水分源を減らすこと、シャワー時に浴室ファンや窓を使うこと、調理時に換気すること、乾燥機を可能な限り屋外へ排気すること、必要に応じて冷房や除湿機を使うことを勧めています。また、冷水管の保温が結露の低減に役立ち、可能であれば空気循環を増やすことも説明しています。",
+      "limitations": "一般向けの説明であり、住宅検査の代わりにはなりません。汚れが漏水によるものかどうかの判定や、医療上の助言は行っていません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "order",
+      "text": "順序は温度で決まる"
+    },
+    {
+      "type": "paragraph",
+      "text": "ある空気のかたまりにとって、露点は一つの温度です。それより冷たい表面には液体の水が付きますが、暖かい表面には付きません。ガラス、タイル、金属は塗装された内壁より熱を失いやすいため、壁が乾いて見えるうちに水が付くことがあります。"
+    },
+    {
+      "type": "source_note",
+      "text": "この定義は、素材への思い込みではなく温度によって表面を比較するものです。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pipes",
+      "text": "配管はEPAが挙げる例"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは冷水管に保温材を付けると結露防止に役立つと述べています。管が冷たいのは内部を冷水が流れるためです。保温材は湿度そのものを取り除きません。室内空気が露点より低い表面に触れるのを防ぎます。"
+    },
+    {
+      "type": "source_note",
+      "text": "配管の保温は表面温度への対策であり、除湿機ではありません。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-everywhere",
+      "text": "あちこちに水が付くなら、露点が高い可能性がある"
+    },
+    {
+      "type": "paragraph",
+      "text": "多くの表面が濡れている場合、部屋のさまざまな場所に対して空気の露点が高い可能性があり、EPAが説明する高湿度の状況と一致します。EPAは濡れた場所を乾かし、シャワー、調理、屋外へ排気されない機器からの水分を減らして、相対湿度を60%未満にするよう案内しています。"
+    },
+    {
+      "type": "source_note",
+      "text": "広範囲の結露は湿度の問題として扱われています。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "limits",
+      "text": "冷たい表面に付く水を、最初から漏水と決めつけない"
+    },
+    {
+      "type": "paragraph",
+      "text": "ひびから入った雨水と、管に付いた結露水は写真では似て見えることがあります。ここで説明しているのは結露の仕組みです。乾燥した時期にも広がる染みや、圧力のかかった水の漏れには別の説明が必要です。"
+    },
+    {
+      "type": "table",
+      "caption": "どの表面が先に濡れるか。",
+      "headers": [
+        "表面",
+        "先に濡れやすい理由",
+        "保温で変わること"
+      ],
+      "rows": [
+        [
+          "窓ガラス",
+          "屋外に近く、冷たくなりやすい。",
+          "EPAの配管保温の推奨対象ではありません。"
+        ],
+        [
+          "冷水管",
+          "内部を冷水が流れている。",
+          "EPAは保温が役立つと説明しています。"
+        ],
+        [
+          "内壁",
+          "通常は比較的暖かい。",
+          "露点が非常に高い場合に濡れることがあります。"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "部屋全体を対処する前に、最も冷たく濡れている表面を確認します。",
+        "EPAの案内に沿って、結露する配管を保温します。",
+        "複数の表面が同時に濡れる場合は、水分源を減らします。",
+        "水滴をすべて屋根漏りと呼ばないでください。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "金属は実際以上に冷たく感じられる",
+      "text": "金属は手から熱を速く奪うため、実際の温度以上に冷たく感じることがあります。結露の判定基準は、表面温度が露点を下回っているかどうかです。"
+    }
+  ],
+  "related_articles": [
+    "why-do-cold-water-pipes-sweat",
+    "why-can-windows-be-wet-when-the-room-feels-dry",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "COLD-SURFACES-FIRST",
+  "locale": "ja",
+  "slug": "why-do-cold-surfaces-collect-water-first",
+  "translation_of": "COLD-SURFACES-FIRST",
+  "topic_id": "condensation"
+}
