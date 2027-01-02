@@ -6,8 +6,10 @@
 
 - `Source/content/en-us/articles/<slug>.json`
 - `Source/content/zh-tw/articles/<slug>.json`
+- `Source/content/ja/articles/<slug>.json`
+- `Source/content/ko/articles/<slug>.json`
 
-**有內容且通過該語系必要資料、來源及安全檢查的文章 JSON，會自動輸出到前端。** 不設 `draft`、`review`、`published` 或其他人工發布狀態欄位。空檔（沒有內容的文章 JSON）會被略過並警告，建置繼續。只有單一語系的文章仍會輸出，供本機測試與除錯，但會標成 `noindex` 且不進入 Sitemap。兩種語言都存在時，雙語配對必須一致；必要欄位不完整、來源對應錯誤或內容結構不合法，建置器仍會停止並保留上一版 Deployment。
+**有內容且通過該語系必要資料、來源及安全檢查的文章 JSON，會自動輸出到前端。** 不設 `draft`、`review`、`published` 或其他人工發布狀態欄位。空檔（沒有內容的文章 JSON）會被略過並警告，建置繼續。只有單一語系的文章仍會輸出，供本機測試與除錯，但會標成 `noindex` 且不進入 Sitemap。各語系版本存在時，各語系配對必須以相同 content_id 與 slug 對應；必要欄位不完整、來源對應錯誤或內容結構不合法，建置器仍會停止並保留上一版 Deployment。
 
 文章本身不記錄或顯示發布日期、更新日期，也不在 Article JSON-LD 輸出 `datePublished`／`dateModified`。文章 JSON 不得包含 `date_published` 或 `date_modified`；建置器會拒絕這些過時欄位。References 中來源文件自己的發布／更新日期及實際查閱日期仍然保留，因為它們屬於來源書目資訊，不是文章發布日期。
 
@@ -16,9 +18,9 @@
 | 欄位 | 用途 |
 |---|---|
 | `content_id` | 英文與繁體中文共用的穩定識別碼。 |
-| `locale` | 必須符合所在目錄（`en-US` 或 `zh-TW`）。 |
-| `slug` | 小寫網址識別字；JSON 檔名必須與其一致，雙語共用。 |
-| `translation_of` | 雙語配對識別碼；必須等於 `content_id`。 |
+| `locale` | 必須符合所在目錄（`en-US`、`zh-TW`、`ja` 或 `ko`）。 |
+| `slug` | 小寫網址識別字；JSON 檔名必須與其一致，所有語系共用。 |
+| `translation_of` | 跨語系配對識別碼；必須等於 `content_id`。 |
 | `topic_id` | `PreservedConfig/navigation.json` 中已存在的主題 ID。 |
 | `seo_title`、`meta_description` | 當地語系的搜尋標題及摘要。 |
 | `h1`、`dek`、`answer_first` | 前端文章標題、引言及直接回答。 |
@@ -40,7 +42,7 @@
 - `url`：HTTPS 網址。
 - `published_at`：來源發布日期，未知時留空字串。
 - `accessed_at`：實際查閱日期，必填。
-- `supports`、`limitations`：來源可支持及不能支持的內容範圍。這兩個欄位會直接顯示在文章 References 區塊，必須翻譯成該篇文章的頁面語系：en-US 使用英文，zh-TW 使用繁體中文；不得將英文描述直接複製到繁體中文文章。來源正式標題、出版者名稱及 URL 可保留原文。
+- `supports`、`limitations`：來源可支持及不能支持的內容範圍。這兩個欄位會直接顯示在文章 References 區塊，必須翻譯成該篇文章的頁面語系：en-US 使用英文、zh-TW 使用繁體中文、ja 使用日文、ko 使用韓文；不得將來源說明直接複製成其他語系。來源正式標題、出版者名稱及 URL 可保留原文。
 
 ## Claim 紀錄
 
@@ -52,7 +54,7 @@
 - `source_ids`：一個或多個本文已列出的來源 ID。
 - `supports`、`limitations`：證據支持範圍及限制。
 
-每個 Claim 和 Source 都必須有相符紀錄。每筆 Source 至少支持一個 Claim。en-US 與 zh-TW 版本的識別碼、風險等級、來源對應、來源網址、出版者、來源類型及來源日期必須一致；來源 `supports`／`limitations` 及 Claim 的文字解釋則須依各自頁面語系在地化，不要求兩語文字相同。
+每個 Claim 和 Source 都必須有相符紀錄。每筆 Source 至少支持一個 Claim。所有語系版本的識別碼、風險等級、來源對應、來源網址、出版者、來源類型及來源日期必須一致；來源 `supports`／`limitations` 及 Claim 的文字解釋則須依各自頁面語系在地化。
 
 ## 支援的正文區塊
 
@@ -71,7 +73,7 @@
 
 ## 自動產生的文章頁
 
-`Source/templates/article.html` 使用共用文件、頁首及頁尾模板。前端會顯示麵包屑、主題名稱、H1、引言、直接回答、正文區塊、文章限制說明、Claim／證據清單、References、文章目錄、相關主題及相關文章；不顯示文章發布日期或更新日期。頁面使用 `og:type=article`。依永久前端連結規則，導覽與資產 `href` 只能使用相對路徑；References 來源標題以文字呈現，不輸出外部超連結，原始來源 URL 仍保留在雙語文章 JSON 的 `sources[].url` 供查證。canonical、hreflang（en-US、zh-TW、x-default）、`og:url` 與 JSON-LD 網址使用完整絕對 HTTPS URL；僅可索引且雙語成對的頁面輸出。
+`Source/templates/article.html` 使用共用文件、頁首及頁尾模板。前端會顯示麵包屑、主題名稱、H1、引言、直接回答、正文區塊、文章限制說明、Claim／證據清單、References、文章目錄、相關主題及相關文章；不顯示文章發布日期或更新日期。頁面使用 `og:type=article`。依永久前端連結規則，導覽與資產 `href` 只能使用相對路徑；References 來源標題以文字呈現，不輸出外部超連結，原始來源 URL 仍保留在各語系文章 JSON 的 `sources[].url` 供查證。canonical、hreflang（所有可用語系及 x-default）、`og:url` 與 JSON-LD 網址使用完整絕對 HTTPS URL；僅可索引且符合英文／繁體中文基礎配對規則的頁面輸出；日文及韓文若存在，會加入同一頁面的 hreflang 與 Sitemap 語系群組。
 
 文章免責文字位於 `Source/content/<locale>/chrome.json`，說明一般教育資訊的限制，不得宣稱網站已進行現場檢查或提供專業建議。
 
@@ -82,11 +84,11 @@
 - 對準備撰寫或修改的事實重新搜尋並打開原始資料，確認來源支持確切主張及情境。不可只依賴搜尋摘要、AI 記憶、其他文章書目或未實際開啟的網址。
 - 每篇文章必須有非空的 `sources[]` 及 `claims[]`。每個可查證的事實或技術 Claim 至少對應一個 `source_id`；每個 Source 至少支持一個 Claim。
 - 每筆 Source 必須出現在至少一個相關正文附近的可見 `source_note`，完整來源則列在文章底部 References。建置器會拒絕缺少來源註記或未使用的來源紀錄。
-- References 中的「此來源支持的內容」及「適用範圍與限制」必須以該頁面對應語系撰寫。繁體中文頁面不得殘留英文描述；Builder 會檢查 zh-TW 這兩個欄位是否含有中文文字，以攔截完全未翻譯的資料。
+- References 中的「此來源支持的內容」及「適用範圍與限制」必須以該頁面對應語系撰寫。每個語系的頁面都必須使用該語系撰寫這兩個欄位。翻譯新增語系時，以繁體中文文章為語意基準，保留 Claim／Source IDs、來源 URL、數值、日期、風險等級、來源對應及技術限制；不得把繁體中文內容直接複製到日文或韓文版本。
 - 記錄實際出版者、來源標題、直接 HTTPS 網址、可取得的來源發布／更新日期、實際查閱日期、支持範圍及限制。實質編修時重新開啟來源，必須更新 `accessed_at`。
 - 優先使用政府機關、標準組織、原始研究、大學、專業機構及原始技術文件。次級來源只在有必要補充背景或原始來源無法取得時使用，並準確標示其性質。
 - 數值、單位、日期、地理範圍、樣本數、測試條件及限制都必須回到來源核實。不得虛構引用、來源 metadata、研究結果或未經證實的共識。證據不足或互相矛盾時，應限定或刪除主張。
-- 英文及繁體中文版本必須同步更新，保持相同 Claim IDs、Source IDs、來源網址、出版者、來源類型、來源日期及證據映射。語句可自然在地化，但事實範圍必須一致。
+- 英文、繁體中文、日文及韓文版本必須同步更新；新增日文／韓文時，以繁體中文文章作為翻譯基準，保持相同 Claim IDs、Source IDs、來源網址、出版者、來源類型、來源日期及證據映射。語句可自然在地化，但事實範圍必須一致。
 - 前端 References 不輸出外部來源超連結，亦不使用 `target="_blank"` 或 `nofollow` 屬性；外部來源 URL 只儲存在 JSON 的 `sources[].url`，不輸出至任何 HTML `href`。
 
 ## 外部來源書目紀錄規則
