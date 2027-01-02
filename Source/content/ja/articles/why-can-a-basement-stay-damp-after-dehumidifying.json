@@ -1,0 +1,213 @@
+{
+  "robots": "inherit",
+  "seo_title": "除湿しても地下室が湿ったままなのはなぜ？｜住宅現象研究室",
+  "meta_description": "除湿機は空気中の水分を減らしますが、漏水、地面からの水分、コンクリートの湿りなどの原因は修理しません。",
+  "h1": "除湿しても地下室が湿ったままなのはなぜ？",
+  "dek": "除湿機の湿度計表示が下がっても、壁、床、収納物が乾いたとは限りません。まず水分がどこから入るかを確認します。",
+  "answer_first": "除湿機は室内空気から水分を取り除きますが、基礎のひび、雨水、配管漏れ、地面からの水分など、建物へ水が入る経路を修理するものではありません。コンクリートや仕上げ材に残った水分も、空気の湿度が下がった後でゆっくり乾く場合があります。地下室が湿ったままなら、除湿機の設定だけでなく水分源、排水、乾燥経路を確認する必要があります。",
+  "claim_ids": [
+    "WHB-MOI-001-C01",
+    "WHB-MOI-001-C02",
+    "WHB-MOI-001-C03",
+    "WHB-MOI-001-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-001-S01",
+    "WHB-MOI-001-S02",
+    "WHB-MOI-001-S03",
+    "WHB-MOI-001-S04"
+  ],
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-001-C01",
+      "text": "建物内の水分は、液体水の流入、毛細管移動、空気が運ぶ水蒸気、水蒸気拡散など複数の経路で移動します。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-001-S01"
+      ],
+      "supports": "DOEとBSCの資料は、建物内の水分移動経路を区別して説明しています。",
+      "limitations": "除湿機は空気中の水分を取り除きますが、すべての水分移動経路を止めるわけではありません。"
+    },
+    {
+      "claim_id": "WHB-MOI-001-C02",
+      "text": "地下室の湿気は、雨水、地面からの水分、漏水、コンクリートや多孔質材料の湿りなどが原因となる場合があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-001-S02",
+        "WHB-MOI-001-S04"
+      ],
+      "supports": "DOEの水分移動資料と防水・排水ガイドは、地面や基礎からの水分の経路を説明しています。",
+      "limitations": "個別住宅では排水、地下水位、基礎構造を確認する必要があります。"
+    },
+    {
+      "claim_id": "WHB-MOI-001-C03",
+      "text": "屋根や雨どいからの水を建物から遠ざけないと、基礎周辺の土壌が湿り、地下室への水分侵入が続く場合があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-001-S03"
+      ],
+      "supports": "DOEの雨水排水・雨どいガイドは、屋根水を基礎から離して排水する重要性を説明しています。",
+      "limitations": "屋外排水の状態だけで、地下室内部のすべての水分原因を特定できるわけではありません。"
+    },
+    {
+      "claim_id": "WHB-MOI-001-C04",
+      "text": "除湿後も壁や床の湿りが続く場合は、表面だけでなく水分源と材料の乾燥方向を確認する必要があります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-001-S04"
+      ],
+      "supports": "BSCの水分管理資料は、濡れた材料が乾燥できる経路を残し、水分源を制御する原則を説明しています。",
+      "limitations": "濡れた材料の乾燥時間は、材質、厚さ、温度、換気、湿度によって異なります。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-001-S01",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "supports": "液体水、毛細管移動、空気が運ぶ水分、水蒸気拡散など建物内部の水分移動経路を説明しています。",
+      "limitations": "一般的な建築科学資料であり、特定地下室の水分源を診断するものではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-001-S02",
+      "title": "Water-Resistant Material (Water-Managed Foundation)",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/water-resistant-material-water-managed-foundation",
+      "supports": "水に弱い材料、漏水や湿気の侵入経路、地下室の防水・排水管理を説明しています。",
+      "limitations": "一般的な技術資料であり、個別基礎の漏水検査を行うものではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-001-S03",
+      "title": "Stormwater Gutters Downspouts",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/stormwater-gutters-downspouts",
+      "supports": "雨どい、縦樋、地盤勾配、屋根水の排水によって基礎周辺の土壌水分を減らす考え方を説明しています。",
+      "limitations": "住宅改修ガイドであり、個別敷地の排水能力を計算したものではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-001-S04",
+      "title": "BSI-125: Concrete Basement Foundations",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
+      "supports": "建物内の湿気管理、材料の乾燥、毛細管移動や水蒸気の制御を説明しています。",
+      "limitations": "建築科学の一般原則であり、特定地下室の現場測定ではありません。",
+      "accessed_at": "2027-01-01",
+      "published_at": "2021-07-20",
+      "source_type": "professional_organization"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "除湿機を運転すると室内空気の相対湿度は下がる場合があります。しかし、壁、床、カーペット、収納物に残った水分がすぐに消えるわけではありません。地下室が湿ったままなら、空気の湿度だけでなく水分が入る経路を調べる必要があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-001-S01",
+        "WHB-MOI-001-S02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dehumidifier-and-water-source",
+      "text": "除湿機の前に水分源を管理する"
+    },
+    {
+      "type": "paragraph",
+      "text": "水分は雨水、基礎のひび、配管漏れ、地面からの移動、空気漏れ、水蒸気拡散など複数の経路で建物へ入ります。除湿機は空気中の水分を取り除きますが、これらの経路を修理したり閉じたりするものではありません。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-001-S01",
+        "WHB-MOI-001-S02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "common-basement-moisture-paths",
+      "text": "地下室に多い水分源"
+    },
+    {
+      "type": "list",
+      "items": [
+        "雨どいや縦樋からの水が基礎周辺に流れ、土壌を湿らせる。",
+        "地面やコンクリートから水分が毛細管移動や水蒸気拡散で移動する。",
+        "配管や設備の漏れ、外壁や基礎のひびから液体水が入る。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-001-S01",
+        "WHB-MOI-001-S02",
+        "WHB-MOI-001-S03",
+        "WHB-MOI-001-S04"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "observe-before-adjusting",
+      "text": "水分源を観察してから除湿を調整する"
+    },
+    {
+      "type": "paragraph",
+      "text": "雨の後に湿気が強くなるか、床と壁のどこが先に濡れるか、季節によって変わるかを確認します。染み、塗装の膨れ、白い析出物、カビ臭なども手がかりになります。水分源を修理してから材料が乾く時間を確保する必要があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-001-S02",
+        "WHB-MOI-001-S03",
+        "WHB-MOI-001-S04"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "水たまり、配管漏れ、基礎の亀裂、雨水の侵入がある場合、除湿機の能力を上げても原因は残ります。まず雨どいと排水、配管、基礎周囲を確認し、構造的なひびや継続的な浸水は専門家に評価してもらいます。",
+      "title": "水分源を確認せずに除湿機だけを強くしないでください"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-001-S02",
+        "WHB-MOI-001-S03"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp",
+    "what-role-does-soil-moisture-play-under-a-slab",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "whb-moisture-zh-tw-001",
+  "locale": "ja",
+  "slug": "why-can-a-basement-stay-damp-after-dehumidifying",
+  "translation_of": "whb-moisture-zh-tw-001",
+  "topic_id": "moisture",
+  "risk_level": "YELLOW"
+}
