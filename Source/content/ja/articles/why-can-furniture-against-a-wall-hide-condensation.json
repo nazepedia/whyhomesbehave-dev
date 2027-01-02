@@ -1,0 +1,158 @@
+{
+  "robots": "inherit",
+  "seo_title": "家具を壁際に置くと結露が隠れることがあるのはなぜ？｜住宅現象研究室",
+  "meta_description": "家具が壁際の空気循環を妨げると、冷たい表面に室内の熱が届きにくくなり、見えにくい場所に結露が残ることがあります。",
+  "h1": "家具を壁にぴったり付けると、なぜその裏に結露が隠れることがあるのでしょうか？",
+  "dek": "家具は室内の空気と壁の隅を隔てます。EPAは空気と熱の循環を促すため、家具を壁際から離すよう勧めています。循環によって冷たい表面へ熱が運ばれます。",
+  "answer_first": "壁際が家具でふさがれると、室内の暖かい空気がその表面まで届きにくくなります。EPAは家具を壁際から離すことを、扇風機の使用と並べて空気循環を増やす方法として挙げています。循環は冷たい表面へ熱を運びます。家具自体が水を作るわけではありませんが、もともと冷たい表面が暖まりにくくなり、結露が見えない場所に残る可能性があります。",
+  "claim_ids": [
+    "FURC-01",
+    "FURC-02",
+    "FURC-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "EPA-MOLD-GUIDE-CH2"
+  ],
+  "claims": [
+    {
+      "claim_id": "FURC-01",
+      "text": "EPAは扇風機を使い、家具を壁の隅から離して空気と熱の循環を促すよう勧めています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "これは冷たい表面の温度を上げるための方法として挙げられています。",
+      "limitations": "壁に接した家具がすべて結露を引き起こすとは述べておらず、必要な隙間の寸法も示していません。"
+    },
+    {
+      "claim_id": "FURC-02",
+      "text": "同ページは、空気の循環によって熱が冷たい表面へ運ばれると説明しています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "循環を増やす理由が同じ文で説明されています。",
+      "limitations": "表面温度が何度上昇するかは定量化されていません。"
+    },
+    {
+      "claim_id": "FURC-03",
+      "text": "空気循環を増やすことは、表面温度を上げて結露水分を減らす方法の一つとして案内されています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ],
+      "supports": "学校・商業施設向けの予防章では、断熱または空気循環の改善によって表面温度を上げると説明されています。",
+      "limitations": "住宅の家具配置基準ではありません。家具との距離は指定されていません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "家具を壁際から離して空気と熱の循環を促すよう案内し、その循環が冷たい表面へ熱を運ぶと説明しています。",
+      "limitations": "一般的な助言であり、必要な距離や発生率は示されていません。壁の裏の汚れをすべて家具のせいにすることはできません。"
+    },
+    {
+      "source_id": "EPA-MOLD-GUIDE-CH2",
+      "title": "Mold Remediation in Schools and Commercial Buildings Guide: Chapter 2",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage (based on EPA 402-K-01-001, reprinted September 2008)",
+      "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-2",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "空気循環を増やすことを、表面温度を上げて結露水分を減らす方法として挙げています。",
+      "limitations": "学校・商業施設向けの指針であり、家具の配置基準ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "ソファや本棚を外壁にぴったり付けると、壁と家具の間に室内の空気がほとんど入れ替わらない空間ができます。その表面がもともと冷たい場合、部屋の熱が届きにくくなります。部屋の中央は乾いて見えても、その場所では水が結露することがあります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "circulation-is-how-heat-arrives",
+      "text": "熱は空気の流れによって表面まで届く"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは、扇風機を使ったり家具を壁の隅から離したりすると、空気と熱の循環を促せると説明しています。続く文では、その目的を循環によって冷たい表面へ熱を運ぶこととしています。家具が挙げられているのは、その流れを妨げることがあるためであり、布地が水を発生させるからではありません。"
+    },
+    {
+      "type": "source_note",
+      "text": "家具を動かすことと、循環によって熱を運ぶことはEPAの住宅向け水分対策ページに記載されています。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-other-guide-names-the-same-mechanism",
+      "text": "別の指針も、空気循環を表面温度を上げる方法として挙げている"
+    },
+    {
+      "type": "paragraph",
+      "text": "学校・商業施設向けの予防章は、結露による水分を防ぐには、表面温度を上げるか空気中の水分を減らすと説明しています。表面温度を上げる方法には断熱と空気循環の改善があります。住宅向けページの家具に関する助言は、後者を部屋の中で実践する一例です。どちらのページも、循環によって空気中から水分が除去されるとは述べていません。"
+    },
+    {
+      "type": "table",
+      "caption": "家具の裏に水分がある場合、資料からどこまで推論できるか。",
+      "headers": [
+        "推論",
+        "資料に記載されているか",
+        "不足している情報"
+      ],
+      "rows": [
+        [
+          "循環が妨げられると表面が暖まりにくい",
+          "住宅向けページは家具を動かすことと熱を運ぶことを結び付けています。",
+          "温度差のデータはありません。"
+        ],
+        [
+          "表面が冷たいほど結露しやすい",
+          "予防章は表面温度を上げることを結露低減策として挙げています。",
+          "壁の裏の汚れがこの原因だとは断定していません。"
+        ],
+        [
+          "家具が水を作り出す",
+          "いずれのページにもその記述はありません。",
+          "水蒸気は空気中にある水分や別の水源に由来します。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "空気循環を増やすことは、表面温度を上げて結露水分を減らす方法として記載されています。",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "家具を動かしても壁の調査にはならない",
+      "text": "家具を移動した後に水分が見つかっても、原因は結露かもしれませんし、別の場所から来た液体の水かもしれません。ここで説明しているのは、壁際の空気を長時間停滞させないよう勧める理由です."
+    }
+  ],
+  "related_articles": [
+    "why-can-moving-air-warm-a-cold-surface",
+    "why-does-still-air-near-a-cold-wall-stay-wet",
+    "why-do-cold-surfaces-collect-water-first"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "FURNITURE-HIDES-CONDENSATION",
+  "locale": "ja",
+  "slug": "why-can-furniture-against-a-wall-hide-condensation",
+  "translation_of": "FURNITURE-HIDES-CONDENSATION",
+  "topic_id": "condensation"
+}

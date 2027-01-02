@@ -1,0 +1,212 @@
+{
+  "content_id": "why-can-a-window-sill-collect-water-from-condensation",
+  "locale": "ja",
+  "slug": "why-can-a-window-sill-collect-water-from-condensation",
+  "translation_of": "why-can-a-window-sill-collect-water-from-condensation",
+  "topic_id": "condensation",
+  "seo_title": "窓台に水がたまるのはなぜ？窓の結露と排水経路｜住宅現象研究室",
+  "meta_description": "窓台の水は、ガラスや枠に生じた結露が流れ落ちたものかもしれません。一方で、雨水の浸入や排水の詰まりでも似た状態が起こるため、状況を見分ける必要があります。",
+  "h1": "窓台に結露水がたまるのはなぜでしょうか？",
+  "dek": "窓の表面温度が室内空気の露点を下回ると結露が起こり、水滴がガラスを伝って窓台へ流れることがあります。ただし、窓台の水だけで結露と断定することはできません。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "ガラス、窓枠、周辺部材の室内側表面温度が室内空気の露点より低いと、水蒸気が表面で水滴になることがあります。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Residential Windows, Doors, & Skylights」と「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」は、窓の表面温度と露点による結露の一般原理を説明しています。",
+      "limitations": "これらは一般的な技術資料であり、個別住宅の現場調査や数値シミュレーションではありません。実際の結果は建物、設備、地域の気候、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "結露した水滴はガラスを伝って下へ流れ、窓枠の下端や窓台に集まることがあります。実際の流れは表面形状、勾配、継ぎ目、排水設計によって異なります。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "「Residential Windows, Doors, & Skylights」は窓表面の結露と空気の流れに関する一般的な情報を提供しています。",
+      "limitations": "同資料は個別の窓台排水溝や設置詳細を説明していません。実際の結果は構造、気候、施工条件によって異なります。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "窓台の水は結露だけでなく、雨水の浸入、窓枠の継ぎ目の不具合、排水孔の詰まりなどでも生じることがあります。水跡の位置だけでは水源を特定できません。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "窓に関する指針とEPAの水分管理ガイドは、窓の結露と室内の水分対策に関する一般原則を示しています。",
+      "limitations": "これらは個別住宅の現場診断ではありません。実際の原因は建物構造、設備、地域の気候、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C04",
+      "text": "水分が長時間残ると、周囲の材料が継続的に湿る可能性があります。見える水を拭き取り、水蒸気や浸水の発生源を確認する必要があります。",
+      "source_ids": [
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPAのガイドは、窓、壁、配管に結露や水分が見られたら、表面を速やかに乾かし、水分源を減らすよう勧めています。",
+      "limitations": "一般的な室内湿気・カビ予防資料であり、窓台の漏水検査手順ではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "室内空気の露点より窓の内表面温度が低いと結露が起こること、室内湿度の管理や窓面の空気の流れが重要であることを説明しています。",
+      "limitations": "一般的な住宅窓の指針であり、個々の窓台の排水溝や設置詳細は扱っていません。",
+      "accessed_at": "2027-01-02",
+      "source_type": "government_program",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Purchasing Energy-Efficient Residential Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
+      "supports": "窓の結露抵抗性能と製品の熱性能の関係を説明し、結露抵抗値が高いほど寒冷時の室内表面結露を減らせるとしています。",
+      "limitations": "製品選定とエネルギー性能が中心であり、結露だけで窓の漏水を判定することはできません。",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "supports": "窓、壁、配管の結露水を速やかに拭き取り、水分源を減らすよう勧めています。",
+      "limitations": "一般的な室内の湿気とカビ予防資料であり、窓台の浸水を検査する手引きではありません。",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-runoff",
+      "text": "結露水が窓台へ流れるのはなぜ？"
+    },
+    {
+      "type": "paragraph",
+      "text": "室内の湿った空気が露点より低いガラス、窓枠、金属部分に触れると、水蒸気が表面で凝結します。最初は薄い曇りや小さな水滴かもしれません。水滴が増えて合体するとガラスを伝って下へ流れ、窓枠の下端や窓台に残ることがあります。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "この仕組みの説明は「Residential Windows, Doors, & Skylights」と「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」を参照しています。これらは一般的な技術原理や指針であり、実際の状態は住宅の構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "frame-and-drainage",
+      "text": "窓枠と排水設計も水のたまり方に影響する"
+    },
+    {
+      "type": "paragraph",
+      "text": "窓台に水がたまるかどうかは、窓枠の形、表面の勾配、継ぎ目、サッシの構造、排水経路にも左右されます。窓によっては少量の水を排水溝へ導き、屋外へ排出する設計になっています。排水経路が詰まっていたり、部材の取り付けが適切でなかったりすると、水が見える場所に残ることがあります。同じ室内湿度でも、窓の構造によって結果は異なります。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "この説明は「Residential Windows, Doors, & Skylights」を参照しています。一般的な指針であり、実際の状態は住宅の構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-or-leak",
+      "text": "結露と雨水の浸入をどう見分けるか"
+    },
+    {
+      "type": "paragraph",
+      "text": "結露は低温の天候、室内湿度、ガラス表面温度と関係することが多くあります。一方、雨水の浸入は降雨、風向、外壁が雨にさらされた後に現れることがあります。窓台の水だけでは水源を特定できません。水滴がガラスを伝っているか、特定の天候でだけ発生するか、窓枠の外側や壁にも湿った跡があるかを観察してください。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "この説明は窓の指針とEPAの「A Brief Guide to Mold, Moisture and Your Home」を参照しています。これらは一般的な技術原理であり、実際の状態は住宅の構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-dry-sill",
+      "text": "早めに水分を処理する必要があるのはなぜ？"
+    },
+    {
+      "type": "paragraph",
+      "text": "目に見える水分が長く残ると、木製の窓台、石こうボード、塗膜、窓枠の継ぎ目などが継続的に湿る可能性があります。水を拭き取るのは表面への一時的な対処にすぎません。室内の水蒸気、窓表面の温度、屋外側の防水と排水経路も確認してください。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "この説明はEPAの「A Brief Guide to Mold, Moisture and Your Home」を参照しています。一般的な技術原理であり、実際の状態は住宅の構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "雨のときに水が繰り返し現れる、壁面も同時に湿る、または拭き取っても継ぎ目から水が出続ける場合は、結露と決めつけないでください。外側の防水と窓枠の排水構造をさらに確認する必要があります。",
+      "title": "雨のたびに水が現れ、壁も濡れる場合"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-single-pane-window-show-more-condensation",
+    "how-does-a-dehumidifier-affect-window-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}
