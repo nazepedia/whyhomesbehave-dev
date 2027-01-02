@@ -1,0 +1,143 @@
+{
+  "robots": "inherit",
+  "seo_title": "観葉植物も室内の水分源になる理由｜住宅現象研究室",
+  "meta_description": "米国EPAは観葉植物を室内の余分な水分源の一つに挙げています。これは水蒸気を加える可能性を示すもので、湿気の主因と断定したり量を計算したりする根拠ではありません。",
+  "h1": "観葉植物も水分源に数えられるのはなぜ？",
+  "dek": "EPAは植物を、長時間のシャワー、調理時の蒸気、室内干しと並べて余分な水分源の一覧に挙げています。ただし、鉢ごとの水分量も順位も示していません。",
+  "answer_first": "植物は水分の一部を室内空気へ放出します。そのためEPAは、窓やほかの冷たい表面に余分な水分が現れるとき、植物も考慮すべき発生源に含めています。これは植物が水蒸気に寄与し得るという意味であり、特定の住宅の湿気の主因だという意味ではありません。",
+  "claim_ids": [
+    "PLNT-01",
+    "PLNT-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "PLNT-01",
+      "text": "加湿器の設定が高すぎる場合だけでなく、長時間のシャワー、長時間の水の使用、煮沸や蒸気を使う調理、植物、室内干しも、過剰な水分の発生源になり得ます。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAは「窓に水分が付く場合」の項で、これらの発生源を列挙しています。",
+      "limitations": "これは並列の一覧であり、各発生源の水分量を示していません。すべての鉢植えが結露を起こすとも述べていません。"
+    },
+    {
+      "claim_id": "PLNT-02",
+      "text": "空気が含むことのできる水分量は温度によって変わり、温度が下がるとその量も減るため、冷たい表面に水が結露することがあります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "同じEPAのページは、温度と冷たい表面を使って窓の内側に水が現れる理由を説明しています。",
+      "limitations": "植物が加えるのは水蒸気である可能性にすぎず、結露するかどうかは表面温度にも左右されます。ページには植物専用の露点は示されていません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "植物を、シャワー、調理時の蒸気、室内干しと並ぶ余分な水分の発生源として挙げ、空気が冷えると保持できる水分量が減り、冷たい表面に結露することを説明しています。",
+      "limitations": "植物の種類、鉢の数、水やり頻度に関するデータはありません。このページだけで、特定の植物が住宅全体の湿度を特定の水準以上にしたと証明することはできません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "植物は生育の過程で、水分の一部を空気へ戻します。問題は植物が「不衛生」だということではありません。その水蒸気がほかの発生源からの水分と合わさり、室内で最も冷たい表面に触れることです。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-plants-appear-in-the-guidance",
+      "text": "余分な水分の一覧にあるが、順位表ではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは窓に水が付く理由を説明する箇所で、加湿器の設定が高すぎると窓やほかの冷たい表面に余分な水分が集まると述べています。それに加え、長時間のシャワー、長時間の水の使用、煮沸や蒸気を使う調理、植物、室内干しも余分な水分の発生源になり得ます。この文では植物もほかの項目と並列に扱われています。"
+    },
+    {
+      "type": "source_note",
+      "text": "植物が余分な水分の発生源に含まれることは、EPAの住宅内湿気に関するページの窓の水分についての説明に記載されています。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vapor-still-needs-a-cold-surface",
+      "text": "発生源があるからといって、必ず水が目に見えるわけではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "同じページは、まず物理的な条件を説明しています。温度が下がると空気が保持できる水分量も減るため、寒い日には冷たい表面で水が結露します。植物が水蒸気を増やした場合、露点が上がる可能性はありますが、ガラスや壁の隅が十分に冷たいかどうかは別の条件です。水が見えないからといって、植物が水蒸気を加えていないとは限りません。"
+    },
+    {
+      "type": "table",
+      "caption": "一覧に挙げられた発生源について、言えることと言えないこと。",
+      "headers": [
+        "EPAが挙げた項目",
+        "資料から理解できること",
+        "資料からは結論できないこと"
+      ],
+      "rows": [
+        [
+          "植物",
+          "室内の水蒸気の発生源の一つになり得る。",
+          "鉢の適正数や、シャワーより重要かどうかは分からない。"
+        ],
+        [
+          "長時間のシャワー、調理時の蒸気、室内干し",
+          "いずれも余分な水分の発生源になり得る。",
+          "観察なしに特定の原因を犯人と決めることはできない。"
+        ],
+        [
+          "加湿器の設定が高すぎる場合",
+          "冷たい表面に余分な水分が集まることを、加湿設定が高すぎる兆候として扱っている。",
+          "植物があるから加湿器を撤去すべきだとは言えない。"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-a-careful-reading-keeps-separate",
+      "text": "「可能性がある」という表現を残す"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "「家に植物があるから湿度が高い」。一覧には、そのような因果関係の定量的な説明はありません。",
+        "「植物を取り除けば結露が止まる」。冷たい表面、ほかの水蒸気源、換気の条件は残ります。",
+        "「このページは室内で植物を育てることに反対している」。そうではありません。植物を水分源から除外していないだけです。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "水やりや園芸のアドバイスではありません",
+      "text": "この記事は、どの植物の蒸散量が多いかを扱わず、植物の撤去も勧めません。その比較には実測が必要であり、EPAのこのページには記載されていません。"
+    }
+  ],
+  "related_articles": [
+    "how-do-everyday-activities-add-water-vapor",
+    "why-does-drying-laundry-indoors-raise-humidity",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "PLANTS-INDOOR-MOISTURE",
+  "locale": "ja",
+  "slug": "why-do-houseplants-count-as-an-indoor-moisture-source",
+  "translation_of": "PLANTS-INDOOR-MOISTURE",
+  "topic_id": "moisture"
+}
