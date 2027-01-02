@@ -1,0 +1,128 @@
+建置失敗：共 114 個錯誤（2027-01-02 11:06:18）
+請一次修復下列所有錯誤。檔案路徑相對於專案根目錄，驗證規則定義在 Tool/build_site.py。
+請修正內容或設定本身，不要移除或放寬建置器的驗證。
+Deployment 未被更新。部分錯誤可能要等前面的錯誤修好後才檢查得到。
+
+## Source/content/ja/articles/why-can-a-basement-floor-feel-cold-and-damp.json
+[1] .answer_first must be a non-empty string
+
+## Source/content/ja/articles/why-can-a-window-sill-collect-water-from-condensation.json
+[2] .answer_first must be a non-empty string
+
+## Source/content/ko/articles/why-can-a-basement-floor-feel-cold-and-damp.json
+[3] .answer_first must be a non-empty string
+
+## Source/content/ko/articles/why-can-a-window-sill-collect-water-from-condensation.json
+[4] .answer_first must be a non-empty string
+
+## （建置 / 輸出頁面）
+[5] article AIR-BARRIER-FUNCTION source BSC-BSD-106 field source_type differs in ja
+[6] article AIR-BARRIER-FUNCTION source DOE-HOUSE-SYSTEM-2006 field publisher differs in ja
+[7] article AIR-BARRIER-FUNCTION source DOE-HOUSE-SYSTEM-2006 field source_type differs in ja
+[8] article AIR-BARRIER-FUNCTION source BSC-BSD-106 field source_type differs in ko
+[9] article AIR-BARRIER-FUNCTION source DOE-HOUSE-SYSTEM-2006 field publisher differs in ko
+[10] article AIR-BARRIER-FUNCTION source DOE-HOUSE-SYSTEM-2006 field source_type differs in ko
+[11] article ATTIC-FAN-ENERGY content block structure differs in ja vs zh-TW
+[12] article ATTIC-FAN-ENERGY source ESTAR-ATTIC field accessed_at differs in ja
+[13] article ATTIC-FAN-ENERGY content block structure differs in ko vs zh-TW
+[14] article ATTIC-FAN-ENERGY source ESTAR-ATTIC field accessed_at differs in ko
+[15] article BATH-DRYER-AIR-IN-ATTIC source DOE-DURABLE-ATTICS field accessed_at differs in ja
+[16] article BATH-DRYER-AIR-IN-ATTIC source EPA-MOISTURE-HOME field url differs in ja
+[17] article BATH-DRYER-AIR-IN-ATTIC source EPA-MOISTURE-HOME field accessed_at differs in ja
+[18] article BATH-DRYER-AIR-IN-ATTIC source DOE-DURABLE-ATTICS field accessed_at differs in ko
+[19] article BATH-DRYER-AIR-IN-ATTIC source EPA-MOISTURE-HOME field url differs in ko
+[20] article BATH-DRYER-AIR-IN-ATTIC source EPA-MOISTURE-HOME field accessed_at differs in ko
+[21] article CARPET-COLDER-SLAB source EPA-REMODEL-IAQ field accessed_at differs in ja
+[22] article CARPET-COLDER-SLAB source EPA-MOISTURE-HOME field url differs in ja
+[23] article CARPET-COLDER-SLAB source EPA-MOISTURE-HOME field accessed_at differs in ja
+[24] article CARPET-COLDER-SLAB source EPA-REMODEL-IAQ field accessed_at differs in ko
+[25] article CARPET-COLDER-SLAB source EPA-MOISTURE-HOME field url differs in ko
+[26] article CARPET-COLDER-SLAB source EPA-MOISTURE-HOME field accessed_at differs in ko
+[27] article CONDENSATION-AND-MOLD source EPA-MOLD field accessed_at differs in ja
+[28] article CONDENSATION-AND-MOLD source CDC-MOLD field accessed_at differs in ja
+[29] article CONDENSATION-AND-MOLD source EPA-MOLD field accessed_at differs in ko
+[30] article CONDENSATION-AND-MOLD source CDC-MOLD field accessed_at differs in ko
+[31] article CRAWL-AIR-REACHES-ROOMS source VT-EXT-MOISTURE-2020 field accessed_at differs in ja
+[32] article CRAWL-AIR-REACHES-ROOMS source EPA-MOISTURE-HOME field accessed_at differs in ja
+[33] article CRAWL-AIR-REACHES-ROOMS source VT-EXT-MOISTURE-2020 field accessed_at differs in ko
+[34] article CRAWL-AIR-REACHES-ROOMS source EPA-MOISTURE-HOME field accessed_at differs in ko
+[35] article CRAWL-VAPOR-RETARDER source BASC-CRAWL field publisher differs in ja
+[36] article CRAWL-VAPOR-RETARDER source BASC-CRAWL field source_type differs in ja
+[37] article CRAWL-VAPOR-RETARDER source EPA-GUIDE field publisher differs in ja
+[38] article CRAWL-VAPOR-RETARDER source EPA-GUIDE field source_type differs in ja
+[39] article CRAWL-VAPOR-RETARDER source BASC-CRAWL field publisher differs in ko
+[40] article CRAWL-VAPOR-RETARDER source BASC-CRAWL field source_type differs in ko
+[41] article CRAWL-VAPOR-RETARDER source EPA-GUIDE field publisher differs in ko
+[42] article CRAWL-VAPOR-RETARDER source EPA-GUIDE field source_type differs in ko
+[43] article ENVELOPE-INSULATION-MOISTURE source INSUL-ASHRAE-ENVELOPE field accessed_at differs in ja
+[44] article ENVELOPE-INSULATION-MOISTURE source INSUL-DOE-VAPOR field accessed_at differs in ja
+[45] article ENVELOPE-INSULATION-MOISTURE source INSUL-DOE-AIR-VAPOR field accessed_at differs in ja
+[46] article ENVELOPE-INSULATION-MOISTURE source INSUL-DOE-HEAT-FLOW field accessed_at differs in ja
+[47] article ENVELOPE-INSULATION-MOISTURE source INSUL-DOE-MOISTURE-FLOW field accessed_at differs in ja
+[48] article ENVELOPE-INSULATION-MOISTURE source INSUL-ASHRAE-ENVELOPE field accessed_at differs in ko
+[49] article ENVELOPE-INSULATION-MOISTURE source INSUL-DOE-VAPOR field accessed_at differs in ko
+[50] article ENVELOPE-INSULATION-MOISTURE source INSUL-DOE-AIR-VAPOR field accessed_at differs in ko
+[51] article ENVELOPE-INSULATION-MOISTURE source INSUL-DOE-HEAT-FLOW field accessed_at differs in ko
+[52] article ENVELOPE-INSULATION-MOISTURE source INSUL-DOE-MOISTURE-FLOW field accessed_at differs in ko
+[53] article EXTERIOR-WINDOW-CONDENSATION source NWS-DEWPOINT field accessed_at differs in ja
+[54] article EXTERIOR-WINDOW-CONDENSATION source NWS-DEWPOINT field accessed_at differs in ko
+[55] article FURNITURE-HIDES-CONDENSATION source EPA-MOISTURE-HOME field accessed_at differs in ja
+[56] article FURNITURE-HIDES-CONDENSATION source EPA-MOLD-GUIDE-CH2 field accessed_at differs in ja
+[57] article FURNITURE-HIDES-CONDENSATION source EPA-MOISTURE-HOME field accessed_at differs in ko
+[58] article FURNITURE-HIDES-CONDENSATION source EPA-MOLD-GUIDE-CH2 field accessed_at differs in ko
+[59] article LIQUID-LEAK-OUTRANKS-HUMID-AIR source VT-EXT-MOISTURE-2020 field accessed_at differs in ja
+[60] article LIQUID-LEAK-OUTRANKS-HUMID-AIR source DOE-HOUSE-SYSTEM-2006 field accessed_at differs in ja
+[61] article LIQUID-LEAK-OUTRANKS-HUMID-AIR source VT-EXT-MOISTURE-2020 field accessed_at differs in ko
+[62] article LIQUID-LEAK-OUTRANKS-HUMID-AIR source DOE-HOUSE-SYSTEM-2006 field accessed_at differs in ko
+[63] article MANY-SMALL-GAPS source DOE-HOUSE-SYSTEM-2006 field accessed_at differs in ja
+[64] article MANY-SMALL-GAPS source DOE-BSESC-WIND-WASH field accessed_at differs in ja
+[65] article MANY-SMALL-GAPS source DOE-HOUSE-SYSTEM-2006 field accessed_at differs in ko
+[66] article MANY-SMALL-GAPS source DOE-BSESC-WIND-WASH field accessed_at differs in ko
+[67] article MOIST-AIR-LEAKS-ATTIC source AIR-ASHRAE-ENVELOPE field accessed_at differs in ja
+[68] article MOIST-AIR-LEAKS-ATTIC source AIR-DOE-ATTIC-SEAL field accessed_at differs in ja
+[69] article MOIST-AIR-LEAKS-ATTIC source AIR-DOE-AIRBARRIER field accessed_at differs in ja
+[70] article MOIST-AIR-LEAKS-ATTIC source AIR-DOE-MOISTURE-FLOW field accessed_at differs in ja
+[71] article MOIST-AIR-LEAKS-ATTIC source AIR-ENERGYSTAR-VENT field accessed_at differs in ja
+[72] article MOIST-AIR-LEAKS-ATTIC source AIR-ASHRAE-ENVELOPE field accessed_at differs in ko
+[73] article MOIST-AIR-LEAKS-ATTIC source AIR-DOE-ATTIC-SEAL field accessed_at differs in ko
+[74] article MOIST-AIR-LEAKS-ATTIC source AIR-DOE-AIRBARRIER field accessed_at differs in ko
+[75] article MOIST-AIR-LEAKS-ATTIC source AIR-DOE-MOISTURE-FLOW field accessed_at differs in ko
+[76] article MOIST-AIR-LEAKS-ATTIC source AIR-ENERGYSTAR-VENT field accessed_at differs in ko
+[77] article MUSTY-SMELL-MOISTURE source CDC-MOLD field accessed_at differs in ja
+[78] article MUSTY-SMELL-MOISTURE source EPA-MOLD field accessed_at differs in ja
+[79] article MUSTY-SMELL-MOISTURE source CDC-MOLD field accessed_at differs in ko
+[80] article MUSTY-SMELL-MOISTURE source EPA-MOLD field accessed_at differs in ko
+[81] article POROUS-MATERIALS-WICK source VT-EXT-MOISTURE-2020 field accessed_at differs in ja
+[82] article POROUS-MATERIALS-WICK source DOE-HOUSE-SYSTEM-2006 field accessed_at differs in ja
+[83] article POROUS-MATERIALS-WICK source VT-EXT-MOISTURE-2020 field accessed_at differs in ko
+[84] article POROUS-MATERIALS-WICK source DOE-HOUSE-SYSTEM-2006 field accessed_at differs in ko
+[85] article SAME-RH-FEELS-DIFFERENT source NWS-DEWPOINT field accessed_at differs in ja
+[86] article SAME-RH-FEELS-DIFFERENT source NWS-DEWPOINT field accessed_at differs in ko
+[87] article VAPOR-TOWARD-COLD-SIDE source BSC-BSD-106 field accessed_at differs in ja
+[88] article VAPOR-TOWARD-COLD-SIDE source VT-EXT-MOISTURE-2020 field accessed_at differs in ja
+[89] article VAPOR-TOWARD-COLD-SIDE source BSC-BSD-106 field accessed_at differs in ko
+[90] article VAPOR-TOWARD-COLD-SIDE source VT-EXT-MOISTURE-2020 field accessed_at differs in ko
+[91] article WINDOW-CONDENSATION-CLUE source EPA-MOISTURE-HOME field url differs in ja
+[92] article WINDOW-CONDENSATION-CLUE source EPA-MOISTURE-HOME field accessed_at differs in ja
+[93] article WINDOW-CONDENSATION-CLUE source NWS-DEWPOINT-RH field accessed_at differs in ja
+[94] article WINDOW-CONDENSATION-CLUE source VT-EXT-MOISTURE-2020 field accessed_at differs in ja
+[95] article WINDOW-CONDENSATION-CLUE source EPA-MOISTURE-HOME field url differs in ko
+[96] article WINDOW-CONDENSATION-CLUE source EPA-MOISTURE-HOME field accessed_at differs in ko
+[97] article WINDOW-CONDENSATION-CLUE source NWS-DEWPOINT-RH field accessed_at differs in ko
+[98] article WINDOW-CONDENSATION-CLUE source VT-EXT-MOISTURE-2020 field accessed_at differs in ko
+[99] article WIPING-CONDENSATION source EPA-MOLD field accessed_at differs in ja
+[100] article WIPING-CONDENSATION source CDC-MOLD field accessed_at differs in ja
+[101] article WIPING-CONDENSATION source EPA-MOLD field accessed_at differs in ko
+[102] article WIPING-CONDENSATION source CDC-MOLD field accessed_at differs in ko
+[103] article why-can-a-car-windshield-fog-from-the-inside source S01 field accessed_at differs in ja
+[104] article why-can-a-car-windshield-fog-from-the-inside source S02 field accessed_at differs in ja
+[105] article why-can-a-car-windshield-fog-from-the-inside source S03 field accessed_at differs in ja
+[106] article why-can-a-car-windshield-fog-from-the-inside source S01 field accessed_at differs in ko
+[107] article why-can-a-car-windshield-fog-from-the-inside source S02 field accessed_at differs in ko
+[108] article why-can-a-car-windshield-fog-from-the-inside source S03 field accessed_at differs in ko
+[109] article why-can-a-single-pane-window-show-more-condensation source S01 field accessed_at differs in ja
+[110] article why-can-a-single-pane-window-show-more-condensation source S02 field accessed_at differs in ja
+[111] article why-can-a-single-pane-window-show-more-condensation source S03 field accessed_at differs in ja
+[112] article why-can-a-single-pane-window-show-more-condensation source S01 field accessed_at differs in ko
+[113] article why-can-a-single-pane-window-show-more-condensation source S02 field accessed_at differs in ko
+[114] article why-can-a-single-pane-window-show-more-condensation source S03 field accessed_at differs in ko
