@@ -98,3 +98,38 @@
 - References 每筆來源標題都必須顯示對應的 `[n]`，方便使用者將正文或 Claim 中的數字與底部來源逐筆對照。
 - 正文與 Claim 的 `[n]` 數字只連到同頁 `#source-<source_id>` 相對片段；References 標題為純文字，不建立外部網站 `href`。此規則不可因來源權威、SEO 或便利性而例外。
 - 不建立獨立 Sources 頁面；References 永遠留在各自文章內。
+
+
+## AI 文章 JSON Template（新文章必用）
+
+新建文章 JSON 時，必須先複製 `Source/templates/article.json`，再依本文件及建置器規則填入內容。不得自行從零設計欄位結構，也不得只複製舊文章後憑印象增刪欄位。
+
+### 使用方式
+
+1. 複製 `Source/templates/article.json` 至目標語系的 `Source/content/<locale>/articles/<slug>.json`。
+2. 將所有 `__PLACEHOLDER__` 替換成已查證、符合該欄位型態的實際值；不可留下任何 placeholder、`YYYY-MM-DD` 或範例識別碼。
+3. `locale` 必須與目標目錄及建置器使用的語系代碼完全一致；不可自行猜測大小寫或新增未啟用語系。
+4. `slug` 必須與 JSON 檔名（不含副檔名）完全一致，並依專案雙語／多語配對規則維持一致。
+5. `content_id` 必須是穩定且唯一的文章識別碼；依適用的配對規則設定 `translation_of`。若規格要求兩者相同，必須完全相同。
+6. `topic_id` 必須取自目前的 `PreservedConfig/navigation.json`；`related_topic_ids` 只能使用存在的 topic ID。
+7. `claim_ids` 必須與 `claims[].claim_id` 完全一致；`source_ids` 必須與 `sources[].source_id` 及其排列順序完全一致。所有 Claim／Source 交叉引用必須有效。
+8. Template 內的正文區塊是結構範例，不代表每篇文章都必須包含所有區塊。可刪除不適用的範例區塊，或依文章需要增加區塊；但只能使用本文件列出的六種合法類型，且每篇文章至少保留一個有效 H2。
+9. 表格每列欄位數必須與 `headers` 數量相同；所有 heading 的 `id` 必須唯一；`source_note.source_ids` 必須指向實際支持附近內容的來源。
+10. `sources[].accessed_at` 必須填寫實際開啟並查證來源的日期；未知的來源發布日期使用空字串，不可猜測。
+11. `robots` 可省略；如保留，只能使用 `inherit`、`index` 或 `noindex`。它不是發布狀態欄位。
+12. 完成後先執行 JSON parser，再依 `ARTICLE_SPEC.md`、`Tool/build_site.py` 的實際驗證器及雙語／多語配對規則檢查。不得只因 JSON 語法有效就視為文章完成。
+
+### AI 輸出前的強制檢查
+
+- [ ] 所有必要頂層欄位均存在，型態正確。
+- [ ] 所有 placeholder 均已替換；沒有虛構或猜測的 metadata。
+- [ ] 檔名、`slug`、`locale`、`content_id`、`translation_of` 符合目錄及配對規則。
+- [ ] 每個 Claim 都有一個或多個有效 Source；每個 Source 至少支持一個 Claim。
+- [ ] 每筆 Source 都在相關正文附近被 `source_note` 使用，且出現在 References 所需來源清單。
+- [ ] `claim_ids`、`source_ids` 與內含紀錄完全同步，順序符合規格。
+- [ ] 正文只使用合法區塊；H2、錨點、表格、清單及 callout 結構有效。
+- [ ] 所有面向讀者的文字，以及 `supports`／`limitations`，均使用文章本身的語系。
+- [ ] 已實際開啟原始來源核實主張、URL、出版者、日期及限制；沒有以搜尋摘要或 AI 記憶代替查證。
+- [ ] JSON 可成功解析，且通過專案實際建置驗證。
+
+此 JSON Template 是欄位完整度的起點；`ARTICLE_SPEC.md` 與建置器驗證仍是最終權威。若 Template 與程式驗證規則不一致，必須先修正 Template／規格文件，不可要求 AI 猜測或繞過驗證。
