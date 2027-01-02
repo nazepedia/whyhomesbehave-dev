@@ -1,0 +1,141 @@
+{
+  "robots": "inherit",
+  "seo_title": "高効率窓で結露が少なくなることがある理由｜住宅現象研究室",
+  "meta_description": "EPAが高効率窓と結露の少なさを「可能性」として説明している理由を確認します。これは窓の交換を勧めるものではありません。",
+  "h1": "高効率の窓では、なぜ結露が少なくなる可能性があるのか？",
+  "dek": "EPAの改修ガイドは、高効率の窓では結露やそれに伴うカビが生じにくい「可能性がある」と慎重に説明しています。ここには「可能性」という限定があり、交換を勧める文ではありません。",
+  "answer_first": "EPAは、高効率の窓では結露や関連するカビの発生が少なくなる可能性があると述べています。これは保証ではなく、同ページが挙げる唯一の利点でもありません。ページは、エネルギー費用だけを理由にするなら交換費用が必ずしも採算に合うとは限らないとも説明しています。この記事は窓の交換を勧めません。",
+  "claim_ids": [
+    "EFWC-01",
+    "EFWC-02",
+    "EFWC-03"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "EFWC-01",
+      "text": "EPAの改修ガイドは、高効率の窓では結露やそれに関連するカビの発生が少なくなる可能性があると述べています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "この表現は地下室、浴室、キッチンの改修についての窓の段落に同じ形で記載されています。",
+      "limitations": "原文の表現は「可能性がある」です。窓の種類、気候、室内湿度の条件は示されておらず、製品性能を保証するものではありません。カビへの言及もリスクの説明であり、健康上の助言や除去方法ではありません。"
+    },
+    {
+      "claim_id": "EFWC-02",
+      "text": "同じ地下室の段落は、エネルギー費用だけを考えると窓の交換費用が必ずしも見合うとは限らない一方、新しい窓にはほかの利点もあり得ると述べています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "ページは結露の減少を「ほかの利点」の一つとして挙げており、費用回収を保証していません。",
+      "limitations": "費用の数値はありません。交換の判断材料として使えるものではありません。"
+    },
+    {
+      "claim_id": "EFWC-03",
+      "text": "窓ガラスの結露はガラスが冷たいことによって起こります。室内側のガラスを暖かく保てば、その面の結露は減ります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAの住宅内湿気に関するページは、表面温度と結露の関係をこのように説明していますが、この説明にENERGY STARという名称は使っていません。",
+      "limitations": "「ガラスが暖かいほど結露しにくい」という関係を説明するものであり、特定の高効率窓のガラス温度を証明するものではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2027-01-02",
+      "supports": "高効率の窓では結露が少なくなる可能性があり、窓交換によるエネルギー費用の節約が必ずしも交換費用に見合うとは限らないこと。",
+      "limitations": "可能性を述べた表現であり、改修の文脈で繰り返されています。製品カタログではありません。1978年以前の塗装に含まれる鉛への注意も同ページにありますが、この記事の範囲外です。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "ガラスが冷たいことが結露の理由であり、室内側のガラスを暖かくすると結露が減ること。",
+      "limitations": "エネルギー効率の表示とは結び付けていません。個々の高効率製品の表面温度を逆算することはできません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "熱の流れを抑えるガラスは、寒い日でも室内側がそれほど冷たくならないことがあります。結露が起きるには冷たい表面が必要なので、窓の効率と結露の起こりやすさには関係がある可能性があります。EPAはこの関係を「可能性がある」とだけ述べ、窓を交換する理由としては示していません。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-sentence-is-conditional",
+      "text": "ページが選んでいる表現は「可能性がある」"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAの改修ガイドは、地下室、浴室、キッチンの各項目で、高効率の窓は結露や関連するカビが生じにくい可能性があると述べています。地下室の段落では、エネルギー節約だけを考えると交換費用が必ずしも妥当とは限らないが、新しい窓にはほかの利点もあり得ると先に説明しています。結露はそのほかの利点の一つとして挙げられ、表現もあくまで可能性にとどまります。"
+    },
+    {
+      "type": "source_note",
+      "text": "結露が少なくなる可能性と、交換費用が必ずしも見合わないことは、EPAの改修ガイドに記載されています。",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-the-link-exists-at-all",
+      "text": "この関係を説明するのはガラスの温度"
+    },
+    {
+      "type": "paragraph",
+      "text": "住宅内湿気に関するEPAのページは効率表示を扱っていませんが、中間の仕組みを説明しています。窓ガラスに結露するのはガラスが冷たいからであり、室内側のガラスを暖かく保つと、その面の結露が減ります。室内側のガラスをそれほど冷たくしない窓なら、この仕組みに関係します。ただし、表示のある特定の窓を測定したわけではありません。"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "「高効率窓なら結露しない」。ページが述べるのは少なくなる可能性であり、ゼロではありません。",
+        "「窓を交換すべきだ」。同じ段落は費用が必ずしも見合わないと述べており、この記事も推奨していません。",
+        "「室内湿度は関係ない」。ガラスが暖かくても露点がさらに高ければ結露することがあります。"
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "結露はガラスが冷たいことによって起こり、室内側のガラスが暖かければ結露は減ります。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "鉛塗料とカビは、この記事の結論ではありません",
+      "text": "EPAは、1978年以前の窓の塗装には鉛が含まれる可能性も注意しています。これは交換時の摩擦や粉じんに関する問題であり、この記事で扱う結露の仕組みとは別です。カビについても、ページにある限定的な表現を保ち、健康や除去の助言には広げません。"
+    }
+  ],
+  "related_articles": [
+    "why-do-windows-get-condensation-on-the-inside",
+    "why-do-storm-windows-keep-interior-glass-warmer",
+    "what-is-thermal-bridging-in-a-house"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "EFFICIENT-WINDOW-LESS-CONDENSATION",
+  "locale": "ja",
+  "slug": "why-might-a-more-efficient-window-show-less-condensation",
+  "translation_of": "EFFICIENT-WINDOW-LESS-CONDENSATION",
+  "topic_id": "condensation"
+}
