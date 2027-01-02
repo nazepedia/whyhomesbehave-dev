@@ -1,0 +1,215 @@
+{
+  "content_id": "what-role-does-air-movement-play-in-reducing-condensation",
+  "slug": "what-role-does-air-movement-play-in-reducing-condensation",
+  "translation_of": "what-role-does-air-movement-play-in-reducing-condensation",
+  "topic_id": "condensation",
+  "robots": "inherit",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": "",
+      "supports": "창 표면에 공기가 흐를 수 있는 커튼이나 창 장식을 선택하고 실내 습도를 관리하며 주방과 욕실 환기 설비를 사용해 창문 결로 위험을 낮추는 방법을 뒷받침합니다.",
+      "limitations": "거주자를 위한 대책 안내이며 모든 창 형상에서 기류량을 정량적으로 시험한 자료는 아닙니다."
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": "",
+      "supports": "표면 결로에는 공기 온도, 상대습도, 표면 온도 및 기류 속도가 함께 영향을 준다는 점을 뒷받침합니다.",
+      "limitations": "개론 자료이므로 모든 송풍 방향과 풍속이 결로를 줄인다고 결론 내릴 수는 없습니다."
+    },
+    {
+      "source_id": "S03",
+      "title": "Chapter 22. Humidifiers — Visible Condensation",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch22/S24_Ch22_si.aspx",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": "",
+      "supports": "표면 온도가 접촉하는 공기의 이슬점보다 낮으면 표면 결로가 발생하며, 건물 외피의 열 성능과 환경 조건이 결로에 영향을 준다는 점을 뒷받침합니다.",
+      "limitations": "눈에 보이는 결로의 물리적 조건을 다루는 자료이지 주택의 기류 분포나 송풍구 배치 시공 지침은 아닙니다."
+    }
+  ],
+  "locale": "ko",
+  "seo_title": "공기 흐름은 창문 결로에 어떤 영향을 줄까?",
+  "meta_description": "실내의 따뜻한 공기를 차가운 창 표면에 흐르게 하면 표면 온도가 올라 국소적인 결로를 줄일 수 있습니다. 반면 습한 공기를 차가운 표면으로 보내면 위험이 커질 수도 있습니다.",
+  "h1": "결로를 줄이는 데 공기 흐름은 어떤 역할을 할까?",
+  "dek": "공기 흐름은 창문 주변의 열 교환과 수증기 공급을 바꾸지만, 그 자체로 제습을 하지는 않습니다. 기류 방향, 공기의 습도, 표면 온도가 모두 중요합니다.",
+  "answer_first": "적절한 실내 기류로 따뜻한 공기를 창 표면에 닿게 하면 결로 가능성을 낮출 수 있습니다. 그러나 기류가 습한 공기를 운반하면 오히려 반대 효과가 날 수 있습니다.",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "따뜻한 실내 공기를 차가운 창 표면에 흐르게 하면 안쪽 표면 온도가 올라 국소적인 결로 가능성이 낮아질 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "Residential Windows, Doors, & Skylights 및 Building Science Introduction — Moisture Flow는 열과 수분 이동, 주택 구조에 관한 원리를 다루며 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "출처는 일반적인 기술 원리와 지침을 제공할 뿐 개별 주택의 현장 조사나 수치 시뮬레이션은 아닙니다. 실제 결과는 구조, 기후, 규정 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "두꺼운 커튼, 유리에 밀착된 블라인드 또는 가구는 실내의 따뜻한 공기가 창 표면에 닿는 것을 방해해 창 주변에 더 차가운 영역을 만들고 국소적인 결로 위험을 높일 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "Residential Windows, Doors, & Skylights 및 Building Science Introduction — Moisture Flow는 열과 수분 이동, 주택 구조에 관한 원리를 다루며 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "출처는 일반적인 기술 원리와 지침을 제공할 뿐 개별 주택의 현장 조사나 수치 시뮬레이션은 아닙니다. 실제 결과는 구조, 기후, 규정 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "공기를 움직인다고 해서 실내 수증기량이 자동으로 줄어드는 것은 아닙니다. 습도가 높은 외부 공기를 들여오거나 습한 공기를 차가운 표면으로 보내면 오히려 결로가 심해질 수 있습니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "Building Science Introduction — Moisture Flow 및 Chapter 22. Humidifiers — Visible Condensation은 열과 수분 이동, 주택 구조에 관한 원리를 다루며 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "출처는 일반적인 기술 원리와 지침을 제공할 뿐 개별 주택의 현장 조사나 수치 시뮬레이션은 아닙니다. 실제 결과는 구조, 기후, 규정 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C04",
+      "text": "결로를 줄이려면 실내 수분 발생원, 환기, 표면 온도를 함께 관리해야 합니다. 선풍기를 사용하거나 송풍 방향을 바꾸는 것만으로는 충분하지 않습니다.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "Residential Windows, Doors, & Skylights 및 Chapter 22. Humidifiers — Visible Condensation은 열과 수분 이동, 주택 구조에 관한 원리를 다루며 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "출처는 일반적인 기술 원리와 지침을 제공할 뿐 개별 주택의 현장 조사나 수치 시뮬레이션은 아닙니다. 실제 결과는 구조, 기후, 규정 및 사용 조건에 따라 달라집니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-window-surface",
+      "text": "공기 흐름은 왜 창 표면의 결로를 바꿀까?"
+    },
+    {
+      "type": "paragraph",
+      "text": "결로가 직접 발생하는 조건은 표면 온도가 접촉하는 공기의 이슬점보다 낮아지는 것입니다. 하지만 창 주변의 공기 흐름은 열과 수증기가 표면에 도달하는 방식에 영향을 줍니다. 실내의 비교적 따뜻한 공기가 차가운 창 표면을 지나가면 유리 안쪽으로 열을 전달해 표면 온도를 높일 수 있습니다. 동시에 창 주변의 습한 공기가 교체되는 속도도 달라집니다. 따라서 적절한 실내 기류는 국소적인 결로 가능성을 낮출 때가 있습니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "이 단락의 결로 조건과 창 주변의 열·수분 이동 설명은 Residential Windows, Doors, & Skylights, Building Science Introduction — Moisture Flow, Chapter 22. Humidifiers — Visible Condensation을 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "blocked-airflow",
+      "text": "커튼과 가구가 따뜻한 공기의 흐름을 막을 수 있다"
+    },
+    {
+      "type": "paragraph",
+      "text": "두꺼운 커튼, 블라인드, 창가의 큰 가구 또는 창 표면에 바짝 붙은 가림막은 실내의 따뜻한 공기가 유리를 따라 흐르는 것을 줄일 수 있습니다. 그러면 창 주변에 실내의 열이 잘 전달되지 않아 일부 상황에서는 더 차가운 영역이 생기기 쉽습니다. ENERGY STAR는 창 표면에 공기가 흐를 수 있는 창 장식을 사용하고 실내 습도도 관리할 것을 권장합니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "두꺼운 커튼이나 가구 등이 창 표면으로 향하는 따뜻한 공기의 흐름을 방해할 수 있다는 설명은 Residential Windows, Doors, & Skylights 및 Building Science Introduction — Moisture Flow를 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-not-always-better",
+      "text": "기류는 강할수록 좋은 것이 아니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "선풍기나 송풍이 수증기를 실내에서 직접 제거하는 것은 아닙니다. 기류가 습도가 높은 외부에서 들어오거나 습한 공기를 차가운 벽, 유리 또는 배관으로 보내면 결로 조건이 계속될 뿐 아니라 더 악화될 수도 있습니다. 기류 방향, 공기 온도, 수분 함량 및 표면 온도를 함께 고려해야 합니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "송풍만으로는 제습되지 않으며 습한 공기가 차가운 표면에 닿으면 결로가 생길 수 있다는 설명은 Building Science Introduction — Moisture Flow 및 Chapter 22. Humidifiers — Visible Condensation을 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-and-humidity",
+      "text": "공기 흐름은 습도 관리와 함께 고려해야 한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "더 종합적인 대책은 창가에서 불필요하게 기류가 막히지 않도록 하고 주방과 욕실 환기, 적절한 환기, 실내 수분 발생원 관리를 통해 이슬점을 낮추는 것입니다. 창 자체의 단열 성능이 낮거나 열교가 있다면 공기 흐름만 늘려서는 문제를 해결하지 못할 수 있습니다.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "창가의 기류를 확보하고 환기 및 습도 관리를 병행하라는 설명은 Residential Windows, Doors, & Skylights 및 Chapter 22. Humidifiers — Visible Condensation을 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "공기 흐름은 차가운 창 표면을 따뜻하게 할 수 있다",
+      "text": "공기 흐름은 차가운 창 표면을 따뜻하게 만들 수도 있고 습한 공기를 차가운 표면으로 운반할 수도 있습니다. 효과는 기류의 출처, 온도, 수분 함량, 그리고 기류가 결로가 생기는 표면을 지나가는지에 따라 달라집니다."
+    }
+  ],
+  "related_articles": [
+    "how-does-a-heat-recovery-ventilator-affect-condensation",
+    "why-can-a-window-sill-collect-water-from-condensation"
+  ],
+  "related_topic_ids": []
+}

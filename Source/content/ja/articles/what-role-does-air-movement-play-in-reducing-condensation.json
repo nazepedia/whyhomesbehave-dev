@@ -1,0 +1,215 @@
+{
+  "content_id": "what-role-does-air-movement-play-in-reducing-condensation",
+  "slug": "what-role-does-air-movement-play-in-reducing-condensation",
+  "translation_of": "what-role-does-air-movement-play-in-reducing-condensation",
+  "topic_id": "condensation",
+  "robots": "inherit",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": "",
+      "supports": "窓面に空気が流れるカーテンや窓装飾を選び、室内湿度を管理し、キッチンや浴室の換気設備を使って窓の結露リスクを下げる方法を裏付けます。",
+      "limitations": "居住者向けの対策であり、あらゆる窓形状について気流量を定量的に測定したものではありません。"
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": "",
+      "supports": "表面結露には空気温度、相対湿度、表面温度、気流速度が関係することを裏付けます。",
+      "limitations": "概説資料であり、あらゆる送風方向や風速が結露を減らすと結論づけることはできません。"
+    },
+    {
+      "source_id": "S03",
+      "title": "Chapter 22. Humidifiers — Visible Condensation",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch22/S24_Ch22_si.aspx",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": "",
+      "supports": "表面温度が接触する空気の露点を下回ると表面結露が生じ、外皮の断熱性能や環境条件が結露に影響することを裏付けます。",
+      "limitations": "目に見える結露の物理条件を扱う資料であり、住宅内の気流分布や吹出口の配置に関する施工指針ではありません。"
+    }
+  ],
+  "locale": "ja",
+  "seo_title": "空気の流れは窓の結露にどう影響する？",
+  "meta_description": "室内の暖かい空気を冷たい窓面に流すと、表面温度が上がり局所的な結露を抑えられる場合があります。一方、湿った空気を冷たい面へ運ぶとリスクが高まることもあります。",
+  "h1": "結露を減らすうえで空気の流れはどんな役割を果たす？",
+  "dek": "空気の流れは窓の近くでの熱交換や水蒸気の供給を変えますが、それだけで除湿できるわけではありません。気流の向き、空気の湿度、表面温度が重要です。",
+  "answer_first": "適切な室内気流によって暖かい空気を窓面に接触させると、結露の可能性を下げられる場合があります。ただし、気流が湿った空気を運ぶ場合は逆効果になることがあります。",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "暖かい室内空気を冷たい窓面に流すと、内側の表面温度が上がり、局所的な結露の可能性が下がる場合があります。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "「Residential Windows, Doors, & Skylights」と「Building Science Introduction — Moisture Flow」は、熱・水分移動や住宅構造に関する原則を扱っており、ここで説明する基本的な仕組みを裏付けます。",
+      "limitations": "出典は一般的な技術原則や指針を示すもので、個々の住宅の現地調査や数値シミュレーションではありません。実際の結果は構造、気候、規制、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "厚手のカーテン、ガラスに密着したブラインドや家具は、室内の暖かい空気が窓面に触れるのを妨げ、窓の近くに低温域をつくり、局所的な結露リスクを高めることがあります。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "「Residential Windows, Doors, & Skylights」と「Building Science Introduction — Moisture Flow」は、熱・水分移動や住宅構造に関する原則を扱っており、ここで説明する基本的な仕組みを裏付けます。",
+      "limitations": "出典は一般的な技術原則や指針を示すもので、個々の住宅の現地調査や数値シミュレーションではありません。実際の結果は構造、気候、規制、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "空気を動かすだけで室内の水蒸気量が自動的に減るわけではありません。湿度の高い屋外空気を取り込んだり、湿った空気を冷たい表面へ運んだりすると、逆に結露が起こりやすくなる場合があります。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "「Building Science Introduction — Moisture Flow」と「Chapter 22. Humidifiers — Visible Condensation」は、熱・水分移動や住宅構造に関する原則を扱っており、ここで説明する基本的な仕組みを裏付けます。",
+      "limitations": "出典は一般的な技術原則や指針を示すもので、個々の住宅の現地調査や数値シミュレーションではありません。実際の結果は構造、気候、規制、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C04",
+      "text": "結露を減らすには、室内の水分発生源、換気、表面温度を併せて管理する必要があります。扇風機を使ったり送風方向を変えたりするだけでは不十分です。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Residential Windows, Doors, & Skylights」と「Chapter 22. Humidifiers — Visible Condensation」は、熱・水分移動や住宅構造に関する原則を扱っており、ここで説明する基本的な仕組みを裏付けます。",
+      "limitations": "出典は一般的な技術原則や指針を示すもので、個々の住宅の現地調査や数値シミュレーションではありません。実際の結果は構造、気候、規制、使用条件によって異なります。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-window-surface",
+      "text": "空気の流れが窓面の結露を変えるのはなぜ？"
+    },
+    {
+      "type": "paragraph",
+      "text": "結露が直接起こる条件は、表面温度が接触する空気の露点を下回ることです。ただし、窓の近くの空気の流れは、熱や水蒸気が表面にどのように届くかに影響します。室内の比較的暖かい空気が冷たい窓面を流れると、ガラスの内側へ熱が運ばれ、表面温度が上がる場合があります。また、窓面付近の湿った空気が入れ替わる速度も変わります。そのため、適切な室内気流は局所的な結露を抑えることがあります。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "この段落の結露条件と窓面付近の熱・水分移動の説明は、Residential Windows, Doors, & Skylights、Building Science Introduction — Moisture Flow、Chapter 22. Humidifiers — Visible Condensationを参照しています。出典は一般的な技術原則や実務指針を示すもので、実際の性能は住宅構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "blocked-airflow",
+      "text": "カーテンや家具が暖気の流れを妨げることがある"
+    },
+    {
+      "type": "paragraph",
+      "text": "厚手のカーテン、ブラインド、窓際の大型家具、窓面に密着した遮蔽物は、室内の暖かい空気がガラスに沿って流れるのを妨げる場合があります。その結果、窓の近くに室内の熱が届きにくくなり、状況によっては低温域が生じやすくなります。ENERGY STARは、窓面に空気が流れる窓装飾を選び、室内湿度も管理することを勧めています。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "厚手のカーテンや家具などが窓面への暖気の流れを妨げる可能性については、Residential Windows, Doors, & SkylightsおよびBuilding Science Introduction — Moisture Flowを参照しています。出典は一般的な技術原則や実務指針を示すもので、実際の性能は住宅構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-not-always-better",
+      "text": "気流は強ければよいとは限らない"
+    },
+    {
+      "type": "paragraph",
+      "text": "扇風機や送風によって水蒸気が室内から直接取り除かれるわけではありません。気流が湿度の高い屋外から来る場合や、湿った空気を低温の壁、ガラス、配管へ運ぶ場合は、結露の条件が残るだけでなく、悪化することもあります。気流の向き、空気温度、含湿量、表面温度をまとめて考える必要があります。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "送風だけでは除湿できず、湿った空気が冷たい表面に触れると結露し得るという説明は、Building Science Introduction — Moisture FlowおよびChapter 22. Humidifiers — Visible Condensationを参照しています。出典は一般的な技術原則や実務指針を示すもので、実際の性能は住宅構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-and-humidity",
+      "text": "空気の流れは湿度管理と組み合わせる"
+    },
+    {
+      "type": "paragraph",
+      "text": "より包括的な対策は、窓際で不要な気流の遮断を避け、キッチンや浴室の換気、適切な通風、室内の水分発生源の管理によって露点を下げることです。窓自体の断熱性能が低い場合や熱橋がある場合は、気流を増やすだけでは問題を解決できないことがあります。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "窓際の気流を確保し、換気や湿度管理を組み合わせる説明は、Residential Windows, Doors, & SkylightsおよびChapter 22. Humidifiers — Visible Condensationを参照しています。出典は一般的な技術原則や実務指針を示すもので、実際の性能は住宅構造、気候、施工の詳細によって異なります。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "空気の流れは冷たい窓面を暖めることもある",
+      "text": "空気の流れは冷たい窓面を暖める場合もあれば、湿った空気を冷たい表面へ運ぶ場合もあります。効果は気流の発生源、温度、含湿量、そして結露する表面を通過するかどうかによって決まります。"
+    }
+  ],
+  "related_articles": [
+    "how-does-a-heat-recovery-ventilator-affect-condensation",
+    "why-can-a-window-sill-collect-water-from-condensation"
+  ],
+  "related_topic_ids": []
+}
