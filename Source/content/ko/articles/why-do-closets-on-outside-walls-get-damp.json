@@ -1,0 +1,204 @@
+{
+  "robots": "inherit",
+  "seo_title": "외벽에 붙은 옷장이 눅눅해지는 이유 | 주택 현상 연구실",
+  "meta_description": "외벽 쪽 옷장은 차갑고 공기 흐름이 적은 공간입니다. 습기가 지속되면 CDC가 언급한 의류 같은 섬유에 곰팡이가 생길 수 있습니다.",
+  "h1": "외벽 쪽 옷장은 왜 눅눅해질까?",
+  "dek": "외벽 쪽 옷장에는 차가운 벽, 정체된 공기, 섬유 제품이 함께 있습니다. 결로와 곰팡이가 생기기 쉬운 조합입니다.",
+  "answer_first": "외벽은 내벽보다 차가우므로 옷장 안의 공기는 이슬점에 가까워지기 쉽습니다. EPA는 가능한 경우 공기 흐름을 늘리고 습도를 낮추라고 권합니다. CDC는 수분이 남아 있는 섬유 제품에 곰팡이가 자랄 수 있다고 설명합니다. 닫힌 옷장은 EPA가 권하는 공기 흐름을 막습니다.",
+  "claim_ids": [
+    "CLO-01",
+    "CLO-02",
+    "CLO-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "EPA-MOLD",
+    "CDC-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLO-01",
+      "text": "더 차가운 옷장 벽은 방의 다른 곳에서는 결로가 생기지 않을 수 있는 수증기를 응결시킬 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "이슬점은 표면에서 판단하므로 벽이 그 차가운 표면이 될 수 있습니다.",
+      "limitations": "기상청 페이지는 옷장 자체를 다루지 않습니다."
+    },
+    {
+      "claim_id": "CLO-02",
+      "text": "공기 흐름을 늘리고 습도를 낮추는 일은 결로를 제한하는 방법으로 제시됩니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA는 두 가지 모두를 설명합니다.",
+      "limitations": "옷장 문을 제거하라고 요구하는 것은 아닙니다."
+    },
+    {
+      "claim_id": "CLO-03",
+      "text": "옷장 안의 젖은 섬유 제품은 곰팡이가 자랄 수 있는 재료입니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "CDC-MOLD"
+      ],
+      "supports": "CDC는 수분이 있을 때 곰팡이가 자랄 수 있는 재료로 섬유를 열거합니다.",
+      "limitations": "옷장 냄새가 모두 활동 중인 곰팡이를 뜻하지는 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "미국 기상청은 이슬점을 기압이 일정할 때 공기를 상대습도 100%까지 냉각시키는 온도로 정의합니다. 이슬점이 높을수록 공기 중 수증기가 많습니다. 페이지 예시는 기온 30·이슬점 30일 때 상대습도 100%, 기온 80·이슬점 60일 때 상대습도 50%입니다. 후자는 이슬점이 더 높아 더 후텁지근하게 느껴집니다.",
+      "limitations": "이 페이지는 실외 체감을 다룹니다. 정의는 실내 공기에도 적용되지만 주택 검사 안내서는 아니며 예시의 수치도 실내 목표값이 아닙니다."
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "실내 상대습도를 60% 미만, 이상적으로 30~50%로 유지하고, 젖은 곳은 24~48시간 안에 말리며, 창문·벽·배관의 결로를 닦고 수분원을 줄이도록 권합니다. 샤워할 때 욕실 팬이나 창문을 사용하고, 조리 시 환기하며, 건조기는 가능한 한 실외로 배기하고, 필요하면 냉방이나 제습기를 사용하도록 안내합니다. 냉수관 단열이 결로를 줄이는 데 도움이 되며 가능한 경우 공기 순환을 늘릴 수 있다고도 설명합니다.",
+      "limitations": "일반인을 위한 안내이며 주택 검사를 대신하지 않습니다. 얼룩이 누수로 생겼는지 판정하거나 의료 조언을 제공하지 않습니다."
+    },
+    {
+      "source_id": "CDC-MOLD",
+      "title": "Mold",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "source_type": "Public-health guidance",
+      "url": "https://www.cdc.gov/mold-health/about/index.html",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "CDC는 누수 주변이나 침수 후처럼 수분이 있는 곳에서 곰팡이가 자라며 종이, 목재, 석고보드, 카펫, 섬유 제품에도 생길 수 있다고 설명합니다. 실내 습도를 가능한 한 낮게, 하루 종일 50% 이하로 유지하라고 권합니다. 필요하면 냉방이나 제습기를 사용하고 곰팡이를 청소할 때 수분 문제도 해결해야 합니다. 침수 후에는 24~48시간 안에 말립니다.",
+      "limitations": "건강 관련 청소·예방 안내이지 개별 건물의 진단이나 시공 사양은 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-wall",
+      "text": "뒷벽은 실외를 향한 표면이다"
+    },
+    {
+      "type": "paragraph",
+      "text": "옷장 안의 공기는 실외로 열을 잃는 벽에 닿아 있습니다. 기상청의 정의에 따르면 공기가 이슬점에 도달하면 액체가 생깁니다. 이는 차가운 벽 표면에서 먼저 일어나기 쉽고 옷 뒤쪽에서는 보이지 않을 수도 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이슬점은 눈에 잘 띄지 않는 차가운 면의 습기를 설명합니다.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "still",
+      "text": "정체된 공기는 EPA의 팬 사용 권고와 반대되는 상태다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 가능한 경우 문을 열어 환기나 공기 흐름을 늘리고 필요하면 팬을 사용하며 습도를 60% 미만, 이상적으로 30~50%로 유지하라고 설명합니다. 닫힌 옷장은 이 중 어느 것도 하지 않습니다. 작은 공간에서는 방 안의 수분이 조금만 더해져도 습도가 더 빨리 올라갈 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA는 공기 흐름을 결로 관리 방법의 하나로 제시합니다.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "fabric",
+      "text": "섬유는 CDC가 언급한 곰팡이 발생 재료다"
+    },
+    {
+      "type": "paragraph",
+      "text": "CDC는 수분이 있을 때 섬유 제품이나 천으로 된 가구에 곰팡이가 자랄 수 있다고 설명하며 습도를 50% 이하로 유지하라고 권합니다. 결로가 생기기 쉬운 벽 가까이에 걸어 둔 옷은 그런 재료에 해당합니다. 냄새는 단서일 수 있지만 곰팡이 종류를 판별해 주지는 않습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "CDC는 습기가 지속될 때 곰팡이가 자랄 수 있는 표면으로 섬유 제품을 열거합니다.",
+      "source_ids": [
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "habits",
+      "text": "안내에 맞는 작은 습관"
+    },
+    {
+      "type": "paragraph",
+      "text": "방을 환기할 때 옷장 문도 조금 열어 두고 가구를 외벽에 바짝 붙이지 않습니다. 차가운 옷장을 향해 가습기를 두지 않는 것도 한 방법입니다. 이 페이지는 벽에 단열재가 있는지 확인해 주지는 않습니다."
+    },
+    {
+      "type": "table",
+      "caption": "옷장 안의 조건.",
+      "headers": [
+        "조건",
+        "영향",
+        "기관의 설명"
+      ],
+      "rows": [
+        [
+          "문이 닫혀 있음",
+          "공기가 정체되고 차가워지기 쉽다.",
+          "EPA는 공기 흐름을 권한다."
+        ],
+        [
+          "옷이 차가운 벽에 닿아 있음",
+          "섬유 제품이 결로 표면 가까이에 놓인다.",
+          "CDC는 섬유를 언급한다."
+        ],
+        [
+          "실내 습도가 높음",
+          "이슬점이 올라간다.",
+          "두 기관 모두 습도 저감을 권한다."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "골판지 상자를 외벽 쪽에 바짝 붙여 보관하지 마세요.",
+        "방을 환기한 뒤 옷장 안 공기도 섞이게 합니다.",
+        "섬유 제품이 계속 젖어 있으면 하루나 이틀 안에 말립니다.",
+        "곰팡이 냄새가 나는 옷장은 우선 수분 문제로 살펴봅니다."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "문을 여는 것은 곰팡이 제거가 아닙니다",
+      "text": "이미 눈에 보이는 곰팡이가 있다면 CDC는 곰팡이를 제거하고 수분 문제를 해결하라고 합니다. 옷장 문을 열어 환기하는 것만으로는 그 조치를 대신할 수 없습니다."
+    }
+  ],
+  "related_articles": [
+    "why-does-still-air-near-a-cold-wall-stay-wet",
+    "can-condensation-lead-to-mold-growth",
+    "why-is-one-room-colder-than-the-rest-of-the-house"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "CLOSET-OUTSIDE-WALL",
+  "locale": "ko",
+  "slug": "why-do-closets-on-outside-walls-get-damp",
+  "translation_of": "CLOSET-OUTSIDE-WALL",
+  "topic_id": "condensation"
+}

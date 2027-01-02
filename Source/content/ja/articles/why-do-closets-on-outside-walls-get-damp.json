@@ -1,0 +1,204 @@
+{
+  "robots": "inherit",
+  "seo_title": "外壁に面したクローゼットが湿る理由｜住宅現象研究室",
+  "meta_description": "外壁側のクローゼットは冷たく、空気が滞留しやすい空間です。湿気が続くと、衣類などCDCが挙げる繊維製品にカビが生えることがあります。",
+  "h1": "外壁に面したクローゼットは、なぜ湿るのか？",
+  "dek": "外壁側のクローゼットには冷たい壁、動きの少ない空気、繊維製品がそろいます。結露とカビが起きやすい組み合わせです。",
+  "answer_first": "外壁は内壁より冷たいため、クローゼット内の空気は露点に近づきやすくなります。EPAは可能な場合に空気の流れを増やし、湿度を下げるよう勧めています。CDCは水分が残る繊維製品にカビが生える可能性があると説明しています。閉め切ったクローゼットは、EPAが勧める空気の流れを妨げます。",
+  "claim_ids": [
+    "CLO-01",
+    "CLO-02",
+    "CLO-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "EPA-MOLD",
+    "CDC-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLO-01",
+      "text": "より冷たいクローゼットの壁は、部屋のほかの場所では結露しない水蒸気を結露させることがあります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "露点は表面で判定されるため、壁がその冷たい表面になる場合があります。",
+      "limitations": "気象局のページはクローゼット自体を扱っていません。"
+    },
+    {
+      "claim_id": "CLO-02",
+      "text": "空気の流れを増やし、湿度を下げることは、結露を抑える方法として挙げられています。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPAは両方を記載しています。",
+      "limitations": "クローゼットの扉を取り外すよう求めているわけではありません。"
+    },
+    {
+      "claim_id": "CLO-03",
+      "text": "クローゼット内の湿った繊維製品は、カビが生える可能性のある材料です。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "CDC-MOLD"
+      ],
+      "supports": "CDCは水分がある場合にカビが生え得る素材として繊維製品を挙げています。",
+      "limitations": "クローゼットの臭いがすべて活動中のカビを示すわけではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "米国気象局は露点を、気圧一定のもとで空気を相対湿度100%まで冷却したときの温度と定義しています。露点が高いほど空気中の水蒸気が多くなります。ページの例は、気温30・露点30で相対湿度100%、気温80・露点60で相対湿度50%です。後者のほうが露点が高いため、より蒸し暑く感じます。",
+      "limitations": "このページは屋外の体感を扱っています。定義は室内空気にも当てはまりますが、住宅検査のガイドではなく、例の数値も室内の目標値ではありません。"
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "室内相対湿度を60%未満、理想的には30～50%に保つこと、濡れた場所を24～48時間以内に乾かすこと、窓・壁・配管の結露を拭き取り水分源を減らすこと、シャワー時に浴室ファンや窓を使うこと、調理時に換気すること、乾燥機を可能な限り屋外へ排気すること、必要に応じて冷房や除湿機を使うことを勧めています。また、冷水管の保温が結露の低減に役立ち、可能であれば空気循環を増やすことも説明しています。",
+      "limitations": "一般向けの説明であり、住宅検査の代わりにはなりません。汚れが漏水によるものかどうかの判定や、医療上の助言は行っていません。"
+    },
+    {
+      "source_id": "CDC-MOLD",
+      "title": "Mold",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "source_type": "Public-health guidance",
+      "url": "https://www.cdc.gov/mold-health/about/index.html",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "CDCは、水分のある場所、漏水の周囲や洪水の後などにカビが生えると説明しています。紙、木材、石こうボード、カーペット、繊維製品にも生えます。室内湿度はできるだけ低く、終日50%以下に保つことを勧めています。必要なら冷房や除湿機を使い、カビを除去するときは水分の問題も解決します。浸水後は24～48時間以内に乾かします。",
+      "limitations": "健康に関係する清掃・予防ガイドであり、個別建物の診断や施工仕様ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-wall",
+      "text": "背面の壁は屋外に面した表面"
+    },
+    {
+      "type": "paragraph",
+      "text": "クローゼットの空気は、屋外へ熱を逃がす壁に接しています。気象局の定義では、空気が露点に達すると液体が生じます。これは冷たい壁の表面で最初に起こりやすく、衣類の裏側では見えないこともあります。"
+    },
+    {
+      "type": "source_note",
+      "text": "露点は、目に見えにくい冷たい面の湿りを説明します。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "still",
+      "text": "空気の滞留はEPAのファン推奨と逆の状態"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは可能な場合、扉を開けて換気や空気の流れを増やし、必要に応じてファンを使い、湿度を60%未満、理想的には30～50%にするよう説明しています。閉じたクローゼットはこのどれも行いません。小さな空間では、室内の水分が少し加わるだけでも湿度が上がりやすくなります。"
+    },
+    {
+      "type": "source_note",
+      "text": "EPAは空気の流れを結露管理の一つとして挙げています。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "fabric",
+      "text": "繊維製品はCDCが挙げるカビの生育材料"
+    },
+    {
+      "type": "paragraph",
+      "text": "CDCは、水分がある場合に繊維製品や布張り製品にカビが生える可能性があると説明し、湿度は50%以下に保つよう勧めています。結露しやすい壁の近くに吊るした衣類は、そのような材料に当たります。臭いは手がかりにはなりますが、菌種を特定するものではありません。"
+    },
+    {
+      "type": "source_note",
+      "text": "CDCは、湿気が続く場合にカビが生え得る表面として繊維製品を挙げています。",
+      "source_ids": [
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "habits",
+      "text": "ガイドに沿った小さな習慣"
+    },
+    {
+      "type": "paragraph",
+      "text": "部屋を換気するときはクローゼットの扉も少し開け、家具を外壁に密着させないようにします。冷えたクローゼットに向けて加湿器を置かないことも一案です。このページは壁に断熱材が入っているかどうかを確認するものではありません。"
+    },
+    {
+      "type": "table",
+      "caption": "クローゼット内の条件。",
+      "headers": [
+        "条件",
+        "影響",
+        "機関の説明"
+      ],
+      "rows": [
+        [
+          "扉が閉まっている",
+          "空気が滞留し、冷たくなりやすい。",
+          "EPAは空気の流れを勧めている。"
+        ],
+        [
+          "衣類が冷たい壁に接している",
+          "繊維製品が結露面の近くにある。",
+          "CDCは繊維製品を挙げている。"
+        ],
+        [
+          "室内湿度が高い",
+          "露点が上がる。",
+          "両機関とも湿度低減を勧めている。"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "外壁側に段ボール箱を密着させて保管しないでください。",
+        "部屋を換気してから、クローゼット内の空気も入れ替えます。",
+        "繊維製品が湿ったままなら、1～2日以内に乾かします。",
+        "カビ臭のあるクローゼットは、まず水分の問題を考えます。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "扉を開けることはカビ除去ではありません",
+      "text": "すでに目に見えるカビがある場合、CDCはカビの除去と水分問題の解決を求めています。クローゼットを開けて換気するだけでは、その対応に代わりません。"
+    }
+  ],
+  "related_articles": [
+    "why-does-still-air-near-a-cold-wall-stay-wet",
+    "can-condensation-lead-to-mold-growth",
+    "why-is-one-room-colder-than-the-rest-of-the-house"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "CLOSET-OUTSIDE-WALL",
+  "locale": "ja",
+  "slug": "why-do-closets-on-outside-walls-get-damp",
+  "translation_of": "CLOSET-OUTSIDE-WALL",
+  "topic_id": "condensation"
+}
