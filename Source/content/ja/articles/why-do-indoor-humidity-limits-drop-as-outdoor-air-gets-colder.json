@@ -1,0 +1,150 @@
+{
+  "robots": "inherit",
+  "seo_title": "外気が寒くなるほど室内湿度の上限が下がる理由｜住宅現象研究室",
+  "meta_description": "外気温の低下に伴って室内相対湿度の上限を下げるEPAの表と、冷たいガラスの結露との関係を説明します。表の出典説明には一致しない部分があります。",
+  "h1": "外が寒くなるほど、推奨される室内湿度の上限が下がるのはなぜ？",
+  "dek": "EPAのページには、外気温が下がるほど室内相対湿度の上限も下がる表が掲載されています。また、ガラスが冷たいと水が結露すると説明しています。同じページ内で表の出典の説明が二通りあるため、この記事でもその違いをそのまま残します。",
+  "answer_first": "外が寒いほど、窓などの表面は結露するほど冷えやすくなります。そのためEPAは、外気温が下がるにつれて室内相対湿度の上限が下がる表を掲載しています。たとえば外気温が約20°Fなら35%、約0°Fなら25%、約-20°Fなら15%です。本文はASHRAEの推奨と説明する一方、表の下の出典欄はAnne Fieldが家電製造業者協会を参照したものと記載しています。この記事はこの表を各住宅の設定値とはみなしません。",
+  "claim_ids": [
+    "RHCL-01",
+    "RHCL-02",
+    "RHCL-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "RHCL-01",
+      "text": "EPAの住宅内湿気ページに掲載された室内相対湿度の上限は、記載された外気温が下がるにつれて低くなります。20°Fで35%、10°Fで30%、0°Fで25%、-10°Fで20%、-20°Fで15%です。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "この組み合わせの数値は、同ページの「ASHRAEが推奨する室内最大湿度」の表に記載されています。",
+      "limitations": "本文ではASHRAEの推奨としていますが、表の下の出典欄はAnne Field（Extension Specialist, Emeritus）とし、家電製造業者協会を参照したと記載しています。この記事はこの出典の食い違いを解決できず、各住宅の目標値としても扱いません。"
+    },
+    {
+      "claim_id": "RHCL-02",
+      "text": "窓ガラスが冷たいと余分な水分が結露します。また、外気温が非常に低いときに過剰な湿度が長く続くと、壁を傷める可能性があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "同じ節でEPAは、ガラスが冷たいことが結露の理由であり、外が非常に寒いと過剰な湿度が壁を傷める可能性があると説明しています。",
+      "limitations": "損傷が起きる湿度のしきい値やガラス温度は示されていません。この一文だけで壁内部が損傷しているとは判断できません。"
+    },
+    {
+      "claim_id": "RHCL-03",
+      "text": "窓やほかの冷たい表面に余分な水分が集まっている場合、ページは加湿器の湿度調整器が高く設定されすぎているとみなします。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAは、窓やほかの冷たい表面に過剰な水分が集まるなら、humidistatの設定が高すぎると述べています。",
+      "limitations": "これは表面の水分から加湿設定を推測する観察上の目安であり、校正された湿度基準ではありません。ガラスの種類も考慮していません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "外気温が下がるにつれて室内相対湿度の上限が下がる表を掲載し、ガラスが冷たいと結露すること、冷たい表面に余分な水分がある場合は加湿器の設定が高すぎるとみなすことを説明しています。",
+      "limitations": "表の機関名は本文と出典欄で完全には一致しません。数値はページに掲載された一般的な上限であり、現場測定値でも医療上の助言でもありません。温度単位はページの原表どおり華氏です。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "相対湿度が同じ40%でも、穏やかな天候なら中間的な値にすぎない一方、厳しい寒さでは冷たいガラスが許容できる範囲を超えることがあります。EPAは外気温に応じて上限が下がる表で、この違いを示しています。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-table-on-the-page",
+      "text": "ページに掲載された対照表であり、計算結果ではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "ページが示す外気温と室内相対湿度の上限は、20°Fに対して35%、10°Fに対して30%、0°Fに対して25%、-10°Fに対して20%、-20°Fに対して15%です。本文はAmerican Society of Heating and Air Conditioning Engineers（ページ上の表記）の推奨と説明しています。一方、表の下の出典欄にはAnne Fieldとあり、家電製造業者協会を参照したと記されています。この二つの記述は同じページにあります。この記事が示すのは「EPAのページにこの表が掲載されている」という事実であり、どの団体が原著者かを決めることではありません。"
+    },
+    {
+      "type": "source_note",
+      "text": "数値と、ページ内に併記された二つの出典説明は、いずれもEPAの同じページで確認できます。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-the-limit-moves",
+      "text": "上限が下がるのは表面がより冷たくなるため"
+    },
+    {
+      "type": "paragraph",
+      "text": "同じ節は、窓ガラスに水が付く理由を説明しています。ガラスが冷たいので余分な水分が結露します。外気温が非常に低いと、過剰な湿度が長く続くことで壁が傷む可能性もあります。表の方向はこの説明と一致しています。外が寒いほど、ページが示す室内湿度の上限は低くなります。相対湿度の定義が変わるという意味ではなく、冷たい表面に対して許容できる室内湿度が下がるという説明です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidistat-is-judged-by-the-surface",
+      "text": "ページは冷たい表面の水分から加湿器の設定を判断する"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは、窓やほかの冷たい表面に余分な水分が集まっている場合、humidistatの設定が高すぎると述べています。これは観察に基づく目安です。まず継続して現れるべきではない表面水を確認し、加湿がページの示す上限を超えていないか考えます。部屋の中央に置いた湿度計の数値だけで置き換えられるものではありません。"
+    },
+    {
+      "type": "table",
+      "caption": "この表をどう読み、どこで解釈を止めるか。",
+      "headers": [
+        "読み取れること",
+        "読み取れないこと"
+      ],
+      "rows": [
+        [
+          "外が寒いほど、このページの室内相対湿度の上限は低い。",
+          "すべての住宅を表の数値に設定すべきだ。"
+        ],
+        [
+          "理由は冷たいガラスの結露と関係する。",
+          "あなたの家のガラス温度が計算済みである。"
+        ],
+        [
+          "冷たい表面に余分な水分があると、ページは加湿設定が高すぎるとみなす。",
+          "加湿器がなければ結露は起きない。"
+        ],
+        [
+          "本文と出典欄で機関名の説明が一致していない。",
+          "この記事が原著者を確定した。"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "華氏の表を医療や機器の指示に換算しないでください",
+      "text": "ページには摂氏版がなく、すべてのガラス、加湿方式、健康状態にこの割合が適しているとも述べていません。壁の損傷に関する一文は一般的な警告であり、検査結果ではありません。"
+    }
+  ],
+  "related_articles": [
+    "why-does-colder-weather-lower-the-humidity-a-window-can-tolerate",
+    "why-can-a-humidifier-in-very-cold-weather-wet-the-windows",
+    "why-does-indoor-humidity-rise-during-winter"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "RH-LIMITS-FALL-WITH-COLD",
+  "locale": "ja",
+  "slug": "why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder",
+  "translation_of": "RH-LIMITS-FALL-WITH-COLD",
+  "topic_id": "moisture"
+}

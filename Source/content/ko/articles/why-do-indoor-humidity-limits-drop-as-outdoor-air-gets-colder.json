@@ -1,0 +1,150 @@
+{
+  "robots": "inherit",
+  "seo_title": "외기가 추워질수록 실내 습도 상한이 낮아지는 이유 | 주택 현상 연구실",
+  "meta_description": "외기 온도가 내려갈 때 실내 상대습도 상한을 낮추는 EPA 표와 차가운 유리의 결로 관계를 설명합니다. 표의 출처 설명은 서로 완전히 일치하지 않습니다.",
+  "h1": "밖이 추워질수록 권장 실내 습도 상한이 낮아지는 이유는 무엇일까?",
+  "dek": "EPA 페이지에는 외기 온도가 낮아질수록 실내 상대습도 상한도 낮아지는 표가 실려 있습니다. 또한 유리가 차가워 물이 맺힌다고 설명합니다. 같은 페이지 안에서 표의 출처가 두 가지 방식으로 적혀 있어 이 글에서도 그 차이를 그대로 남깁니다.",
+  "answer_first": "외기가 추울수록 창문 같은 표면이 결로가 생길 만큼 차가워지기 쉽습니다. EPA는 외기 온도가 내려감에 따라 실내 상대습도 상한이 낮아지는 표를 제시합니다. 예를 들어 외기 약 20°F에서는 35%, 약 0°F에서는 25%, 약 -20°F에서는 15%입니다. 본문은 이를 ASHRAE 권고라고 설명하지만 표 아래 출처는 Anne Field가 가전제품 제조업 협회를 참고한 것으로 적습니다. 이 글은 이 표를 각 주택의 설정값으로 취급하지 않습니다.",
+  "claim_ids": [
+    "RHCL-01",
+    "RHCL-02",
+    "RHCL-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "RHCL-01",
+      "text": "EPA 주택 습기 페이지에 실린 실내 상대습도 상한은 표시된 외기 온도가 내려갈수록 낮아집니다. 20°F에서 35%, 10°F에서 30%, 0°F에서 25%, -10°F에서 20%, -20°F에서 15%입니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "이 수치 조합은 페이지의 'ASHRAE가 권장하는 실내 최대 습도' 표에 나옵니다.",
+      "limitations": "본문은 ASHRAE 권고라고 하지만 표 아래 출처는 Anne Field(Extension Specialist, Emeritus)가 가전제품 제조업 협회를 참고했다고 적습니다. 이 글은 이 출처 차이를 해소할 수 없으며 각 주택의 목표값으로도 취급하지 않습니다."
+    },
+    {
+      "claim_id": "RHCL-02",
+      "text": "창유리가 차갑기 때문에 과도한 수분이 유리에 맺힙니다. 외기 온도가 매우 낮을 때 과도한 습도가 오래 지속되면 벽이 손상될 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "같은 절에서 EPA는 유리가 차갑기 때문에 결로가 생기며, 외기가 매우 추운 때 과도한 습도가 벽을 손상시킬 가능성이 있다고 설명합니다.",
+      "limitations": "손상이 발생하는 습도 임계값이나 유리 온도는 제시하지 않습니다. 이 문장만으로 벽 내부가 이미 손상되었다고 판단할 수 없습니다."
+    },
+    {
+      "claim_id": "RHCL-03",
+      "text": "창문이나 다른 차가운 표면에 과도한 수분이 모이면 해당 페이지는 가습기의 습도 조절기가 너무 높게 설정되었다고 봅니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA는 창문과 다른 차가운 표면에 과도한 수분이 모이면 humidistat 설정이 너무 높다고 설명합니다.",
+      "limitations": "표면의 물기를 보고 가습 설정을 추정하는 관찰 기준이지 교정된 습도 표준은 아닙니다. 유리 종류도 고려하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "외기 온도가 내려갈수록 실내 상대습도 상한이 낮아지는 표를 싣고, 유리가 차가우면 결로가 생기며 차가운 표면에 과도한 수분이 있으면 가습기 설정이 너무 높다고 보는 내용을 설명합니다.",
+      "limitations": "표의 기관 출처는 본문과 출처 항목에서 완전히 일치하지 않습니다. 수치는 페이지에 실린 일반 상한이지 현장 측정값이나 의료 조언이 아닙니다. 온도 단위는 원문 페이지와 같이 화씨입니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "상대습도가 똑같이 40%라도 온화한 날씨에서는 중간 정도의 값일 수 있지만 혹한에는 차가운 유리가 견딜 수 있는 수준을 넘을 수 있습니다. EPA는 외기 온도가 낮아질수록 상한이 내려가는 표로 이 차이를 보여 줍니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-table-on-the-page",
+      "text": "페이지의 비교표이지 계산 결과는 아니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "페이지에 제시된 외기 온도와 실내 상대습도 상한은 20°F에서 35%, 10°F에서 30%, 0°F에서 25%, -10°F에서 20%, -20°F에서 15%입니다. 본문은 American Society of Heating and Air Conditioning Engineers(페이지의 표기)가 권고한다고 설명합니다. 반면 표 아래 출처에는 Anne Field가 가전제품 제조업 협회를 참고했다고 적혀 있습니다. 두 설명은 같은 페이지에 함께 있습니다. 이 글이 말하는 것은 'EPA 페이지에 이 표가 실려 있다'는 사실이지 원저자가 누구인지 판정하는 것이 아닙니다."
+    },
+    {
+      "type": "source_note",
+      "text": "수치와 페이지에 함께 실린 두 가지 출처 설명은 모두 같은 EPA 페이지에서 확인됩니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-the-limit-moves",
+      "text": "상한이 낮아지는 이유는 표면이 더 차가워지기 때문이다"
+    },
+    {
+      "type": "paragraph",
+      "text": "같은 절은 창유리에 물이 맺히는 이유를 설명합니다. 유리가 차갑기 때문에 과도한 수분이 결로됩니다. 외기 온도가 매우 낮을 때는 과도한 습도가 오래 지속되면 벽이 손상될 수도 있습니다. 표의 방향은 이 설명과 일치합니다. 외기가 추울수록 페이지가 제시하는 실내 습도 상한은 낮아집니다. 상대습도의 정의가 바뀐다는 뜻이 아니라 차가운 표면을 고려할 때 허용 가능한 실내 습도가 낮아진다는 설명입니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidistat-is-judged-by-the-surface",
+      "text": "페이지는 차가운 표면의 물기를 보고 가습기 설정을 판단한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 창문이나 다른 차가운 표면에 과도한 수분이 모이면 humidistat 설정이 너무 높다고 설명합니다. 이는 관찰 기준입니다. 지속적으로 나타나서는 안 될 표면의 물기를 먼저 확인하고 가습이 페이지가 제시한 상한을 넘는지 살펴보라는 의미입니다. 방 중앙에서 측정한 습도계 숫자 하나만으로 대체할 수 있는 기준은 아닙니다."
+    },
+    {
+      "type": "table",
+      "caption": "이 표를 읽는 방법과 해석을 멈춰야 할 지점.",
+      "headers": [
+        "읽을 수 있는 내용",
+        "읽어서는 안 되는 내용"
+      ],
+      "rows": [
+        [
+          "외기가 추울수록 이 페이지의 실내 상대습도 상한은 낮다.",
+          "모든 주택을 표의 수치로 설정해야 한다."
+        ],
+        [
+          "이유는 차가운 유리의 결로와 관련된다.",
+          "우리 집 유리 온도가 이미 계산되었다."
+        ],
+        [
+          "차가운 표면에 과도한 수분이 있으면 페이지는 가습 설정이 너무 높다고 본다.",
+          "가습기가 없으면 결로가 생길 수 없다."
+        ],
+        [
+          "본문과 출처 항목의 기관 설명이 일치하지 않는다.",
+          "이 글이 원저자를 판정했다."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "화씨 표를 의료 또는 장비 지침으로 환산하지 마세요",
+      "text": "페이지에는 섭씨 버전이 없으며 모든 유리, 가습 방식, 건강 상태에 이 비율이 적합하다고도 하지 않습니다. 벽 손상에 관한 문장은 일반적인 경고이지 검사 결과가 아닙니다."
+    }
+  ],
+  "related_articles": [
+    "why-does-colder-weather-lower-the-humidity-a-window-can-tolerate",
+    "why-can-a-humidifier-in-very-cold-weather-wet-the-windows",
+    "why-does-indoor-humidity-rise-during-winter"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "RH-LIMITS-FALL-WITH-COLD",
+  "locale": "ko",
+  "slug": "why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder",
+  "translation_of": "RH-LIMITS-FALL-WITH-COLD",
+  "topic_id": "moisture"
+}
