@@ -1,0 +1,172 @@
+{
+  "robots": "inherit",
+  "seo_title": "습한 실외 공기로 환기하면 실내 수분이 늘 수 있는 이유 | 주택 현상 연구실",
+  "meta_description": "환기는 실외 공기를 실내로 들여옵니다. 실외 공기가 더 건조할 때만 수분을 줄일 수 있습니다. 따뜻하고 습한 실외 공기라면 EPA는 제습을 제시합니다.",
+  "h1": "습한 실외 공기로 환기하면 왜 실내가 더 습해질 수 있을까?",
+  "dek": "환기는 바깥 공기를 실내로 들입니다. 실외가 차고 건조하면 환기로 수분을 밖으로 보낼 수 있지만 따뜻하고 습하면 들어오는 공기 자체에 수분이 들어 있습니다. EPA는 이 두 조건에 서로 다른 대응을 제시합니다.",
+  "answer_first": "환기로 수분을 밖으로 내보낼 수 있는 것은 들어오는 공기가 실내보다 건조할 때입니다. EPA의 곰팡이 예방 안내는 실외 공기가 차고 건조하면 환기를 늘려 수분을 낮추고, 따뜻하고 습하면 제습하라고 설명합니다. 다른 페이지도 실외 공기가 습하지 않을 때에만 창문 열기를 습도 저감 방법으로 제시합니다.",
+  "claim_ids": [
+    "HOAV-01",
+    "HOAV-02",
+    "HOAV-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD-GUIDE-CH2",
+    "EPA-CARE-AIR",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "HOAV-01",
+      "text": "공기 중 수분을 줄이려면 실외 공기가 차고 건조할 때 환기를 늘리고, 따뜻하고 습할 때는 제습합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ],
+      "supports": "EPA 학교·상업 건물 곰팡이 예방 장은 공기 중 수분을 줄이는 서로 다른 방법으로 두 조건을 나란히 설명합니다.",
+      "limitations": "대상은 학교·상업 건물 안내서이지 주택 환기량 기준이 아닙니다. 차갑고 건조하고 따뜻하고 습한 상태의 수치 임계값도 제시하지 않습니다."
+    },
+    {
+      "claim_id": "HOAV-02",
+      "text": "실내 습도를 낮추기 위해 EPA 실내 공기 안내는 실외 공기가 습하지 않을 때 창문을 열고 따뜻한 날씨에는 에어컨을 사용하라고 설명합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-CARE-AIR"
+      ],
+      "supports": "'Care for Your Air'의 습도 조절 절에서 창문 열기와 에어컨 사용을 이렇게 구분합니다.",
+      "limitations": "같은 페이지는 실내 상대습도를 30~50%로 유지하라고 권합니다. 이는 일반적인 실내 공기 권고이지 환기량이나 건강 진단 기준이 아닙니다."
+    },
+    {
+      "claim_id": "HOAV-03",
+      "text": "여름에 실외 공기가 주택 안으로 누설되면 실내 공기에 습도가 더해집니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech는 여름철 실외 공기의 실내 침입을 실내 공기에 습도를 더하는 경로 중 하나로 제시합니다.",
+      "limitations": "이는 여름 조건의 경로이지 연중 내내 적용되는 결론은 아닙니다. 누기량도 정량화하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD-GUIDE-CH2",
+      "title": "Mold Remediation in Schools and Commercial Buildings Guide: Chapter 2",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage (based on EPA 402-K-01-001, reprinted September 2008)",
+      "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-2",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "차고 건조한 실외 공기는 환기로 수분을 낮출 수 있고 따뜻하고 습한 실외 공기일 때는 제습한다는 설명입니다.",
+      "limitations": "학교·상업 건물 안내서(EPA 402-K-01-001, 2008년 9월 재인쇄)입니다. 주택 환기 횟수나 습도 수치 임계값은 없습니다."
+    },
+    {
+      "source_id": "EPA-CARE-AIR",
+      "title": "Care for Your Air: A Guide to Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/care-your-air-guide-indoor-air-quality",
+      "published_at": "2026-08-17",
+      "accessed_at": "2027-01-02",
+      "supports": "실외 공기가 습하지 않을 때 창문을 열어 습도를 낮추고 따뜻한 날씨에는 에어컨을 사용한다는 설명입니다.",
+      "limitations": "일반 실내 공기 안내서입니다. 30~50%는 같은 페이지의 습도 권고이지 특정 창문의 평가 기준은 아닙니다."
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "여름에 실외 공기가 누설로 들어오면 실내 공기에 습도가 더해진다는 설명입니다.",
+      "limitations": "경로 목록의 한 항목이지 기밀 시험 결과는 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "창문을 열거나 배기를 작동하면 그 시점의 실외 공기와 교환됩니다. 추상적인 '신선한 공기'가 들어오는 것이 아닙니다. 그 공기가 따뜻하고 습하면 실내 수분은 줄지 않고 늘 수 있습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ventilation-swaps-parcels",
+      "text": "환기는 실외 공기 덩어리를 실내로 바꾸는 일이다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 예방 안내서는 물이 새는 곳을 수리한 뒤 실외 공기가 차고 건조하면 환기를 늘리고 따뜻하고 습하면 제습하라고 설명합니다. 같은 공기 교환이라도 날씨에 따라 두 가지 다른 대응으로 나뉩니다."
+    },
+    {
+      "type": "source_note",
+      "text": "차고 건조할 때 환기, 따뜻하고 습할 때 제습한다는 설명은 EPA 학교·상업 건물 곰팡이 예방 장에 나옵니다. 주택 설계 기준은 아닙니다.",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-home-guide-says-the-same-split",
+      "text": "주택용 공기 안내도 창문 열기에 조건을 붙인다"
+    },
+    {
+      "type": "paragraph",
+      "text": "'Care for Your Air'는 습도를 낮추려면 실외 공기가 습하지 않을 때 창문을 열고 따뜻한 날씨에는 에어컨을 사용하라고 설명합니다. 일 년 내내 창문을 여는 것이 옳다고 말하지 않습니다. Virginia Tech는 누설 방향으로 설명하며 여름에 실외 공기가 실내로 들어오면 실내 공기에 습도가 더해진다고 합니다. 이 계절에는 의도적인 창문 열기도 의도하지 않은 누기도 같은 습한 공기를 들여올 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "창문 열기의 조건과 여름 침입으로 습도가 더해지는 내용은 EPA 실내 공기 안내와 Virginia Tech 습기 자료에 각각 나옵니다.",
+      "source_ids": [
+        "EPA-CARE-AIR",
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "실외 공기 상태에 따라 환기의 수분 효과가 달라진다.",
+      "headers": [
+        "실외 공기 상태",
+        "자료가 제시하는 수분 대응",
+        "잘못 해석해서는 안 되는 내용"
+      ],
+      "rows": [
+        [
+          "차고 건조함",
+          "환기를 늘리면 공기 중 수분을 줄일 수 있다.",
+          "어떤 겨울날에도 창문을 오래 열라는 뜻은 아니다."
+        ],
+        [
+          "따뜻하고 습함",
+          "안내서는 환기로 건조시키는 대신 제습을 제시한다.",
+          "창문을 절대 열면 안 된다는 뜻이 아니라 창문 열기를 제습으로 볼 수 없다는 뜻."
+        ],
+        [
+          "여름철 틈으로 유입",
+          "자료는 이 경로가 실내 습도를 늘린다고 설명한다.",
+          "이 주택의 누기량을 보여 주는 것은 아니다."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "이 글은 창문 개방 시간표가 아닙니다",
+      "text": "자료는 창문을 여는 시간표를 제공하지 않습니다. 상대습도나 이슬점에 따른 개폐 임계값도 제시하지 않습니다. 실외 공기가 건조한지는 그때의 실외 상태로 판단해야 하며 달 이름으로 결정하는 것이 아닙니다."
+    }
+  ],
+  "related_articles": [
+    "how-does-ventilation-remove-indoor-moisture",
+    "why-do-basements-feel-damp-in-summer",
+    "why-can-a-short-cycling-air-conditioner-leave-humidity-behind"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "content_id": "HUMID-OUTDOOR-AIR-VENT",
+  "locale": "ko",
+  "slug": "why-can-ventilating-with-humid-outdoor-air-raise-indoor-moisture",
+  "translation_of": "HUMID-OUTDOOR-AIR-VENT",
+  "topic_id": "moisture"
+}
