@@ -1,0 +1,236 @@
+{
+  "robots": "inherit",
+  "seo_title": "暖かく湿った空気が冷たい表面に触れるとどうなる？結露の仕組み｜住宅現象研究室",
+  "meta_description": "暖かく湿った空気が冷たい表面に触れると、表面近くの空気が冷やされます。露点を下回ると水蒸気が水滴になり、材料が湿る可能性があります。",
+  "h1": "暖かく湿った空気が冷たい表面に触れると何が起きる？",
+  "dek": "暖かく湿った空気が冷たい表面に触れると、表面近くの空気が冷えます。露点を下回ると、水蒸気の一部が液体になり、水滴や薄い水膜ができます。これは窓、冷たい配管、建物内部の結露に共通する物理現象です。",
+  "answer_first": "結露の条件を決めるのは、表面が見た目に冷たいかどうかではなく、表面温度が接触する空気の露点を下回っているかどうかです。材料表面や構造内部に水分が長くたまると、表面の劣化、カビ、その他の湿気問題につながる可能性があります。",
+  "claim_ids": [
+    "C06-01",
+    "C06-02",
+    "C06-03"
+  ],
+  "source_ids": [
+    "DOE_VENT",
+    "ASHRAE16",
+    "EPA_MOISTURE",
+    "EPA_MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "C06-01",
+      "text": "空気中の水蒸気が冷たい表面に触れると、表面近くの空気が冷やされます。表面温度がその空気の露点を下回ると、水蒸気が液体の水に凝結することがあります。",
+      "source_ids": [
+        "DOE_VENT",
+        "ASHRAE16"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOEの家庭換気ガイドは、湿った空気が冷たい飲み物のカップに触れる例で結露を説明しています。",
+      "limitations": "家庭向けの概念説明であり、材料ごとの結露計算やリスク予測は示していません。"
+    },
+    {
+      "claim_id": "C06-02",
+      "text": "結露は窓、壁、屋根、配管などの冷たい表面だけでなく、建物の構造内部でも起こる場合があり、直接見えないことがあります。",
+      "source_ids": [
+        "EPA_MOISTURE",
+        "ASHRAE16"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPAの水分管理ガイドとASHRAEの資料は、露点、表面温度、空気漏れと構造内部の結露の関係を扱っています。",
+      "limitations": "一般的な建築ガイドであり、個別住宅の現場診断ではありません。"
+    },
+    {
+      "claim_id": "C06-03",
+      "text": "湿気や結露が長く続くと表面材料を傷め、カビが生える可能性を高めます。そのため、水分源を減らすことと冷たい表面への対策が必要です。",
+      "source_ids": [
+        "EPA_MOLD",
+        "ASHRAE16"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "EPAのカビ対策資料は、湿気の管理、水分源の修理、冷たい表面での結露の抑制を推奨しています。",
+      "limitations": "すべての結露がカビや健康症状につながるわけではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE_VENT",
+      "title": "Consumer Guide to Home Ventilation",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf#page=2",
+      "supports": "湿った空気が冷たい表面に触れると水分が凝結する例を、家庭換気の説明として示しています。",
+      "limitations": "概念的な家庭向けガイドであり、材料別の結露計算やリスク予測は提供していません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "室内表面の結露条件を定義し、冷点、局所的な表面温度、隠れた結露のリスクを説明しています。",
+      "limitations": "専門的な工学資料です。特定の壁体が結露するかは、材料層、温湿度、施工の詳細に基づく分析が必要です。",
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency (U.S. EPA)",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "supports": "露点、表面温度、空気漏れ、建物内部の結露の関係を説明しています。",
+      "limitations": "建物の設計・施工・維持管理に関する資料であり、個別住宅の現場診断ではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOLD",
+      "title": "Ten Things You Should Know about Mold",
+      "publisher": "U.S. Environmental Protection Agency (U.S. EPA)",
+      "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
+      "supports": "湿気の管理、水分源の修理、冷たい表面の結露防止が室内カビの問題を減らす助けになると説明しています。",
+      "limitations": "一般的なカビ管理のガイドであり、すべての結露がカビや健康症状を引き起こすとは述べていません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "surface-cooling-and-dew-point",
+      "text": "第一段階：表面近くの空気が冷やされる"
+    },
+    {
+      "type": "paragraph",
+      "text": "空気には目に見えない水蒸気が含まれています。空気が冷たいガラス、金属管、外壁の表面を流れると、表面に接する薄い空気層が冷やされます。水分量が同時に減らなければ、温度が下がるにつれて相対湿度は上昇します。局所的な空気が露点まで冷えると、飽和状態になります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "ASHRAE16"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-forms",
+      "text": "第二段階：水蒸気が液体の水になる"
+    },
+    {
+      "type": "paragraph",
+      "text": "表面温度が接触する空気の露点より低い場合、水蒸気は表面で凝結し、小さな水滴や薄い水膜をつくります。冷たい飲み物のカップの外側、冬の窓の室内側、冷水管の外面でよく見られます。壁や屋根の内部層でも起こる可能性があります。ASHRAEは、表面温度が露点を下回ることを、目に見える結露の基本条件としています。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-hidden-condensation-matters",
+      "text": "見えない結露にも影響がある"
+    },
+    {
+      "type": "paragraph",
+      "text": "水蒸気は室内から見える表面だけで凝結するとは限りません。湿った空気が隙間から壁、天井、屋根の構造内に入り、露点より低い材料に触れると、内部に水分がたまる場合があります。室内に水滴がすぐ現れなくても、木材、紙面材、断熱材が長期間湿った状態になることがあります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE",
+        "ASHRAE16"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは、室内カビを管理するうえで、水分源を制御し、湿気や漏水を早期に処理することが重要だと述べています。材料が長期間濡れていると劣化し、カビが生える可能性も高まります。ただし、実際にカビが発生するかは材料、時間、環境条件によって異なります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOLD"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "three-ways-to-reduce-risk",
+      "text": "結露リスクを下げる三つの方向"
+    },
+    {
+      "type": "list",
+      "items": [
+        "水分源を減らす：屋外へ排気する浴室・キッチンの換気扇を使い、乾燥機の湿った排気を室内に出さない。",
+        "冷たい表面の温度を上げる：適切な場所の断熱を改善し、熱橋や冷たい配管に対処する。",
+        "空気の経路を管理する：湿った空気が冷たい構造内へ入り込むのを抑えながら、必要な換気は確保する。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOLD",
+        "DOE_VENT",
+        "EPA_MOISTURE"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "結露と漏水は同時に起きる場合がある",
+      "text": "水滴や湿った跡を見つけたとき、露点との比較は結露条件があるかを確認する助けになります。しかし、配管、屋根、外壁、排水設備の点検に代わるものではありません。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "判断の要点"
+    },
+    {
+      "type": "paragraph",
+      "text": "暖かく湿った空気が冷たい表面に触れると、表面近くの空気が冷えて露点を下回ることがあります。この仕組みを理解すると、窓の水滴、冷たい配管の水滴、建物内部の湿気を同じ物理的な枠組みで考えられます。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "ASHRAE16",
+        "EPA_MOISTURE"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "why-can-a-basement-ceiling-show-condensation",
+    "what-is-the-relationship-between-relative-humidity-and-condensation-risk"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "whb-zh-what-happens-when-warm-moist-air-hits-a-cold-surface",
+  "locale": "ja",
+  "slug": "what-happens-when-warm-moist-air-hits-a-cold-surface",
+  "translation_of": "whb-zh-what-happens-when-warm-moist-air-hits-a-cold-surface",
+  "topic_id": "condensation"
+}
