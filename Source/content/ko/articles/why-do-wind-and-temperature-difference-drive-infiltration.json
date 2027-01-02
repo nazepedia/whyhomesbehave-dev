@@ -1,0 +1,121 @@
+{
+  "robots": "inherit",
+  "seo_title": "바람과 실내외 온도 차이는 왜 틈새 공기 침입을 일으킬까요?｜주택 현상 연구실",
+  "meta_description": "바람과 온도 차이가 자연적인 공기 침입을 어떻게 유발하는지, 기계 설비로 인한 공기 흐름과 무엇이 다른지 설명합니다.",
+  "h1": "바람과 실내외 온도 차이는 왜 공기를 집 안으로 밀어 넣을까요?",
+  "dek": "틈 양쪽에 압력 차이가 있으면 공기가 흐릅니다. 미국 에너지부의 건축과학 교육 페이지는 자연적인 공기 침입의 원인으로 바람과 온도 차이를 들며, 기계 설비로 생기는 흐름과 구분합니다.",
+  "answer_first": "자연적인 공기 침입의 구동 요인으로 미국 에너지부 페이지가 제시하는 것은 바람과 온도 차이입니다. 기계 설비로 인한 공기 흐름은 별개의 유형입니다. 틈 자체가 공기를 밀어내는 것이 아니라 양쪽의 압력이 다를 때 공기가 그 틈을 통해 이동합니다.",
+  "claim_ids": [
+    "WTDI-01",
+    "WTDI-02"
+  ],
+  "source_ids": [
+    "DOE-BSESC-WIND-WASH",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "WTDI-01",
+      "text": "공기는 바람과 온도 차이를 동력으로 하는 자연적인 침입을 통해 집 안으로 들어올 수 있으며, 난방·냉방·환기 같은 기계 설비를 통해서도 들어올 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ],
+      "supports": "건축과학 교육 페이지에 기재된 설명입니다.",
+      "limitations": "신축 주택을 다루는 맥락이며 압력 수치는 제시하지 않습니다. 바람이 없고 온화한 날에도 모든 틈에서 많은 공기가 새어 들어온다는 뜻은 아닙니다."
+    },
+    {
+      "claim_id": "WTDI-02",
+      "text": "공기 누출은 외풍을 일으키고 습도와 냉난방 비용을 높일 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "2006년 안내서가 공기 누출의 영향으로 열거한 내용입니다.",
+      "limitations": "습도가 항상 높아지는 것은 아닙니다. 외부 공기가 건조하면 유입되는 공기의 수분량이 더 적을 수도 있습니다. 안내서는 이 조건을 세분해 설명하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-BSESC-WIND-WASH",
+      "title": "Soffit and Fascia are Installed: Reducing Wind Washing",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Government building science education page",
+      "url": "https://bsesc.energy.gov/energy-basics/soffit-and-fascia-are-installed-reducing-wind-washing",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "자연적인 공기 침입은 바람과 온도 차이로 발생하며 기계 설비에 의한 흐름과 구분된다는 점을 뒷받침합니다.",
+      "limitations": "정량적 설명이 없는 교육 페이지입니다. 주로 신축 주택의 바람 세척 현상을 다룹니다."
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "공기 누출이 외풍을 일으키고 습도와 에너지 비용을 높일 수 있다는 점을 뒷받침합니다.",
+      "limitations": "2006년에 작성된 일반적인 영향 목록입니다. 습도 변화는 유입 공기의 상태에 따라 달라지지만 안내서는 이를 자세히 구분하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "바람이 없고 실내외 온도도 비슷하면 많은 틈에서 공기 움직임이 거의 느껴지지 않습니다. 바람이 불거나 겨울철 실내가 실외보다 뚜렷하게 따뜻해지면 같은 틈으로 공기가 들어오기 시작할 수 있습니다. 틈이 넓어진 것이 아니라 양쪽의 압력이 달라진 것입니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-natural-drivers",
+      "text": "페이지가 지목한 두 가지 자연적 구동 요인"
+    },
+    {
+      "type": "paragraph",
+      "text": "미국 에너지부의 건축과학 교육 페이지는 자연적인 공기 침입이 바람과 온도 차이로 발생하며, 난방·냉방·환기 설비 같은 기계적 방식의 공기 흐름과는 구분된다고 설명합니다. 풍압은 바람을 맞는 면과 바람이 빠져나가는 면에서 다릅니다. 온도 차이는 실내외 공기의 밀도 차이를 만들어 굴뚝 효과와 같은 흐름을 유발합니다. 다만 해당 페이지는 굴뚝 효과의 계산식까지 설명하지 않습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "자연적인 공기 침입을 바람·온도 차이와 기계 설비로 구분하는 설명은 미국 에너지부의 건축과학 교육 페이지에 근거합니다.",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "drafts-are-the-felt-result",
+      "text": "외풍은 몸으로 느끼는 결과 중 하나입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "2006년 안내서는 공기 누출이 외풍을 만들고 습도와 냉난방 비용을 높일 수 있다고 적었습니다. 외풍은 공기가 피부에 닿으면서 느껴집니다. 습도가 높아지는지는 유입되는 공기에 수분이 얼마나 들어 있는지에도 달려 있습니다. 안내서는 습도 상승을 영향 중 하나로 들지만 계절별 차이를 나누어 설명하지는 않습니다. 추가로 유입된 공기를 겨울에는 데우고 여름에는 식혀야 하므로 비용이 늘어날 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "공기 누출로 인한 외풍, 습도 및 에너지 비용의 영향은 미국 에너지부의 2006년 안내서에 기재되어 있습니다.",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "이 글은 주택의 환기 횟수를 추정하지 않습니다",
+      "text": "풍속, 온도 차이, 틈의 면적을 모르면 이 두 자료만으로 공기 유량을 계산할 수 없습니다. 자료가 알려주는 것은 공기 흐름을 일으키는 요인입니다."
+    }
+  ],
+  "related_articles": [
+    "why-does-a-house-feel-drafty-in-winter",
+    "what-is-the-stack-effect-in-a-house",
+    "why-can-many-small-gaps-matter-as-much-as-a-visible-opening"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "WIND-TEMPERATURE-INFILTRATION",
+  "locale": "ko",
+  "slug": "why-do-wind-and-temperature-difference-drive-infiltration",
+  "translation_of": "WIND-TEMPERATURE-INFILTRATION",
+  "topic_id": "heat-airflow"
+}
