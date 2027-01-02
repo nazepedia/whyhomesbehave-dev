@@ -1,0 +1,265 @@
+{
+  "robots": "inherit",
+  "seo_title": "住宅における顕熱と潜熱の違いとは？｜住宅現象研究室",
+  "meta_description": "顕熱は温度を変える熱、潜熱は水分の状態変化に関わる熱です。空調では室温だけでなく湿度を扱うため、両方を考慮します。",
+  "h1": "住宅における顕熱と潜熱はどう違う？",
+  "dek": "顕熱は空気や材料の温度を変えます。潜熱は水が蒸発・凝結するときに移動し、空気の温度計表示を大きく変えずに湿気を増減させる場合があります。",
+  "answer_first": "顕熱は空気や物体の温度を変える熱です。潜熱は水が蒸発したり凝結したりするときに移動する熱で、空気中の水分量に関係します。冷房設備は室温を下げるだけでなく、空気から水分を取り除く場合もあるため、住宅の冷房負荷には両方が含まれます。",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "顕熱は物質の温度を変える熱で、温度計で測定できる温度変化として現れます。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE Fundamentalsは顕熱と潜熱を空調負荷の異なる成分として扱っています。",
+      "limitations": "同じ温度変化でも質量や比熱によって必要な熱量は異なります。"
+    },
+    {
+      "claim_id": "CL02",
+      "text": "潜熱は水分の蒸発や凝結など相変化に伴って移動する熱です。水が蒸発すると周囲から熱を吸収し、凝結すると熱を放出します。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAEとミシガン州立大学の湿り空気・心理計算資料は、蒸発と凝結に伴う潜熱を説明しています。",
+      "limitations": "室内空気の湿度変化を、温度変化だけで推定することはできません。"
+    },
+    {
+      "claim_id": "CL03",
+      "text": "住宅の冷房負荷には、日射や外気温などによる顕熱負荷と、人、調理、シャワー、外気侵入などによる潜熱負荷の両方が含まれます。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAEの空調設計資料は、室内の顕熱・潜熱負荷を分けて評価しています。",
+      "limitations": "個別の負荷割合は住宅、気候、設備、居住行動によって異なります。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "CHAPTER 18. NONRESIDENTIAL COOLING AND HEATING LOAD CALCULATIONS",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch18/F25_Ch18_ip.aspx",
+      "source_type": "professional_technical_reference",
+      "supports": "顕熱と潜熱を空調負荷の異なる成分として定義し、室温と湿度の両方を管理する必要性を説明しています。",
+      "limitations": "専門的な空調設計資料であり、一般住宅の負荷割合を固定値として示していません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "CHAPTER 23S. AIR-COOLING AND DEHUMIDIFYING COILS",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/S24/SI/s24_ch23/s24_ch23_si.aspx",
+      "source_type": "professional_technical_reference",
+      "supports": "冷却コイルが空気を冷やすと同時に水分を凝結させる仕組みや、除湿能力の評価を説明しています。",
+      "limitations": "機器設計の技術資料であり、個別住宅の冷房負荷計算ではありません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Electrical Tech Note — 386: Psychrometrics",
+      "publisher": "Michigan State University, Biosystems & Agricultural Engineering",
+      "url": "https://www.maec.msu.edu/application/files/6716/4555/7411/Tech_Note_386_Psychrometrics.pdf#page=4",
+      "source_type": "professional_technical_reference",
+      "supports": "湿り空気の状態、温度、含湿量、蒸発・凝結に伴う熱の移動を説明しています。",
+      "limitations": "教育用の心理計算資料であり、特定の住宅や空調設備を評価したものではありません。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "顕熱と潜熱は、熱がどのような変化に関わるかを区別する言葉です。顕熱は温度を変え、潜熱は水分の相変化に伴って移動します。住宅の空調では、部屋を冷やすだけでなく、空気中の余分な水分も取り除く必要があるため、両方が重要です。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "顕熱：温度を変える熱"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sensible-heat-temperature",
+      "text": "部屋の空気や壁、家具の温度を上げたり下げたりする熱が顕熱です。温度計の表示に反映されるため、室温を設定温度まで下げる冷房負荷として考えられます。日射、外気温、人体や家電からの発熱などが顕熱負荷に関係します。"
+    },
+    {
+      "type": "paragraph",
+      "text": "潜熱：水分の状態変化に伴う熱"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "水が蒸発するとき、液体から水蒸気になるために周囲から熱を吸収します。反対に、水蒸気が凝結して液体になると熱を放出します。この熱の移動が潜熱です。シャワー、調理、洗濯物の室内干し、外気からの湿気は、室内の潜熱負荷に関係します。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "latent-heat-moisture",
+      "text": "什麼是潛熱？",
+      "caption": "顕熱負荷と潜熱負荷の例",
+      "headers": [
+        "負荷の種類",
+        "主に何が変わるか",
+        "住宅での例"
+      ],
+      "rows": [
+        [
+          "顕熱",
+          "空気や物体の温度",
+          "日射、暖かい外気、人体・家電からの発熱"
+        ],
+        [
+          "潜熱",
+          "空気中の水分量や水の相",
+          "シャワー、調理、室内干し、湿った外気の侵入"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "室温が目標値に達していても、空気中に水分が多く残っていれば蒸し暑く感じる場合があります。これは顕熱負荷が減っても潜熱負荷が残っている状態として理解できます。温度表示だけを見て冷房が十分だと判断できない理由の一つです。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "空調設備は顕熱と潜熱の両方を処理する"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "home-examples",
+      "text": "冷房コイルの表面が空気の露点より低くなると、水蒸気が凝結して排水されます。この過程では空気の温度が下がると同時に、水分も除去されます。設備の能力は室温を下げる能力だけでなく、湿気をどの程度取り除けるかにも左右されます。"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "住宅情境",
+        "主要涉及的負荷",
+        "原因"
+      ],
+      "rows": [
+        [
+          "陽光照進窗戶、屋頂受日照",
+          "顯熱為主",
+          "日射讓室內表面與空氣升溫。"
+        ],
+        [
+          "烹調、淋浴、室內晾衣",
+          "顯熱與潛熱都可能存在",
+          "設備與熱水釋熱，水分蒸發也增加室內含濕量。"
+        ],
+        [
+          "多人在室內活動",
+          "顯熱與潛熱",
+          "人體會向環境釋放熱量與水蒸氣。"
+        ],
+        [
+          "冷氣盤管除濕",
+          "同時移除顯熱與潛熱",
+          "盤管冷卻空氣，也可能使水蒸氣凝結排出。"
+        ]
+      ],
+      "caption": "住宅常見活動與設備涉及的顯熱及潛熱負荷比較"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "住宅の冷房負荷を考えるときは、室温だけでなく水分源、外気の湿度、換気、コイルの除湿能力も合わせて考える必要があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-temperature-is-not-enough",
+      "text": "室温が設定値に達していても、潜熱負荷が大きければ湿度が高く残る場合があります。反対に、除湿が進んでも室温が高ければ快適とは限りません。温度と水分の両方を管理することが重要です。",
+      "title": "顕熱だけを見て冷房の快適性を判断しない"
+    },
+    {
+      "type": "paragraph",
+      "text": "兩個房間即使溫度相同，若相對濕度不同，人體蒸發散熱的條件也可能不同，因此舒適感未必一樣。冷房設備若只快速降低空氣溫度，卻沒有足夠時間或能力移除水分，室內可能仍然潮濕。相反地，在濕度負荷很低時，設備的除濕需求可能比較小。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "ASHRAE 的顯熱／潛熱負荷與盤管資料，以及心理濕圖原理，支持溫度與含濕量需要分開考慮。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-systems-handle-both",
+      "text": "空調系統如何處理兩種負荷？"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷卻盤管會降低空氣溫度；當盤管表面足夠冷、低於進氣空氣的露點時，也會使一部分水蒸氣凝結，從而移除潛熱。設備的顯熱能力與潛熱能力會受到盤管溫度、空氣流量、運轉時間和室內外濕度影響。不同機型與運轉模式並不完全相同。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "ASHRAE 對除濕盤管表面溫度與凝結條件的說明支持此節。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "簡單記憶方式",
+      "text": "顯熱主要回答「溫度變了多少」；潛熱則關乎「水分增加或移除了多少」。住宅冷房常需同時處理兩者。"
+    },
+    {
+      "type": "paragraph",
+      "text": "理解顯熱與潛熱，有助於解釋為什麼室溫已經下降，房間卻仍可能感到潮濕；也能看出冷房設備不只是把空氣降溫，還可能需要透過凝結作用控制室內水氣。實際負荷比例則應依氣候、住宅與使用行為計算，不能用單一比例套用所有家庭。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本文採用 ASHRAE 與大學教材的基本熱力學定義；未提供特定住宅的負荷比例或設備選型建議。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "content_id": "whb-heat-sensible-latent-01",
+  "locale": "ja",
+  "slug": "what-is-the-difference-between-sensible-and-latent-heat-in-a-house",
+  "translation_of": "whb-heat-sensible-latent-01",
+  "topic_id": "heat-airflow"
+}
