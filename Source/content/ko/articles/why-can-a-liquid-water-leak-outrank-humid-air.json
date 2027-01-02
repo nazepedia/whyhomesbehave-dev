@@ -1,0 +1,159 @@
+{
+  "robots": "inherit",
+  "seo_title": "액체 물 누수가 습한 공기보다 더 시급할 수 있는 이유｜주택 현상 연구실",
+  "meta_description": "확장 교육 자료는 즉시 유입되는 빗물 누수를 수증기나 습한 공기보다 우선해서 다룹니다. 그렇다고 실내 습도를 무시해도 된다는 뜻은 아닙니다.",
+  "h1": "액체 물 누수가 습한 공기보다 더 시급할 수 있는 이유는 무엇일까요?",
+  "dek": "습한 공기는 재료 안에 문제가 생길 만큼 축적되는 시간이 필요합니다. 개구부로 빗물이 직접 들어오면 물은 이미 액체 상태이므로 포화 상태가 될 때까지 기다릴 필요 없이 빈 공간으로 유입됩니다.",
+  "answer_first": "Virginia Tech는 빗물과 같은 액체가 개구부를 통해 들어오는 경로를 네 가지 수분 이동 경로 가운데 가장 중요한 경로로 설명합니다. 액체 물은 즉시 빈 공간으로 들어가는 반면 다른 경로는 대개 문제가 뚜렷해지기까지 더 오래 걸리기 때문입니다. 이는 실내 습도가 중요하지 않다는 뜻이 아니라 두 경로의 속도가 다르다는 설명입니다.",
+  "claim_ids": [
+    "LLOH-01",
+    "LLOH-02",
+    "LLOH-03"
+  ],
+  "source_ids": [
+    "VT-EXT-MOISTURE-2020",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "LLOH-01",
+      "text": "대량의 액체 물 누수는 네 가지 수분 이동 경로 중 특히 중요합니다. 액체 물은 건물 내부 빈 공간으로 즉시 들어갈 수 있지만 다른 경로는 일반적으로 뚜렷한 문제를 만들기까지 더 오래 걸리기 때문입니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "교육 자료는 이러한 우선순위의 이유를 명시합니다.",
+      "limitations": "'가장 중요하다'는 표현은 즉시성과 문제가 발생하는 속도에 한정됩니다. 실내 습기가 무해하다거나 모든 얼룩이 빗물 때문이라는 뜻은 아닙니다."
+    },
+    {
+      "claim_id": "LLOH-02",
+      "text": "이 액체 물 유입 경로에는 부실한 플래싱, 불충분한 배수, 창문이나 문과 같은 외피 접합부의 웨더스트립 또는 실링 불량이 포함됩니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "자료는 이를 개구부와 틈이 생기는 원인으로 열거합니다.",
+      "limitations": "수리 절차를 제공하지 않으며 모든 실링이 이미 손상되었다고 말하지 않습니다."
+    },
+    {
+      "claim_id": "LLOH-03",
+      "text": "창문과 문 주변 틈으로 물이 스며드는 것은 습한 공기, 모세관 작용, 확산과 함께 DOE 안내서가 제시하는 수분 유입 경로 중 하나입니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "2006년 안내서는 수분 관리의 첫 단계에서 이러한 분류를 제시합니다.",
+      "limitations": "안내서는 수분이 구조, 건강, 쾌적성에 영향을 줄 수 있다고 언급하지만 진단 기준을 제시하지는 않습니다. 이 글은 건강 관련 결론을 추가하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "액체 빗물이 곧바로 빈 공간으로 들어가기 때문에 중요한 수분 이동 경로로 취급되는 이유를 설명하고 플래싱, 배수, 이음부 실링을 예로 듭니다.",
+      "limitations": "일반적인 비교 자료이지 누수 탐지 방법은 아닙니다. 특정 틈이 수원이라고 단정하는 근거로 사용할 수 없습니다."
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "창문과 문 주변 틈으로 물이 들어오는 것과 습한 공기가 유입되는 것을 서로 다른 경로로 나열합니다.",
+      "limitations": "2006년 일반 소비자 안내서의 분류이며 보수 우선순위나 작업 절차를 제시하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "실내 상대습도가 높다는 사실과 천장에 물 얼룩이 생겼다는 사실을 하나의 원인으로 묶어서는 안 됩니다. 전자는 공기 중 수증기에 관한 현상입니다. 후자는 이미 액체가 된 물이 경로를 따라 들어온 결과일 수 있습니다. 교육 자료가 후자를 더 시급하게 다루는 것은 공기가 포화될 때까지 기다릴 필요가 없기 때문입니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "immediate-versus-slow",
+      "text": "즉시 들어오는 물과 천천히 축적되는 물"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Tech는 대량의 액체 물 이동을 네 가지 경로 가운데 가장 중요한 것으로 설명합니다. 누수는 액체 물이 건물 빈 공간으로 즉시 들어가는 경로이며 다른 방식은 보통 뚜렷한 문제가 생기기까지 더 오랜 시간이 걸립니다. 빗물은 구멍, 균열, 틈을 통해 들어올 수 있습니다. 지붕과 벽이 만나는 곳이나 창 개구부의 플래싱이 부실하거나 배수가 불충분한 경우, 창문과 문 접합부의 웨더스트립 또는 실링 품질이 낮은 경우가 원인이 될 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "'가장 중요하다'고 설명하는 이유는 액체 물이 즉시 들어오기 때문이지 제품 비교 평가가 아닙니다. 이는 Virginia Tech 자료의 설명입니다.",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humid-air-is-still-a-different-path",
+      "text": "습한 공기라는 별도의 경로도 여전히 중요합니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "DOE 안내서는 여러 경로를 같은 부분에서 설명합니다. 물은 창문과 문 주변 틈으로 들어오고, 습한 공기는 벽체 빈 공간, 다락 바닥, 바닥 아래의 구멍을 통해 흐릅니다. 물은 다공성 재료 안에서 모세관 작용으로 이동하며 수증기는 투습성 재료를 확산합니다. 액체 물 누수가 더 빠르다고 해서 수분을 머금은 공기가 다른 계절이나 다른 공간에서 축적되지 않는 것은 아닙니다. 이 순위는 속도의 차이를 말하는 것이지 유일한 경로를 뜻하지 않습니다."
+    },
+    {
+      "type": "table",
+      "caption": "두 종류의 '습기'를 하나의 설명으로 처리하지 마세요",
+      "headers": [
+        "관찰되는 상태",
+        "자료의 분류와 가까운 설명",
+        "여전히 남는 다른 가능성"
+      ],
+      "rows": [
+        [
+          "비가 올 때 나타나고 비가 그치면 줄어드는 물자국",
+          "액체 물이 통과하는 경로가 있을 가능성",
+          "같은 시기에 결로가 생겼을 가능성도 있습니다. 자료는 두 현상을 구별하는 검사법을 제시하지 않습니다."
+        ],
+        [
+          "실내 전체 습도가 높고 차가운 표면에 물막이 있음",
+          "공기 중 수증기가 차가운 표면에 닿은 상태",
+          "별도의 액체 물 누수가 함께 있을 가능성은 남아 있습니다."
+        ],
+        [
+          "벽 안에 오랫동안 남아 있는 원인 불명의 물기",
+          "네 가지 경로 모두 가능성이 있습니다.",
+          "이 글만으로 플래싱 문제인지 확산인지 특정할 수 없습니다."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "비가 올 때 나타나고 비가 그치면 줄어드는 물자국|액체 물이 통과하는 경로가 있을 가능성|같은 시기에 결로가 생겼을 가능성도 있습니다. 자료는 두 현상을 구별하는 검사법을 제시하지 않습니다.",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "실내 전체 습도가 높고 차가운 표면에 물막이 있음|공기 중 수증기가 차가운 표면에 닿은 상태|별도의 액체 물 누수가 함께 있을 가능성은 남아 있습니다.",
+      "text": "벽 안에 오랫동안 남아 있는 원인 불명의 물기|네 가지 경로 모두 가능성이 있습니다.|이 글만으로 플래싱 문제인지 확산인지 특정할 수 없습니다."
+    }
+  ],
+  "related_articles": [
+    "what-are-the-four-paths-moisture-uses-to-enter-a-house",
+    "how-is-condensation-different-from-a-water-leak",
+    "why-do-cold-surfaces-collect-water-first"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "LIQUID-LEAK-OUTRANKS-HUMID-AIR",
+  "locale": "ko",
+  "slug": "why-can-a-liquid-water-leak-outrank-humid-air",
+  "translation_of": "LIQUID-LEAK-OUTRANKS-HUMID-AIR",
+  "topic_id": "moisture"
+}

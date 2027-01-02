@@ -1,0 +1,142 @@
+{
+  "robots": "inherit",
+  "seo_title": "수증기는 왜 더 차가운 쪽으로 이동하는 경향이 있을까요?｜주택 현상 연구실",
+  "meta_description": "수증기는 일반적으로 구조체의 따뜻한 쪽에서 차가운 쪽으로 이동합니다. 다만 계절과 기후에 따라 차가운 쪽은 바뀝니다.",
+  "h1": "수증기는 왜 더 차가운 쪽으로 이동하는 경향이 있을까요?",
+  "dek": "따뜻한 공기는 더 많은 수증기를 포함할 수 있어 차가운 쪽이 농도가 낮은 쪽이 되기 쉽습니다. BSD-106은 수증기가 일반적으로 구조체의 따뜻한 쪽에서 차가운 쪽으로 이동한다고 설명합니다. 어려운 점은 차가운 쪽이 바뀐다는 것입니다.",
+  "answer_first": "일반적으로 수증기는 건축 구조체의 따뜻한 쪽에서 차가운 쪽으로 이동합니다. 이는 BSD-106의 원칙입니다. 같은 자료는 어느 쪽이 차가운 쪽인지 판단하기 어렵기 때문에 기후와 여름·겨울의 차이를 고려해야 한다고 설명합니다.",
+  "claim_ids": [
+    "VTCS-01",
+    "VTCS-02",
+    "VTCS-03"
+  ],
+  "source_ids": [
+    "BSC-BSD-106",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "VTCS-01",
+      "text": "通常，水蒸氣會從建築構造的暖側移向冷側。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106 的一般原則。",
+      "limitations": "「一般而言」不代表每面牆、每個時刻都朝同一方向移動。"
+    },
+    {
+      "claim_id": "VTCS-02",
+      "text": "由於冷側不容易判斷，不同氣候及夏冬季節需要不同策略。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "同一來源對原則的限定。",
+      "limitations": "本文不採用該來源後續列出的氣候構造清單。"
+    },
+    {
+      "claim_id": "VTCS-03",
+      "text": "水蒸氣通常由高濃度處向低濃度處擴散；暖空氣能容納的水蒸氣比冷空氣多。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech 教材同時說明濃度移動方向與溫度對含水容量的影響。",
+      "limitations": "容量差異是一般教學說明，不是特定牆體的蒸氣壓計算。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2027-01-02",
+      "supports": "一般方向暖側至冷側，以及冷側會隨氣候與季節改變。",
+      "limitations": "這是一般原則而非構造圖。來源警告阻隔層誤用風險，但本文不提供拆除步驟。"
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "擴散由高濃度到低濃度；暖空氣能含較多水蒸氣。",
+      "limitations": "未提供蒸氣壓數值。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "수증기 확산에는 바람이나 팬이 필요하지 않습니다. 수증기는 농도가 높은 쪽에서 낮은 쪽으로 이동합니다. 차가운 공기는 기체 상태로 유지할 수 있는 수분이 적으므로 차가운 쪽이 농도가 낮은 쪽이 되기 쉽고, 그 결과 수증기가 차가운 쪽으로 이동하는 것처럼 보입니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "warm-to-cold-is-the-general-rule",
+      "text": "일반 원칙은 따뜻한 쪽에서 차가운 쪽으로"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106은 수증기가 일반적으로 구조체의 따뜻한 쪽에서 차가운 쪽으로 이동한다고 설명합니다. 하지만 벽의 어느 쪽이 차가운지 판단하려면 상황이 복잡해집니다. 같은 자료는 기후마다 다른 대책이 필요하며 여름과 겨울의 차이도 고려해야 한다고 설명합니다. Virginia Tech는 기본적인 농도 원리를 제시하며 수증기는 고농도에서 저농도로 이동하고 따뜻한 공기가 차가운 공기보다 더 많은 수증기를 포함할 수 있다고 설명합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "따뜻한 쪽에서 차가운 쪽으로 이동한다는 원칙은 BSD-106에, 농도와 온도에 따른 수분 보유량 차이는 Virginia Tech 자료에 근거합니다.",
+      "source_ids": [
+        "BSC-BSD-106",
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "이동 방향을 일 년 내내 하나의 화살표로 표시할 수 없는 이유",
+      "headers": [
+        "시기",
+        "더 따뜻한 쪽이 되기 쉬운 곳",
+        "고정해서는 안 되는 가정"
+      ],
+      "rows": [
+        [
+          "난방을 사용하는 겨울",
+          "실내.",
+          "수증기는 일 년 내내 항상 실외로 이동한다."
+        ],
+        [
+          "실내를 냉방하는 고온다습한 여름",
+          "실외가 더 따뜻할 수 있습니다.",
+          "겨울에 사용한 실내측 방습층 위치가 여름에도 그대로 적절하다."
+        ],
+        [
+          "같은 날의 낮과 밤",
+          "일사와 복사로 표면 온도도 달라집니다.",
+          "한 번 만져 보는 것만으로 구조체 상태를 판단할 수 있다."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "이 자료만으로 방습층 위치를 결정할 수 없습니다",
+      "text": "차가운 쪽은 계절에 따라 바뀔 수 있으므로 BSD-106은 추운 지역의 방습 방식을 다른 기후에 무조건 적용하지 말라고 경고합니다. 어느 쪽에 설치할지는 벽체 재료와 기후를 함께 고려해야 합니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-an-interior-vapor-barrier-slow-inward-drying",
+    "why-can-summer-drive-water-vapor-inward",
+    "what-is-the-difference-between-vapor-diffusion-and-air-carried-moisture"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "VAPOR-TOWARD-COLD-SIDE",
+  "locale": "ko",
+  "slug": "why-does-water-vapor-tend-to-move-toward-the-colder-side",
+  "translation_of": "VAPOR-TOWARD-COLD-SIDE",
+  "topic_id": "moisture"
+}

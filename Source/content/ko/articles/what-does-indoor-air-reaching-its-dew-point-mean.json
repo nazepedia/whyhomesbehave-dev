@@ -1,0 +1,146 @@
+{
+  "claim_ids": [
+    "IDPM-01",
+    "IDPM-02",
+    "IDPM-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT-RH",
+    "VT-EXT-MOISTURE-2020",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "IDPM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT-RH"
+      ],
+      "text": "이슬점은 기압이 일정할 때 공기를 냉각해 상대습도가 100%가 되는 온도이며, 더 냉각하면 수증기가 액체가 됩니다.",
+      "supports": "미국 국립기상청의 정의입니다.",
+      "limitations": "페이지의 액체 예시는 안개나 강수이며 실외 체감을 다룹니다. 일정한 기압이라는 조건은 정의의 일부입니다."
+    },
+    {
+      "claim_id": "IDPM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "text": "상대습도가 100%이면 공기는 포화 상태이며 그 온도를 이슬점이라고 합니다. 그 이상으로 남는 수증기는 액체로 응결합니다.",
+      "supports": "자료의 정의는 기상청과 일치하며 따뜻한 공기가 더 많은 수증기를 담을 수 있다는 점도 덧붙입니다.",
+      "limitations": "실내 전용 보정 공식은 제시하지 않습니다."
+    },
+    {
+      "claim_id": "IDPM-03",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "text": "주택에서는 추운 날 창문 안쪽처럼 차가운 표면에서 이 액체가 관찰되는 경우가 많습니다.",
+      "supports": "EPA는 온도가 내려가면 창문 안쪽 등 차가운 표면에 수분이 응결하는 예를 듭니다.",
+      "limitations": "방 전체의 공기가 먼저 이슬점에 도달해야 한다고 말하지는 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT-RH",
+      "title": "Dew Point vs Humidity",
+      "publisher": "National Weather Service",
+      "source_type": "Government weather explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "일정한 기압에서의 이슬점 정의와 해당 온도 아래로 더 내려가면 수증기가 액체가 된다는 점을 뒷받침합니다.",
+      "limitations": "실외 설명입니다. 안개, 강수, 여름철 쾌적 범위를 실내 현상의 명칭이나 목표값으로 그대로 사용할 수 없습니다."
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "포화, 이슬점, 남는 수증기의 응결에 관한 주택 관련 교육 자료의 설명입니다.",
+      "limitations": "수치 표는 없습니다."
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "차가운 표면, 특히 창문이 주택에서 눈에 보이는 결로 위치가 된다는 점을 뒷받침합니다.",
+      "limitations": "하나의 예시이지 유일한 결로 위치라는 뜻은 아닙니다."
+    }
+  ],
+  "related_articles": [
+    "why-an-outdoor-dew-point-chart-is-not-an-indoor-target",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-can-cooling-air-push-water-vapor-into-liquid"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "INDOOR-DEW-POINT-MEANING",
+  "slug": "what-does-indoor-air-reaching-its-dew-point-mean",
+  "translation_of": "INDOOR-DEW-POINT-MEANING",
+  "topic_id": "condensation",
+  "robots": "inherit",
+  "locale": "ko",
+  "seo_title": "실내 공기가 이슬점에 도달한다는 것은 무슨 뜻일까요?｜주택 현상 연구실",
+  "meta_description": "이슬점의 정의를 통해 실내 공기의 포화 상태를 설명하고, 방 전체에 안개가 생기는 대신 차가운 표면에 먼저 물방울이 나타나는 이유를 살펴봅니다.",
+  "h1": "실내 공기가 이슬점에 도달한다는 것은 무슨 뜻인가요?",
+  "dek": "이슬점은 온도입니다. 기압이 일정할 때 공기가 이 온도까지 식으면 상대습도는 100%가 됩니다. 더 식으면 남는 수증기는 액체가 됩니다.",
+  "answer_first": "이슬점에 도달했다는 것은 해당 기압에서 그 공기 덩어리가 포화되었다는 뜻입니다. 미국 국립기상청의 정의에 따르면 더 냉각하면 수증기는 액체 형태로 공기에서 빠져나옵니다. 실내에서는 그 액체가 보통 이미 이슬점까지 차가워진 표면에 나타나며, 방 전체가 갑자기 안개로 변하는 것은 아닙니다.",
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "'이슬점에 도달한다'는 것은 습도계가 고장 났다거나 공기가 갑자기 물을 만들어 낸다는 뜻이 아닙니다. 온도 조건을 말합니다. 공기 덩어리가 그 온도까지 식으면 포화 상태가 됩니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-temperature-at-constant-pressure",
+      "text": "일정한 기압에서 정해지는 온도입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "미국 국립기상청에 따르면 이슬점은 기압이 일정할 때 공기를 냉각해 상대습도가 100%가 되는 온도입니다. 이 지점에 도달하면 공기는 더 많은 수분을 기체 상태로 유지할 수 없습니다. 더 식으면 수증기는 액체로 나타납니다. Virginia Tech의 주택 관련 설명도 상대습도 100%를 포화라고 하며 그 온도를 이슬점이라고 부릅니다."
+    },
+    {
+      "type": "source_note",
+      "text": "정의는 미국 국립기상청과 Virginia Tech 자료에 나와 있습니다. 기상청은 실외에서 액체로 나타나는 예로 안개와 강수를 듭니다.",
+      "source_ids": [
+        "NWS-DEWPOINT-RH",
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-room-rarely-does-this-all-at-once",
+      "text": "방 전체가 동시에 이슬점에 도달하는 경우는 드뭅니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA가 주택의 예로 드는 것은 차가운 표면입니다. 온도가 내려가면 창문 안쪽에 수분이 응결합니다. 유리는 방 한가운데의 공기보다 훨씬 차가울 수 있습니다. 따라서 주택에서 '실내 공기가 이슬점에 도달한다'고 말할 때는 어느 위치의 공기인지, 어떤 표면에 접해 있는지를 함께 생각해야 합니다. 방 중앙의 습도계가 50%를 표시하더라도 이 질문에 답해 주지는 않습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "차가운 표면, 특히 창문은 주택에서 눈에 보이는 결로 위치입니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "기상 페이지의 쾌적 범위를 거실에 그대로 적용하지 마세요",
+      "text": "해당 페이지의 이슬점 55, 65 등의 범위는 여름철 실외 체감에 관한 것입니다. 정의는 적용할 수 있지만 수치 범위는 적용할 수 없습니다. 다른 글에서 그 도표를 실내 목표로 사용할 수 없는 이유를 설명합니다."
+    }
+  ]
+}

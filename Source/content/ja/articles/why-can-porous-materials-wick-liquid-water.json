@@ -1,0 +1,160 @@
+{
+  "robots": "inherit",
+  "seo_title": "多孔質材料が液体の水を吸い上げるのはなぜ？｜住宅現象研究室",
+  "meta_description": "毛細作用によって、液体の水はコンクリート、外壁材の継ぎ目、基礎などを移動します。水蒸気になる必要はなく、上向きに進むこともあります。",
+  "h1": "多孔質材料が液体の水を吸い込むのはなぜでしょうか？",
+  "dek": "小さな孔がつながると、連続した細い通路のようになります。水は表面張力によってその中を移動し、上向きに進む場合もあります。コンクリートスラブ、重なった外壁材、基礎壁などがその例です。",
+  "answer_first": "毛細作用とは、液体の水が多孔質材料や細い隙間に吸い込まれて移動する現象です。水蒸気に変わる必要はありません。教材の例には、外壁材の重なり部、コンクリートスラブの孔、床下から基礎壁や壁の骨組みを通って上へ移動する経路があります。条件がそろえば、水は上向きにも移動します。",
+  "claim_ids": [
+    "PMWK-01",
+    "PMWK-02",
+    "PMWK-03"
+  ],
+  "source_ids": [
+    "VT-EXT-MOISTURE-2020",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "PMWK-01",
+      "text": "毛細作用とは、水（通常は雨水または地下水）が多孔質材料や細い隙間に吸い込まれて移動することです。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Techはこのように定義し、大量の液体水の移動、空気の侵入、水蒸気拡散と区別して説明しています。",
+      "limitations": "この定義は、特定のコンクリートや木材の吸水率を示すものではありません。"
+    },
+    {
+      "claim_id": "PMWK-02",
+      "text": "一般的な経路には、外壁材の重なり部分への水の浸入、コンクリートスラブの孔やひび割れを通じた上向きの吸水、床下空間から基礎壁や壁の骨組みを通って屋根裏へ移動する水があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "教材はこれらを具体例として挙げています。",
+      "limitations": "例は発生率を示すものではなく、特定の壁の骨組みが濡れていると判定するものでもありません。教材が述べる毛細作用を遮断する方法は施工段階の説明であり、この記事では改修手順として扱いません。"
+    },
+    {
+      "claim_id": "PMWK-03",
+      "text": "条件がそろえば、水は建物表面の隙間を上向きに移動できます。DOEの冊子も、コンクリートスラブや重なった外壁材の小さな隙間を通じた吸水を説明しています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020",
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "Virginia Techは流量、表面張力、空気の動きなどによって水が重力に逆らって移動することを説明し、DOEはコンクリートや外壁材の継ぎ目を例に挙げています。",
+      "limitations": "いずれも一般的な説明であり、特定の隙間で水がどれほどの高さまで上がるかは計算していません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "毛細作用の定義、上向きに移動する条件、外壁材、コンクリートスラブ、基礎、壁の骨組みに関する例を説明しています。",
+      "limitations": "一般的な事実説明です。施工時の孔の封止、隙間の拡大、スラブ下への防湿材の設置は、この記事で推奨する作業手順ではありません。"
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "コンクリートスラブのような多孔質材料や、重なった外壁材の小さな隙間を水が吸い上がる例を示しています。",
+      "limitations": "2006年の冊子にある簡潔な例であり、材料ごとの数値や性能パラメータは示していません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "材料に目立つ穴がなくても、水を濡れた側から反対側へ運ぶことがあります。孔が十分に細かく、互いにつながっていれば、液体の水は孔の中へ吸い込まれて移動します。これは空気中の水蒸気が拡散する現象とは異なります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-capillary-action-is",
+      "text": "毛細作用とは、液体の水が細い隙間を通って移動すること"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Techは毛細作用を、水（通常は雨水や地下水）が多孔質材料の中、または細いひび割れの間に吸い込まれて移動する現象と定義しています。これは四つの水分移動経路の一つで、空気が露点に達することを前提とせず、すでに液体になっている水を扱います。"
+    },
+    {
+      "type": "source_note",
+      "text": "この定義はVirginia Techの2020年の水分に関する解説に記載されています。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "it-can-move-up",
+      "text": "上向きの移動にポンプは必要ない"
+    },
+    {
+      "type": "paragraph",
+      "text": "同じ教材は「水はいつも低い方へ流れるのではないか」と問い、それを否定しています。流量、表面張力、空気の動きなどの条件がそろえば、水は水平または垂直の隙間に入り、上向きを含む任意の方向へ移動できます。具体例には、重なった外壁材の間に入る水、コンクリートスラブの孔やひび割れを通って上へ吸い上げられる水、床下空間から基礎壁や壁の骨組みを通って屋根裏へ移動する水があります。DOEの冊子も、コンクリートのような多孔質材料や外壁材の重なり部分の小さな隙間で吸水が起きると説明しています。"
+    },
+    {
+      "type": "table",
+      "caption": "毛細作用の例と、それだけでは証明できないこと",
+      "headers": [
+        "教材にある例",
+        "説明される仕組み",
+        "そこから直接結論できないこと"
+      ],
+      "rows": [
+        [
+          "コンクリートスラブの孔",
+          "地下水や雨水が上向きに吸い上げられることがあります。",
+          "そのスラブの含水率。"
+        ],
+        [
+          "外壁材の重なり部分の隙間",
+          "大きな穴がなくても細い隙間から水が吸い込まれることがあります。",
+          "特定の外壁材に欠陥があるという判定。"
+        ],
+        [
+          "基礎壁と壁の骨組み",
+          "床下の水が材料に沿って上へ移動し、屋根裏に達する例が教材にあります。",
+          "自宅の屋根裏の水染みがこの経路によるという結論。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "コンクリートスラブの孔|地下水や雨水が上向きに吸い上げられることがあります。|そのスラブの含水率。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020",
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "この仕組みだけでは上昇する高さは分かりません",
+      "text": "外壁材の重なり部分の隙間|大きな穴がなくても細い隙間から水が吸い込まれることがあります。|特定の外壁材に欠陥があるという判定。"
+    }
+  ],
+  "related_articles": [
+    "why-can-water-vapor-come-up-through-a-concrete-slab",
+    "what-are-the-four-paths-moisture-uses-to-enter-a-house",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "POROUS-MATERIALS-WICK",
+  "locale": "ja",
+  "slug": "why-can-porous-materials-wick-liquid-water",
+  "translation_of": "POROUS-MATERIALS-WICK",
+  "topic_id": "moisture"
+}

@@ -1,0 +1,133 @@
+{
+  "robots": "inherit",
+  "seo_title": "욕실이나 건조기 배기가 다락으로 들어가면 문제가 되는 이유｜주택 현상 연구실",
+  "meta_description": "욕실, 주방, 건조기에서 나오는 따뜻하고 습한 공기가 다락으로 들어가면 건물 내구성에 문제가 생길 수 있습니다. 배기는 실외로 배출해야 합니다.",
+  "h1": "욕실이나 건조기 공기가 다락으로 들어가면 왜 문제가 될까요?",
+  "dek": "욕실과 건조기에서 나오는 공기는 따뜻하고 수분을 포함합니다. DOE의 내구성 있는 다락 안내서는 이러한 공기가 다락의 내구성을 위협하며 다락으로 직접 배기하는 것을 주요 수분원으로 설명합니다.",
+  "answer_first": "주방, 욕실, 건조기에서 나오는 따뜻하고 습한 공기가 다락으로 들어가면 실내보다 온도가 낮기 쉬운 공간으로 수분을 운반합니다. DOE 안내서는 이것이 다락의 내구성을 위협하며 다락으로 배기하는 것은 주요 수분원이자 부적절한 방식이라고 설명합니다.",
+  "claim_ids": [
+    "BDAA-01",
+    "BDAA-02",
+    "BDAA-03"
+  ],
+  "source_ids": [
+    "DOE-DURABLE-ATTICS",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "BDAA-01",
+      "text": "廚房、浴室及烘衣機排出的暖濕空氣會威脅閣樓耐久性；許多住宅的天花板與閣樓之間氣密不足。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ],
+      "supports": "DOE 指南中關於氣密的說明。",
+      "limitations": "「威脅耐久」是一般性陳述，不代表某個屋頂已經受損。"
+    },
+    {
+      "claim_id": "BDAA-02",
+      "text": "將居住空間排風排入閣樓，被指南稱為主要水分來源及不良做法，可能造成閣樓黴菌與潮濕問題，也可能違反當地建築規範。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ],
+      "supports": "DOE 指南中「排至室外」段落。",
+      "limitations": "可能違反法規是指南提醒。本文不解釋特定地區法規，也不判定個別管路終點。"
+    },
+    {
+      "claim_id": "BDAA-03",
+      "text": "浴室、廚房排風及烘衣機應排至室外，而不是閣樓。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 住宅水分管理清單中的排氣終點要求。",
+      "limitations": "未提供管路改造方法。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-DURABLE-ATTICS",
+      "title": "Consumer Guide to Durable Attics (DOE/EE-2466)",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guide",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Durable%20Attics_081221.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "暖濕空氣會威脅閣樓；排入閣樓的廚房、浴室及烘衣排風是主要水分來源。",
+      "limitations": "消費者指南。提及黴菌與法規，但不是法規彙編或健康建議。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-in-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "廚房、浴室排風及烘衣機應排至室外，而非閣樓。",
+      "limitations": "一般原則，未提供風量或管路設計。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "욕실 환풍기 덕트가 다락에서 끝나더라도 팬은 작동하고 욕실은 일시적으로 건조해질 수 있습니다. 그러나 수분은 건물 밖으로 나가지 않고 천장 위로 이동했을 뿐입니다. 난방철 다락은 실내보다 차가운 경우가 많아 따뜻하고 습한 공기가 차가운 지붕면과 접촉하기 쉽습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-guide-names-the-source",
+      "text": "안내서가 지목하는 세 가지 공기 배출원"
+    },
+    {
+      "type": "paragraph",
+      "text": "DOE의 내구성 있는 다락 안내서는 주방, 욕실, 건조기에서 나오는 따뜻하고 습한 공기가 다락의 내구성을 위협하며 많은 주택에서 천장과 다락 사이의 기밀성이 부족하다고 설명합니다. 또한 배기를 다락으로 내보내는 것은 주요 수분원이자 부적절한 방식이며 곰팡이와 습기 문제를 일으키고 지역 건축 규정에 위반될 수도 있다고 명시합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "따뜻하고 습한 공기와 다락으로 배출되는 배기에 관한 내용은 미국 에너지부의 내구성 있는 다락 안내서에 나와 있습니다.",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-destination-is-the-whole-point",
+      "text": "핵심은 배기가 도달하는 곳입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 같은 문제를 간단한 원칙으로 설명합니다. 욕실과 주방의 배기는 다락이 아니라 실외로 내보내야 하며 건조기도 실외로 배기해야 합니다. 즉 '환풍기가 설치되어 있다'는 것과 '수분이 집 밖으로 나간다'는 것은 같은 뜻이 아닙니다. 덕트가 보이지 않는 곳에서 다락으로 연결되어 있을 수도 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "욕실·주방 환풍기와 건조기의 배기구가 실외로 연결되어야 한다는 내용은 EPA의 주택 수분 관리 안내에 나와 있습니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "이 글만으로 다락의 손상을 판단하지 마세요",
+      "text": "안내서는 젖은 단열재, 목재 변형, 물 얼룩을 수분 유입의 징후로 제시하지만 이러한 징후가 욕실 배기만의 원인은 아닙니다. 이 글은 특정 다락의 상태를 단정하지 않습니다."
+    }
+  ],
+  "related_articles": [
+    "why-should-a-clothes-dryer-vent-outdoors",
+    "why-must-bath-and-kitchen-fans-not-dump-air-into-the-attic",
+    "how-can-air-leaks-carry-moisture-into-an-attic"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "content_id": "BATH-DRYER-AIR-IN-ATTIC",
+  "locale": "ko",
+  "slug": "why-is-bathroom-or-dryer-air-a-problem-in-an-attic",
+  "translation_of": "BATH-DRYER-AIR-IN-ATTIC",
+  "topic_id": "moisture"
+}

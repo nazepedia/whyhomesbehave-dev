@@ -1,0 +1,259 @@
+{
+  "content_id": "why-can-a-basement-floor-feel-cold-and-damp",
+  "locale": "ja",
+  "slug": "why-can-a-basement-floor-feel-cold-and-damp",
+  "translation_of": "why-can-a-basement-floor-feel-cold-and-damp",
+  "topic_id": "moisture",
+  "seo_title": "地下室の床が冷たく湿って感じられるのはなぜ？｜住宅現象研究室",
+  "meta_description": "地下室のコンクリート床は地面に接しているため冷たくなることがあります。湿り気は毛細吸水、地下水、冷たい表面での結露など別の原因から生じる可能性があります。",
+  "h1": "地下室の床が冷たく、湿って感じられるのはなぜでしょうか？",
+  "dek": "床が冷たいのは、コンクリートが地面に接していて断熱が不足していることと関係する場合があります。湿り気は地下水、毛細作用、または冷たい表面に触れた湿った空気の結露による可能性があります。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "地下室のコンクリート床は地面に接しており、十分な断熱がなければ表面温度が室内空気より低くなり、足で冷たく感じることがあります。",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Insulating Existing Slabs」は、断熱されていないスラブでは特に寒冷地で熱損失が生じ、既存スラブの上に断熱材と床下地を設けると快適性が改善すると説明しています。",
+      "limitations": "このページは個別住宅を調査または測定していません。結果は建物の構造、材料、気候、設備、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "床が目に見えて、または触れて湿っている場合、地下水がコンクリートの毛細孔を通って移動している可能性も、湿った空気が冷たい床面に触れて結露している可能性もあります。両者は異なる現象です。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "「Moisture in basements: causes and solutions」と「Building Science Introduction — Moisture Flow」は、地下室の水分源と水分移動の仕組みを説明しています。",
+      "limitations": "この資料は個別住宅の調査や測定ではありません。実際の状況は建物の構造、材料、気候、設備、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "夏に暖かく湿った屋外の空気を冷たい地下室へ入れると、壁や床の表面で水蒸気が凝結することがあります。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ミネソタ大学の資料は、夏に暖かく湿った外気が冷たい地下室の壁や床に触れると結露すると説明しています。",
+      "limitations": "同資料は個別住宅の測定結果を示していません。"
+    },
+    {
+      "claim_id": "C04",
+      "text": "床が冷たい、または湿って感じられるというだけで、地下室に地下水の浸入があるとは断定できません。水たまり、湿りの範囲、季節による変化、屋外の排水状況も確認する必要があります。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "地下室の水分には雨水・地下水、室内の水分源、湿った外気の結露など複数の原因があると資料は説明しています。",
+      "limitations": "これらは観察の手掛かりであり、現場調査の代わりにはなりません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Moisture in basements: causes and solutions",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
+      "supports": "地下室の湿気が雨水や地下水、室内活動、湿った屋外空気から生じる可能性を説明し、コンクリートの毛細吸水と夏季の冷たい表面での結露について解説しています。",
+      "limitations": "内容は主にミネソタ州の住宅環境を背景としています。他地域の住宅で、症状だけから実際の水の経路を断定することはできません。",
+      "accessed_at": "2027-01-02",
+      "source_type": "university",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Insulating Existing Slabs",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/insulating-existing-slabs",
+      "supports": "断熱されていない床スラブは寒冷地で熱損失を生じさせ、適切な断熱と床システムを追加すると快適性が改善する可能性があると説明しています。",
+      "limitations": "床スラブの断熱概念を扱うページであり、すべての地下室に共通する施工詳細は示していません。実施前に床の乾燥状態と構造を確認する必要があります。",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "液体水の流れ、毛細作用、空気による水分移動、水蒸気拡散を区別して説明しています。",
+      "limitations": "一般的な建築物理の説明であり、ひび割れ、排水、防水層の現場調査に代わるものではありません。",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "地下室の床は、上階の床より地面の温度に近いことがよくあります。室内の空気が暖かくなっても、コンクリート表面は冷たいままの場合があります。その表面に足が触れると熱が床へ速く移動し、冷たく感じます。床に湿気もあると、冷たさと湿り気が一つの感覚に重なります。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "DOEの床スラブ断熱資料は、断熱されていないスラブが寒冷地で室内の快適性に影響する可能性を指摘しています。表面温度は個々の住宅の条件に応じて判断する必要があります。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-does-not-have-one-cause",
+      "text": "冷たい床が必ずしも漏水を意味するわけではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "地下室に水分が現れる経路は一つではありません。液体の水はひび割れや継ぎ目から入ることがあります。毛細作用ではコンクリートやれんがの細孔に沿って水が移動します。また、空気中の水蒸気が露点より低い冷たい表面に触れ、液体の水に変わることもあります。これらが同時に起きる場合もありますが、対処方法は同じではありません。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "ミネソタ大学とDOE Building Americaの資料は、地下室でよく見られる水分源と四つの水分移動の仕組みをそれぞれ説明しています。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "seasonal-condensation",
+      "text": "季節によって床面の水分状態が変わる"
+    },
+    {
+      "type": "paragraph",
+      "text": "暖かく湿度の高い季節には、屋外の空気が地下室へ入った後、まだ冷たいコンクリートの床や壁に触れて結露することがあります。一方、地面から水分が継続的に上がってくる場合は、窓を閉めるだけでは解決しないことがあります。",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "出典は、夏の湿った屋外空気が地下室の冷たい表面で結露する可能性を説明しています。同じ資料は地下水、室内の水分、毛細作用など別の原因も挙げています。",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-observe",
+      "text": "どのような手掛かりを観察できるか"
+    },
+    {
+      "type": "list",
+      "items": [
+        "湿り気が壁の下端、ひび割れ、配管の貫通部付近に集中しているか。",
+        "雨の後や地下水位が上がったときに、水たまりや水跡が増えるか。",
+        "湿り気が蒸し暑い季節、窓を開けた後、または空調運転中だけに現れるか。",
+        "白い塩の析出、床材の剥がれ、カーペットのにおい、木材の変色がないか。"
+      ],
+      "claim_ids": [
+        "C02",
+        "C04"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "こうした手掛かりは水分源を区別する助けになりますが、漏水や構造上の問題を単独で診断するものではありません。",
+      "claim_ids": [
+        "C02",
+        "C04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "水たまりが続く、壁から明らかに水がしみ出す、材料の劣化が続く場合は、冷たい表面だけの問題ではない可能性があります。水源と排水状態を確認し、必要に応じて建築の専門家に評価を依頼してください。",
+      "claim_ids": [
+        "C04"
+      ],
+      "title": "注意点"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "ここでの注意は観察と評価の原則です。実際の浸水原因は現場の状態に基づいて判断する必要があります。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "要点"
+    },
+    {
+      "type": "paragraph",
+      "text": "地下室の床が冷たく湿って感じられるのは、低温による快適性の問題かもしれませんし、毛細吸水、地下水、表面結露が関係している可能性もあります。まず水分がどこから来るかを見分けてから、断熱、排水、室内水分の低減、換気の調整を検討するほうが、感覚だけで除湿機を強めたり窓を開けたりするより確実です。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "出典はここで述べた建築物理の一般原則を支持しています。実際の結果は材料、構造、気候、使用条件によって異なります。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-vapor-diffusion-through-concrete",
+    "why-can-a-wet-basement-wall-dry-slowly",
+    "how-does-relative-humidity-change-with-temperature"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

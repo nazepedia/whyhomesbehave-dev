@@ -1,0 +1,165 @@
+{
+  "robots": "inherit",
+  "seo_title": "창문 바깥쪽에 결로가 생기는 이유｜주택 현상 연구실",
+  "meta_description": "실외 공기가 이슬점까지 차가워진 유리에 닿으면 이슬이 맺힙니다. 바깥쪽 물방울은 창문의 성능 등급도, 실내 습도 측정값도 아닙니다.",
+  "h1": "창문 바깥쪽에 결로가 생기는 이유는 무엇일까요?",
+  "dek": "바깥 유리 표면의 이슬은 실외 공기가 차가운 유리에 닿아 생깁니다. 이는 창문의 성능이 높다는 증거도, 실내 습도를 측정한 결과도 아닙니다.",
+  "answer_first": "미국 국립기상청은 이슬점을 공기가 포화되어 액체가 생기는 온도로 정의합니다. 밤이나 맑은 하늘 아래에서 유리가 식어 바깥 표면 온도가 실외 공기의 이슬점과 같아지거나 더 낮아질 수 있습니다. 그 표면의 물방울은 자동차나 풀잎에 맺히는 이슬과 같은 현상입니다. 기상청 페이지는 실외 공기를 다룹니다. 바깥쪽 물방울은 실내 습도의 증거가 아니며 창문의 '성능'을 나타내지도 않습니다.",
+  "claim_ids": [
+    "EXT-01",
+    "EXT-02",
+    "EXT-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT"
+  ],
+  "claims": [
+    {
+      "claim_id": "EXT-01",
+      "text": "실외 공기가 이슬점까지 냉각된 표면에 닿으면 액체 상태의 물이 생길 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "이것이 이슬점의 정의입니다.",
+      "limitations": "해당 페이지는 창문을 언급하지 않습니다. 유리에 적용하는 것은 정의를 적용한 설명이지 제품 시험이 아닙니다."
+    },
+    {
+      "claim_id": "EXT-02",
+      "text": "유리 바깥쪽에 맺힌 이슬은 실내 습도를 신뢰성 있게 알려주지 않습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "응결한 수증기는 바깥 표면에 접해 있는 실외 공기에서 왔기 때문입니다.",
+      "limitations": "바람, 그늘, 방충망은 유리가 얼마나 차가워지는지 바꿀 수 있지만 해당 페이지는 이를 수치화하지 않습니다."
+    },
+    {
+      "claim_id": "EXT-03",
+      "text": "바깥쪽 결로는 창문의 성능이 높다는 것을 증명하지 않습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "출처가 제공하는 것은 온도 정의이지 유리의 성능 평가 방법이 아닙니다.",
+      "limitations": "고성능 창문도 결로가 생길 수 있습니다. 이슬만으로 성능을 증명할 수 없습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "미국 국립기상청은 이슬점을 일정한 기압에서 공기를 냉각해 상대습도가 100%가 되는 온도로 정의합니다. 이슬점이 높을수록 공기 중 수증기가 많습니다. 페이지의 예는 기온 30°F·이슬점 30°F일 때 상대습도 100%, 기온 80°F·이슬점 60°F일 때 상대습도 50%이며 후자가 이슬점이 높아 더 후텁지근하게 느껴집니다.",
+      "limitations": "해당 페이지는 실외 체감을 다룹니다. 정의는 실내 공기에도 적용되지만 주택 점검 안내서는 아니며 예시 수치도 실내 목표값이 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "outdoor-dew",
+      "text": "이것은 이슬입니다. 풀잎이 아니라 유리에 맺혔을 뿐입니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "이슬점은 창문만의 특성이 아니라 공기의 특성입니다. 실외 공기가 조금만 더 식거나 이미 포화 상태에 가까우면, 그 온도까지 차가워진 표면에는 물이 맺힙니다. 유리는 맑은 밤하늘을 향해 열을 복사해 식을 수 있으므로 오후에는 춥지 않았더라도 이슬이 맺히는 표면이 될 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 정의를 적용하는 데 실내 측정은 필요하지 않습니다.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "which-face",
+      "text": "젖은 면을 보면 어느 쪽 공기가 수분을 제공했는지 알 수 있습니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "바깥 면의 물방울은 실외 공기에서 옵니다. 안쪽 면의 물방울은 실내 공기에서 옵니다. 두 장의 유리 사이에 물이 있다면 둘 중 어느 쪽도 아닙니다. 이 이슬점 페이지는 밀폐 공간의 고장을 설명하지 않습니다. 바깥 물방울을 닦아도 그 물은 실내에 있던 것이 아니므로 실내 습도는 바뀌지 않습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-rating",
+      "text": "이 현상은 창문 성능을 평가하지 않습니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "바깥 유리는 단지 더 차갑다는 이유만으로 이슬을 더 많이 모을 수 있습니다. 사람들은 바깥쪽 결로가 많으면 창문 성능이 더 좋다는 증거로 여기기도 합니다. 그러나 기상청 페이지에는 그런 등급이나 U값, 유리 제품 비교가 없습니다. 유리가 차가운 것은 맑은 하늘 때문일 수도 있습니다. 바깥 이슬을 성능 인증서처럼 취급하는 것은 출처에 없는 시험을 만들어 내는 일입니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "numbers",
+      "text": "페이지의 예시 숫자를 다른 용도로 사용하지 마세요"
+    },
+    {
+      "type": "paragraph",
+      "text": "해당 페이지는 화씨 30도·이슬점 30도와 화씨 80도·이슬점 60도를 비교하며, 이슬점이 더 높은 후자가 더 후텁지근하게 느껴진다고 설명합니다. 이는 실외 체감 사례입니다. 실내 목표값도 아니고 특정 창문에 새벽에 얼마나 물이 맺힐지 예측하는 값도 아닙니다."
+    },
+    {
+      "type": "table",
+      "caption": "물이 맺힌 면은 어디인가",
+      "headers": [
+        "표면",
+        "수증기를 제공한 공기",
+        "실내에 대해 알 수 있는 점"
+      ],
+      "rows": [
+        [
+          "유리 바깥쪽",
+          "이슬점에 도달한 실외 공기",
+          "실내 수치는 측정되지 않았습니다."
+        ],
+        [
+          "유리 안쪽",
+          "이슬점에 도달한 실내 공기",
+          "실내 공기가 충분히 습할 수 있습니다."
+        ],
+        [
+          "두 장의 유리 사이",
+          "실내도 실외도 아니며 이 이슬점 설명의 범위 밖",
+          "밀폐부 문제이지만 이 페이지는 답하지 않습니다."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "실내 습도를 조정하기 전에 어느 면이 젖었는지 확인하세요.",
+        "바깥쪽 이슬을 창문의 성능 증명으로 보지 마세요.",
+        "기상청의 예시 온도를 실내 설정값으로 사용하지 마세요.",
+        "두 장의 유리 사이의 물과 바깥쪽 이슬은 서로 다른 문제입니다."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "바깥쪽 결로는 효율성 상장이 아닙니다",
+      "text": "기상청의 이슬점 페이지는 실외 결로가 고성능 유리를 증명한다고 말하지 않습니다. 차가운 표면이 이슬을 모을 수 있다는 설명일 뿐입니다."
+    }
+  ],
+  "related_articles": [
+    "why-do-windows-get-condensation-on-the-inside",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-can-windows-be-wet-when-the-room-feels-dry"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "EXTERIOR-WINDOW-CONDENSATION",
+  "locale": "ko",
+  "slug": "why-can-the-outside-of-a-window-get-condensation",
+  "translation_of": "EXTERIOR-WINDOW-CONDENSATION",
+  "topic_id": "condensation"
+}

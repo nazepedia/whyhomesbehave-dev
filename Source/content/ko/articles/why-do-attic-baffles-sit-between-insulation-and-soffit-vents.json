@@ -1,0 +1,122 @@
+{
+  "claim_ids": [
+    "ABSV-01",
+    "ABSV-02"
+  ],
+  "source_ids": [
+    "DOE-DURABLE-ATTICS",
+    "DOE-BSESC-WIND-WASH"
+  ],
+  "claims": [
+    {
+      "claim_id": "ABSV-01",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ],
+      "text": "배플은 처마 밑 흡기구로 들어온 공기와 물이 빠져나갈 수 있게 하며, 젖거나 더러워질 수 있는 처마 끝에서 단열재를 떨어뜨려 둡니다.",
+      "supports": "안내서에 있는 용마루 배플 및 서까래 환기판 설명입니다.",
+      "limitations": "안내서의 설치 설명은 일반적인 내용이며 특정 지붕 구조의 상세 시공도가 아닙니다. 부적절한 환기로 수분이 쌓이고 단열재와 목재가 손상될 수 있다는 내용은 같은 페이지의 위험 설명이지 개별 주택 진단은 아닙니다."
+    },
+    {
+      "claim_id": "ABSV-02",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ],
+      "text": "바람 세척은 처마 밑 환기가 있는 다락과 냉난방 공간이 비냉난방 공간에 인접한 곳에서 발생할 수 있습니다.",
+      "supports": "미국 에너지부 건축과학 교육 페이지에서 바람 세척이 발생하는 위치를 설명한 부분입니다.",
+      "limitations": "해당 페이지는 신축 주택을 대상으로 하며 모든 처마에 같은 종류의 배플을 추가하라고 요구하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-DURABLE-ATTICS",
+      "title": "Consumer Guide to Durable Attics (DOE/EE-2466)",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guide",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Durable%20Attics_081221.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "배플의 위치와 두 가지 역할, 즉 처마 흡기가 빠져나갈 수 있게 하고 단열재를 처마 끝에서 떨어뜨리는 점을 뒷받침합니다.",
+      "limitations": "소비자 안내서의 일반적인 설명이며 제품 설치 설명서는 아닙니다."
+    },
+    {
+      "source_id": "DOE-BSESC-WIND-WASH",
+      "title": "Soffit and Fascia are Installed: Reducing Wind Washing",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Government building science education page",
+      "url": "https://bsesc.energy.gov/energy-basics/soffit-and-fascia-are-installed-reducing-wind-washing",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "바람 세척이 처마 밑 환기가 있는 다락에서 발생할 수 있다는 점을 뒷받침합니다.",
+      "limitations": "신축 주택을 위한 교육 페이지이며 기존 주택의 보수 방법을 규정하지 않습니다."
+    }
+  ],
+  "related_articles": [
+    "why-blocked-soffit-vents-cause-trouble",
+    "what-is-wind-washing-in-an-attic",
+    "why-should-a-vented-attic-stay-cold-in-winter"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "ATTIC-BAFFLES-SOFFIT",
+  "slug": "why-do-attic-baffles-sit-between-insulation-and-soffit-vents",
+  "translation_of": "ATTIC-BAFFLES-SOFFIT",
+  "topic_id": "heat-airflow",
+  "robots": "inherit",
+  "locale": "ko",
+  "seo_title": "다락 배플은 왜 단열재와 처마 밑 환기구 사이에 설치할까요?｜주택 현상 연구실",
+  "meta_description": "다락 배플이 처마 밑 급기 경로를 유지하고 처마 끝에서 단열재가 젖거나 환기를 막는 일을 방지하는 원리를 설명합니다.",
+  "h1": "다락 배플은 왜 단열재와 처마 밑 환기구 사이에 놓을까요?",
+  "dek": "처마 밑 흡기구가 느슨한 단열재로 막히면 공기가 들어오지 못하고 단열재 자체도 젖을 수 있습니다. 미국 에너지부 안내서는 배플이 공기 통로를 유지하고 단열재를 처마 끝에서 떨어뜨려 둔다고 설명합니다.",
+  "answer_first": "내구성 있는 다락에 관한 안내서는 배플 또는 서까래 환기판을 다락 바닥 가까이, 서까래 사이에 고정하는 칸막이로 설명합니다. 처마 밑 흡기구로 들어온 공기와 물이 빠져나갈 수 있게 하고, 매트형 또는 불어 넣는 단열재를 처마 끝에서 떨어뜨려 재료가 젖거나 더러워지는 일을 막습니다.",
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "처마 끝의 흡기구에는 재료로 채워지지 않은 통로가 있어야 바깥 공기가 다락으로 들어올 수 있습니다. 불어 넣는 단열재를 처마 끝까지깔면 이 통로를 막을 뿐 아니라 단열재 자체도 물이 들어올 수 있는 위치에 놓이게 됩니다. 배플은 이 두 가지를 분리하기 위한 부품입니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-the-baffle-is-doing",
+      "text": "배플이 하는 두 가지 역할"
+    },
+    {
+      "type": "paragraph",
+      "text": "안내서에 따르면 배플 또는 서까래 환기판은 다락 서까래에 고정하며 바닥 가까이에 설치하는 칸막이입니다. 처마 밑 흡기구로 들어온 공기와 물이 빠져나갈 수 있게 하고, 매트형 또는 불어 넣는 단열재가 처마 끝에 닿지 않도록 합니다. 닿으면 재료가 젖거나 더러워질 수 있습니다. 같은 페이지는 부적절한 다락 환기로 수분이 쌓여 단열재와 목재가 손상될 수도 있다고 설명합니다. 배플은 장식이 아니라 환기 경로와 재료를 보호하는 장치입니다."
+    },
+    {
+      "type": "source_note",
+      "text": "배플의 두 가지 역할은 내구성 있는 다락 안내서에 설명되어 있습니다.",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "wind-can-also-wash-through-the-same-edge",
+      "text": "같은 처마 끝으로 바람이 들어올 수도 있습니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "건축과학 교육 페이지는 바람 세척, 즉 냉난방되지 않은 공기가 구조 내부를 지나 원래 기대한 단열 성능을 약화시키는 현상이 처마 밑 환기가 있는 다락에서도 발생할 수 있다고 설명합니다. 배플이 급기 흐름을 단열재 안이 아니라 그 위쪽으로 유지하면 이 위치와 관련된 문제를 줄이는 데 도움이 됩니다. 다만 해당 페이지는 신축 주택의 연속적인 기류 차단층을 다루므로 기존 주택의 시공 방법으로 그대로 옮길 수는 없습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "바람 세척은 처마 밑 환기가 있는 다락에서 발생할 수 있습니다.",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "이 글을 근거로 처마를 뜯어내지 마세요",
+      "text": "안내서는 처마 목재의 변형이나 젖은 단열재 등 물이 스며들었을 가능성을 보여주는 징후도 들며 주택 성능 전문 시공업체의 점검을 권합니다. 배플에 관한 설명은 공기 경로를 설명하는 것이지 직접 지붕을 여는 작업을 지시하는 것이 아닙니다."
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "content_id": "why-can-a-basement-floor-feel-cold-and-damp",
+  "locale": "ko",
+  "slug": "why-can-a-basement-floor-feel-cold-and-damp",
+  "translation_of": "why-can-a-basement-floor-feel-cold-and-damp",
+  "topic_id": "moisture",
+  "seo_title": "지하실 바닥이 차고 축축하게 느껴지는 이유｜주택 현상 연구실",
+  "meta_description": "지하실 콘크리트 바닥은 땅과 접해 있어 차가울 수 있습니다. 습기는 모세관 흡수, 지하수, 차가운 표면에서의 결로 등 서로 다른 원인에서 생길 수 있습니다.",
+  "h1": "지하실 바닥이 차고 축축하게 느껴지는 이유는 무엇일까요?",
+  "dek": "바닥이 차가운 것은 콘크리트가 지면과 접해 있고 단열이 부족한 것과 관련될 수 있습니다. 습기는 지하수, 모세관 작용, 또는 차가운 표면에 닿은 습한 공기의 결로에서 비롯될 수 있습니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "지하실 콘크리트 바닥은 지면과 접해 있으며, 충분히 단열되지 않았다면 표면 온도가 실내 공기보다 낮아 발에 차갑게 느껴질 수 있습니다.",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Insulating Existing Slabs」는 특히 추운 기후에서 단열되지 않은 슬래브가 열을 잃으며, 기존 슬래브 위에 단열재와 바닥 시스템을 설치하면 쾌적성이 개선될 수 있다고 설명합니다.",
+      "limitations": "해당 페이지는 개별 주택을 검사하거나 측정하지 않았습니다. 실제 결과는 구조, 재료, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "바닥이 눈에 보이거나 만졌을 때 축축하다면 지하수가 콘크리트의 모세관 구멍을 통해 이동하는 것일 수도 있고, 습한 공기가 차가운 바닥에 닿아 결로하는 것일 수도 있습니다. 두 현상은 서로 다릅니다.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "「Moisture in basements: causes and solutions」와 「Building Science Introduction — Moisture Flow」는 지하실의 수분 공급원과 수분 이동 메커니즘을 설명합니다.",
+      "limitations": "출처는 개별 주택의 현장 검사나 측정 자료가 아닙니다. 실제 결과는 건물 구조, 재료, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "여름에 따뜻하고 습한 실외 공기를 차가운 지하실로 들이면 벽이나 바닥 표면에 수증기가 응결할 수 있습니다.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "미네소타대학교 자료는 여름철 따뜻하고 습한 실외 공기가 차가운 지하실 벽과 바닥에 닿으면 결로할 수 있다고 설명합니다.",
+      "limitations": "해당 자료는 개별 주택의 측정 결과를 제공하지 않습니다."
+    },
+    {
+      "claim_id": "C04",
+      "text": "바닥이 차갑거나 축축하게 느껴진다는 이유만으로 지하실에 지하수가 침투한다고 단정할 수는 없습니다. 고인 물, 습한 범위, 계절 변화, 외부 배수 상태도 함께 살펴야 합니다.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "지하실의 수분은 빗물·지하수, 실내 수분원, 습한 실외 공기의 결로 등 여러 원인에서 생길 수 있다고 출처는 설명합니다.",
+      "limitations": "이 내용은 관찰 단서이며 현장 조사를 대신하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Moisture in basements: causes and solutions",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
+      "supports": "지하실 습기가 빗물과 지하수, 실내 활동, 습한 실외 공기에서 비롯될 수 있다고 설명하고 콘크리트의 모세관 흡수와 여름철 차가운 표면의 결로를 다룹니다.",
+      "limitations": "내용은 주로 미네소타 지역 주택을 배경으로 합니다. 다른 지역의 주택에서 증상만으로 실제 수분 이동 경로를 단정할 수 없습니다.",
+      "accessed_at": "2027-01-02",
+      "source_type": "university",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Insulating Existing Slabs",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/insulating-existing-slabs",
+      "supports": "단열되지 않은 바닥 슬래브는 추운 기후에서 열 손실을 일으키며, 적절한 단열과 바닥 시스템을 추가하면 쾌적성이 개선될 수 있다고 설명합니다.",
+      "limitations": "기존 슬래브 단열 개념에 초점을 둔 페이지로, 모든 지하실에 적용되는 단일 시공 세부사항을 제공하지 않습니다. 실제 작업 전 바닥의 건조 상태와 구조를 확인해야 합니다.",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "액체 물의 흐름, 모세관 작용, 공기에 의한 수분 이동, 수증기 확산을 구분해 설명합니다.",
+      "limitations": "일반적인 건축 물리 원리이며 균열, 배수, 방수층에 대한 현장 검사를 대신하지 않습니다.",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "지하실 바닥은 위층 바닥보다 땅의 온도에 가까운 경우가 많습니다. 실내 공기가 따뜻해져도 콘크리트 표면은 여전히 차가울 수 있습니다. 발이 그 표면에 닿으면 열이 바닥으로 더 빨리 이동해 차갑게 느껴집니다. 바닥에 습기까지 있으면 차가움과 축축함이 하나의 감각처럼 느껴질 수 있습니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "DOE의 바닥 슬래브 단열 자료는 단열되지 않은 슬래브가 추운 기후에서 실내 쾌적성에 영향을 줄 수 있다고 설명합니다. 표면 온도는 각 주택의 조건에 따라 판단해야 합니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-does-not-have-one-cause",
+      "text": "차가운 바닥이 반드시 누수를 뜻하지는 않습니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "지하실에는 여러 경로로 수분이 나타날 수 있습니다. 액체 물은 균열이나 이음부를 통해 들어올 수 있습니다. 모세관 작용은 콘크리트나 벽돌의 작은 구멍을 따라 물을 이동시킵니다. 또 공기 중 수증기가 이슬점보다 낮은 차가운 표면에 닿아 액체 물로 응결할 수도 있습니다. 이런 현상이 동시에 일어날 수 있지만 해결 방법은 서로 다릅니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "미네소타대학교와 DOE Building America 자료는 각각 지하실에서 흔한 수분 공급원과 네 가지 수분 이동 메커니즘을 설명합니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "seasonal-condensation",
+      "text": "계절에 따라 바닥 표면의 수분 상태가 달라집니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "따뜻하고 습한 계절에는 실외 공기가 지하실로 들어온 뒤 여전히 차가운 콘크리트 바닥이나 벽에 닿아 결로할 수 있습니다. 반대로 땅의 수분이 계속 위로 이동하는 경우에는 창문을 닫는 것만으로 해결되지 않을 수 있습니다.",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "출처는 여름철 습한 실외 공기가 지하실의 차가운 표면에서 결로할 수 있다고 설명합니다. 같은 자료는 지하수, 실내 수분, 모세관 작용 등 다른 공급원도 열거합니다.",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-observe",
+      "text": "어떤 단서를 관찰할 수 있을까요?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "습기가 벽 아래쪽, 균열 또는 배관 관통부 주변에 집중되는지 살펴보세요.",
+        "비가 온 뒤나 지하수위가 올라갈 때 고인 물이나 물자국이 더 쉽게 생기는지 확인하세요.",
+        "덥고 습한 계절, 창문을 연 뒤 또는 냉방이 작동할 때만 습기가 나타나는지 살펴보세요.",
+        "흰색 염분 자국, 바닥 마감의 벗겨짐, 카펫 냄새, 목재 변색이 있는지 확인하세요."
+      ],
+      "claim_ids": [
+        "C02",
+        "C04"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "이러한 단서는 가능한 수분 공급원을 구분하는 데 도움이 되지만 누수나 구조 문제를 단독으로 진단하지는 못합니다.",
+      "claim_ids": [
+        "C02",
+        "C04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "고인 물이 계속 생기거나 벽에서 물이 뚜렷하게 스며 나오거나 재료가 계속 손상된다면 차가운 표면만의 문제가 아닐 수 있습니다. 수원과 배수 상태를 확인하고 필요하면 건축 전문가의 평가를 받으세요.",
+      "claim_ids": [
+        "C04"
+      ],
+      "title": "주의 사항"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "여기서 제시한 내용은 관찰과 평가의 원칙입니다. 실제 누수 원인은 현장 상태에 따라 판단해야 합니다.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "핵심 정리"
+    },
+    {
+      "type": "paragraph",
+      "text": "지하실 바닥이 차고 축축하게 느껴지는 것은 낮은 온도로 인한 쾌적성 문제일 수도 있고, 모세관 흡수, 지하수 또는 표면 결로가 관련된 현상일 수도 있습니다. 먼저 수분이 어디에서 오는지 구분한 다음 단열, 배수, 실내 수분 저감 또는 환기 조정을 검토하는 편이 느낌만으로 제습기를 세게 돌리거나 창문을 여는 것보다 신뢰할 수 있습니다.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "출처는 여기서 설명한 건축 물리의 일반 원리를 뒷받침합니다. 실제 결과는 재료, 구조, 기후 및 사용 조건에 따라 달라집니다.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-vapor-diffusion-through-concrete",
+    "why-can-a-wet-basement-wall-dry-slowly",
+    "how-does-relative-humidity-change-with-temperature"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

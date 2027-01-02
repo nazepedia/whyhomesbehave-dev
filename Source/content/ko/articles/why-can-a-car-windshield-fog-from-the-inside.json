@@ -1,0 +1,176 @@
+{
+  "content_id": "why-can-a-car-windshield-fog-from-the-inside",
+  "locale": "ko",
+  "slug": "why-can-a-car-windshield-fog-from-the-inside",
+  "translation_of": "why-can-a-car-windshield-fog-from-the-inside",
+  "topic_id": "condensation",
+  "seo_title": "자동차 앞유리 안쪽에 김이 서리는 이유｜이슬점으로 이해하는 주택 창문 결로",
+  "meta_description": "차량 내부의 수증기와 차가운 유리 표면은 앞유리 안쪽 김서림과 관련이 있습니다. 이슬점 원리를 이용해 주택 창문의 결로와 비교합니다.",
+  "h1": "자동차 앞유리 안쪽에 김이 서리는 이유는 무엇일까요? (주택과 비교)",
+  "dek": "자동차 앞유리와 주택 창문 모두 습한 공기가 이슬점보다 낮은 차가운 표면에 닿으면 김이 서릴 수 있습니다. 차이는 환기, 유리 구조, 온도 조건에 있습니다.",
+  "answer_first": "유리 표면 온도가 주변 공기의 이슬점보다 낮아지면 수증기가 응결할 수 있습니다. 차량 안의 호흡과 젖은 물건은 수증기를 늘립니다. 주택 창문도 같은 원리를 따르지만 구조와 환기 조건은 더 복잡합니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "앞유리 안쪽 표면 온도가 주변 차량 실내 공기의 이슬점보다 낮아지면 수증기가 작은 물방울로 응결해 뿌연 막을 만들 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Car Windows Fogging Up」과 「Chapter 22. Humidifiers — Visible Condensation」은 유리 표면 온도가 접촉하는 공기의 이슬점보다 낮으면 결로가 생기는 원리를 다룹니다.",
+      "limitations": "출처는 특정 차량이나 주택을 현장 검사하거나 측정한 자료가 아닙니다. 실제 결과는 구조, 재료, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "탑승자의 호흡, 젖은 옷, 차량 안의 젖은 물건은 실내 수증기를 늘립니다. 차량 안팎의 온도, 날씨, 난방, 에어컨도 결로 조건을 바꿉니다.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Car Windows Fogging Up」은 탑승자, 날씨, 난방·에어컨이 차량 유리의 김서림에 영향을 준다고 설명합니다.",
+      "limitations": "출처는 특정 차량을 검사하지 않았으며 특정 차종의 고장을 판정하지 않습니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "주택 창문 안쪽의 김서림도 같은 이슬점 원리를 따르지만 창틀, 열교, 커튼, 주택 환기 때문에 표면 온도와 수증기 조건은 더 복잡합니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE의 결로 장과 ENERGY STAR의 주택 창문 안내는 창문 내측 표면의 결로 조건과 창문의 열 성능·공기 흐름을 설명합니다.",
+      "limitations": "이는 일반적인 건축·창문 안내이며 특정 주택의 현장 검사 자료가 아닙니다. 차량 유리는 실내 체적, 환기, 공조 제어가 다르므로 주택의 설명을 그대로 적용할 수 없습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Car Windows Fogging Up",
+      "publisher": "University of Illinois Urbana-Champaign Physics Van",
+      "url": "https://van.physics.illinois.edu/ask/listing/2191",
+      "supports": "차량 유리 안쪽 또는 바깥쪽이 흐려지는 공통 조건으로, 유리 표면 온도가 주변 공기의 이슬점보다 낮으면 결로가 생긴다고 설명합니다. 탑승자, 날씨, 난방·에어컨의 영향도 다룹니다.",
+      "limitations": "대학의 과학 해설 자료이며 차량 김서림 제거 장치의 공학 시험은 아닙니다. 특정 차종의 고장을 진단하는 데 사용할 수 없습니다.",
+      "accessed_at": "2027-01-02",
+      "source_type": "university",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Chapter 22. Humidifiers — Visible Condensation",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/S16/IP/S16_Ch22/s16_ch22_ip.aspx",
+      "supports": "접촉하는 공기의 이슬점보다 표면 온도가 낮으면 눈에 보이는 결로가 생기며, 건물의 열 성능과 실내외 조건이 결로 위험에 영향을 준다고 설명합니다.",
+      "limitations": "이 장은 건물 가습과 외피를 주로 다루지만 여기서는 일반적인 이슬점·결로 원리를 참고합니다.",
+      "accessed_at": "2027-01-02",
+      "source_type": "professional_association",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "습한 실내 공기가 이슬점보다 낮은 창문 안쪽 표면에 닿으면 결로가 생기며, 실내 습도와 창 표면의 공기 흐름이 위험에 영향을 준다고 설명합니다.",
+      "limitations": "주택 창문을 대상으로 한 안내입니다. 자동차 유리는 실내 체적, 환기, 공조 제어 조건이 다릅니다.",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-first",
+      "text": "공기가 얼마나 습한지만 보지 말고 이슬점을 먼저 확인하세요"
+    },
+    {
+      "type": "paragraph",
+      "text": "자동차 앞유리 안쪽의 김서림은 차량 실내 공기의 수증기가 차가운 유리에 닿아 응결하기 때문에 생기는 경우가 많습니다. 판단의 핵심은 상대습도만 보는 것이 아니라 유리 표면 온도와 유리 주변 공기의 이슬점을 비교하는 것입니다. 표면 온도가 이슬점보다 낮으면 물방울이 생길 수 있습니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "이 설명은 「Car Windows Fogging Up」과 「Chapter 22. Humidifiers — Visible Condensation」을 참고합니다. 출처는 일반적인 기술 정보를 제공하며 실제 차량이나 주택의 상태는 각 조건에 따라 판단해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sources-of-car-moisture",
+      "text": "차량 내부의 수증기는 어디에서 올까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "탑승자의 호흡, 빗물, 젖은 옷이나 젖은 우산은 차량 내부의 수증기를 늘릴 수 있습니다. 차량 밖이 추우면 앞유리 안쪽이 실내 공기보다 차가울 수 있습니다. 차량 내부의 수증기가 많아질수록 공기의 이슬점은 대체로 높아져 김서림이 생기기 쉬워집니다. 난방, 에어컨, 송풍 설정은 유리 온도와 차량 내부의 수분량을 함께 바꾸므로 날씨와 사용 상황에 따라 결과가 달라집니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "이 설명은 「Car Windows Fogging Up」을 참고합니다. 출처는 일반적인 기술 정보를 제공하며 실제 차량의 상태는 개별 조건에 따라 판단해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "home-window-analogy",
+      "text": "이 현상을 주택 창문에 비유하면 어떨까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "주택 창문도 실내의 습한 공기가 차가운 유리에 닿으면 결로할 수 있습니다. 겨울철 실외 온도가 낮거나 실내 수증기가 많거나 창문의 단열 성능이 약하면 유리 안쪽 표면이 실내 공기의 이슬점 아래로 내려가기 쉽습니다. 주택에는 창틀, 창턱, 커튼, 벽 모서리 등의 요인도 있어 표면 온도가 균일하지 않을 수 있습니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "이 설명은 「Chapter 22. Humidifiers — Visible Condensation」과 「Residential Windows, Doors, & Skylights」를 참고합니다. 출처는 일반적인 기술 정보를 제공하며 실제 주택의 상태는 현장 조건에 따라 판단해야 합니다."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "자동차 김서림은 이슬점을 이해하는 데 도움이 되지만 자동차의 김서림 제거 설정으로 주택의 환기나 제습 필요량을 직접 도출할 수는 없습니다. 자동차와 주택은 체적, 기밀성, 송풍 방식이 다릅니다.",
+      "title": "보충 설명"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-single-pane-window-show-more-condensation",
+    "how-does-a-dehumidifier-affect-window-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

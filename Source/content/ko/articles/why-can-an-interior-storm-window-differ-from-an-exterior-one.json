@@ -1,0 +1,124 @@
+{
+  "robots": "inherit",
+  "seo_title": "실내형 폭풍창은 왜 실외형과 다를까요?｜주택 현상 연구실",
+  "meta_description": "차가운 표면의 온도를 높이는 데 실내측 폭풍창이 실외측보다 낫다는 EPA의 설명과 그 문장에 빠진 시험 조건을 살펴봅니다.",
+  "h1": "실내에 설치하는 폭풍창은 왜 실외에 설치하는 것과 다를까요?",
+  "dek": "EPA는 결로가 생기는 차가운 표면의 온도를 높이는 방법을 설명하면서 실내측 폭풍창이 실외측보다 효과적이라고 괄호 안에 적었습니다. 하지만 해당 페이지에는 시험 조건이 제시되어 있지 않습니다.",
+  "answer_first": "EPA는 결로가 생기는 차가운 표면의 온도를 높이려면 실내측에 설치하는 폭풍창이 실외측에 설치하는 것보다 낫다고 적었습니다. 이는 해당 페이지의 비교 문장입니다. 유리 겹수, 간격, 기후 조건은 제시되지 않았으므로 모든 실내형 창이 모든 실외형 제품보다 우수하다는 뜻으로 해석해서는 안 됩니다.",
+  "claim_ids": [
+    "IVXS-01",
+    "IVXS-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "IVXS-01",
+      "text": "EPA는 차가운 표면의 온도를 높이는 목적에서는 실내측에 설치하는 폭풍창이 실외측에 설치하는 것보다 효과적이라고 적었습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "이 문장은 '단열재나 폭풍창으로 차가운 표면의 온도를 높이는 방법' 항목의 괄호 안에 있습니다.",
+      "limitations": "시험 조건, 표본, 온도 차이는 제시되지 않았습니다. 시판 제품을 비교하거나 모든 기후와 창틀에 일반화할 수 없습니다."
+    },
+    {
+      "claim_id": "IVXS-02",
+      "text": "같은 페이지는 폭풍창과 창 주변 코킹이 실내측 유리를 더 따뜻하게 해 해당 위치의 결로를 줄인다고 설명합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "창문 수분 절의 관련 문장입니다.",
+      "limitations": "두 번째 문장에서는 실내측 설치와 실외측 설치의 차이를 구분하지 않습니다. 첫 번째 문장이 정량적으로 검증되었다고 오해하지 않도록 두 문장을 함께 읽어야 합니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "실내측 폭풍창이 실외측보다 낫다는 비교와 외부 덧창 및 코킹으로 실내측 유리가 더 따뜻해진다는 관련 설명을 뒷받침합니다.",
+      "limitations": "시험 보고서는 제공되지 않습니다. 비교 범위는 해당 페이지가 말하는 차가운 표면의 온도 상승과 결로 감소이며, 에너지 성능 등급을 뜻하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "같은 폭풍창이라도 기존 창의 어느 쪽에 설치하는지에 따라 실내 공기와 접하는 유리 면이 달라집니다. EPA는 이 문제에 대해 괄호 안에 한 가지 비교만 제시합니다. 그 문장은 참고할 만하지만, 언급하지 않은 조건도 함께 고려해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-parenthetical-comparison",
+      "text": "괄호 안에 제시된 비교"
+    },
+    {
+      "type": "paragraph",
+      "text": "차가운 표면의 온도를 높이는 방법으로 EPA는 단열창 또는 폭풍창을 제시하고, 괄호 안에서 실내측에 설치하는 폭풍창이 실외측 설치보다 효과적이라고 설명합니다. 문맥은 주택의 수분 관리이지 연간 에너지 절감 순위가 아닙니다. 여기서 '더 효과적'이라는 말은 결로가 생기는 표면을 덜 차갑게 만든다는 해당 항목의 목적에 한정됩니다."
+    },
+    {
+      "type": "source_note",
+      "text": "실내측 설치가 실외측 설치보다 낫다는 문장은 EPA의 수분 관리 목록에 있지만 별도의 시험 결과는 제시되지 않았습니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-is-missing",
+      "text": "빠진 것은 조건이며, 비교 범위를 무한히 넓힐 근거가 아닙니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "같은 페이지는 뒤에서 폭풍창과 코킹이 실내측 유리를 더 따뜻하게 하고 그곳의 결로를 줄인다고 설명합니다. 그러나 이 두 번째 문장에서는 실내측인지 실외측인지 다시 구분하지 않습니다. 따라서 두 번째 문장을 근거로 첫 번째 비교가 다양한 제품을 대상으로 측정되었다고 볼 수는 없습니다. 유리 겹수, 두 유리 사이의 간격, 창틀의 금속 여부, 외부 기온은 모두 언급되지 않았습니다."
+    },
+    {
+      "type": "table",
+      "caption": "이 비교로 말할 수 있는 것과 없는 것",
+      "headers": [
+        "페이지에 적힌 내용",
+        "페이지에 적히지 않은 내용"
+      ],
+      "rows": [
+        [
+          "해당 페이지의 목적에서는 실내측 설치가 실외측 설치보다 낫다는 점.",
+          "몇 도나 개선되는지, 어떤 날씨에서 성립하는지."
+        ],
+        [
+          "목적이 차가운 표면의 결로와 관련 있다는 점.",
+          "U값, 태양열 취득량, 제품 구매 권고."
+        ],
+        [
+          "덧창 전반이 실내측 유리를 더 따뜻하게 한다는 설명.",
+          "시판되는 모든 제품이 괄호 안의 비교에 해당한다는 점."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "괄호 안의 설명을 구매 규칙으로 바꾸지 마세요",
+      "text": "기존 창 바깥쪽에 물이 맺혀 있다면 실내측, 실외측, 두 유리 사이의 상태는 서로 다릅니다. 이 글은 폭풍창 설치 위치에 관한 EPA의 한 가지 비교만 다룹니다."
+    }
+  ],
+  "related_articles": [
+    "why-do-storm-windows-keep-interior-glass-warmer",
+    "why-can-the-outside-of-a-window-get-condensation",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "INTERIOR-VS-EXTERIOR-STORM",
+  "locale": "ko",
+  "slug": "why-can-an-interior-storm-window-differ-from-an-exterior-one",
+  "translation_of": "INTERIOR-VS-EXTERIOR-STORM",
+  "topic_id": "condensation"
+}

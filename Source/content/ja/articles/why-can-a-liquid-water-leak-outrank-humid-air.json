@@ -1,0 +1,159 @@
+{
+  "robots": "inherit",
+  "seo_title": "液体の水漏れが湿った空気より先に対処すべき場合があるのはなぜ？｜住宅現象研究室",
+  "meta_description": "延長教材では、すぐに入り込む雨水などの漏水を、水蒸気や湿った空気より優先度の高い経路として説明しています。ただし、室内湿度を無視してよいという意味ではありません。",
+  "h1": "液体の水漏れが湿った空気より緊急になることがあるのはなぜでしょうか？",
+  "dek": "湿った空気は、材料の中で問題になるまでに蓄積する必要があります。開口部から雨が直接入る場合、水はすでに液体なので、飽和を待たずに空洞へ入り込みます。",
+  "answer_first": "Virginia Techは、雨水などの液体が開口部を通って入る経路を、四つの水分移動経路の中で最も重要なものと説明しています。液体の水はすぐに空洞へ入る一方、ほかの経路は通常、問題が顕在化するまでに時間がかかるためです。これは室内湿度が重要でないという意味ではなく、両者の速度が異なるという説明です。",
+  "claim_ids": [
+    "LLOH-01",
+    "LLOH-02",
+    "LLOH-03"
+  ],
+  "source_ids": [
+    "VT-EXT-MOISTURE-2020",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "LLOH-01",
+      "text": "大量の液体水の漏入は、四つの水分移動経路の中でも特に重要です。液体の水がすぐに建物の空洞へ入る一方、ほかの経路は通常、明確な問題になるまでに時間がかかるためです。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "教材は、この優先順位の理由を明示しています。",
+      "limitations": "「最も重要」は、即時性と問題が生じる速さの観点に限られます。室内湿度が無害という意味でも、すべての染みが雨水によるという意味でもありません。"
+    },
+    {
+      "claim_id": "LLOH-02",
+      "text": "この液体水の経路には、不適切な水切り板金、不十分な排水、窓やドアなど外皮の継ぎ目における気密材やシーリングの不具合が含まれます。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "教材は、これらを開口部や隙間が生じる原因として挙げています。",
+      "limitations": "修理手順を示すものではなく、すべてのシーリング材が劣化していると述べているわけでもありません。"
+    },
+    {
+      "claim_id": "LLOH-03",
+      "text": "窓やドアの周囲の隙間から水が入ることは、湿った空気、毛細作用、拡散と並び、DOEの冊子が挙げる水分侵入経路の一つです。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "2006年の冊子は、水分を管理する最初の段階でこの分類を示しています。",
+      "limitations": "冊子は水分が構造、健康、快適性に影響する可能性にも触れていますが、診断基準は示していません。この記事では健康に関する結論を追加しません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "液体の雨水がすぐに空洞へ入るため、重要な水分移動経路とされる理由を説明し、水切り、排水、継ぎ目のシーリングを例に挙げています。",
+      "limitations": "一般的な比較資料であり、漏水検知の方法ではありません。特定の隙間が水源であると断定する根拠にはなりません。"
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "窓やドアの隙間からの水の浸入と、湿った空気の侵入を別の経路として並べています。",
+      "limitations": "2006年の一般向け冊子にある分類であり、修繕の優先順位や作業手順を示すものではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "室内の相対湿度が高いことと、天井に水染みができることを、一つの原因としてまとめるべきではありません。前者は空気中の水蒸気に関する現象です。後者は、すでに液体になった水が経路を通って入ってきた結果であることがあります。教材が後者をより急ぐべきものとして扱うのは、空気が飽和するのを待つ必要がないためです。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "immediate-versus-slow",
+      "text": "すぐに入る水と、時間をかけて蓄積する水"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Techは、大量の液体水の移動を四つの経路の中で最も重要なものと説明しています。漏水は液体の水がすぐに建物の空洞へ入る経路であり、ほかの方法は通常、明確な問題になるまでに時間がかかります。雨水は穴、ひび割れ、隙間から入り、屋根と壁の取り合いや窓開口部の水切りが不適切な場合、不十分な排水、窓やドアの継ぎ目のウェザーストリップやシーリングの品質不足などが原因になります。"
+    },
+    {
+      "type": "source_note",
+      "text": "「最も重要」とされる理由は液体の水がすぐに入り込むためであり、製品の比較評価ではありません。これはVirginia Techの説明です。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humid-air-is-still-a-different-path",
+      "text": "湿った空気という別の経路も残っている"
+    },
+    {
+      "type": "paragraph",
+      "text": "DOEの冊子は複数の経路を同じ箇所で説明しています。水は窓やドアの隙間から入り、湿った空気は壁の空洞、屋根裏の床、床下の開口部から流れ込みます。水は多孔質材料の中を毛細作用で移動し、水蒸気は透湿性のある材料を拡散します。液体水の漏入が速いからといって、湿気を含む空気が別の季節や別の空洞で蓄積しないわけではありません。この順位は速度の違いであり、唯一の経路を示すものではありません。"
+    },
+    {
+      "type": "table",
+      "caption": "二種類の「湿り」を一つの説明で扱わない",
+      "headers": [
+        "見えている状態",
+        "近い資料上の分類",
+        "ほかに残る可能性"
+      ],
+      "rows": [
+        [
+          "降雨時に現れ、雨が止むと弱まる水跡",
+          "液体の水が通る経路がある可能性",
+          "同時に結露が起きている可能性もあります。資料には見分ける検査方法はありません。"
+        ],
+        [
+          "室内全体の湿度が高く、冷たい表面に水膜がある",
+          "空気中の水蒸気が冷たい表面に触れている状態",
+          "別の液体水の漏入が併存する可能性は残ります。"
+        ],
+        [
+          "壁の中に長く残る原因不明の水分",
+          "四つの経路すべてが候補になります。",
+          "この記事だけで水切りの不具合か拡散かを特定することはできません。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "降雨時に現れ、雨が止むと弱まる水跡|液体の水が通る経路がある可能性|同時に結露が起きている可能性もあります。資料には見分ける検査方法はありません。",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "室内全体の湿度が高く、冷たい表面に水膜がある|空気中の水蒸気が冷たい表面に触れている状態|別の液体水の漏入が併存する可能性は残ります。",
+      "text": "壁の中に長く残る原因不明の水分|四つの経路すべてが候補になります。|この記事だけで水切りの不具合か拡散かを特定することはできません。"
+    }
+  ],
+  "related_articles": [
+    "what-are-the-four-paths-moisture-uses-to-enter-a-house",
+    "how-is-condensation-different-from-a-water-leak",
+    "why-do-cold-surfaces-collect-water-first"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "LIQUID-LEAK-OUTRANKS-HUMID-AIR",
+  "locale": "ja",
+  "slug": "why-can-a-liquid-water-leak-outrank-humid-air",
+  "translation_of": "LIQUID-LEAK-OUTRANKS-HUMID-AIR",
+  "topic_id": "moisture"
+}

@@ -1,0 +1,122 @@
+{
+  "robots": "inherit",
+  "seo_title": "지하실 카펫이 바닥 슬래브를 더 차갑고 습하게 만들 수 있는 이유｜주택 현상 연구실",
+  "meta_description": "카펫은 콘크리트와 실내 공기를 분리해 슬래브를 더 차갑게 만들고 결로수가 카펫에 닿게 할 수 있습니다. 슬래브 아래에서 올라오는 물은 별개의 문제입니다.",
+  "h1": "지하실 카펫은 왜 바닥을 더 차갑고 습하게 만들 수 있을까요?",
+  "dek": "카펫은 콘크리트와 실내 공기를 분리합니다. EPA에 따르면 그 결과 슬래브가 더 차가워지고 공기 중 수분이 표면에 응결해 카펫이 젖을 수 있습니다.",
+  "answer_first": "아래쪽에 단열재가 없는 콘크리트 슬래브는 지하실 공기보다 차가운 경우가 많습니다. EPA는 카펫이 슬래브를 더 차갑게 만들어 공기 중 수분이 차가운 표면에 응결하고 카펫을 적실 수 있다고 설명합니다. 슬래브 아래에서 물이 올라오는 문제는 이와 별도로 고려해야 합니다.",
+  "claim_ids": [
+    "CCSB-01",
+    "CCSB-02"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "CCSB-01",
+      "text": "地毯可能使混凝土板更冷，因為它隔開板與室內空氣；空氣中的水分因此更容易在板上凝結並弄濕地毯。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPA 地下室地板段落明確描述這個連鎖。",
+      "limitations": "用詞是「可能」。並非所有地毯或氣候都如此，也不是禁止某種地材的規定。"
+    },
+    {
+      "claim_id": "CCSB-02",
+      "text": "EPA 的另一個住宅水分管理頁面指出，鋪在混凝土上的地毯會吸水，並建議使用可清洗的小地毯。某些氣候下，固定地毯可能需要在混凝土上設置塑膠隔汽層及墊高底層。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 水分管理頁面中的地毯段落。",
+      "limitations": "原文使用「某些氣候」「可能需要」等條件語句。本文不將其轉為施工說明。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2027-01-02",
+      "supports": "地毯可能使板更冷，凝結水會弄濕地毯；板下上升的水是另一個問題。",
+      "limitations": "未提供地毯種類或測試結果，不構成地材建議。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-in-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "混凝土上的地毯會吸水；某些氣候可能需要隔汽層與底層，頁面並偏好可清洗的小地毯。",
+      "limitations": "這是條件式說明，不是標準施工圖，也不能用來驗收既有地板。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "카펫이 부드럽다고 해서 그 아래 콘크리트가 실내와 같은 온도인 것은 아닙니다. 카펫이 실내 공기와 슬래브를 분리하면 슬래브는 아래쪽 온도에 가까워집니다. 슬래브가 차가워지면 카펫 아래에서 결로가 생기고 그 부분은 잘 마르지 않습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "insulation-works-both-ways",
+      "text": "단열 효과는 무엇을 분리하는지에 따라 달라집니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA에 따르면 아래쪽에 단열재가 없는 슬래브는 공기보다 차가운 경우가 많으며 카펫이 그 상태를 더 심하게 만들 수 있습니다. 카펫이 슬래브를 더 차갑게 만들면 공기 중 수분이 슬래브에 응결해 카펫이 젖을 수 있습니다. 여기서 단열은 실내의 열이 슬래브에 전달되는 것을 막는 역할을 합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "카펫이 슬래브를 더 차갑게 만들고 결로로 젖게 할 수 있다는 내용은 EPA의 주택 리모델링 안내에 설명되어 있습니다.",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-other-page-talks-about-absorption",
+      "text": "다른 EPA 안내는 카펫이 수분을 흡수하는 점을 설명합니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA의 주택 수분 관리 안내는 콘크리트 위 카펫이 수분을 흡수해 생물학적 오염물질이 자랄 수 있는 장소가 된다고 설명합니다. 세탁하고 말릴 수 있는 작은 러그를 권하며, 일부 기후에서는 콘크리트 위에 플라스틱 방습층을 설치하고 단열재가 포함된 바닥층으로 덮어야 할 수도 있다고 언급합니다. 여기에는 두 가지 조건이 있습니다. 슬래브가 차갑다는 점과 자재가 수분을 머금는다는 점입니다. 슬래브 아래에서 물이 올라오는 문제도 별도로 존재할 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "콘크리트 위 카펫의 수분 흡수, 일부 기후에서의 방습층과 바닥층, 세탁 가능한 러그 권고는 EPA 수분 관리 안내에 나와 있습니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "이 글은 바닥 개조 시공 지침이 아닙니다",
+      "text": "자료에는 시공 순서, 두께 또는 합격 기준이 제시되어 있지 않습니다. 카펫이 슬래브를 차갑게 만들고 결로수를 잘 마르지 않는 곳에 머물게 할 수 있는 이유를 설명할 뿐입니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-an-uninsulated-slab-collect-condensation",
+    "why-can-water-vapor-come-up-through-a-concrete-slab",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "CARPET-COLDER-SLAB",
+  "locale": "ko",
+  "slug": "why-can-carpet-make-a-basement-slab-colder-and-wetter",
+  "translation_of": "CARPET-COLDER-SLAB",
+  "topic_id": "condensation"
+}

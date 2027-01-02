@@ -1,0 +1,212 @@
+{
+  "content_id": "why-can-a-window-sill-collect-water-from-condensation",
+  "locale": "ko",
+  "slug": "why-can-a-window-sill-collect-water-from-condensation",
+  "translation_of": "why-can-a-window-sill-collect-water-from-condensation",
+  "topic_id": "condensation",
+  "seo_title": "창턱에 물이 고이는 이유는? 창문 결로와 배수 경로｜주택 현상 연구실",
+  "meta_description": "창턱의 물은 유리나 창틀에 생긴 결로가 흘러내린 것일 수 있습니다. 빗물 유입이나 배수 막힘도 비슷한 현상을 만들 수 있으므로 상황을 구분해야 합니다.",
+  "h1": "창턱에 결로수가 고이는 이유는 무엇일까요?",
+  "dek": "창문 표면 온도가 실내 공기의 이슬점보다 낮으면 결로가 생길 수 있고, 물방울이 유리를 타고 창턱으로 흐를 수 있습니다. 그러나 창턱에 물이 있다는 사실만으로 결로라고 단정할 수는 없습니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "유리, 창틀 또는 주변 부재의 실내측 표면 온도가 실내 공기의 이슬점보다 낮으면 수증기가 표면에 물방울로 맺힐 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Residential Windows, Doors, & Skylights」와 「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」는 창문 표면 온도와 이슬점에 따른 결로의 일반 원리를 설명합니다.",
+      "limitations": "일반적인 기술 자료이며 개별 주택의 현장 검사나 수치 시뮬레이션은 아닙니다. 실제 결과는 주택 구조, 설비, 지역 기후, 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "응결된 물방울은 유리를 따라 아래로 흘러 창틀 아래쪽이나 창턱에 모일 수 있습니다. 실제 흐름은 표면 모양, 경사, 이음부, 배수 설계에 따라 달라집니다.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "「Residential Windows, Doors, & Skylights」는 창문 표면 결로와 공기 흐름에 관한 일반 정보를 제공합니다.",
+      "limitations": "해당 자료는 각 창턱 배수 홈이나 설치 세부사항을 설명하지 않습니다. 실제 결과는 구조, 기후, 시공 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "창턱의 물은 결로뿐 아니라 빗물 유입, 창틀 이음부의 손상, 배수구 막힘 등으로도 생길 수 있습니다. 물자국의 위치만으로 수원을 특정할 수 없습니다.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "창문 안내와 EPA의 수분 관리 안내는 창문 결로와 실내 수분 관리에 관한 일반 원칙을 제공합니다.",
+      "limitations": "이 자료들은 개별 주택의 현장 진단이 아닙니다. 실제 원인은 건물 구조, 설비, 지역 기후 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C04",
+      "text": "물이 오랫동안 남아 있으면 주변 재료가 계속 젖어 있을 수 있습니다. 눈에 보이는 물을 닦아 내고 수증기나 물 유입의 원인을 확인해야 합니다.",
+      "source_ids": [
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPA 안내는 창문, 벽, 배관에 결로나 수분이 보이면 표면을 신속하게 말리고 수분 공급원을 줄이라고 권합니다.",
+      "limitations": "일반적인 실내 습기와 곰팡이 예방 자료이며 창턱 누수 검사 절차는 아닙니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "실내 공기의 이슬점보다 창문 안쪽 표면 온도가 낮으면 결로가 생기며, 실내 습도 관리와 창 표면의 공기 흐름이 중요하다고 설명합니다.",
+      "limitations": "일반적인 주택 창문 안내이며 개별 창턱의 배수 홈이나 설치 세부사항을 설명하지 않습니다.",
+      "accessed_at": "2027-01-02",
+      "source_type": "government_program",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Purchasing Energy-Efficient Residential Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
+      "supports": "창문의 결로 저항성과 제품의 열 성능 간 관계를 설명하며, 결로 저항값이 높을수록 추운 조건에서 실내 표면 결로를 줄일 수 있다고 안내합니다.",
+      "limitations": "제품 선택과 에너지 성능에 초점을 둔 자료로, 결로만으로 창문 누수를 판정할 수 없습니다.",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "supports": "창문, 벽, 배관에 생긴 결로수를 신속하게 닦고 수분 공급원을 줄이라고 권합니다.",
+      "limitations": "일반적인 실내 습기와 곰팡이 예방 자료이며 창턱 누수 점검 안내서는 아닙니다.",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-runoff",
+      "text": "결로수가 왜 창턱까지 흘러내릴까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "실내의 습한 공기가 이슬점보다 낮은 유리, 창틀 또는 금속 가장자리에 닿으면 수증기가 표면에서 응결합니다. 처음에는 얇은 김이나 작은 물방울일 수 있습니다. 물방울이 많아져 서로 합쳐지면 유리를 따라 아래로 흘러 창틀 하단이나 창턱에 남을 수 있습니다.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "이 설명은 「Residential Windows, Doors, & Skylights」와 「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」를 참고합니다. 이는 일반적인 기술 원리와 지침이며 실제 상태는 주택 구조, 기후, 시공 세부사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "frame-and-drainage",
+      "text": "창틀과 배수 설계도 물이 고이는 방식에 영향을 줍니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "창턱에 물이 고이는지는 창틀의 모양, 표면 경사, 이음부, 창짝 구조, 배수 경로에도 좌우됩니다. 일부 창문은 소량의 물을 배수 홈으로 유도해 실외로 내보내도록 설계되어 있습니다. 배수 경로가 막히거나 부재가 잘못 설치되면 물이 보이는 곳에 남을 수 있습니다. 실내 습도가 비슷해도 창문 구조에 따라 결과가 다를 수 있습니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "이 설명은 「Residential Windows, Doors, & Skylights」를 참고합니다. 일반 지침이며 실제 상태는 주택 구조, 기후, 시공 세부사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-or-leak",
+      "text": "결로와 빗물 유입을 어떻게 구분할까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "결로는 추운 날씨, 실내 습도, 유리 표면 온도와 관련되는 경우가 많습니다. 반면 빗물 유입은 비가 오거나 바람 방향이 바뀌거나 외벽이 비를 맞은 뒤 나타날 수 있습니다. 창턱에 물이 있다는 사실만으로 원인을 특정할 수 없습니다. 물방울이 유리를 따라 흐르는지, 특정 날씨에만 생기는지, 창틀 바깥쪽과 벽에도 젖은 흔적이 있는지 살펴보세요.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "이 설명은 창문 안내와 EPA의 「A Brief Guide to Mold, Moisture and Your Home」을 참고합니다. 이는 일반적인 기술 원리이며 실제 상태는 주택 구조, 기후, 시공 세부사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-dry-sill",
+      "text": "왜 물기를 일찍 처리해야 할까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "눈에 보이는 물기가 오래 남으면 나무 창턱, 석고보드, 도장층 또는 창틀 이음부가 계속 젖어 있을 수 있습니다. 물을 닦는 것은 표면에 대한 일시적인 조치일 뿐입니다. 실내 수증기, 창문 표면 온도, 외부 방수와 배수 경로도 확인해야 합니다.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "이 설명은 EPA의 「A Brief Guide to Mold, Moisture and Your Home」을 참고합니다. 일반적인 기술 원리이며 실제 상태는 주택 구조, 기후, 시공 세부사항에 따라 달라집니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "비가 올 때 물이 반복해서 나타나거나 벽면도 함께 젖거나 닦아도 이음부에서 물이 계속 나오면 결로라고 단정하지 마세요. 외부 방수와 창틀 배수 구조를 추가로 점검해야 합니다.",
+      "title": "비가 올 때마다 물이 반복되고 벽도 젖는 경우"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-single-pane-window-show-more-condensation",
+    "how-does-a-dehumidifier-affect-window-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}
