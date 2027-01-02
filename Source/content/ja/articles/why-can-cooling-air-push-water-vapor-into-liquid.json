@@ -1,0 +1,172 @@
+{
+  "robots": "inherit",
+  "seo_title": "空気が冷えると水蒸気が液体になる理由｜住宅現象研究室",
+  "meta_description": "空気が露点まで冷えると水蒸気が液体になる仕組みを説明します。室内の冷たい表面の結露と、屋外の霧は見え方が異なります。",
+  "h1": "空気が冷えると、なぜ水蒸気が水になるのか？",
+  "dek": "温度が下がると、同じ量の水蒸気でも飽和に近づきます。露点に達した後も冷やすと、余分な水分は気体のままではいられません。室内で見えるのは通常、霧や雨ではなく冷たい表面の水膜です。",
+  "answer_first": "空気が冷たくなるほど、気体として保持できる水蒸気は少なくなります。露点まで冷えると相対湿度は100%に達し、さらに冷えると水蒸気は液体になります。EPAはこの規則を寒い日の窓の内側の水滴の説明に使い、気象局は屋外の霧や降水を説明するために使っています。場所は違っても、温度のしきい値の考え方は同じです。",
+  "claim_ids": [
+    "CAPL-01",
+    "CAPL-02",
+    "CAPL-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT-RH",
+    "VT-EXT-MOISTURE-2020",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "CAPL-01",
+      "text": "露点とは、気圧が一定のときに空気を相対湿度100%まで冷やした温度です。さらに冷やすと水蒸気は液体として分離します。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT-RH"
+      ],
+      "supports": "米国気象局はこの定義を示し、さらに冷やすと通常は霧や降水になると説明しています。",
+      "limitations": "霧や降水は同ページの大気中の例です。室内表面の水膜を室内の雨と呼ぶことはできません。"
+    },
+    {
+      "claim_id": "CAPL-02",
+      "text": "空気の温度は保持できる水蒸気量に影響し、飽和後に余った水蒸気は液体へ凝結します。相対湿度が100%になる温度が露点です。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Techは冒頭で飽和、凝結、露点を定義し、結露を防ぐには相対湿度を下げるか、空気が触れる表面温度を上げると説明しています。",
+      "limitations": "教材には飽和水蒸気曲線の数値表はありません。結露防止の二つの方向は原則であり、特定設備の効果を保証するものではありません。"
+    },
+    {
+      "claim_id": "CAPL-03",
+      "text": "住宅では温度が下がると空気が保持できる水分が減るため、寒い日に窓の内側など冷たい表面で水分が結露します。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAの住宅内湿気ページは、この説明で温度と窓の内側の水滴を結び付けています。",
+      "limitations": "ガラス温度は測定されていません。表面が十分に冷たい場合に限って成立し、部屋の空気温度が下がることだけが条件ではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT-RH",
+      "title": "Dew Point vs Humidity",
+      "publisher": "National Weather Service",
+      "source_type": "Government weather explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "一定気圧のもとで露点に達する温度の定義と、それ以上に冷やすと水蒸気が液体になること。ページの液体の例は霧や降水です。",
+      "limitations": "屋外気象の説明です。快適性の範囲は室内の規則ではありません。"
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "飽和後に余った水蒸気が液体へ凝結すること、露点は相対湿度100%の温度であること、結露防止は相対湿度を下げるか表面温度を上げること。",
+      "limitations": "一般的な教材であり、飽和曲線の数値データはありません。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "住宅のスケールでは、温度が下がると空気が保持できる水分量が減り、寒い日に窓などの冷たい表面で結露すること。",
+      "limitations": "ガラスの温度や特定の天候条件の数値例は示していません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "水蒸気は見えません。目に見える水になるのは、周囲が冷たくなり、その水分を気体のまま保持できなくなるからです。この「冷たさ」には露点という名前があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "saturation-is-a-temperature",
+      "text": "飽和は素材ではなく温度で決まる"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Techは、空気の温度によって保持できる水蒸気量が変わり、暖かい空気は冷たい空気より多くの水蒸気を含めると説明しています。飽和するとそれ以上は保持できず、余分な水蒸気が液体に凝結します。相対湿度が100%のとき空気は飽和しており、その温度が露点です。米国気象局は同じことを操作的に定義し、気圧を一定に保って空気を相対湿度100%まで冷やした温度を露点とし、その後はさらに冷やすと水蒸気が液体になると説明しています。"
+    },
+    {
+      "type": "source_note",
+      "text": "露点と飽和の定義は、気象局とVirginia Techの両方にあります。気象局が挙げる液体の例は屋外の霧や降水です。",
+      "source_ids": [
+        "NWS-DEWPOINT-RH",
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "indoors-the-liquid-is-on-a-surface",
+      "text": "住宅では、液体の水は通常表面に現れる"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは霧ではなく窓を説明しています。温度が下がると空気が保持できる水分量は減るため、寒い日に窓の内側など冷たい表面に水が結露します。部屋全体の空気が露点まで冷える必要はありません。ガラスや壁の隅に接する空気層が十分に冷たければ、そこに先に水が現れます。教材は結露防止の方法を二つに分けています。空気の相対湿度を下げること、またはその空気と接する表面温度を上げることです。"
+    },
+    {
+      "type": "table",
+      "caption": "同じ冷却の規則が、資料ごとにどのように表現されるか。",
+      "headers": [
+        "資料",
+        "水が液体になる説明",
+        "置き換えてはいけない解釈"
+      ],
+      "rows": [
+        [
+          "米国気象局",
+          "露点を超えて冷えると、屋外では通常、霧や降水になる。",
+          "室内でも雨が降っている。"
+        ],
+        [
+          "Virginia Tech",
+          "飽和後の余分な水蒸気は液体に凝結する。湿度を下げるか表面温度を上げる。",
+          "特定の機器が必ず有効になる。"
+        ],
+        [
+          "EPA住宅ページ",
+          "寒い日に窓など冷たい表面で結露する。",
+          "部屋全体の空気温度がガラスの温度と同じである。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "住宅のスケールでは、温度が下がると空気が保持できる水分量が減り、寒い日に窓などの冷たい表面で結露します。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "空気を冷やすことと表面を冷やすことを混同しない",
+      "text": "空気を冷やすことと表面を冷やすことは同じ説明ではありません。部屋の空気を冷やすと相対湿度が上がり、凝結に近づきます。表面を暖めることは教材が示すもう一つの方向です。どちらも「温度」に関係しますが、作用の向きは逆です。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-do-cold-surfaces-collect-water-first",
+    "what-does-indoor-air-reaching-its-dew-point-mean"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "COOLING-FORCES-CONDENSATION",
+  "locale": "ja",
+  "slug": "why-can-cooling-air-push-water-vapor-into-liquid",
+  "translation_of": "COOLING-FORCES-CONDENSATION",
+  "topic_id": "condensation"
+}

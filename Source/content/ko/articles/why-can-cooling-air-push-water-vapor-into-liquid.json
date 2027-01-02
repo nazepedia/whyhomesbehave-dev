@@ -1,0 +1,172 @@
+{
+  "robots": "inherit",
+  "seo_title": "공기가 냉각되면 수증기가 액체가 되는 이유 | 주택 현상 연구실",
+  "meta_description": "공기가 이슬점까지 냉각될 때 수증기가 액체로 바뀌는 원리를 설명합니다. 실내 차가운 표면의 결로와 실외 안개는 보이는 모습이 다릅니다.",
+  "h1": "공기가 식으면 왜 수증기가 물이 될까?",
+  "dek": "온도가 내려가면 같은 양의 수증기도 포화 상태에 더 가까워집니다. 이슬점에 도달한 뒤에도 냉각하면 남는 수분은 기체로 머물 수 없습니다. 실내에서 보이는 것은 보통 안개나 비가 아니라 차가운 표면의 얇은 물막입니다.",
+  "answer_first": "공기가 차가워질수록 기체 상태로 보유할 수 있는 수증기는 줄어듭니다. 이슬점까지 냉각되면 상대습도는 100%에 도달하고 더 냉각되면 수증기는 액체가 됩니다. EPA는 이 규칙을 추운 날 창문 안쪽에 물방울이 생기는 이유를 설명하는 데 사용하고 기상청은 실외 안개와 강수를 설명하는 데 사용합니다. 장소는 다르지만 온도 임계점의 개념은 같습니다.",
+  "claim_ids": [
+    "CAPL-01",
+    "CAPL-02",
+    "CAPL-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT-RH",
+    "VT-EXT-MOISTURE-2020",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "CAPL-01",
+      "text": "이슬점은 기압이 일정할 때 공기를 상대습도 100%까지 냉각한 온도입니다. 더 냉각하면 수증기는 액체 형태로 분리됩니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT-RH"
+      ],
+      "supports": "미국 기상청은 이 정의를 제시하며 더 냉각하면 보통 안개나 강수가 된다고 설명합니다.",
+      "limitations": "안개와 강수는 해당 페이지의 대기 중 사례입니다. 실내 표면의 물막을 실내에 내리는 비라고 부를 수는 없습니다."
+    },
+    {
+      "claim_id": "CAPL-02",
+      "text": "공기 온도는 보유할 수 있는 수증기량을 결정하며 포화 후 남는 수증기는 액체로 응결됩니다. 상대습도가 100%가 되는 온도가 이슬점입니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech는 도입부에서 포화, 응결, 이슬점을 정의하고 결로를 막으려면 상대습도를 낮추거나 공기가 접촉하는 표면 온도를 높여야 한다고 설명합니다.",
+      "limitations": "자료에는 포화 수증기 곡선의 수치표가 없습니다. 결로 방지의 두 방향은 원칙이지 특정 장비의 효과를 보장하지 않습니다."
+    },
+    {
+      "claim_id": "CAPL-03",
+      "text": "주택에서는 온도가 내려가면 공기가 보유할 수 있는 수분이 줄어들어 추운 날 창문 안쪽 같은 차가운 표면에 수분이 맺힙니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 주택 습기 페이지는 이 설명으로 온도와 창문 안쪽 물방울을 연결합니다.",
+      "limitations": "유리 온도는 측정하지 않습니다. 표면이 충분히 차가울 때만 성립하며 방 공기 온도가 내려가는 것만이 유일한 조건은 아닙니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT-RH",
+      "title": "Dew Point vs Humidity",
+      "publisher": "National Weather Service",
+      "source_type": "Government weather explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "일정 기압에서 이슬점에 도달하는 온도의 정의와 그보다 더 냉각하면 수증기가 액체가 된다는 내용입니다. 페이지가 든 액체 사례는 안개나 강수입니다.",
+      "limitations": "실외 기상 설명입니다. 쾌적 범위는 실내 규칙이 아닙니다."
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "포화 후 남는 수증기가 액체로 응결된다는 내용, 이슬점은 상대습도 100%의 온도라는 내용, 결로 방지는 상대습도를 낮추거나 표면 온도를 높이는 것이라는 내용입니다.",
+      "limitations": "일반 교육 자료이며 포화 곡선의 수치 자료는 없습니다."
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "주택 규모에서는 온도가 내려가면 공기가 보유할 수 있는 수분이 줄어들어 추운 날 창문 같은 차가운 표면에 결로가 생긴다는 내용입니다.",
+      "limitations": "유리 온도나 특정 날씨 조건의 수치 사례는 제시하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "수증기는 보이지 않습니다. 눈에 보이는 물이 되는 이유는 주변이 너무 차가워져 그 수분을 기체 상태로 유지할 수 없기 때문입니다. 이 '너무 차가운' 온도를 이슬점이라고 부릅니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "saturation-is-a-temperature",
+      "text": "포화는 재료가 아니라 온도로 결정된다"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Tech는 공기 온도에 따라 보유할 수 있는 수증기량이 달라지고 따뜻한 공기가 찬 공기보다 더 많은 수증기를 포함할 수 있다고 설명합니다. 포화되면 더 이상 유지할 수 없고 남는 수증기는 액체로 응결됩니다. 상대습도가 100%일 때 공기는 포화 상태이며 그 온도가 이슬점입니다. 미국 기상청도 같은 내용을 조작적 정의로 설명합니다. 기압을 일정하게 유지하고 공기를 상대습도 100%까지 냉각한 온도가 이슬점이며 그 뒤 더 냉각하면 수증기가 액체가 됩니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이슬점과 포화의 정의는 기상청과 Virginia Tech 자료에 모두 나옵니다. 기상청이 든 액체 사례는 실외 안개와 강수입니다.",
+      "source_ids": [
+        "NWS-DEWPOINT-RH",
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "indoors-the-liquid-is-on-a-surface",
+      "text": "주택에서는 액체 물이 대개 표면에 나타난다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 안개가 아니라 창문을 설명합니다. 온도가 내려가면 공기가 보유할 수 있는 수분량이 줄기 때문에 추운 날 창문 안쪽 같은 차가운 표면에 물이 맺힙니다. 방 전체의 공기가 이슬점까지 냉각될 필요는 없습니다. 유리나 벽 모서리에 접한 공기층이 충분히 차가우면 그곳에 먼저 물이 생깁니다. 자료는 결로 방지 방법을 두 가지로 나눕니다. 공기의 상대습도를 낮추거나 그 공기와 접촉하는 표면 온도를 높이는 것입니다."
+    },
+    {
+      "type": "table",
+      "caption": "같은 냉각 규칙이 자료마다 어떻게 표현되는가.",
+      "headers": [
+        "자료",
+        "물이 액체가 되는 설명",
+        "바꾸어 해석해서는 안 되는 내용"
+      ],
+      "rows": [
+        [
+          "미국 기상청",
+          "이슬점을 넘어 냉각되면 실외에서는 보통 안개나 강수가 된다.",
+          "실내에서도 비가 내린다."
+        ],
+        [
+          "Virginia Tech",
+          "포화 이후 남는 수증기는 액체로 응결된다. 습도를 낮추거나 표면 온도를 높인다.",
+          "특정 장비가 반드시 효과가 있다는 뜻."
+        ],
+        [
+          "EPA 주택 안내",
+          "추운 날 창문과 같은 차가운 표면에 결로가 생긴다.",
+          "방 전체 공기 온도가 유리 온도와 같다는 뜻."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "주택 규모에서는 온도가 내려가면 공기가 보유할 수 있는 수분이 줄어들어 추운 날 창문 같은 차가운 표면에 결로가 생깁니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "공기를 냉각하는 것과 표면을 냉각하는 것을 혼동하지 마세요",
+      "text": "공기를 냉각하는 것과 표면을 냉각하는 것은 같은 설명이 아닙니다. 방 공기를 냉각하면 상대습도가 올라가 응결에 가까워집니다. 표면을 따뜻하게 하는 것은 자료가 제시하는 다른 방향입니다. 둘 다 '온도'와 관련되지만 작용 방향은 반대입니다."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-do-cold-surfaces-collect-water-first",
+    "what-does-indoor-air-reaching-its-dew-point-mean"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "COOLING-FORCES-CONDENSATION",
+  "locale": "ko",
+  "slug": "why-can-cooling-air-push-water-vapor-into-liquid",
+  "translation_of": "COOLING-FORCES-CONDENSATION",
+  "topic_id": "condensation"
+}
