@@ -1,0 +1,401 @@
+{
+  "robots": "inherit",
+  "seo_title": "표면 결로와 벽체 내부 결로의 차이｜주택 현상 연구실",
+  "meta_description": "표면 결로는 창문처럼 눈에 보이는 표면에 물방울이 생기는 현상입니다. 벽체 내부 결로는 구조층 안에서 발생해 외부에서 보이지 않을 수 있습니다.",
+  "h1": "표면 결로와 벽체 내부 결로는 어떻게 다를까?",
+  "dek": "표면 결로는 실내에서 보이는 창문이나 벽 표면에서 생깁니다. 벽체 내부 결로는 벽, 지붕, 바닥 등의 층 내부에서 일어나 자재가 오랫동안 젖어 있을 수 있습니다.",
+  "answer_first": "표면 결로는 공기의 이슬점보다 차가운 창문이나 벽 표면에서 수증기가 액체로 바뀌는 현상입니다. 벽체 내부 결로는 건물의 층이나 공동 내부에서 수분이 응결하는 현상으로 실내에서 직접 보이지 않을 수 있습니다. 원인을 조사하려면 공기 누설, 수증기 확산, 액체 물 유입, 자재가 건조될 수 있는 방향을 구분해야 합니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "NISTIR-4821"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "statement": "表面結露發生於可見的室內表面，當表面溫度低於或等於鄰近空氣露點溫度時出現；一般較容易被及時察覺並擦拭乾燥（U.S. EPA 建議受潮材料宜於 24–48 小時內乾透以抑制黴菌）。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S06"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle",
+      "text": "표면 결로는 공기의 이슬점보다 낮은 창문, 벽, 배관 등의 표면에서 수증기가 응결해 물방울이 되는 현상입니다.",
+      "risk_level": "GREEN",
+      "supports": "ASHRAE와 EPA는 표면 온도가 접촉 공기의 이슬점보다 낮아지면 결로 조건이 된다고 설명합니다.",
+      "limitations": "표면의 물방울만으로 결로와 누수를 확실하게 구분할 수는 없습니다."
+    },
+    {
+      "claim_id": "C02",
+      "statement": "構造內結露（亦稱壁體內或屋頂構造內結露）發生於牆體、屋頂、樓板等多層圍護結構內部不可見的空腔或材料界面；由於難以目視發現且乾燥速度慢，若持續發生，可能導致保溫材受潮劣化、金屬件腐蝕、隱藏黴菌與木質構件腐朽。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "벽체 내부 결로는 벽이나 지붕 등 건물 구조층 내부에서 수분이 액체가 되는 현상입니다. 실내 쪽에 물방울이 보이지 않을 수도 있습니다.",
+      "risk_level": "GREEN",
+      "supports": "BSC와 PNNL 자료는 구조 내부 결로와 숨은 수분 이동을 다룹니다.",
+      "limitations": "특정 벽체에서 결로가 발생했는지는 구성과 측정에 근거해 평가해야 합니다."
+    },
+    {
+      "claim_id": "C03",
+      "statement": "在多數住宅案例中，經由牆體縫隙與穿孔處之「空氣滲漏（對流搬運）」進入構造內部的水氣量，往往遠大於單純透過完整建材之「水氣擴散（diffusion）」；因此氣密層連續性通常比單獨挑選防潮膜更為關鍵。",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "수분은 공기 누설, 수증기 확산, 액체 물 침투, 모세관 이동 등 여러 경로로 건물 안으로 이동할 수 있습니다.",
+      "risk_level": "GREEN",
+      "supports": "BSC BSD-012와 PNNL 수분 이동 자료는 이러한 서로 다른 경로를 설명합니다.",
+      "limitations": "각 경로의 중요성은 기후, 압력 차, 자재, 시공 상태에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C04",
+      "statement": "空氣滲漏與傳導性熱橋是不同的水分與熱量傳輸機制；但窗牆接點等構造交界可能同時存在氣密不連續與保溫缺陷，因此需要分別評估空氣路徑及固體熱流路徑。",
+      "source_ids": [
+        "S02",
+        "S04",
+        "NISTIR-4821"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "벽체 내부 수분 위험은 자재 층, 열저항, 투습성, 기밀층 위치, 실내외 온습도, 건조 가능한 방향에 따라 달라집니다.",
+      "supports": "ISO 13788과 ASHRAE 자료는 구조층 내부의 온습도 조건과 결로 평가를 다룹니다.",
+      "limitations": "간이 계산 방식은 빗물이나 공기 누설 등 모든 수분 이동을 완전히 재현하지 않습니다.",
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C05",
+      "statement": "ISO 13788 提供的穩態 Glaser 計算方法可用於初步檢視構造層內的結露傾向，但因採用月平均穩態假設，忽略了毛細傳導、建材調濕緩衝、雨水滲入與空氣滲漏，故不可單憑簡易計算推定現場完全不會出現受潮風險。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline",
+      "text": "벽체 내부 결로 또는 습윤이 오래 지속되면 자재 열화와 곰팡이 발생으로 이어질 수 있습니다. 수분원 관리와 건조 경로 확보가 중요합니다.",
+      "risk_level": "GREEN",
+      "supports": "WHO와 EPA 곰팡이 자료는 지속적인 습기와 건축 자재의 곰팡이·열화 위험을 설명합니다.",
+      "limitations": "모든 습윤이 곰팡이나 건강 영향을 일으키는 것은 아닙니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "ISO 13788 — Hygrothermal performance of building components and building elements",
+      "publisher": "International Organization for Standardization (ISO)",
+      "url": "https://www.iso.org/standard/51615.html",
+      "source_type": "standard",
+      "supports": "벽체 내부 결로를 평가하는 간이 계산 체계와 층 구성 및 온습도 조건이 내부 결로에 미치는 영향을 설명합니다.",
+      "limitations": "간이 계산은 특정 조건을 전제로 합니다. 빗물, 공기 누설, 모세관 이동 등을 완전히 다루지 않습니다.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance",
+      "source_type": "government",
+      "supports": "실내의 과도한 수분, 차가운 표면의 결로, 주택 내부 습기 발생원을 설명합니다.",
+      "limitations": "일반 주택 습기 안내이며 특정 벽체를 검사한 자료는 아닙니다.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "열전도, 수증기 이동, 수분 수지 등 건물 외피의 열·습기 거동을 설명합니다.",
+      "limitations": "전문 공학 자료이며 개별 주택의 현장 진단은 아닙니다.",
+      "claim_ids": [
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S04",
+      "title": "BSD-012: Moisture Control for New Residential Buildings",
+      "publisher": "Building Science Corporation",
+      "url": "https://buildingscience.com/documents/digests/bsd-012-moisture-control-for-new-residential-buildings",
+      "source_type": "technical_institution",
+      "supports": "공기 누설, 수증기 확산, 액체 물, 모세관 이동 등 건물 내부의 수분 이동 경로를 구분합니다.",
+      "limitations": "건축과학의 일반 원칙이며 개별 자재의 성능을 측정한 자료는 아닙니다.",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S05",
+      "title": "WHO Guidelines for Indoor Air Quality: Dampness and Mould",
+      "publisher": "World Health Organization (WHO)",
+      "url": "https://www.who.int/publications/i/item/9789289041683",
+      "source_type": "intergovernmental",
+      "supports": "실내 환경과 벽체 수증기 이동, 건조 방향, 계절·기후에 따른 설계 원칙을 설명합니다.",
+      "limitations": "구조 설계의 일반 원칙이며 특정 주택의 벽체 구성을 지정하지 않습니다.",
+      "claim_ids": [
+        "C02"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S06",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government",
+      "supports": "젖은 자재와 곰팡이가 자라는 조건, 습기를 신속하게 제거해야 하는 필요성을 설명합니다.",
+      "limitations": "건강 및 실내 환경 일반 안내이며 건물 개별 검사나 곰팡이 종류 판별은 수행하지 않습니다.",
+      "claim_ids": [
+        "C01"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "NISTIR-4821",
+      "title": "NISTIR 4821: Envelope Design Guidelines for Federal Office Buildings: Thermal Integrity and Airtightness",
+      "publisher": "National Institute of Standards and Technology (NIST), U.S. Department of Commerce",
+      "source_type": "government",
+      "url": "https://www.wbdg.org/FFC/NIST/nist4821.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "건물 내부 결로를 평가하는 방법과 자재 층의 온습도 조건을 검토할 때의 한계를 다룹니다.",
+      "limitations": "보고서의 모델과 전제는 특정 조건에 기반하며 현장의 모든 수분원을 진단하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "core-difference",
+      "text": "두 현상은 수증기가 액체가 된다는 점에서는 같습니다. 그러나 표면 결로는 창유리처럼 눈에 보이는 면에 나타나고 벽체 내부 결로는 벽, 지붕, 바닥 등의 층 안에서 발생합니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "표면 결로와 벽체 내부 결로의 주요 차이"
+    },
+    {
+      "type": "table",
+      "caption": "결로가 발생하는 위치와 발견 가능성",
+      "headers": [
+        "비교 항목",
+        "표면 결로",
+        "벽체 내부 결로"
+      ],
+      "rows": [
+        [
+          "발생 위치",
+          "창문, 벽, 배관 등 실내에서 보이는 표면",
+          "벽, 지붕, 바닥 구조층이나 공동 내부"
+        ],
+        [
+          "주요 조건",
+          "표면 온도가 접촉 공기의 이슬점보다 낮음",
+          "내부 온습도와 자재 층 구성이 결로 조건에 도달"
+        ],
+        [
+          "발견 가능성",
+          "물방울이나 얇은 물막으로 보이는 경우가 많음",
+          "자재 내부에 숨어 실내에서 보이지 않을 수 있음"
+        ],
+        [
+          "대응 관점",
+          "표면 온도, 실내 습도, 수분원을 확인",
+          "공기 누설, 수증기 이동, 액체 물, 건조 경로 평가"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05",
+        "S06"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-leakage-vs-diffusion",
+      "text": "벽체 내부의 습기는 한 가지 경로로만 이동하지 않습니다. 수증기는 자재를 통과해 확산되고, 습한 공기는 틈과 이음부를 통해 들어오며, 액체 물은 빗물이나 배관 누수, 지면의 물 이동으로 유입될 수 있습니다. 경로가 다르면 필요한 대응도 달라집니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "談到構造內結露，一般人最先想到的是「水蒸氣穿過牆壁」，也就是水氣擴散（vapor diffusion）。但建築科學研究與實務一再指出，真正把大量濕氣送進牆體或屋頂空腔的，往往不是透過完整石膏板或塗料的擴散作用，而是經由插座盒、管線穿孔、天花板燈具、窗框接縫等細小裂縫鑽入的「空氣滲漏（air leakage）」。",
+      "caption": "주요 수분 이동 경로",
+      "headers": [
+        "경로",
+        "이동 방식",
+        "고려할 사항"
+      ],
+      "rows": [
+        [
+          "공기 누설",
+          "수증기를 포함한 공기가 틈을 통해 이동",
+          "기밀층과 압력 차"
+        ],
+        [
+          "수증기 확산",
+          "수증기가 자재를 통과해 이동",
+          "자재의 투습성과 수증기압 차"
+        ],
+        [
+          "액체 물 침투",
+          "빗물이나 배관 물이 구조 안으로 들어옴",
+          "방수, 배수, 배관 상태"
+        ],
+        [
+          "모세관 이동",
+          "물이 다공성 자재의 미세한 구멍을 따라 이동",
+          "지면, 기초, 콘크리트 접촉"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "濕氣進入構造內部的兩種主要途徑對照",
+      "headers": [
+        "傳輸機制",
+        "驅動力量",
+        "典型進入路徑",
+        "相對影響與控制重點"
+      ],
+      "rows": [
+        [
+          "空氣滲漏（對流搬運）",
+          "室內外風壓、煙囪效應（溫差浮力）、機械換氣壓差",
+          "窗框與牆體接縫、插座與開關盒、管線穿孔、閣樓檢修口",
+          "攜帶的水氣量通常遠高於純擴散；關鍵在於連續的氣密層"
+        ],
+        [
+          "水氣擴散（Vapor Diffusion）",
+          "構造兩側的水氣分壓差（高濃度向低濃度）",
+          "穿過石膏板、木材、保溫材、塗料等材料本體",
+          "速率相對慢，但仍須依當地氣候配置適當透濕層並保留乾燥方向"
+        ]
+      ],
+      "text": "벽체의 건조 방향과 기후도 중요하다"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "drying-balance-and-climate",
+      "text": "為什麼「能不能乾」比「有沒有進水氣」更關鍵？"
+    },
+    {
+      "type": "paragraph",
+      "text": "간이 계산만으로 모든 수분 이동을 예측할 수는 없다"
+    },
+    {
+      "type": "paragraph",
+      "text": "ISO 13788 등의 간이 평가 방법은 일정한 온습도 조건을 사용해 층 내부 결로 위험을 검토합니다. 그러나 공기 누설, 빗물 침투, 모세관 이동, 시공 중 수분 등 실제 벽체에서 일어나는 모든 현상을 반드시 재현하지는 않습니다. 문제가 의심되는 구조는 자재, 기후, 시공 상태를 포함해 전문가의 평가를 받아야 합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S04",
+        "NISTIR-4821"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "창문의 물방울은 표면 결로의 단서가 될 수 있지만 벽 안의 습기나 누수를 직접 보여 주지는 않습니다. 벽의 변색, 냄새, 약해진 자재가 있다면 결로라고 단정하지 말고 수분원을 조사해야 합니다.",
+      "title": "눈에 보이는 물방울만으로 벽체 내부 상태를 알 수 없습니다"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "modeling-limits",
+      "text": "計算工具與現場的落差：ISO 13788（Glaser 法）的限制"
+    },
+    {
+      "type": "paragraph",
+      "text": "在建築設計階段，工程師常會參考國際標準 ISO 13788 中的 Glaser 計算方法，用月平均溫濕度與材料透濕率來檢核牆體內部是否可能達到露點。這是一個有用的基礎篩檢工具，但它屬於簡化穩態模型：它並不納入空氣滲漏帶入的對流水氣、材料的毛細吸水與調濕緩衝、外牆雨水侵入，以及日照造成的水氣反向驅動。因此即使紙面計算未顯示結露，實務上仍取決於施工氣密品質、雨水管理與室內空調使用方式。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "高風險特徵應交由專業評估",
+      "text": "若建築物出現難以用表面結露解釋的徵兆，例如內牆表面大片起泡剝落、持續性霉味但找不到可見水滴、或冬季以外季節冷氣房外牆內側異常濕冷，可能涉及隱藏式構造內受潮或滲漏。切勿自行貿然加貼不透氣的防潮壁紙或密封塗料覆蓋表面，以免反而切斷構造向室內乾燥的路徑；建議由具建築外殼經驗的專業人員以儀器（如濕度計、紅外線熱影像或局部檢視）確認。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C05"
+      ],
+      "text": "ISO 13788 Glaser 方法之適用範圍與假設限制整理自 ISO 標準與 ASHRAE 基礎手冊；不同構造系統須視氣候與施工細節進一步評估。"
+    }
+  ],
+  "related_articles": [
+    "what-role-does-thermal-bridging-play-in-window-condensation",
+    "why-can-a-skylight-collect-more-condensation",
+    "why-can-a-closet-door-show-condensation"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "whb-cond-03-04",
+  "locale": "ko",
+  "slug": "what-is-the-difference-between-surface-condensation-and-interstitial-condensation",
+  "translation_of": "whb-cond-03-04",
+  "topic_id": "condensation",
+  "risk_level": "RED"
+}
