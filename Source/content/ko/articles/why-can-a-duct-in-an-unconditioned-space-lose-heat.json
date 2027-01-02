@@ -1,0 +1,276 @@
+{
+  "content_id": "whb-why-can-a-duct-in-an-unconditioned-space-lose-heat",
+  "locale": "ko",
+  "slug": "why-can-a-duct-in-an-unconditioned-space-lose-heat",
+  "translation_of": "whb-why-can-a-duct-in-an-unconditioned-space-lose-heat",
+  "topic_id": "heat-airflow",
+  "seo_title": "냉난방되지 않는 공간의 덕트에서 열이 손실되는 이유는? 전도와 누설 해설｜주택 현상 연구실",
+  "meta_description": "다락, 차고, 바닥 밑 공간 등 냉난방되지 않는 구역에 공조 덕트가 있으면 덕트 벽의 전도, 급기·환기 누설 및 시스템 압력 불균형으로 열손실, 결로, 실내 공기질 위험이 생길 수 있습니다.",
+  "h1": "냉난방되지 않는 공간의 덕트에서 열이 손실되는 이유는?",
+  "dek": "냉난방된 공기가 온습도를 제어하지 않는 다락, 차고 또는 바닥 밑 공간을 지나면 덕트는 큰 온도 차와 압력 차의 영향을 받습니다. 실제 열손실은 단열 품질, 이음부의 기밀, 덕트 길이 및 압력 균형에 따라 달라집니다.",
+  "answer_first": "통풍형 다락, 차고 또는 바닥 밑 공간과 같은 비공조 공간의 온도는 실내보다 훨씬 극단적일 수 있습니다. 따라서 덕트는 주로 두 경로를 통해 열을 잃거나 여름에는 불필요한 열을 흡수합니다. 첫째는 덕트 벽과 외부 단열층을 통과하는 '전도 열교환'이고, 둘째는 이음부의 노후나 파손으로 발생하는 '급기·환기 누설'입니다. 누설의 불균형은 집 전체의 실내 압력을 바꾸어 외부 공기 유입을 더 많이 유발할 수 있으며, 여름에는 차가운 덕트 표면에 결로와 공기질 문제가 생길 수도 있습니다. 실제 영향은 덕트 밀폐 상태, 단열 등급, 길이 및 기후 온도 차에 따라 달라집니다.",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "비공조 공간에 있는 덕트는 내부의 조절된 공기와 주변 환경 사이의 온도 차가 크기 때문에 완전히 기밀하더라도 표면적, 단열층의 열저항, 온도 차에 따라 전도 열손실(여름에는 열취득)이 발생합니다.",
+      "supports": "「U.S. Department of Energy — Energy Saver」와 「ASHRAE Handbook — Fundamentals」 자료는 이 주장과 관련된 원리를 다루며 일반적인 설명의 근거가 됩니다.",
+      "limitations": "자료는 일반 원리를 제공할 뿐 개별 주택의 현장 조사나 측정을 수행한 것은 아닙니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "급기 덕트가 새면 이미 가열되거나 냉각된 공기가 비공조 공간으로 직접 빠져나갑니다. 반면 환기 덕트가 새면 조절되지 않은 고온·저온·먼지·습기 포함 공기가 시스템으로 빨려 들어갈 수 있습니다.",
+      "supports": "「ENERGY STAR — Home Sealing, Insulation & Ducts Guidance」와 「Building America Solution Center」 자료는 이 주장과 관련된 원리를 다루며 일반적인 설명의 근거가 됩니다.",
+      "limitations": "자료는 일반 원리를 제공할 뿐 개별 주택의 현장 조사나 측정을 수행한 것은 아닙니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ],
+      "text": "급기측과 환기측의 누설량이 같지 않으면 건물 내부에 양압 또는 음압 불균형이 생겨 건물 틈새를 통해 외부 공기나 비공조 공기가 추가로 드나들 수 있습니다.",
+      "supports": "「Building America Solution Center」와 「ASHRAE Handbook — Fundamentals」 자료는 이 주장과 관련된 원리를 다루며 일반적인 설명의 근거가 됩니다.",
+      "limitations": "자료는 일반 원리를 제공할 뿐 개별 주택의 현장 조사나 측정을 수행한 것은 아닙니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "여름에 냉방 덕트가 습한 비공조 공간을 지날 때 외부 단열재가 손상되거나 눌리거나 방습층이 끊겨 있으면 차가운 표면 온도가 이슬점보다 낮아져 결로가 생기고 물방울, 건축 자재의 습윤, 곰팡이 위험으로 이어질 수 있습니다.",
+      "supports": "「ENERGY STAR — Home Sealing, Insulation & Ducts Guidance」와 「Building America Solution Center」 자료는 이 주장과 관련된 원리를 다루며 일반적인 설명의 근거가 됩니다.",
+      "limitations": "자료는 일반 원리를 제공할 뿐 개별 주택의 현장 조사나 측정을 수행한 것은 아닙니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "차고, 다락 또는 바닥 밑 공간에 있는 환기 덕트에서 누설이 발생하면 에너지 소비가 증가할 뿐 아니라 먼지, 냄새, 단열재 섬유 또는 차고 배기가스가 거주 공간으로 빨려 들어와 실내 공기질과 안전에 영향을 줄 수 있습니다.",
+      "supports": "「ENERGY STAR — Home Sealing, Insulation & Ducts Guidance」와 「Building America Solution Center」 자료는 이 주장과 관련된 원리를 다루며 일반적인 설명의 근거가 됩니다.",
+      "limitations": "자료는 일반 원리를 제공할 뿐 개별 주택의 현장 조사나 측정을 수행한 것은 아닙니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "U.S. Department of Energy — Energy Saver",
+      "url": "https://www.energy.gov/energysaver",
+      "source_type": "government_agency",
+      "supports": "다락과 지하 공간에 설치된 덕트의 열손실 및 누설에 관한 일반 물리 개념과 덕트 시스템 효율에 대한 밀폐 및 단열의 중요성을 뒷받침합니다.",
+      "limitations": "주택 전체 수준의 일반 원칙을 제공하며 특정 주택 연식이나 개별 덕트 시스템 크기에 따른 확정 손실률을 산정하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": "",
+      "claim_ids": [
+        "CLM-01"
+      ]
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "ENERGY STAR — Home Sealing, Insulation & Ducts Guidance",
+      "url": "https://www.energystar.gov/",
+      "source_type": "government_agency",
+      "supports": "덕트 누설이 쾌적성 저하, 에너지 낭비, 압력 차 문제, 먼지와 잠재적 오염 공기의 유입 위험을 일으킬 수 있다는 설명을 뒷받침합니다.",
+      "limitations": "주로 미국에서 흔한 중앙 덕트식 주택을 전제로 합니다. 덕트가 없는 분리형 시스템에는 같은 덕트 누설 양상이 적용되지 않지만 냉매 배관의 단열과 결로는 주의해야 합니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency / U.S. Department of Energy (ENERGY STAR)",
+      "published_at": "",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-04",
+        "CLM-05"
+      ]
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Building America Solution Center",
+      "url": "https://basc.pnnl.gov/",
+      "source_type": "national_laboratory",
+      "supports": "급기 누설과 환기 누설의 차이, 압력 불균형이 추가 누설을 유발하는 현상, 방습층 연속성과 결로 위험, 덕트를 공조 영역 안에 배치하는 설계 개념을 뒷받침합니다.",
+      "limitations": "북미 기후대와 건축 규정에 관한 권고를 포함합니다. 현장 점검과 개보수는 현지 법규와 실제 시스템·공간 조건을 함께 고려해야 합니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory / U.S. Department of Energy (PNNL / DOE)",
+      "published_at": "",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ]
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_standard",
+      "supports": "덕트의 전도 열전달과 대류 관계, 공기 흐름의 압력 손실 및 시스템 압력 균형에 관한 공학 이론의 근거를 제공합니다.",
+      "limitations": "공학 핸드북은 이상화된 표준 계산 틀을 중심으로 합니다. 노후 테이프, 꺾인 플렉시블 덕트, 시공 결함은 현장 시험으로 확인해야 합니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "published_at": "",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-03"
+      ]
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-is-unconditioned-space",
+      "text": "'비공조 공간'은 냉난방 제어 범위에 포함되지 않고 일반적으로 주요 열 경계 바깥에 위치한 구역을 뜻합니다. 예를 들어 통풍형 다락, 차고, 냉난방이 되지 않는 창고, 통풍형 바닥 밑 공간이 있습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "기후 변화가 큰 계절에는 이런 공간의 온도가 사람이 쾌적하다고 느끼는 범위를 크게 벗어날 수 있습니다. 한여름 오후의 통풍형 다락은 매우 뜨거워지고 한겨울 밤의 바닥 밑 공간이나 다락은 외기 저온에 가까워질 수 있습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "덕트가 막 가열되거나 냉각된 공기를 이런 공간으로 운반하면 관 내부와 외부 사이에 큰 온도 차가 생깁니다. 열은 자연스럽게 고온에서 저온으로 이동합니다. 겨울에는 난방 열이 밖으로 빠져나가고 여름에는 냉방 덕트가 다락의 열을 계속 흡수합니다. 이는 거실 천장 속에 덕트를 설치한 경우와는 상당히 다릅니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 단락에서 확인할 수 있는 정보는 열거한 자료에 근거합니다. 실제 열손실은 덕트 구조, 단열, 기밀 및 주변 온도 조건에 따라 달라집니다.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "conduction-vs-leakage",
+      "text": "덕트의 열손실은 두 경로로 발생한다: 덕트 벽의 전도와 이음부 누설"
+    },
+    {
+      "type": "paragraph",
+      "text": "많은 사람은 덕트 바깥을 은색 단열재로 감싸면 열이 빠져나가지 않는다고 생각합니다. 하지만 덕트 열손실에는 주로 '전도'와 '누설'이라는 두 가지 메커니즘이 있습니다. 이음부에서 공기가 전혀 새지 않더라도 열은 덕트 벽과 단열층을 천천히 통과합니다. 덕트가 길수록, 단열재가 얇거나 눌릴수록, 온도 차가 클수록 전도 손실이 커집니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "더 직접적인 영향을 주는 경우가 많은 다른 경로는 '누설'입니다. 작동 중인 덕트 내부에는 압력이 걸립니다. 급기 덕트는 양압이므로 이음부 접착이 떨어지거나 고정 밴드가 느슨해지거나 플렉시블 덕트가 손상되면 전력을 들여 조절한 공기가 다락으로 직접 빠져나갑니다. 환기 덕트는 음압이므로 구멍이나 밀폐 불량이 있으면 비공조 공간의 공기를 공조기와 실내 순환으로 계속 빨아들여 기기가 추가 열부하와 습기를 처리하게 됩니다."
+    },
+    {
+      "type": "table",
+      "caption": "비공조 공간의 덕트에서 발생하는 주요 열손실 경로와 그 영향",
+      "headers": [
+        "손실 메커니즘",
+        "공기·열의 이동 방향",
+        "흔한 원인",
+        "주요 결과"
+      ],
+      "rows": [
+        [
+          "덕트 벽을 통한 전도 열교환",
+          "겨울에는 외부로 열이 빠지고 여름에는 내부로 열이 들어옴",
+          "덕트 단열 R값 부족, 경로가 지나치게 길거나 단열층이 눌림",
+          "말단 토출 온도가 예상과 달라지고 공조 운전 시간이 길어짐"
+        ],
+        [
+          "급기 덕트 누설(양압)",
+          "조절된 공기가 비공조 공간으로 빠져나감",
+          "연결부 이완, 테이프 노후, 공조 박스와 분기부의 밀봉 불량",
+          "냉난방 에너지가 직접 손실되고 거주 공간에 약한 음압이 생길 수 있음"
+        ],
+        [
+          "환기 덕트 누설(음압)",
+          "비공조 공기가 환기 시스템으로 빨려 들어감",
+          "환기 박스 틈, 점검구 밀폐 불량, 벽 관통부 덕트 손상",
+          "열과 습도 부하가 증가하고 먼지, 냄새, 오염 물질이 유입됨"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "이 단락과 비교표는 덕트 벽을 통한 전도 및 급기·환기 누설의 차이에 관해 다음 자료를 참고했습니다.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pressure-imbalance-and-condensation",
+      "text": "에너지 낭비만이 아니다: 압력 차 불균형과 결로 문제"
+    },
+    {
+      "type": "paragraph",
+      "text": "급기측과 환기측의 누설이 서로 균형을 이루지 않으면 집 안에 미묘한 압력 불균형이 생깁니다. 예를 들어 급기에서 더 많은 공기가 새고 실내로 돌아오는 공기량이 환기구가 빼내는 양보다 적으면 주거 공간 전체가 '음압'이 되기 쉽습니다. 그러면 외부의 냉기·온기와 습기가 문과 창의 틈, 콘센트, 다락 점검구 등을 통해 더 빨리 유입될 수 있습니다. 반대로 환기측 누설이 더 크면 '양압'이 생겨 실내의 습한 공기를 벽과 천장 내부 공간으로 밀어 넣을 수 있습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "또한 덥고 습한 여름에는 냉방 덕트 내부 온도가 매우 낮습니다. 외부 단열재에 구멍이 있거나 이음부가 밀봉되지 않았거나 방습층이 끊겨 있으면 주변 비공조 공간의 따뜻하고 습한 공기가 차가운 덕트 벽이나 금속 연결부에 닿아 물방울로 응결할 수 있습니다. 이 결로수가 단열재를 적셔 단열 성능을 더 떨어뜨리거나 떨어져 천장 얼룩과 곰팡이를 유발할 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 단락에서 확인할 수 있는 정보는 열거한 자료에 근거합니다. 실제 결과는 덕트 단열, 이음부 밀폐, 주변 온습도에 따라 달라집니다.",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "덕트가 '공조 영역' 안에 있다면?",
+      "text": "설계상 덕트와 공조기를 열·기밀 경계 안에 둘 수 있다면(예: 적절히 설계된 천장 속 공간이나 비통풍형 다락) 덕트 벽의 온도 차가 크게 줄어듭니다. 소량의 전도나 누설이 있어도 에너지 대부분은 실외로 손실되지 않고 실내 공간에 남습니다. 다만 주택 구조 조건은 서로 다르므로 기존 건물 모두에서 덕트 위치를 쉽게 바꿀 수 있는 것은 아닙니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "공기질 및 현장 점검 안전 주의사항",
+      "text": "차고, 다락 또는 바닥 밑 공간을 지나는 환기 덕트에 누설이 있으면 먼지, 단열재 섬유, 곰팡이 냄새, 차고 배기가스가 거주 공간으로 빨려 들어와 실내 공기질과 안전에 영향을 줄 수 있습니다. 다락 덕트 점검에는 고온·고습 환경, 발판 하중 위험, 먼지 및 전기 배선 등의 위험도 따릅니다. 일반 플라스틱 테이프는 덕트 밀봉을 장기간 유지하는 데 적합하지 않습니다. 전용 밀봉 자재와 측정 장비를 사용해 누설을 확인할 수 있는 자격 있는 공조 전문가에게 맡기는 것이 좋습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 단락에서 확인할 수 있는 정보는 열거한 자료에 근거합니다. 덕트의 위치와 공기 누설 영향은 건물 구조와 시스템 설계에 따라 달라집니다.",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-the-difference-between-a-vented-and-unvented-attic",
+    "what-is-the-role-of-air-sealing-in-heat-control",
+    "why-can-an-upstairs-bedroom-be-hotter-at-night"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}
