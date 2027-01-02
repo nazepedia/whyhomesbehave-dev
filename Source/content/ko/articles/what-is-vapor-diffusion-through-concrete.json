@@ -1,0 +1,320 @@
+{
+  "robots": "inherit",
+  "seo_title": "콘크리트를 통한 수증기 확산이란?｜주택 현상 연구실",
+  "meta_description": "콘크리트는 완전한 방습재가 아닙니다. 수증기는 자재를 통과해 이동할 수 있으며 액체 물 침투와 모세관 흡수는 구분해야 합니다.",
+  "h1": "수증기는 콘크리트를 통과해 이동할까?",
+  "dek": "콘크리트는 다공성 자재로 수증기가 내부를 통과해 이동할 수 있습니다. 지하실과 슬래브에서는 액체 물 침투, 모세관 이동, 공기 누설과 구분해 생각해야 합니다.",
+  "answer_first": "콘크리트는 단단해 보여도 미세한 공극이 있는 다공성 자재이므로 수증기가 자재 내부를 통과해 확산할 수 있습니다. 그러나 벽이나 바닥의 습기는 수증기 확산뿐 아니라 액체 물 침투, 모세관 흡수, 공기 누설로도 발생합니다. 원인을 구분해야 적절한 방습, 배수, 건조 대책을 선택할 수 있습니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "수증기는 수증기압 차이로 다공성 자재의 공극을 통과해 확산할 수 있습니다. 콘크리트도 조건에 따라 수증기를 통과시킵니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "University of Minnesota와 Building Science Corporation 자료는 콘크리트를 포함한 자재를 통한 수증기 이동을 설명합니다.",
+      "limitations": "투습성은 콘크리트 배합, 밀도, 함수 상태, 표면 처리에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "수증기 확산은 액체 물의 흐름이나 모세관 흡수와 다르며 습한 공기의 누설과도 별개의 이동 경로입니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "PNNL과 BSC는 공기 이동, 수증기 확산, 액체 물, 모세관 이동을 서로 다른 경로로 설명합니다.",
+      "limitations": "실제 건물에서는 여러 경로가 동시에 발생할 수 있습니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "콘크리트 슬래브나 기초의 습기는 지면 수분, 배수 불량, 액체 물 침투, 자재 내부의 모세관 이동과도 관련됩니다.",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOE 바닥·슬래브 습기 안내는 지면 수분과 모세관 차단층의 역할을 설명합니다.",
+      "limitations": "수증기 확산만으로 지하실이나 슬래브의 습기를 모두 설명할 수는 없습니다."
+    },
+    {
+      "claim_id": "C04",
+      "text": "방습층과 모세관 차단층은 기능이 다르며 자재 투습성과 구조의 건조 방향에 따라 선택해야 합니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "BSC는 방습층, 기밀층, 모세관 차단을 서로 다른 기능으로 설명합니다.",
+      "limitations": "자재 한 겹을 추가하면 모든 수분 이동이 멈춘다는 뜻은 아닙니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Moisture in basements: causes and solutions",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
+      "supports": "지면 및 지하실 습기, 콘크리트를 통한 수분 이동, 배수와 방습 대책의 원리를 설명합니다.",
+      "limitations": "일반 건물 습기 안내이며 특정 슬래브의 투습률을 측정하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "수증기 확산, 공기 이동, 액체 물, 모세관 현상을 포함한 건물 내 수분 이동 경로를 설명합니다.",
+      "limitations": "건축과학의 일반 원칙이며 개별 자재 성능 시험은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "BSI-125: Concrete Basement Foundations",
+      "publisher": "Building Science Corporation",
+      "url": "https://buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
+      "supports": "콘크리트 같은 자재를 통한 습기 이동과 슬래브·기초의 수분 관리를 다룹니다.",
+      "limitations": "일반 기술 자료이며 개별 주택의 현장 측정값은 제시하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "콘크리트는 물을 통과시키지 않는 완전한 막이 아닙니다. 내부에는 작은 공극이 있고 수증기는 자재 양쪽의 수증기압 차이로 이동할 수 있습니다. 이러한 이동을 수증기 확산이라고 합니다.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "수증기 확산은 액체 물 침투와 다르다",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-drives-diffusion",
+      "text": "콘크리트 표면이 말라 보여도 자재 내부나 반대편으로 수증기가 이동할 수 있습니다. 반면 빗물이나 지면의 물이 균열과 접합부를 통해 액체 상태로 들어올 수도 있습니다. 공극을 통한 모세관 흡수와 틈을 통한 습한 공기 이동도 발생할 수 있습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "可以把混凝土兩側想成水氣壓力不同的環境。當一側的水蒸氣壓較高，水氣便有向較低水蒸氣壓一側移動的趨勢。移動速度不只取決於壓差，也與材料本身的水氣透過能力有關；混凝土的配比、含水狀態、厚度，以及表面是否有塗層，都會影響結果。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "caption": "콘크리트와 기초에서 고려할 수분 이동",
+      "headers": [
+        "경로",
+        "이동 방식",
+        "확인할 점"
+      ],
+      "rows": [
+        [
+          "수증기 확산",
+          "수증기압 차이로 자재 내부를 통과한다",
+          "자재의 투습성, 층 구성"
+        ],
+        [
+          "액체 물 침투",
+          "균열, 접합부, 누수로 물이 들어온다",
+          "방수, 배수, 배관 상태"
+        ],
+        [
+          "모세관 이동",
+          "미세 공극을 통해 액체 물이 이동한다",
+          "기초와 지면의 접촉, 모세관 차단층"
+        ],
+        [
+          "공기 누설",
+          "습한 공기가 틈을 통해 이동한다",
+          "기밀층, 관통부, 압력 차"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "지하실이나 슬래브의 습기를 조사할 때는 콘크리트가 수증기를 통과시키는지만 볼 것이 아니라 지면 배수, 기초 주변 경사, 균열, 배관 누수도 확인해야 합니다. 수증기 확산만을 위한 대책으로는 액체 물이나 모세관 이동을 막지 못할 수 있습니다.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-the-same-as-leaks",
+      "text": "방습층과 모세관 차단층은 목적이 다르다"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "液態水流動",
+          "雨水或地下水以液態進入",
+          "裂縫、接縫或穿孔附近可見水跡或積水"
+        ],
+        [
+          "毛細作用",
+          "液態水沿細小孔隙移動",
+          "牆腳潮濕、材料內部含水或表面鹽霜"
+        ],
+        [
+          "空氣攜濕",
+          "水氣隨空氣經縫隙移動",
+          "孔洞、接縫或壓差位置可能出現濕氣傳輸"
+        ],
+        [
+          "水氣擴散",
+          "水蒸氣穿過材料本體",
+          "通常不是以可見水流形式出現"
+        ]
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "headers": [
+        "水分移動方式",
+        "主要形式",
+        "常見線索"
+      ],
+      "caption": "住宅中不同水分移動機制及其常見線索",
+      "text": "방습층은 수증기 확산을 늦추기 위해 사용하고 모세관 차단층은 액체 물이 공극을 따라 이동하는 것을 제한합니다. 기밀층은 공기 흐름을 막습니다. 세 기능을 같은 것으로 보지 말고 구조의 어디에 어떤 경로가 있는지 확인해야 합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "claim_ids": [
+        "C03"
+      ],
+      "items": [
+        "비가 온 뒤에만 젖는다면 외부 배수와 기초 주변 물 흐름을 확인합니다.",
+        "바닥이나 벽 하부가 계속 젖으면 지면 수분과 모세관 이동도 고려합니다.",
+        "배관이나 설비 주변의 국소 습기는 누수 가능성을 별도로 확인합니다.",
+        "표면 도장이나 방습재를 추가하기 전에 벽과 바닥의 건조 방향을 고려합니다."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vapor-retarders-and-drying",
+      "text": "防潮層會減慢水氣，但也要考慮乾燥方向"
+    },
+    {
+      "type": "paragraph",
+      "text": "콘크리트의 습기는 여러 경로로 발생합니다. 배수, 액체 물 침투, 모세관 차단, 공기 누설, 수증기 확산을 구분하지 않고 표면을 덮으면 다른 위치에 수분을 가둘 수 있습니다.",
+      "claim_ids": [
+        "C04"
+      ],
+      "title": "수증기 확산만으로 콘크리트의 습기를 설명하지 마세요"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "PNNL 說明水氣緩速層的透濕特性；Building Science Corporation 強調地下室構造需同時控制水分進入並容許已進入的水分乾燥。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "水氣擴散通常是材料內的水蒸氣傳輸。若牆面有明顯流水、積水或局部快速變濕，應同時檢查液態水與空氣滲漏，而不是只用水氣擴散解釋。",
+      "claim_ids": [
+        "C03"
+      ],
+      "title": "補充說明"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "DOE Building America 將液態水、空氣攜濕與水氣擴散列為不同傳輸機制。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "重點整理"
+    },
+    {
+      "type": "paragraph",
+      "text": "混凝土中的水氣擴散，受材料透濕性與水蒸氣壓差共同控制。理解它的價值，在於避免把所有地下室潮濕都歸咎於「混凝土會呼吸」或單一防水層；實際設計需要同時考量排水、毛細阻隔、氣密與乾燥能力。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "資料來源支持本段所述的建築物理原理；實際結果仍會受材料、構造、氣候與使用條件影響。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-floor-feel-cold-and-damp",
+    "why-can-a-wet-basement-wall-dry-slowly",
+    "what-is-the-role-of-ventilation-in-moisture-control"
+  ],
+  "related_topic_ids": [],
+  "content_id": "what-is-vapor-diffusion-through-concrete",
+  "locale": "ko",
+  "slug": "what-is-vapor-diffusion-through-concrete",
+  "translation_of": "what-is-vapor-diffusion-through-concrete",
+  "topic_id": "moisture"
+}

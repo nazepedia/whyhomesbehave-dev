@@ -1,0 +1,320 @@
+{
+  "robots": "inherit",
+  "seo_title": "コンクリートを通る水蒸気拡散とは？｜住宅現象研究室",
+  "meta_description": "コンクリートは完全な防湿材ではありません。水蒸気は材料を通って移動する場合があり、液体水や毛細管吸水とは区別する必要があります。",
+  "h1": "水蒸気はコンクリートを通って移動するのか？",
+  "dek": "コンクリートは多孔質材料で、水蒸気を通す場合があります。地下室やスラブでは、液体水の浸入、毛細管移動、空気漏れと分けて考えることが重要です。",
+  "answer_first": "コンクリートは固体に見えても細孔を持つ多孔質材料であり、水蒸気が材料内部を通って拡散する場合があります。ただし、壁や床の湿りは水蒸気拡散だけでなく、液体水の浸入、毛細管吸水、空気漏れによっても起こります。原因を分けて考えることが、適切な防湿・排水・乾燥対策につながります。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "水蒸気は水蒸気圧差により、多孔質材料の細孔を通って拡散する場合があります。コンクリートも条件によって水蒸気を通します。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "University of MinnesotaとBuilding Science Corporationの資料は、コンクリートを含む材料を通る水蒸気移動を説明しています。",
+      "limitations": "透湿性はコンクリートの配合、密度、含水状態、表面処理によって変わります。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "水蒸気拡散は液体水の流れや毛細管吸水とは異なり、湿った空気の漏気とも別の移動経路です。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "PNNLとBSCは、空気移動、水蒸気拡散、液体水、毛細管移動を異なる経路として説明しています。",
+      "limitations": "実際の建物では複数の経路が同時に起こる場合があります。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "コンクリートスラブや基礎の湿気は、地面からの水分、排水不良、液体水の浸入、材料内の毛細管移動などにも関係します。",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOEの床・スラブ湿気ガイドは、地面由来の水分と毛細管遮断層の役割を説明しています。",
+      "limitations": "水蒸気拡散だけで地下室やスラブの湿りを説明できるわけではありません。"
+    },
+    {
+      "claim_id": "C04",
+      "text": "防湿層や毛細管遮断層は異なる働きを持ち、材料の透湿性や構造の乾燥方向に応じて選択する必要があります。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "BSCは防湿層、気密層、毛細管遮断を異なる機能として説明しています。",
+      "limitations": "材料を一枚追加すればすべての水分移動が止まるという意味ではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Moisture in basements: causes and solutions",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
+      "supports": "地面や地下室の湿気、コンクリートを通る水分移動、排水や防湿対策の原則を説明しています。",
+      "limitations": "一般的な建物湿気ガイドであり、特定のスラブの透湿率を測定していません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "水蒸気拡散、空気移動、液体水、毛細管現象を含む建物内の水分移動経路を説明しています。",
+      "limitations": "建築科学の一般原則であり、個別材料の性能試験ではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "BSI-125: Concrete Basement Foundations",
+      "publisher": "Building Science Corporation",
+      "url": "https://buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
+      "supports": "コンクリートなどの材料を通る湿気移動と、スラブ・基礎での水分管理を扱っています。",
+      "limitations": "一般的な技術資料であり、個別住宅の現場測定値を示しません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "コンクリートは水を通さない完全な膜ではありません。内部には小さな細孔があり、水蒸気は材料の両側の水蒸気圧差によって移動する場合があります。この移動は水蒸気拡散と呼ばれます。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "水蒸気拡散は液体水の浸入とは異なる",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-drives-diffusion",
+      "text": "コンクリート表面が乾いて見えても、材料内部や反対側へ水蒸気が移動している場合があります。一方、雨水や地面の水がひび割れや接合部から液体のまま入ることもあります。さらに細孔を通る毛細管吸水や、隙間を通る湿った空気の移動もあります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "可以把混凝土兩側想成水氣壓力不同的環境。當一側的水蒸氣壓較高，水氣便有向較低水蒸氣壓一側移動的趨勢。移動速度不只取決於壓差，也與材料本身的水氣透過能力有關；混凝土的配比、含水狀態、厚度，以及表面是否有塗層，都會影響結果。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "caption": "コンクリートや基礎で考えられる水分移動",
+      "headers": [
+        "経路",
+        "移動の仕組み",
+        "確認する点"
+      ],
+      "rows": [
+        [
+          "水蒸気拡散",
+          "水蒸気圧差により材料内部を通る",
+          "材料の透湿性、層構成"
+        ],
+        [
+          "液体水の浸入",
+          "ひび、接合部、漏水から水が入る",
+          "防水、排水、配管の状態"
+        ],
+        [
+          "毛細管移動",
+          "細孔を通じて液体水が引き上げられる",
+          "基礎と地面の接触、毛細管遮断層"
+        ],
+        [
+          "空気漏れ",
+          "湿った空気が隙間から移動する",
+          "気密層、貫通部、圧力差"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "地下室やスラブの湿りを調べるときは、コンクリートが水蒸気を通すかだけでなく、地面の排水、基礎周囲の勾配、ひび割れ、配管漏れを確認します。水蒸気拡散に対する対策だけでは液体水や毛細管移動を止められない場合があります。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-the-same-as-leaks",
+      "text": "防湿層と毛細管遮断層は目的が異なる"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "液態水流動",
+          "雨水或地下水以液態進入",
+          "裂縫、接縫或穿孔附近可見水跡或積水"
+        ],
+        [
+          "毛細作用",
+          "液態水沿細小孔隙移動",
+          "牆腳潮濕、材料內部含水或表面鹽霜"
+        ],
+        [
+          "空氣攜濕",
+          "水氣隨空氣經縫隙移動",
+          "孔洞、接縫或壓差位置可能出現濕氣傳輸"
+        ],
+        [
+          "水氣擴散",
+          "水蒸氣穿過材料本體",
+          "通常不是以可見水流形式出現"
+        ]
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "headers": [
+        "水分移動方式",
+        "主要形式",
+        "常見線索"
+      ],
+      "caption": "住宅中不同水分移動機制及其常見線索",
+      "text": "防湿層は水蒸気拡散を遅らせるために使われ、毛細管遮断層は液体水が細孔を通って移動するのを制限します。気密層は空気の流れを止めます。三つの機能を同じものと考えず、構造のどこにどの経路があるかを確認する必要があります。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "claim_ids": [
+        "C03"
+      ],
+      "items": [
+        "雨の後だけ湿る場合は、屋外排水と基礎周囲の水の流れを確認します。",
+        "床や壁の下部に湿りが続く場合は、地面からの水分や毛細管移動も考えます。",
+        "配管や設備周辺の局所的な湿りは、漏水の可能性を別に確認します。",
+        "表面の塗装や防湿材を追加する前に、壁・床の乾燥方向を考えます。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vapor-retarders-and-drying",
+      "text": "防潮層會減慢水氣，但也要考慮乾燥方向"
+    },
+    {
+      "type": "paragraph",
+      "text": "コンクリートの湿りは複数の経路で起こります。排水、液体水の浸入、毛細管遮断、空気漏れ、水蒸気拡散を区別しないまま表面を覆うと、別の場所に水分を閉じ込める場合があります。",
+      "claim_ids": [
+        "C04"
+      ],
+      "title": "水蒸気拡散だけでコンクリートの湿りを説明しないでください"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "PNNL 說明水氣緩速層的透濕特性；Building Science Corporation 強調地下室構造需同時控制水分進入並容許已進入的水分乾燥。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "水氣擴散通常是材料內的水蒸氣傳輸。若牆面有明顯流水、積水或局部快速變濕，應同時檢查液態水與空氣滲漏，而不是只用水氣擴散解釋。",
+      "claim_ids": [
+        "C03"
+      ],
+      "title": "補充說明"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "DOE Building America 將液態水、空氣攜濕與水氣擴散列為不同傳輸機制。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "重點整理"
+    },
+    {
+      "type": "paragraph",
+      "text": "混凝土中的水氣擴散，受材料透濕性與水蒸氣壓差共同控制。理解它的價值，在於避免把所有地下室潮濕都歸咎於「混凝土會呼吸」或單一防水層；實際設計需要同時考量排水、毛細阻隔、氣密與乾燥能力。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "資料來源支持本段所述的建築物理原理；實際結果仍會受材料、構造、氣候與使用條件影響。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-floor-feel-cold-and-damp",
+    "why-can-a-wet-basement-wall-dry-slowly",
+    "what-is-the-role-of-ventilation-in-moisture-control"
+  ],
+  "related_topic_ids": [],
+  "content_id": "what-is-vapor-diffusion-through-concrete",
+  "locale": "ja",
+  "slug": "what-is-vapor-diffusion-through-concrete",
+  "translation_of": "what-is-vapor-diffusion-through-concrete",
+  "topic_id": "moisture"
+}
