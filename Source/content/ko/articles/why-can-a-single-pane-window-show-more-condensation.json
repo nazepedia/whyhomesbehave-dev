@@ -1,0 +1,178 @@
+{
+  "content_id": "why-can-a-single-pane-window-show-more-condensation",
+  "locale": "ko",
+  "slug": "why-can-a-single-pane-window-show-more-condensation",
+  "translation_of": "why-can-a-single-pane-window-show-more-condensation",
+  "topic_id": "condensation",
+  "seo_title": "단판 유리창에 결로가 더 잘 생기는 이유｜주택 현상 연구실",
+  "meta_description": "단판 유리는 일반적으로 단열 성능이 낮아 추운 날씨에 실내측 표면 온도가 실내 공기의 이슬점 아래로 내려가기 쉬우므로 결로가 더 잘 생깁니다.",
+  "h1": "단판 유리창에 결로가 더 잘 생기는 이유는 무엇일까요?",
+  "dek": "단판 유리의 실내측은 복층 유리보다 차가워지기 쉬우며, 표면 온도가 실내 이슬점보다 낮아지면 김이나 물방울이 생길 수 있습니다.",
+  "answer_first": "단판 유리는 일반적으로 단열 성능이 낮아 실내측 표면이 차가워지기 쉽습니다. 실내 습도와 창틀의 세부 구조도 실제 결로 발생 여부에 영향을 줍니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "단판 유리는 공기층이나 가스층이 있는 복층 유리보다 단열 성능이 낮은 경향이 있어 추운 날씨에 실내측 표면이 더 쉽게 차가워집니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOE는 유리 층수를 두 장 이상으로 늘리는 것을 열관류율(U-factor)을 낮추는 에너지 절약 특성으로 제시합니다. FGIA 자료는 창문 결로와 관련된 일반 조건을 설명합니다.",
+      "limitations": "FGIA 자료는 단판과 복층의 성능을 직접 비교하지 않습니다. 실제 표면 온도는 건물, 재료, 기후, 설비, 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "단판 유리의 실내측 표면 온도가 실내 공기의 이슬점보다 낮아지면 유리에 김이나 물방울이 생길 수 있습니다. 실내 습도가 높을수록 일반적으로 이슬점도 높아집니다.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ENERGY STAR와 FGIA는 창문 표면 온도가 주변 공기의 이슬점보다 낮으면 결로가 생기며 실내 습도도 조건에 영향을 준다고 설명합니다.",
+      "limitations": "출처는 개별 주택을 현장 검사하지 않았습니다. 실제 결과는 창문, 실내 습도, 기후, 설치 상태에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "복층 유리와 높은 결로 저항 성능은 결로 가능성을 낮출 수 있지만 창틀 가장자리, 설치 틈, 매우 낮은 실외 온도, 높은 실내 습도 때문에 국부 결로가 생길 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ENERGY STAR는 인증 창문이 결로에 더 잘 견딘다고 설명하면서도 추운 날씨에는 그러한 창문에도 결로가 생길 수 있다고 밝힙니다. DOE는 유리 층수를 늘리면 U-factor를 낮출 수 있다고 설명합니다.",
+      "limitations": "출처는 개별 주택의 현장 검사나 측정을 수행하지 않았습니다. 실제 결과는 건물, 재료, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "창문 안쪽 표면 온도가 실내 공기의 이슬점보다 낮으면 결로가 생기며, 결로 저항 성능, 실내 습도, 창 표면의 공기 흐름이 결과에 영향을 준다고 설명합니다.",
+      "limitations": "일반적인 주택 창문 안내이며 모든 기후에서의 실제 표면 온도를 제시하지 않습니다.",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Purchasing Energy-Efficient Residential Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
+      "supports": "창문의 U-factor와 결로 저항값을 열 성능 및 추운 날씨의 실내 표면 결로 가능성을 이해하는 지표로 설명합니다. 유리 층수를 두 장 이상으로 늘리는 것도 열관류율을 낮추는 특성으로 제시합니다.",
+      "limitations": "제품 사양 비교는 특정 주택의 결로를 예측하는 자료가 아닙니다. 설치, 창틀, 실내 습도도 결과에 영향을 줍니다.",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Understanding Indoor Condensation: Tips & Insights",
+      "publisher": "Fenestration and Glazing Industry Alliance",
+      "url": "https://fgiaonline.org/resources/homeowner-resources/understanding-indoor-condensation/",
+      "supports": "창문 표면 온도가 주변 공기의 이슬점보다 낮아지는 현상, 실내 습도와 실외 저온이 실내 창문의 결로와 관련된다고 설명합니다.",
+      "limitations": "주택 소유자를 위한 교육 자료이며 특정 제품의 독립적인 성능 시험은 아닙니다.",
+      "accessed_at": "2027-01-02",
+      "source_type": "professional_association",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "single-pane-temperature",
+      "text": "단판 유리는 왜 더 차가워지기 쉬울까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "단판 유리는 주요 열 전달 경로가 유리 한 장뿐이므로 일반적으로 중공층이 있는 복층 유리보다 단열 성능이 낮습니다. 추운 날씨에는 실외의 낮은 온도가 유리 안쪽까지 더 쉽게 전달되어 실내측 표면 온도가 낮아집니다. 창문의 U-factor는 창 전체의 열 전달 성능을 비교하는 지표이며 수치가 낮을수록 일반적으로 열이 덜 통과합니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "이 설명은 「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」와 「Understanding Indoor Condensation: Tips & Insights」를 참고합니다. 출처는 일반적인 기술 정보를 제공하며 실제 주택의 상태는 개별 조건에 따라 판단해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-condition",
+      "text": "유리 표면 온도가 이슬점보다 낮으면 결로가 생길 수 있습니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "유리 안쪽 표면 온도가 실내 공기의 이슬점 아래로 내려가면 공기 중 수증기가 유리에서 응결해 얇은 김이나 물방울이 생깁니다. 실내 목욕, 요리, 빨래 건조 등의 활동은 수증기를 늘립니다. 유리 온도가 같아도 실내 습도가 다르면 결로 상태가 달라질 수 있습니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "이 설명은 「Residential Windows, Doors, & Skylights」와 「Understanding Indoor Condensation: Tips & Insights」를 참고합니다. 출처는 일반적인 기술 정보를 제공하며 실제 주택의 상태는 개별 조건에 따라 판단해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "multi-pane-not-absolute",
+      "text": "복층 유리로 바꾸면 결로가 없어질까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "복층 유리는 일반적으로 실내측 유리 표면 온도를 높여 결로 가능성을 낮춥니다. DOE도 창문 성능을 고려할 때 결로 저항성을 언급합니다. 그러나 창틀, 유리 가장자리, 설치 주변의 열교 또는 기밀 틈이 국부적인 저온 지점을 만들 수 있습니다. 실내 습도가 매우 높거나 실외가 극도로 추우면 복층 유리라도 결로가 완전히 사라진다고 보장할 수 없습니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "이 설명은 「Residential Windows, Doors, & Skylights」와 「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」를 참고합니다. 출처는 일반적인 기술 정보를 제공하며 실제 주택의 상태는 개별 조건에 따라 판단해야 합니다."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "결로는 유리 층수만으로 결정되지 않습니다. 창틀 재료, 간봉, 설치 품질, 가림막, 실내 습도, 실외 날씨가 실제 표면 온도와 결로 상태에 영향을 줍니다.",
+      "title": "보충 설명"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-window-sill-collect-water-from-condensation",
+    "how-does-a-dehumidifier-affect-window-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

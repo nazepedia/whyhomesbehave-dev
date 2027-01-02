@@ -1,0 +1,178 @@
+{
+  "content_id": "why-can-a-single-pane-window-show-more-condensation",
+  "locale": "ja",
+  "slug": "why-can-a-single-pane-window-show-more-condensation",
+  "translation_of": "why-can-a-single-pane-window-show-more-condensation",
+  "topic_id": "condensation",
+  "seo_title": "単板ガラスの窓はなぜ結露しやすいのか？｜住宅現象研究室",
+  "meta_description": "単板ガラスは一般に断熱性能が低く、寒い時期には室内側の表面温度が室内空気の露点を下回りやすいため、結露が起こりやすくなります。",
+  "h1": "単板ガラスの窓はなぜ結露しやすいのでしょうか？",
+  "dek": "単板ガラスの室内側は複層ガラスより冷たくなりやすく、表面温度が室内の露点を下回ると曇りや水滴が生じることがあります。",
+  "answer_first": "単板ガラスは一般に断熱性能が低く、室内側の表面が冷えやすくなります。室内湿度や窓枠の細部も、実際に結露するかどうかに影響します。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "単板ガラスは、空気層やガス層を持つ複層ガラスより断熱性能が低い傾向があり、寒い時期には室内側の表面が冷えやすくなります。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOEは、ガラスの枚数を二枚以上に増やすことを熱貫流率（U-factor）を下げる省エネルギー上の特徴として挙げています。FGIAの資料は、窓の結露に関係する一般条件を説明しています。",
+      "limitations": "FGIAの資料は単板と複層の性能を直接比較していません。実際の表面温度は建物、材料、気候、設備、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "単板ガラスの室内側表面温度が室内空気の露点を下回ると、ガラスに曇りや水滴が生じることがあります。室内湿度が高いほど、通常は露点も高くなります。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ENERGY STARとFGIAは、窓表面温度が周囲の空気の露点を下回ると結露し、室内湿度も条件に関係すると説明しています。",
+      "limitations": "出典は個別の住宅を検査したものではありません。実際の結果は窓、室内湿度、気候、設置状態によって異なります。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "複層ガラスや高い結露抵抗性能は結露の可能性を下げますが、窓枠の端部、施工時の隙間、非常に低い外気温、室内湿度の高さによって局所的な結露が起こることがあります。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ENERGY STARは認証窓の結露抵抗性が高いと説明する一方、寒い時期にはそれらの窓でも結露が起こり得るとしています。DOEはガラスの枚数を増やすことがU-factor低減につながると説明しています。",
+      "limitations": "出典は個別住宅の現場検査や測定を行っていません。実際の結果は建物、材料、気候、設備、使用条件によって異なります。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "窓の内表面温度が室内空気の露点を下回ると結露すること、結露抵抗性能、室内湿度、窓面の空気の流れが結果に影響することを説明しています。",
+      "limitations": "一般的な住宅窓の指針であり、すべての気候における実際の表面温度は示していません。",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Purchasing Energy-Efficient Residential Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
+      "supports": "窓のU-factorと結露抵抗値を、熱性能や寒冷時の室内表面結露の傾向を理解する指標として説明しています。ガラスの枚数を二枚以上に増やすことも熱貫流率を下げる特徴として挙げています。",
+      "limitations": "製品仕様の比較は、特定の住宅での結露を予測するものではありません。設置方法、窓枠、室内湿度も結果に影響します。",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Understanding Indoor Condensation: Tips & Insights",
+      "publisher": "Fenestration and Glazing Industry Alliance",
+      "url": "https://fgiaonline.org/resources/homeowner-resources/understanding-indoor-condensation/",
+      "supports": "窓の表面温度が周囲の空気の露点を下回ること、室内湿度や屋外の低温が室内窓の結露に関係することを説明しています。",
+      "limitations": "住宅所有者向けの教育資料であり、特定製品の独立した性能試験ではありません。",
+      "accessed_at": "2027-01-02",
+      "source_type": "professional_association",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "single-pane-temperature",
+      "text": "単板ガラスはなぜ冷たくなりやすいのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "単板ガラスは、主要な熱の通り道が一枚のガラスだけであるため、一般に中空層を持つ複層ガラスより断熱性能が低くなります。寒い時期には屋外の低温がガラスの室内側へ伝わりやすく、室内側表面の温度が下がります。窓のU-factorは窓全体の熱の伝わりやすさを比較する指標で、数値が低いほど通常は熱が通りにくくなります。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "この説明は「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」と「Understanding Indoor Condensation: Tips & Insights」を参照しています。出典は一般的な技術情報を提供しており、個別住宅の状況はそれぞれの条件に応じて判断する必要があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-condition",
+      "text": "ガラス表面が露点を下回ると結露する"
+    },
+    {
+      "type": "paragraph",
+      "text": "ガラスの室内側表面が室内空気の露点を下回ると、空気中の水蒸気がガラス上で凝結し、薄い曇りや水滴になります。入浴、調理、室内干しなどは水蒸気を増やします。同じガラス温度でも、室内湿度が異なれば結露の状態は変わることがあります。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "この説明は「Residential Windows, Doors, & Skylights」と「Understanding Indoor Condensation: Tips & Insights」を参照しています。出典は一般的な技術情報を提供しており、個別住宅の状況はそれぞれの条件に応じて判断する必要があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "multi-pane-not-absolute",
+      "text": "複層ガラスなら結露しなくなるのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "複層ガラスは通常、室内側のガラス表面温度を高め、結露の可能性を下げます。DOEも窓の性能を考える際に結露抵抗性を挙げています。ただし、窓枠、ガラス端部、設置周囲の熱橋や気密の隙間が局所的な低温部を作ることがあります。室内湿度が非常に高い場合や屋外が極端に寒い場合は、複層ガラスでも結露が完全になくなるとは限りません。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "この説明は「Residential Windows, Doors, & Skylights」と「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」を参照しています。出典は一般的な技術情報を提供しており、個別住宅の状況はそれぞれの条件に応じて判断する必要があります。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "結露はガラスの枚数だけで決まるわけではありません。窓枠の材質、スペーサー、施工品質、遮蔽物、室内湿度、屋外の天候が、実際の表面温度と結露の状態に影響します。",
+      "title": "補足説明"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-window-sill-collect-water-from-condensation",
+    "how-does-a-dehumidifier-affect-window-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

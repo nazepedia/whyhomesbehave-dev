@@ -1,0 +1,176 @@
+{
+  "content_id": "why-can-a-car-windshield-fog-from-the-inside",
+  "locale": "ja",
+  "slug": "why-can-a-car-windshield-fog-from-the-inside",
+  "translation_of": "why-can-a-car-windshield-fog-from-the-inside",
+  "topic_id": "condensation",
+  "seo_title": "車のフロントガラスの内側が曇るのはなぜ？露点から住宅の窓の結露を理解する",
+  "meta_description": "車内の水蒸気と冷たいガラス表面が、フロントガラス内側の曇りに関係することがあります。露点の原理を使って住宅の窓の結露と比較します。",
+  "h1": "車のフロントガラスの内側が曇るのはなぜでしょうか？（住宅との比較）",
+  "dek": "車のフロントガラスも住宅の窓も、湿った空気が露点より低い冷たい表面に触れると曇ることがあります。違いは換気、ガラスの構造、温度条件にあります。",
+  "answer_first": "ガラス表面の温度が周囲の空気の露点より低くなると、水蒸気が凝結することがあります。車内の呼吸や濡れた物は水蒸気を増やします。住宅の窓も同じ原理に従いますが、構造や換気条件はより複雑です。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "フロントガラスの内側表面温度が、近くの車内空気の露点を下回ると、水蒸気が小さな水滴となって凝結し、曇りの膜を作ることがあります。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Car Windows Fogging Up」と「Chapter 22. Humidifiers — Visible Condensation」は、ガラス表面温度が接触する空気の露点を下回ると結露するという原理を扱っています。",
+      "limitations": "出典は個別の車両や住宅を検査・測定したものではありません。実際の結果は構造、材料、気候、設備、使用条件によって異なります。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "乗員の呼吸、濡れた衣服、車内の湿った物品は車内の水蒸気を増やします。車内外の温度、天候、暖房、空調も結露条件を変えます。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Car Windows Fogging Up」は、乗員、天候、暖房・空調が車窓の曇りに関係すると説明しています。",
+      "limitations": "出典は個別の車両を検査しておらず、特定の車種の故障を判定するものではありません。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "住宅の窓の内側の曇りも同じ露点原理に従いますが、窓枠、熱橋、カーテン、住宅の換気によって表面温度と水蒸気の条件はより複雑になります。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAEの結露章とENERGY STARの住宅窓ガイドは、窓の内表面の結露条件と窓面の熱性能・空気の流れを説明しています。",
+      "limitations": "これらの資料は一般的な建築・窓の指針であり、特定の住宅の現場調査ではありません。自動車のガラスには車内の容積、換気、空調制御が異なるため、住宅の説明をそのまま当てはめることはできません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Car Windows Fogging Up",
+      "publisher": "University of Illinois Urbana-Champaign Physics Van",
+      "url": "https://van.physics.illinois.edu/ask/listing/2191",
+      "supports": "車窓の内側または外側が曇る共通条件として、ガラス表面温度が近くの空気の露点を下回ると結露することを説明しています。乗員、天候、暖房・空調の影響にも触れています。",
+      "limitations": "大学の科学解説記事であり、車両の曇り止め装置の工学試験ではありません。特定車種の故障診断にも使えません。",
+      "accessed_at": "2027-01-02",
+      "source_type": "university",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Chapter 22. Humidifiers — Visible Condensation",
+      "publisher": "ASHRAE Handbook",
+      "url": "https://handbook.ashrae.org/Handbooks/S16/IP/S16_Ch22/s16_ch22_ip.aspx",
+      "supports": "接触する空気の露点より表面温度が低い場合に可視結露が生じること、建物の熱性能や内外の条件が結露リスクに影響することを説明しています。",
+      "limitations": "章の主題は建築の加湿と外皮ですが、ここでは一般的な露点・結露の原理を参照しています。",
+      "accessed_at": "2027-01-02",
+      "source_type": "professional_association",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "湿った室内空気が露点より低い窓の内表面に触れると結露し、室内湿度と窓面の空気の流れがリスクに影響すると説明しています。",
+      "limitations": "住宅の窓を対象とした指針です。車のガラスは室内容積、換気、空調制御が異なります。",
+      "accessed_at": "2027-01-02",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-first",
+      "text": "まず露点を確認する。空気の湿り具合だけではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "車のフロントガラスの内側が曇るのは、車内空気の水蒸気が冷たいガラスに触れて凝結するためであることが多いです。判断の要点は相対湿度だけを見ることではなく、ガラス表面温度と、その近くの空気の露点を比べることです。表面温度が露点より低ければ、水滴が生じる可能性があります。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "この説明は「Car Windows Fogging Up」と「Chapter 22. Humidifiers — Visible Condensation」を参照しています。出典は一般的な技術情報を提供するものであり、個々の車両や住宅の状況はそれぞれの条件に応じて判断する必要があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sources-of-car-moisture",
+      "text": "車内の水蒸気はどこから来るのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "乗員の呼吸、雨水、濡れた衣服、濡れた傘などは車内の水蒸気を増やすことがあります。車外が寒いと、フロントガラスの内側は車内空気より冷たくなる場合があります。車内の水蒸気が増えるほど、一般に空気の露点は高くなり、曇りが生じやすくなります。暖房、空調、送風の設定はガラス温度と車内の水分量の両方を変えるため、天候や使い方によって結果は異なります。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "この説明は「Car Windows Fogging Up」を参照しています。出典は一般的な技術情報であり、個々の車両の状態はそれぞれの条件に応じて判断する必要があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "home-window-analogy",
+      "text": "この現象を住宅の窓に当てはめると？"
+    },
+    {
+      "type": "paragraph",
+      "text": "住宅の窓も、室内の湿った空気が冷たいガラスに触れることで結露することがあります。冬に屋外温度が低い場合、室内の水蒸気が多い場合、または窓の断熱性能が低い場合、ガラスの内表面が室内空気の露点を下回りやすくなります。住宅では窓枠、窓台、カーテン、壁の隅などの要因もあり、表面温度は均一とは限りません。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "この説明は「Chapter 22. Humidifiers — Visible Condensation」と「Residential Windows, Doors, & Skylights」を参照しています。出典は一般的な技術情報を提供するものであり、個々の住宅の状況は現場条件に応じて判断する必要があります。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "車の曇りは露点の理解に役立ちますが、車の曇り止め設定から住宅の換気や除湿の必要量を直接導くことはできません。車と住宅では容積、気密性、送風方式が異なります。",
+      "title": "補足説明"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-single-pane-window-show-more-condensation",
+    "how-does-a-dehumidifier-affect-window-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}
