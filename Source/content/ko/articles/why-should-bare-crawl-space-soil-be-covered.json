@@ -1,0 +1,147 @@
+{
+  "robots": "inherit",
+  "seo_title": "바닥 아래 노출된 흙을 덮어야 하는 이유 | 주택 현상 연구실",
+  "meta_description": "EPA가 바닥 아래 흙을 플라스틱 시트로 덮어 지면에서 올라오는 수분을 막도록 권하는 이유를 설명합니다. 같은 문장에 있는 환기 지침만으로 전체 설계를 설명할 수는 없습니다.",
+  "h1": "바닥 아래의 노출된 흙은 왜 덮어야 할까?",
+  "dek": "흙은 바닥 아래 공간의 공기에 수분을 공급합니다. EPA는 지면에서 수분이 들어오는 것을 막기 위해 흙 위에 플라스틱 시트를 덮는 방법을 제시합니다. 같은 문장은 바닥 아래 공간을 충분히 환기하라고도 하지만, 현대적인 설계 전체를 설명하는 것은 아닙니다.",
+  "answer_first": "EPA는 바닥 아래 흙에 플라스틱 시트를 덮는 이유가 지면에서 수분이 들어오는 것을 막기 위해서라고 설명하면서, 동시에 바닥 아래 공간을 충분히 환기하라고 합니다. 덮개는 흙이라는 수분 발생원을 대상으로 합니다. 해당 페이지는 밀폐형·비환기식 바닥 아래 공간을 설명하지 않으므로 이 한 문장을 모든 시공 방식의 전체 설명으로 볼 수 없습니다.",
+  "claim_ids": [
+    "CRCV-01",
+    "CRCV-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "CRCV-01",
+      "text": "바닥 아래 공간의 흙에 플라스틱 시트를 덮는 목적은 지면에서 수분이 들어오는 것을 막는 것입니다. EPA는 같은 문장에서 바닥 아래 공간을 충분히 환기하라고도 합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 주택 습기 안내 페이지의 관리 항목에 이렇게 적혀 있습니다.",
+      "limitations": "이 문장은 흙 덮개와 환기를 함께 언급하지만, 밀폐되어 실내 환경으로 조절되는 바닥 아래 공간은 다루지 않습니다. 시트의 두께나 겹침 폭도 제시하지 않습니다."
+    },
+    {
+      "claim_id": "CRCV-02",
+      "text": "습한 바닥 아래 공기는 공기 누설을 통해 실내로 들어올 수도 있고 확산을 통해 건물 내부로 이동할 수도 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech는 바닥 아래 공간과 실내 사이의 누설을 공기가 수분을 운반하는 경로로 들고, 습한 바닥 아래 공기가 확산으로 건물 안에 들어올 수도 있다고 설명합니다.",
+      "limitations": "이는 수분 이동 경로의 목록입니다. 플라스틱 시트를 덮으면 두 경로가 모두 사라진다고도, 어느 쪽이 더 큰지도 말하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "지면에서 들어오는 수분을 막기 위해 흙을 플라스틱 시트로 덮으라는 내용과 같은 페이지에서 바닥 아래 공간을 충분히 환기하라는 내용입니다.",
+      "limitations": "일반적인 관리 목록의 한 항목입니다. 밀폐형 바닥 아래 공간에 관한 설명이 아니므로 해당 방식을 평가한 문장으로 읽어서는 안 됩니다."
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "바닥 아래 공기는 누설을 통해 실내에 들어올 수 있고 습한 바닥 아래 공기는 확산으로 건물 내부에 이동할 수 있습니다.",
+      "limitations": "양을 정량화하지 않으며 덮개 재료의 효과를 시험한 자료도 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "바닥 아래가 맨흙으로 드러나 있다면 흙 표면은 지속적인 수분 발생원입니다. 위쪽 방에서 물웅덩이가 보이지 않더라도 바닥 아래 공기는 실외나 실내보다 더 습할 수 있고, 틈이나 자재를 통해 위로 이동할 수 있습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-cover-is-aimed-at-the-ground",
+      "text": "덮개는 지면이라는 수분 발생원을 겨냥한다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA의 관리 목록은 바닥 아래 흙 위에 플라스틱 시트를 덮어 지면에서 수분이 들어오는 것을 막고, 바닥 아래 공간을 충분히 환기하라고 설명합니다. 앞부분은 흙과 공기 사이에 층을 만들어 지면에서 그 공간으로 직접 수분이 전달되는 것을 줄이는 방법입니다. 뒷부분도 같은 페이지에 있는 지침이며 이 글이 새로 덧붙인 조건이 아닙니다."
+    },
+    {
+      "type": "source_note",
+      "text": "플라스틱 덮개와 '충분한 환기'는 EPA의 같은 관리 권고에 함께 나옵니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-that-air-can-leave-the-crawl-space",
+      "text": "바닥 아래의 습한 공기는 위층으로 올라가는 경로도 갖는다"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Tech는 액체 물이 되기 전에 일어날 수 있는 두 가지 경로를 듭니다. 바닥 아래 공간과 실내 사이에 누설이 있으면 수증기를 포함한 공기가 실내로 들어옵니다. 또한 습한 바닥 아래 공기는 확산을 통해 건물 내부로 이동할 수 있습니다. 흙을 덮는 것은 발생원을 겨냥한 조치이지만, 해당 자료는 그것만으로 두 경로가 사라진다고 말하지 않습니다."
+    },
+    {
+      "type": "table",
+      "caption": "EPA 권고 문장에 실제로 포함된 내용과 포함되지 않은 내용.",
+      "headers": [
+        "문장에 포함된 내용",
+        "이해할 수 있는 의미",
+        "확대 해석해서는 안 되는 내용"
+      ],
+      "rows": [
+        [
+          "흙을 플라스틱 시트로 덮기",
+          "바닥 아래 공간으로 들어오는 지면 수분을 줄인다.",
+          "특정 두께, 이음부 테이프, 배수의 대체품을 지정한다."
+        ],
+        [
+          "동시에 충분히 환기하기",
+          "같은 페이지가 환기와 덮개를 함께 언급한다.",
+          "비환기식 조절 공간을 평가한다."
+        ],
+        [
+          "다른 자료의 위쪽 이동 경로",
+          "습한 공기가 누설이나 확산으로 위층에 들어올 수 있다.",
+          "덮개를 설치하면 문제가 반드시 끝난다."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "바닥 아래 공기가 누설을 통해 실내로 들어오고 습한 바닥 아래 공기가 확산으로 건물 안에 이동할 수도 있다는 내용은 Virginia Tech 자료에 나옵니다.",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "일반적인 목록을 바닥 아래 공간의 시공 사양으로 사용하지 마세요",
+      "text": "기존 지면 배수, 실외 지반의 경사, 이미 덮개가 설치되어 있는지에 따라 이 설명의 의미는 달라집니다. EPA 페이지는 점검 절차를 제공하지 않습니다. 이 글은 노출된 흙이 왜 수분 발생원으로 지목되는지 설명할 뿐입니다."
+    }
+  ],
+  "related_articles": [
+    "what-does-a-crawl-space-vapor-retarder-do",
+    "why-can-a-crawl-space-make-a-house-damp",
+    "how-can-crawl-space-air-reach-the-rooms-above"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "COVER-CRAWL-SOIL",
+  "locale": "ko",
+  "slug": "why-should-bare-crawl-space-soil-be-covered",
+  "translation_of": "COVER-CRAWL-SOIL",
+  "topic_id": "moisture"
+}
