@@ -1,0 +1,95 @@
+{
+  "robots": "inherit",
+  "seo_title": "__REPLACE_WITH_LOCALIZED_SEO_TITLE__",
+  "meta_description": "__REPLACE_WITH_LOCALIZED_META_DESCRIPTION__",
+  "h1": "__REPLACE_WITH_LOCALIZED_ARTICLE_HEADING__",
+  "dek": "__REPLACE_WITH_LOCALIZED_INTRODUCTION__",
+  "answer_first": "__REPLACE_WITH_A_CLEAR_DIRECT_ANSWER__",
+  "claim_ids": [
+    "__CLAIM_ID_001__"
+  ],
+  "source_ids": [
+    "__SOURCE_ID_001__"
+  ],
+  "claims": [
+    {
+      "claim_id": "__CLAIM_ID_001__",
+      "text": "__VERIFIABLE_CLAIM_IN_THIS_LOCALE__",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "__SOURCE_ID_001__"
+      ],
+      "supports": "__EXPLAIN_EXACTLY_WHAT_THE_SOURCE_SUPPORTS_IN_THIS_LOCALE__",
+      "limitations": "__EXPLAIN_WHAT_THE_SOURCE_DOES_NOT_ESTABLISH_IN_THIS_LOCALE__"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "__SOURCE_ID_001__",
+      "title": "__EXACT_SOURCE_DOCUMENT_TITLE__",
+      "publisher": "__ACTUAL_PUBLISHER_OR_ISSUING_ORGANIZATION__",
+      "source_type": "__ACCURATE_SOURCE_TYPE__",
+      "url": "https://__VERIFIED_DIRECT_SOURCE_URL__",
+      "published_at": "",
+      "accessed_at": "YYYY-MM-DD",
+      "supports": "__SOURCE_SUPPORT_SCOPE_IN_THIS_ARTICLE_LOCALE__",
+      "limitations": "__SOURCE_LIMITATIONS_IN_THIS_ARTICLE_LOCALE__"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "__UNIQUE_SECTION_ANCHOR__",
+      "text": "__LOCALIZED_SECTION_HEADING__"
+    },
+    {
+      "type": "paragraph",
+      "text": "__EXPLAIN_THE_MECHANISM_OR_ANSWER_WITH_VERIFIABLE_DETAILS__"
+    },
+    {
+      "type": "source_note",
+      "text": "__LOCALIZED_NOTE_EXPLAINING_WHICH_SOURCE_SUPPORTS_THE_NEARBY_PARAGRAPH__",
+      "source_ids": [
+        "__SOURCE_ID_001__"
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "__LOCALIZED_LIST_ITEM__",
+        "__LOCALIZED_LIST_ITEM__"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "__LOCALIZED_TABLE_CAPTION__",
+      "headers": [
+        "__COLUMN_1__",
+        "__COLUMN_2__"
+      ],
+      "rows": [
+        [
+          "__ROW_1_COLUMN_1__",
+          "__ROW_1_COLUMN_2__"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "__LOCALIZED_CALLOUT_TITLE__",
+      "text": "__LOCALIZED_CALLOUT_TEXT__"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [
+    "__EXISTING_TOPIC_ID__"
+  ],
+  "content_id": "__STABLE_SHARED_CONTENT_ID__",
+  "locale": "__CANONICAL_LOCALE_FOR_DIRECTORY__",
+  "slug": "__LOWERCASE_KEBAB_CASE_SLUG__",
+  "translation_of": "__SAME_VALUE_AS_CONTENT_ID__",
+  "topic_id": "__EXISTING_TOPIC_ID__"
+}
