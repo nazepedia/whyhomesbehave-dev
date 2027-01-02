@@ -1,0 +1,145 @@
+{
+  "robots": "inherit",
+  "seo_title": "表面温度を上げると結露が減るのはなぜ？｜住まいの現象研究室",
+  "meta_description": "表面温度が露点を下回ると結露が起こるため、冷たい窓や壁の表面を暖かく保つと結露条件が変わる仕組みを説明します。",
+  "h1": "表面温度を上げるとなぜ結露が減るの？",
+  "dek": "結露は周囲の空気の露点より冷たい表面に生じます。表面温度を上げると露点との差が広がり、水蒸気が液体になる条件を満たしにくくなります。",
+  "answer_first": "表面温度が周囲の空気の露点より低いと、水蒸気がその表面に凝結します。表面を暖めて露点より高く保てば、結露は起こりにくくなります。ただし、室内の水蒸気量が増えれば露点も上がるため、表面温度だけですべての結露を防げるとは限りません。",
+  "claim_ids": [
+    "RSTC-01",
+    "RSTC-02",
+    "RSTC-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD-GUIDE-CH2",
+    "VT-EXT-MOISTURE-2020",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "RSTC-01",
+      "text": "表面温度が周囲の空気の露点を下回ると、結露が起こる場合があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ],
+      "supports": "EPAおよび気象機関の露点・表面結露に関する資料。",
+      "limitations": "実際の結露は局所的な空気条件や表面状態にも左右されます。"
+    },
+    {
+      "claim_id": "RSTC-02",
+      "text": "表面温度を上げると、表面が露点を下回る可能性が低くなります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "EPAは冷たい表面の温度を高める方法を住宅水分管理の選択肢として挙げています。",
+      "limitations": "必要な温度上昇量や、すべての建材に適用できる方法は示されていません。"
+    },
+    {
+      "claim_id": "RSTC-03",
+      "text": "室内水蒸気量が増えると露点が上がり、表面温度を上げても結露が残る場合があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "露点と相対湿度の関係に関する気象資料。",
+      "limitations": "特定住宅の水蒸気量や表面温度を測定していません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD-GUIDE-CH2",
+      "title": "Mold Remediation in Schools and Commercial Buildings Guide: Chapter 2",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage (based on EPA 402-K-01-001, reprinted September 2008)",
+      "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-2",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "冷たい表面を暖めることと結露の関係。",
+      "limitations": "一般的な助言であり、特定の窓の温度計算ではありません。"
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "表面温度と露点の関係、および水蒸気移動に関する説明。",
+      "limitations": "特定の壁構成の性能を評価していません。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "窓の結露を減らすための表面温度と室内水分の考え方。",
+      "limitations": "製品推奨や改修仕様ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "結露を理解するには、空気中の水蒸気量だけでなく、水蒸気が触れる表面の温度を見る必要があります。ガラスや壁が十分に冷たければ、室内の空気がその表面で露点に達し、水が生じます。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-comparison-is-surface-versus-dew-point",
+      "text": "表面が露点より冷たくなると水が生じる"
+    },
+    {
+      "type": "paragraph",
+      "text": "空気の露点は、その空気に含まれる水蒸気量に応じて決まります。窓ガラスや配管などの表面温度が露点を下回ると、空気中の水蒸気が液体の水に変わります。部屋全体の空気が飽和していなくても、冷たい表面だけで結露が起こることがあります。"
+    },
+    {
+      "type": "source_note",
+      "text": "露点と表面結露の関係は、EPAおよび気象機関の資料に基づいています。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020",
+        "EPA-MOLD-GUIDE-CH2"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-storm-window-is-one-residential-example",
+      "text": "表面温度が上がり、周囲の空気の露点を上回れば、水蒸気が表面で凝結する条件は満たされにくくなります。EPAは空気循環や断熱、ストームウィンドウなどを冷たい表面の温度を高める方法として挙げています。"
+    },
+    {
+      "type": "paragraph",
+      "text": "室内の水蒸気量が増えると露点は上がります。そのため、表面を少し暖めても、湿度が高い状態では結露が続くことがあります。表面温度と露点の両方を理解する必要があり、この記事は特定住宅の対策を指定するものではありません。"
+    },
+    {
+      "type": "source_note",
+      "text": "住宅情境下以提高冷表面溫度控制凝結，例子含防風窗。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "提高表面溫度不是唯一，也不自動成功",
+      "text": "若空氣的露點升得更高，表面即使暖了一些仍可能低於它。指引因此保留另一個方向：降低空氣中的水分。本文不在兩者之中替任何一戶選擇。"
+    }
+  ],
+  "related_articles": [
+    "why-do-cold-surfaces-collect-water-first",
+    "why-can-moving-air-warm-a-cold-surface",
+    "why-do-storm-windows-keep-interior-glass-warmer"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "RAISE-SURFACE-TEMPERATURE",
+  "locale": "ja",
+  "slug": "why-does-raising-surface-temperature-reduce-condensation",
+  "translation_of": "RAISE-SURFACE-TEMPERATURE",
+  "topic_id": "condensation"
+}

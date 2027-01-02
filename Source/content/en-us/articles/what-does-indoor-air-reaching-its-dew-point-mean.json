@@ -1,0 +1,146 @@
+{
+  "robots": "inherit",
+  "seo_title": "What Indoor Air Reaching Its Dew Point Means | Why Homes Behave",
+  "meta_description": "Defines dew point and explains what saturation means indoors — and why liquid usually appears on cold surfaces first rather than filling a room with fog.",
+  "h1": "What Does It Mean When Indoor Air Reaches Its Dew Point?",
+  "dek": "Dew point is a temperature. At constant pressure, cooling air down to that temperature brings relative humidity to 100%. Cool it further, and excess water vapor turns into liquid.",
+  "answer_first": "Reaching the dew point means that parcel of air is saturated at that pressure. As the National Weather Service defines it, any further cooling forces water vapor out as liquid. Indoors, that liquid typically shows up on a surface that has already cooled to the dew point rather than turning the whole room into fog.",
+  "claim_ids": [
+    "IDPM-01",
+    "IDPM-02",
+    "IDPM-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT-RH",
+    "VT-EXT-MOISTURE-2020",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "IDPM-01",
+      "text": "Dew point is the temperature to which air must be cooled, at constant pressure, to reach 100% relative humidity; cooling further turns water vapor into liquid.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT-RH"
+      ],
+      "supports": "Direct definition from the National Weather Service.",
+      "limitations": "The webpage’s liquid examples are fog and precipitation, and its context is outdoor comfort. Constant pressure is part of the definition."
+    },
+    {
+      "claim_id": "IDPM-02",
+      "text": "At 100% relative humidity, air is saturated at the dew point temperature, and excess water vapor condenses into liquid.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech’s fact sheet aligns with the NWS definition and adds that warm air can hold more water vapor.",
+      "limitations": "Provides no indoor-specific correction formula."
+    },
+    {
+      "claim_id": "IDPM-03",
+      "text": "In homes, that liquid is commonly observed on cold surfaces such as the inside of windows in cold weather.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA cites water droplets on the inside of windows as an example of moisture condensing on cold surfaces when temperature drops.",
+      "limitations": "Does not claim that air in the center of the room must reach its dew point first."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT-RH",
+      "title": "Dew Point vs Humidity",
+      "publisher": "National Weather Service",
+      "source_type": "Government weather explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Constant-pressure definition of dew point and phase change to liquid below that temperature.",
+      "limitations": "Outdoor weather explainer. Fog, precipitation, and summer comfort bands cannot be treated as indoor labels or targets."
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Home-oriented wording for saturation, dew point, and condensation of excess water vapor.",
+      "limitations": "Contains no data table."
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "Cold surfaces — especially windows — as visible condensation locations inside homes.",
+      "limitations": "Examples are not the only possible locations."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "“Reaching the dew point” does not mean a hygrometer broke or that air spontaneously created water. It describes a temperature threshold: if this air cools to that mark, it reaches saturation."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-temperature-at-constant-pressure",
+      "text": "It is a temperature at constant pressure"
+    },
+    {
+      "type": "paragraph",
+      "text": "The National Weather Service defines dew point as the temperature air must be cooled to, at constant pressure, to reach 100% relative humidity. At that point the air can no longer keep additional water as vapor; cool it further and water vapor must leave as liquid. Virginia Tech’s residential moisture sheet uses the same pairing: 100% relative humidity means saturation, and that temperature is the dew point."
+    },
+    {
+      "type": "source_note",
+      "text": "Definitions are from the National Weather Service and Virginia Tech; outdoors, the NWS notes liquid appears as fog or precipitation.",
+      "source_ids": [
+        "NWS-DEWPOINT-RH",
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-room-rarely-does-this-all-at-once",
+      "text": "A whole room rarely reaches it all at once"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA’s household example focuses on cold surfaces: as temperatures drop, moisture condenses on the inside of windows. Window glass can be far colder than the middle of the room. Indoors, “air reaching its dew point” usually needs a location attached — which thin layer of air, touching which surface. A 50% reading from the center of the room does not answer that."
+    },
+    {
+      "type": "source_note",
+      "text": "Cold surfaces, especially windows, are visible locations where condensation forms in homes.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do not carry outdoor weather comfort bands into the living room",
+      "text": "The NWS page’s dew point bands such as 55 and 65 describe outdoor summer feel. You can borrow the physical definition, not the comfort bands. A separate article explains why that chart is not an indoor target."
+    }
+  ],
+  "related_articles": [
+    "why-an-outdoor-dew-point-chart-is-not-an-indoor-target",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-can-cooling-air-push-water-vapor-into-liquid"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "INDOOR-DEW-POINT-MEANING",
+  "locale": "en-US",
+  "slug": "what-does-indoor-air-reaching-its-dew-point-mean",
+  "translation_of": "INDOOR-DEW-POINT-MEANING",
+  "topic_id": "condensation"
+}

@@ -1,0 +1,214 @@
+{
+  "content_id": "how-does-exterior-insulation-change-interior-condensation-risk",
+  "locale": "zh-TW",
+  "slug": "how-does-exterior-insulation-change-interior-condensation-risk",
+  "translation_of": "how-does-exterior-insulation-change-interior-condensation-risk",
+  "topic_id": "condensation",
+  "seo_title": "外牆外保溫如何降低牆內結露風險？",
+  "meta_description": "外保溫可提高牆體覆板等敏感層的溫度，降低部分寒冷季節結露風險；效果取決於氣候、厚度與牆體細節。",
+  "h1": "外牆外保溫如何改變室內結露風險？",
+  "dek": "外保溫可讓原有牆體層在寒冷季節保持較暖，但不能取代雨水控制、氣密設計與依氣候進行的整體熱濕評估。",
+  "answer_first": "外保溫通常能提高牆體敏感層溫度，降低部分結露風險；適用程度取決於牆體層次、保溫比例、氣候及乾燥能力。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "外牆外側增加保溫層，通常可使原有牆體覆板及部分內層在寒冷季節維持較高溫度，降低這些層面低於室內濕空氣露點的機會。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源「BSD-163: Controlling Cold-Weather Condensation Using Insulation、ETW: Wall — Exterior Insulation Finish Systems (EIFS) Wall Construction」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "外保溫可降低部分牆內結露風險，但效果取決於外保溫厚度、內外層保溫比例、氣候、室內濕度與空氣控制品質。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「BSD-163: Controlling Cold-Weather Condensation Using Insulation、Building Science Introduction — Moisture Flow」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "外保溫系統仍需有效雨水控制層、接縫與穿透部位細節，以及適當排水／乾燥路徑；外保溫不能取代防雨與氣密設計。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「ETW: Wall — Exterior Insulation Finish Systems (EIFS) Wall Construction、Building Science Introduction — Moisture Flow」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    },
+    {
+      "claim_id": "C04",
+      "text": "炎熱潮濕或長時間冷房的環境中，水氣流動方向和冷凝位置可能與寒冷冬季不同，不能把寒冷氣候結論套用到所有住宅。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「BSD-163: Controlling Cold-Weather Condensation Using Insulation、Building Science Introduction — Moisture Flow」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "BSD-163: Controlling Cold-Weather Condensation Using Insulation",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/digests/bsd-controlling-cold-weather-condensation-using-insulation?searchterm=interstitial+condensation",
+      "supports": "支持外側保溫可提高牆體覆板等敏感層溫度，減少寒冷季節牆內結露風險；保溫程度應與牆體及氣候相符。",
+      "limitations": "聚焦寒冷季節與特定牆體分析，不能直接提供所有氣候與材料組合的通用比例。",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_organization",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "ETW: Wall — Exterior Insulation Finish Systems (EIFS) Wall Construction",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/enclosures-that-work/high-r-value-wall-assemblies/high-r-wall-exterior-insulation-finish-systems-eifs-wall-construction",
+      "supports": "支持外保溫提高覆板溫度並降低空氣滲漏結露風險；雨水控制層、排水與通風細節仍重要。",
+      "limitations": "案例聚焦 EIFS 類牆體，不代表所有外保溫系統有相同構造或性能。",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_organization",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "支持建築水分流動受到溫度、濕度、空氣流動與材料特性共同影響。",
+      "limitations": "概論性資料，未取代特定牆體的熱濕模擬或工程設計。",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exterior-insulation-temperature",
+      "text": "外保溫如何改變牆體溫度？"
+    },
+    {
+      "type": "paragraph",
+      "text": "外牆外保溫是在結構牆、覆板或其他牆體層次的外側增加保溫材料。寒冷季節，外側保溫能減少室內熱量向外流失，並讓原有牆體覆板等敏感層維持較高溫度。當這些層面的溫度較高，濕空氣接觸它們時便較不容易低於露點，牆內結露風險可能隨之降低。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "本段「外牆外保溫是在結構牆、覆板或其他牆體層次的外側增加保溫材」的說明參照 BSD-163: Controlling Cold-Weather Condensation Using Insulation、ETW: Wall — Exterior Insulation Finish Systems (EIFS) Wall Construction；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ratio-and-location",
+      "text": "保溫厚度與位置為什麼重要？"
+    },
+    {
+      "type": "paragraph",
+      "text": "外保溫並非只要加上一層就能保證沒有結露。原有牆體內側保溫程度、外側保溫厚度、當地冬季設計溫度、室內濕度與空氣滲漏程度，都會共同決定各層實際溫度。外保溫提供多少熱阻，以及原有保溫如何分布，會影響敏感層是否足夠溫暖。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "本段「外保溫並非只要加上一層就能保證沒有結露。原有牆體內側保溫」的說明參照 BSD-163: Controlling Cold-Weather Condensation Using Insulation、Building Science Introduction — Moisture Flow；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rain-air-control",
+      "text": "外保溫不能取代雨水與氣密管理"
+    },
+    {
+      "type": "paragraph",
+      "text": "牆體耐久性也取決於雨水是否能被阻擋、排出，以及材料是否有適當乾燥路徑。Building Science Corporation 的 EIFS 牆體資料指出，外保溫可提高覆板溫度，但窗戶、門、接縫與穿透部位仍需妥善處理，並應有可靠的排水與水分控制層。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "本段「牆體耐久性也取決於雨水是否能被阻擋、排出，以及材料是否有」的說明參照 ETW: Wall — Exterior Insulation Finish Systems (EIFS) Wall Construction；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "climate-dependence",
+      "text": "氣候會改變水氣分析結果"
+    },
+    {
+      "type": "paragraph",
+      "text": "寒冷季節常見的水氣遷移方向，不一定適用於炎熱潮濕、長時間使用空調的住宅；內外溫差、室外含濕量與冷房運轉都可能改變牆體中的溫度和水氣分布。因此，改造前應按實際牆體組合和所在地環境評估，而非只沿用單一通用做法。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "本段「寒冷季節常見的水氣遷移方向，不一定適用於炎熱潮濕、長時間」的說明參照 BSD-163: Controlling Cold-Weather Condensation Using Insulation、Building Science Introduction — Moisture Flow；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "外保溫是整體圍護結構設計的一部分。若牆體已有滲水或內部潮濕，應先確認水源與乾燥條件，再設計保溫改造。",
+      "title": "外保溫是整體圍護結構設計的一部分"
+    }
+  ],
+  "related_articles": [
+    "what-is-interstitial-condensation-in-a-wall",
+    "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

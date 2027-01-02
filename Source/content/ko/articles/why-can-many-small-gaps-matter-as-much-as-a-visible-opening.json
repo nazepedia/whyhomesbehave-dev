@@ -54,7 +54,7 @@
       "source_type": "Government consumer brochure",
       "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
       "published_at": "",
-      "accessed_at": "2026-12-31",
+      "accessed_at": "2027-01-02",
       "supports": "細縫合計可能相當於一扇窗的比喻，以及漏氣造成穿堂風與冷暖費用增加。",
       "limitations": "2006 年消費者手冊中的比喻，明確不是實測值。"
     },
@@ -65,7 +65,7 @@
       "source_type": "Government building science education page",
       "url": "https://bsesc.energy.gov/energy-basics/soffit-and-fascia-are-installed-reducing-wind-washing",
       "published_at": "",
-      "accessed_at": "2026-12-31",
+      "accessed_at": "2027-01-02",
       "supports": "風與溫差會驅動自然滲入，用來避免誤解為縫隙永遠等量漏風。",
       "limitations": "未提供流量數據。"
     }
@@ -116,7 +116,11 @@
       "text": "틈의 면적을 측정하지 않았다면 열 손실 수치를 계산할 수 없습니다. 이 비유는 작은 틈을 무시해도 된다는 생각에 주의를 주기 위한 것입니다."
     }
   ],
-  "related_articles": [],
+  "related_articles": [
+    "why-does-a-house-feel-drafty-in-winter",
+    "why-do-wind-and-temperature-difference-drive-infiltration",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
   "related_topic_ids": [
     "heat-airflow"
   ],

@@ -1,0 +1,193 @@
+{
+  "slug": "why-can-a-window-air-conditioner-create-local-cold-spots",
+  "topic_id": "heat-airflow",
+  "seo_title": "Why Can a Window Air Conditioner Create Local Cold Spots?",
+  "meta_description": "The airflow direction, installation location, and room airflow paths of a window air conditioner affect how evenly cool air is distributed. Learn why localized cold spots occur and how to improve air distribution.",
+  "h1": "Why Can a Window Air Conditioner Create Local Cold Spots?",
+  "dek": "The air discharged by an air conditioner reaches the area in its airflow path first. If mixing within the room is insufficient, that area may become much colder than other locations.",
+  "answer_first": "A window air conditioner discharges cool air through a fixed outlet. If the airflow is concentrated in one direction, the unit is installed in a corner, or furniture blocks the airflow, cool air may remain localized instead of mixing evenly throughout the room. The area near the outlet may feel cold while more distant areas remain warm. Adjusting the louvers and increasing air circulation may help reduce the difference.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "A window air conditioner sends cool air from its discharge outlet. If the airflow is concentrated in one area, the area near the outlet may be colder than other parts of the room.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ENERGY STAR notes that the installation location and airflow direction of a room air conditioner affect cool-air distribution. For corner installations, it recommends choosing a model that can direct airflow toward the areas that need cooling.",
+      "limitations": "The product-selection guide does not provide temperature-field measurements for a specific room or quantify temperature differences near the air outlet."
+    },
+    {
+      "claim_id": "C02",
+      "text": "When the unit is located in a room corner or airflow is obstructed by furniture, curtains, or partitions, cool air may have difficulty reaching the far end of the room evenly.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ENERGY STAR's room-air-conditioner guidance emphasizes equipment placement and airflow direction. This supports checking whether furniture, curtains, or partitions interfere with cool air reaching other areas.",
+      "limitations": "The source does not directly test every furniture arrangement listed in this article. The effect depends on discharge direction, room geometry, and the location of obstructions."
+    },
+    {
+      "claim_id": "C03",
+      "text": "Adjusting the airflow direction appropriately and using a circulation fan to mix the air may improve temperature differences between areas of the room. Results depend on the room layout.",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ENERGY STAR recommends using an additional fan when needed to distribute cool air to other parts of the room. This supports the recommendation to improve local air mixing with circulating airflow.",
+      "limitations": "Effectiveness depends on fan placement and speed, room shape, and occupant needs. The source does not guarantee that every arrangement will eliminate temperature differences."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Room Air Conditioners",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/room_air_conditioners",
+      "source_type": "government_program",
+      "supports": "The installation location and airflow direction of a window or room air conditioner affect cool-air distribution. For a unit near a room corner, consider whether the model can direct airflow toward the areas that need it.",
+      "limitations": "This is a product-selection guide and does not provide airflow simulations for every room geometry.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Room Air Conditioners",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/room_air_conditioners",
+      "source_type": "government_program",
+      "supports": "Using an additional fan can help distribute cool air to other parts of the room. Improper installation may also allow air leakage and reduce comfort.",
+      "limitations": "These are general recommendations; actual results depend on room size, partitions, furniture, and fan placement.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A window air conditioner delivers cooled air directly into the room; it does not instantly bring the entire room to a uniform temperature. If the outlet faces a sofa, bed, or regular work area, people nearby may feel cold first while the opposite end of the room remains warm, creating a localized cold spot.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The verifiable information in this section is based on the cited sources. Actual results depend on the building construction, climate, and equipment conditions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-path",
+      "text": "Airflow Direction and Room Airflow Paths"
+    },
+    {
+      "type": "paragraph",
+      "text": "When an air conditioner is installed in a room corner, its discharge may travel mainly along one wall and may not naturally cover the entire space. Furniture, curtains, screens, and open furniture arrangements can also alter airflow paths. This does not necessarily mean the unit is faulty; the cool air may simply not be mixing sufficiently with the rest of the room air.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The verifiable information in this section is based on the cited sources. Actual results depend on the building construction, climate, and equipment conditions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "temperature-varies-by-location",
+      "text": "Why Does a Thermometer Reading Not Necessarily Represent the Entire Room?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Temperature varies within a room with location, sunlight, exterior-wall insulation, furniture obstructions, and air circulation. Areas near the outlet or exposed to a direct cold draft may feel colder than areas farther away. A reading from just one location may miss differences elsewhere; for comparisons, measure at similar heights and avoid spots directly in the airflow.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "ENERGY STAR advises users to consider the air conditioner's location and airflow direction and notes that an additional fan can help distribute air. Temperature differences between measurement locations are conditional outcomes of the room's airflow distribution."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "improve-air-distribution",
+      "text": "How Can Air Distribution Be Improved?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Adjust the air-direction louvers to prevent cold air from blowing directly onto a regular seat or bed for extended periods.",
+        "Make sure curtains, cabinets, or large furniture do not block the air outlet.",
+        "Depending on the room shape, use a circulation fan to mix cool air with warmer air; the fan does not necessarily need to blow directly at people.",
+        "Seal around the unit as required by the manufacturer to prevent outdoor warm air from continuously entering through installation gaps."
+      ],
+      "claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "ENERGY STAR recommends paying attention to installation location, airflow direction, additional fans, and installation gaps. Follow the equipment manual for specific procedures."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "If a cold spot is accompanied by ice buildup, unusual noise, water leakage, or prolonged operation without stable cooling, airflow distribution alone is not an adequate explanation. The filter, drainage, refrigerant system, and overall equipment condition should also be inspected.",
+      "title": "A Localized Cold Spot Does Not Necessarily Mean the Unit Is Faulty",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The verifiable information in this section is based on the cited sources. Actual results depend on the building construction, climate, and equipment conditions."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-effect-of-a-kitchen-range-hood-on-house-pressure",
+    "how-does-air-leakage-at-electrical-outlets-affect-comfort"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-005",
+  "translation_of": "WHB-ZHTW-009-005",
+  "locale": "en-US"
+}

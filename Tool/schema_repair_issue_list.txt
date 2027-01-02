@@ -1,0 +1,93 @@
+WhyHomesBehave 繁體中文文章問題檔案列表
+GitHub Repo：https://github.com/nazepedia/whyhomesbehave-dev
+掃描日期：2027-01-01
+有問題文章：15 篇
+
+001. Source/content/zh-tw/articles/what-is-the-effect-of-furniture-placement-on-airflow.json（9 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[7].style：list.style 只能是 unordered 或 ordered。
+002. Source/content/zh-tw/articles/why-can-a-room-above-a-garage-be-hard-to-heat.json（9 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[10].style：list.style 只能是 unordered 或 ordered。
+003. Source/content/zh-tw/articles/why-can-a-tightly-sealed-house-need-mechanical-ventilation.json（9 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+004. Source/content/zh-tw/articles/why-can-a-window-air-conditioner-create-local-cold-spots.json（9 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[9].style：list.style 只能是 unordered 或 ordered。
+005. Source/content/zh-tw/articles/why-can-an-open-stairwell-affect-temperature-distribution.json（9 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] claims[0].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[0].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[1].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[1].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] claims[2].supports：Claim 證據支持說明缺漏或不是非空字串。
+     - [error] claims[2].limitations：Claim 證據限制說明缺漏或不是非空字串。
+     - [error] content_blocks[12].style：list.style 只能是 unordered 或 ordered。
+006. Source/content/zh-tw/articles/how-can-air-leaks-carry-moisture-into-an-attic.json（3 個問題）
+     - [error] 結構：sources 欄位必須是陣列
+     - [error] 結構：claims 欄位必須是陣列
+     - [error] 結構：content_blocks 欄位必須是陣列
+007. Source/content/zh-tw/articles/how-do-houseplants-affect-indoor-humidity.json（3 個問題）
+     - [error] 結構：sources 欄位必須是陣列
+     - [error] 結構：claims 欄位必須是陣列
+     - [error] 結構：content_blocks 欄位必須是陣列
+008. Source/content/zh-tw/articles/how-do-thermal-curtains-change-window-surface-temperature.json（3 個問題）
+     - [error] 結構：sources 欄位必須是陣列
+     - [error] 結構：claims 欄位必須是陣列
+     - [error] 結構：content_blocks 欄位必須是陣列
+009. Source/content/zh-tw/articles/how-do-window-treatments-affect-condensation.json（3 個問題）
+     - [error] 結構：sources 欄位必須是陣列
+     - [error] 結構：claims 欄位必須是陣列
+     - [error] 結構：content_blocks 欄位必須是陣列
+010. Source/content/zh-tw/articles/how-does-a-ceiling-fan-change-perceived-temperature.json（3 個問題）
+     - [error] 結構：sources 欄位必須是陣列
+     - [error] 結構：claims 欄位必須是陣列
+     - [error] 結構：content_blocks 欄位必須是陣列
+011. Source/content/zh-tw/articles/how-does-a-clothes-dryer-vent-affect-indoor-air.json（3 個問題）
+     - [error] 結構：sources 欄位必須是陣列
+     - [error] 結構：claims 欄位必須是陣列
+     - [error] 結構：content_blocks 欄位必須是陣列
+012. Source/content/zh-tw/articles/why-do-cold-water-pipes-sweat.json（3 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+013. Source/content/zh-tw/articles/why-does-an-air-conditioner-remove-humidity.json（3 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+014. Source/content/zh-tw/articles/why-does-indoor-humidity-rise-during-winter.json（3 個問題）
+     - [error] sources[1].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[2].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+     - [error] sources[3].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。
+015. Source/content/zh-tw/articles/can-adding-insulation-make-moisture-problems-worse.json（1 個問題）
+     - [error] sources[0].published_at：來源發布日期缺漏或格式不正確；若原始來源無法確認日期，應使用空字串。

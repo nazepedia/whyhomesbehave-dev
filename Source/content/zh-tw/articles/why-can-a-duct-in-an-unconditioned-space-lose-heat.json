@@ -1,0 +1,276 @@
+{
+  "content_id": "whb-why-can-a-duct-in-an-unconditioned-space-lose-heat",
+  "locale": "zh-TW",
+  "slug": "why-can-a-duct-in-an-unconditioned-space-lose-heat",
+  "translation_of": "whb-why-can-a-duct-in-an-unconditioned-space-lose-heat",
+  "topic_id": "heat-airflow",
+  "seo_title": "為什麼未調節空間的風管會損失熱量？傳導與漏氣解析｜住宅現象研究室",
+  "meta_description": "探討空調風管配置於閣樓、車庫或爬行空間等未調節區域時，如何透過管壁傳導、送回風漏氣與系統壓差失衡造成熱量損失、結露及室內空氣品質風險。",
+  "h1": "為什麼未調節空間的風管會損失熱量？",
+  "dek": "當冷暖氣流經沒有溫濕度控制的閣樓、車庫或爬行空間時，風管便同時承受極端溫差與壓差考驗；實際損失多少熱量，取決於隔熱品質、接縫氣密、管線長度與壓差平衡。",
+  "answer_first": "未調節空間（如通風閣樓、車庫或爬行空間）的溫度往往比室內極端許多，因此風管會透過兩條主要途徑流失熱量（或夏季吸收多餘熱量）：一是跨越管壁與外包隔熱層的「傳導熱交換」，二是接縫老化或破損導致的「送風／回風漏氣」。此外，漏氣不平衡還會改變整棟房子的室內壓力並誘發更多外部空氣滲入，並可能在夏季冷風管表面引發冷凝與空氣品質問題；實際嚴重程度取決於風管密封狀態、隔熱等級、長度與氣候溫差。",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "位於未調節空間的風管因管內調節空氣與周圍環境存在較大溫差，即使風管完全氣密，仍會依表面積、隔熱層熱阻與溫差發生傳導熱損失（或夏季得熱）。",
+      "supports": "來源 「U.S. Department of Energy — Energy Saver」、「ASHRAE Handbook — Fundamentals」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "送風風管漏氣會直接將已加熱或冷卻的空氣逸散至未調節空間，而回風風管漏氣則會把未經調節且可能高溫、低溫、多塵或潮濕的空氣抽入系統。",
+      "supports": "來源 「ENERGY STAR — Home Sealing, Insulation & Ducts Guidance」、「Building America Solution Center」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ],
+      "text": "當送風側與回風側的漏氣量不相等時，會在建築內部造成正壓或負壓失衡，進一步迫使額外的室外或未調節空氣透過建築縫隙進出。",
+      "supports": "來源 「Building America Solution Center」、「ASHRAE Handbook — Fundamentals」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "夏季冷氣風管穿越潮濕未調節空間時，若外部隔熱破損、被壓扁或防潮層不連續，冷表面低於露點便可能結露，進而造成滴水、建材受潮與黴菌風險。",
+      "supports": "來源 「ENERGY STAR — Home Sealing, Insulation & Ducts Guidance」、「Building America Solution Center」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "若位於車庫、閣樓或爬行空間的回風風管發生滲漏，除了能耗增加，還可能將灰塵、異味、隔熱纖維或車庫廢氣抽入居住空間，影響室內空氣品質與安全。",
+      "supports": "來源 「ENERGY STAR — Home Sealing, Insulation & Ducts Guidance」、「Building America Solution Center」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明的依據；支持範圍以來源實際討論內容為限。",
+      "limitations": "來源提供一般原理、指引或特定情境的資料，並未對本文所指的個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "U.S. Department of Energy — Energy Saver",
+      "url": "https://www.energy.gov/energysaver",
+      "source_type": "government_agency",
+      "supports": "支持風管在閣樓與地下空間產生熱損失與漏氣的一般物理概念，以及密封與隔熱對風管系統效率的重要性。",
+      "limitations": "提供住宅層級原則說明，未針對特定屋齡或各別風管系統尺寸估算確定損耗百分比。",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": "",
+      "claim_ids": [
+        "CLM-01"
+      ]
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "ENERGY STAR — Home Sealing, Insulation & Ducts Guidance",
+      "url": "https://www.energystar.gov/",
+      "source_type": "government_agency",
+      "supports": "支持風管漏氣可能造成舒適度下降、能源浪費、壓差問題，以及抽入灰塵與潛在污染空氣的風險說明。",
+      "limitations": "主要依據美國常見中央風管住宅型態，若是無風管分離式系統，則不適用相同管道漏氣模式（但仍需留意冷媒管保溫與結露）。",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency / U.S. Department of Energy (ENERGY STAR)",
+      "published_at": "",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-04",
+        "CLM-05"
+      ]
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Building America Solution Center",
+      "url": "https://basc.pnnl.gov/",
+      "source_type": "national_laboratory",
+      "supports": "支持送風漏氣與回風漏氣差異、不平衡壓差驅動額外滲漏、防潮層連續性與冷凝風險，以及將風管配置於已調節空間之設計概念。",
+      "limitations": "涉及北美氣候區與建築規範建議，現場檢修與改造仍須結合當地法規與系統實際空間條件評估。",
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory / U.S. Department of Energy (PNNL / DOE)",
+      "published_at": "",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ]
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_standard",
+      "supports": "支持管道傳導熱傳與對流關係、空氣流動壓損與系統平衡壓差之工程理論基礎。",
+      "limitations": "工程手冊偏向理想化與標準計算框架，實際老化膠帶、彎折軟管與施工缺漏須透過現場測試才能掌握。",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "published_at": "",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-03"
+      ]
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-is-unconditioned-space",
+      "text": "什麼是「未調節空間」？溫差越大，損失通常越快"
+    },
+    {
+      "type": "paragraph",
+      "text": "所謂「未調節空間」，是指不在冷暖空調控制範圍內、通常位於主要熱邊界之外的區域，例如通風閣樓、車庫、沒有空調的儲藏區、或是通風式爬行空間。在氣候劇烈變化的季節，未調節空間的溫度往往遠離人體舒適範圍：盛夏午後的通風閣樓可能變得非常悶熱，寒冬夜晚的爬行空間或閣樓則可能接近室外低溫。"
+    },
+    {
+      "type": "paragraph",
+      "text": "當風管載著剛加熱或冷卻的空氣穿越這些區域時，管內與管外便形成很大的溫差。熱量總是自發地從高溫處流向低溫處——冬季暖氣熱量往外逃，夏季冷氣則不斷吸收閣樓的熱。這種環境與在客廳天花板夾層內走管線的情況截然不同。"
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於未調節空間溫差如何造成熱傳推動力的說明，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "conduction-vs-leakage",
+      "text": "熱損失的兩條路徑：管壁傳導與接縫漏氣"
+    },
+    {
+      "type": "paragraph",
+      "text": "許多人以為只要風管外面包了銀色隔熱層，熱就不會流失。其實風管熱損主要包含「傳導」與「漏氣」兩個機制：即使接縫完全不漏氣，熱量仍會緩慢穿過風管管壁與隔熱層，管線越長、隔熱越薄或遭擠壓變形、溫差越大，傳導損失就越多。"
+    },
+    {
+      "type": "paragraph",
+      "text": "另一條往往影響更直接的路徑是「漏氣」。風管在運作時內部帶有壓力：送風管為正壓，接縫脫膠、固定束帶鬆脫或軟管破損時，會把花費電能調節過的空氣直接噴進閣樓；回風管為負壓，若有破洞或接縫不密，則會把未調節空間的空氣持續吸進風箱與室內循環，迫使主機處理額外的熱負荷與濕氣。"
+    },
+    {
+      "type": "table",
+      "caption": "未調節空間風管主要熱損失途徑與連帶影響",
+      "headers": [
+        "損失機制",
+        "氣流／熱量方向",
+        "常見發生原因",
+        "主要後果"
+      ],
+      "rows": [
+        [
+          "管壁傳導熱交換",
+          "冬季往外散熱；夏季往內吸熱",
+          "風管隔熱 R 值不足、路徑過長或隔熱層被壓扁",
+          "末端出風溫度偏離預期、空調運轉時間拉長"
+        ],
+        [
+          "送風管漏氣（正壓）",
+          "已調節空氣漏往未調節空間",
+          "接頭鬆脫、膠帶老化、風箱與分支處未密封",
+          "直接流失冷暖量，且可能造成居住區微幅負壓"
+        ],
+        [
+          "回風管漏氣（負壓）",
+          "未調節空氣被吸入回風系統",
+          "回風箱縫隙、檢修口未密、風管穿牆處破損",
+          "拉高熱與濕度負荷，並帶入灰塵、異味或污染物"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "本段與對照表關於管壁傳導、送回風漏氣差異的說明，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pressure-imbalance-and-condensation",
+      "text": "不只是浪費能量：壓差失衡與冷凝水問題"
+    },
+    {
+      "type": "paragraph",
+      "text": "當送風漏氣與回風漏氣不對稱時，房子會出現微妙的壓力失衡。例如送風漏掉較多、回到室內的風量少於回風口抽走的風量，整個居住空間便傾向變成「負壓」，這會迫使室外冷熱空氣與濕氣從門窗縫隙、插座或閣樓檢修口加速滲入；反之若回風漏氣較多，則可能造成「正壓」，把室內潮濕空氣推入牆體與天花板空腔。"
+    },
+    {
+      "type": "paragraph",
+      "text": "此外，在炎熱潮濕的夏季，冷氣風管內部溫度很低。只要外部隔熱包覆有破口、接縫沒貼密或防潮層不連續，周圍未調節空間的暖濕空氣一接觸到冰冷的管壁或金屬接頭，就會凝結成水珠。這些冷凝水有時會浸濕隔熱棉（讓隔熱效果進一步惡化），甚至滴落造成天花板污漬或黴菌滋生。"
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於系統漏氣造成壓差失衡與冷風管冷凝風險的說明，參考以下來源。",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "如果風管在「已調節空間」內呢？",
+      "text": "當設計上能將風管與空調箱體置於熱與氣密邊界之內（例如某些設計妥當的吊頂夾層或不通風閣樓），管壁溫差會大幅縮小，即使有微量傳導或漏氣，能量也大多留在室內空間而非散失到室外。不過各類住宅構造條件不同，並非每棟既有建築都能輕鬆改變風管位置。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "空氣品質與現場檢修安全提醒",
+      "text": "若回風風管穿越車庫、閣樓或爬行空間並存在漏氣，可能將灰塵、隔熱纖維、霉味或車庫內的廢氣抽進生活區，影響室內空氣品質甚至安全。此外，檢查閣樓風管常涉及高溫悶熱環境、踏板承重風險、粉塵與電氣配線，加上普通塑膠膠帶並不適合長期用於風管密封，建議由合格空調專業人員使用專用密封材料並以儀器檢測漏氣狀況。"
+    },
+    {
+      "type": "source_note",
+      "text": "關於風管位置影響、空氣品質風險及避免不當施工之原則，參考下列資料。",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-the-difference-between-a-vented-and-unvented-attic",
+    "what-is-the-role-of-air-sealing-in-heat-control",
+    "why-can-an-upstairs-bedroom-be-hotter-at-night"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}

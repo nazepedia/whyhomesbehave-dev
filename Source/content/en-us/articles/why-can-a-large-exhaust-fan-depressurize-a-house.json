@@ -1,0 +1,188 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why a Large Exhaust Fan Can Depressurize a House | Why Homes Behave",
+  "meta_description": "Explains why exhaust airflow without make-up air can depressurize a house and why EPA links that risk to combustion-appliance backdrafting. Does not make safety determinations.",
+  "h1": "Why Can a Large Exhaust Fan Depressurize a House?",
+  "dek": "An exhaust fan pushes indoor air outdoors. If replacement air is not planned, the house draws it through whatever gaps exist. EPA pairs that possibility directly with combustion-appliance backdrafting.",
+  "answer_first": "When an exhaust fan moves air outdoors without matching make-up air, indoor pressure can drop relative to outdoors. EPA notes that larger fans may require make-up air to prevent excessive depressurization, which can cause combustion appliances to backdraft. That does not mean every bathroom exhaust fan is unsafe.",
+  "claim_ids": [
+    "EXDP-01",
+    "EXDP-02",
+    "EXDP-03"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ",
+    "DOE-BSESC-WIND-WASH",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "EXDP-01",
+      "text": "Larger exhaust fans may need make-up air to avoid excessive depressurization and potential backdrafting of combustion appliances.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPA’s remodeling page states this caveat in its kitchen range-hood section.",
+      "limitations": "It does not define how large “larger” is, nor claim that typical intermittent bathroom fans will backdraft. This article is not a combustion-safety inspection."
+    },
+    {
+      "claim_id": "EXDP-02",
+      "text": "Air can enter a house via natural infiltration driven by wind and temperature differences, or via mechanical systems such as HVAC and ventilation equipment.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ],
+      "supports": "DOE’s Building Science Education page distinguishes natural infiltration (wind and temperature difference) from mechanical infiltration (heating, cooling, and ventilation systems).",
+      "limitations": "That page addresses wind washing and air barriers in new construction, not pressure testing of existing homes, and does not quantify exhaust-fan pressure differentials."
+    },
+    {
+      "claim_id": "EXDP-03",
+      "text": "A house needs a source of fresh air and a way to remove excess moisture.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "After discussing increased air circulation, EPA’s moisture page writes that homes need a fresh-air source and a way to vent excess moisture.",
+      "limitations": "It does not prescribe a specific intake opening or advise against using exhaust fans."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2026-12-31",
+      "supports": "Notes that larger exhaust fans may require make-up air to prevent excessive depressurization and combustion-appliance backdrafting.",
+      "limitations": "Risk caveat only; provides no testing procedure and does not claim all exhaust fans are hazardous. This article gives no instructions for modifying combustion appliances or make-up air ducts."
+    },
+    {
+      "source_id": "DOE-BSESC-WIND-WASH",
+      "title": "Soffit and Fascia are Installed: Reducing Wind Washing",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Government building science education page",
+      "url": "https://bsesc.energy.gov/energy-basics/soffit-and-fascia-are-installed-reducing-wind-washing",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Distinguishes air entering through natural infiltration (wind and temperature differences) from mechanical systems.",
+      "limitations": "New-construction education page with no exhaust-fan pressure data; cannot be used to calculate a specific fan’s impact."
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "States that a house needs a fresh-air source and a way to remove excess moisture.",
+      "limitations": "General principle only, not a ventilation-rate standard."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "An exhaust fan’s job is to push indoor air outside. Whatever air leaves must be replaced from somewhere else, or indoor air pressure drops relative to the outdoors. Depressurization is not just a label—it governs where replacement air gets pulled in."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exhaust-creates-a-deficit",
+      "text": "Air Pushed Out Finds a Way Back In"
+    },
+    {
+      "type": "paragraph",
+      "text": "When discussing kitchen range hoods, EPA follows its airflow guidance with a caveat: larger fans may require make-up air to prevent overly depressurizing the house, which could cause combustion appliances to backdraft. Backdrafting means combustion exhaust fails to exit through the flue as designed and gets drawn back indoors. EPA ties that risk to “larger” fans without make-up air—not simply to having an exhaust fan."
+    },
+    {
+      "type": "source_note",
+      "text": "The warning about larger fans, make-up air, and potential backdrafting comes from EPA’s remodeling page as a caveat, not a test result.",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "replacement-air-uses-whatever-path-exists",
+      "text": "Unplanned Make-Up Air Takes Whatever Gaps Exist"
+    },
+    {
+      "type": "paragraph",
+      "text": "DOE’s Building Science Education page separates air entry into two drivers: natural infiltration, powered by wind and indoor–outdoor temperature differences; and mechanical infiltration, driven by heating, cooling, and ventilation systems. An exhaust fan acts on the mechanical side. When it pulls indoor pressure downward, replacement air still enters along paths opened by wind, stack differences, and leftover gaps—which may not be the fresh-air path you want."
+    },
+    {
+      "type": "source_note",
+      "text": "The distinction between natural and mechanical infiltration comes from DOE’s Building Science Education page on wind washing and airflow.",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-still-needs-an-exit",
+      "text": "Moisture Still Needs an Exit—and Air Needs a Planned Path In"
+    },
+    {
+      "type": "paragraph",
+      "text": "None of this means “avoid exhaust ventilation.” EPA’s moisture guidance states that a house needs a source of fresh air and a way to remove excess moisture. Exhaust handles the outgoing side; what may be missing is a planned intake path, not the act of exhausting air itself."
+    },
+    {
+      "type": "table",
+      "caption": "Exhaust airflow, make-up air, and conclusions this article cannot draw.",
+      "headers": [
+        "Observation",
+        "What May Happen Physically",
+        "What You Cannot Conclude From This Alone"
+      ],
+      "rows": [
+        [
+          "A large exhaust fan is running",
+          "Indoor air is pushed out and indoor pressure may drop relative to outdoors.",
+          "You cannot conclude that this fan is already causing backdrafting."
+        ],
+        [
+          "There is no dedicated make-up air path",
+          "Replacement air enters through remaining gaps and leaks.",
+          "You cannot pinpoint which gap it uses or calculate the airflow rate."
+        ],
+        [
+          "The house also has combustion appliances",
+          "EPA lists backdrafting as a possible consequence of excessive depressurization.",
+          "This cannot replace CO alarms, flue inspections, or professional testing."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "Homes need both a source of fresh air and a way to exhaust excess moisture.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Combustion Safety Is Outside This Article’s Scope",
+      "text": "Backdrafting can involve carbon monoxide and other combustion pollutants. This article explains why EPA mentions make-up air alongside larger exhaust fans; it does not evaluate appliance safety or provide duct-modification instructions."
+    }
+  ],
+  "related_articles": [
+    "why-should-a-range-hood-exhaust-to-the-outdoors",
+    "why-does-a-house-need-a-planned-fresh-air-path",
+    "what-is-the-stack-effect-in-a-house"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "EXHAUST-FAN-DEPRESSURIZE",
+  "locale": "en-US",
+  "slug": "why-can-a-large-exhaust-fan-depressurize-a-house",
+  "translation_of": "EXHAUST-FAN-DEPRESSURIZE",
+  "topic_id": "heat-airflow"
+}

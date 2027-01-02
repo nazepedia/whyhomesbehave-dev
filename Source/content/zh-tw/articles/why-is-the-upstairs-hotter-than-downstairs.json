@@ -1,0 +1,203 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼樓上也比較熱？｜住宅現象研究室",
+  "meta_description": "冬天，煙囪效應把暖空氣往上送。夏天，被太陽加熱的屋頂和熱閣樓就在樓上天花的正上方。",
+  "h1": "為什麼樓上比樓下熱？",
+  "dek": "兩個季節，兩種機制。暖空氣想從上方離開。熱屋頂想把熱往下推進天花。",
+  "answer_first": "Building Science Corporation 描述有暖氣的建築裡的煙囪效應：空氣傾向從上方流出、從下方流入，建築越高、室外越冷，效應越強。這是冬天樓上留住上升暖空氣的原因。夏天，ENERGY STAR 說通風閣樓會充滿過熱空氣，隔熱只能抵抗——不能消除——熱傳入房間，而且屋頂會吸收陽光並加熱建築。樓上就是那片屋頂下面的樓層。這些頁面沒有給出典型住宅的溫差數字。",
+  "claim_ids": [
+    "UP-01",
+    "UP-02",
+    "UP-03"
+  ],
+  "source_ids": [
+    "BSC-STACK",
+    "ESTAR-ATTIC",
+    "ESTAR-COOLROOF"
+  ],
+  "claims": [
+    {
+      "claim_id": "UP-01",
+      "text": "在有暖氣的建築裡，空氣傾向從上方離開，所以上層位於暖空氣的出口路徑上。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BSC-STACK"
+      ],
+      "supports": "BSC 寫了方向，以及更冷、更高的建築會加強它。",
+      "limitations": "它不是某一戶恆溫器的實測。"
+    },
+    {
+      "claim_id": "UP-02",
+      "text": "夏天的閣樓熱，經由隔熱本來要抵抗的那片天花，到達樓上房間。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR 說隔熱抵抗過熱閣樓空氣把熱傳入室內。",
+      "limitations": "抵抗不是宣稱房間完全不受影響。"
+    },
+    {
+      "claim_id": "UP-03",
+      "text": "屋頂吸收的陽光，是房子上方變熱的一個原因。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ESTAR-COOLROOF"
+      ],
+      "supports": "ENERGY STAR 說屋頂吸收陽光並加熱建築。",
+      "limitations": "沒有寫出節能百分比，反射屋頂也不是整片天花構造。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BSC-STACK",
+      "title": "BSI-075: How Do Buildings Stack Up?",
+      "publisher": "Building Science Corporation",
+      "source_type": "Building-science article",
+      "url": "https://buildingscience.com/documents/insights/bsi-075-how-do-buildings-stack-up",
+      "published_at": "2014-02-14",
+      "accessed_at": "2026-12-30",
+      "supports": "Building Science Corporation 說明煙囪效應的名稱來自煙囪。被加熱的建築可以像煙囪一樣：建築越高、室外越冷，效應越強。在有暖氣的建築裡，空氣傾向從上方流出、從下方流入。",
+      "limitations": "效應強弱取決於高度、室內外溫差，以及漏氣的位置。這篇文章不是某一戶的實測。"
+    },
+    {
+      "source_id": "ESTAR-ATTIC",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR 說明：冬季讓室外空氣流過通風閣樓，有助於讓閣樓保持較冷，降低冰壩的可能；隔熱與氣密則擋住樓下的熱與潮濕空氣。夏季時，通風良好的閣樓可把過熱空氣送出並帶走水氣，隔熱則減慢熱傳入室內。 soffit 通風口不應用隔熱材蓋住。若進氣口被堵住，且閣樓與室內沒有做好氣密，閣樓風扇可能把已調節的空氣抽上去，讓冷氣更費力。",
+      "limitations": "這描述的是常見的通風閣樓。不通風或納入空調範圍的閣樓是另一種構造，不應直接套用通風閣樓的做法。"
+    },
+    {
+      "source_id": "ESTAR-COOLROOF",
+      "title": "Cool Roofs",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/products/cool-roofs",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR 說明屋頂會吸收陽光，並加熱建築與周圍空氣。涼爽屋頂因太陽反射率高而反射陽光，並因熱發射率高而把吸收的熱散出去。",
+      "limitations": "該頁說明的是產品特性，沒有給出每種氣候或每種屋頂都適用的節能百分比。反射表面也不能取代隔熱或氣密。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "winter-stack",
+      "text": "冬天：房子有一點像煙囪"
+    },
+    {
+      "type": "paragraph",
+      "text": "煙囪效應的名字來自煙囪。室內暖空氣比室外冷空氣更有浮力，所以它朝最高的漏氣處移動。BSC 說建築越高、室外越冷，這股流動越強，空氣從上方離開、從下方進入。樓上只是比較靠近出口。人們的感覺就是上層較暖，樓下有較涼的空氣進來。"
+    },
+    {
+      "type": "source_note",
+      "text": "這是流動的方向，不是實測的恆溫器溫差。",
+      "source_ids": [
+        "BSC-STACK"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "summer-attic",
+      "text": "夏天：閣樓是一個熱蓋子"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR 的閣樓頁談的是另一個季節。夏天，通風良好的閣樓讓氣流把過熱空氣送出去。天花上的隔熱抵抗熱傳入室內，氣密則擋住樓下的熱與潮濕空氣自由混合。樓上的天花就是那道邊界。如果隔熱偏薄、有缺口，或被漏氣繞過，閣樓底下的房間會先感到熱。"
+    },
+    {
+      "type": "source_note",
+      "text": "通風帶走的是閣樓空氣。它不會自己把臥室吹涼。",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sun",
+      "text": "屋頂吸收了陽光"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR 說屋頂吸收陽光，並加熱建築與周圍空氣。涼爽屋頂因太陽反射率高而反射更多陽光，並因熱發射率高而把吸收的熱散出。該頁沒有為每種氣候給出節能百分比。它確實說明了熱的方向：從太陽進入屋頂，然後可供閣樓和房間使用。"
+    },
+    {
+      "type": "source_note",
+      "text": "反射率是表面特性，不是臥室變涼的承諾。",
+      "source_ids": [
+        "ESTAR-COOLROOF"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-one-cause",
+      "text": "不要為每一個下午只挑一個原因"
+    },
+    {
+      "type": "paragraph",
+      "text": "冬天的下午和夏天的下午，樓上都可以因為上面的原因感覺更熱，而修理並不相同。密封高處漏氣改變的是煙囪路徑。隔熱、氣密，以及反射較多的屋頂，改變的是有多少閣樓熱到達天花。本頁看不出某一戶是哪一個占上風，也不指定相差幾度。"
+    },
+    {
+      "type": "table",
+      "caption": "為什麼樓上比較暖",
+      "headers": [
+        "季節",
+        "來源描述的機制",
+        "它們沒給的東西"
+      ],
+      "rows": [
+        [
+          "暖氣季節",
+          "暖空氣從上方離開",
+          "溫差數字"
+        ],
+        [
+          "夏天",
+          "過熱的閣樓壓在天花上",
+          "帳單省下多少"
+        ],
+        [
+          "晴天的屋頂",
+          "屋頂吸收陽光並加熱建築",
+          "產品排名"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "先問溫差出現在冷天、熱天，還是兩者都有。",
+        "把高處漏氣當成煙囪路徑，而不是家具問題。",
+        "把夏天樓上偏熱當成閣樓邊界的問題。",
+        "不要期待涼爽屋頂單獨取代隔熱。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "機制隨季節而不同",
+      "text": "這些來源裡的煙囪效應，是冷天裡有暖氣的建築。夏天樓上偏熱是閣樓和太陽，不是把煙囪故事再講一次。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-stack-effect-in-a-house",
+    "why-is-the-attic-so-hot",
+    "how-does-a-cool-roof-change-attic-heat"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "UPSTAIRS-HOTTER",
+  "locale": "zh-TW",
+  "slug": "why-is-the-upstairs-hotter-than-downstairs",
+  "translation_of": "UPSTAIRS-HOTTER",
+  "topic_id": "heat-airflow"
+}

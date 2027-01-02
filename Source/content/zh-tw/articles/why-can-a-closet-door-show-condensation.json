@@ -1,0 +1,257 @@
+{
+  "content_id": "whb-cond-03-07",
+  "locale": "zh-TW",
+  "slug": "why-can-a-closet-door-show-condensation",
+  "translation_of": "whb-cond-03-07",
+  "topic_id": "condensation",
+  "seo_title": "為什麼衣櫥門上會出現結露？｜住宅現象研究室",
+  "meta_description": "解析衣櫥門內側與外側出現結露的不同微氣候條件：靠外牆冷空間與門片阻熱、鄰近浴室濕氣與鏡面拉門、內部潮濕衣物累積，以及有機材質發霉風險與漏水區辨。",
+  "h1": "為什麼衣櫥門上會出現結露？",
+  "dek": "衣櫥門恰好隔開了兩個溫濕度與流動條件不同的微氣候區；結露究竟發生在門內側還是外側，取決於哪一側更冷、哪一側水氣更集中，以及是否有不吸水的鏡面或金屬五金。",
+  "answer_first": "衣櫥門會出現結露，通常是因為門片隔絕了室內的熱與空氣流動，使衣櫥內部（特別是靠外牆或角落處）維持較低溫度，當櫥內或鄰室較潮濕的空氣接觸較冷的門板、鏡面拉門或金屬五金時便會達到露點出水。結露在內側多與冷外牆、空氣滯留及濕氣困在櫥內有關；在外側則常見於鄰近浴室濕氣飄散遇上冷門面，實際成因仍須視兩側溫濕條件判斷，並留意排除管線滲漏。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "緊靠冷外牆、未空調車庫或建築角落的封閉衣櫥，由於門片阻隔室內暖空氣進入且缺乏空氣流通，內部溫度常顯著低於鄰室，使衣櫥內部表面（包含門片內側與後牆）較容易出現結露。",
+      "risk_level": "YELLOW",
+      "supports": "來源 「Indoor Humidity and Window Condensation Guidance」、「Moisture Control Guidance for Building Design, Construction and Maintenance (EPA 402-F-13053)」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C02",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "若衣櫥門隔開較冷的衣櫥內部與較暖且潮濕的臥室或套房浴室（例如剛洗完澡逸散的濕氣），門片本身或貼附於門面的鏡子、金屬五金與軌道等較冷表面，就可能在「面向房間的外側」出現局部結露。",
+      "risk_level": "YELLOW",
+      "supports": "來源 「Indoor Humidity and Window Condensation Guidance」、「ASHRAE Handbook — Fundamentals」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C03",
+      "source_ids": [
+        "S01",
+        "S04"
+      ],
+      "text": "密閉且空氣停滯的衣櫥若同時收納尚未完全乾燥的衣物、毛巾、皮革或鞋類，這些內部濕氣源會抬高櫥內局部水氣濃度，使相對濕度與露點在有限空間中迅速上升。",
+      "risk_level": "YELLOW",
+      "supports": "來源 「Indoor Humidity and Window Condensation Guidance」、「A Brief Guide to Mold, Moisture and Your Home」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C04",
+      "source_ids": [
+        "S04",
+        "S05"
+      ],
+      "text": "由於衣櫥內部多為木材、布料、紙盒與皮革等多孔有機材質，若局部相對濕度長期偏高（U.S. EPA 建議整體室內維持低於 60%，理想約 30%–50%）且潮濕無法於 24–48 小時內散去，黴菌滋生風險會明顯上升。",
+      "risk_level": "YELLOW",
+      "supports": "來源 「A Brief Guide to Mold, Moisture and Your Home」、「WHO Guidelines for Indoor Air Quality: Dampness and Mould」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Indoor Humidity and Window Condensation Guidance",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "url": "https://www.cmhc-schl.gc.ca/",
+      "source_type": "government",
+      "supports": "支持緊貼外牆之封閉衣櫥因缺乏暖空氣循環而形成低溫空間、增加壁面與門片附近結露與發霉風險的住宅實務說明。",
+      "limitations": "CMHC 指引以冬季較寒冷住宅經驗為主；在全年高濕地區，梅雨季或鄰近無排風浴室時同樣會發生相似的空氣滯留問題。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance (EPA 402-F-13053)",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance",
+      "source_type": "government",
+      "supports": "支持局部冷表面、空氣流通不足及熱阻／隔間阻隔造成室內微氣候溫差與結露的建築物理原則。",
+      "limitations": "EPA 文件提供通用濕氣管理與設計概念，未涵蓋特定櫃體尺寸或木門板材含水率之個別量化門檻。",
+      "claim_ids": [
+        "C01"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "支持不同表面材質導熱率與熱容量對表面溫度反應速度的影響，以及溫濕空氣接觸較冷表面達露點後凝結之原理。",
+      "limitations": "基礎手冊未針對個別住宅臥室與浴室相鄰配置建立單一預測模型，實際發生側別取決於當下兩側溫濕度差。",
+      "claim_ids": [
+        "C02"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S04",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government",
+      "supports": "支持維持室內相對濕度低於 60%（理想約 30%–50%）並讓受潮材質於 24–48 小時內乾透，以降低有機材質長霉風險之建議。",
+      "limitations": "屬一般性室內防霉參考；衣櫥內部因微氣候封閉，即使房間中央濕度計顯示正常，櫥內局部濕度仍可能明顯偏高。",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S05",
+      "title": "WHO Guidelines for Indoor Air Quality: Dampness and Mould",
+      "publisher": "World Health Organization (WHO)",
+      "url": "https://www.who.int/publications/i/item/9789289041683",
+      "source_type": "intergovernmental",
+      "supports": "支持室內長期潮濕與可見黴菌對健康潛在風險的一般公共衛生背景。",
+      "limitations": "WHO 報告綜合族群暴露證據，並未針對單一衣櫥或局部門片結露面積訂定健康風險閾值。",
+      "claim_ids": [
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "inside-vs-outside",
+      "text": "先看「哪一面」出水：衣櫥門內側 vs. 面向房間的外側"
+    },
+    {
+      "type": "paragraph",
+      "text": "不少人以為只有窗戶或外牆才會結露，因此看到衣櫥門摸起來濕涼甚至凝出水珠時，常會擔心是不是牆壁裡有水管漏水。其實在住宅微氣候裡，衣櫥門正位於兩個溫度與濕度都可能不同的空間交界處——門片一旦出現結露，觀察水氣位於「門內側」還是「面向房間的外側」，往往能提供重要線索。"
+    },
+    {
+      "type": "table",
+      "caption": "衣櫥門不同表面結露的常見條件對照",
+      "headers": [
+        "結露出現位置",
+        "常見空間溫濕條件",
+        "較可能優先起霧／出水的部位",
+        "背後物理機制"
+      ],
+      "rows": [
+        [
+          "面向衣櫥「內側」",
+          "衣櫥緊貼冷外牆、未空調空間或建築轉角，門片長期緊閉；櫥內有微濕衣物／鞋類或房間暖濕氣慢滲進入",
+          "靠外牆衣櫥後壁、門片內側下半部、冷金屬衣桿與鉸鏈",
+          "關閉的門片阻擋室內暖空氣補熱，櫥內空氣停滯且表面偏冷，露點條件在內部率先達成"
+        ],
+        [
+          "面向房間「外側」",
+          "衣櫥本身偏冷，門片薄且隔熱有限；外側鄰近套房浴室、晾衣區或多人共睡而濕度偏高的臥室",
+          "拉門鏡面、薄門板表面、鋁質滑軌與金屬把手",
+          "暖濕室氣接觸被後方冷衣櫥冷卻的門面或高導熱五金／鏡面，達露點後凝結"
+        ],
+        [
+          "夏季冷氣房情境（方向反轉）",
+          "臥室長時間強冷氣低溫，門外走廊或衣櫥內連通未冷氣且高濕之管道間／外牆",
+          "靠冷側的另一面或金屬五金周邊",
+          "原理相同，冷熱面互換；若門體周邊有氣體滲漏則更易集中於縫隙"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "衣櫥微氣候溫差與結露面次機制整理自 CMHC 住宅指南、U.S. EPA 濕氣控制文件與 ASHRAE 基礎理論；實際成因仍須同時排查鄰近給排水管是否滲漏。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mirror-and-hardware",
+      "text": "為什麼鏡面拉門與金屬軌道特別明顯？"
+    },
+    {
+      "type": "paragraph",
+      "text": "很多現代主臥室採用大面積鏡面推拉門衣櫥，而且正好放在套房浴室門旁。淋浴時，部分逸散的溫熱水氣飄入臥室，一旦碰到背面連接著冷衣櫥空間的鏡面玻璃，就很容易整片起霧甚至凝結流滴；相較於木紋飾板或漆面會稍微吸收或掩蓋微量水氣，鏡面與金屬滑軌完全不吸水，因此微小的結露都會立刻被肉眼看見。"
+    },
+    {
+      "type": "paragraph",
+      "text": "此外，金屬把手、鉸鏈與上下滑軌的導熱率遠高於木質門板，只要門體兩側存在溫差，這些金屬配件往往是整扇門最先出現細小水珠的地方。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "trapped-moisture-and-mold",
+      "text": "封閉衣櫥的額外風險：局部微氣候與有機材質發霉"
+    },
+    {
+      "type": "paragraph",
+      "text": "與單純玻璃起霧相比，衣櫥內部的持續潮濕更需要留意，因為衣櫥裡裝滿了木材、棉麻衣物、皮革、紙箱等容易吸濕與滋生黴菌的有機材料。就算房間中央的濕度計顯示為 45%–50%，長期緊閉的靠外牆衣櫥內仍可能存在較低溫度與較高局部相對濕度；一旦塞得過滿、阻斷空氣對流，再加上放入剛洗完尚未全乾的衣物或潮濕的雨具鞋子，濕氣幾乎無處可去。"
+    },
+    {
+      "type": "paragraph",
+      "text": "依據 U.S. EPA 與 WHO 的一般指引，維持空間相對濕度低於 60%（理想常為 30%–50%）並讓受潮部位在 24–48 小時內乾透，有助於抑制黴菌生長。這也說明為什麼條件許可時，適度保持衣櫥留有通氣餘裕（例如百葉門、減少物品塞緊貼靠外牆背板，或在乾燥天氣適時開門通風）往往比單純擦拭門板更關鍵。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "先排除隱蔽管線滲漏的可能性",
+      "text": "如果衣櫥門或背板在室外溫差不大、房間濕度也不高的情況下仍反覆出現明顯水漬或局部潮濕帶，尤其是緊鄰浴室牆面、排水立管或冷氣排水管時，結果未必是單純結露，也可能涉及水管滲漏或防水層破損。若難以判斷，建議由專業人員進行濕度與管線檢查。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S05"
+      ],
+      "claim_ids": [
+        "C03",
+        "C04"
+      ],
+      "text": "封閉空間濕源累積、相對濕度目標與潮濕健康風險背景引自 CMHC、U.S. EPA 與 WHO 指南；具體處理成效取決於外牆保溫、浴室排風與日常除濕條件。"
+    }
+  ],
+  "related_articles": [
+    "why-do-mirrors-fog-even-with-a-bathroom-fan",
+    "what-is-the-difference-between-surface-condensation-and-interstitial-condensation",
+    "how-does-indoor-air-temperature-affect-window-condensation"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "robots": "inherit"
+}

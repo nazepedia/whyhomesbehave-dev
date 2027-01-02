@@ -1,0 +1,150 @@
+{
+  "robots": "inherit",
+  "seo_title": "室外愈冷為什麼室內濕度上限要降低｜住宅現象研究室",
+  "meta_description": "解釋 EPA 頁面上隨室外溫度下降的室內相對濕度上限表，以及它和冷玻璃結露的關係。表的出處敘述並不完全一致。",
+  "h1": "室外愈冷，為什麼建議的室內濕度上限愈低？",
+  "dek": "EPA 頁面刊出一張隨室外溫度下降而降低的室內相對濕度上限表，並說玻璃會凝水是因為玻璃冷。表的出處在同一頁有兩種寫法，本文如實保留這個差別。",
+  "answer_first": "室外愈冷，窗戶等表面愈容易冷到足以凝結。EPA 頁面因此刊出一張室內相對濕度上限隨室外溫度下降的表：例如室外約 20°F 時 35%，約 0°F 時 25%，約 -20°F 時 15%。頁面正文說這是 ASHRAE 的建議，表下來源則寫 Anne Field 引述家電製造商協會。本文不把這張表當成每一戶的設定值。",
+  "claim_ids": [
+    "RHCL-01",
+    "RHCL-02",
+    "RHCL-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "RHCL-01",
+      "text": "EPA 住宅水分頁刊出的室內相對濕度上限，隨所列室外溫度下降而下降：20°F 為 35%，10°F 為 30%，0°F 為 25%，-10°F 為 20%，-20°F 為 15%。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "這些成對數字印在該頁「ASHRAE 建議的室內最大濕度」表格中。",
+      "limitations": "正文稱 ASHRAE 建議這些上限，表下來源行則寫 Anne Field（延伸專家，榮譽）並註明參考家電製造商協會。本文無法用這兩行文字解決出處差異，也不把表當成某一戶的目標。"
+    },
+    {
+      "claim_id": "RHCL-02",
+      "text": "過多水分會凝在窗玻璃上，是因為玻璃是冷的；室外溫度很低時，過長時間的過多濕度尤其可能損壞牆面。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 在同一節寫玻璃冷所以凝水，並寫室外氣溫很低時，過長的過多濕度可能損壞牆。",
+      "limitations": "沒有給出損壞的門檻或玻璃溫度。不能用這句判定牆內已經損壞。"
+    },
+    {
+      "claim_id": "RHCL-03",
+      "text": "若窗戶和其他冷表面收集到過多水分，加濕控制被頁面視為設得太高。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 寫：若過多水分集在窗戶和其他冷表面，表示 humidistat 設得太高。",
+      "limitations": "這是以表面水反推加濕設定，不是校准後的濕度標準，也沒有考慮玻璃種類。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "刊出隨室外溫度下降的室內相對濕度上限表，說明玻璃因冷而凝水，並以冷表面上的過多水分表示加濕設定過高。",
+      "limitations": "表的機構出處在正文與來源行不完全相同。數字是該頁公開的一般上限，不是現場測量，也不是醫療建議。單位是頁面上的華氏溫度。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "同樣是相對濕度 40%，在溫和的天氣可能只是一個中間值，在嚴寒裡卻可能高於冷玻璃還能忍受的程度。EPA 用一張隨室外溫度下降的表，把這個差別寫出來。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-table-on-the-page",
+      "text": "頁面上的對照，不是計算結果"
+    },
+    {
+      "type": "paragraph",
+      "text": "該頁列出的室外溫度與室內相對濕度上限是：20°F 對 35%，10°F 對 30%，0°F 對 25%，-10°F 對 20%，-20°F 對 15%。正文說美國採暖製冷工程師學會（頁面寫成 American Society of Heating and Air Conditioning Engineers）建議這些室內最大濕度。表下方的來源行則寫 Anne Field，並註明參考家電製造商協會。兩行文字同時在頁上。本文採用的是「EPA 這頁刊出了這張表」，而不是判定哪一個機構是原始作者。"
+    },
+    {
+      "type": "source_note",
+      "text": "數字與頁面上並存的兩種出處敘述，都來自此 EPA 頁，查閱時仍是如此。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-the-limit-moves",
+      "text": "上限下降，是因為表面更冷"
+    },
+    {
+      "type": "paragraph",
+      "text": "同一節解釋水為什麼在玻璃上：過多水分凝在窗玻璃上，是因為玻璃冷。室外氣溫很低時，過長時間的過多濕度尤其可能損壞牆面。表的方向和這句話一致：外面愈冷，頁面給的室內百分比上限愈低。它沒有說相對濕度的定義改變了，而是說冷表面能容忍的室內百分比變小。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidistat-is-judged-by-the-surface",
+      "text": "頁面用冷表面上的水，回頭看加濕設定"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 寫，若過多水分集在窗戶和其他冷表面，就是 humidistat 設得太高。這是一個觀察規則：先看到不該持續出現的表面水，再判斷加濕是否超過該頁所說的上限。它不是一支濕度計在房間中央的讀數可以單獨取代的。"
+    },
+    {
+      "type": "table",
+      "caption": "怎麼讀這張表，以及哪裡該停。",
+      "headers": [
+        "可以讀成",
+        "不該讀成"
+      ],
+      "rows": [
+        [
+          "室外愈冷，這頁給的室內相對濕度上限愈低。",
+          "每一戶都應調到表上的數字。"
+        ],
+        [
+          "理由和冷玻璃會凝水有關。",
+          "你家的玻璃溫度已經被算出來了。"
+        ],
+        [
+          "冷表面有過多水分時，頁面把加濕設定視為過高。",
+          "沒有加濕器就不可能有結露。"
+        ],
+        [
+          "正文和來源行對機構的寫法不完全相同。",
+          "本文已經裁定誰才是原始來源。"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要把華氏表換算後當成醫療或設備指令",
+      "text": "頁面沒有提供攝氏版本，也沒有說這些百分比適合所有玻璃、所有加濕方式或所有健康狀況。牆面損壞那一句是一般警告，不是檢查結果。"
+    }
+  ],
+  "related_articles": [
+    "why-does-colder-weather-lower-the-humidity-a-window-can-tolerate",
+    "why-can-a-humidifier-in-very-cold-weather-wet-the-windows",
+    "why-does-indoor-humidity-rise-during-winter"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "RH-LIMITS-FALL-WITH-COLD",
+  "locale": "zh-TW",
+  "slug": "why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder",
+  "translation_of": "RH-LIMITS-FALL-WITH-COLD",
+  "topic_id": "moisture"
+}

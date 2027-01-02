@@ -1,0 +1,162 @@
+{
+  "content_id": "what-is-interstitial-condensation-in-a-wall",
+  "locale": "en-US",
+  "slug": "what-is-interstitial-condensation-in-a-wall",
+  "translation_of": "what-is-interstitial-condensation-in-a-wall",
+  "topic_id": "condensation",
+  "seo_title": "What Is Interstitial Condensation in a Wall? Understanding Hidden Moisture and Risk",
+  "meta_description": "Interstitial condensation occurs when moisture condenses within wall layers or cavities. Air leakage, vapor diffusion, climate, and material configuration all affect the risk.",
+  "h1": "What Is Condensation Inside a Wall Assembly?",
+  "dek": "Interstitial condensation may occur near insulation or sheathing and may not be visible from indoors. Assessment must consider air leakage, vapor diffusion, and the wall's ability to dry.",
+  "answer_first": "Interstitial condensation is moisture that forms inside a building assembly. Moist air entering the wall, vapor diffusion through materials, and cold surfaces may all contribute. The actual risk depends on the complete wall assembly and the local climate.",
+  "claim_ids": ["C01", "C02", "C03", "C04"],
+  "source_ids": ["S01", "S02", "S03"],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "Interstitial condensation is liquid water that forms on material surfaces within the layers or cavities of a wall assembly, rather than only on visible interior surfaces.",
+      "source_ids": ["S02", "S03"],
+      "risk_level": "GREEN",
+      "supports": "The cited sources, Building Science Introduction — Moisture Flow and Chapter 22: Humidifiers — Visible Condensation, cover heat-and-moisture transfer and residential building-assembly principles relevant to this basic mechanism.",
+      "limitations": "The sources provide general technical principles and guidance. They do not include an on-site inspection or numerical simulation of an individual home. Actual results vary with construction, climate, regulations, and operating conditions."
+    },
+    {
+      "claim_id": "C02",
+      "text": "Water vapor can move by diffusion through materials and can also be carried by air moving through gaps. Air leakage may carry moisture into a wall, where it can condense on colder interior surfaces.",
+      "source_ids": ["S01", "S02"],
+      "risk_level": "YELLOW",
+      "supports": "The cited sources, BSD-163: Controlling Cold-Weather Condensation Using Insulation and Building Science Introduction — Moisture Flow, cover heat-and-moisture transfer and residential building-assembly principles relevant to this basic mechanism.",
+      "limitations": "The sources provide general technical principles and guidance. They do not include an on-site inspection or numerical simulation of an individual home. Actual results vary with construction, climate, regulations, and operating conditions."
+    },
+    {
+      "claim_id": "C03",
+      "text": "The risk of interstitial condensation depends on climate, indoor humidity, the thermal resistance and vapor permeance of each layer, the location of air-control layers, and the wall's ability to dry.",
+      "source_ids": ["S01", "S03"],
+      "risk_level": "YELLOW",
+      "supports": "The cited sources, BSD-163: Controlling Cold-Weather Condensation Using Insulation and Chapter 22: Humidifiers — Visible Condensation, cover heat-and-moisture transfer and residential building-assembly principles relevant to this basic mechanism.",
+      "limitations": "The sources provide general technical principles and guidance. They do not include an on-site inspection or numerical simulation of an individual home. Actual results vary with construction, climate, regulations, and operating conditions."
+    },
+    {
+      "claim_id": "C04",
+      "text": "Interstitial condensation may not be directly visible on the room-side surface. Long-term moisture accumulation can affect building materials, but one sign of dampness is not enough to confirm the cause.",
+      "source_ids": ["S02", "S03"],
+      "risk_level": "YELLOW",
+      "supports": "The cited sources, Building Science Introduction — Moisture Flow and Chapter 22: Humidifiers — Visible Condensation, cover heat-and-moisture transfer and residential building-assembly principles relevant to this basic mechanism.",
+      "limitations": "The sources provide general technical principles and guidance. They do not include an on-site inspection or numerical simulation of an individual home. Actual results vary with construction, climate, regulations, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "BSD-163: Controlling Cold-Weather Condensation Using Insulation",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/digests/bsd-controlling-cold-weather-condensation-using-insulation?searchterm=interstitial+condensation",
+      "supports": "Supports the explanation that interstitial condensation in cold-weather wall assemblies is often associated with air leakage, and that exterior insulation can raise the temperature of moisture-sensitive layers and reduce some condensation risks.",
+      "limitations": "The article focuses on cold climates and specific building-science analyses. Different climates, materials, and wall configurations still require individual assessment.",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_organization",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "Supports the explanation that moisture can move through airflow, vapor diffusion, liquid water, and capillary action, and that humid air may condense when it contacts a surface below its dew point.",
+      "limitations": "This is introductory material and does not provide a complete hygrothermal calculation or design value for a particular wall assembly.",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Chapter 22: Humidifiers — Visible Condensation",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch22/S24_Ch22_si.aspx",
+      "supports": "Supports the explanation that concealed condensation can occur within building envelopes and that temperature, indoor humidity, material thermal performance, and vapor-control layers affect the risk.",
+      "limitations": "The chapter primarily discusses humidifiers and building envelopes. It is not a prescriptive design standard for a specific wall assembly.",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "definition",
+      "text": "What Is Interstitial Condensation?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Interstitial condensation is liquid water that forms within the layers or cavities of a wall assembly. Unlike droplets that are visible on window glass, it may occur behind drywall, near insulation, on exterior sheathing, or at another cold interface inside the wall. It is therefore not necessarily visible from the room."
+    },
+    {
+      "type": "source_note",
+      "source_ids": ["S02", "S03"],
+      "claim_ids": ["C01"],
+      "text": "This section is based on Building Science Introduction — Moisture Flow and Chapter 22: Humidifiers — Visible Condensation. These sources provide general technical principles and practical guidance; actual performance depends on the building, climate, and construction details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-transport-paths",
+      "text": "How Does Moisture Enter a Wall?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Moisture can move not only as vapor through materials but also with air passing through electrical boxes, pipe penetrations, panel joints, and connections between building components. Vapor diffusion is driven by a water-vapor-pressure difference across materials. Air leakage, by contrast, carries moist air into the wall because of pressure differences. Building Science Corporation notes that interstitial condensation in cold weather is often associated with air leakage and cannot be explained by vapor diffusion alone."
+    },
+    {
+      "type": "source_note",
+      "source_ids": ["S01", "S02"],
+      "claim_ids": ["C02"],
+      "text": "This section is based on BSD-163: Controlling Cold-Weather Condensation Using Insulation and Building Science Introduction — Moisture Flow. These sources provide general technical principles and practical guidance; actual performance depends on the building, climate, and construction details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "assembly-dependency",
+      "text": "Why Is There No Single Universal Moisture-Control Formula?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The materials and thicknesses in each wall layer, insulation location, vapor-control-layer placement, exterior rain-management strategy, and local climate all affect temperatures and drying directions inside a wall. A wall assembly that works in a cold region is not necessarily safe in a hot-humid region or a home that uses air conditioning for long periods. Design should be evaluated against the complete assembly and seasonal conditions."
+    },
+    {
+      "type": "source_note",
+      "source_ids": ["S01", "S03"],
+      "claim_ids": ["C03"],
+      "text": "This section is based on BSD-163: Controlling Cold-Weather Condensation Using Insulation and Chapter 22: Humidifiers — Visible Condensation. These sources provide general technical principles and practical guidance; actual performance depends on the building, climate, and construction details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "other-moisture-sources",
+      "text": "Dampness Inside a Wall Is Not Necessarily Condensation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Because moisture can remain hidden inside a closed wall, indoor odors, discoloration of a finish, or a localized damp area do not by themselves prove that interstitial condensation is the cause. Rain intrusion, plumbing leaks, ground moisture, and other sources can produce similar signs. Long-term moisture accumulation can increase the risk of material deterioration, so an inspection by a professional with relevant building-science experience may be appropriate."
+    },
+    {
+      "type": "source_note",
+      "source_ids": ["S02", "S03"],
+      "claim_ids": ["C04"],
+      "text": "This section is based on Building Science Introduction — Moisture Flow and Chapter 22: Humidifiers — Visible Condensation. These sources provide general technical principles and practical guidance; actual performance depends on the building, climate, and construction details."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "An analysis of wall condensation cannot rely on indoor relative humidity alone. When insulation placement, vapor-control layers, or exterior-wall renovation are involved, evaluate the complete wall assembly and local climate.",
+      "title": "Do Not Assess Wall Condensation from Indoor Relative Humidity Alone"
+    }
+  ],
+  "related_articles": [
+    "how-does-exterior-insulation-change-interior-condensation-risk",
+    "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

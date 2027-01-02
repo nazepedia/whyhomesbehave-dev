@@ -1,0 +1,257 @@
+{
+  "content_id": "whb-cond-03-07",
+  "locale": "en-US",
+  "slug": "why-can-a-closet-door-show-condensation",
+  "translation_of": "whb-cond-03-07",
+  "topic_id": "condensation",
+  "seo_title": "Why Does Condensation Form on Closet Doors? | Why Homes Behave",
+  "meta_description": "Explains the different microclimate conditions that cause condensation on the inside or outside of closet doors: cold spaces next to exterior walls and the insulating effect of the door, moisture from nearby bathrooms and mirrored sliding doors, damp clothing stored inside, risks of mold on organic materials, and how to distinguish condensation from leaks.",
+  "h1": "Why Does Condensation Form on Closet Doors?",
+  "dek": "A closet door separates two microclimates with different temperatures, humidity levels, and airflow conditions. Whether condensation forms on the inside or outside depends on which side is colder, where moisture is more concentrated, and whether nonabsorbent surfaces such as mirrors or metal hardware are present.",
+  "answer_first": "Condensation on a closet door usually occurs because the door blocks heat transfer and airflow, allowing the closet interior—especially areas near exterior walls or corners—to remain cooler. When humid air inside the closet or an adjacent room contacts a colder door panel, mirrored sliding door, or metal hardware, it may reach the dew point and release water. Condensation on the inside is often associated with cold exterior walls, stagnant air, and moisture trapped in the closet. Condensation on the outside is often associated with moisture from a nearby bathroom reaching a cold door surface. The actual cause depends on temperature and humidity conditions on both sides, and plumbing leaks must also be ruled out.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "A closed closet located against a cold exterior wall, an unconditioned garage, or a building corner may have little access to warm indoor air and limited circulation. Its interior can become considerably colder than the adjoining room, making condensation more likely on interior surfaces, including the inside of the door and the back wall.",
+      "risk_level": "YELLOW",
+      "supports": "The sources “Indoor Humidity and Window Condensation Guidance” and “Moisture Control Guidance for Building Design, Construction and Maintenance (EPA 402-F-13053)” cover the principles and practical topics relevant to this claim and provide general supporting guidance; the scope of support is limited to the sources' actual content.",
+      "limitations": "The sources do not include an on-site inspection or measurements of the specific home discussed here. Actual results depend on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C02",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "If a closet door separates a colder closet interior from a warmer, more humid bedroom or en-suite bathroom—for example, after shower moisture escapes—localized condensation may form on the room-facing side of the door, including on the door panel, mirror, metal hardware, or tracks.",
+      "risk_level": "YELLOW",
+      "supports": "The sources “Indoor Humidity and Window Condensation Guidance” and “ASHRAE Handbook—Fundamentals” cover the principles and practical topics relevant to this claim and provide general supporting guidance; the scope of support is limited to the sources' actual content.",
+      "limitations": "The sources do not include an on-site inspection or measurements of the specific home discussed here. Actual results depend on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C03",
+      "source_ids": [
+        "S01",
+        "S04"
+      ],
+      "text": "If a closed, poorly ventilated closet also stores clothing, towels, leather goods, or shoes that are not completely dry, these internal moisture sources can raise the local moisture content, causing relative humidity and dew point to rise quickly in the confined space.",
+      "risk_level": "YELLOW",
+      "supports": "The sources “Indoor Humidity and Window Condensation Guidance” and “A Brief Guide to Mold, Moisture and Your Home” cover the principles and practical topics relevant to this claim and provide general supporting guidance; the scope of support is limited to the sources' actual content.",
+      "limitations": "The sources do not include an on-site inspection or measurements of the specific home discussed here. Actual results depend on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C04",
+      "source_ids": [
+        "S04",
+        "S05"
+      ],
+      "text": "Closets often contain porous organic materials such as wood, fabric, cardboard, and leather. If local relative humidity remains high (the U.S. EPA recommends keeping indoor humidity below 60%, ideally around 30%–50%) and materials do not dry within 24–48 hours, the risk of mold growth increases considerably.",
+      "risk_level": "YELLOW",
+      "supports": "The sources “A Brief Guide to Mold, Moisture and Your Home” and “WHO Guidelines for Indoor Air Quality: Dampness and Mould” cover the principles and practical topics relevant to this claim and provide general supporting guidance; the scope of support is limited to the sources' actual content.",
+      "limitations": "The sources do not include an on-site inspection or measurements of the specific home discussed here. Actual results depend on the building assembly, materials, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Indoor Humidity and Window Condensation Guidance",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "url": "https://www.cmhc-schl.gc.ca/",
+      "source_type": "government",
+      "supports": "Supports residential guidance explaining how a closed closet against an exterior wall can become a cold space because warm-air circulation is limited, increasing condensation and mold risks near walls and doors.",
+      "limitations": "CMHC guidance is based primarily on experience with homes in cold winter climates. Similar stagnant-air problems can also occur in humid regions year-round, during rainy seasons, or near bathrooms without exhaust ventilation.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance (EPA 402-F-13053)",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance",
+      "source_type": "government",
+      "supports": "Supports building-physics principles explaining how local cold surfaces, inadequate air circulation, and thermal resistance or partitions create indoor microclimate temperature differences and condensation.",
+      "limitations": "The EPA document provides general moisture-management and design concepts and does not specify quantitative thresholds for particular closet dimensions or moisture content in wooden door panels.",
+      "claim_ids": [
+        "C01"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "Supports the principles that surface-material conductivity and heat capacity affect how quickly surface temperatures respond, and that warm, humid air condenses after contacting a colder surface at or below its dew point.",
+      "limitations": "The fundamentals handbook does not provide a single predictive model for a specific home layout with an adjoining bedroom and bathroom. Which side experiences condensation depends on the temperature and humidity differences on the two sides at the time.",
+      "claim_ids": [
+        "C02"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S04",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government",
+      "supports": "Supports recommendations to keep indoor relative humidity below 60% (ideally around 30%–50%) and dry damp materials within 24–48 hours to reduce mold risk on organic materials.",
+      "limitations": "This is general indoor mold-prevention guidance. Because a closet has an enclosed microclimate, local humidity inside it may be considerably higher even when a hygrometer in the center of the room shows normal readings.",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S05",
+      "title": "WHO Guidelines for Indoor Air Quality: Dampness and Mould",
+      "publisher": "World Health Organization (WHO)",
+      "url": "https://www.who.int/publications/i/item/9789289041683",
+      "source_type": "intergovernmental",
+      "supports": "Supports general public-health background on the potential health risks associated with persistent indoor dampness and visible mold.",
+      "limitations": "The WHO report synthesizes population exposure evidence and does not establish a health-risk threshold for an individual closet or a specific area of door condensation.",
+      "claim_ids": [
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "inside-vs-outside",
+      "text": "First Identify Which Side Is Wet: Inside the Closet or the Room-Facing Side"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many people assume that condensation occurs only on windows or exterior walls. When a closet door feels cold and damp or develops droplets, they may worry about a leaking pipe inside the wall. In a home's microclimate, however, a closet door sits between two spaces that may have different temperatures and humidity levels. When condensation appears, checking whether the moisture is on the closet-facing side or the room-facing side can provide an important clue."
+    },
+    {
+      "type": "table",
+      "caption": "Common Conditions for Condensation on Different Closet-Door Surfaces",
+      "headers": [
+        "Condensation Location",
+        "Typical Temperature and Humidity Conditions",
+        "Areas Most Likely to Fog or Become Wet First",
+        "Underlying Physical Mechanism"
+      ],
+      "rows": [
+        [
+          "Closet-facing interior side",
+          "The closet is directly against a cold exterior wall, an unconditioned space, or a building corner, and the door stays closed for long periods; slightly damp clothing or shoes are stored inside, or warm humid room air slowly leaks in",
+          "The back wall of the closet against the exterior wall, the lower inside surface of the door, and cold metal hanging rods and hinges",
+          "The closed door prevents warm indoor air from replenishing heat. Air stagnates and surfaces remain cold, allowing dew-point conditions to occur first inside the closet"
+        ],
+        [
+          "Room-facing exterior side",
+          "The closet itself is cold and the door is thin with limited insulation; the room-facing side is near an en-suite bathroom, laundry-drying area, or bedroom with high humidity from multiple occupants",
+          "Mirrored sliding-door panels, thin door surfaces, aluminum tracks, and metal handles",
+          "Warm, humid room air contacts a door surface cooled by the cold closet behind it, or highly conductive hardware or mirror surfaces, and condenses when it reaches the dew point"
+        ],
+        [
+          "Summer air-conditioned room (reversed direction)",
+          "The bedroom is kept very cool by prolonged air-conditioning, while the hallway or closet connects to an unconditioned, humid service space or exterior wall",
+          "The opposite surface facing the colder side or areas around metal hardware",
+          "The same principle applies with the warm and cold sides reversed; air leakage around the door can concentrate condensation near the gaps"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "The discussion of closet microclimate temperature differences and the mechanisms behind condensation on different surfaces draws on CMHC residential guidance, U.S. EPA moisture-control documents, and ASHRAE fundamentals. Nearby water-supply and drain pipes should still be checked for leaks."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mirror-and-hardware",
+      "text": "Why Are Mirrored Sliding Doors and Metal Tracks Especially Noticeable?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many modern primary bedrooms have large mirrored sliding-door closets located beside an en-suite bathroom. During a shower, some warm water vapor escapes into the bedroom. When it reaches a mirror backed by a cold closet space, the entire surface may fog or develop running droplets. Wood-grain panels or painted surfaces may absorb or conceal small amounts of moisture, whereas mirrors and metal tracks do not absorb water, making even minor condensation immediately visible."
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition, metal handles, hinges, and upper and lower tracks have much higher thermal conductivity than wooden door panels. When there is a temperature difference between the two sides of the door, these metal components are often the first places where tiny droplets appear."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "trapped-moisture-and-mold",
+      "text": "Additional Risks in Closed Closets: Local Microclimates and Mold on Organic Materials"
+    },
+    {
+      "type": "paragraph",
+      "text": "Persistent dampness inside a closet deserves more attention than simple fogging on glass because closets contain moisture-absorbent organic materials such as wood, cotton and linen clothing, leather, and cardboard that can support mold growth. Even if a hygrometer in the center of the room reads 45%–50%, a tightly closed closet against an exterior wall may still have a lower temperature and much higher local relative humidity. Overfilling the closet and blocking airflow, then adding clothes that are not fully dry or damp rain gear and shoes, leaves moisture with almost nowhere to go."
+    },
+    {
+      "type": "paragraph",
+      "text": "General U.S. EPA and WHO guidance recommends keeping indoor relative humidity below 60% (often ideally 30%–50%) and drying damp areas within 24–48 hours to help limit mold growth. This is why, when conditions allow, preserving some ventilation space in a closet—such as using louvered doors, avoiding tightly packed items against an exterior-wall back panel, or opening the door periodically in dry weather—may be more important than simply wiping the door."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "First Rule Out Hidden Plumbing Leaks",
+      "text": "If obvious water stains or localized damp areas repeatedly appear on a closet door or back panel even when outdoor temperature differences are small and room humidity is not high, the cause may not be simple condensation. This is especially important when the closet is next to a bathroom wall, a drain stack, or an air-conditioner condensate drain. A plumbing leak or damaged waterproofing may be involved. If the cause is unclear, have a professional inspect moisture levels and plumbing."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S05"
+      ],
+      "claim_ids": [
+        "C03",
+        "C04"
+      ],
+      "text": "The discussion of moisture accumulation in enclosed spaces, relative-humidity targets, and health risks associated with dampness draws on CMHC, U.S. EPA, and WHO guidance. The effectiveness of specific measures depends on exterior-wall insulation, bathroom exhaust, and everyday humidity management."
+    }
+  ],
+  "related_articles": [
+    "why-do-mirrors-fog-even-with-a-bathroom-fan",
+    "what-is-the-difference-between-surface-condensation-and-interstitial-condensation",
+    "how-does-indoor-air-temperature-affect-window-condensation"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "robots": "inherit"
+}

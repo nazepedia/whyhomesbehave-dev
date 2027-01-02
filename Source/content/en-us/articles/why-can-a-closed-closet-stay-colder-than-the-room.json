@@ -1,0 +1,112 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why a Closed Closet Can Stay Colder Than the Room | Why Homes Behave",
+  "meta_description": "Explains why shutting a closet door can leave interior surfaces colder, and why EPA links opening doors with reducing cold-surface condensation.",
+  "h1": "Why Can a Closed Closet Stay Colder Than the Room?",
+  "dek": "EPA specifically names closets as spaces that may be colder than the room, noting that opening interior doors lets air circulate and carry heat to cold surfaces. It is not a temperature reading for every closet.",
+  "answer_first": "When a closet door stays shut, warmer air from the room cannot easily enter. EPA notes that closets may be colder than the adjacent room and recommends opening doors between rooms — especially closets — to increase circulation, which carries heat to cold surfaces. A door does not create water; it affects whether room air can warm the surface.",
+  "claim_ids": [
+    "CLCL-01",
+    "CLCL-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLCL-01",
+      "text": "EPA notes that closets may be colder than the room and suggests opening doors between rooms — especially closets — to increase air circulation.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "Appears under EPA’s steps for increasing the temperature of cold surfaces.",
+      "limitations": "“May be” is not a measurement. It does not say every closet is colder than its room or give a temperature difference."
+    },
+    {
+      "claim_id": "CLCL-02",
+      "text": "Air circulation moves heat to cold surfaces; examples of increasing circulation include running fans and pulling furniture away from wall corners.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "The same checklist item defines circulation as bringing heat to cold surfaces and lists fans and moving furniture.",
+      "limitations": "Does not equate a fan with dehumidification or say every wall corner will collect condensation."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "Closets may be colder; opening doors increases circulation; circulation carries heat to cold surfaces.",
+      "limitations": "General guidance with no closet dimensions, exterior-wall ratio, or measured temperatures. Cannot diagnose the cause of closet mold."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Once a closet door shuts, the air inside becomes its own smaller pocket. If that pocket sits against an exterior wall and rarely trades air with the bedroom, its interior surfaces can stay colder than the room outside — and when condensation forms, it often appears on that colder side first."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-page-names-closets",
+      "text": "The page calls out closets directly"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under steps to warm cold surfaces, EPA advises opening doors between rooms — especially closets that may be colder than the room — to increase circulation. The next line explains why: circulation carries heat to cold surfaces. Opening the door is not about giving vapor somewhere to stick; it is about giving warmer room air a chance to warm those surfaces."
+    },
+    {
+      "type": "source_note",
+      "text": "The note that closets may be colder and opening doors brings heat to surfaces comes from the same EPA recommendation.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-door-is-not-a-moisture-source",
+      "text": "A door is not a moisture source"
+    },
+    {
+      "type": "paragraph",
+      "text": "Closing a door does not manufacture water inside a closet. The water still comes from vapor already in the air or liquid arriving through another path. The door changes the surface-temperature side of the equation. The page says “may” because not every closet sits on an exterior wall and not every door fits tightly."
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "“A damp closet is the door’s fault.” The page only says a closed door limits circulation and can leave surfaces colder.",
+        "“Opening the door equals dehumidifying.” The statement describes delivering heat, not removing water outdoors.",
+        "“Exterior walls have nothing to do with it.” This article does not rule out an exterior wall being cold; that is covered separately."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do not mistake opening a door for a closet repair",
+      "text": "If water is entering from a roof or plumbing leak, better air movement will not stop that liquid source. EPA’s suggestion addresses only cold surfaces starved of warm room air."
+    }
+  ],
+  "related_articles": [
+    "why-do-closets-on-outside-walls-get-damp",
+    "why-can-moving-air-warm-a-cold-surface",
+    "why-does-still-air-near-a-cold-wall-stay-wet"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "heat-airflow"
+  ],
+  "content_id": "CLOSED-CLOSET-COLDER",
+  "locale": "en-US",
+  "slug": "why-can-a-closed-closet-stay-colder-than-the-room",
+  "translation_of": "CLOSED-CLOSET-COLDER",
+  "topic_id": "condensation"
+}

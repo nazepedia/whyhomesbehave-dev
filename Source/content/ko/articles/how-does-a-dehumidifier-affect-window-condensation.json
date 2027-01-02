@@ -1,0 +1,215 @@
+{
+  "content_id": "how-does-a-dehumidifier-affect-window-condensation",
+  "locale": "ko",
+  "slug": "how-does-a-dehumidifier-affect-window-condensation",
+  "translation_of": "how-does-a-dehumidifier-affect-window-condensation",
+  "topic_id": "condensation",
+  "seo_title": "제습기는 창문 결로를 어떻게 줄일까? 이슬점과 실내 습도",
+  "meta_description": "제습기는 실내 수분량과 이슬점을 낮춰 차가운 창 표면의 결로를 줄일 수 있습니다. 효과는 창 표면 온도, 수분 발생원과 실내 기류에 따라 달라집니다.",
+  "h1": "제습기는 창문 결로에 어떤 영향을 줄까요?",
+  "dek": "제습기로 공기 중 수분량이 줄면 차가운 창 표면이 이슬점 아래로 내려갈 가능성이 낮아집니다. 하지만 누수를 수리하거나 단열이 부족한 창을 따뜻하게 만드는 장치는 아닙니다.",
+  "answer_first": "제습기는 실내 수분량과 이슬점을 낮춰 창문 결로를 줄일 수 있습니다. 다만 수분이 누수에서 비롯되거나 창 표면 자체가 차갑다면 근본 원인도 함께 해결해야 합니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "제습기가 실내 공기에서 수분을 제거하면 실내 온도가 거의 일정한 경우 공기의 수분량과 이슬점이 일반적으로 낮아집니다. 그 결과 차가운 창 표면이 이슬점 아래로 내려갈 가능성이 줄어듭니다.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPA의 습기 안내서, FGIA의 실내 결로 자료와 ENERGY STAR의 주택 창호 안내서는 실내 수분량, 이슬점과 차가운 창 표면의 관계를 설명합니다.",
+      "limitations": "이는 일반적인 원리와 기술 지침이며 특정 주택을 측정한 결과가 아닙니다. 실제 효과는 건물, 기후, 설비와 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "실내 상대습도가 낮아지면 일반적으로 창문 결로 가능성도 줄어듭니다. 다만 실제 결과는 창의 실내측 표면 온도, 실외 날씨, 실내 수분 발생원과 제습된 공기의 분포에 따라 달라집니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "FGIA의 실내 결로 자료와 ENERGY STAR의 주택 창호 안내서는 실내 습도, 낮은 표면 온도와 실외 저온이 창문 결로에 영향을 준다고 설명합니다.",
+      "limitations": "이는 일반적인 원리와 기술 지침이며 개별 주택의 결로량을 측정한 자료는 아닙니다. 실제 결과는 건물과 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "미국 EPA는 실내 상대습도를 가능한 한 60% 미만으로 유지하고 일반적인 기준으로 약 30~50%를 제시합니다. 이는 실내 습기 관리 참고 범위이지 모든 주택에 적용되는 고정 설정값은 아닙니다.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPA의 “A Brief Guide to Mold, Moisture and Your Home”은 실내 습도를 60% 미만으로 유지하도록 권고하고 30~50%를 일반적인 범위로 제시합니다.",
+      "limitations": "이는 일반적인 실내 습기 관리 지침이며 모든 기후와 건물에 동일한 설정값을 적용해야 한다는 뜻은 아닙니다."
+    },
+    {
+      "claim_id": "C04",
+      "text": "제습기는 빗물 침투, 배관 누수, 지면 수분 또는 창의 단열 부족을 수리할 수 없습니다. 수분이 이런 원인에서 계속 유입되면 제습만으로 문제를 해결하지 못할 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "EPA의 습기 안내서와 ENERGY STAR의 주택 창호 안내서는 수분 발생원에 대한 대응과 창 표면의 결로 조건을 구분해 설명합니다.",
+      "limitations": "자료는 일반적인 지침이며 개별 주택의 누수 위치나 구조적 결함을 찾아내지는 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "supports": "실내 상대습도를 가능한 한 60% 미만, 일반적인 참고 범위로 30~50% 정도 유지할 것을 설명하며 창문·벽·배관의 결로가 습도가 높다는 단서가 될 수 있다고 안내합니다.",
+      "limitations": "일반적인 실내 습기 예방 안내서로 모든 기후와 건물에 동일한 습도 설정을 권장하지는 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Understanding Indoor Condensation: Tips & Insights",
+      "publisher": "Fenestration and Glazing Industry Alliance",
+      "url": "https://fgiaonline.org/resources/homeowner-resources/understanding-indoor-condensation/",
+      "supports": "실내 습도, 낮은 실내 표면 온도와 실외 저온이 창문 결로에 영향을 주며 같은 온도에서 상대습도가 높을수록 이슬점이 높아진다고 설명합니다.",
+      "limitations": "주택 소유자를 위한 안내 자료이며 다양한 주택에서 제습기의 결로 저감 효과를 측정한 자료는 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "industry_association",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "창의 실내측 표면이 습한 실내 공기의 이슬점보다 낮아지면 결로가 생길 수 있으며 실내 습도 관리와 배기 설비 사용이 도움이 된다고 설명합니다.",
+      "limitations": "일반적인 창호 사용 및 선택 안내서이며 제습기 선정이나 용량 계산을 다루지는 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dehumidifier-and-dew-point",
+      "text": "제습기는 창문 결로를 어떻게 줄일까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "제습기는 실내 공기에서 수분의 일부를 제거합니다. 실내 온도가 거의 일정하다면 공기의 수분량과 이슬점은 일반적으로 낮아집니다. 그러면 창의 실내측 표면이 결로 조건에 도달하려면 더 낮은 온도까지 내려가야 합니다. 원래 창 표면 온도가 실내 이슬점보다 약간 낮은 정도였다면 실내 수분량을 줄여 김서림이나 물방울이 감소할 수 있습니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "이 문단은 “A Brief Guide to Mold, Moisture and Your Home”, “Understanding Indoor Condensation: Tips & Insights”, “Residential Windows, Doors, & Skylights”를 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후와 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "surface-and-room-conditions",
+      "text": "결로 개선 정도는 창과 실내 조건에도 좌우됩니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "제습 효과는 기기의 설정값만으로 결정되지 않습니다. 창의 실내측 표면 온도, 실외 온도, 창틀 열교, 커튼의 차폐, 실내 수분 발생원과 제습기 위치가 결과에 영향을 줍니다. 방 구석이나 창가에서 공기가 충분히 섞이지 않으면 한 지점에서 측정한 습도가 모든 표면의 국소 조건을 나타내지 않을 수 있습니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "이 문단은 “Understanding Indoor Condensation: Tips & Insights”와 “Residential Windows, Doors, & Skylights”를 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후와 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidity-range",
+      "text": "습도 설정은 어떻게 이해해야 할까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "미국 EPA는 실내 상대습도를 가능한 한 60% 미만으로 유지하고 일반적인 참고 범위로 약 30~50%를 제시합니다. 이는 실내 습기 관리의 참고값이며 모든 주택, 계절과 기후에 같은 숫자를 고정해야 한다는 뜻은 아닙니다. 실내가 지나치게 건조하거나 설비 에너지 소비가 크거나 창 결로가 계속된다면 표면 온도와 수분 발생원도 함께 확인해야 합니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "이 문단은 “A Brief Guide to Mold, Moisture and Your Home”을 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후와 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "limits-of-dehumidification",
+      "text": "제습기는 수분 발생원에 대한 수리를 대신하지 못합니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "창가의 수분이 빗물 침투, 창틀 배수 불량, 벽체 내부 배관 누수 또는 지면 수분에서 비롯된다면 제습기는 공기 중으로 들어온 수분 일부를 처리할 수 있을 뿐 유입 경로를 수리하지는 못합니다. 창 자체의 단열 성능이 부족한 경우 실내 습도를 낮추면 결로가 개선될 수 있지만 차가운 표면 문제를 완전히 해결하지는 못할 수 있습니다. 먼저 수분 발생원을 파악한 뒤 창, 벽체 또는 배관 수리가 필요한지 판단해야 합니다.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "이 문단은 “A Brief Guide to Mold, Moisture and Your Home”과 “Residential Windows, Doors, & Skylights”를 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후와 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "습도를 낮춘 뒤에도 같은 위치에 물이 반복해서 고이거나 빗물·배관 사용과 물자국 사이에 뚜렷한 연관성이 있다면 누수나 구조적 문제를 점검해야 합니다. 제습 운전 시간만 계속 늘려 대응하지 마세요.",
+      "title": "습도를 낮춘 뒤에도 같은 위치에 물이 반복해서 고이는 경우"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-single-pane-window-show-more-condensation",
+    "why-can-a-window-sill-collect-water-from-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

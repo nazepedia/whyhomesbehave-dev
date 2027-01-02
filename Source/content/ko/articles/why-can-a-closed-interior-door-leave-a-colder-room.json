@@ -1,0 +1,122 @@
+{
+  "robots": "inherit",
+  "seo_title": "실내 문을 닫으면 방이 더 추워지는 이유｜주택 현상 연구실",
+  "meta_description": "실내 문이 차가운 표면으로 열을 전달하는 공기 순환을 막는 방식과 급기·환기를 진단하는 것과는 다른 이유를 설명합니다.",
+  "h1": "닫힌 실내 문 때문에 방이 더 추워질 수 있는 이유는?",
+  "dek": "EPA는 공기 순환이 차가운 표면으로 열을 전달한다고 설명하며 방 사이의 문을 열라고 권합니다. 문이 닫히면 따뜻한 공기는 반대편에 머물기 쉽습니다. 이는 덕트 균형을 진단하는 설명이 아닙니다.",
+  "answer_first": "실내 문을 닫으면 다른 방의 따뜻한 공기가 들어와 차가운 표면을 데울 기회가 줄어듭니다. EPA는 문을 여는 것을 공기 순환을 늘리는 방법으로 제시하고 순환이 차가운 표면으로 열을 전달한다고 설명합니다. 공기 교환이 적은 방을 더 차갑게 유지하는 요인이 될 수 있지만 덕트나 송풍구 문제를 판정하지는 않습니다.",
+  "claim_ids": [
+    "CDCR-01",
+    "CDCR-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "CDCR-01",
+      "text": "방 사이의 문을 여는 것은 EPA가 제시한 공기 순환 증가 방법이며, 순환은 차가운 표면으로 열을 전달합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "주택 수분 관리 페이지의 원문이며 옷장이 구체적인 예로 언급됩니다.",
+      "limitations": "이 문장의 목적은 차가운 표면과 수분 관리이지 HVAC 풍량이 아닙니다. 닫힌 모든 문이 불편함을 만든다고 하지 않습니다."
+    },
+    {
+      "claim_id": "CDCR-02",
+      "text": "공기 누출로 생기는 외풍은 사람이 춥다고 느끼는 또 다른 공기 흐름이며 방 사이의 문과는 다른 메커니즘입니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "주택 시스템 안내서는 공기 누출의 결과로 외풍을 제시합니다.",
+      "limitations": "이는 '바깥의 찬 공기가 들어오는 것'과 '실내의 따뜻한 공기가 들어가지 못하는 것'을 구분하기 위한 것이며 측정 결과가 아닙니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "문을 열면 순환이 늘고 순환이 차가운 표면으로 열을 전달한다는 설명.",
+      "limitations": "수분 관리에 관한 문장입니다. 덕트 설계나 실내 온도 차이를 수치화하지 않습니다."
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "공기 누출로 외풍이 발생해 추위를 느낄 수 있다는 별도의 원인.",
+      "limitations": "정량화하지 않으며 실내 문 자체를 공기 누출이라고 설명하지 않습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "한 방이 다른 방보다 추운 이유는 여러 가지입니다. 비교적 단순한 이유 하나는 문이 닫혀 다른 공간의 따뜻한 공기가 들어오지 못하고 외벽 근처 표면이 데워질 기회를 잃는 것입니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-guidance-is-about-delivering-heat",
+      "text": "페이지는 열을 전달하는 문제를 설명합니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 방 사이의 문, 특히 방보다 차가울 수 있는 옷장 문을 열어 공기 순환을 늘리라고 권하며 순환이 차가운 표면으로 열을 전달한다고 설명합니다. 실내 문이 오랫동안 닫혀 있다면 문제가 되는 것은 이 열 전달 경로입니다. 페이지는 급기구, 환기구 또는 공기압을 언급하지 않습니다. 따라서 이 글을 덕트 균형에 관한 설명으로 사용할 수 없습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "문을 열어 열을 전달한다는 설명은 차가운 표면을 다루는 EPA 페이지에 있습니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-draft-under-the-door-is-different",
+      "text": "문틈으로 들어오는 외풍은 별개의 문제입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "추위가 문틈으로 바람이 들어오기 때문이라면 이는 미국 에너지부 안내서가 설명하는 공기 누출에 따른 외풍에 더 가깝습니다. 실외 또는 비공조 공간의 공기가 사람 가까이 들어오는 것입니다. 한쪽은 따뜻한 공기가 들어가지 못하는 것이고 다른 쪽은 찬 공기가 들어오는 것입니다. 두 현상 모두 방을 춥게 느끼게 하지만 공기 이동 방향은 반대입니다."
+    },
+    {
+      "type": "source_note",
+      "text": "공기 누출은 추위를 느끼게 하는 별도의 원인으로 외풍을 만들 수 있습니다.",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "방 사이의 온도 차이를 모두 문 탓으로 돌리지 마세요",
+      "text": "일사량, 외벽 면적, 송풍구가 가구에 막혀 있는지 등도 동시에 영향을 줄 수 있습니다. 별도 글에서는 한 방이 더 추운 여러 원인을 다룹니다. 이 글은 실내 문과 공기 순환이라는 한 경로에만 초점을 둡니다."
+    }
+  ],
+  "related_articles": [
+    "why-is-one-room-colder-than-the-rest-of-the-house",
+    "why-can-a-closed-closet-stay-colder-than-the-room",
+    "why-can-moving-air-warm-a-cold-surface"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "condensation"
+  ],
+  "content_id": "CLOSED-DOOR-COLDER-ROOM",
+  "locale": "ko",
+  "slug": "why-can-a-closed-interior-door-leave-a-colder-room",
+  "translation_of": "CLOSED-DOOR-COLDER-ROOM",
+  "topic_id": "heat-airflow"
+}

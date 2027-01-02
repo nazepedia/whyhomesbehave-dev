@@ -1,0 +1,290 @@
+{
+  "content_id": "why-can-indoor-air-quality-and-humidity-be-linked",
+  "locale": "en-US",
+  "slug": "why-can-indoor-air-quality-and-humidity-be-linked",
+  "translation_of": "why-can-indoor-air-quality-and-humidity-be-linked",
+  "topic_id": "moisture",
+  "seo_title": "How Are Indoor Air Quality and Humidity Related? Moisture and Pollutants",
+  "meta_description": "Excessive humidity and persistently damp materials can support biological contaminants such as mold. Ventilation, source control, filtration, and water-leak repairs all affect indoor air quality.",
+  "h1": "Why Are Indoor Air Quality and Humidity Related?",
+  "dek": "Humidity is an important factor in indoor air quality, but it is not the only one. In addition to reducing humidity, moisture sources, pollutant sources, and ventilation also need to be addressed.",
+  "answer_first": "Excessive humidity and damp materials may increase opportunities for biological contaminants to grow. Everyday activities generate moisture, and indoor air quality also requires source control, appropriate ventilation, and filtration.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "High indoor humidity and persistently damp materials may promote the growth of mold and other biological contaminants, which can affect the indoor environment.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The resources “Biological Contaminants and Indoor Air Quality” and “Energy, Weatherization and Indoor Air Quality” address the principles and practical issues relevant to this claim and provide support for a general explanation; the scope of support is limited to the sources' actual contents.",
+      "limitations": "The sources do not inspect or measure the specific home discussed in this article. Actual outcomes depend on the building assembly, materials, climate, equipment, and occupancy conditions."
+    },
+    {
+      "claim_id": "C02",
+      "text": "Indoor humidity may rise due to showering, cooking, drying clothes indoors, and moisture that is not properly exhausted. Inadequate ventilation makes it easier for moisture and some pollutants to accumulate.",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The resource “Energy, Weatherization and Indoor Air Quality” addresses the principles and practical issues relevant to this claim and provides support for a general explanation; the scope of support is limited to the source's actual contents.",
+      "limitations": "The sources do not inspect or measure the specific home discussed in this article. Actual outcomes depend on the building assembly, materials, climate, equipment, and occupancy conditions."
+    },
+    {
+      "claim_id": "C03",
+      "text": "Relative humidity is only one part of indoor air quality. Source control, ventilation, filtration, and water-leak repairs must also be considered.",
+      "source_ids": [
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The resource “What Can I Do to Improve Indoor Air Quality in My Home?” addresses the principles and practical issues relevant to this claim and provides support for a general explanation; the scope of support is limited to the source's actual contents.",
+      "limitations": "The sources do not inspect or measure the specific home discussed in this article. Actual outcomes depend on the building assembly, materials, climate, equipment, and occupancy conditions."
+    },
+    {
+      "claim_id": "C04",
+      "text": "The EPA provides preventive guidance for homes to keep relative humidity below 60%, ideally around 30% to 50%. These are not absolute guarantees for all climate and material conditions.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The resources “Biological Contaminants and Indoor Air Quality” and “What Can I Do to Improve Indoor Air Quality in My Home?” address the principles and practical issues relevant to this claim and provide support for a general explanation; the scope of support is limited to the sources' actual contents.",
+      "limitations": "The sources do not inspect or measure the specific home discussed in this article. Actual outcomes depend on the building assembly, materials, climate, equipment, and occupancy conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Biological Contaminants and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
+      "supports": "Explains that damp surfaces, standing water, and excessive humidity can support the growth of biological contaminants such as mold; provides recommendations for controlling indoor relative humidity.",
+      "limitations": "The humidity recommendations are general preventive guidance. Staying within the suggested range does not rule out all mold or other indoor pollutant sources.",
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Energy, Weatherization and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality",
+      "supports": "Notes that cooking, showering, and drying clothes indoors add moisture; inadequate ventilation may allow humidity and pollutants to accumulate.",
+      "limitations": "The material discusses the relationship between home energy improvements and indoor air quality; it does not calculate the required ventilation rate for an individual home.",
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "What can I do to improve indoor air quality in my home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/what-can-i-do-improve-indoor-air-quality-my-home",
+      "supports": "Identifies source control, appropriate ventilation, air cleaning/filtration, and moisture control as strategies for improving indoor air quality, and provides humidity recommendations.",
+      "limitations": "This is general household guidance; specific measures depend on pollutant sources, the home's ventilation system, and outdoor air quality.",
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Indoor air quality (IAQ) is not determined only by whether the air contains odors or dust; moisture conditions also matter. When air remains humid for a prolonged period, or materials such as walls, carpets, and wood stay damp, certain molds and other biological contaminants may grow more readily. Moisture can also worsen existing material problems.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The EPA explains the relationship between damp indoor environments and the growth of biological contaminants. Actual health effects depend on the type of contaminant, level of exposure, and individual sensitivity.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-indoor-moisture-comes-from",
+      "text": "Where Does Indoor Moisture Come From?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Everyday activities continuously add moisture indoors: showering, cooking, using a clothes dryer or drying clothes indoors, humidifiers, and breathing can all increase the amount of water in the air. If bathroom or kitchen exhaust equipment does not discharge air outdoors, or if the home is inadequately ventilated, moisture may remain indoors and spread to cooler surfaces.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "The EPA identifies showering, cooking, and drying clothes indoors as common sources of indoor moisture, and notes that inadequate ventilation may keep humidity elevated.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidity-is-one-part-of-iaq",
+      "text": "Humidity Is Not the Whole of Indoor Air Quality"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even when humidity readings appear reasonable, a home may still contain combustion byproducts, volatile organic compounds, smoke, dust, or other pollutant sources. Conversely, lowering humidity alone does not automatically remove all pollutants. Indoor air quality management therefore usually requires reducing pollution at its source, ensuring appropriate ventilation, and using suitable filtration or air-cleaning equipment when needed.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S03"
+      ],
+      "text": "The EPA identifies source control, ventilation, and air cleaning/filtration as distinct strategies for improving indoor air quality.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidity-range",
+      "text": "How Should Common Humidity Recommendations Be Interpreted?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The EPA recommends keeping relative humidity below 60% in homes and identifies 30% to 50% as a more ideal target range. These values can serve as everyday reference points, but they do not replace inspections for leaks, condensation on cold surfaces, or localized dampness in materials. Even when a hygrometer in the center of a room shows a moderate reading, a cold wall or enclosed space may have higher localized humidity.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "The humidity range reflects general EPA recommendations for homes. Adjustments may be necessary for different climates, building assemblies, and occupant needs.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "practical-priorities",
+      "text": "Where Can Moisture Control Begin?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Repair leaks or water intrusion around the roof, plumbing, window frames, and foundation.",
+        "Use exhaust equipment while showering and cooking, and confirm that it actually vents outdoors.",
+        "Be aware of the effect on local humidity when drying clothes indoors or using a humidifier.",
+        "Monitor relative humidity over time and check window surfaces, corners, and the backs of furniture for condensation or dampness.",
+        "Plan ventilation according to pollutant sources and outdoor conditions; do not assume that simply opening windows will solve every moisture problem."
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "These measures are synthesized from EPA principles on moisture control, source control, and ventilation. The order of priority should be determined by the actual problems in the home.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "Reducing humidity generally helps limit some moisture-related risks, but it does not replace repairing leaks, cleaning damaged materials, or addressing other pollutant sources.",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ],
+      "title": "Additional Note"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "The EPA identifies moisture control and source control as important parts of indoor air quality management.",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "Key Takeaways"
+    },
+    {
+      "type": "paragraph",
+      "text": "Humidity affects whether materials can remain dry and changes the conditions that allow biological contaminants such as mold to grow. Ventilation and source control influence whether moisture and other pollutants accumulate. Including humidity management in an indoor-air-quality strategy helps avoid focusing only on meter readings while overlooking the actual moisture or pollutant sources.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "The cited sources support the building-physics principles described in this section. Actual outcomes are affected by materials, construction, climate, and occupancy conditions.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "how-does-relative-humidity-change-with-temperature",
+    "what-is-the-role-of-ventilation-in-moisture-control",
+    "why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

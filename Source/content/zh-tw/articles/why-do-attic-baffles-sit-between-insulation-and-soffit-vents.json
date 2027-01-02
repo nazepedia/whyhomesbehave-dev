@@ -1,0 +1,122 @@
+{
+  "robots": "inherit",
+  "seo_title": "閣樓擋板為什麼放在隔熱材和屋簷通風之間｜住宅現象研究室",
+  "meta_description": "說明閣樓擋板如何保持屋簷進氣路徑，並避免隔熱材在屋簷處受潮或堵住通風。",
+  "h1": "閣樓擋板為什麼要隔在隔熱材和屋簷進氣口之間？",
+  "dek": "進氣口若被鬆散的隔熱材堵住，空氣進不來，材料自己也可能被弄濕。能源部指南寫，擋板同時保留這條空氣路徑，並讓隔熱材離開屋簷。",
+  "answer_first": "耐久閣樓指南寫，擋板或椽條通氣板是釘在靠近樓板處、椽條之間的隔片。它們讓從屋簷進氣口進來的空氣和水能排走，並使毯狀或鬆填隔熱材離開屋簷，避免材料變濕或變髒。",
+  "claim_ids": [
+    "ABSV-01",
+    "ABSV-02"
+  ],
+  "source_ids": [
+    "DOE-DURABLE-ATTICS",
+    "DOE-BSESC-WIND-WASH"
+  ],
+  "claims": [
+    {
+      "claim_id": "ABSV-01",
+      "text": "擋板讓從屋簷進氣口進入的空氣和水能夠排走，並使隔熱材離開可能變濕或變髒的屋簷。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ],
+      "supports": "指南對 ridge baffles／rafter vents 的描述。",
+      "limitations": "指南使用的安裝描述是一般說明，不是為某一種屋頂畫的節點。不當通風可能積濕、損壞隔熱材和木材，是同一頁的風險陳述，不是診斷。"
+    },
+    {
+      "claim_id": "ABSV-02",
+      "text": "風洗會發生在屋簷有通風的閣樓，以及空調空間緊鄰非空調空間的地方。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ],
+      "supports": "能源部建築科學教育頁對風洗發生位置的說明。",
+      "limitations": "該頁以新建住宅為對象，沒有說每一處屋簷都必須加同一種擋板。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-DURABLE-ATTICS",
+      "title": "Consumer Guide to Durable Attics (DOE/EE-2466)",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guide",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Durable%20Attics_081221.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "擋板的位置與兩個作用：讓屋簷進氣可排走，以及使隔熱材離開屋簷。",
+      "limitations": "消費者指南中的一般描述，不是產品安裝說明書。"
+    },
+    {
+      "source_id": "DOE-BSESC-WIND-WASH",
+      "title": "Soffit and Fascia are Installed: Reducing Wind Washing",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Government building science education page",
+      "url": "https://bsesc.energy.gov/energy-basics/soffit-and-fascia-are-installed-reducing-wind-washing",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "風洗可發生在有屋簷通風的閣樓。",
+      "limitations": "新建住宅教育頁，未規定既有住宅的整改。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "屋簷的進氣口要有一條沒被材料填滿的通道，外面的空氣才進得了閣樓。鬆填隔熱材若一直鋪到屋簷，會同時堵住這條通道，並讓自己坐在可能進水的位置。擋板是用來把這兩件事分開。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-the-baffle-is-doing",
+      "text": "擋板在做的兩件事"
+    },
+    {
+      "type": "paragraph",
+      "text": "指南寫：擋板或椽條通氣板是固定在閣樓椽條上、靠近樓板的隔片。它們讓已經從屋簷進氣口進來的空氣和水能排走，也讓毯狀或鬆填隔熱材不要碰到屋簷，否則材料會變濕或變髒。同一頁寫，不適當的閣樓通風會讓水分累積，並可能損壞隔熱材和木材。擋板不是裝飾，是在保護通風路徑和材料。"
+    },
+    {
+      "type": "source_note",
+      "text": "擋板的雙重作用出自耐久閣樓指南。",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "wind-can-also-wash-through-the-same-edge",
+      "text": "同一道屋簷也可能被風灌穿"
+    },
+    {
+      "type": "paragraph",
+      "text": "建築科學教育頁說，風洗——非空調空氣在構造裡流動、因而削弱本來要有的熱表現——可以發生在屋簷通風的閣樓。擋板若保持進氣走在隔熱材的上方而不是穿過材料，就和這個位置有關。該頁講的是新建住宅的連續氣流擋層，不能直接變成舊房子的工法。"
+    },
+    {
+      "type": "source_note",
+      "text": "風洗可發生在有屋簷通風的閣樓。",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要依這篇拆開屋簷",
+      "text": "指南同時列出屋簷木料變形、濕隔熱材等「可能滲水」的跡象，並建議由住宅性能承包商查看。擋板的句子解釋的是路徑，不是叫人自行打開屋頂。"
+    }
+  ],
+  "related_articles": [
+    "why-blocked-soffit-vents-cause-trouble",
+    "what-is-wind-washing-in-an-attic",
+    "why-should-a-vented-attic-stay-cold-in-winter"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "ATTIC-BAFFLES-SOFFIT",
+  "locale": "zh-TW",
+  "slug": "why-do-attic-baffles-sit-between-insulation-and-soffit-vents",
+  "translation_of": "ATTIC-BAFFLES-SOFFIT",
+  "topic_id": "heat-airflow"
+}

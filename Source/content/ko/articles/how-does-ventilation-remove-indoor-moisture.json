@@ -1,0 +1,204 @@
+{
+  "robots": "inherit",
+  "seo_title": "환기는 실내 수분을 어떻게 제거할까요?",
+  "meta_description": "환기로 습한 실내 공기를 교체하는 원리와 외기 습도, 전주 환기, 국소 배기, 제습기의 차이를 설명합니다.",
+  "h1": "환기는 실내 수분을 어떻게 제거할까요?",
+  "dek": "환기는 실내 공기를 교체해 수분을 밖으로 옮깁니다. 다만 외부 공기가 더 습하면 환기가 실내 수분을 오히려 늘릴 수도 있습니다.",
+  "answer_first": "환기는 습한 실내 공기를 외부로 배출하고 다른 공기를 들여와 수분을 옮깁니다. 효과는 외부와 실내 공기의 수분량 관계에 따라 달라집니다. 욕실과 주방에서는 발생원 가까이에서 배기하고, 전주 환기는 실내 공기를 지속적으로 희석합니다. 제습기는 환기와 달리 실내에 남아 있는 공기에서 수분을 제거합니다.",
+  "claim_ids": [
+    "VEN-01",
+    "VEN-02",
+    "VEN-03"
+  ],
+  "source_ids": [
+    "ESTAR-IAQ",
+    "EPA-MOLD",
+    "ESTAR-DEHU"
+  ],
+  "claims": [
+    {
+      "claim_id": "VEN-01",
+      "text": "요리와 샤워 중 배기하거나 창문을 여는 것은 미국 EPA가 제시하는 습도 저감 방법입니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "참고 자료는 환기를 통한 습기 관리의 일반 원리를 설명합니다.",
+      "limitations": "개별 주택의 풍량이나 외기 조건을 측정한 자료는 아닙니다."
+    },
+    {
+      "claim_id": "VEN-02",
+      "text": "전주 환기는 실내 공기를 외기로 희석하며, 욕실·주방 배기팬은 수분을 실외로 배출하도록 설치합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ],
+      "supports": "참고 자료는 환기를 통한 습기 관리의 일반 원리를 설명합니다.",
+      "limitations": "개별 주택의 풍량이나 외기 조건을 측정한 자료는 아닙니다."
+    },
+    {
+      "claim_id": "VEN-03",
+      "text": "제습기는 실내에 남아 있는 공기에서 수분을 제거합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-DEHU"
+      ],
+      "supports": "참고 자료는 환기를 통한 습기 관리의 일반 원리를 설명합니다.",
+      "limitations": "개별 주택의 풍량이나 외기 조건을 측정한 자료는 아닙니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-IAQ",
+      "title": "Indoor Air Quality Features",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/newhomes/features-benefits/indoor-air-quality-features",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "요리와 샤워 중 배기하거나 창문을 여는 것은 미국 EPA가 제시하는 습도 저감 방법입니다.",
+      "limitations": "일반 안내 자료이며 개별 주택의 진단은 아닙니다."
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "전주 환기는 실내 공기를 외기로 희석하며, 욕실·주방 배기팬은 수분을 실외로 배출하도록 설치합니다.",
+      "limitations": "일반 안내 자료이며 개별 주택의 진단은 아닙니다."
+    },
+    {
+      "source_id": "ESTAR-DEHU",
+      "title": "Dehumidifiers",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/products/dehumidifiers",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "제습기는 실내에 남아 있는 공기에서 수분을 제거합니다.",
+      "limitations": "일반 안내 자료이며 개별 주택의 진단은 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exchange",
+      "text": "공기를 바꾸는 것이 핵심 원리"
+    },
+    {
+      "type": "paragraph",
+      "text": "수분은 공기와 함께 이동합니다. 실내 공기를 밖으로 내보내고 더 건조한 외기를 들이면 실내 수증기량이 줄어듭니다. 반대로 들어오는 외기가 더 습하면 같은 환기팬도 실내 수분을 늘릴 수 있습니다. 따라서 ‘창문을 열라’는 말이 일 년 내내 통하는 지침은 아닙니다. EPA는 요리, 설거지, 샤워처럼 일시적으로 수증기가 발생하는 활동 중 환기를 권고하지만 모든 기후에서 외기가 건조하다고 보장하지는 않습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA는 수분이 발생하는 활동 중 배기 또는 창문 개방을 권고합니다.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "whole-house",
+      "text": "전주 환기는 열린 창문과 다릅니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR에 따르면 인증 주택의 전주 환기 시스템은 일정량의 외기를 지속적으로 공급해 실내 오염물질을 희석합니다. 이는 설계된 환기이지 바람에 맡기는 창문 개방과 다릅니다. 같은 페이지는 조리기구나 오븐을 사용할 때마다 실외로 배출하는 레인지 후드를 사용하고, 욕실 팬도 실외로 배기하라고 안내합니다. 샤워 후 공기는 습도를 높여 곰팡이로 이어질 수 있기 때문입니다."
+    },
+    {
+      "type": "source_note",
+      "text": "해당 페이지는 전주 환기와 욕실·주방의 실외 국소 배기를 구분합니다.",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dehumidifier",
+      "text": "발생원에서 공기를 건조하게 하는 또 다른 방법"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR는 제습기가 차가운 코일에서 수분을 응결시킨다고 설명하며 제습할 공간의 창문과 문을 닫으라고 권고합니다. 배기팬은 수증기 발생원에서 습기를 제거하는 별도의 방법입니다. 외기를 들이면서 제습기를 작동시키면 기기는 동시에 유입된 외기의 수분까지 처리해야 합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "발생원 제어와 제습은 서로 다른 방법으로 제시됩니다.",
+      "source_ids": [
+        "ESTAR-DEHU"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "limits",
+      "text": "환기만으로 알 수 없는 것"
+    },
+    {
+      "type": "paragraph",
+      "text": "팬 본체에 표시된 풍량이 긴 덕트 끝에서 실제로 나오는 풍량과 같지는 않습니다. 또한 여기서는 주택의 덕트 상태나 오늘 외기가 더 건조한지 확인할 수 없습니다. 창문 잠금장치만 보지 말고 이슬점과 외기 조건을 확인하세요."
+    },
+    {
+      "type": "table",
+      "caption": "수분을 이동시키는 세 가지 방법",
+      "headers": [
+        "方法",
+        "離開房子的是什麼",
+        "什麼時候失敗"
+      ],
+      "rows": [
+        [
+          "浴室或廚房排到室外",
+          "那個房間的濕空氣",
+          "風管停在閣樓"
+        ],
+        [
+          "開窗",
+          "飄出去的室內空氣",
+          "室外空氣更濕"
+        ],
+        [
+          "除濕機",
+          "盤管上的液態水，空氣留在室內",
+          "通往潮濕室外的門一直開著"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "確認風扇排到室外。",
+        "不要假設開窗能弄乾潮濕氣候的下午。",
+        "把除濕機處理的空間關上。",
+        "全屋新風是稀釋，不是淹水的拖把。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "ENERGY STAR의 설명은 인증 주택을 대상으로 합니다. 오래된 주택에는 전주 환기 시스템이 없고 순환식 레인지 후드만 있을 수도 있습니다.",
+      "title": "인증 주택의 설비가 모든 주택에 있는 것은 아닙니다"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-tight-house-stay-humid",
+    "why-does-a-bathroom-stay-humid-after-showering",
+    "how-does-a-dehumidifier-remove-water-from-air"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "content_id": "VENTILATION-REMOVES-MOISTURE",
+  "locale": "ko",
+  "slug": "how-does-ventilation-remove-indoor-moisture",
+  "translation_of": "VENTILATION-REMOVES-MOISTURE",
+  "topic_id": "moisture"
+}

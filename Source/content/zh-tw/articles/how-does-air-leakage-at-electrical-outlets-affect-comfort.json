@@ -1,0 +1,228 @@
+{
+  "slug": "how-does-air-leakage-at-electrical-outlets-affect-comfort",
+  "topic_id": "heat-airflow",
+  "seo_title": "插座處的空氣滲漏如何影響室內舒適度？",
+  "meta_description": "插座盒與電線穿孔可能成為牆體漏氣路徑，造成冷風、能耗增加，或把暖濕空氣帶入牆內。了解成因與安全密封原則。",
+  "h1": "插座處的空氣滲漏如何影響舒適度？",
+  "dek": "插座面板周圍的微小縫隙，可能連通牆體空腔或非空調空間，讓空氣隨壓力與溫差流動。",
+  "answer_first": "插座盒、電線穿孔與牆板交界若未密封，可能形成室內外或空調區與非空調區之間的空氣通道。冬季可能帶入冷風，暖濕季節則可能把水氣帶入較冷的牆體；影響大小取決於插座位置、牆體構造與壓力條件。密封時必須使用符合電氣及防火要求的材料。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "外牆插座盒及其電線穿孔若未密封，可能成為室內外或空調區與非空調區之間的空氣通道。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「Electrical Wiring and Air Sealing」、「Getting Started: Seal and Insulate DIY Guide」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "冬季縫隙可能帶入冷空氣形成局部冷風；暖濕季節則可能把濕空氣帶進牆體，遇到冷表面時增加結露風險。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「Electrical Wiring and Air Sealing」、「Building Enclosure: Building Science - Intro Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "插座附近漏風的影響取決於牆體位置、空間壓力、風向與季節；密封材料必須與相鄰材料相容並符合防火及電氣要求。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「Electrical Wiring and Air Sealing」、「Building Enclosure: Building Science - Intro Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Electrical Wiring and Air Sealing",
+      "publisher": "美國能源部 Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/electrial-wiring-and-air-sealing",
+      "source_type": "官方技術資料",
+      "supports": "電線與電氣盒穿越牆、天花板及地板的孔隙可能讓空氣流動，帶來冬季冷風或夏季暖濕空氣，也可能帶入污染物；穿孔應使用相容且符合防火要求的材料密封。",
+      "limitations": "資料提供施工與密封原則，實際電氣工作須遵守當地法規並考慮電氣安全。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "美國能源部 Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "source_type": "官方技術資料",
+      "supports": "空氣流動可攜帶水氣；控制潮濕室外空氣進入建築，需兼顧空氣密封與系統壓力平衡。",
+      "limitations": "原理性說明，不會指出某一插座盒的實際漏氣量。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Getting Started: Seal and Insulate DIY Guide",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/getting-started",
+      "source_type": "官方技術資料",
+      "supports": "牆體、天花板及其他邊界的未密封開口可能形成顯著漏氣路徑，改善空氣密封有助降低冷暖空氣流失。",
+      "limitations": "指南並非專門針對所有電氣盒型式，不能取代電氣安全規範。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "插座面板看起來很小，但插座盒背後的電線孔、盒體與牆板交界，可能連到牆體空腔或其他未空調空間。如果這些孔隙沒有密封，風壓、溫差或排氣設備造成的壓力差，就可能推動空氣穿過縫隙。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "comfort-effects",
+      "text": "空氣滲漏如何影響舒適度？"
+    },
+    {
+      "type": "paragraph",
+      "text": "冬天時，若插座盒連通到寒冷的外牆空腔或其他冷空間，冷空氣可能從面板周圍進入室內，讓牆邊或插座附近出現局部冷風。夏季或潮濕季節，若外部暖濕空氣沿相反方向進入冷卻中的牆體，水氣可能在較冷的材料表面凝結。這些現象是否明顯，取決於插座位置、牆體構造、室內外壓力與氣候。",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "indoor-air-quality",
+      "text": "不只是冷風，也可能影響空氣品質"
+    },
+    {
+      "type": "paragraph",
+      "text": "空氣從牆體空腔、地板下空間或其他非空調區流入時，可能攜帶灰塵、纖維或其他污染物。美國能源部建築科學教育資料因此建議密封電氣盒與電線穿孔；重點是建立連續的空氣控制層，而不是只把插座面板表面蓋住。",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "safe-sealing",
+      "text": "密封時要注意電氣與防火安全"
+    },
+    {
+      "type": "paragraph",
+      "text": "可採用符合用途的氣密電氣盒、適當墊片，或在可施工的穿孔周圍使用與相鄰表面相容、符合規範的密封材料。密封範圍與材料必須遵守當地電氣及防火規定；不要把一般泡棉或不明材料塞進帶電插座內，也不要在未斷電或不具資格時拆改電氣設備。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-to-check",
+      "text": "哪些插座比較值得留意？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "位於外牆、車庫相鄰牆、地板下空間上方或未空調區邊界的插座。",
+        "面板周圍可感覺到持續氣流，或在特定風向、排氣設備啟動時出現明顯冷風的位置。",
+        "同一面牆上多個電氣盒、管線穿孔或牆頂板交界同時存在漏氣跡象的區域。"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "以上是依空氣密封原理整理的檢查方向，並不表示每個外牆插座都存在漏氣。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "若漏風伴隨插座發熱、焦味、火花、跳電或面板變色，應停止使用並請合格電工檢查；這些跡象不能當作一般氣密問題處理。",
+      "title": "不要忽略電氣異常",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air",
+    "why-can-a-concrete-slab-on-grade-feel-cold-in-winter"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-010",
+  "translation_of": "WHB-ZHTW-009-010",
+  "locale": "zh-TW"
+}

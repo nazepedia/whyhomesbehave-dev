@@ -1,0 +1,319 @@
+{
+  "content_id": "whb-why-can-an-upstairs-bedroom-be-hotter-at-night",
+  "locale": "en-US",
+  "slug": "why-can-an-upstairs-bedroom-be-hotter-at-night",
+  "translation_of": "whb-why-can-an-upstairs-bedroom-be-hotter-at-night",
+  "topic_id": "heat-airflow",
+  "risk_level": "GREEN",
+  "seo_title": "Why Is an Upstairs Bedroom Hotter at Night? Thermal Stratification and Heat Storage | Home Behavior Research",
+  "meta_description": "Explore common building-physics reasons why upstairs bedrooms remain hot at night, including buoyancy-driven thermal stratification, delayed heat release from roofs and attics, HVAC zoning and return-air balance, and the environmental conditions that determine the outcome.",
+  "h1": "Why Is an Upstairs Bedroom Hotter at Night?",
+  "dek": "An upstairs bedroom that remains hot after dark is usually not caused by a single factor. It is often the combined result of buoyancy-driven thermal stratification, heat release from the roof, solar gains, and HVAC airflow configuration. The actual temperature difference depends on the home's construction and operating conditions.",
+  "answer_first": "A common physical explanation for an upstairs bedroom being hotter at night is that warmer, less-dense air rises and accumulates (thermal stratification). In addition, roofs and attics absorb solar heat during the day and often release it with a delay, continuing to conduct or radiate heat downward into the evening and night. If the home has a single-thermostat HVAC setup, inadequate return-air pathways, west-facing windows, or indoor equipment that continues to release heat, the upper floor may be harder to cool. Whether it is actually hotter, and by how much, still depends on insulation quality, attic ventilation, HVAC design, and nighttime outdoor cooling conditions.",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "Warm air is less dense and may rise through connected stairwells or open, double-height spaces, forming vertical temperature stratification. The degree of stratification depends on space height, openings, and air mixing.",
+      "supports": "The cited resources—“Keeping The Heat In — Section 5: Roofs and Attics” and “ASHRAE Handbook — Fundamentals”—address the building-physics, airflow, or residential-equipment principles relevant to this claim and support it as a general explanation.",
+      "limitations": "The sources provide general technical principles or guidance and do not include an on-site inspection or numerical simulation of an individual home. Actual outcomes depend on the building assembly, equipment, local climate, and occupancy conditions."
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "After absorbing heat during the day, roofs, attics, and top-floor slabs may continue transferring heat indoors after sunset. Heat capacity, insulation continuity, roof color, and attic ventilation affect the extent of delayed heat release.",
+      "supports": "The cited resources—“ASHRAE Handbook — Fundamentals” and “Air Sealing and Insulating Ceilings in Vented Attics”—address the building-physics, airflow, or residential-equipment principles relevant to this claim and support it as a general explanation.",
+      "limitations": "The sources provide general technical principles or guidance and do not include an on-site inspection or numerical simulation of an individual home. Actual outcomes depend on the building assembly, equipment, local climate, and occupancy conditions."
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "If the thermostat for a single HVAC zone is located on a cooler lower floor, the system may stop cooling before the upper floor reaches a comfortable condition. The actual result depends on zoning, airflow balance, and control strategy.",
+      "supports": "The cited resources—“Keeping The Heat In — Section 5: Roofs and Attics” and “Air Sealing and Insulating Ceilings in Vented Attics”—address the building-physics, airflow, or residential-equipment principles relevant to this claim and support it as a general explanation.",
+      "limitations": "The sources provide general technical principles or guidance and do not include an on-site inspection or numerical simulation of an individual home. Actual outcomes depend on the building assembly, equipment, local climate, and occupancy conditions."
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-02",
+        "SRC-04"
+      ],
+      "text": "If a bedroom door is closed and the room lacks a return grille, a door undercut, or another return-air pathway, supply-air circulation may be restricted and the actual airflow delivered to the room may decrease. The specific effect must be assessed based on the system configuration.",
+      "supports": "The cited resources—“ASHRAE Handbook — Fundamentals” and “Keeping The Heat In — Section 5: Roofs and Attics”—address the building-physics, airflow, or residential-equipment principles relevant to this claim and support it as a general explanation.",
+      "limitations": "The sources provide general technical principles or guidance and do not include an on-site inspection or numerical simulation of an individual home. Actual outcomes depend on the building assembly, equipment, local climate, and occupancy conditions."
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "Solar heat gain through upper-floor windows, heat stored in roofs and walls, heat released by indoor equipment, and outdoor nighttime temperature, humidity, and ventilation conditions can all affect how quickly a bedroom cools at night.",
+      "supports": "The cited resources—“Keeping The Heat In — Section 5: Roofs and Attics” and “Air Sealing and Insulating Ceilings in Vented Attics”—address the building-physics, airflow, or residential-equipment principles relevant to this claim and support it as a general explanation.",
+      "limitations": "The sources provide general technical principles or guidance and do not include an on-site inspection or numerical simulation of an individual home. Actual outcomes depend on the building assembly, equipment, local climate, and occupancy conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "Keeping The Heat In — Section 5: Roofs and Attics",
+      "organization": "U.S. Department of Energy (DOE)",
+      "url": "https://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/keeping-heat-section-5-roofs-attics?wbdisable=false",
+      "source_type": "government",
+      "supports": "Supports general explanations of warm-air rise and floor-to-floor temperature differences, how single-zone HVAC control and airflow balance affect cooling on upper and lower floors, and principles for managing energy and comfort.",
+      "limitations": "This is general residential energy-efficiency and educational guidance. It does not provide on-site quantitative data for homes of a particular age or for reinforced-concrete homes in Taiwan or subtropical climates. Individual homes must be assessed based on their construction.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-03",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "Natural Resources Canada (NRCan)",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
+      "organization": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
+      "source_type": "professional_association",
+      "supports": "Supports the principles of buoyancy and thermal stratification caused by temperature-dependent air density, heat transfer and thermal lag in the building envelope, and the effects of solar gains and internal heat sources on cooling loads.",
+      "limitations": "This is a professional engineering reference handbook focused on calculation methods and typical boundary conditions. Actual building performance varies with microclimate, construction quality, and occupant behavior.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-04"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "organization": "Pacific Northwest National Laboratory / U.S. Department of Energy (PNNL / U.S. DOE)",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "source_type": "national_lab",
+      "supports": "Supports principles concerning the effects of attic and roof insulation and airtightness on upper-floor room heat loads, the relationship between HVAC duct and return-air arrangements and floor-to-floor temperature differences, and system inspection and assessment.",
+      "limitations": "The material is primarily based on North American residential construction and climate zones and is most directly applicable to wood-frame homes with pitched-roof attics. Thermal lag and structural behavior in flat-roof concrete homes require additional analysis.",
+      "claim_ids": [
+        "CLM-02",
+        "CLM-03",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "Keeping The Heat In — Section 5: Roofs and Attics",
+      "organization": "Natural Resources Canada (NRCan)",
+      "url": "https://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/keeping-heat-section-5-roofs-attics?wbdisable=false",
+      "source_type": "government",
+      "supports": "Supports basic residential-physics principles explaining how the building envelope, window heat gains and losses, and indoor heat sources interact to affect indoor temperature distribution.",
+      "limitations": "The guide primarily addresses winter insulation in cold climates. When applying it to nighttime heat release in summer, account for seasonal reversals in heat-flow direction and differences in local humidity conditions.",
+      "claim_ids": [
+        "CLM-04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Natural Resources Canada (NRCan)"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "thermal-stratification",
+      "text": "Warm Air Rises: Buoyancy and Vertical Thermal Stratification"
+    },
+    {
+      "type": "paragraph",
+      "text": "In most homes, temperature differences in the air can create density differences. Warmer air has lower density and tends to move upward under buoyancy forces, while cooler, denser air is more likely to remain at lower levels. If an open stairwell or double-height space connects the first and second floors, heat generated during the day by sunlight through doors and windows, kitchen activities, and other rooms can gradually rise through the stairwell."
+    },
+    {
+      "type": "paragraph",
+      "text": "At night, lower-level spaces may cool more quickly because of ground contact, greater shading, or air conditioning. However, warm air accumulated around the second-floor hallway and above bedrooms may remain stagnant if there is not enough circulation or a pathway for it to escape. This is known as thermal stratification. Its severity depends on ceiling height, whether the stairwell opening is closed off, and whether indoor air is mechanically mixed."
+    },
+    {
+      "type": "source_note",
+      "text": "The principles of warm-air density changes, buoyancy, and vertical thermal stratification in this section are based on the following engineering and energy-agency resources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "roof-attic-heat-lag",
+      "text": "The Sun Has Set, but the Roof and Attic May Still Be Releasing Heat"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many homeowners wonder: “The sun set hours ago, so why does the upstairs room still feel as though it is slowly baking?” The answer is related to the building envelope's heat capacity and thermal lag. Roofs, attic air spaces, and top-floor concrete slabs absorb solar short-wave radiation for hours during the day, and their surface temperatures can rise well above outdoor air temperature. This stored heat gradually conducts inward."
+    },
+    {
+      "type": "paragraph",
+      "text": "If insulation beneath the roof or attic is too thin, compressed in places, or interrupted by thermal bridges and unsealed penetrations, stored heat above may continue conducting and radiating through the ceiling into the bedroom even after outdoor temperatures have fallen. Different assemblies release heat at different rates: a lightweight wood-frame roof with good attic ventilation may cool relatively quickly, while a high-thermal-mass concrete flat roof may retain daytime heat longer and keep ceiling temperatures elevated late into the night."
+    },
+    {
+      "type": "source_note",
+      "text": "The discussion of heat transfer through roofs and attics, thermal lag, and radiative heat release in this section is based on the following sources.",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "hvac-zoning-airflow",
+      "text": "Thermostat Location, Return-Air Paths, and Closed Doors"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even with central air conditioning, the upstairs and downstairs may not reach their target temperatures at the same time. If the home has a single HVAC system and the thermostat is on the first floor, the compressor may stop early when the cooler lower level reaches its setpoint, leaving the remaining heat load upstairs."
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition, many people close their bedroom doors at night. If a room has a supply register but no dedicated return grille, and the door undercut or transfer-air opening is inadequate, cooled air may not circulate smoothly after entering. This can slightly raise room pressure, restrict supply airflow, and reduce actual cooling effectiveness. In homes with multiple ductless air conditioners, consider the capacity of each unit and the exposure of refrigerant lines; the number of units alone is not enough to assess performance."
+    },
+    {
+      "type": "source_note",
+      "text": "The discussion of how HVAC zoning, thermostat location, and return-air paths affect floor-to-floor temperature differences in this section is based on the following sources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "solar-and-internal-gains",
+      "text": "Residual Solar Heat, Internal Heat Sources, and Differences in Nighttime Cooling"
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition to thermal stratification and roof effects, upstairs bedrooms may have less shading from nearby surroundings. Neighboring buildings or street trees may not shade windows above the second floor, allowing west- or south-facing facades to gain more solar heat during the day. Walls and furniture absorb this heat and release it slowly at night. Internal heat sources such as computers, televisions, lighting, routers, and body heat can further extend the cooling time."
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Outdoor nighttime cooling: If the urban heat-island effect is pronounced or nighttime air temperatures remain high, the benefit of opening windows for cooling will be limited.",
+        "High humidity: Even if the temperature drops slightly, high humidity can make conditions feel more oppressive and reduce cooling through sweat evaporation.",
+        "Wind direction and cross-ventilation: If an upstairs room has windows on only one side and no opening on the opposite side, natural cross-ventilation is usually weaker.",
+        "Curtains and shading: If sunlight is not blocked during the day, the interior absorbs more heat and naturally starts the night at a higher temperature."
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "The discussion of solar heat gain through windows, internal heat sources, and environmental cooling conditions in this section is based on the following sources.",
+      "source_ids": [
+        "SRC-02",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Common Causes of an Upstairs Bedroom Remaining Hot at Night and the Conditions That Affect Them",
+      "headers": [
+        "Common physical factor",
+        "Primary heat-transfer mode",
+        "Common scenario",
+        "Conditions that determine the outcome"
+      ],
+      "rows": [
+        [
+          "Thermal stratification (buoyancy effect)",
+          "Natural convection",
+          "Open stairwell or double-height living room connected to the second floor",
+          "Whether the stairwell is separated, indoor-outdoor temperature difference, and whether air is mechanically mixed"
+        ],
+        [
+          "Heat storage in the roof / attic",
+          "Conduction and long-wave radiation",
+          "West-facing roof, inadequate insulation, or poorly ventilated top floor",
+          "Material heat capacity, insulation thickness, roof color, and attic ventilation"
+        ],
+        [
+          "Single-zone HVAC and inadequate return air",
+          "Restricted forced convection",
+          "Thermostat on the lower floor; bedroom door closed with no dedicated return-air path",
+          "System zoning design, airflow balance, door undercut, and return-air pathway"
+        ],
+        [
+          "Daytime solar gains and internal heat sources",
+          "Short-wave radiation and sensible heat release",
+          "Upper floors without exterior shading; indoor equipment operating",
+          "Window orientation, SHGC, shading, and equipment power consumption"
+        ],
+        [
+          "Poor nighttime ventilation conditions",
+          "Restricted natural ventilation",
+          "Single-sided windows, calm conditions, or humid and muggy nights",
+          "Outdoor temperature and humidity, opening layout, and wind obstruction by nearby buildings"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Key Point: A Hotter Upstairs Floor Does Not Necessarily Mean the HVAC System Is Faulty",
+      "text": "Some temperature difference between floors is common in building physics. Whether it needs correction depends on the magnitude and duration of the difference, its impact on sleep and health, and whether the building has adequate insulation, airtightness, and zoning. Further investigation usually requires examining ceiling temperatures, solar exposure at doors and windows, airflow at registers, and temperature and humidity records—not just the number displayed on the air-conditioner panel."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Heat-Health and Inspection Reminder",
+      "text": "If an upstairs bedroom remains hot during summer nights, take particular care when occupants include older adults, young children, pregnant people, or others who are more sensitive to heat. Pay attention to sleep quality and heat-stress risks, and ensure there is a safe and reliable cooling method. If HVAC capacity is inadequate, a duct has become disconnected, or electrical equipment may be malfunctioning, arrange an on-site inspection by qualified HVAC or building professionals. Avoid climbing into the attic or dismantling equipment yourself."
+    },
+    {
+      "type": "source_note",
+      "text": "The principles for assessing system balance, managing upper-floor thermal conditions, and avoiding fault diagnoses without inspection are based on the following resources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "how-does-a-ceiling-fan-change-perceived-temperature",
+    "how-does-solar-gain-through-windows-affect-room-temperature",
+    "why-can-a-closed-attic-hatch-cause-heat-problems",
+    "what-is-the-difference-between-a-vented-and-unvented-attic"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}

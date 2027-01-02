@@ -1,0 +1,213 @@
+{
+  "content_id": "why-can-a-window-sill-collect-water-from-condensation",
+  "locale": "en-US",
+  "slug": "why-can-a-window-sill-collect-water-from-condensation",
+  "translation_of": "why-can-a-window-sill-collect-water-from-condensation",
+  "topic_id": "condensation",
+  "seo_title": "Why Does Water Collect on a Window Sill? Understanding Window Condensation and Drainage Paths",
+  "meta_description": "Water on a window sill may come from condensation running down the glass or frame, but it may also be related to rainwater intrusion or blocked drainage. The cause must be assessed based on when and how it appears.",
+  "h1": "Why Can Condensation Water Collect on a Window Sill?",
+  "dek": "Water marks on a window sill often result from condensation running down the glass or frame, but frame leaks, water intrusion through the exterior wall, and blocked drainage holes can produce similar symptoms.",
+  "answer_first": "Condensation occurs when a window surface falls below the indoor-air dew point. Droplets may run down the glass onto the sill, but water on the sill cannot be identified as condensation based on appearance alone.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "When the room-side surface temperature of the glass, frame, or adjacent components falls below the indoor-air dew point, water vapor may condense on the surface and form droplets.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited resources—“Residential Windows, Doors, & Skylights” and “Purchasing Energy-Efficient Residential Windows, Doors, and Skylights”—address the building-physics, airflow, or residential-equipment principles relevant to this claim and support it as a general explanation.",
+      "limitations": "The sources provide general technical principles or guidance and do not include an on-site inspection or numerical simulation of an individual home. Actual outcomes depend on the building assembly, equipment, local climate, and occupancy conditions."
+    },
+    {
+      "claim_id": "C02",
+      "text": "Condensation droplets may run down the glass and collect along the lower frame or sill. The actual flow path depends on surface shape, slope, joints, and drainage design.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The cited resource—“Residential Windows, Doors, & Skylights”—addresses the building-physics, airflow, or residential-equipment principles relevant to this claim and supports it as a general explanation.",
+      "limitations": "The sources provide general technical principles or guidance and do not include an on-site inspection or numerical simulation of an individual home. Actual outcomes depend on the building assembly, equipment, local climate, and occupancy conditions."
+    },
+    {
+      "claim_id": "C03",
+      "text": "Water on a sill does not necessarily mean condensation. Rainwater intrusion, failed frame joints, or blocked drainage openings may also be involved; the water's location alone cannot identify its source.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The cited resources—“Residential Windows, Doors, & Skylights” and “A Brief Guide to Mold, Moisture and Your Home”—address the building-physics, airflow, or residential-equipment principles relevant to this claim and support it as a general explanation.",
+      "limitations": "The sources provide general technical principles or guidance and do not include an on-site inspection or numerical simulation of an individual home. Actual outcomes depend on the building assembly, equipment, local climate, and occupancy conditions."
+    },
+    {
+      "claim_id": "C04",
+      "text": "Water that remains for a prolonged period may keep nearby materials damp. Wipe up visible moisture and identify the source of humidity or water intrusion.",
+      "source_ids": [
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited resource—“A Brief Guide to Mold, Moisture and Your Home”—addresses the building-physics, airflow, or residential-equipment principles relevant to this claim and supports it as a general explanation.",
+      "limitations": "The sources provide general technical principles or guidance and do not include an on-site inspection or numerical simulation of an individual home. Actual outcomes depend on the building assembly, equipment, local climate, and occupancy conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "Supports the explanation that condensation occurs when the interior window surface falls below the indoor-air dew point, and recommends managing indoor humidity and maintaining airflow across the window.",
+      "limitations": "General residential window guidance; it does not describe every type of sill drainage channel or installation detail.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Purchasing Energy-Efficient Residential Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
+      "supports": "Supports the relationship between window condensation resistance and product thermal performance; higher condensation-resistance ratings can reduce the likelihood of interior-surface condensation in cold conditions.",
+      "limitations": "Focuses on product selection and energy performance; condensation alone cannot determine whether a window is leaking.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "supports": "Supports promptly wiping away condensation on windows, walls, or pipes and reducing sources of moisture.",
+      "limitations": "General indoor dampness and mold-prevention information, not a manual for diagnosing sill leaks.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-runoff",
+      "text": "Why Does Condensation Run onto the Window Sill?"
+    },
+    {
+      "type": "paragraph",
+      "text": "When humid indoor air contacts glass, a window frame, or a metal edge below the dew point, water vapor condenses on the surface. At first, this may appear as a thin haze or tiny droplets. As droplets accumulate and merge, they can run down the glass and collect along the lower frame or sill.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "The explanation in this section draws on “Residential Windows, Doors, & Skylights” and “Purchasing Energy-Efficient Residential Windows, Doors, and Skylights.” These resources provide general technical principles and practical guidance; actual performance is affected by the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "frame-and-drainage",
+      "text": "Window-Frame and Drainage Design Also Affect Water Accumulation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether water collects on a sill also depends on frame shape, surface slope, joints, sash construction, and drainage paths. Some windows direct small amounts of water into a drainage channel and then outdoors. If the drainage path is blocked or components are incorrectly installed, water may remain in a visible area. Different assemblies may behave differently even under similar indoor humidity conditions.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "The explanation in this section draws on “Residential Windows, Doors, & Skylights.” This resource provides general technical principles and practical guidance; actual performance is affected by the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-or-leak",
+      "text": "How Can You Distinguish Condensation from Rainwater Intrusion?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Condensation is often associated with low outdoor temperatures, indoor humidity, and glass surface temperature. Rainwater intrusion may occur during rainfall, with certain wind directions, or after the exterior wall is exposed to rain. Water on the sill alone is not enough to identify the source. Observe whether the water trail forms along the glass, whether it appears only under particular weather conditions, and whether there are wet marks on the exterior of the frame or on the wall.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "The explanation in this section draws on “Residential Windows, Doors, & Skylights” and “A Brief Guide to Mold, Moisture and Your Home.” These resources provide general technical principles and practical guidance; actual performance is affected by the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-dry-sill",
+      "text": "Why Should It Be Addressed Promptly?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If visible water remains for a long time, it may keep wooden sills, drywall, coatings, or frame joints damp. Wiping it away is only a temporary surface treatment; indoor moisture, window surface temperature, exterior rain protection, and drainage paths should also be examined.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "The explanation in this section draws on “A Brief Guide to Mold, Moisture and Your Home.” This resource provides general technical principles and practical guidance; actual performance is affected by the home's construction, climate, and installation details."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "If water repeatedly appears during rainfall, the wall also becomes damp, or water continues seeping from joints after the surface is wiped dry, do not assume condensation is the cause. Further inspection of exterior waterproofing and window-frame drainage is warranted.",
+      "title": "If Water Repeatedly Appears During Rain and the Wall Is Also Damp"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-single-pane-window-show-more-condensation",
+    "how-does-a-dehumidifier-affect-window-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

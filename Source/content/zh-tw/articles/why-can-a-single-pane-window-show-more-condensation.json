@@ -1,0 +1,178 @@
+{
+  "content_id": "why-can-a-single-pane-window-show-more-condensation",
+  "locale": "zh-TW",
+  "slug": "why-can-a-single-pane-window-show-more-condensation",
+  "translation_of": "why-can-a-single-pane-window-show-more-condensation",
+  "topic_id": "condensation",
+  "seo_title": "為什麼單層玻璃窗戶更容易結露？",
+  "meta_description": "單層玻璃隔熱能力通常較弱，寒冷天候下內側表面更容易低於室內空氣露點，因此較容易出現窗戶結露。",
+  "h1": "為什麼單層玻璃窗戶更容易結露？",
+  "dek": "單層玻璃內側通常比多層玻璃更容易變冷；當表面溫度低於室內露點，就可能形成水霧或水滴。",
+  "answer_first": "單層玻璃的隔熱能力通常較弱，內側表面較容易變冷；室內濕度與窗框細節也會影響實際結露情況。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "單層玻璃的隔熱能力通常低於具有空氣層或氣體層的多層玻璃，因此寒冷天候下，單層玻璃的室內側表面較容易變冷。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」、「Understanding Indoor Condensation: Tips & Insights」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "當單層玻璃內側表面溫度低於室內空氣露點時，玻璃上便可能出現霧氣或水滴；較高室內濕度通常會提高露點。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「Residential Windows, Doors, & Skylights」、「Understanding Indoor Condensation: Tips & Insights」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "多層玻璃與較高結露抵抗性能可降低結露機會，但窗框邊緣、安裝缺口、極低室外溫度或偏高室內濕度仍可能造成局部結露。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「Residential Windows, Doors, & Skylights」、「Purchasing Energy-Efficient Residential Windows, Doors, and Skylights」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "支持窗戶內表面低於室內空氣露點時會結露，且結露抵抗能力、室內濕度與窗面氣流都會影響結果。",
+      "limitations": "一般住宅窗戶指引，未提供所有氣候下的實際表面溫度。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Purchasing Energy-Efficient Residential Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
+      "supports": "支持窗戶 U-factor 與結露抵抗值可用來理解熱性能及寒冷天候內表面結露傾向。",
+      "limitations": "產品規格比較不等於特定住宅現場預測，安裝、窗框與室內濕度仍影響結果。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Understanding Indoor Condensation: Tips & Insights",
+      "publisher": "Fenestration and Glazing Industry Alliance",
+      "url": "https://fgiaonline.org/resources/homeowner-resources/understanding-indoor-condensation/",
+      "supports": "支持窗戶表面低於周圍空氣露點、室內濕度與室外低溫是室內窗戶結露的相關條件。",
+      "limitations": "住戶教育資料，並非特定產品的獨立性能測試。",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "single-pane-temperature",
+      "text": "單層玻璃為什麼比較冷？"
+    },
+    {
+      "type": "paragraph",
+      "text": "單層玻璃只有一片玻璃作為主要熱傳路徑，通常比具有中空層的雙層或三層玻璃隔熱能力弱。寒冷天候時，室外低溫較容易傳到玻璃內側，使室內側表面溫度下降。窗戶 U-factor 可用來比較整體熱傳性能；數值較低通常代表熱量較不容易穿過窗戶。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "本段說明參照 Purchasing Energy-Efficient Residential Windows, Doors, and Skylights、Understanding Indoor Condensation: Tips & Insights；來源提供一般技術資訊，實際情況仍須依個別住宅條件判斷。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point-condition",
+      "text": "玻璃表面低於露點時就可能結露"
+    },
+    {
+      "type": "paragraph",
+      "text": "如果玻璃內側表面降到室內空氣露點以下，空氣中的水蒸氣便會在玻璃上凝結，形成薄霧或水珠。室內洗澡、烹飪、晾衣與其他活動會增加水氣；相同的玻璃溫度，在室內濕度不同時可能得到不同結露結果。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "本段說明參照 Residential Windows, Doors, & Skylights、Understanding Indoor Condensation: Tips & Insights；來源提供一般技術資訊，實際情況仍須依個別住宅條件判斷。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "multi-pane-not-absolute",
+      "text": "換成雙層玻璃是否就不會結露？"
+    },
+    {
+      "type": "paragraph",
+      "text": "多層玻璃通常能提高室內側玻璃表面溫度，降低結露機會；能源部也將結露抵抗能力列為窗戶性能的考量。不過，窗框、玻璃邊緣、安裝周邊熱橋或氣密缺口，仍可能形成局部低溫區。若室內濕度很高或室外極冷，即使多層玻璃也不保證完全沒有結露。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "本段說明參照 Residential Windows, Doors, & Skylights、Purchasing Energy-Efficient Residential Windows, Doors, and Skylights；來源提供一般技術資訊，實際情況仍須依個別住宅條件判斷。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "結露並非單靠玻璃層數決定。窗框材質、間隔條、安裝品質、遮蔽物、室內濕度及室外天候，都會影響實際表面溫度與結露情況。",
+      "title": "補充說明"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-window-sill-collect-water-from-condensation",
+    "how-does-a-dehumidifier-affect-window-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

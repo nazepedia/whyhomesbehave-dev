@@ -1,0 +1,145 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Raising Surface Temperature Cuts Condensation | Why Homes Behave",
+  "meta_description": "Explains why condensation depends on whether a surface falls below the dew point, and why insulation or air circulation can reduce condensation.",
+  "h1": "Why Does Raising Surface Temperature Reduce Condensation?",
+  "dek": "Condensation compares a surface against the dew point. If a surface stays above that dew point, water vapor stops turning into liquid there. Guidance lists both insulation and air circulation as ways to warm cold surfaces.",
+  "answer_first": "Water condenses on surfaces colder than the dew point of nearby air. Raising the surface temperature above that threshold reduces condensation. EPA notes that ways to warm a surface include adding insulation or increasing air circulation; another EPA page also includes storm windows among methods for raising cold surface temperatures.",
+  "claim_ids": [
+    "RSTC-01",
+    "RSTC-02",
+    "RSTC-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD-GUIDE-CH2",
+    "VT-EXT-MOISTURE-2020",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "RSTC-01",
+      "text": "Moisture from condensation can be prevented by raising surface temperature or lowering moisture in the air; ways to raise surface temperature include insulating or increasing air circulation.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ],
+      "supports": "Direct wording from the schools and commercial buildings remediation guide chapter.",
+      "limitations": "The document is not a residential construction code. It does not claim any arbitrary amount of insulation is enough."
+    },
+    {
+      "claim_id": "RSTC-02",
+      "text": "Condensation can be prevented by lowering the air’s relative humidity or raising the temperature of the surface contacting that air.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech states both approaches right after defining dew point.",
+      "limitations": "The principle does not specify how many degrees the temperature must rise."
+    },
+    {
+      "claim_id": "RSTC-03",
+      "text": "EPA’s residential page lists raising the temperature of cold surfaces as a moisture-control step, citing insulation or storm windows as examples.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA’s home moisture-control checklist.",
+      "limitations": "The examples are not an exhaustive list and carry no performance guarantee."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD-GUIDE-CH2",
+      "title": "Mold Remediation in Schools and Commercial Buildings Guide: Chapter 2",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage (based on EPA 402-K-01-001, reprinted September 2008)",
+      "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-2",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Preventing condensation by raising surface temperature or lowering airborne moisture; insulation and increased air circulation are listed as ways to raise surface temperature.",
+      "limitations": "Guidance for schools and commercial buildings, not a residential insulation manual."
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "The two paths stated after defining dew point: lower relative humidity or raise surface temperature.",
+      "limitations": "Contains no temperatures in degrees and names no products."
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "Raising cold surface temperatures to control condensation in homes, including storm windows as an example.",
+      "limitations": "A general checklist."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Wiping away water only removes the layer that has already condensed. If the surface stays colder than the dew point, water returns. Warming the surface changes the condensation condition itself."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-comparison-is-surface-versus-dew-point",
+      "text": "The Comparison Is Surface vs. Dew Point, Not Room Comfort"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Tech explains that the temperature at 100% relative humidity is the dew point, and preventing condensation means either lowering relative humidity or raising the temperature of the surface touching that air. EPA’s remediation chapter frames almost the same pair of options: raise surface temperature or reduce airborne moisture. Its listed ways to raise surface temperature are insulation or increased air circulation."
+    },
+    {
+      "type": "source_note",
+      "text": "The two directions appear in Virginia Tech’s fact sheet; insulation and air circulation appear in EPA’s remediation chapter.",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020",
+        "EPA-MOLD-GUIDE-CH2"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-storm-window-is-one-residential-example",
+      "text": "A Storm Window Is One Residential Example"
+    },
+    {
+      "type": "paragraph",
+      "text": "The home moisture page does not repeat the term dew point, yet it lists “raising cold surface temperatures” as a control method, with insulation or storm windows as examples. Later it notes that exterior storm windows and caulking keep interior glass warmer, reducing condensation. Every example points to the same mechanism: making the surface less cold. None promises that a single material is guaranteed to be enough."
+    },
+    {
+      "type": "source_note",
+      "text": "Raising cold surface temperatures to control condensation in homes, including storm windows as an example.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Raising Surface Temperature Is Neither the Only Option Nor Automatic",
+      "text": "If the air’s dew point climbs even higher, a somewhat warmer surface can still sit below it. That is why guidance keeps the second option on the table: lowering moisture in the air. This article does not choose between the two for any specific home."
+    }
+  ],
+  "related_articles": [
+    "why-do-cold-surfaces-collect-water-first",
+    "why-can-moving-air-warm-a-cold-surface",
+    "why-do-storm-windows-keep-interior-glass-warmer"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "RAISE-SURFACE-TEMPERATURE",
+  "locale": "en-US",
+  "slug": "why-does-raising-surface-temperature-reduce-condensation",
+  "translation_of": "RAISE-SURFACE-TEMPERATURE",
+  "topic_id": "condensation"
+}

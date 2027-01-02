@@ -1,0 +1,227 @@
+{
+  "content_id": "why-can-a-tightly-sealed-house-need-mechanical-ventilation",
+  "locale": "en-US",
+  "slug": "why-can-a-tightly-sealed-house-need-mechanical-ventilation",
+  "translation_of": "why-can-a-tightly-sealed-house-need-mechanical-ventilation",
+  "topic_id": "heat-airflow",
+  "seo_title": "Why Does a Well-Sealed Home Still Need Mechanical Ventilation? Indoor Air Quality Explained",
+  "meta_description": "Improved airtightness can reduce unintended air leakage, but it does not guarantee an adequate supply of fresh air. Learn about indoor moisture, pollutants, and the role of whole-house mechanical ventilation.",
+  "h1": "Why Does a Well-Sealed House Need Mechanical Ventilation?",
+  "dek": "Reducing air leakage can improve energy efficiency, but cooking, bathing, and everyday activities still generate moisture and pollutants that require planned air exchange.",
+  "answer_first": "A well-sealed home reduces unintended air infiltration, but it may also reduce the rate of natural air exchange. Moisture and pollutants are still generated indoors, so suitable natural or mechanical ventilation is needed to exhaust indoor air and bring in outdoor air. Airtightness and ventilation should work together rather than be treated as alternatives.",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "A well-sealed home reduces unintended air infiltration, but this does not mean that it receives enough fresh-air exchange.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The EPA explains that improved airtightness may reduce opportunities for indoor pollutants to be diluted. Another EPA guide notes that outdoor air can enter a building through natural ventilation, infiltration, or mechanical systems.",
+      "limitations": "The material describes common ways air enters a home; it does not calculate the required ventilation rate or determine the airtightness of any particular house."
+    },
+    {
+      "claim_id": "CL02",
+      "text": "Everyday activities generate moisture and indoor pollutants. When ventilation is inadequate, some pollutants and moisture may accumulate indoors.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The EPA notes that pollutants and moisture may accumulate after air sealing if appropriate indoor-air-quality measures are not maintained. This supports considering everyday pollutant and moisture sources together with ventilation capacity.",
+      "limitations": "The source discusses general residential renovation and indoor-air-quality risks; it does not measure pollutant concentrations or humidity in the home described in this article."
+    },
+    {
+      "claim_id": "CL03",
+      "text": "Mechanical ventilation can use exhaust-only, supply-only, balanced, or energy-recovery systems to provide more controlled air exchange between indoors and outdoors.",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The U.S. DOE Building Science Education resource on whole-house ventilation lists exhaust-only, supply-only, balanced, and energy-recovery ventilation, explaining how mechanical equipment can control the supply of outdoor air and the exhaust of indoor air.",
+      "limitations": "This is an overview of ventilation systems and does not provide a universal design airflow rate for all homes. Airflow and equipment selection should be calculated according to the home's design and applicable standards."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Energy, Weatherization and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality",
+      "source_type": "government_agency",
+      "supports": "If improved airtightness and insulation are not accompanied by adequate ventilation, indoor pollutants and moisture may accumulate. Ventilation helps dilute pollutants and manage moisture.",
+      "limitations": "The EPA page provides general indoor-air-quality information and does not prescribe a ventilation rate or equipment type for an individual household.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "HVAC Whole-House Ventilation",
+      "publisher": "Building Science Education, U.S. Department of Energy",
+      "url": "https://bsesc.energy.gov/energy-basics/hvac-whole-house-ventilation-0",
+      "source_type": "government_agency",
+      "supports": "Whole-house mechanical ventilation can introduce outdoor air and exhaust indoor air through exhaust-only, supply-only, balanced, or energy-recovery approaches.",
+      "limitations": "The page is an overview of ventilation systems; specific airflow rates should be calculated based on home size, design, and local regulations.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "How does outdoor air enter a building?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/how-does-outdoor-air-enter-building",
+      "source_type": "government_agency",
+      "supports": "Outdoor air can enter and leave through natural ventilation, infiltration through gaps, or mechanical systems. Many conventional forced-air systems in homes do not necessarily bring in fresh outdoor air.",
+      "limitations": "The page reflects residential conditions in the United States; ventilation codes and equipment arrangements may differ in other countries.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A well-sealed home can reduce uncontrolled loss of heated or cooled air through gaps around doors, windows, and building joints, generally improving energy efficiency and comfort. But airtightness is not the same as ventilation. If less outdoor air enters while occupants continue cooking, bathing, cleaning, breathing, and using furnishings and building materials, moisture and pollutants generated indoors may be harder to remove."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "The EPA explains the relationship between air sealing and ventilation, as well as the natural, infiltration-based, and mechanical pathways through which outdoor air enters."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airtight-is-not-ventilated",
+      "text": "Airtightness and Ventilation Are Two Different Things"
+    },
+    {
+      "type": "paragraph",
+      "text": "Airtightness describes how well the building envelope limits unintended airflow. Ventilation is the deliberate introduction of outdoor air and the removal or transfer of indoor air. A home can have both an airtight envelope and a well-designed mechanical ventilation system: the first reduces unwanted leakage, while the second provides more controlled air exchange."
+    },
+    {
+      "type": "paragraph",
+      "text": "The EPA notes that many conventional residential heating and cooling systems do not mechanically bring in fresh outdoor air. An HVAC blower that recirculates indoor air does not necessarily provide whole-house ventilation."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "The EPA's explanations of infiltration, natural ventilation, mechanical ventilation, and the fact that conventional HVAC systems do not necessarily introduce outdoor air support this section."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-accumulates-indoors",
+      "text": "What Can Accumulate When Ventilation Is Inadequate?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Daily activities continuously generate moisture, including bathing, cooking, and drying clothes indoors. Indoor activities may also release volatile organic compounds, particles, and other pollutants. If ventilation is inadequate, these substances may remain indoors longer. The EPA specifically warns that home energy improvements can adversely affect indoor air quality if adequate ventilation is not maintained at the same time."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "The EPA's material on energy upgrades, air sealing, and indoor air quality supports the risk that moisture and pollutants may accumulate when ventilation is inadequate."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mechanical-ventilation-options",
+      "text": "What Types of Mechanical Ventilation Are Available?"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "System type",
+        "Basic operation",
+        "Design considerations"
+      ],
+      "rows": [
+        [
+          "Exhaust-only",
+          "A fan exhausts indoor air; replacement air enters through designed inlets or building gaps.",
+          "Replacement-air pathways, indoor pressure, and the quality of the air source."
+        ],
+        [
+          "Supply-only",
+          "A fan supplies outdoor air indoors, while some indoor air leaves through gaps or exhaust pathways.",
+          "Filtration, indoor pressure, and moisture control."
+        ],
+        [
+          "Balanced",
+          "Mechanical supply and exhaust airflow are kept at approximately equal rates.",
+          "Airflow balance, duct layout, and maintenance."
+        ],
+        [
+          "Energy recovery",
+          "Recovers some heat during air exchange; some systems can also transfer moisture.",
+          "Equipment type, climate, filters, and maintenance of the heat-exchange core."
+        ]
+      ],
+      "caption": "Common types and operating principles of whole-house mechanical ventilation systems"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "System types are summarized from the U.S. DOE Building Science Education overview of whole-house ventilation. The functions and efficiency of individual products should be confirmed from their specifications."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-much-ventilation",
+      "text": "How Much Ventilation Is Needed?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ventilation needs cannot be determined simply by saying that a house is “very airtight” or that its windows are “often open.” Design typically considers floor area, number of rooms, occupancy, pollutant sources, local exhaust for bathrooms and kitchens, and applicable building codes or standards. More ventilation is not always better: bringing in outdoor air can increase heating and cooling loads, and humid or polluted outdoor air may require suitable filtration and humidity control."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The EPA and DOE explain the relationship between ventilation and indoor air quality. Actual airflow must be calculated according to applicable standards and the home's design; the sources do not provide one universal value."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do Not Seal or Disable Existing Ventilation Equipment",
+      "text": "Bathroom and kitchen exhaust fans, as well as whole-house ventilation equipment, may be part of the indoor-air-quality design. Before modifying or disabling them, confirm their purpose, the safety requirements for combustion appliances, and applicable local regulations."
+    },
+    {
+      "type": "paragraph",
+      "text": "Air sealing and mechanical ventilation are not contradictory. Good home design reduces uncontrolled air leakage while providing sufficient, planned outdoor-air exchange, allowing energy efficiency and indoor air quality to be addressed together."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "This article synthesizes EPA and DOE guidance on ventilation and indoor air quality. It does not diagnose pollutant levels or ventilation rates in any individual home."
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

@@ -1,0 +1,146 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Insulation Does Not Replace Air Sealing | Why Homes Behave",
+  "meta_description": "Explains why insulation and air sealing do separate jobs, and why Department of Energy guidance puts sealing air leaks before adding insulation.",
+  "h1": "Why Does Insulation Not Replace Air Sealing?",
+  "dek": "Insulation slows heat flow, while air sealing blocks air movement. Two Department of Energy documents put air sealing before insulation and note that gaps reduce performance and can cause condensation.",
+  "answer_first": "Insulation is not an air barrier. DOE’s existing-home page states that before insulating, you should make sure your home is properly air sealed. A 2006 brochure states the sequence plainly: seal to make the house tight against air, then insulate to make it snug; gaps reduce effectiveness and can cause condensation. Air can still travel through paths the material never blocked.",
+  "claim_ids": [
+    "INAS-01",
+    "INAS-02",
+    "INAS-03"
+  ],
+  "source_ids": [
+    "DOE-ADD-INSULATION",
+    "DOE-HOUSE-SYSTEM-2006",
+    "BSC-BSD-106"
+  ],
+  "claims": [
+    {
+      "claim_id": "INAS-01",
+      "text": "Before adding insulation, you should make sure a home is properly air sealed.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-ADD-INSULATION"
+      ],
+      "supports": "The opening requirement on DOE’s existing-home insulation page, which notes that an energy assessment helps locate where air sealing is needed.",
+      "limitations": "It does not define an air-leakage threshold for “properly.”"
+    },
+    {
+      "claim_id": "INAS-02",
+      "text": "Air sealing tightens the house against air movement and insulation makes it snug; the order is to seal leaks first and install insulation second. Gaps cut effectiveness and can cause condensation.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "The contrast between steps two and three in the brochure.",
+      "limitations": "“Tight” is not a measured claim of zero leakage. Condensation is described as a possible consequence."
+    },
+    {
+      "claim_id": "INAS-03",
+      "text": "Blocking airflow is the job of an air barrier, a function not typically performed by a vapor retarder or by insulation alone.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106 assigns the job of stopping air to the air barrier.",
+      "limitations": "This does not rule out specific materials that achieve both thermal resistance and airtightness; the point is not that every insulation product leaks air, but that the two functions cannot substitute for each other."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-ADD-INSULATION",
+      "title": "Adding Insulation to an Existing Home",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guidance",
+      "url": "https://www.energy.gov/energysaver/adding-insulation-existing-home",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Air seal before adding insulation.",
+      "limitations": "Gives no air-leakage threshold."
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Seal first, insulate second; gaps can reduce effectiveness and cause condensation.",
+      "limitations": "A 2006 step-by-step overview, not a list of prohibited materials."
+    },
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2026-12-31",
+      "supports": "Blocking air is the air barrier’s role, illustrating why labels cannot be treated as interchangeable.",
+      "limitations": "Does not test the air permeability of any specific insulation product."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Stuffing insulation into a wall slows how fast heat passes through the material itself. If air finds an unsealed seam, it carries heat and water vapor right past it. That side path is not captured by an R-value label."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-order-is-the-argument",
+      "text": "The Order Is the Argument"
+    },
+    {
+      "type": "paragraph",
+      "text": "The existing-home insulation page starts with this step: before you insulate, make sure your home is properly air sealed, noting that an energy assessment can help pinpoint where sealing belongs. The 2006 brochure puts it in parallel terms: seal to make the house tight, insulate to make it snug. Stop the leaks first, then insulate. Laying material over gaps lowers performance and can cause condensation."
+    },
+    {
+      "type": "source_note",
+      "text": "Putting air sealing first appears in both DOE’s insulation page and its 2006 brochure.",
+      "source_ids": [
+        "DOE-ADD-INSULATION",
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "names-are-not-substitutes",
+      "text": "Labels Are Not Substitutes"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106 focuses on vapor retarders and air barriers, yet its distinction applies cleanly to insulation too: stopping air is the job of the air barrier. A material with thermal resistance cannot be treated as an air barrier just because it fills a cavity, unless it is built and sealed as a continuous air barrier. The bypass paths noted in the brochure are precisely the hidden channels that remain after a cavity is filled."
+    },
+    {
+      "type": "source_note",
+      "text": "Blocking airflow is the air barrier’s role, illustrating why these labels cannot stand in for one another.",
+      "source_ids": [
+        "BSC-BSD-106"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "This Does Not Argue Against Insulation",
+      "text": "The brochure calls insulation the step that makes a house snug; it only rejects putting it first or using it alone. Earlier articles have covered sealing first and how insulation can worsen moisture issues; this one pins down a single point: thermal resistance is not airtightness."
+    }
+  ],
+  "related_articles": [
+    "why-seal-air-leaks-before-adding-insulation",
+    "what-does-an-air-barrier-do-in-a-house",
+    "why-do-gaps-and-compression-change-what-insulation-does"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "INSULATION-NOT-AIR-SEAL",
+  "locale": "en-US",
+  "slug": "why-does-insulation-not-replace-air-sealing",
+  "translation_of": "INSULATION-NOT-AIR-SEAL",
+  "topic_id": "heat-airflow"
+}

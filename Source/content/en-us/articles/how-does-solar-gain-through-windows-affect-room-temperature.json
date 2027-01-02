@@ -1,0 +1,295 @@
+{
+  "content_id": "whb-how-does-solar-gain-through-windows-affect-room-temperature",
+  "locale": "en-US",
+  "slug": "how-does-solar-gain-through-windows-affect-room-temperature",
+  "translation_of": "whb-how-does-solar-gain-through-windows-affect-room-temperature",
+  "topic_id": "heat-airflow",
+  "risk_level": "GREEN",
+  "seo_title": "How Does Solar Heat Gain Through Windows Affect Room Temperature? SHGC and Shading",
+  "meta_description": "Learn how shortwave solar radiation passing through windows becomes indoor heat. Compare solar heat gain coefficient (SHGC) and U-factor, and explore how orientation, solar altitude, and interior or exterior shading change the result.",
+  "h1": "How Does Solar Heat Gain Through Windows Affect Room Temperature?",
+  "dek": "Sunlight passing through glass does more than brighten the floor. It can convert into heat that is not quickly removed. The resulting room-temperature change depends on window orientation, SHGC, shading position, ventilation, and indoor thermal mass.",
+  "answer_first": "Solar heat gain through windows can raise indoor temperature and affect comfort in two ways. Most shortwave solar radiation passes through the glass and is absorbed by floors, walls, and furniture, where it is converted into heat. Some of the solar energy is absorbed by the glass itself, warming it so that it releases heat indoors through convection and radiation. Ordinary glass transmits relatively little of the longwave infrared radiation emitted by indoor objects, and closed windows limit outdoor air exchange, so heat can accumulate. The actual effect depends on the solar heat gain coefficient (SHGC), window orientation and solar angle, interior or exterior shading, and indoor ventilation and cooling conditions.",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "Shortwave solar radiation can pass through window glass and enter a room, where it is absorbed by floors, walls, and furniture. The absorbed energy is converted into heat and forms part of the solar heat gain through the window.",
+      "supports": "The cited sources, Windows & Daylighting Group Resources and ASHRAE Handbook — Fundamentals, cover the heat-transfer and residential building-assembly principles relevant to this basic mechanism.",
+      "limitations": "The sources provide general technical principles and guidance. They do not include an on-site inspection or numerical simulation of an individual home. Actual results vary with construction, climate, regulations, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "Some solar energy is first absorbed by the glass, raising its temperature. The warmed glass then transfers heat toward both indoors and outdoors through convection and longwave thermal radiation. The distribution in each direction depends on the glass and surrounding conditions.",
+      "supports": "The cited sources, Windows & Daylighting Group Resources and ASHRAE Handbook — Fundamentals, cover the heat-transfer and residential building-assembly principles relevant to this basic mechanism.",
+      "limitations": "The sources provide general technical principles and guidance. They do not include an on-site inspection or numerical simulation of an individual home. Actual results vary with construction, climate, regulations, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "SHGC indicates the proportion of solar heat admitted indoors by a window, whereas the U-factor describes heat transfer through the complete window assembly caused by a temperature difference. They represent different performance characteristics and cannot be used interchangeably.",
+      "supports": "The cited sources, Windows & Daylighting Group Resources, Fenestration Energy Performance Ratings (SHGC & U-Factor), and Types of Insulation, cover the heat-transfer and residential building-assembly principles relevant to this basic explanation.",
+      "limitations": "The sources provide general technical principles and guidance. They do not include an on-site inspection or numerical simulation of an individual home. Actual results vary with construction, climate, regulations, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ],
+      "text": "Window orientation, solar altitude, and shading location change when and how strongly direct sunlight enters a room. Exterior shading can generally intercept some solar radiation before it passes through the glass.",
+      "supports": "The cited sources, Types of Insulation and ASHRAE Handbook — Fundamentals, cover the heat-transfer and residential building-assembly principles relevant to this basic explanation.",
+      "limitations": "The sources provide general technical principles and guidance. They do not include an on-site inspection or numerical simulation of an individual home. Actual results vary with construction, climate, regulations, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "Solar heat-gain strategies should be adapted to climate and season. Passive-solar design may use window heat gain and thermal mass during cold weather, while shading may be needed to control overheating during hot periods.",
+      "supports": "The cited sources, Windows & Daylighting Group Resources and Types of Insulation, cover the heat-transfer and residential building-assembly principles relevant to this basic explanation.",
+      "limitations": "The sources provide general technical principles and guidance. They do not include an on-site inspection or numerical simulation of an individual home. Actual results vary with construction, climate, regulations, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "WINDOW and THERM Software Tools for Window Thermal and Solar Performance",
+      "organization": "Lawrence Berkeley National Laboratory (LBNL)",
+      "url": "https://windows.lbl.gov/software-tools",
+      "source_type": "national_lab",
+      "supports": "Supports the optical and thermal physics of windows, the way Low-E coatings control shortwave and longwave radiation, and the differences between interior and exterior shading in limiting heat gain.",
+      "limitations": "The research background focuses on typical glazing systems and test conditions. Actual indoor-temperature increases also depend on wall thermal mass, room size, and ventilation.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-03",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL)"
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "Residential Product Certification",
+      "organization": "National Fenestration Rating Council (NFRC)",
+      "url": "https://nfrc.org/residential/",
+      "source_type": "rating_organization",
+      "supports": "NFRC explains that SHGC represents the proportion of solar heat a window allows indoors and rates it separately from other performance metrics such as U-factor. This supports the explanation of the solar heat gain coefficient.",
+      "limitations": "The ratings provide standardized product-comparison information. They do not simulate the orientation, shading, weather, indoor thermal mass, or hourly temperatures of the home described in this article.",
+      "claim_ids": [
+        "CLM-03"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "National Fenestration Rating Council (NFRC)"
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Guide to Passive Solar Home Design",
+      "organization": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf",
+      "source_type": "government",
+      "supports": "The DOE passive-solar home guide explains how solar energy enters indoor spaces, is absorbed by surfaces and stored in thermal mass, and how shading and heat distribution fit into design.",
+      "limitations": "The guide focuses on passive-solar design principles. It does not provide an individual calculation for the orientation, glazing specifications, or climate of the particular home discussed here.",
+      "claim_ids": [
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
+      "organization": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
+      "source_type": "professional_association",
+      "supports": "Supports the principles used to calculate solar heat gain through fenestration, optical absorption and transmission by glass, longwave heat balance, and the effect of solar altitude on façade irradiance.",
+      "limitations": "The handbook provides standardized engineering calculation models. In practice, reflections from nearby buildings, changing tree shade, and shadows from window frames can change actual solar heat gain.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-04"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-paths-of-solar-gain",
+      "text": "How Does Sunlight Enter a Room and Become Heat That Is Hard to Remove?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A room can become noticeably warm on a sunny afternoon even when the outdoor air temperature is not especially high. This happens because shortwave solar radiation reaches the window and can enter through the glass. It creates indoor solar heat gain through two main pathways:"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Direct transmission: Some shortwave solar energy, including visible and near-infrared radiation, passes through the glass and strikes floors, carpets, sofas, and walls. These surfaces absorb the energy and convert it into heat, then warm the surrounding air.",
+        "Absorption by the glazing followed by heat release: Another portion of the energy is absorbed by the glass itself or by the frame, raising its temperature. The warmed components then release heat toward both indoors and outdoors through convection and longwave infrared radiation."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Once indoor furniture and floors become warm, they emit longer-wavelength infrared radiation. Ordinary glass transmits relatively little of this longwave radiation, so the heat does not readily pass straight back outdoors. When the windows are closed, the limited exchange of indoor and outdoor air further restricts heat removal, allowing warmth to build up. This is part of the greenhouse effect often experienced in rooms. People sitting near sun-warmed glass or floors may also feel intense radiant heat on their face or feet, even when the air conditioner is running."
+    },
+    {
+      "type": "source_note",
+      "text": "The physical explanation of window transmission, absorption followed by heat release, and the limited transmission of longwave radiation is based on the following sources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "shgc-vs-u-factor",
+      "text": "Understand Two Key Metrics: SHGC and U-Factor Are Not the Same"
+    },
+    {
+      "type": "paragraph",
+      "text": "Two window-performance metrics are often confused: the solar heat gain coefficient (SHGC) and the U-factor. They describe different heat-transfer processes and should be considered together with the local climate and building orientation."
+    },
+    {
+      "type": "table",
+      "caption": "Comparison of key window thermal-performance metrics and shading strategies",
+      "headers": [
+        "Metric or strategy",
+        "Main mechanism represented",
+        "Meaning of the value or approach",
+        "Conditions to consider"
+      ],
+      "rows": [
+        [
+          "SHGC (solar heat gain coefficient)",
+          "The proportion of solar radiation that becomes heat gain indoors.",
+          "Ranges from 0 to 1. A lower value means that more solar heat is blocked.",
+          "Lower SHGC is generally favored for hot, sunny façades; in cold climates, a higher value may help retain useful winter solar gain."
+        ],
+        [
+          "U-factor",
+          "The rate of heat transfer caused by a temperature difference, independent of direct solar gain.",
+          "A lower value indicates better insulation performance for the complete window and frame.",
+          "Important when indoor-outdoor temperature differences are large in both summer and winter, but it does not by itself describe protection from intense sunlight."
+        ],
+        [
+          "Exterior shading (overhangs, external blinds, vegetation)",
+          "Intercepts solar radiation before it reaches the glass.",
+          "Most of the absorbed or reflected solar energy remains outdoors and can dissipate outside.",
+          "Often more effective at reducing solar heat gain, but wind loads, structural support, views, sunlight, and maintenance must be considered."
+        ],
+        [
+          "Interior shading (curtains and interior blinds)",
+          "Reflects some light and reduces the sensation of direct sunlight.",
+          "Some solar radiation has already passed through the glass, and heat can remain in the space between the window and the covering.",
+          "Light-colored backing can reflect more light, but if hot air trapped in the cavity cannot be removed, room temperature may still be affected."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Modern low-emissivity (Low-E) glass uses an extremely thin coating to change the glazing's spectral properties. Depending on the coating formulation, it can retain daylight while reflecting more near-infrared solar energy to reduce SHGC and reducing longwave radiant heat exchange to improve U-factor."
+    },
+    {
+      "type": "source_note",
+      "text": "The explanations of the standard definitions of SHGC and U-factor and the differences between Low-E glazing and interior or exterior shading are based on the following sources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "orientation-and-sun-angle",
+      "text": "Orientation and Solar Altitude: Why Can East- and West-Facing Windows Cause More Overheating?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The same window can perform very differently depending on which direction it faces. In the Northern Hemisphere at low and middle latitudes, the summer sun is high around midday, so a south-facing window may be protected from much of the direct sunlight by a sufficiently deep horizontal overhang or balcony. In contrast, morning sunlight from the east and afternoon sunlight from the west arrive at lower angles and can enter almost horizontally. A horizontal overhang may not block them effectively; vertical fins, adjustable exterior blinds, or outdoor vegetation may be needed."
+    },
+    {
+      "type": "paragraph",
+      "text": "A west-facing room can be especially uncomfortable in the afternoon. Outdoor temperatures are often near their daily peak when the sun reaches the west façade. Heat stored in the walls, high outdoor air temperatures, and strong low-angle sunlight combine and can keep the room warm into the evening."
+    },
+    {
+      "type": "source_note",
+      "text": "The discussion of solar altitude, differences by orientation, and matching shading types to window exposure is based on the following sources.",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Solar Heat Gain Is Not Always Undesirable; Season and Climate Matter",
+      "text": "In cold-winter regions or high-altitude homes where sunlight is valuable, allowing low-angle winter sun through south-facing windows (north-facing in the Southern Hemisphere) to reach high-thermal-mass floors can provide passive solar heating and reduce daytime heating demand. In regions that remain hot and humid for much of the year, however, blocking unwanted solar gain is usually the primary concern."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Practical Considerations When Adding Window Film or Exterior Shading",
+      "text": "Before applying solar-control film to existing windows or replacing glazing with a lower-SHGC product, confirm compatibility with the existing glass type and coatings. Incompatible products can increase thermal-stress risk or affect the manufacturer's warranty. Also consider emergency egress, daylight, ventilation, building appearance requirements, and local wind-resistance and building regulations."
+    },
+    {
+      "type": "source_note",
+      "text": "The discussion of seasonal trade-offs in passive solar design and considerations when selecting windows and shading is based on the following sources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-an-upstairs-bedroom-be-hotter-at-night",
+    "why-can-a-house-with-good-insulation-still-feel-cold",
+    "how-does-a-ceiling-fan-change-perceived-temperature"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}

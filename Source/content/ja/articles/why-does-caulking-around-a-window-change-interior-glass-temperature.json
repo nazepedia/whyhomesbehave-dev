@@ -1,0 +1,101 @@
+{
+  "robots": "inherit",
+  "seo_title": "窓まわりのシーリングで室内側のガラス温度が変わるのはなぜ？｜住まいの現象研究室",
+  "meta_description": "EPAが窓まわりのシーリングを、室内側ガラスの温度上昇と結露の減少に結び付けて説明する理由を紹介します。雨漏り補修と同じ意味ではありません。",
+  "h1": "窓まわりのシーリングで室内側ガラスの温度が変わるのはなぜ？",
+  "dek": "EPAは窓まわりのシーリングとストームウィンドウを同じ文脈で扱い、室内側のガラスを暖かく保ち、結露を減らすと説明しています。雨漏り補修だとは述べていません。",
+  "answer_first": "EPAによると、ストームウィンドウと窓まわりのシーリングは室内側のガラスをより暖かく保ち、その場所での水分の凝結を減らします。これは表面温度についての説明です。シーリングの目的が雨水を止めることだとは述べておらず、両者の効果も分けていません。",
+  "claim_ids": [
+    "CWLG-01",
+    "CWLG-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "CWLG-01",
+      "text": "ストームウィンドウと窓まわりのシーリングは室内側のガラスを暖かくし、そこへの水分の凝結を減らします。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAの住宅内の水分に関する節にある記述。",
+      "limitations": "両者は一緒に記述されており、それぞれの効果や温度差は示されていません。シーリングが外付け窓の代わりになるとも述べていません。"
+    },
+    {
+      "claim_id": "CWLG-02",
+      "text": "ガラスの結露は、シーリングがないこと自体ではなく、ガラスが冷たいことに起因すると説明されています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "同じ節で、結露の原因はガラスが冷たいことだと先に説明しています。",
+      "limitations": "シーリングが関係するとしても、それはガラス温度を通じた作用です。水を直接吸収するとは書かれておらず、熱の流れの詳細も説明されていません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "シーリングとストームウィンドウを、室内側ガラスを暖かくして結露を減らす要因として併記しています。結露の原因はガラスが冷たいことだと説明しています。",
+      "limitations": "両者の寄与は分けられておらず、施工手順もありません。シーリングを雨水補修として定義しているわけでもありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "シーリングは、風雨を防ぐものとして理解されがちです。しかしEPAは室内側の結露について述べる際、ストームウィンドウとともに室内側のガラスを暖かく保つ要因として挙げています。ガラスが暖かいかどうかが、水蒸気がそこで水になるかを左右します。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-sentence-is-about-glass-temperature",
+      "text": "この記述が示す結果はガラスの温度"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAは、ストームウィンドウと窓まわりのシーリングによって室内側のガラスが暖かく保たれ、その場所での水分の凝結が減ると述べています。窓枠の隙間から空気が入り、ガラスを冷やす仕組みを図示しているのではなく、結果を示しているだけです。同じ節では、結露の原因はガラスが冷たいことだと説明されています。したがって、このシーリングの意味は「ガラスが冷たいかどうか」という観点で読むべきで、「シーリングすれば雨漏りしない」と読み替えるべきではありません。"
+    },
+    {
+      "type": "source_note",
+      "text": "シーリングと室内側ガラスの温度上昇が同じ文で説明されていることは、EPAの住宅内水分に関するページに記載されています。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "「シーリングで雨漏りが直る」。このページはそう述べていません。雨水の侵入は別の経路です。",
+        "「シーリングだけでストームウィンドウを追加しない場合の効果が定量化されている」。両者の効果は分けられていません。",
+        "「ガラスが暖かければ水は絶対に付かない」。室内の水蒸気によって露点が高くなれば、結露する可能性は残ります。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "結露と雨水の侵入は分けて考える",
+      "text": "窓台の水は、室内側の結露かもしれませんし、屋外から雨水が入り込んだものかもしれません。このページはシーリングをガラス温度と関連付けていますが、二種類の水を見分ける方法は示していません。"
+    }
+  ],
+  "related_articles": [
+    "why-do-storm-windows-keep-interior-glass-warmer",
+    "how-is-condensation-different-from-a-water-leak",
+    "does-wiping-condensation-solve-a-wet-window"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "CAULK-WINDOW-GLASS-TEMP",
+  "locale": "ja",
+  "slug": "why-does-caulking-around-a-window-change-interior-glass-temperature",
+  "translation_of": "CAULK-WINDOW-GLASS-TEMP",
+  "topic_id": "condensation"
+}

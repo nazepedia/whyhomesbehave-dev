@@ -1,0 +1,337 @@
+{
+  "content_id": "whb-b06-05",
+  "locale": "zh-TW",
+  "slug": "why-can-a-forced-air-system-create-uneven-temperatures",
+  "translation_of": "whb-b06-05",
+  "topic_id": "heat-airflow",
+  "seo_title": "為什麼強制空氣系統會造成溫度不均？風管、負荷與壓差解析｜住宅現象研究室",
+  "meta_description": "明明開著中央空調或全屋暖氣，卻總是樓上太熱、樓下太冷或末端房間不涼？本文解析風管摩擦與漏氣、回風受阻、溫控器盲區、房間熱負荷差異與隨意關閉風口的連鎖效應。",
+  "h1": "為什麼強制空氣系統會造成溫度不均？",
+  "dek": "中央風管強制空氣系統雖然用同一台主機供應整間屋子，但每個房間得到的「實際冷暖量」與「各自流失或吸收的熱量」很少完全相等，結果取決於風管設計、外殼條件、壓差與感測控制。",
+  "answer_first": "強制空氣系統造成各房間或各樓層溫度不均，通常是「風量分配」、「熱負荷差異」與「控制感測」三組條件同時出現落差。例如風管過長、彎折擠壓或漏氣會使遠端房間風量不足；回風路徑不完整與關門壓差會影響實際換氣；西曬窗戶、頂樓屋頂傳熱或煙囪效應會讓特定區域負荷特別高；而單一溫控器無法同時顧及所有房間。在未量測風量與靜壓前，不宜假設問題單純出自冷暖氣主機不夠強。",
+  "claim_ids": [
+    "clm-b06-05-01",
+    "clm-b06-05-02",
+    "clm-b06-05-03",
+    "clm-b06-05-04",
+    "clm-b06-05-05"
+  ],
+  "source_ids": [
+    "src-ashrae-fundamentals",
+    "src-doe-energysaver-ducts",
+    "src-energystar-seal-insulate",
+    "src-pnnl-basc",
+    "src-bsc-pressures-airflow",
+    "src-ashrae-55"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-05-01",
+      "statement": "空氣在風管內流動會受到摩擦阻力、轉彎、軟管彎折、濾網髒污與風門開度影響；因此距離風機較遠或分支阻力較大的房間，實際送風量可能與近端房間不同。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-ducts"
+      ],
+      "text": "空氣在風管內流動會受到摩擦阻力、轉彎、軟管彎折、濾網髒污與風門開度影響；因此距離風機較遠或分支阻力較大的房間，實際送風量可能與近端房間不同。",
+      "supports": "引用來源提供的依據包括：U.S. Department of Energy (DOE)（Energy Savers: Tips on Saving Money and Energy at Home — Ducts）：支持風管漏氣、阻礙、送回風平衡、設備短循環與隨意關閉風口提高靜壓等住宅配風概念。",
+      "limitations": "適用限制包括：U.S. Department of Energy (DOE)（Energy Savers: Tips on Saving Money and Energy at Home — Ducts）：屬一般住戶科普與維護指南，不提供特定廠牌空調機器的維修步驟或保固判斷。。資料提供一般原理或技術指引，不能單獨替代特定房屋現場量測。"
+    },
+    {
+      "claim_id": "clm-b06-05-02",
+      "statement": "若風管接縫漏氣且敷設於未空調的閣樓、夾層或地下室，經過處理的空氣可能在抵達房間前就逸散，同時把未處理空氣捲入系統，進而加劇末端房間溫差並降低效率。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-energystar-seal-insulate",
+        "src-pnnl-basc"
+      ],
+      "text": "若風管接縫漏氣且敷設於未空調的閣樓、夾層或地下室，經過處理的空氣可能在抵達房間前就逸散，同時把未處理空氣捲入系統，進而加劇末端房間溫差並降低效率。",
+      "supports": "引用來源提供的依據包括：U.S. Department of Energy (DOE)（Energy Savers: Tips on Saving Money and Energy at Home — Ducts）：支持風管漏氣、阻礙、送回風平衡、設備短循環與隨意關閉風口提高靜壓等住宅配風概念。；ENERGY STAR（Duct Sealing）：支持風管氣密修補、隔熱與分區調整在改善房間冷熱不均方面的實務原則。；Pacific Northwest National Laboratory (PNNL), Building America Solution Center（Compact Air Distribution）：支持系統靜壓、風管配置最佳化、多樓層熱負荷差異與平衡調整的建築科學指南。",
+      "limitations": "適用限制包括：U.S. Department of Energy (DOE)（Energy Savers: Tips on Saving Money and Energy at Home — Ducts）：屬一般住戶科普與維護指南，不提供特定廠牌空調機器的維修步驟或保固判斷。；ENERGY STAR（Duct Sealing）：改善幅度取決於既有風管漏氣位置與住宅氣密狀態，並非每棟房屋皆會產生相同體感變化。；Pacific Northwest National Laboratory (PNNL), Building America Solution Center（Compact Air Distribution）：多數設計示例針對北美中央風管住宅，若用於吊隱式風管機或全熱交換器系統，需留意設備風機壓頭差異。。資料提供一般原理或技術指引，不能單獨替代特定房屋現場量測。"
+    },
+    {
+      "claim_id": "clm-b06-05-03",
+      "statement": "不同房間的熱負荷並不相同（例如西曬窗戶、頂樓屋頂受熱、底層接觸地面或樓層間煙囪效應）；即使送風量相同，熱負荷高的空間仍會偏熱或偏冷，且單一溫控器僅能反映其自身安裝位置。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc"
+      ],
+      "text": "不同房間的熱負荷並不相同（例如西曬窗戶、頂樓屋頂受熱、底層接觸地面或樓層間煙囪效應）；即使送風量相同，熱負荷高的空間仍會偏熱或偏冷，且單一溫控器僅能反映其自身安裝位置。",
+      "supports": "引用來源提供的依據包括：Building Science Corporation（BSD-014: Air Flow Control in Buildings）：支持回風路徑缺失、關門壓差、風管外殼滲漏及關閉風口對靜壓影響的分析原則。；Pacific Northwest National Laboratory (PNNL), Building America Solution Center（Compact Air Distribution）：支持系統靜壓、風管配置最佳化、多樓層熱負荷差異與平衡調整的建築科學指南。",
+      "limitations": "適用限制包括：Building Science Corporation（BSD-014: Air Flow Control in Buildings）：強調系統整體耦合關係，不可孤立地只看單一送風口做出診斷。；Pacific Northwest National Laboratory (PNNL), Building America Solution Center（Compact Air Distribution）：多數設計示例針對北美中央風管住宅，若用於吊隱式風管機或全熱交換器系統，需留意設備風機壓頭差異。。資料提供一般原理或技術指引，不能單獨替代特定房屋現場量測。"
+    },
+    {
+      "claim_id": "clm-b06-05-04",
+      "statement": "系統若容量過度偏大而頻繁短循環（short-cycling），可能在空氣充分混合或除濕完成前就停機；且送風口若被家具遮擋或出風方向不當，也會惡化局部冷熱感與空氣分層。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-ashrae-55",
+        "src-energystar-seal-insulate"
+      ],
+      "text": "系統若容量過度偏大而頻繁短循環（short-cycling），可能在空氣充分混合或除濕完成前就停機；且送風口若被家具遮擋或出風方向不當，也會惡化局部冷熱感與空氣分層。",
+      "supports": "引用來源提供的依據包括：U.S. Department of Energy (DOE)（Energy Savers: Tips on Saving Money and Energy at Home — Ducts）：支持風管漏氣、阻礙、送回風平衡、設備短循環與隨意關閉風口提高靜壓等住宅配風概念。；ENERGY STAR（Duct Sealing）：支持風管氣密修補、隔熱與分區調整在改善房間冷熱不均方面的實務原則。",
+      "limitations": "適用限制包括：U.S. Department of Energy (DOE)（Energy Savers: Tips on Saving Money and Energy at Home — Ducts）：屬一般住戶科普與維護指南，不提供特定廠牌空調機器的維修步驟或保固判斷。；ENERGY STAR（Duct Sealing）：改善幅度取決於既有風管漏氣位置與住宅氣密狀態，並非每棟房屋皆會產生相同體感變化。。資料提供一般原理或技術指引，不能單獨替代特定房屋現場量測。"
+    },
+    {
+      "claim_id": "clm-b06-05-05",
+      "statement": "自行大量關閉未使用房間的送風口，不一定能有效把冷暖風「逼去」其他房間；相反地，它可能提高風管靜壓、增加漏風量、降低通過盤管的風量，並在特定系統上影響設備運轉壽命或安全保護。",
+      "risk_level": "RED",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc"
+      ],
+      "text": "自行大量關閉未使用房間的送風口，不一定能有效把冷暖風「逼去」其他房間；相反地，它可能提高風管靜壓、增加漏風量、降低通過盤管的風量，並在特定系統上影響設備運轉壽命或安全保護。",
+      "supports": "引用來源提供的依據包括：U.S. Department of Energy (DOE)（Energy Savers: Tips on Saving Money and Energy at Home — Ducts）：支持風管漏氣、阻礙、送回風平衡、設備短循環與隨意關閉風口提高靜壓等住宅配風概念。；Building Science Corporation（BSD-014: Air Flow Control in Buildings）：支持回風路徑缺失、關門壓差、風管外殼滲漏及關閉風口對靜壓影響的分析原則。；Pacific Northwest National Laboratory (PNNL), Building America Solution Center（Compact Air Distribution）：支持系統靜壓、風管配置最佳化、多樓層熱負荷差異與平衡調整的建築科學指南。",
+      "limitations": "適用限制包括：U.S. Department of Energy (DOE)（Energy Savers: Tips on Saving Money and Energy at Home — Ducts）：屬一般住戶科普與維護指南，不提供特定廠牌空調機器的維修步驟或保固判斷。；Building Science Corporation（BSD-014: Air Flow Control in Buildings）：強調系統整體耦合關係，不可孤立地只看單一送風口做出診斷。；Pacific Northwest National Laboratory (PNNL), Building America Solution Center（Compact Air Distribution）：多數設計示例針對北美中央風管住宅，若用於吊隱式風管機或全熱交換器系統，需留意設備風機壓頭差異。。資料提供一般原理或技術指引，不能單獨替代特定房屋現場量測。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "supports": "支持風管流體摩擦壓損、房間冷暖負荷計算與多空間熱濕平衡之工程基礎。",
+      "limitations": "屬於設計與分析參考架構，個別既有住宅的實際異常原因仍需透過現場風速、靜壓或漏氣量測確認。",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-doe-energysaver-ducts",
+      "title": "Energy Savers: Tips on Saving Money and Energy at Home — Ducts",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "source_type": "government",
+      "url": "https://www.energy.gov/sites/prod/files/2013/06/f2/energy_savers.pdf#page=15",
+      "supports": "支持風管漏氣、阻礙、送回風平衡、設備短循環與隨意關閉風口提高靜壓等住宅配風概念。",
+      "limitations": "屬一般住戶科普與維護指南，不提供特定廠牌空調機器的維修步驟或保固判斷。",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-energystar-seal-insulate",
+      "title": "Duct Sealing",
+      "organization": "美國環保署與能源部 ENERGY STAR 計畫",
+      "source_type": "government",
+      "url": "https://www.energystar.gov/saveathome/heating-cooling/duct-sealing",
+      "supports": "支持風管氣密修補、隔熱與分區調整在改善房間冷熱不均方面的實務原則。",
+      "limitations": "改善幅度取決於既有風管漏氣位置與住宅氣密狀態，並非每棟房屋皆會產生相同體感變化。",
+      "accessed_at": "2027-01-01",
+      "publisher": "ENERGY STAR",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-pnnl-basc",
+      "title": "Compact Air Distribution",
+      "organization": "太平洋西北國家實驗室（PNNL）／美國能源部 Building America 計畫",
+      "source_type": "research_lab",
+      "url": "https://basc.pnnl.gov/resource-guides/compact-air-distribution",
+      "supports": "支持系統靜壓、風管配置最佳化、多樓層熱負荷差異與平衡調整的建築科學指南。",
+      "limitations": "多數設計示例針對北美中央風管住宅，若用於吊隱式風管機或全熱交換器系統，需留意設備風機壓頭差異。",
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), Building America Solution Center",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-bsc-pressures-airflow",
+      "title": "BSD-014: Air Flow Control in Buildings",
+      "organization": "Building Science Corporation（專業建築物理研究機構）",
+      "source_type": "professional_organization",
+      "url": "https://buildingscience.com/documents/digests/bsd-014-air-flow-control-in-buildings",
+      "supports": "支持回風路徑缺失、關門壓差、風管外殼滲漏及關閉風口對靜壓影響的分析原則。",
+      "limitations": "強調系統整體耦合關係，不可孤立地只看單一送風口做出診斷。",
+      "accessed_at": "2027-01-01",
+      "publisher": "Building Science Corporation",
+      "published_at": "2007-10-14"
+    },
+    {
+      "source_id": "src-ashrae-55",
+      "title": "ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy",
+      "supports": "支持室內溫度分層、局部吹風感、空氣流速與放射溫度共同影響居住者是否覺得「溫度不均」的標準框架。",
+      "limitations": "評估焦點為人體熱舒適度，而非機械設備故障排查。",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "supply-not-equal-comfort",
+      "text": "為什麼同一台主機，卻有冷熱兩重天？"
+    },
+    {
+      "type": "paragraph",
+      "text": "強制空氣系統（包含中央風管冷暖氣或大型吊隱式風管空調）的運作方式，是把空氣集中在主機處降溫或加熱，再透過風管送到各個房間。從住戶直覺來看，只要開關打開，全屋應該一起變涼或變暖；但在物理上，「把空氣送出去」只是第一步，每個房間最後的溫度取決於：它真正收到了多少風量、有多少熱空氣被送回主機，以及它自己從太陽、屋頂與窗戶承受了多大的熱負荷。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "duct-and-airflow-factors",
+      "text": "配風網路中的常見物理瓶頸"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "friction-and-blockage",
+      "text": "距離、轉彎、軟管擠壓與阻擋"
+    },
+    {
+      "type": "paragraph",
+      "text": "空氣與水流一樣，會優先走阻力較小的路線。經過長距離輸送、多次彎折，或是被樑柱壓扁的軟風管，其摩擦壓損會升高，使遠端房間的風量相對減少；髒污的濾網、調整失衡的風門，或被床架、窗簾與地毯遮擋的出風口／回風口，也會改變氣流的投射距離與房間混風效果。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-ducts"
+      ],
+      "claim_ids": [
+        "clm-b06-05-01"
+      ],
+      "text": "依據 ASHRAE Fundamentals 與美國能源部指南，風管摩擦、轉彎與組件阻力會改變各分支的實際風量分配。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "duct-leakage",
+      "text": "風管漏氣與隔熱缺失"
+    },
+    {
+      "type": "paragraph",
+      "text": "當部分風管穿越未空調的閣樓、天花板夾層或地下室時，如果接頭沒有妥善氣密或隔熱受損，冷房或暖房空氣不僅會在半途漏掉，還可能因為負壓側吸入未經處理的悶熱（或寒冷）夾層空氣，直接拉低末端出風品質，並使建築整體出現額外滲風壓差。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-energystar-seal-insulate",
+        "src-pnnl-basc"
+      ],
+      "claim_ids": [
+        "clm-b06-05-02"
+      ],
+      "text": "依據美國能源部、ENERGY STAR 與 PNNL 指南，位於非空調空間的風管漏氣是造成末端房間冷暖不足的常見原因之一。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "loads-controls-and-sizing",
+      "text": "風管之外：房間負荷、溫控器與短循環"
+    },
+    {
+      "type": "paragraph",
+      "text": "即使專業人員把每個送風口都調整到設計風量，室內溫差仍可能存在，因為各空間的「環境負荷」原本就不均等。西曬大窗房間下午得熱特別強、頂樓承受屋頂輻射與夜間餘熱、多層透天則同時受煙囪效應影響——暖空氣傾向往高處移動，使樓上與樓下在不同季節出現截然不同的溫度分布。若整棟房屋或整層只共用一個溫控器，機器只要偵測到走道溫度達標就會停機，其他高負荷房間便可能還未達到舒適範圍。"
+    },
+    {
+      "type": "paragraph",
+      "text": "此外，設備選型與運轉節奏也有影響。若主機容量過度大於實際需求，它可能快速把溫控器附近的空氣拉到設定值後隨即停機（俗稱短循環），讓房間沒有足夠時間進行整體混風與除濕。依照 ASHRAE Standard 55 的舒適架構，偏高的濕度、靠近冷熱窗面的輻射效應與局部空氣流速不均，都會讓人更強烈感覺到空間「冷熱不平均」。"
+    },
+    {
+      "type": "table",
+      "caption": "強制空氣系統常見溫度不均成因與觀察方向",
+      "headers": [
+        "主要成因類別",
+        "典型空間表現",
+        "可優先留意之條件"
+      ],
+      "rows": [
+        [
+          "風管阻力與漏氣",
+          "距離主機最遠的房間或轉折多處風量明顯偏弱",
+          "軟風管是否彎折壓扁、濾網是否髒污、風管是否經過高溫閣樓"
+        ],
+        [
+          "回風路徑與關門",
+          "房門關上後該房間與走道溫差明顯拉大",
+          "房間是否有獨立回風口、連通風口或足夠門底間隙"
+        ],
+        [
+          "熱負荷與樓層差異",
+          "西曬房午後偏熱、高樓層夏季悶熱或冬季較暖",
+          "窗戶日照遮陽、屋頂隔熱、樓梯間垂直連通程度"
+        ],
+        [
+          "溫控器位置與短循環",
+          "溫控器附近很舒適，但冷氣啟停頻繁且其他區濕熱",
+          "溫控器是否位於陽光直射處或出風口旁、是否僅為單一溫控區"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc"
+      ],
+      "claim_ids": [
+        "clm-b06-05-03"
+      ],
+      "text": "依據 ASHRAE、Building Science Corporation 與 PNNL 指南，房間熱負荷差異、樓層效應與單一溫控器配置均會造成各區域表現不一致。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-ashrae-55",
+        "src-energystar-seal-insulate"
+      ],
+      "claim_ids": [
+        "clm-b06-05-04"
+      ],
+      "text": "依據美國能源部、ENERGY STAR 與 ASHRAE Standard 55，設備短循環、出風口遮擋與輻射／濕度差異都會影響局部冷暖體感。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "avoid-closing-vents",
+      "text": "為什麼不建議隨意把不常用房間的風口關起來？"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "靜壓與設備保護提醒",
+      "text": "許多住戶試圖關閉某幾個房間的送風口，期待把冷氣「省下來推給其他房間」。但強制空氣系統的風管網路與盤管通常需要穩定的總風量；大幅封閉風口可能拉高風管靜壓、擴大既有接縫的漏氣率、降低通過熱交換盤管的風量，並在部分系統中造成結霜、過熱保護跳脫或風機耗電增加。調整平衡風門或分區系統前，宜由專業空調技師量測靜壓與風量。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "診斷應看整體條件",
+      "text": "強制空氣系統的溫度不均往往沒有「單一標準答案」：同一間房子可能同時存在些微風管漏氣、回風受阻與西曬得熱。較謹慎的做法是先釐清是「所有季節都一樣」還是「只有西曬或冬夜特別明顯」，再決定要從外殼隔熱遮陽、風管氣密，還是配風與控制端進一步檢視。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-ducts",
+        "src-bsc-pressures-airflow",
+        "src-pnnl-basc"
+      ],
+      "claim_ids": [
+        "clm-b06-05-05"
+      ],
+      "text": "依據美國能源部、Building Science Corporation 與 PNNL 指南，盲目封閉多組送風口可能推升系統靜壓、增加漏風並干擾設備正常換熱。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-return-air-vent-location-matter",
+    "why-can-a-room-with-a-closed-door-overheat",
+    "what-is-the-stack-effect-in-a-multi-story-house",
+    "why-can-a-house-feel-drafty-even-when-windows-are-closed"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}

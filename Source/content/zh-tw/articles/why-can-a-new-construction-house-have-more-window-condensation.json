@@ -1,0 +1,217 @@
+{
+  "content_id": "why-can-a-new-construction-house-have-more-window-condensation",
+  "locale": "zh-TW",
+  "slug": "why-can-a-new-construction-house-have-more-window-condensation",
+  "translation_of": "why-can-a-new-construction-house-have-more-window-condensation",
+  "topic_id": "condensation",
+  "seo_title": "新建房屋為什麼更容易窗戶結露？",
+  "meta_description": "新屋建材可能在完工後持續乾燥並釋出水氣，室內濕度上升時，冷窗面更容易達到結露條件；情況依施工與通風而異。",
+  "h1": "為什麼新建房屋更容易出現窗戶結露？",
+  "dek": "新建房屋的混凝土、木材與濕式施工材料可能仍含水，乾燥期間會增加室內水氣，但通風與施工管理會改變結果。",
+  "answer_first": "新屋初期的建材水分可能增加室內濕氣，讓冷窗面更容易結露；但材料乾燥、施工防雨與通風條件不同，並非每間新屋都如此。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "新建住宅中的混凝土、木材、濕式施工材料或施工期間受雨淋的材料，可能在完工後仍含有需要逐步乾燥的水分。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源「Moisture Control, Part of Indoor Air Quality Design Tools for Schools、Building Materials with High Moisture Content Not Enclosed」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "材料乾燥期間釋出的水氣可能提高室內含濕量；若換氣不足，冷窗面在某些天候下更容易低於室內露點而結露。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源「Moisture Control, Part of Indoor Air Quality Design Tools for Schools、Heat Recovery Ventilators」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "新屋結露程度會受材料初始含水量、封閉前乾燥時間、施工防雨、住宅氣密程度、通風量、室內活動與室外天候影響。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Moisture Control, Part of Indoor Air Quality Design Tools for Schools、Building Materials with High Moisture Content Not Enclosed、Heat Recovery Ventilators」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    },
+    {
+      "claim_id": "C04",
+      "text": "適當通風有助排出新建材料釋放的水氣，但通風量應依建築設計與設備能力設定；窗戶結露不足以單獨判定施工品質有問題。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Building Materials with High Moisture Content Not Enclosed、Heat Recovery Ventilators」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Moisture Control, Part of Indoor Air Quality Design Tools for Schools",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/iaq-schools/moisture-control-part-indoor-air-quality-design-tools-schools",
+      "supports": "支持新建建築材料如新混凝土、未乾木材及濕式施工材料可能在初期釋放水分，施工期間受雨淋或濕氣封閉也會帶來含水風險。",
+      "limitations": "文件以學校建築為對象；此處只引用新建材料含水與施工潮濕的通用原理，不把學校數據套用到住宅。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Materials with High Moisture Content Not Enclosed",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
+      "url": "https://basc.pnnl.gov/resource-guides/building-materials-high-moisture-content-not-enclosed",
+      "supports": "支持木材可能在運抵或施工期間受潮，混凝土、水泥、濕式保溫及塗佈材料需依施工要求乾燥後再封閉牆體。",
+      "limitations": "施工材料管理指引，不代表每一棟新屋都必然有過量含水。",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Heat Recovery Ventilators",
+      "publisher": "Natural Resources Canada",
+      "url": "https://prod-natural-resources.azure.cloud.nrcan-rncan.gc.ca/sites/nrcan/files/oee/files/pdf/publications/HRV_EN.pdf",
+      "supports": "支持新建住宅第一年可能需要持續或較高通風，以排出新建材料釋放的水分與污染物。",
+      "limitations": "指南年代較早，實際通風需求須依住宅設計、設備容量、當地規範與濕度調整。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "built-in-moisture",
+      "text": "新建房屋為什麼可能比較潮濕？"
+    },
+    {
+      "type": "paragraph",
+      "text": "房屋完工時，部分建材未必已達到與室內環境平衡的含水狀態。混凝土與水泥類材料需要乾燥，木材可能在運送或施工時受潮，濕式保溫、塗佈材料與施工期間遇雨的構件也可能帶入水分。若牆體過早封閉，材料內的水分可能需要更長時間才能排出。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "本段「房屋完工時，部分建材未必已達到與室內環境平衡的含水狀態。」的說明參照 Moisture Control, Part of Indoor Air Quality Design Tools for Schools、Building Materials with High Moisture Content Not Enclosed；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "drying-and-window-condensation",
+      "text": "材料乾燥可能影響窗戶結露"
+    },
+    {
+      "type": "paragraph",
+      "text": "這些材料在乾燥過程中可能把水分釋放到室內空氣。若水氣產生速度高於通風與其他排濕途徑，室內含濕量就可能上升；遇上寒冷天候時，玻璃內側可能降到室內露點以下，出現較明顯的窗戶結露。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "本段「這些材料在乾燥過程中可能把水分釋放到室內空氣。若水氣產生」的說明參照 Moisture Control, Part of Indoor Air Quality Design Tools for Schools、Heat Recovery Ventilators；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "new-home-conditions",
+      "text": "為什麼不是每間新屋都會結露？"
+    },
+    {
+      "type": "paragraph",
+      "text": "結果取決於建材在封閉前是否乾燥、施工期間有沒有做好防雨、住宅氣密程度、通風系統風量與運轉方式、室內洗浴和烹飪習慣，以及窗戶本身的熱性能。新建房屋可能有較高的初期水分負荷，但不能把所有窗戶結露都歸因於「新屋還沒乾」。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "本段「結果取決於建材在封閉前是否乾燥、施工期間有沒有做好防雨、」的說明參照 Moisture Control, Part of Indoor Air Quality Design Tools for Schools、Building Materials with High Moisture Content Not Enclosed、Heat Recovery Ventilators；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ventilation-and-observation",
+      "text": "通風與觀察的重點"
+    },
+    {
+      "type": "paragraph",
+      "text": "Natural Resources Canada 的 HRV 指南指出，新建住宅第一年可能需要持續或較高通風，以排出材料釋放的水分和污染物；實際風量仍應配合住宅設計、設備規格與現場狀況。窗戶結露可以作為觀察線索，但若有持續潮味、牆體水痕或材料受潮，仍需檢查是否有漏水或施工含水問題。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "本段「Natural Resources Canada 的 H」的說明參照 Building Materials with High Moisture Content Not Enclosed、Heat Recovery Ventilators；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "新屋窗戶結露可能是初期材料乾燥與室內水氣共同作用的結果，但反覆積水或牆體潮濕不應一律視為正常乾燥現象。",
+      "title": "新屋窗戶結露可能是初期材料乾燥與室內"
+    }
+  ],
+  "related_articles": [
+    "how-does-a-heat-recovery-ventilator-affect-condensation",
+    "how-does-a-dehumidifier-affect-window-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

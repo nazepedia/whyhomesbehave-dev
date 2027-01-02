@@ -1,0 +1,142 @@
+{
+  "robots": "inherit",
+  "seo_title": "水蒸氣為什麼會往較冷的一側移動｜住宅現象研究室",
+  "meta_description": "說明水蒸氣一般由構造暖側移向冷側，以及為什麼冬夏和不同氣候會讓冷側互換。",
+  "h1": "水蒸氣為什麼傾向走向較冷的一側？",
+  "dek": "暖空氣能含的水蒸氣較多，冷側較容易成為低濃度的一側。BSD-106 因此寫，水蒸氣一般從構造的暖側移向冷側。難處是冷側會換邊。",
+  "answer_first": "一般而言，水蒸氣從建築構造的暖側移向冷側。這是 BSD-106 的原則。同一篇立刻補充：困難在於判斷哪一側是冷側，所以不同氣候、冬天和夏天不能共用一個方向。",
+  "claim_ids": [
+    "VTCS-01",
+    "VTCS-02",
+    "VTCS-03"
+  ],
+  "source_ids": [
+    "BSC-BSD-106",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "VTCS-01",
+      "text": "一般而言，水蒸氣從建築構造的暖側移向冷側。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106 的原則句。",
+      "limitations": "「一般而言」排除了把它當成每一面牆每一天的方向。"
+    },
+    {
+      "claim_id": "VTCS-02",
+      "text": "判斷哪一側是冷側並不容易，因此不同氣候以及夏天和冬天需要不同策略。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "同一段的限定。",
+      "limitations": "本文不採用該文隨後的氣候構造清單。"
+    },
+    {
+      "claim_id": "VTCS-03",
+      "text": "擴散是水蒸氣從較高濃度走向較低濃度；暖空氣能容納的水蒸氣多於冷空氣。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "教材同時寫濃度方向與溫度對容量的影響。",
+      "limitations": "容量差異是教學說明，不是一面牆的蒸氣壓計算。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2026-12-31",
+      "supports": "暖側到冷側的一般方向，以及冷側會隨氣候與季節改變。",
+      "limitations": "原則不是構造圖。誤用阻隔的警告在文中，但不轉成拆除步驟。"
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "擴散由高濃度到低濃度；暖空氣能含較多水蒸氣。",
+      "limitations": "未給蒸氣壓數值。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "水蒸氣擴散沒有風扇。它從水蒸氣較多的一側，走向較少的一側。冷的一側能以氣態留住的水較少，常常就是濃度較低的那一側，所以方向看起來像「往冷的地方走」。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "warm-to-cold-is-the-general-rule",
+      "text": "一般規則是暖側到冷側"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106 寫：一般而言，水蒸氣從構造的暖側移向冷側。這很好理解，直到我們要決定牆的哪一側才是冷側。該文說，因此不同氣候需要不同策略，也必須考慮夏天和冬天的差別。Virginia Tech 提供底層的濃度說法：水蒸氣傾向從高濃度走到低濃度，而暖空氣能容納的水蒸氣多於冷空氣。"
+    },
+    {
+      "type": "source_note",
+      "text": "暖到冷的原則見 BSD-106；濃度與溫度容量見 Virginia Tech。",
+      "source_ids": [
+        "BSC-BSD-106",
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "方向為什麼不能印成一張全年箭頭。",
+      "headers": [
+        "時候",
+        "哪一側較暖常常是",
+        "因此不能固定假設"
+      ],
+      "rows": [
+        [
+          "供暖的冬天",
+          "室內。",
+          "水蒸氣全年都往外。"
+        ],
+        [
+          "室內被冷卻的濕熱夏天",
+          "室外可能較暖。",
+          "冬天用的室內側阻隔方向仍然正確。"
+        ],
+        [
+          "同一天的日夜",
+          "表面還會被輻射和日照改變。",
+          "手摸一次就能決定構造。"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "這篇不下緩阻層該在哪一側",
+      "text": "正因為冷側會換，BSD-106 反對把寒冷氣候的水氣阻隔不假思索用到其他氣候。選擇一側需要那面牆的材料與氣候，不在這裡。"
+    }
+  ],
+  "related_articles": [
+    "why-can-an-interior-vapor-barrier-slow-inward-drying",
+    "why-can-summer-drive-water-vapor-inward",
+    "what-is-the-difference-between-vapor-diffusion-and-air-carried-moisture"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "VAPOR-TOWARD-COLD-SIDE",
+  "locale": "zh-TW",
+  "slug": "why-does-water-vapor-tend-to-move-toward-the-colder-side",
+  "translation_of": "VAPOR-TOWARD-COLD-SIDE",
+  "topic_id": "moisture"
+}

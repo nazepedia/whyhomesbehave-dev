@@ -1,0 +1,192 @@
+{
+  "robots": "inherit",
+  "seo_title": "Wet Windows When the Room Feels Dry | Why Homes Behave",
+  "meta_description": "Glass can be colder than the dew point while the room’s relative humidity still feels moderate. EPA treats that water as a sign to reduce moisture.",
+  "h1": "Why Can Windows Be Wet When the Room Feels Dry?",
+  "dek": "Feeling the air and touching the glass are two different measurements. Only one of them has to cross the dew point.",
+  "answer_first": "Condensation forms when a surface is colder than the dew point of the air touching it. The National Weather Service defines that dew point, and shows that relative humidity can feel misleading. A room can seem only moderately damp while winter glass is cold enough to collect water. EPA says to dry that water and reduce the moisture source.",
+  "claim_ids": [
+    "WWR-01",
+    "WWR-02",
+    "WWR-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "WWR-01",
+      "text": "Liquid forms when air is cooled to its dew point.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "That is the Weather Service definition.",
+      "limitations": "The page does not rate window products."
+    },
+    {
+      "claim_id": "WWR-02",
+      "text": "Relative humidity can feel moderate while dew point is still high enough to wet a cold surface.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "The page says relative humidity misleads and that higher dew point means more moisture.",
+      "limitations": "The numeric example is outdoors."
+    },
+    {
+      "claim_id": "WWR-03",
+      "text": "Window condensation is a prompt to reduce indoor moisture.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA says dry the surface and reduce the source, within a 30–50 percent ideal range.",
+      "limitations": "It does not specify a glass temperature."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The National Weather Service defines dew point as the temperature to which air must be cooled, at constant pressure, to reach 100 percent relative humidity. A higher dew point means more moisture in the air. Its example contrasts 30 degrees with a 30-degree dew point (100 percent relative humidity) and 80 degrees with a 60-degree dew point (50 percent relative humidity): the warmer case feels muggier because the dew point is higher.",
+      "limitations": "The page explains outdoor comfort. The definition can be applied to indoor air, but the page is not a home inspection guide and its numbers are outdoor examples, not indoor targets."
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "EPA says to keep indoor relative humidity below 60 percent, ideally 30 to 50 percent; dry wet materials within 24–48 hours; treat condensation on windows, walls, or pipes as a sign to dry the surface and reduce the moisture source; run a bathroom fan or open a window when showering; exhaust or open windows when cooking or using a dishwasher; vent clothes dryers outdoors where possible; and use air conditioners or dehumidifiers when needed. It also says covering cold-water pipes with insulation helps prevent condensation, and that more air movement can help.",
+      "limitations": "This is general public guidance. It does not inspect a house, identify whether a stain is a leak, or give medical advice."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-measurements",
+      "text": "The room and the glass are not the same thermometer"
+    },
+    {
+      "type": "paragraph",
+      "text": "A hygrometer in the middle of the room reports the air there. The window is closer to the outdoors and is often colder. Dew point is the temperature that air must reach, at constant pressure, before it is saturated. If the glass is at or below that temperature, water leaves the air onto the glass even though the room does not feel like a steam room."
+    },
+    {
+      "type": "source_note",
+      "text": "The Weather Service definition makes surface temperature the trigger.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "percentage",
+      "text": "A moderate percentage can still be “full” at the glass"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Weather Service contrasts cold saturated air with warmer air at 50 percent relative humidity and says the percentage misleads. Winter indoor air can sit at a percentage that does not feel tropical and still have a dew point above the temperature of single glass. The wet pane is the local saturation, not a verdict on the whole room."
+    },
+    {
+      "type": "source_note",
+      "text": "Relative humidity without the surface temperature does not predict the pane.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-epa-asks",
+      "text": "What to do with the water you can see"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA says condensation on windows is a sign to dry the surface and reduce the moisture source, and to keep indoor relative humidity below 60 percent, ideally 30 to 50. That can mean less humidifier output, an exhaust fan during showers, or accepting that very cold glass will still wet if moisture stays high."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA links visible condensation to reducing humidity.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-failure",
+      "text": "Wet glass is not automatically a failed window"
+    },
+    {
+      "type": "paragraph",
+      "text": "This page does not measure U-factor or seals. It says a cold surface plus a dew point explains interior water. A leak in the wall is a different pattern. If water is between the panes, that is a sealed-unit question this page does not diagnose."
+    },
+    {
+      "type": "table",
+      "caption": "Why the feeling and the glass disagree",
+      "headers": [
+        "What you notice",
+        "What is actually compared",
+        "False conclusion"
+      ],
+      "rows": [
+        [
+          "Room feels okay",
+          "Air temperature versus your skin",
+          "The glass must be leaking rain"
+        ],
+        [
+          "Glass is wet",
+          "Glass temperature versus dew point",
+          "The hygrometer is broken"
+        ],
+        [
+          "Percentage looks moderate",
+          "Relative humidity, not dew point",
+          "No moisture is being added"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Read humidity in the room, then look at the glass separately.",
+        "Reduce humidifiers and unvented moisture before replacing windows.",
+        "Dry the sill so water does not sit on the frame.",
+        "Do not treat this page as a window-performance rating."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Between-the-panes water is a different observation",
+      "text": "Water trapped inside a sealed unit is not the same as interior-surface condensation. This article is about the room-side face."
+    }
+  ],
+  "related_articles": [
+    "why-do-windows-get-condensation-on-the-inside",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-can-a-humidifier-and-wet-windows-happen-together"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "WINDOW-WET-ROOM-DRY",
+  "locale": "en-US",
+  "slug": "why-can-windows-be-wet-when-the-room-feels-dry",
+  "translation_of": "WINDOW-WET-ROOM-DRY",
+  "topic_id": "condensation"
+}

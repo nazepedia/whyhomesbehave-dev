@@ -1,0 +1,344 @@
+{
+  "content_id": "whb-b06-09",
+  "locale": "zh-TW",
+  "slug": "why-can-a-house-feel-drafty-even-when-windows-are-closed",
+  "translation_of": "whb-b06-09",
+  "topic_id": "heat-airflow",
+  "seo_title": "為什麼窗戶關好了，房子還是感覺有風？漏氣、冷對流與輻射解析｜住宅現象研究室",
+  "meta_description": "明明把所有窗戶都鎖緊了，為什麼靠近窗邊或牆角還是覺得有冷風吹過？本文區分隱蔽外殼漏氣、冷玻璃造成的自然對流下沉與冷輻射體感，協助客觀辨識條件與風險。",
+  "h1": "為什麼窗戶關好了，房子還是感覺有風？",
+  "dek": "「覺得有風」不一定代表你真的忘記關窗。有時候是窗框以外的隱蔽縫隙正在漏氣，有時候其實完全沒有室外冷風鑽進來，而是冰冷的玻璃與牆面正在製造自然對流與冷輻射體感。",
+  "answer_first": "窗戶緊閉卻仍感覺有風或涼意，通常源自三種可能不同的物理機制：第一是真實的「室外空氣滲透」，空氣從窗框四周接縫、牆面插座、嵌燈、閣樓開口或管線孔受壓差驅動進入室內；第二是「冷表面自然對流下沉」，室內暖空氣碰到冰冷玻璃或未隔熱牆面後冷卻變重而滑向地板，讓人誤以為窗戶漏風；第三是「冷輻射體感」，身體向低溫表面淨輻射散熱造成發涼。實際是哪一種（或三者並存），取決於溫差、氣密性、表面溫度與屋內外壓差條件。",
+  "claim_ids": [
+    "clm-b06-09-01",
+    "clm-b06-09-02",
+    "clm-b06-09-03",
+    "clm-b06-09-04",
+    "clm-b06-09-05"
+  ],
+  "source_ids": [
+    "src-doe-energysaver-air-sealing",
+    "src-nrcan-keeping-heat-in",
+    "src-energystar-seal-insulate",
+    "src-ashrae-fundamentals",
+    "src-ashrae-55",
+    "src-epa-iaq",
+    "SAGE-COLD-SURFACE-2004"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-09-01",
+      "statement": "即使窗扇緊閉，住宅外殼的隱蔽孔洞（如窗框外緣接縫、外牆插座、天花板嵌燈、閣樓檢修口、管線穿牆處與邊樑縫隙）在風壓、煙囪效應或排氣扇負壓驅動下，仍可能造成明顯的空氣滲透。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in",
+        "src-energystar-seal-insulate"
+      ],
+      "text": "即使窗扇緊閉，住宅外殼的隱蔽孔洞（如窗框外緣接縫、外牆插座、天花板嵌燈、閣樓檢修口、管線穿牆處與邊樑縫隙）在風壓、煙囪效應或排氣扇負壓驅動下，仍可能造成明顯的空氣滲透。",
+      "supports": "美國能源部的住宅氣密指南、NRCan 的住宅空氣滲漏資料及 ENERGY STAR 對封縫／隔熱的指引，均列出窗框、管線與外殼接縫等可能形成非預期空氣路徑的位置。",
+      "limitations": "來源提供的是常見住宅構造與改善原則，不能據此判定特定房屋的實際漏氣位置；現場需配合檢查或鼓風門測試。"
+    },
+    {
+      "claim_id": "clm-b06-09-02",
+      "statement": "當室內較暖的空氣接觸到低溫玻璃或隔熱不足的外牆內側時，會冷卻、密度增加並沿著表面往下流動形成「冷空氣下沉對流」（downdraft）；此現象可在窗戶完全氣密時依然產生類似冷風吹拂的體感。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-nrcan-keeping-heat-in",
+        "SAGE-COLD-SURFACE-2004"
+      ],
+      "text": "當室內較暖的空氣接觸到低溫玻璃或隔熱不足的外牆內側時，會冷卻、密度增加並沿著表面往下流動形成「冷空氣下沉對流」（downdraft）；此現象可在窗戶完全氣密時依然產生類似冷風吹拂的體感。",
+      "supports": "NRCan 的建築外殼資料與 Manz、Frank 對冷垂直表面的 CFD 研究，支持鄰近冷表面的空氣會降溫下沉，並可能造成局部熱不適。",
+      "limitations": "研究條件及表面幾何有限；實際冷流強度取決於玻璃表面溫度、窗高、室內外溫差與附近氣流。"
+    },
+    {
+      "claim_id": "clm-b06-09-03",
+      "statement": "人體靠近大面積冷玻璃或未隔熱外牆時，可能因局部下沉氣流及向冷表面的淨輻射熱交換而感到不適；即使空氣流速不高，這種局部冷感也可能被主觀感受為冷風。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-55",
+        "src-ashrae-fundamentals",
+        "SAGE-COLD-SURFACE-2004"
+      ],
+      "text": "人體靠近大面積冷玻璃或未隔熱外牆時，可能因局部下沉氣流及向冷表面的淨輻射熱交換而感到不適；即使空氣流速不高，這種局部冷感也可能被主觀感受為冷風。",
+      "supports": "Manz 與 Frank 的研究指出，冷垂直表面可經由下沉氣流及紅外線輻射交換造成局部熱不適；ASHRAE Standard 55 提供平均輻射溫度與輻射不對稱的熱舒適概念。",
+      "limitations": "研究不是對所有人主觀感受的調查；將局部冷感描述為「像冷風」是對體感現象的解釋，不能據此證明存在室外空氣滲入。"
+    },
+    {
+      "claim_id": "clm-b06-09-04",
+      "statement": "室內外壓差（例如抽油煙機與浴室排氣扇運作、關門失衡或強制空氣系統風管漏氣）會放大隱蔽漏氣點的滲風感受；僅貼換玻璃窗膠條未必能改善所有「有風感」。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-energystar-seal-insulate",
+        "src-ashrae-fundamentals"
+      ],
+      "text": "室內外壓差（例如抽油煙機與浴室排氣扇運作、關門失衡或強制空氣系統風管漏氣）會放大隱蔽漏氣點的滲風感受；僅貼換玻璃窗膠條未必能改善所有「有風感」。",
+      "supports": "DOE 與 ENERGY STAR 的氣密資料說明壓差會驅動空氣通過外殼接縫；ASHRAE 建築氣流原理亦支持風壓、煙囪效應與機械設備可共同影響空氣流動。",
+      "limitations": "資料說明一般氣流原理，沒有量測這篇假設住宅的壓差或風量；各漏氣路徑的相對貢獻需現場確認。"
+    },
+    {
+      "claim_id": "clm-b06-09-05",
+      "statement": "若為了消除冷風感而大範圍自行封閉住宅縫隙，卻忽略相應的受控換氣通風規劃與燃燒設備（如瓦斯爐、熱水器或壁爐）的排氣與補風安全，可能導致室內空氣品質惡化、濕氣累積或一氧化碳回煙風險。",
+      "risk_level": "RED",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in"
+      ],
+      "text": "若為了消除冷風感而大範圍自行封閉住宅縫隙，卻忽略相應的受控換氣通風規劃與燃燒設備（如瓦斯爐、熱水器或壁爐）的排氣與補風安全，可能導致室內空氣品質惡化、濕氣累積或一氧化碳回煙風險。",
+      "supports": "EPA 室內空氣品質改造指引及 DOE、NRCan 的氣密資料支持，改善氣密時仍須維持適當通風，並考慮濕氣控制與燃燒設備補風／排氣安全。",
+      "limitations": "這些是一般室內空氣品質與建築安全原則，不是個別設備的安全認證或醫療診斷；燃燒設備及壓差應由合格人員檢查。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-doe-energysaver-air-sealing",
+      "title": "Guide to Air Sealing",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "source_type": "government",
+      "url": "https://www.energy.gov/sites/prod/files/guide_to_air_sealing.pdf#page=1",
+      "supports": "支持住宅常見隱蔽漏氣位置、氣密處理必須配合通風考量的實務指南。",
+      "limitations": "列出的是通用住宅漏氣清單，實際老舊或鋼筋混凝土房屋的主要縫隙位置可能與北美木構屋不同。",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-nrcan-keeping-heat-in",
+      "title": "Keeping the Heat In — Air Leakage and Stack Effect",
+      "organization": "加拿大自然資源部（Natural Resources Canada, NRCan）",
+      "source_type": "government",
+      "url": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/pdf/housing/Chapter3_e.pdf#page=20",
+      "supports": "支持區分真實空氣滲漏、冷窗面下沉對流與氣密後通風／燃燒安全注意要點的系統性科普原則。",
+      "limitations": "以寒冬環境舉例居多，但冷面下沉與壓差驅動滲風的物理原理於其他溫差情境亦適用。",
+      "accessed_at": "2027-01-01",
+      "publisher": "Natural Resources Canada (NRCan)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-energystar-seal-insulate",
+      "title": "Seal and Insulate",
+      "organization": "美國環保署與能源部 ENERGY STAR 計畫",
+      "source_type": "government",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate",
+      "supports": "支持空氣滲透路徑、壓差來源與系統性評估漏氣位置的住戶指引。",
+      "limitations": "不能取代鼓風門測試或紅外線熱像儀之專業現場檢驗。",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency / U.S. Department of Energy ENERGY STAR Program",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "supports": "支持冷表面自然對流邊界層下沉、輻射熱交換以及風壓／煙囪效應／機械排氣疊加之空氣滲透基礎理論。",
+      "limitations": "屬通用工程物理框架，具體體感強度仍取決於玻璃隔熱性能、室內高度與人體距離。",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-ashrae-55",
+      "title": "ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "standards_body",
+      "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy",
+      "supports": "支持吹風不適（draft）、平均輻射溫度與輻射不對稱共同影響人體冷暖感受之標準定義。",
+      "limitations": "著重一般室內人員熱舒適性評價，無法診斷特定建築漏水或結構缺陷。",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-epa-iaq",
+      "title": "Best Practices for Indoor Air Quality when Remodeling Your Home",
+      "organization": "美國環境保護署（U.S. Environmental Protection Agency, EPA）",
+      "source_type": "government",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/best-practices-indoor-air-quality-when-remodeling-your-home",
+      "supports": "支持住宅氣密性提高時必須維持適當換氣、濕氣控制及燃燒設備補風與排煙安全的環境健康原則。",
+      "limitations": "屬風險管理指導原則，不針對個別設備進行檢驗認證。",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "published_at": ""
+    },
+    {
+      "source_id": "SAGE-COLD-SURFACE-2004",
+      "title": "Analysis of Thermal Comfort Near Cold Vertical Surfaces by Means of Computational Fluid Dynamics",
+      "publisher": "Indoor and Built Environment (SAGE Publications)",
+      "source_type": "journal_article",
+      "url": "https://journals.sagepub.com/doi/10.1177/1420326X04043733",
+      "published_at": "2004-06-01",
+      "accessed_at": "2027-01-01",
+      "supports": "Manz 與 Frank 的研究使用 CFD 分析冷垂直表面附近的室內熱舒適，指出冷表面可能透過下沉氣流及紅外線輻射交換造成局部熱不適。",
+      "limitations": "研究分析特定房間幾何及冷表面案例，不能直接量化所有住宅窗邊的風速或體感；實際結果仍取決於表面溫度、房間尺度及人員位置。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "three-causes-of-draft",
+      "text": "感覺「有風」，物理上其實有三種截然不同的來源"
+    },
+    {
+      "type": "paragraph",
+      "text": "秋冬寒流或強風天，許多人會發現客廳明明每扇窗戶都扣緊了，坐在沙發上卻依然覺得脖子後面涼涼的，或感覺地板邊有一股冷流掃過腳踝。這時若只懷疑「是不是窗戶沒關緊或品質不好」，很容易錯過真正的物理機制。"
+    },
+    {
+      "type": "table",
+      "caption": "窗戶緊閉時仍感覺有風的三種物理機制比較",
+      "headers": [
+        "機制類型",
+        "是否有室外空氣直接進入？",
+        "典型發生位置與情境",
+        "辨識重點與方向"
+      ],
+      "rows": [
+        [
+          "隱蔽漏氣滲風",
+          "是（室外空氣穿過外殼縫隙）",
+          "窗框外緣裝修縫、外牆插座、嵌燈、閣樓口、排油煙機或抽風扇開啟時",
+          "與風向、室外風速、抽風設備或煙囪效應高度相關"
+        ],
+        [
+          "冷表面自然對流下沉",
+          "否（屬室內空氣自行循環）",
+          "大面積單層玻璃、舊式鋁窗、隔熱弱的冷外牆下方",
+          "就算窗戶完全氣密，只要室內外溫差夠大，冷空氣仍會沿窗面滑落"
+        ],
+        [
+          "冷輻射體感（低平均輻射溫度）",
+          "否（無需明顯空氣流動）",
+          "背對或貼近冰冷玻璃窗與未隔熱牆面坐臥",
+          "室內空氣溫度計讀數正常，但朝向窗戶那一側身體明顯感覺偏冷"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "hidden-leakage-paths",
+      "text": "窗扇沒開，不等於外殼沒有洞"
+    },
+    {
+      "type": "paragraph",
+      "text": "對流滲風需要兩個條件同時存在：「縫隙」與「壓差」。即使窗扇玻璃與膠條本身密封得很好，窗框與水泥或木作結構之間的交界處、外牆插座盒後方、穿越天花板的管線與嵌燈、閣樓檢修口，以及連接地板的牆腳縫隙，都可能構成空氣通路。"
+    },
+    {
+      "type": "paragraph",
+      "text": "壓差則可能來自戶外強風吹拂、多層樓房的煙囪效應，或是住宅內開啟強力抽油煙機、浴室抽風扇、烘衣機與失去回風平衡的空調系統。當負壓建立時，它會默默從這些看不見的小孔把室外空氣抽進室內——有時冷風甚至不是從你坐的那扇窗滲進來的，而是從樓梯間或牆腳一路流過你的腳邊。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in",
+        "src-energystar-seal-insulate"
+      ],
+      "claim_ids": [
+        "clm-b06-09-01"
+      ],
+      "text": "住宅隱蔽漏氣位置參照美國能源部、NRCan 與 ENERGY STAR 的氣密指引；這些來源列出常見外殼空氣通路，實際漏氣位置仍須檢查。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-air-sealing",
+        "src-energystar-seal-insulate",
+        "src-ashrae-fundamentals"
+      ],
+      "claim_ids": [
+        "clm-b06-09-04"
+      ],
+      "text": "風壓、煙囪效應及機械排氣對壓差的影響，參照美國能源部、ENERGY STAR 與 ASHRAE 建築氣流資料；個別漏氣量需現場量測。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "no-leak-still-cold",
+      "text": "為什麼完全沒漏氣，靠近窗邊還是覺得「吹冷風」？"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "cold-window-downdraft",
+      "text": "室內空氣自己製造的下沉冷流"
+    },
+    {
+      "type": "paragraph",
+      "text": "假設冬天室外氣溫低，屋內開著暖氣或室溫高於戶外。室內較暖的空氣碰到冰冷的玻璃時會立刻降溫、密度變大，於是順著玻璃表面一路往下滑，流到地板上再擴散進客廳。這種完全發生在室內的自然對流（downdraft），摸起來或吹在腳邊的感受，幾乎與門窗漏風一模一樣。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-nrcan-keeping-heat-in",
+        "SAGE-COLD-SURFACE-2004"
+      ],
+      "claim_ids": [
+        "clm-b06-09-02"
+      ],
+      "text": "冷玻璃附近室內空氣下沉的現象，參照 ASHRAE、NRCan 與 Manz、Frank 的冷垂直表面研究；實際流速及範圍依房間與表面條件而異。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "radiant-asymmetry",
+      "text": "冷輻射不對稱容易被誤判為漏風"
+    },
+    {
+      "type": "paragraph",
+      "text": "人體靠近冷玻璃或外牆時，除了可能受到冷表面附近的下沉氣流影響，也可能因與較冷表面的輻射熱交換而感到局部寒冷。研究顯示這類熱不適可在空氣流速不高時出現，因此體感上的「像有風」不一定代表室外空氣滲入。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-55",
+        "src-ashrae-fundamentals",
+        "SAGE-COLD-SURFACE-2004"
+      ],
+      "claim_ids": [
+        "clm-b06-09-03"
+      ],
+      "text": "冷表面造成的下沉氣流與輻射熱不適，參照 ASHRAE Standard 55、ASHRAE Fundamentals 及 Manz、Frank 的研究；這些資料不表示一定存在室外漏氣。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "氣密與換氣安全平衡提醒",
+      "text": "改善滲風不適固然能提升舒適與節能，但「完全不讓空氣交換」並不安全。如果住戶在沒有規劃受控通風的情況下，將全屋縫隙過度封堵，可能會累積室內污染物與濕氣，甚至讓使用中需要空氣補充的燃燒設備（如某些瓦斯熱水器、鍋爐或壁爐）出現排氣不全或回煙風險。因此應秉持「適當氣密搭配受控換氣」原則，必要時由專業單位配合儀器檢測評估。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "單靠體感難以下定論",
+      "text": "若風感隨開啟抽油煙機或颳強風立刻加劇，隱蔽漏氣與壓差的可能性通常較高；若即使無風、改用薄線觀察或拉上厚簾後就大幅減緩，冷面下沉與冷輻射則可能是主因之一。多數既有住宅往往是多種因素並存，結果取決於季節、玻璃條件與屋內外氣壓。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-epa-iaq",
+        "src-doe-energysaver-air-sealing",
+        "src-nrcan-keeping-heat-in"
+      ],
+      "claim_ids": [
+        "clm-b06-09-05"
+      ],
+      "text": "氣密與換氣、濕氣及燃燒設備安全的關係，依據 EPA、DOE 及 NRCan 的住宅建築指引；具體安全狀況須由專業人員評估。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-stack-effect-in-a-multi-story-house",
+    "what-is-the-difference-between-conduction-convection-and-radiation-in-a-house",
+    "how-does-insulation-in-a-wall-change-heat-flow",
+    "why-can-a-forced-air-system-create-uneven-temperatures"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}

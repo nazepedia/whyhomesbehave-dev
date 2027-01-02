@@ -1,0 +1,295 @@
+{
+  "content_id": "whb-why-can-a-house-with-good-insulation-still-feel-cold",
+  "locale": "en-US",
+  "slug": "why-can-a-house-with-good-insulation-still-feel-cold",
+  "translation_of": "whb-why-can-a-house-with-good-insulation-still-feel-cold",
+  "topic_id": "heat-airflow",
+  "risk_level": "GREEN",
+  "seo_title": "Why Can a Well-Insulated Home Still Feel Cold? Radiation and Drafts Explained | Why Homes Behave",
+  "meta_description": "Explains why people may still feel cold even when insulation is thick and the room thermometer reads normally. Covers operative and mean radiant temperatures, radiant asymmetry from cold surfaces, air leakage, thermal bridges, and thermal-mass time lag.",
+  "h1": "Why Can a Well-Insulated Home Still Feel Cold?",
+  "dek": "The human body is not a thermometer suspended in space. In addition to air temperature, you radiate heat to cold walls and windows, lose heat to subtle drafts, and conduct heat through your feet into a cold floor.",
+  "answer_first": "A home may be well insulated yet still feel cold because people perceive operative temperature and localized rates of heat loss, not simply the dry-bulb air temperature. Even when a thermometer shows a normal room temperature, large areas of cold glazing or stone flooring may create radiant heat-loss asymmetry; inadequate airtightness may cause subtle drafts; thermal bridges may create localized cold surfaces; and high-thermal-mass materials may not yet have warmed through. Dry air and low activity levels can also contribute. The main cause depends on the building details and how the space is used.",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "The thermal environment perceived by the human body depends not only on dry-bulb air temperature but also on the mean radiant temperature of surrounding surfaces. Together, these contribute to operative temperature, so occupants may still feel cold even when the room-temperature reading is normal.",
+      "supports": "The cited sources, “ANSI/ASHRAE Standard 55—Thermal Environmental Conditions for Human Occupancy” and “ASHRAE Handbook—Fundamentals,” cover building-physics, airflow, or residential-system principles relevant to this claim and support the general explanation here.",
+      "limitations": "The sources provide general technical principles or guidance and do not include on-site inspections or numerical simulations of an individual home. Actual results depend on the home's construction, equipment, local climate, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "A large, cold window surface can create substantial net radiant heat exchange between the occupant and the window, resulting in local radiant asymmetry and discomfort. The extent depends on glazing performance, window-surface temperature, and the occupant's distance from the window.",
+      "supports": "The cited sources, “ANSI/ASHRAE Standard 55—Thermal Environmental Conditions for Human Occupancy” and “ASHRAE Handbook—Fundamentals,” cover building-physics, airflow, or residential-system principles relevant to this claim and support the general explanation here.",
+      "limitations": "The sources provide general technical principles or guidance and do not include on-site inspections or numerical simulations of an individual home. Actual results depend on the home's construction, equipment, local climate, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ],
+      "text": "Insulation primarily reduces heat conduction through building materials, whereas the air barrier primarily reduces unintended airflow through gaps. The two functions complement each other and are not interchangeable.",
+      "supports": "The cited sources, “Consumer Guide to Air Sealing Your Home” and “Keeping the Heat In—Chapter 4: Comprehensive Air Leakage Control,” cover building-physics, airflow, or residential-system principles relevant to this claim and support the general explanation here.",
+      "limitations": "The sources provide general technical principles or guidance and do not include on-site inspections or numerical simulations of an individual home. Actual results depend on the home's construction, equipment, local climate, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-02",
+        "SRC-04"
+      ],
+      "text": "Localized air leakage can create drafts and convective heat loss, while thermal bridges increase local heat flow and lower surface temperatures. These are different mechanisms, but they may coexist around window frames, beams, columns, and corners.",
+      "supports": "The cited sources, “ASHRAE Handbook—Fundamentals” and “Keeping the Heat In—Chapter 4: Comprehensive Air Leakage Control,” cover building-physics, airflow, or residential-system principles relevant to this claim and support the general explanation here.",
+      "limitations": "The sources provide general technical principles or guidance and do not include on-site inspections or numerical simulations of an individual home. Actual results depend on the home's construction, equipment, local climate, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-02",
+        "SRC-04"
+      ],
+      "text": "Personal thermal comfort is also affected by clothing, activity level, air speed, and humidity. Different occupants may perceive the same room temperature differently.",
+      "supports": "The cited sources, “ASHRAE Handbook—Fundamentals” and “Keeping the Heat In—Chapter 4: Comprehensive Air Leakage Control,” cover building-physics, airflow, or residential-system principles relevant to this claim and support the general explanation here.",
+      "limitations": "The sources provide general technical principles or guidance and do not include on-site inspections or numerical simulations of an individual home. Actual results depend on the home's construction, equipment, local climate, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "ANSI/ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy",
+      "organization": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy",
+      "source_type": "standards_body",
+      "supports": "ASHRAE Standard 55 defines environmental and personal parameters used to assess indoor thermal comfort, including air temperature, mean radiant temperature, air speed, humidity, clothing, and metabolic rate.",
+      "limitations": "The standard specifies methods for evaluating thermal environments and acceptable conditions. It does not mean that every occupant will feel the same at a given room temperature, nor can it independently diagnose the source of cold discomfort in a particular home.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 9: Thermal Comfort",
+      "organization": "ASHRAE (American Society of Heating, Refrigerating and Air-Conditioning Engineers)",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx",
+      "source_type": "professional_association",
+      "supports": "Supports principles concerning long-wave radiant heat exchange from the human body, surface thermal resistance and thermal-bridge effects, and delayed thermal response when high-thermal-mass building enclosures are heated intermittently.",
+      "limitations": "The material focuses on basic physics and engineering models. Local cold spots in an individual room still require measurements, such as infrared thermography or temperature sensors.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Consumer Guide to Air Sealing Your Home",
+      "organization": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Air%20Sealing_080421.pdf",
+      "source_type": "government",
+      "supports": "Supports the principles that air leakage can create draft sensations and undermine the performance of existing insulation, as well as basic methods for inspecting windows and the building enclosure together.",
+      "limitations": "Provides general energy-efficiency and comfort principles, not a quantitative diagnosis or specific construction estimate for an individual home.",
+      "claim_ids": [
+        "CLM-03"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control",
+      "organization": "Natural Resources Canada (NRCan)",
+      "url": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/pdf/housing/Chapter4_e.pdf",
+      "source_type": "government",
+      "supports": "Supports the importance of insulation continuity, localized cold surfaces and condensation risks caused by thermal bridges, and airtightness in winter comfort.",
+      "limitations": "The original guide primarily addresses homes in cold climate zones and continuous heating practices. In humid subtropical regions where heating is intermittent, the relative contributions of cold wall surfaces and humidity perception may differ.",
+      "claim_ids": [
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Natural Resources Canada (NRCan)"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "operative-temperature-and-mrt",
+      "text": "A Thermometer Measures the Air, but Your Body Also “Feels” the Walls"
+    },
+    {
+      "type": "paragraph",
+      "text": "“The living-room thermometer says 21°C, so why does my back still feel cold when I sit on the sofa?” This is entirely plausible in building physics. A standard wall thermometer mainly measures the dry-bulb temperature of the air. However, in addition to convective heat exchange with the air, the human body loses a substantial amount of heat through long-wave infrared radiation exchange with surrounding walls, windows, ceilings, and floors."
+    },
+    {
+      "type": "paragraph",
+      "text": "Under the thermal-comfort concepts in ANSI/ASHRAE Standard 55, the warmth a person experiences indoors is more closely related to “operative temperature.” At low air speeds, this reflects a combined effect of air temperature and mean radiant temperature (MRT), the aggregate temperature of surrounding surfaces. In other words, even when the air is not cold, a large cold surface nearby can continue to draw radiant heat from the body and create a persistent chill."
+    },
+    {
+      "type": "source_note",
+      "text": "The explanation in this section of how operative temperature and mean radiant temperature (MRT) affect human thermal sensation draws on the following sources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-surfaces-bridges-and-mass",
+      "text": "Why Can Cold Surfaces Still Exist Even with Thick Insulation?"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Large windows and patio doors: Even with insulated exterior walls, a large area of single-pane or low-performance glazing can remain quite cold in winter, creating radiant asymmetry that makes the side of the body facing the window feel especially cold.",
+        "Thermal bridging: Insulation is rarely 100% continuous. Reinforced-concrete beams and columns, metal window frames, cantilevered balcony slabs, closely spaced timber framing, or compressed insulation at corners can create shortcuts for heat flow, leaving cold wall corners or beam edges.",
+        "Cold floors and conductive contact: Tile, stone, and exposed concrete floors have relatively high thermal conductivity and can remain cold. When someone walks on them barefoot or in thin socks, heat is rapidly conducted away from the soles of the feet.",
+        "A high-thermal-mass assembly has not warmed through: In a concrete or brick home where heating is used infrequently, running the heater for a few hours may warm the air first, while thick cold walls and floors take much longer to warm. The result can feel like “warm air but cold surroundings.”"
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "The discussion in this section of radiant asymmetry from cold windows, thermal bridges, and delayed warming of high-thermal-mass assemblies under intermittent heating draws on the following sources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "drafts-and-personal-factors",
+      "text": "Subtle Drafts, Air Conditions, and Personal Factors"
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition to surface temperature, subtle drafts caused by gaps in the air barrier are another common overlooked factor. Cold air entering through window-frame joints, outlet plates, door-bottom gaps, baseboards, or attic access hatches can bypass thick insulation. Even airflow too weak to move a piece of paper can increase localized convective heat loss if it continually passes over the neck, ankles, or back of the hand. It may also cause a downdraft beside cold glass to be mistaken for a leaking window."
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition, very dry indoor air may increase moisture evaporation from the skin and respiratory tract and contribute to a sensation of chill (although indiscriminate humidification in cold, damp climates can create condensation risks). Prolonged sedentary work, light clothing, or returning indoors after exposure to cold wind can also make the same room feel especially cold."
+    },
+    {
+      "type": "table",
+      "caption": "Common Experiences of Feeling Cold in a Well-Insulated Home and Their Physical Mechanisms",
+      "headers": [
+        "Common Sensation",
+        "Dominant Physical Mechanism",
+        "Possible Thermometer Reading",
+        "Common Conditions"
+      ],
+      "rows": [
+        [
+          "The back or arm feels cold on the side facing a window",
+          "Long-wave radiant asymmetry / downdraft along cold glazing",
+          "The reading in the center of the room may be normal",
+          "Large areas of low-performance glazing; curtains left open at night"
+        ],
+        [
+          "A draft is felt around the ankles or doorway",
+          "Air leakage (convective draft)",
+          "The average reading may not be low, but localized areas feel noticeably cool",
+          "Deteriorated door and window seals, wind pressure differences, or unsealed outlet and pipe penetrations"
+        ],
+        [
+          "A wall corner or beam edge feels especially cold to the touch",
+          "Conductive thermal-bridge weak point",
+          "A significant difference between air temperature and surface temperature",
+          "Structural columns, metal frames, exposed balcony slabs, or discontinuities in insulation"
+        ],
+        [
+          "The space still feels chilly after the heating has been on for a long time",
+          "Thermal lag in high-thermal-mass materials plus conductive heat loss through the feet",
+          "The area near the supply register reaches the setpoint quickly, but occupants still feel cold",
+          "Concrete or brick walls and tiled floors with short, intermittent heating periods"
+        ],
+        [
+          "Hands and feet become cold after sitting indoors for a long time",
+          "Low metabolic activity plus evaporation in low-humidity air",
+          "Conditions may be near the lower end of a typical comfort range",
+          "Prolonged sitting, light clothing, or direct airflow from a fan or air conditioner"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "The discussion and comparison table in this section on localized drafts, gaps in the air barrier, and personal thermal-comfort factors draw on the following sources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Adding More Insulation Is Not Necessarily the Only Answer",
+      "text": "If the cold sensation is mainly caused by radiant cooling from windows, conductive heat loss through tiled floors, or localized air leakage, simply adding more insulation to the walls may have limited benefit. Observing where the cold sensation comes from, whether it is accompanied by airflow, and which wall or floor is especially cold is often more useful than simply increasing the heating setpoint."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Cold Spots Accompanied by Condensation or Dampness May Indicate Mold Risk",
+      "text": "If droplets, blistering paint, or mold repeatedly appear in winter at cold thermal-bridge locations such as corners, beneath beams, or near window frames, the local surface temperature may be below the indoor dew point. Do not simply increase humidifier output. Check ventilation and moisture control in the area and, if necessary, ask a professional whether infrared thermography or leak testing is warranted."
+    },
+    {
+      "type": "source_note",
+      "text": "The caution regarding condensation risk at thermal-bridge surfaces and inspection methods draws on the following sources.",
+      "source_ids": [
+        "SRC-02",
+        "SRC-04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-the-role-of-air-sealing-in-heat-control",
+    "how-does-wind-affect-heat-loss-from-a-house",
+    "how-does-solar-gain-through-windows-affect-room-temperature",
+    "how-does-a-ceiling-fan-change-perceived-temperature"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}

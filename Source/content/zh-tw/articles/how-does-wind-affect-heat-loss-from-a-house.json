@@ -1,0 +1,281 @@
+{
+  "content_id": "whb-how-does-wind-affect-heat-loss-from-a-house",
+  "locale": "zh-TW",
+  "slug": "how-does-wind-affect-heat-loss-from-a-house",
+  "translation_of": "whb-how-does-wind-affect-heat-loss-from-a-house",
+  "topic_id": "heat-airflow",
+  "risk_level": "GREEN",
+  "seo_title": "風如何影響住宅的熱損失？風壓滲漏與風洗解析｜住宅現象研究室",
+  "meta_description": "說明風如何透過迎背風壓差強迫滲漏、外表面對流加速與透氣隔熱層風洗效應增加住宅熱損失，釐清風速平方關係與「風寒指數」對建築的適用界線。",
+  "h1": "風如何影響住宅的熱損失？",
+  "dek": "風不會把房子吹到比室外氣溫更低，卻能靠強大的壓差加速冷空氣灌入、暖空氣抽離，並削弱外表面空氣膜與透氣隔熱層的表現；影響大小高度取決於氣密與遮蔽條件。",
+  "answer_first": "風加速住宅熱損失主要有三種物理途徑：最關鍵的是在迎風面造成正壓、背風面與部分屋頂產生負壓，強迫空氣經由裂縫滲入與滲出（強迫滲漏）；其次是剝離外牆與玻璃外側的靜止空氣邊界層，加速外部對流散熱；第三則是進入屋簷或外牆空腔造成透氣隔熱層「風洗」（wind washing），降低有效熱阻。動風壓大致與風速平方成正比，但實際熱損失仍取決於建築氣密性、周圍地形遮蔽與風向變化。",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "風會在建築迎風面、側面與背風面形成不同的外部壓力；若外殼存在縫隙，壓差可能驅動冷空氣滲入及室內空氣外洩，增加非預期換氣。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Evaluation of Wind Pressure Coefficients on Low-Rise Building Enclosures Using Modern Wind Tunnel Data」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "簡化的動風壓關係顯示，在其他條件相同時，風壓與風速平方成正比；但實際外牆壓力仍受壓力係數、風向、建築形狀、周邊遮蔽與高度影響，漏氣量亦取決於外殼開孔。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Evaluation of Wind Pressure Coefficients on Low-Rise Building Enclosures Using Modern Wind Tunnel Data」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "風會改變外牆與屋頂外表面的空氣流動，通常提高表面對流換熱；對高熱阻牆體的整體影響與對低熱阻窗戶或薄弱部位的影響可能不同。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ],
+      "text": "若風能穿過透氣隔熱材料或其周邊空腔，可能帶走纖維間原本被困住的空氣並降低安裝後的有效熱阻；防風層、擋風板與隔熱層連續性會影響風洗程度。",
+      "supports": "引用來源「Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control、Consumer Guide to Air Sealing Your Home」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "氣象上的風寒指數描述風如何加速人體皮膚散熱，不能直接當作建築外殼溫度指標；對乾燥且不蒸發的房屋表面，風主要加快熱交換，使其更快趨近環境空氣溫度，而非單憑風就低於室外乾球溫度。",
+      "supports": "引用來源「ASHRAE Handbook — Fundamentals、Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 16: Ventilation and Infiltration",
+      "organization": "美國冷凍空調工程師學會（ASHRAE）",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx",
+      "source_type": "professional_association",
+      "supports": "支持建築周圍風壓分布、壓力係數（Cp）與風速平方之動風壓關係、外表面對流膜熱阻變化及滲漏與煙囪效應疊加的工程理論。",
+      "limitations": "建築風壓分布高度依賴周邊建物群、地形與陣風擾流，標準手冊多以典型低矮建築實驗或假設幾何作參考。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-03",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "Evaluation of Wind Pressure Coefficients on Low-Rise Building Enclosures Using Modern Wind Tunnel Data",
+      "organization": "美國國家標準暨技術研究院（National Institute of Standards and Technology, NIST）",
+      "url": "https://www.nist.gov/publications/evaluation-wind-pressure-coefficients-low-rise-building-enclosures-using-modern-wind",
+      "source_type": "national_institute",
+      "supports": "支持風力驅動之建築內部氣流交換、壓力差與滲透模型（如多區氣流模擬研究架構）之科學基礎。",
+      "limitations": "模擬結果須依賴準確之裂縫分布與局部風氣候輸入，無法在未量測前精準推估特定住宅在單次陣風中的熱損量。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "2017-12-01",
+      "publisher": "National Institute of Standards and Technology (NIST)"
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control",
+      "organization": "加拿大自然資源部（Natural Resources Canada, NRCan）",
+      "url": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/pdf/housing/Chapter4_e.pdf",
+      "source_type": "government",
+      "supports": "支持強風對住宅熱損失（尤其滲漏與窗戶影響）、風洗減損隔熱層效能，以及風寒效應不直接等同建築降溫極限之科普說明。",
+      "limitations": "指南以寒冷強風氣候區與木構住宅為主軸；在臺灣沿海強東北季風搭配降雨的濕冷條件下，尚須同時留意雨水滲入與表面蒸發冷卻。",
+      "claim_ids": [
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Natural Resources Canada (NRCan)"
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "Consumer Guide to Air Sealing Your Home",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Air%20Sealing_080421.pdf",
+      "source_type": "government",
+      "supports": "支持氣密化、防風擋板（baffles）與環境植栽遮蔽（如防風林帶）如何降低強風對住宅能源消耗影響的原則。",
+      "limitations": "屬於一般住宅節能與防風原則說明，防風遮蔽規劃仍需考量採光、通風、颱風耐風安全與法規退縮條件。",
+      "claim_ids": [
+        "CLM-04"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "wind-pressure-infiltration",
+      "text": "最強力的路徑：迎風正壓推、背風負壓抽"
+    },
+    {
+      "type": "paragraph",
+      "text": "一遇上寒流又刮起強風，就算室外溫度計跟昨天無風時差不多，屋裡卻常常覺得冷得特別快、暖氣也好像怎麼開都壓不住。在多數具備一定縫隙的住宅中，風影響熱損失最直接、份量通常也最重的機制，是「強迫空氣滲漏」。"
+    },
+    {
+      "type": "paragraph",
+      "text": "當風正面撞擊建築外牆時，空氣動能轉換成壓力，在迎風面形成相對高壓（正壓）；同時氣流繞過屋角與屋頂，在側面、背風面及部分屋坡上形成相對低壓（負壓吸力）。這股壓差會把室外冷空氣從迎風側的窗框、門縫或管線孔硬推進屋內，再把原本加熱好的室內暖空氣從背風面或高處縫隙抽出去。冬季如果同時伴隨溫差浮力（煙囪效應），兩股壓差更會彼此疊加，使滲漏變化更明顯。"
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於風壓分布與強迫空氣滲漏機制的說明，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "wind-speed-squared-and-shielding",
+      "text": "為什麼風大一點，熱損失感受卻暴增？"
+    },
+    {
+      "type": "paragraph",
+      "text": "根據基礎流體力學與 ASHRAE 的風壓關係式，風對建築物表面產生的動風壓可以概略表示為：Pw = ½ × Cp × ρ × v²（其中 ρ 為空氣密度，v 為風速，Cp 為壓力係數）。這裡最值得留意的是「風速的平方（v²）」：這代表風速變成原本的 2 倍時，理論上的風驅動壓力可以增加到約 4 倍。"
+    },
+    {
+      "type": "paragraph",
+      "text": "不過，實際吹進房屋的漏氣量並不只看氣象站報的風速，還要看式子中的壓力係數（Cp）以及房屋的開孔特性：空曠海邊或高樓層迎風面完全缺乏阻擋，感受到的壓力遠比被鄰棟建築與樹群遮蔽的低矮住宅強得多；這也是為什麼同一波季風來襲，不同社區甚至同一間房子不同房間的體感落差極大。"
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於動風壓與風速平方關係及地形遮蔽影響壓力係數的說明，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "convection-and-wind-washing",
+      "text": "除了漏進屋內：外表面對流加速與「風洗」效應"
+    },
+    {
+      "type": "paragraph",
+      "text": "即使一棟房子做得非常氣密，強風仍然會透過另外兩個途徑加快熱量離開："
+    },
+    {
+      "type": "table",
+      "caption": "風影響住宅熱損失的三種主要物理機制比較",
+      "headers": [
+        "物理機制",
+        "作用位置",
+        "對高氣密且隔熱良好住宅的影響",
+        "常見加重條件"
+      ],
+      "rows": [
+        [
+          "強迫空氣滲漏",
+          "門窗縫隙、穿牆管孔、天花與檢修口",
+          "氣密越差影響越劇烈；氣密越好越受控",
+          "迎背風雙面皆有縫隙、高風速、無遮蔽地形"
+        ],
+        [
+          "外表面對流加速",
+          "外牆、屋頂與玻璃窗的外表面空氣膜",
+          "對厚隔熱牆影響相對小；對單層玻璃等低熱阻部位較明顯",
+          "大面積低效能窗戶、強風長期直吹外立面"
+        ],
+        [
+          "隔熱層風洗（Wind Washing）",
+          "透氣隔熱棉內部或屋簷／牆體空腔",
+          "即使風沒吹進房間，仍會讓該區有效熱阻打折",
+          "屋簷進氣缺乏擋風板、纖維隔熱材裸露未受防風層保護"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "「風洗」特別容易被忽略：在許多斜屋頂閣樓或輕質外牆空腔中，如果冷風直接灌進蓬鬆的透氣隔熱棉內部流動，便會沖走原本被困在纖維中的靜止暖空氣，使該部位的實際隔熱能力低於標稱數值。"
+    },
+    {
+      "type": "source_note",
+      "text": "本段與對照表關於外表面對流膜熱阻及風洗削弱透氣隔熱效能的說明，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "「風寒指數」能直接套用在房子上嗎？",
+      "text": "嚴格來說不行。氣象播報的「風寒溫度」是用來描述強風加速裸露人體皮膚對流散熱與蒸發時的感覺，但乾燥的房屋外殼不會像皮膚一樣出汗，因此在沒有其他冷卻機制（例如晴朗夜空長波輻射冷卻或外牆雨水蒸發）介入時，風只會讓屋內熱量「更快散失並趨近室外氣溫」，不會讓房子降到比室外乾球氣溫更低。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "強風豪雨條件下的實務提醒",
+      "text": "如果遇到強烈季風或颱風級強陣風時，室內出現明顯的窗邊吹風、哨音、吊頂異響或滲水跡象，除了熱損失問題，也可能意味著門窗氣密條老化、防水收邊劣化或外殼承受較大壓差。涉及外牆高處、屋頂或結構防風檢修時，應注意安全並交由合格專業人員處理。"
+    },
+    {
+      "type": "source_note",
+      "text": "關於風寒指數對建築適用界線與防風遮蔽考量，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03",
+        "SRC-04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "what-is-the-role-of-air-sealing-in-heat-control",
+    "why-can-a-house-with-good-insulation-still-feel-cold",
+    "why-can-a-closed-attic-hatch-cause-heat-problems"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}

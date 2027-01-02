@@ -1,0 +1,158 @@
+{
+  "robots": "inherit",
+  "seo_title": "家具貼牆為什麼可能藏住結露｜住宅現象研究室",
+  "meta_description": "說明家具擋住牆角循環時，為什麼冷表面更難被室內空氣加熱，凝結也就更容易留在看不見的地方。",
+  "h1": "家具貼著牆，為什麼可能讓凝結藏在後面？",
+  "dek": "家具把室內空氣和牆角隔開。EPA 建議把家具移離牆角，以促進空氣和熱的循環。循環的作用是把熱送到冷表面。",
+  "answer_first": "牆角若被家具擋住，房間裡較暖的空氣不容易流到那個表面。EPA 把「把家具從牆角移開」和使用風扇並列，目的是增加循環，而循環會把熱送到冷表面。家具不製造水；它可能讓一個已經較冷的表面更難被加熱，水也更不容易被看見。",
+  "claim_ids": [
+    "FURC-01",
+    "FURC-02",
+    "FURC-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "EPA-MOLD-GUIDE-CH2"
+  ],
+  "claims": [
+    {
+      "claim_id": "FURC-01",
+      "text": "EPA 建議使用風扇，以及把家具從牆角移開，以促進空氣和熱的循環。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "這是提高冷表面溫度那條清單中的做法。",
+      "limitations": "沒有說所有貼牆家具都會造成凝結，也沒有指定要留多大縫。"
+    },
+    {
+      "claim_id": "FURC-02",
+      "text": "該頁指出循環會把熱送到冷表面。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "同一句解釋了為什麼要增加循環。",
+      "limitations": "沒有量化表面溫度會上升多少。"
+    },
+    {
+      "claim_id": "FURC-03",
+      "text": "增加空氣循環是指引中提高表面溫度、從而減少凝結水分的方法之一。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ],
+      "supports": "學校與商業建築防治章寫：提高表面溫度可藉隔熱或增加空氣循環；目的是防止凝結造成的水分。",
+      "limitations": "對象不是住宅擺設規範。它把循環和隔熱並列為提高表面溫度的方法，沒有家具尺寸。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "把家具移離牆角以促進空氣與熱的循環，循環把熱送到冷表面。",
+      "limitations": "一般建議，無距離、無發生率。不能把牆後污跡都歸因於家具。"
+    },
+    {
+      "source_id": "EPA-MOLD-GUIDE-CH2",
+      "title": "Mold Remediation in Schools and Commercial Buildings Guide: Chapter 2",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage (based on EPA 402-K-01-001, reprinted September 2008)",
+      "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-2",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "增加空氣循環被列為提高表面溫度、減少凝結水分的方法。",
+      "limitations": "學校與商業建築指引，不是家具佈置標準。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "沙發或書櫃若緊貼外牆，牆和家具之間會留下一層很少被房間空氣換過的空間。那個表面若本來就比較冷，現在又更難被房間的熱碰到。水可以凝在那裡，而房間中央看起來是乾的。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "circulation-is-how-heat-arrives",
+      "text": "熱要靠空氣帶到表面"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 寫，用風扇以及把家具從牆角移開，可以促進空氣和熱的循環。下一句說明目的：循環把熱送到冷表面。家具被提到，是因為它會擋住這條路，不是因為布料會放出水。"
+    },
+    {
+      "type": "source_note",
+      "text": "移動家具與循環送熱，出自 EPA 住宅水分頁。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-other-guide-names-the-same-mechanism",
+      "text": "另一份指引也把循環寫成提高表面溫度"
+    },
+    {
+      "type": "paragraph",
+      "text": "學校與商業建築的防治章用更短的公式：要防止凝結帶來的水分，可以提高表面溫度或降低空氣中的水分。提高表面溫度的方法包括隔熱，或增加空氣循環。住宅頁的家具建議，是後一種方法在房間尺度上的一個例子。兩頁都沒有說循環會把水從空氣裡除掉。"
+    },
+    {
+      "type": "table",
+      "caption": "家具背後的水，這兩頁允許的推論到哪裡。",
+      "headers": [
+        "推論",
+        "有沒有被寫到",
+        "還缺什麼"
+      ],
+      "rows": [
+        [
+          "擋住循環會讓表面較難被加熱",
+          "住宅頁把移動家具和送熱連在一起。",
+          "沒有溫度差數據。"
+        ],
+        [
+          "表面較冷更可能凝結",
+          "防治章把提高表面溫度寫成減少凝結的方法。",
+          "沒有說這就是牆後污跡的原因。"
+        ],
+        [
+          "家具製造了水",
+          "沒有任何一頁這樣寫。",
+          "水蒸氣來自空氣中已有的水分或其他水源。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "增加空氣循環被列為提高表面溫度、減少凝結水分的方法。",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "把家具搬開不是檢查牆體",
+      "text": "搬開之後若看到水，仍可能是凝結，也可能是從別處來的液態水。這篇只說明為什麼頁面不希望牆角長期沒有空氣流動。"
+    }
+  ],
+  "related_articles": [
+    "why-can-moving-air-warm-a-cold-surface",
+    "why-does-still-air-near-a-cold-wall-stay-wet",
+    "why-do-cold-surfaces-collect-water-first"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "FURNITURE-HIDES-CONDENSATION",
+  "locale": "zh-TW",
+  "slug": "why-can-furniture-against-a-wall-hide-condensation",
+  "translation_of": "FURNITURE-HIDES-CONDENSATION",
+  "topic_id": "condensation"
+}

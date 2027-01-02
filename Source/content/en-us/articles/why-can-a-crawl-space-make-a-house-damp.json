@@ -1,0 +1,204 @@
+{
+  "robots": "inherit",
+  "seo_title": "Can a Crawl Space Make a House Damp? | Why Homes Behave",
+  "meta_description": "An open crawl space can feed humid air onto cool joists and leak that air upward. DOE describes a lined, unvented alternative; it is not a universal retrofit.",
+  "h1": "Why Can a Crawl Space Make a House Damp?",
+  "dek": "The ground under a house is a moisture reservoir, and the floor above it is often full of gaps. Air does not need a flood to move dampness upstairs.",
+  "answer_first": "A vented crawl space is open to outdoor air and to the soil. Building America describes heat and air leaking through the floor, and an alternative that covers the ground with polyethylene and insulates the walls instead of the ceiling. EPA’s moisture guide treats foundations as part of moisture control. None of this diagnoses your house.",
+  "claim_ids": [
+    "CRW-01",
+    "CRW-02",
+    "CRW-03"
+  ],
+  "source_ids": [
+    "BASC-CRAWL",
+    "BASC-FLOOR",
+    "EPA-GUIDE"
+  ],
+  "claims": [
+    {
+      "claim_id": "CRW-01",
+      "text": "An unvented, wall-insulated crawl space is intended to cut joist condensation from humid air.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-CRAWL"
+      ],
+      "supports": "The Building America guide states that purpose and specifies a polyethylene ground cover.",
+      "limitations": "It is not a retrofit order for every vented crawl space."
+    },
+    {
+      "claim_id": "CRW-02",
+      "text": "Floors over crawl spaces lose heat and air through framing and gaps.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "The floor guide names conduction through framing and air leakage as the two paths.",
+      "limitations": "Which path dominates in one house is not settled by the guide."
+    },
+    {
+      "claim_id": "CRW-03",
+      "text": "Foundation moisture is part of whole-building moisture control, not a separate hobby.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-GUIDE"
+      ],
+      "supports": "EPA’s guide overview includes foundations and site drainage.",
+      "limitations": "The overview page does not give a step-by-step fix for a specific crawl space."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BASC-CRAWL",
+      "title": "Unvented, Insulated Crawlspaces",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/unvented-insulated-crawlspaces",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The guide describes an unvented crawlspace insulated on the walls. That approach can stabilize the space around ducts, reduce condensation on joists from humid air, and protect floors and pipes from cold. It calls for a polyethylene vapor retarder, specified as 6-mil, on the floor and up the walls before rigid foam. In that design the crawlspace ceiling is not the insulation layer. Local code has to be checked.",
+      "limitations": "This is one code-sensitive assembly, not a universal retrofit for every existing vented crawlspace. Ground water and local rules can rule it out."
+    },
+    {
+      "source_id": "BASC-FLOOR",
+      "title": "Floor Above Unconditioned Basement or Vented Crawlspace",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/floor-above-unconditioned-basement-or-vented-crawlspace",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The guide says floors over unconditioned basements or vented crawlspaces lose heat by conduction through framing, called thermal bridging, and by air leakage. Plywood or OSB subflooring can act as an air barrier when seams and penetrations are addressed. In some climates, especially where ducts or plumbing are in the lower space, insulating the basement or crawlspace walls can bring that space inside the thermal envelope instead of insulating only the floor.",
+      "limitations": "Whether to insulate the floor or the lower walls depends on climate, how the space is used, and where equipment sits. The guide is not a diagnosis of one cold room."
+    },
+    {
+      "source_id": "EPA-GUIDE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government building guidance",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "EPA published this guidance so designers, builders, and maintainers can control moisture during design, construction, and upkeep. The scope named on the page includes site drainage, foundations, walls, roof and ceiling assemblies, plumbing, and HVAC.",
+      "limitations": "The page is an overview of a professional guide. It does not, by itself, establish the cause of dampness in one house."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "open-to-soil",
+      "text": "Soil and outdoor air both reach the joists"
+    },
+    {
+      "type": "paragraph",
+      "text": "A conventional vented crawl space lets outdoor air through foundation vents and leaves soil exposed or only loosely covered. Humid air meeting cooler wood is the same dew-point problem as a basement wall, now under the floor you walk on. Building America’s unvented-crawl-space guide says wall insulation plus a ground cover can reduce condensation on joists from humid air."
+    },
+    {
+      "type": "source_note",
+      "text": "The guide names joist condensation from humid air as a reason for the unvented approach.",
+      "source_ids": [
+        "BASC-CRAWL"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "floor-leaks",
+      "text": "The floor is often an air path, not a lid"
+    },
+    {
+      "type": "paragraph",
+      "text": "The floor guide says heat leaves by conduction through framing and by air leakage. A plywood or OSB subfloor can be an air barrier only when penetrations and seams are actually sealed. Bath fans, plumbing, and wiring that stop in the crawl space give moisture a ride into the joist bays and, through gaps, into rooms."
+    },
+    {
+      "type": "source_note",
+      "text": "Air leakage through the floor is named alongside thermal bridging.",
+      "source_ids": [
+        "BASC-FLOOR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "epa-scope",
+      "text": "Foundations are a named moisture topic"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA’s moisture-control guidance covers site drainage and foundations along with walls, roofs, plumbing, and HVAC. A wet crawl space is not only an indoor-humidity story. Grading, gutters, and groundwater sit in that foundation chapter’s subject, even though this article does not reprint the book."
+    },
+    {
+      "type": "source_note",
+      "text": "The EPA page lists foundations among the guide’s topics.",
+      "source_ids": [
+        "EPA-GUIDE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-recipe",
+      "text": "Changing the crawl space is code-sensitive"
+    },
+    {
+      "type": "paragraph",
+      "text": "The unvented guide tells readers to check local code, use a 6-mil polyethylene retarder before rigid foam, and not to treat the crawl-space ceiling as the insulation layer in that design. It is one assembly. A house with standing water or a combustion appliance drawing air from the crawl space needs a different conversation than a blog diagram."
+    },
+    {
+      "type": "table",
+      "caption": "Two crawl-space ideas that get mixed together",
+      "headers": [
+        "Idea",
+        "What the DOE guides describe",
+        "What they do not say"
+      ],
+      "rows": [
+        [
+          "Vent and hope",
+          "Outdoor air washes a vented crawl space",
+          "That summer air is always drier than the joists"
+        ],
+        [
+          "Line and insulate walls",
+          "6-mil poly and wall insulation; ceiling not the insulation layer",
+          "That every existing house should be converted this weekend"
+        ],
+        [
+          "Seal the floor",
+          "Subfloor can be the air barrier if gaps are sealed",
+          "That a new dehumidifier replaces a ground cover"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "See whether foundation vents are open in humid weather.",
+        "Look for bath or dryer ducts ending under the floor.",
+        "Do not cover exposed soil with a thin, torn scrap and call it a retarder.",
+        "Ask local code before closing vents or adding foam."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do not close crawl-space vents from a single article",
+      "text": "The unvented assembly depends on the vapor retarder, wall insulation, drainage, and code. Closing vents alone can trap moisture."
+    }
+  ],
+  "related_articles": [
+    "what-does-a-crawl-space-vapor-retarder-do",
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "content_id": "CRAWL-SPACE-DAMP-HOUSE",
+  "locale": "en-US",
+  "slug": "why-can-a-crawl-space-make-a-house-damp",
+  "translation_of": "CRAWL-SPACE-DAMP-HOUSE",
+  "topic_id": "moisture"
+}

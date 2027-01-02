@@ -1,0 +1,212 @@
+{
+  "slug": "why-can-a-concrete-slab-on-grade-feel-cold-in-winter",
+  "topic_id": "heat-airflow",
+  "seo_title": "地坪混凝土板為什麼在冬天感覺很冷？",
+  "meta_description": "未保溫混凝土地坪會把熱量傳向較冷土壤，板邊尤其容易形成熱橋。了解地板體感、保溫與既有地坪改善方向。",
+  "h1": "為什麼地坪混凝土板冬天感覺很冷？",
+  "dek": "腳下的冷感不只取決於室內氣溫，也與混凝土表面溫度及它把接觸熱量帶走的能力有關。",
+  "answer_first": "冬天地坪混凝土板感覺冷，常與未保溫地坪向較冷土壤導熱有關，板邊尤其可能形成熱橋。當足部接觸較冷的混凝土時，熱量會由腳部傳向地面，因此即使室內空氣溫度不低，地板仍可能讓人感到冰冷。板邊或板下保溫可改善熱傳，但須配合既有構造與防潮條件。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "未保溫的地坪混凝土板會與地面形成熱傳路徑，尤其板邊可能把室內熱量傳向較冷的土壤。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「High-R Foundations」、「Slab Edge Insulation Process/Requirements」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "混凝土表面溫度較低時，腳部接觸地面會更快感受到熱量被帶走，因此即使室內空氣溫度尚可，地板仍可能感覺冰冷。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「High-R Foundations」、「Insulating Existing Slabs」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "地坪板邊或板下適當保溫能降低熱傳並改善舒適度，但改造方式取決於既有地坪、排水、防潮與結構條件。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「Slab Edge Insulation Process/Requirements」、「Insulating Existing Slabs」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "High-R Foundations",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/high-r-foundations",
+      "source_type": "Government technical resource",
+      "supports": "未保溫混凝土地坪板與較冷地面形成熱橋，會把室內熱量傳向土壤；地坪與基礎保溫有助改善能源表現。",
+      "limitations": "內容著重節能與基礎保溫，沒有量化不同地材的足底體感差異。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Slab Edge Insulation Process/Requirements",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/slab-edge-insulation-processrequirements",
+      "source_type": "Government technical resource",
+      "supports": "地坪板邊緣可向周圍土壤導熱；板邊保溫可減少熱橋，並降低與低表面溫度相關的濕氣問題。",
+      "limitations": "實際作法與保溫深度受所在地法規、基礎型式與施工條件影響。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Insulating Existing Slabs",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/insulating-existing-slabs",
+      "source_type": "Government technical resource",
+      "supports": "既有未保溫地坪上增加保溫層與浮動地板可改善能源表現與舒適度。",
+      "limitations": "指南討論特定改造方式，未替每種地坪提供通用施工細節。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "冬天踩在地坪混凝土板上覺得冷，並不一定表示室內空氣溫度太低。混凝土能把接觸到的熱量傳走，而未保溫地坪又與地面相連；在寒冷季節，尤其靠近外牆的地坪邊緣，熱量可能持續往較冷的土壤傳遞。",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-concrete-feels-cold",
+      "text": "混凝土為什麼摸起來比地毯冷？"
+    },
+    {
+      "type": "paragraph",
+      "text": "人的足底會把熱傳給接觸的表面。混凝土與地毯、木地板或軟木等材料的熱傳特性不同；當地面表面較冷，且材料能持續把接觸熱量帶走時，體感便更容易覺得冰冷。這種感受與室內空氣溫度是兩件相關但不相同的事。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "來源支持未保溫地坪的熱傳與保溫改善舒適度；足底接觸熱傳是用來解釋體感的基本物理概念，實際感受也受鞋襪、接觸時間與個人狀態影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "slab-edge-thermal-bridge",
+      "text": "地坪邊緣往往是重要的熱橋"
+    },
+    {
+      "type": "paragraph",
+      "text": "地坪板與外圍基礎相接的位置，容易形成連續的導熱路徑。若板邊沒有適當保溫，熱量可能沿板邊流向周圍土壤；板面靠近外牆處因而可能比房間中央更冷。表面溫度降低也可能使局部相對濕度升高，在特定條件下增加結露風險。",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "improve-slab-comfort",
+      "text": "既有地坪可以怎麼改善？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "短期可使用地毯或隔熱地墊，減少足部直接接觸冷硬表面。",
+        "新建或大規模整修時，評估板下與板邊保溫，並依當地氣候與法規設計。",
+        "既有地坪加鋪保溫層與浮動地板，可能改善舒適度，但須先檢查地坪含水、排水、門檻高度與地面平整度。",
+        "若地面同時出現潮濕、白華或水痕，應先查明液態水來源，不能只靠加鋪地板覆蓋。"
+      ],
+      "claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "『冬天覺得地板冷』本身不足以判斷地坪保溫失效。日照、室內設定溫度、地面土壤溫度、地坪構造與表面材料都會影響結果。",
+      "title": "體感不是單一診斷指標",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-window-air-conditioner-create-local-cold-spots",
+    "how-does-air-leakage-at-electrical-outlets-affect-comfort"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-007",
+  "translation_of": "WHB-ZHTW-009-007",
+  "locale": "zh-TW"
+}

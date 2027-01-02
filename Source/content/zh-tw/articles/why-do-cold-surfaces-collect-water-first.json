@@ -1,0 +1,191 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼冷的表面先集水？｜住宅現象研究室",
+  "meta_description": "最先變濕的是先到達露點的表面。美國環保署點名窗戶、牆和冷管是要看的地方。",
+  "h1": "為什麼冷的表面會先集到水？",
+  "dek": "水不是隨機選表面。它出現在空氣被冷卻到露點的地方。",
+  "answer_first": "美國國家氣象局說空氣冷卻到露點就飽和，再冷卻就把水氣逼成液體。房間裡最冷的表面最先到達那個溫度。美國環保署指出窗戶、牆和管線是人們應該弄乾的結露，並特別說為冷水管加保溫有助於防止結露。",
+  "claim_ids": [
+    "CSF-01",
+    "CSF-02",
+    "CSF-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "CSF-01",
+      "text": "最冷的表面最先達到飽和。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "露點是飽和溫度；較冷的表面更早到達。",
+      "limitations": "該頁沒有列出建築材料。"
+    },
+    {
+      "claim_id": "CSF-02",
+      "text": "為冷水管加保溫是被寫明的減少管線結露的方法。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "美國環保署說為冷水管覆蓋保溫。",
+      "limitations": "它沒有給出保溫厚度。"
+    },
+    {
+      "claim_id": "CSF-03",
+      "text": "窗戶、牆和管線一起濕，暗示室內濕度偏高。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "美國環保署把這種結露歸為高濕的訊號。",
+      "limitations": "一根濕管仍可能只是普通空氣裡的局部冷點。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國國家氣象局把露點定義為：在氣壓不變時，空氣必須冷卻到相對濕度達 100% 的溫度。露點越高，空氣中的水氣越多。頁面上的例子是溫度 30、露點 30 時相對濕度 100%，以及溫度 80、露點 60 時相對濕度 50%；後者感覺更悶，因為露點較高。",
+      "limitations": "該頁談的是戶外體感。定義可以套用到室內空氣，但它不是住宅檢查指南，例子中的數字也不是室內目標值。"
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國環保署建議室內相對濕度低於 60%，理想是 30% 到 50%；漏水或濺濕後於 24 到 48 小時內弄乾；窗、牆或管線出現結露時應擦乾表面並降低水氣來源；淋浴時開浴室排風扇或窗戶；煮飯或使用洗碗機時排氣或開窗；乾衣機盡可能排到室外；必要時使用冷氣或除濕機。該頁也說明為冷水管加裝保溫可幫助減少結露，並可在可行時增加空氣流動。",
+      "limitations": "這是給一般民眾的說明，不能代替房屋檢查，也不能判定污漬是否為漏水，或提供醫療建議。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "order",
+      "text": "順序是溫度的順序"
+    },
+    {
+      "type": "paragraph",
+      "text": "對一包空氣而言，露點是一個溫度。比它冷的表面可以留下液體；較暖的不行。玻璃、磁磚和金屬通常比粉刷內牆散熱更快，所以牆還看起來乾的時候，它們已經有水。"
+    },
+    {
+      "type": "source_note",
+      "text": "這個定義按溫度排列表面，不是按材料迷信。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pipes",
+      "text": "管線是美國環保署點名的例子"
+    },
+    {
+      "type": "paragraph",
+      "text": "美國環保署說為冷水管加裝保溫有助於防止結露。管子冷是因為裡面的水冷。保溫沒有移除濕度。它避免房間空氣碰到低於露點的表面。"
+    },
+    {
+      "type": "source_note",
+      "text": "管線保溫是表面溫度措施，不是除濕機。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-everywhere",
+      "text": "到處都有水，表示露點高"
+    },
+    {
+      "type": "paragraph",
+      "text": "如果很多表面都濕，空氣的露點相對房間的許多地方都偏高，這就是美國環保署說的高濕情況。他們給的對應是弄乾已濕的地方，並減少淋浴、煮飯和未外排器具的水分，目標是相對濕度低於 60%。"
+    },
+    {
+      "type": "source_note",
+      "text": "大範圍結露被當成濕度問題。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "limits",
+      "text": "冷表面預設不是漏水"
+    },
+    {
+      "type": "paragraph",
+      "text": "裂縫進來的雨和管子上的露水，在照片裡可以很像。這裡的機制只解釋結露。乾季仍擴大的污漬，或有壓力的水，需要另一種解釋。"
+    },
+    {
+      "type": "table",
+      "caption": "哪個表面先濕",
+      "headers": [
+        "表面",
+        "為什麼常常先濕",
+        "保溫改變什麼"
+      ],
+      "rows": [
+        [
+          "窗玻璃",
+          "最接近室外的冷",
+          "不在美國環保署的管線建議裡"
+        ],
+        [
+          "冷水管",
+          "裡面是冷水",
+          "美國環保署說保溫有幫助"
+        ],
+        [
+          "內牆",
+          "通常較暖",
+          "只有露點很高時才濕"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "在處理整個房間之前，先找到最冷的濕表面。",
+        "依美國環保署的建議為冒汗的管子加保溫。",
+        "如果好幾個表面同時濕，就降低水分。",
+        "不要把每一滴水都叫做屋頂漏水。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "金屬感覺比實際更冷",
+      "text": "金屬很快帶走手上的熱，所以感覺更冷。結露的檢驗仍然是它的溫度是否低於露點。"
+    }
+  ],
+  "related_articles": [
+    "why-do-cold-water-pipes-sweat",
+    "why-can-windows-be-wet-when-the-room-feels-dry",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "COLD-SURFACES-FIRST",
+  "locale": "zh-TW",
+  "slug": "why-do-cold-surfaces-collect-water-first",
+  "translation_of": "COLD-SURFACES-FIRST",
+  "topic_id": "condensation"
+}

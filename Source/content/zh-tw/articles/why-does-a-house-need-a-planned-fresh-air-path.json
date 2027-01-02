@@ -1,0 +1,146 @@
+{
+  "robots": "inherit",
+  "seo_title": "房子為什麼需要規劃好的新風路徑｜住宅現象研究室",
+  "meta_description": "說明住宅為何同時需要排出水分和有意識的進氣路徑，而不是只依靠偶然的縫隙。",
+  "h1": "房子為什麼需要一條被安排好的新鮮空氣路徑？",
+  "dek": "水分和污染物要出去，室外空氣就得進來。若沒有安排路徑，空氣會從剩餘的縫進來。EPA 同時要求有新鮮空氣來源，也要求能把過多水分排出。",
+  "answer_first": "EPA 寫，房子需要新鮮空氣的來源，並能把過多水分排出。另一份指南說，機械通風用風管和風扇引入新鮮空氣，而不是依靠牆和窗的孔洞。排風若很大而沒有補氣，頁面則警告房屋可能過度減壓。",
+  "claim_ids": [
+    "PFAP-01",
+    "PFAP-02",
+    "PFAP-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "EPA-CARE-AIR",
+    "EPA-REMODEL-IAQ"
+  ],
+  "claims": [
+    {
+      "claim_id": "PFAP-01",
+      "text": "房子應有新鮮空氣來源，並能排出過多水分。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "住宅水分頁在談循環之後的句子。",
+      "limitations": "沒有規定來源的形式或流量。"
+    },
+    {
+      "claim_id": "PFAP-02",
+      "text": "機械通風以風管和風扇引入新鮮空氣，而不是依靠牆與窗的孔洞；排到室外的廚浴風扇也增加通風。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-CARE-AIR"
+      ],
+      "supports": "《Care for Your Air》對通風與機械通風的描述。",
+      "limitations": "該頁的重點包含稀釋污染物。本文不擴寫污染物清單或健康效果。"
+    },
+    {
+      "claim_id": "PFAP-03",
+      "text": "較大排風可能需要補氣，以避免過度減壓。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "廚房通風段的限制句。",
+      "limitations": "不是說所有住宅都必須加裝某一種新風設備。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "同時需要新鮮空氣來源與排出過多水分。",
+      "limitations": "原則句，無風量標準。"
+    },
+    {
+      "source_id": "EPA-CARE-AIR",
+      "title": "Care for Your Air: A Guide to Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/care-your-air-guide-indoor-air-quality",
+      "published_at": "2026-08-17",
+      "accessed_at": "2026-12-31",
+      "supports": "機械通風用風管和風扇，而不是依賴縫隙；外排的廚浴扇增加通風。",
+      "limitations": "室內空氣指南。不指定系統形式。"
+    },
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2026-12-31",
+      "supports": "較大排風需考慮補氣，以免過度減壓。",
+      "limitations": "限制句，不是設備目錄。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "把房子封得很緊，水分和氣味比較不會自己漏出去；室外空氣也不會自己從你希望的地方進來。通風是這兩句話的交集：要有出去的路，也要有被安排的進來的路。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "both-directions-are-named",
+      "text": "出去和進來都被點名"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 水分頁寫，要確定房子有新鮮空氣來源，並能排出過多水分。室內空氣指南則區分兩種進氣：可以開窗，也可以用機械通風，以風管和風扇引入新鮮空氣，而不是依靠牆和窗上的孔洞。排到室外的浴室和廚房風扇被寫成會增加通風、有助移除污染物。"
+    },
+    {
+      "type": "source_note",
+      "text": "新鮮空氣與排濕見住宅水分頁；機械通風相對縫隙的說法見室內空氣指南。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME",
+        "EPA-CARE-AIR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "unplanned-paths-are-the-leftover-cracks",
+      "text": "沒安排時，剩下的就是縫"
+    },
+    {
+      "type": "paragraph",
+      "text": "較大的排風若沒有補氣，裝修頁警告可能過度減壓。減壓時，空氣仍會進來，只是走當時最容易的縫，那些縫不一定乾燥、也不一定遠離燃燒設備。所以「有沒有新鮮空氣」和「空氣從哪裡來」是兩個問題。"
+    },
+    {
+      "type": "source_note",
+      "text": "較大排風需考慮補氣，以免過度減壓。",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "這篇不選擇通風設備",
+      "text": "三份頁面都沒有要讀者買某一型號，也沒有給住宅換氣次數。它們只說明為什麼不能把所有縫都堵上、卻沒有留下有意的進出路徑。"
+    }
+  ],
+  "related_articles": [
+    "how-is-whole-house-ventilation-different-from-a-window",
+    "why-can-a-large-exhaust-fan-depressurize-a-house",
+    "how-does-ventilation-remove-indoor-moisture"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "PLANNED-FRESH-AIR-PATH",
+  "locale": "zh-TW",
+  "slug": "why-does-a-house-need-a-planned-fresh-air-path",
+  "translation_of": "PLANNED-FRESH-AIR-PATH",
+  "topic_id": "heat-airflow"
+}

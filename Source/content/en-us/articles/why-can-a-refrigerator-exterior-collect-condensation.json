@@ -1,0 +1,219 @@
+{
+  "content_id": "whb-zh-why-can-a-refrigerator-exterior-collect-condensation",
+  "locale": "en-US",
+  "slug": "why-can-a-refrigerator-exterior-collect-condensation",
+  "translation_of": "whb-zh-why-can-a-refrigerator-exterior-collect-condensation",
+  "topic_id": "condensation",
+  "seo_title": "Why Does Condensation Form on a Refrigerator's Exterior?",
+  "meta_description": "Droplets on a refrigerator's exterior may be related to indoor humidity, surface temperature, and anti-sweat heating design. Learn about condensation conditions, common contributing factors, and what to check.",
+  "h1": "Why Does Condensation Form on a Refrigerator's Exterior?",
+  "dek": "Droplets on a refrigerator's exterior usually form when humid surrounding air contacts a colder exterior surface. Whether condensation occurs depends on whether the local surface temperature falls below the dew point of the surrounding air, as well as the model's anti-sweat design and ambient humidity.",
+  "answer_first": "First consider whether a local area of the refrigerator's exterior is colder than the surrounding air's dew point. Humid weather increases the chance of condensation. Some models use anti-sweat heaters to raise temperatures around door joints or cabinet areas, but the control method varies by model.",
+  "claim_ids": [
+    "C01-01",
+    "C01-02",
+    "C01-03",
+    "C01-04"
+  ],
+  "source_ids": [
+    "ASHRAE16",
+    "NWS_DEW",
+    "GE_FRIDGE"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01-01",
+      "text": "When a local exterior surface of the refrigerator is colder than the dew point of the indoor air in contact with it, water vapor may condense into liquid droplets.",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited source, National Weather Service, “Dew Point vs. Humidity,” explains the relationship between dew point and air moisture content and can be used to explain how ambient humidity affects condensation.",
+      "limitations": "Limitation: National Weather Service, “Dew Point vs. Humidity,” is general meteorological information and does not provide refrigerator-specific exterior surface temperatures or condensation thresholds. General guidance cannot replace measurements at a particular site."
+    },
+    {
+      "claim_id": "C01-02",
+      "text": "The more humid the indoor air or the colder a local refrigerator surface, the more likely the surface is to reach dew-point conditions. This phenomenon does not necessarily indicate a fault in the refrigeration system.",
+      "source_ids": [
+        "GE_FRIDGE",
+        "NWS_DEW"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited sources include: GE Appliances, “Refrigerator—Moisture on the Exterior,” which explains that some refrigerators have anti-sweat heaters, that an energy-saving feature may control those heaters, and that door gaskets and installation clearances should be checked; and the National Weather Service, “Dew Point vs. Humidity,” which explains the relationship between dew point and air moisture content and can help explain how ambient humidity affects condensation.",
+      "limitations": "Limitations: GE Appliances, “Refrigerator—Moisture on the Exterior,” applies to the models and features covered by GE Appliances and should not be generalized to all brands or models. The National Weather Service, “Dew Point vs. Humidity,” is general meteorological information and does not provide refrigerator-specific exterior surface temperatures or condensation thresholds. General guidance cannot replace site-specific measurements."
+    },
+    {
+      "claim_id": "C01-03",
+      "text": "Some refrigerator models have anti-sweat heaters located around the freezer compartment or between the doors. Certain energy-saving settings may turn these heaters off.",
+      "source_ids": [
+        "GE_FRIDGE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited source, GE Appliances, “Refrigerator—Moisture on the Exterior,” explains that some refrigerators have anti-sweat heaters, that an energy-saving feature may control these heaters, and that door gaskets and installation clearances should be checked.",
+      "limitations": "Limitation: GE Appliances, “Refrigerator—Moisture on the Exterior,” applies to the models and features covered by GE Appliances and should not be generalized to all brands or models. General guidance cannot replace measurements for a particular refrigerator."
+    },
+    {
+      "claim_id": "C01-04",
+      "text": "Damaged door gaskets, airflow near door joints, and installation clearances may also affect localized exterior moisture. Actual settings and inspection procedures should follow the instructions for the specific model.",
+      "source_ids": [
+        "GE_FRIDGE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited source, GE Appliances, “Refrigerator—Moisture on the Exterior,” explains that some refrigerators have anti-sweat heaters, that an energy-saving feature may control these heaters, and that door gaskets and installation clearances should be checked.",
+      "limitations": "Limitation: GE Appliances, “Refrigerator—Moisture on the Exterior,” applies to the models and features covered by GE Appliances and should not be generalized to all brands or models. General guidance cannot replace measurements for a particular refrigerator."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment: Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "Explains the dew-point conditions for surface condensation and how localized cold spots, such as window frames, affect surface temperature.",
+      "limitations": "The material focuses on building enclosures and windows and is not a test of every refrigerator model.",
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
+    },
+    {
+      "source_id": "NWS_DEW",
+      "title": "Dew Point vs. Humidity",
+      "publisher": "National Weather Service",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "supports": "Explains the relationship between dew point and air moisture content and can be used to explain how ambient humidity affects condensation.",
+      "limitations": "This is general meteorological information and does not provide refrigerator-specific exterior surface temperatures or condensation thresholds.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "GE_FRIDGE",
+      "title": "Refrigerator - Moisture on the Exterior",
+      "publisher": "GE Appliances",
+      "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17962",
+      "supports": "Explains that some refrigerators have anti-sweat heaters, that an energy-saving feature may control those heaters, and that door gaskets and installation clearances should be checked.",
+      "limitations": "The content applies to the models and features covered by GE Appliances and should not be generalized to other brands or all models.",
+      "accessed_at": "2027-01-01",
+      "source_type": "company",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-droplets-form",
+      "text": "How Do the Droplets Form?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The refrigerator interior must stay cold, and some exterior panels, door frames, or areas near door joints may also be colder than room air. When humid indoor air contacts these surfaces, if the surface temperature is below the air's dew point, the nearby air may become saturated and water vapor may turn into liquid droplets. This is the same principle that causes droplets to form on the outside of a glass of an iced drink."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW"
+      ],
+      "text": "This section, “How Do the Droplets Form?”, draws on National Weather Service material explaining the relationship between dew point and air moisture content and how ambient humidity affects condensation. The source is general meteorological information and does not provide refrigerator-specific exterior surface temperatures or condensation thresholds. Conditions must be assessed for the specific appliance and location."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-changes-the-risk",
+      "text": "What Conditions Increase the Chance of Exterior Condensation?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "High ambient humidity: During rainy seasons, in humid kitchens, or when indoor dehumidification is inadequate, the air dew point may rise.",
+        "Locally cold surfaces: Cabinet design, door-frame construction, direct air-conditioning airflow, or surrounding heat-dissipation conditions may make local surfaces more likely to fall below the dew point.",
+        "Anti-sweat settings: Some models have anti-sweat heaters or related energy-saving controls. If the heater is switched off, certain areas may be more prone to droplets."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "GE_FRIDGE"
+      ],
+      "text": "This section, “What Conditions Increase the Chance of Exterior Condensation?”, draws on National Weather Service and GE Appliances resources. The sources explain the relationship between dew point and air moisture content, how ambient humidity affects condensation, and that some refrigerators have anti-sweat heaters, energy-saving controls, and door-gasket and installation-clearance considerations. The meteorological resource does not provide refrigerator-specific surface temperatures or condensation thresholds. GE Appliances guidance applies only to the models and features it covers and should not be generalized to all brands. Conditions must be assessed for the specific appliance and location."
+    },
+    {
+      "type": "paragraph",
+      "text": "GE Appliances explains that some models have anti-sweat heaters around the freezer compartment or between refrigerator doors, and that these heaters may be controlled by an Energy Saver feature. This is a design used in some models only; it should not be assumed that every refrigerator has the same heater or control option."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "GE_FRIDGE"
+      ],
+      "text": "This section, “What Conditions Increase the Chance of Exterior Condensation?”, draws on GE Appliances guidance explaining that some refrigerators have anti-sweat heaters, that an energy-saving feature may control them, and that door gaskets and installation clearances should be checked. The guidance applies only to the models and features covered by GE Appliances and should not be generalized to all brands or models. Conditions must be assessed for the specific appliance and location."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-check",
+      "text": "What Can You Check First?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Determine whether droplets are concentrated at door joints, the frame, a side panel, or across the entire exterior. Their location may help identify whether local cold spots or anti-sweat design are involved.",
+        "Check whether the door gasket is cracked, deformed, or obstructed by food packaging, and ensure the refrigerator has the ventilation clearances required by the manufacturer.",
+        "Consult the manual for the model to see whether it has anti-sweat or energy-saving settings. Do not change unfamiliar settings without checking the manual."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "GE_FRIDGE"
+      ],
+      "text": "This section, “What Can You Check First?”, draws on GE Appliances guidance about anti-sweat heaters, energy-saving controls, door gaskets, and installation clearances. The guidance applies only to the models and features covered by GE Appliances and should not be generalized to all brands or models. Conditions must be assessed for the specific appliance and location."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do Not Diagnose a Fault from Droplets Alone",
+      "text": "If large amounts of water continue to form, the refrigerator cannot maintain temperature, the door gasket is visibly damaged, or water reaches electrical components, follow the manufacturer's guidance and contact a qualified service technician. Droplets on the exterior alone do not identify the location of a fault."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "GE_FRIDGE"
+      ],
+      "text": "This section, “What Can You Check First?”, draws on GE Appliances guidance about anti-sweat heaters, energy-saving controls, door gaskets, and installation clearances. The guidance applies only to the models and features covered by GE Appliances and should not be generalized to all brands or models. Conditions must be assessed for the specific appliance and location."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "Key Takeaway"
+    },
+    {
+      "type": "paragraph",
+      "text": "The key to exterior refrigerator condensation is not simply how cold the inside of the refrigerator is, but the relationship between local exterior surface temperature and the indoor-air dew point. Ambient humidity, surface temperature, and the model's anti-sweat design all affect the outcome."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW",
+        "GE_FRIDGE"
+      ],
+      "text": "This section, “Key Takeaway,” draws on National Weather Service and GE Appliances resources. The sources explain the relationship between dew point and air moisture content, how ambient humidity affects condensation, and that some refrigerators have anti-sweat heaters, energy-saving controls, and door-gasket and installation-clearance considerations. The meteorological resource does not provide refrigerator-specific surface temperatures or condensation thresholds. GE Appliances guidance applies only to the models and features it covers and should not be generalized to all brands. Conditions must be assessed for the specific appliance and location."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "what-is-the-relationship-between-relative-humidity-and-condensation-risk",
+    "what-happens-when-warm-moist-air-hits-a-cold-surface"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

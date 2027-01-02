@@ -1,0 +1,165 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why the Outside of a Window Gets Condensation | Why Homes Behave",
+  "meta_description": "Outdoor air leaves dew on glass that has cooled to the outdoor dew point. That water is not a rating of the window and not a reading of indoor humidity.",
+  "h1": "Why Can the Outside of a Window Get Condensation?",
+  "dek": "Dew on the outer pane is outdoor air meeting cold glass. It does not prove the glass is efficient, and it does not measure the room.",
+  "answer_first": "The National Weather Service defines dew point as the temperature air must reach before it is saturated and liquid can form. Glass can cool, overnight or in a clear sky, until its outer face is at or below the dew point of the outdoor air. Droplets on that outer face are then the same kind of event as dew on a car or on grass. The Weather Service page is about outdoor air. It does not rate windows, and water on the outside is not evidence about indoor humidity or about how “high performance” the unit is.",
+  "claim_ids": [
+    "EXT-01",
+    "EXT-02",
+    "EXT-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT"
+  ],
+  "claims": [
+    {
+      "claim_id": "EXT-01",
+      "text": "Outdoor air forms liquid on a surface cooled to the outdoor dew point.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "That is the definition of dew point.",
+      "limitations": "The page does not mention windows. Applying it to glass is the definition, not a product test."
+    },
+    {
+      "claim_id": "EXT-02",
+      "text": "Dew on the outer pane says nothing reliable about indoor humidity.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "The vapor that condensed was outdoor air, because that is the air touching the outer face.",
+      "limitations": "Wind, shade, and screens change how cold the glass gets. The page does not quantify them."
+    },
+    {
+      "claim_id": "EXT-03",
+      "text": "Exterior condensation does not prove a window is efficient.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "The source offers a temperature definition, not a glass rating.",
+      "limitations": "A high-performance window can still be cold enough for dew. The dew still does not certify it."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The National Weather Service defines dew point as the temperature to which air must be cooled, at constant pressure, to reach 100 percent relative humidity. A higher dew point means more moisture in the air. Its example contrasts 30 degrees with a 30-degree dew point (100 percent relative humidity) and 80 degrees with a 60-degree dew point (50 percent relative humidity): the warmer case feels muggier because the dew point is higher.",
+      "limitations": "The page explains outdoor comfort. The definition can be applied to indoor air, but the page is not a home inspection guide and its numbers are outdoor examples, not indoor targets."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "outdoor-dew",
+      "text": "It is dew, on glass instead of grass"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dew point is not a special window property. It is the temperature of the air. If the outdoor air must be cooled only a little, or not at all, to hit saturation, any surface that has cooled to that temperature collects liquid. A pane that radiates heat to a clear night sky can become that surface even when the afternoon was mild."
+    },
+    {
+      "type": "source_note",
+      "text": "The definition needs no indoor measurement.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "which-face",
+      "text": "The wet face tells you which air condensed"
+    },
+    {
+      "type": "paragraph",
+      "text": "Droplets on the outdoor face formed from outdoor air. Droplets on the indoor face formed from indoor air. Water trapped between panes is neither: it is inside the sealed gap, and this dew-point page does not explain a failed seal. Wiping the outside dry will not change the room’s humidity, because that water was never in the room."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-rating",
+      "text": "It does not grade the window"
+    },
+    {
+      "type": "paragraph",
+      "text": "A colder outer pane can collect more dew simply because it is colder. People sometimes treat heavy exterior condensation as proof that a window “works better.” The Weather Service page provides no such rating, no U-factor, and no comparison of glass products. Colder glass can also just be glass under a clear sky. Using exterior dew as a performance certificate invents a test the source does not contain."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "numbers",
+      "text": "Do not borrow the sample numbers"
+    },
+    {
+      "type": "paragraph",
+      "text": "The page’s example contrasts 30 degrees with a 30-degree dew point and 80 degrees with a 60-degree dew point, in Fahrenheit, to show that the warmer case can feel muggier because the dew point is higher. Those are outdoor comfort examples. They are not indoor targets, and they are not a prediction of how wet a particular window will be at dawn."
+    },
+    {
+      "type": "table",
+      "caption": "Where the water sits",
+      "headers": [
+        "Face",
+        "Air that supplied the vapor",
+        "What it says about the room"
+      ],
+      "rows": [
+        [
+          "Outside of the glass",
+          "Outdoor air at its dew point",
+          "Nothing measured"
+        ],
+        [
+          "Inside of the glass",
+          "Indoor air at its dew point",
+          "The room air was moist enough"
+        ],
+        [
+          "Between the panes",
+          "Neither room nor a dew-point lesson",
+          "A seal question this page does not answer"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Look at which face is wet before changing indoor humidity.",
+        "Do not treat exterior dew as a certificate of window performance.",
+        "Do not use the Weather Service’s sample temperatures as indoor setpoints.",
+        "Water between panes is a separate problem from dew on the outside."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Exterior dew is not an efficiency award",
+      "text": "Nothing on the Weather Service dew-point page says that outdoor condensation proves high-performance glass. A colder surface collects dew. That is the whole claim."
+    }
+  ],
+  "related_articles": [
+    "why-do-windows-get-condensation-on-the-inside",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-can-windows-be-wet-when-the-room-feels-dry"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "EXTERIOR-WINDOW-CONDENSATION",
+  "locale": "en-US",
+  "slug": "why-can-the-outside-of-a-window-get-condensation",
+  "translation_of": "EXTERIOR-WINDOW-CONDENSATION",
+  "topic_id": "condensation"
+}

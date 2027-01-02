@@ -1,0 +1,249 @@
+{
+  "content_id": "how-does-a-sump-pump-affect-basement-moisture",
+  "locale": "en-US",
+  "slug": "how-does-a-sump-pump-affect-basement-moisture",
+  "translation_of": "how-does-a-sump-pump-affect-basement-moisture",
+  "topic_id": "moisture",
+  "seo_title": "How Does a Sump Pump Affect Basement Moisture? Functions and Limitations",
+  "meta_description": "A sump pump mainly removes groundwater collected by a foundation drainage system. It does not directly remove water vapor from indoor air, and an uncovered sump pit may actually increase indoor humidity.",
+  "h1": "How Does a Sump Pump Affect Basement Moisture?",
+  "dek": "A sump pump manages groundwater; it is not an indoor dehumidifier. A sealed pit cover, a suitable discharge location, and other moisture-control measures are also important.",
+  "answer_first": "A sump pump can reduce the accumulation of liquid water around a foundation, but it cannot replace air dehumidification or address every problem involving capillary moisture, vapor diffusion, or condensation. The pit cover and discharge location also affect the outcome.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "A sump pump primarily removes groundwater collected by a foundation drainage system, reducing the chance that groundwater will accumulate around the foundation or beneath an indoor floor.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The source, Drain or Sump Pump Installed in Basements or Crawlspaces, covers the principles and practical issues relevant to this claim and supports this general explanation. The scope of support is limited to the source's actual content.",
+      "limitations": "The source does not inspect or measure the specific home discussed in this article. Actual results depend on the building, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C02",
+      "text": "A sump pump mainly handles liquid groundwater. It does not directly remove water vapor from indoor air and cannot, by itself, resolve every issue involving capillary moisture, vapor diffusion through walls, or surface condensation.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The sources, Drain or Sump Pump Installed in Basements or Crawlspaces and Moisture in basements: causes and solutions, cover the principles and practical issues relevant to this claim and support this general explanation. The scope of support is limited to the sources' actual content.",
+      "limitations": "The sources do not inspect or measure the specific home discussed in this article. Actual results depend on the building, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C03",
+      "text": "If a sump pit is left open or its cover does not seal properly, water inside the pit may evaporate into the basement and add moisture to indoor air.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The sources, Sump Pump Cover Gasket and Moisture in basements: causes and solutions, cover the principles and practical issues relevant to this claim and support this general explanation. The scope of support is limited to the sources' actual content.",
+      "limitations": "The sources do not inspect or measure the specific home discussed in this article. Actual results depend on the building, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C04",
+      "text": "Sump-pump discharge should be directed to a location that is appropriately far from the foundation and complies with local requirements. If water is discharged beside the house, it may flow back toward the foundation drainage system.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The source, Drain or Sump Pump Installed in Basements or Crawlspaces, covers the principles and practical issues relevant to this claim and supports this general explanation. The scope of support is limited to the source's actual content.",
+      "limitations": "The source does not inspect or measure the specific home discussed in this article. Actual results depend on the building, materials, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Drain or Sump Pump Installed in Basements or Crawlspaces",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/resource-guides/drain-or-sump-pump-installed-basements-or-crawlspaces",
+      "supports": "Explains that a sump pit and foundation drain collect groundwater at a low point and pump it away. It also states that the discharge should be directed to a permitted location away from the foundation.",
+      "limitations": "Specific discharge connections and disposal requirements must be confirmed under local rules and site conditions.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Sump Pump Cover Gasket",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/resource-guides/sump-pump-cover-gasket",
+      "supports": "Explains that water in an open or poorly sealed sump pit can evaporate and raise indoor relative humidity. It recommends a sealed, secured cover with a gasket.",
+      "limitations": "The material describes the risks associated with an open sump pit. The actual humidity change depends on the amount of water in the pit, airflow, and basement volume.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Moisture in basements: causes and solutions",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
+      "supports": "Explains that negative pressure in a basement can draw humid air indoors through cracks or an open sump pit, and recommends a sealed sump cover.",
+      "limitations": "The material describes common basement conditions. A change in humidity alone cannot establish that the sump pit is the only source of moisture.",
+      "source_type": "university",
+      "published_at": "",
+      "accessed_at": "2027-01-01"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A sump pit is usually located at a low point in a basement or crawl space and connected to drainage pipes around the foundation. When groundwater or water from a drainage layer flows into the pit, the pump moves it to an approved discharge location outdoors. Its main purpose is to manage liquid water, not to treat indoor air like a dehumidifier.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "The U.S. Department of Energy's Building America Solution Center explains how sump pits and foundation drainage systems collect and remove groundwater.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-it-controls",
+      "text": "Which Moisture Risks Can It Reduce?"
+    },
+    {
+      "type": "paragraph",
+      "text": "When perimeter drains direct water into a sump pit, the pump can help reduce water accumulation below the floor and remove water collected by the foundation drainage system. This may be especially important at sites with a high groundwater table or heavy drainage loads during the rainy season. However, performance still depends on whether the drain pipes are connected, whether the pump has sufficient capacity, whether the float switch operates correctly, and whether the discharge line is clear.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "The cited material supports the building-physics principles described in this section. Actual results are also affected by materials, construction, climate, and operating conditions.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-it-does-not-control",
+      "text": "It Is Not the Same as Basement Dehumidification"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even when the pump works properly, walls may still absorb water through capillary action, and water vapor may diffuse through materials. Humid indoor air can also condense on cold walls or floors. These problems involve different moisture-transport mechanisms and may require additional measures such as exterior drainage, capillary breaks, air sealing, insulation, air conditioning, or dehumidification.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "The sources explain the pump's role in managing liquid water around a foundation. University of Minnesota Extension also identifies capillary action, moisture carried by air, and vapor diffusion as separate moisture mechanisms.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sealed-sump-cover",
+      "text": "The Sump Cover Can Also Affect Indoor Humidity"
+    },
+    {
+      "type": "paragraph",
+      "text": "A sump pit may contain standing water. If the opening is exposed or the cover is loose, water can evaporate from the pit into the indoor air. Basement pressure conditions may also encourage air exchange through the opening. A sump pit should therefore generally have a properly sized, gasketed, securely fastened cover, with pipe penetrations sealed appropriately. A sealed cover can also help limit the entry of soil gases.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "PNNL explains that an open or poorly sealed sump pit can raise indoor relative humidity and recommends a sealed, secured cover.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "discharge-location",
+      "text": "Discharged Water Must Be Directed Away from the Foundation"
+    },
+    {
+      "type": "paragraph",
+      "text": "If the discharge line releases water into soil immediately beside the house, that water may seep back toward the foundation and create a recurring cycle. Depending on local requirements, the discharge should be directed to an approved stormwater system, a dry well, or another suitable location away from the foundation. Do not assume that every area permits connection to the same type of drainage system.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "PNNL notes that discharge should be directed, as locally permitted, to a stormwater system or a dry well away from the foundation to help prevent water from flowing back.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "Key Takeaways"
+    },
+    {
+      "type": "paragraph",
+      "text": "A sump pump can effectively manage groundwater entering a foundation drainage system, but it is not an all-purpose dehumidification device. The drainage path, sealed pit cover, and indoor moisture control are also important. If a basement remains damp, determine whether the issue is groundwater, evaporation from the pit, capillary action, or surface condensation."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "The cited sources support the building-physics principles described in this summary. Actual results are also affected by materials, construction, climate, and operating conditions.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-floor-feel-cold-and-damp",
+    "why-can-a-wet-basement-wall-dry-slowly",
+    "what-is-the-role-of-ventilation-in-moisture-control"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

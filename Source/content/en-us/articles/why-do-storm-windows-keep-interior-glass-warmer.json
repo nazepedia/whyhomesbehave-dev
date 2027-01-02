@@ -1,0 +1,122 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Storm Windows Keep Interior Glass Warmer | Why Homes Behave",
+  "meta_description": "Explains why EPA links storm windows and caulking around windows to warmer interior glass and less condensation on that surface.",
+  "h1": "Why Do Storm Windows Keep Interior Glass Warmer?",
+  "dek": "EPA groups storm windows and caulking together: they keep the interior glass warmer, reducing condensation there. It is a statement about surface temperature, not a product comparison.",
+  "answer_first": "Condensation forms on overly cold surfaces. EPA writes that storm windows and caulking around windows keep interior glass warmer, reducing the moisture that condenses there. It does not claim all storm windows perform alike or that condensation disappears completely.",
+  "claim_ids": [
+    "STWG-01",
+    "STWG-02",
+    "STWG-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "STWG-01",
+      "text": "Raising the temperature of cold surfaces where moisture condenses is a moisture-control strategy listed by EPA; storm windows are one example on the page.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA states that cold surface temperatures can be raised with insulation or storm windows.",
+      "limitations": "Does not compare different storm window designs and gives no temperature-rise figures."
+    },
+    {
+      "claim_id": "STWG-02",
+      "text": "Storm windows and caulking around windows keep the interior glass warmer and reduce moisture condensing there.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA states this outcome directly in its section on window moisture.",
+      "limitations": "The sentence combines storm windows and caulking without separating their contributions, and does not claim condensation stops completely."
+    },
+    {
+      "claim_id": "STWG-03",
+      "text": "Excess moisture condenses on window glass because the glass is cold.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "The same page uses this to state the direct reason moisture forms on windows.",
+      "limitations": "No specific pane of glass is measured. Indoor water vapor remains a separate factor."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "Using storm windows to raise cold surface temperatures; storm windows and caulking keeping interior glass warmer and reducing condensation; cold glass causing condensation.",
+      "limitations": "General guidance with no product tests, no degree figures, and no claim that it replaces addressing other moisture sources."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Adding another layer of glazing neither creates water nor eliminates it. EPA describes a narrower effect: keeping the interior pane of glass from getting as cold, thereby reducing how much moisture condenses on it."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "warmer-glass-is-the-claim",
+      "text": "The source talks about warmer glass, not better windows in general"
+    },
+    {
+      "type": "paragraph",
+      "text": "One control method on the moisture page is raising the temperature of cold surfaces where moisture condenses, with insulation or storm windows given as examples. Later, in the window section, it gets more specific: storm windows and caulking around windows keep interior glass warmer and reduce condensation there. Both sentences rely on surface temperature."
+    },
+    {
+      "type": "source_note",
+      "text": "That storm windows and caulking keep interior glass warmer comes from EPA’s home moisture page.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-glass-is-still-the-reason-water-appears",
+      "text": "Water still appears because the glass is cold"
+    },
+    {
+      "type": "paragraph",
+      "text": "The same page states that excess moisture condenses on window glass because the glass is cold. If a storm window helps, it is because it shifts that “cold.” If indoor moisture is high enough, even somewhat warmer glass can still sit below the dew point. The page does not state how many degrees warmer it gets and does not separate the effect of storm windows from caulking."
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "“Adding a storm window means water will never appear again.” The page says reduce, not eliminate.",
+        "“Storm windows and caulking contribute equally.” The sentence does not separate them.",
+        "“This determines whether old windows should be replaced.” Replacement is not discussed."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Interior and exterior storm windows are not automatically the same",
+      "text": "The same page separately states that storm windows mounted on the interior side work better than exterior ones. That is a further comparison, not a construction detail proven in this article."
+    }
+  ],
+  "related_articles": [
+    "why-can-an-interior-storm-window-differ-from-an-exterior-one",
+    "why-does-caulking-around-a-window-change-interior-glass-temperature",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "STORM-WINDOWS-WARMER-GLASS",
+  "locale": "en-US",
+  "slug": "why-do-storm-windows-keep-interior-glass-warmer",
+  "translation_of": "STORM-WINDOWS-WARMER-GLASS",
+  "topic_id": "condensation"
+}

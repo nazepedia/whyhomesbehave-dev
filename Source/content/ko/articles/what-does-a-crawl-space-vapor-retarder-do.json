@@ -1,0 +1,191 @@
+{
+  "robots": "inherit",
+  "seo_title": "크롤 스페이스의 방습층은 어떤 역할을 할까?｜주택 현상 연구실",
+  "meta_description": "연속된 폴리에틸렌 막은 토양에서 올라오는 수증기를 줄입니다. Building America는 비환기형 크롤 스페이스에 6 mil 막을 지정하고, 벽체 폼 시공 전 설치와 지역 규정 확인을 요구합니다.",
+  "h1": "크롤 스페이스의 방습층은 어떤 역할을 할까?",
+  "dek": "토양은 바닥 아래 공간의 공기로 수증기를 방출합니다. 밀봉된 막은 이 이동 경로를 차단하기 위한 것이지 흙을 장식하기 위한 것이 아닙니다.",
+  "answer_first": "Building America의 비환기형 크롤 스페이스 지침에서는 6 mil 폴리에틸렌 방습층으로 바닥을 덮고 벽까지 올린 다음 경질 폼을 설치합니다. 이 막은 수분과 토양 가스의 이동을 줄이기 위한 것입니다. 미국 환경보호청(EPA)의 수분 관리 지침도 기초를 수분 관리의 일부로 다룹니다. 찢어졌거나 일부만 덮은 막은 지침에 제시된 구조가 아닙니다.",
+  "claim_ids": [
+    "VAP-01",
+    "VAP-02",
+    "VAP-03"
+  ],
+  "source_ids": [
+    "BASC-CRAWL",
+    "EPA-GUIDE"
+  ],
+  "claims": [
+    {
+      "claim_id": "VAP-01",
+      "text": "비환기형 상세 구조에서는 폼을 설치하기 전에 바닥을 덮고 벽까지 올린 6 mil 폴리에틸렌을 사용합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-CRAWL"
+      ],
+      "supports": "Building America 지침에 이 시공 순서와 두께가 명시되어 있습니다.",
+      "limitations": "다른 구조 방식도 있습니다. 이 주장은 인용한 지침의 방식에만 해당합니다."
+    },
+    {
+      "claim_id": "VAP-02",
+      "text": "이 설계에서는 크롤 스페이스 천장이 단열층이 아닙니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-CRAWL"
+      ],
+      "supports": "지침은 이 방식에서 크롤 스페이스 천장에 단열재를 설치할 필요가 없다고 설명합니다.",
+      "limitations": "바닥 아래를 단열하는 환기형 크롤 스페이스는 별도의 설계입니다."
+    },
+    {
+      "claim_id": "VAP-03",
+      "text": "바닥을 덮는 것은 기초 배수를 대신할 수 없습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-GUIDE"
+      ],
+      "supports": "EPA 지침은 수분 관리 범위에 기초와 대지 배수를 모두 포함합니다.",
+      "limitations": "소개 페이지에는 집수정 설계 세부사항이 설명되어 있지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BASC-CRAWL",
+      "title": "비환기형 단열 크롤 스페이스",
+      "publisher": "미국 에너지부 Building America Solution Center",
+      "source_type": "건축 과학 지침",
+      "url": "https://basc.pnnl.gov/resource-guides/unvented-insulated-crawlspaces",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "이 지침은 벽체를 단열하는 비환기형 크롤 스페이스를 설명합니다. 이 방식은 덕트가 있는 공간의 상태를 더 안정적으로 유지하고, 습한 공기가 장선에서 결로하는 현상을 줄이며, 바닥과 배관을 추위로부터 보호하기 위한 것입니다. 경질 폼을 설치하기 전에 바닥을 덮고 벽까지 올리는 6 mil 폴리에틸렌 방습층을 요구합니다. 이 설계에서는 크롤 스페이스 천장을 단열하지 않습니다. 반드시 지역 규정을 먼저 확인해야 합니다.",
+      "limitations": "법규를 준수해야 하는 구조이며, 기존의 모든 환기형 크롤 스페이스에 그대로 적용할 수 있는 것은 아닙니다. 지하수와 지역 규정에 따라 적합하지 않을 수 있습니다."
+    },
+    {
+      "source_id": "EPA-GUIDE",
+      "title": "건물 설계·시공·유지관리 수분 제어 지침",
+      "publisher": "미국 환경보호청(EPA)",
+      "source_type": "정부 건축 지침",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "EPA는 설계자, 시공자 및 유지관리 담당자가 각 단계에서 수분을 제어할 수 있도록 이 지침을 발행했습니다. 범위에는 대지 배수, 기초, 벽체, 지붕과 천장, 급배수 설비 및 HVAC 시스템이 포함됩니다.",
+      "limitations": "전문 지침의 소개 페이지이므로 이 페이지만으로 특정 주택의 습기 원인을 판단할 수는 없습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-sheet",
+      "text": "이 막에 요구되는 역할"
+    },
+    {
+      "type": "paragraph",
+      "text": "지침은 단열재를 설치하기 전에 바닥을 덮고 벽까지 올린 6 mil 폴리에틸렌을 겹쳐 깔고 밀봉하도록 합니다. 이 막은 습한 토양과 크롤 스페이스 공기 사이에 놓이는 방습층입니다. 이 설계에서는 단열재를 크롤 스페이스 천장에 설치하지 않습니다. 방습층과 벽체 폼은 하나의 구성입니다."
+    },
+    {
+      "type": "source_note",
+      "text": "Building America는 6 mil 폴리에틸렌과 벽체 단열을 함께 규정합니다.",
+      "source_ids": [
+        "BASC-CRAWL"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-any-plastic",
+      "text": "아무 비닐이나 같은 것은 아니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "벽까지 올리지 않은 부분적인 덮개나 구멍이 많은 막은 토양 공기가 크롤 스페이스에 닿는 것을 막지 못합니다. 지침이 요구하는 것은 전체 바닥을 덮고, 벽까지 올리며, 이음부를 밀봉하는 것입니다. 작은 조각을 ‘방습층’이라고 부른다고 해서 상세도에 명시된 방습층이 되는 것은 아닙니다."
+    },
+    {
+      "type": "source_note",
+      "text": "지침에서 말하는 방습층은 연속된 막이지, 아무렇게나 깔아 둔 한 조각이 아닙니다.",
+      "source_ids": [
+        "BASC-CRAWL"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "foundation-topic",
+      "text": "더 큰 수분 관리 전략의 일부"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA의 수분 관리 지침은 실내 습도뿐 아니라 기초와 대지 배수도 다룹니다. 방습층은 집 아래에서 솟아나는 물이나 기초 쪽으로 물을 보내는 빗물받이를 해결하지 못합니다. 이러한 액체 상태의 물 문제는 폴리에틸렌 한 장으로 해결할 수 있는 범위를 벗어나지만 EPA가 지정한 관리 주제에 포함됩니다."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA는 기초와 배수를 수분 관리 범위에 포함합니다.",
+      "source_ids": [
+        "EPA-GUIDE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "code",
+      "text": "지역 규정이 우선이다"
+    },
+    {
+      "type": "paragraph",
+      "text": "Building America 지침은 단열재를 설치하기 전에 지역 관할 기관에 확인하도록 안내합니다. 방습층은 해당 구조의 일부입니다. 이 글은 환기구를 막거나 물이 고인 크롤 스페이스를 덮으라고 권하는 것이 아닙니다."
+    },
+    {
+      "type": "table",
+      "caption": "방습층과 자주 혼동되는 것",
+      "headers": [
+        "대상",
+        "인용 지침에서의 역할",
+        "대신할 수 없는 것"
+      ],
+      "rows": [
+        [
+          "밀봉된 6 mil 폴리에틸렌",
+          "비환기형 상세 구조에서 토양 수증기를 줄임",
+          "배수 시설 또는 집수정"
+        ],
+        [
+          "벽체 경질 폼",
+          "해당 구조의 단열재",
+          "바닥 덮개"
+        ],
+        [
+          "느슨하게 깔린 비닐 한 장",
+          "요구된 방습층이 아님",
+          "위 항목 어느 것도"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "가운데 통로만이 아니라 바닥 전체가 덮였는지 확인합니다.",
+        "막이 기초 받침과 벽 가장자리에서 위로 올라갔는지 확인합니다.",
+        "맨흙 위에 폼을 붙였다고 방습층이라고 부르지 않습니다.",
+        "환기형 크롤 스페이스를 개조하기 전에 지역 규정을 확인합니다."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "고인 물은 수증기 문제가 아니다",
+      "text": "물웅덩이 위에 방습층을 띄우는 것은 물웅덩이를 감출 뿐입니다. 액체 상태의 물에는 배수가 필요합니다. 이 막은 침수되지 않은 토양에서 올라오는 수증기를 대상으로 합니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-crawl-space-make-a-house-damp",
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "CRAWL-VAPOR-RETARDER",
+  "locale": "ko",
+  "slug": "what-does-a-crawl-space-vapor-retarder-do",
+  "translation_of": "CRAWL-VAPOR-RETARDER",
+  "topic_id": "moisture"
+}

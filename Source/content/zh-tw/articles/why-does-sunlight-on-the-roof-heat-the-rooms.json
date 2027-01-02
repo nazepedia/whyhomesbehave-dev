@@ -1,0 +1,203 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼照在屋頂上的陽光會加熱房間？｜住宅現象研究室",
+  "meta_description": "屋頂吸收陽光並加熱建築。閣樓空氣變成過熱。當那些熱穿過隔熱缺口、漏氣或裸露的樑時，房間就感覺到了。",
+  "h1": "為什麼屋頂上的陽光會把房間加熱？",
+  "dek": "太陽並沒有照進臥室。它加熱屋頂，屋頂加熱閣樓，天花是熱必須穿越的最後一面。",
+  "answer_first": "ENERGY STAR 說屋頂吸收陽光，並加熱建築和周圍空氣。夏天這會表現為過熱的閣樓空氣，天花隔熱本來要抵抗它，通風則把熱空氣送出。Building America 指南說，當氣密層不連續或沒有貼著隔熱，以及樑裸露成為熱橋時，這道阻力就在那些地方打開。陽光經由這條鏈加熱房間。涼爽屋頂用反射陽光和散發熱來縮短第一步。沒有頁面說明房間會上升幾度。",
+  "claim_ids": [
+    "SUN-01",
+    "SUN-02",
+    "SUN-03"
+  ],
+  "source_ids": [
+    "ESTAR-COOLROOF",
+    "ESTAR-ATTIC",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "SUN-01",
+      "text": "屋頂吸收陽光並加熱建築。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-COOLROOF"
+      ],
+      "supports": "ENERGY STAR 這樣寫，並把反射率和發射率描述為涼爽屋頂減少這件事的方式。",
+      "limitations": "沒有給出溫升，也沒有節能百分比。"
+    },
+    {
+      "claim_id": "SUN-02",
+      "text": "天花隔熱在熱進入房間的路上抵抗的，是過熱的閣樓空氣。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR 把那個角色分配給隔熱，把送出熱空氣的角色分配給通風。",
+      "limitations": "抵抗不是零熱流。"
+    },
+    {
+      "claim_id": "SUN-03",
+      "text": "天花漏氣和露出的樑是繞過隔熱的路徑。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "指南要求與隔熱貼合的連續氣密層，並把露出的樑稱為熱橋。",
+      "limitations": "它沒有測量一個晴天下午裡每條路徑解釋了多少。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-COOLROOF",
+      "title": "Cool Roofs",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/products/cool-roofs",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR 說明屋頂會吸收陽光，並加熱建築與周圍空氣。涼爽屋頂因太陽反射率高而反射陽光，並因熱發射率高而把吸收的熱散出去。",
+      "limitations": "該頁說明的是產品特性，沒有給出每種氣候或每種屋頂都適用的節能百分比。反射表面也不能取代隔熱或氣密。"
+    },
+    {
+      "source_id": "ESTAR-ATTIC",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR 說明：冬季讓室外空氣流過通風閣樓，有助於讓閣樓保持較冷，降低冰壩的可能；隔熱與氣密則擋住樓下的熱與潮濕空氣。夏季時，通風良好的閣樓可把過熱空氣送出並帶走水氣，隔熱則減慢熱傳入室內。 soffit 通風口不應用隔熱材蓋住。若進氣口被堵住，且閣樓與室內沒有做好氣密，閣樓風扇可能把已調節的空氣抽上去，讓冷氣更費力。",
+      "limitations": "這描述的是常見的通風閣樓。不通風或納入空調範圍的閣樓是另一種構造，不應直接套用通風閣樓的做法。"
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "Building America Solution Center 說明通風閣樓的天花氣密層應連續，並與隔熱材完整貼合。開口如檢修口、風扇、嵌燈、電箱與管道應密封。通風的椽間要裝擋板以保留通風通道。棉胎沒有鋪滿、露出樑木，是熱橋的一個例子。牛皮紙等容易撕裂的材料不應被當成氣密層。",
+      "limitations": "需要的隔熱程度隨氣候與採用的法規而不同。這份指南沒有給所有住宅一個統一的 R 值，談的是通風閣樓天花，而不是屋頂板內側隔熱。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "first-step",
+      "text": "陽光在屋頂裡變成熱"
+    },
+    {
+      "type": "paragraph",
+      "text": "涼爽屋頂頁面對普通屋頂說得很直接：它吸收陽光並加熱建築。顏色和表面決定有多少被反射。高太陽反射率和高熱發射率，是讓涼爽屋頂少吸收、多散發的特性。在表面做到那件事之前，太陽的能量在屋面裡，並朝閣樓傳導。"
+    },
+    {
+      "type": "source_note",
+      "text": "被加熱的是建築，不只是室外空氣。",
+      "source_ids": [
+        "ESTAR-COOLROOF"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "attic-air",
+      "text": "閣樓是這條鏈的中段"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR 說夏天會讓通風閣樓充滿過熱空氣。自然氣流應該把那些空氣送出，這就是屋簷進氣口必須保持打開的原因。天花上的隔熱抵抗剩下的熱進入室內。薄天花或有缺口的天花下面的房間，離那些熱空氣只有一條短路徑。連續隔熱天花下面的房間仍然會感覺到一些傳遞；抵抗並沒有被寫成零。"
+    },
+    {
+      "type": "source_note",
+      "text": "通風移除閣樓空氣。隔熱抵抗剩下的。",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "last-plane",
+      "text": "缺口和樑完成這趟旅程"
+    },
+    {
+      "type": "paragraph",
+      "text": "天花指南說氣密層必須連續並與隔熱完整貼合。燈具、風扇、檢修口和管道的洞讓閣樓空氣和房間空氣交換位置，這比傳導穿過棉胎更快。棉胎露出的樑是熱橋：實木在天花上重複，閣樓熱的時候每一根都是一條較暖的線。陽光的熱會使用其中任何開著的路徑。"
+    },
+    {
+      "type": "source_note",
+      "text": "漏氣不是橋，橋也不是漏氣。兩者都在移動熱。",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "no-degrees",
+      "text": "沒有頁面給房間一個度數"
+    },
+    {
+      "type": "paragraph",
+      "text": "這裡引用的內容都沒有說朝南的屋頂到中午會加幾度，或反射屋瓦會省下某個百分比。主張是這條鏈：吸收、閣樓空氣，然後天花的弱點。如果樓上只在太陽照到屋頂時變熱，要檢驗的是這條鏈，而不是為了配合感覺去發明一個爐子故障。"
+    },
+    {
+      "type": "table",
+      "caption": "從陽光到一間暖的房間",
+      "headers": [
+        "步驟",
+        "發生什麼",
+        "哪一頁"
+      ],
+      "rows": [
+        [
+          "屋頂",
+          "陽光被吸收並加熱建築",
+          "涼爽屋頂"
+        ],
+        [
+          "閣樓",
+          "空氣變成過熱；通風口應把它送出",
+          "閣樓通風"
+        ],
+        [
+          "天花",
+          "隔熱抵抗；漏氣和裸樑繞過它",
+          "氣密指南"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "從屋頂表面跟著熱走，而不是從恆溫器倒推。",
+        "保持屋簷進氣口打開，讓過熱的閣樓空氣可以離開。",
+        "密封天花漏氣，不要把樑留成裸露的橋。",
+        "不要引用這些頁面沒有給的溫升或節能百分比。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "太陽在隔熱的外面",
+      "text": "天花讓閣樓熱通過時，房間才變熱。室內風扇攪動的是結果。它不會改變屋頂的吸收。"
+    }
+  ],
+  "related_articles": [
+    "how-does-a-cool-roof-change-attic-heat",
+    "why-does-heat-move-through-an-attic-floor",
+    "why-is-the-upstairs-hotter-than-downstairs"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "SUNLIGHT-ROOF-HEAT",
+  "locale": "zh-TW",
+  "slug": "why-does-sunlight-on-the-roof-heat-the-rooms",
+  "translation_of": "SUNLIGHT-ROOF-HEAT",
+  "topic_id": "heat-airflow"
+}

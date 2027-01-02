@@ -1,0 +1,190 @@
+{
+  "content_id": "how-does-exterior-shading-affect-indoor-heat",
+  "locale": "en-US",
+  "slug": "how-does-exterior-shading-affect-indoor-heat",
+  "translation_of": "how-does-exterior-shading-affect-indoor-heat",
+  "topic_id": "heat-airflow",
+  "seo_title": "How Does Exterior Shading Reduce Indoor Heat? Solar Gain and SHGC",
+  "meta_description": "Exterior shading intercepts some solar energy before it passes through the glass. Learn how SHGC, window orientation, season, and shading design affect indoor heat gain.",
+  "h1": "How Does Exterior Shading Affect Indoor Heat?",
+  "dek": "Exterior shading can block some solar energy before it enters through the glass, but its effectiveness depends on window orientation, solar angle, and glazing performance.",
+  "answer_first": "Exterior overhangs, screens, and other outdoor shading devices can intercept some solar energy before it passes through a window, reducing solar heat gain indoors. Their effectiveness depends on window orientation, solar angle, shading geometry, the glass's SHGC, and the season. The same design is not necessarily suitable for every home.",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "Exterior shading can intercept some solar radiation before it passes through a window, thereby reducing unwanted solar heat gain through the glazing.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The source, Purchasing Energy-Efficient Residential Windows, Doors, and Skylights, covers the principles and practical topics relevant to this claim and supports this general explanation. The scope of support is limited to the source's actual content.",
+      "limitations": "The source does not inspect or measure the specific home discussed in this article. Actual results depend on the building, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "CL02",
+      "text": "The solar heat gain coefficient (SHGC) describes a window's ability to admit solar heat. A lower SHGC generally means that less solar heat passes through the window.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The source, Purchasing Energy-Efficient Residential Windows, Doors, and Skylights, covers the principles and practical topics relevant to this claim and supports this general explanation. The scope of support is limited to the source's actual content.",
+      "limitations": "The source does not inspect or measure the specific home discussed in this article. Actual results depend on the building, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "CL03",
+      "text": "Shading effectiveness depends on window orientation, solar altitude, shading-device geometry, season, and climate.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The sources, Purchasing Energy-Efficient Residential Windows, Doors, and Skylights and Home Cooling, cover the principles and practical topics relevant to this claim and support this general explanation. The scope of support is limited to the sources' actual content.",
+      "limitations": "The sources do not inspect or measure the specific home discussed in this article. Actual results depend on the building, materials, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Purchasing Energy-Efficient Residential Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
+      "source_type": "專業技術資料",
+      "supports": "Explains that the solar heat gain coefficient (SHGC) represents the fraction of solar heat admitted through a window, and that exterior overhangs and screens can reduce unwanted solar heat gain.",
+      "limitations": "The page mainly explains window-selection metrics and does not provide a fixed energy-saving percentage for every shading device and orientation.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Home Cooling",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/home-cooling",
+      "source_type": "專業技術資料",
+      "supports": "Explains that shading, ventilation, insulation, and efficient windows can work together to reduce residential cooling demand.",
+      "limitations": "This is an overview of whole-home cooling strategies. Specific results depend on climate, building orientation, and equipment.",
+      "published_at": "",
+      "accessed_at": "2027-01-01"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A room becoming hot in summer is not always caused only by outdoor heat passing through the walls. Sunlight passing through windows can also be absorbed by floors, furniture, and walls, which then gradually release that energy indoors. The main purpose of exterior shading is to block some solar energy before it passes through the glass, reducing indoor solar heat gain."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The U.S. Department of Energy's window guide explains SHGC and the effect of exterior shading on solar heat gain. Its home-cooling guidance also identifies shading as part of an overall strategy."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "solar-heat-gain-through-windows",
+      "text": "How Does Solar Heat Enter Through Windows?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Windows transmit daylight, but they also allow some solar radiant energy to enter the home. The U.S. Department of Energy uses the solar heat gain coefficient (SHGC) to describe a window's ability to admit solar heat. With other conditions being similar, a lower SHGC generally means less solar heat gain. The glass composition, coatings, frame, and shading method all affect overall performance."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "The U.S. Department of Energy's window-selection resource provides the definition of SHGC and guidance on how to interpret the metric."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-exterior-shading-helps",
+      "text": "How Is Exterior Shading Different from Interior Curtains?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Exterior overhangs, outdoor screens, and other external shading devices can intercept some solar energy before it passes through the glass. Interior curtains or blinds act after solar energy has already entered through the window, by blocking light or changing indoor radiant and convective heat exchange. Both approaches may help, but exterior shading generally acts more directly to reduce solar heat gain through the window."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "The U.S. Department of Energy specifically lists exterior overhangs and screens as methods for reducing unwanted solar heat gain."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "orientation-and-season",
+      "text": "Why Do Window Orientation and Season Matter?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The sun's altitude and direction in the sky change with the time of day, season, and geographic location. A horizontal overhang may block high-angle sunlight more effectively, while low-angle sunlight can enter from the sides. East- and west-facing windows may therefore need different shading from south-facing windows. Shading can also block solar heat that might otherwise be useful in winter, so a design should consider both summer overheating and winter solar access."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "U.S. Department of Energy resources support the discussion of window heat gain, shading, and whole-home cooling strategies. The geometric explanation of orientation and seasonal solar angles is a general physical principle and is not quantified in the cited resources."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "other-factors",
+      "text": "Shading Is Not the Only Way to Control Indoor Heat"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The window's SHGC, glazing area, and air-leakage performance.",
+        "The insulation performance of the roof and exterior walls.",
+        "Heat generated by indoor lighting, cooking, and appliances.",
+        "Ventilation timing and outdoor temperature, humidity, and air quality.",
+        "Whether the shading device actually covers the glass area exposed to direct sunlight."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The U.S. Department of Energy's home-cooling guidance treats shading, insulation, windows, and ventilation as parts of an overall strategy. The relative contribution of each measure requires an assessment of the building."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "The Goal Is to Control Solar Gain, Not to Eliminate All Daylight",
+      "text": "A shading design involves trade-offs among reducing solar heat gain, preserving daylight and views, allowing useful winter sun, and maintaining the desired appearance. The same shading dimensions should not be applied automatically to windows with different orientations or in different climates."
+    },
+    {
+      "type": "paragraph",
+      "text": "Exterior shading reduces the heat load during sunny periods by limiting the amount of solar energy entering through a window. Its benefits depend on window orientation, solar angle, shading geometry, glazing performance, and local climate, so it should be considered alongside insulation, ventilation, and other cooling strategies."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "This article does not provide a fixed energy-saving percentage. The sources do not support one universal value across homes and climates."
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

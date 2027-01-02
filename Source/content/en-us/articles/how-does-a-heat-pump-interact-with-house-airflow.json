@@ -1,0 +1,217 @@
+{
+  "content_id": "how-does-a-heat-pump-interact-with-house-airflow",
+  "locale": "en-US",
+  "slug": "how-does-a-heat-pump-interact-with-house-airflow",
+  "translation_of": "how-does-a-heat-pump-interact-with-house-airflow",
+  "topic_id": "heat-airflow",
+  "seo_title": "How Does a Heat Pump Interact with Home Airflow? Ducted and Ductless Systems",
+  "meta_description": "A heat pump moves heat, while ducts or indoor units distribute heating and cooling to occupied spaces. Learn how airflow paths differ between the two system types and what affects comfort.",
+  "h1": "How Does a Heat Pump Interact with Home Airflow?",
+  "dek": "A heat pump transfers heat, while ducts, return-air paths, and indoor-unit locations affect how that heat is distributed among rooms.",
+  "answer_first": "A heat pump uses a refrigerant cycle to move heat between the outdoors and indoors. The home's air-distribution system then delivers that heating or cooling to rooms. Ducted models use ducts and return-air paths to distribute air, while ductless models use indoor units to condition their own service areas. The airflow arrangement therefore affects how evenly temperatures are maintained throughout the home.",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "A heat pump moves heat through a refrigerant cycle. In winter, it can transfer heat from outdoors to indoors; in summer, it moves indoor heat outdoors.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The source, Pump Up Your Savings with Heat Pumps, covers the principle or practical topic relevant to this claim and can support this general explanation. The scope of support is limited to the source's actual content.",
+      "limitations": "The source does not inspect or measure the specific home discussed in this article. Actual results depend on the building, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "CL02",
+      "text": "A ducted heat pump delivers conditioned air through ducts, while a ductless heat pump uses indoor units to condition their respective service areas directly.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The sources, Pump Up Your Savings with Heat Pumps and Consumer Central Air Conditioners and Heat Pumps, cover the principles or practical topics relevant to this claim and can support this general explanation. The scope of support is limited to the sources' actual content.",
+      "limitations": "The sources do not inspect or measure the specific home discussed in this article. Actual results depend on the building, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "CL03",
+      "text": "Supply and return-air paths, filter condition, and airflow volume affect how a heat pump distributes heating and cooling throughout indoor spaces.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The sources, Consumer Central Air Conditioners and Heat Pumps and 5 Tips to Help You Save on Energy Bills this Winter, cover the principles or practical topics relevant to this claim and can support this general explanation. The scope of support is limited to the sources' actual content.",
+      "limitations": "The sources do not inspect or measure the specific home discussed in this article. Actual results depend on the building, materials, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Pump Up Your Savings with Heat Pumps",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/articles/pump-your-savings-heat-pumps",
+      "source_type": "專業技術資料",
+      "supports": "Explains that heat pumps move heat into or out of a home depending on the season and identifies air-source heat pumps and ductless mini-splits as common types.",
+      "limitations": "This is a general introduction and does not cover the airflow, installation, and control details of every model.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Consumer Central Air Conditioners and Heat Pumps",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/buildings/consumer-central-air-conditioners-and-heat-pumps",
+      "source_type": "政府機關網頁",
+      "supports": "Explains that residential central air conditioners and heat pumps can use ducted or ductless configurations. Some split mini-split and multi-split systems do not use conventional ducts to distribute air to multiple rooms.",
+      "limitations": "The page primarily introduces residential central air conditioner and heat-pump product categories. It does not determine the supply and return airflow, duct layout, or installation quality of an individual home.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "5 Tips to Help You Save on Energy Bills this Winter",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/articles/5-tips-help-you-save-energy-bills-winter",
+      "source_type": "專業技術資料",
+      "supports": "Explains that a dirty filter can reduce airflow and increase the system's operating burden.",
+      "limitations": "The article is not a complete heat-pump maintenance manual. Filter maintenance should follow the equipment manufacturer's instructions.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A heat pump moves heat from one place to another, but how that heat is distributed after it reaches the home also depends on the air-distribution system. Some heat pumps connect to ducts, with a blower sending conditioned air to multiple rooms. Others use ductless indoor units that directly condition the areas they serve."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "U.S. Department of Energy resources explain the seasonal transfer of heat by heat pumps and the basic differences between ducted and ductless systems."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "heat-pump-moves-heat",
+      "text": "How Does a Heat Pump Move Heat?"
+    },
+    {
+      "type": "paragraph",
+      "text": "An air-source heat pump uses a refrigerant cycle to transfer heat between outdoor and indoor heat exchangers. During heating, the system absorbs heat from the outdoor environment and releases it indoors. During cooling, the process runs in reverse and carries indoor heat outdoors. Unlike a conventional electric resistance heater, its main function is to move heat rather than convert all of its electrical input directly into indoor heat."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "U.S. Department of Energy resources describe the principle of transferring heat through a refrigerant cycle in a heat pump."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ducted-and-ductless-airflow",
+      "text": "How Do Ducted and Ductless Systems Distribute Indoor Air?"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "System type",
+        "How indoor air moves",
+        "Factors that may affect temperature distribution"
+      ],
+      "rows": [
+        [
+          "Ducted heat pump",
+          "An indoor air handler sends conditioned air through supply ducts, and air returns to the equipment through a return-air path.",
+          "Duct layout, air leakage, airflow balance, filters, and the heating or cooling load in each room."
+        ],
+        [
+          "Ductless split heat pump",
+          "An indoor unit draws in room air, exchanges heat, and sends the air back into the area it serves.",
+          "Indoor-unit location, supply-air direction, furniture obstructions, whether doors are open, and how well different areas connect."
+        ]
+      ],
+      "caption": "Comparison of indoor air circulation in ducted and ductless heat-pump systems"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The table summarizes the ducted and ductless distribution approaches described in U.S. Department of Energy resources. Specific equipment designs may differ."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airflow-affects-comfort",
+      "text": "Why Can Some Rooms Feel Too Cold or Too Warm While the Heat Pump Is Running?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Heating or cooling produced by a heat pump is not automatically distributed evenly to every corner of a home. Long ducts, poorly balanced branch ducts, obstructed return-air paths, doors that remain closed, or an indoor unit whose airflow cannot reach an adjacent area may all contribute to room-to-room differences. In a ductless system, a single indoor unit generally does not distribute air automatically to every room in the home in the same way as a central duct system."
+    },
+    {
+      "type": "paragraph",
+      "text": "Filters are also part of the airflow path. The U.S. Department of Energy notes that a dirty filter can reduce airflow and make the system work harder. Keeping filters clean and maintaining the equipment according to the manufacturer's instructions can therefore help avoid one common airflow restriction."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "The principles of ducted and ductless zoning are based on U.S. Department of Energy educational resources. The relationship between filters and airflow is based on the Department's maintenance guidance."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-homeowners-can-observe",
+      "text": "What Can Homeowners Look For?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Check that indoor-unit inlets and outlets, as well as duct supply and return grilles, are not blocked by curtains or furniture.",
+        "Observe whether room temperatures change when doors or windows are opened or closed, when sunlight changes, or at different times of day.",
+        "Check filters according to the equipment instructions. Do not modify ducts or close vents that the system requires to remain open.",
+        "If the system has unusual noise, icing, frequent shutdowns, or a persistent inability to reach its settings, have it inspected by a qualified technician."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do Not Rely on a Higher Setpoint to Compensate for an Airflow Problem",
+      "text": "Raising the thermostat setting does not necessarily deliver more airflow to a distant room. It may instead overheat other areas or increase energy use. First understand the system type and the path that air follows through the home."
+    },
+    {
+      "type": "paragraph",
+      "text": "A heat pump and a home's airflow system are two connected parts of the same process. The heat pump determines how heat is transferred, while the ducts, indoor-unit locations, and return-air paths affect how that heat reaches the places where people spend time."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "This article explains system principles and general observations; it does not replace equipment specifications or an on-site diagnosis."
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

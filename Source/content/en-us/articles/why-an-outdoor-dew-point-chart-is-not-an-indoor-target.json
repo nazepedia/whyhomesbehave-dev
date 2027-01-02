@@ -1,0 +1,143 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Outdoor Dew Point Charts Aren’t Indoor Targets | Why Homes Behave",
+  "meta_description": "Distinguishes the NWS summer outdoor dew point comfort bands from EPA’s indoor humidity limits that drop with outdoor temperature. They are not interchangeable.",
+  "h1": "Why Is an Outdoor Dew Point Chart Not an Indoor Target?",
+  "dek": "The National Weather Service uses dew point to describe how muggy summer air feels outdoors. EPA publishes a different table of indoor relative humidity limits that fall as outdoor temperatures drop. The two tables answer different questions.",
+  "answer_first": "The NWS dew point bands (roughly 55°F and below feeling dry, 55 to 65 becoming sticky, and 65 or higher feeling oppressive) explicitly describe outdoor comfort during summer months — not indoor setpoints. EPA’s home moisture page uses a separate relative humidity ceiling that drops in colder weather to limit condensation on cold surfaces, not to rate summer mugginess.",
+  "claim_ids": [
+    "ODNI-01",
+    "ODNI-02"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT-RH",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "ODNI-01",
+      "text": "The National Weather Service’s dew point comfort bands apply to general outdoor comfort during summer months: about 55 or below feels dry, 55 to 65 starts to feel sticky, and 65 or above holds abundant moisture and feels oppressive.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT-RH"
+      ],
+      "supports": "The page titles this section general comfort levels expected during summer months and advises checking dew point rather than relative humidity to gauge how dry or muggy it will feel outdoors.",
+      "limitations": "The page does not print °F next to every band number, though the U.S. weather context clearly uses Fahrenheit. This article does not convert these bands into indoor targets or present them as building standards."
+    },
+    {
+      "claim_id": "ODNI-02",
+      "text": "The table on EPA’s home moisture page is a different kind of limit: colder outdoor temperatures correspond to lower listed indoor relative humidity ceilings, tied to condensation on cold glass.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "The table drops from 35% at 20°F to 15% at -20°F, and the text attributes window condensation to cold glass.",
+      "limitations": "The table’s source attribution is not completely consistent between the body text and credit line. It is not a dew point comfort chart."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT-RH",
+      "title": "Dew Point vs Humidity",
+      "publisher": "National Weather Service",
+      "source_type": "Government weather explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Summer outdoor dew point comfort bands and why dew point reflects outdoor mugginess better than relative humidity.",
+      "limitations": "Explicitly labeled for outdoors and summer months. Not an indoor humidity standard and does not account for window thermal performance."
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "A separate table of indoor relative humidity limits that drop with outdoor temperature, tied to cold glass.",
+      "limitations": "Not a weather comfort chart. Attribution wording is inconsistent, so it cannot be treated as a mandatory setpoint."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A higher dew point means more water vapor in the air — that physics holds indoors and out. However, the three comfort lines at the bottom of the NWS webpage describe standing outside in summer, not where a living-room hygrometer should sit."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "read-the-heading-above-the-numbers",
+      "text": "The heading already limits the season and place"
+    },
+    {
+      "type": "paragraph",
+      "text": "The page says to look at dew point rather than relative humidity to judge how dry or muggy it feels outdoors. Its subheading specifies general comfort during summer months: dew points at or below 55 feel dry and comfortable; 55 to 65 become sticky with oppressive evenings; 65 or higher hold a lot of moisture and feel oppressive. Earlier examples are outdoor too: 30°F with a 30°F dew point gives 100% relative humidity, while 80°F with a 60°F dew point gives 50% — and the latter feels more humid because its dew point is higher. All of those compare outdoor comfort."
+    },
+    {
+      "type": "source_note",
+      "text": "The bands and the instruction to judge outdoor mugginess by dew point come from the National Weather Service explainer.",
+      "source_ids": [
+        "NWS-DEWPOINT-RH"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-house-page-uses-a-different-table",
+      "text": "The home moisture table manages cold surfaces"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA’s table does not list dew points; it lists relative humidity limits that drop with outdoor temperature, falling to 15% at -20°F. Its concern is cold glass collecting condensation — and potentially damaging walls over long periods. Using the NWS “oppressive above 65” outdoor line to dial a winter humidifier swaps one question for another."
+    },
+    {
+      "type": "table",
+      "caption": "Each table handles a separate job.",
+      "headers": [
+        "Table",
+        "Question it answers",
+        "What it is not"
+      ],
+      "rows": [
+        [
+          "NWS summer dew point bands",
+          "Whether outdoor summer air feels muggy.",
+          "An indoor humidifier setting or condensation threshold."
+        ],
+        [
+          "EPA indoor RH limits by outdoor temp",
+          "How much indoor RH cold surfaces can tolerate in cold weather.",
+          "A summer dew point comfort rating."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "A separate indoor relative humidity table tied to outdoor temperatures focuses on cold glass.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Keep the definition; leave the bands outdoors",
+      "text": "Both pages agree that a higher dew point means more moisture in the air. The conflict only happens when outdoor summer comfort ranges are treated as year-round indoor targets."
+    }
+  ],
+  "related_articles": [
+    "what-does-indoor-air-reaching-its-dew-point-mean",
+    "why-can-the-same-humidity-number-feel-different",
+    "why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "OUTDOOR-DEWPOINT-NOT-INDOOR",
+  "locale": "en-US",
+  "slug": "why-an-outdoor-dew-point-chart-is-not-an-indoor-target",
+  "translation_of": "OUTDOOR-DEWPOINT-NOT-INDOOR",
+  "topic_id": "moisture"
+}

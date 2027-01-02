@@ -1,0 +1,185 @@
+{
+  "robots": "inherit",
+  "seo_title": "涼爽屋頂如何改變閣樓的熱？｜住宅現象研究室",
+  "meta_description": "涼爽屋頂反射陽光並散發熱，所以屋頂吸收得較少。它不能取代抵抗熱進入房間的隔熱。",
+  "h1": "涼爽屋頂如何改變閣樓裡的熱？",
+  "dek": "吸收較少陽光，代表送進屋面的熱較少。閣樓仍然可能很熱，天花仍然需要自己的層。",
+  "answer_first": "ENERGY STAR 說普通屋頂吸收陽光，並加熱建築和周圍的空氣。涼爽屋頂有高太陽反射率，所以反射更多陽光，也有高熱發射率，所以把吸收的熱更多地散出去。閣樓頁面另外說，夏天的閣樓空氣會變成過熱，隔熱抵抗它傳入室內，通風則把熱空氣送出。反射屋頂改變的是屋頂吸收多少熱。它沒有被描述成那層隔熱的替代品，也沒有寫出節能百分比。",
+  "claim_ids": [
+    "CLF-01",
+    "CLF-02",
+    "CLF-03"
+  ],
+  "source_ids": [
+    "ESTAR-COOLROOF",
+    "ESTAR-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLF-01",
+      "text": "涼爽屋頂比普通的吸收型屋頂反射更多陽光，並散發更多已吸收的熱。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-COOLROOF"
+      ],
+      "supports": "ENERGY STAR 點名了高反射率和高發射率。",
+      "limitations": "該頁沒有公布節能百分比。"
+    },
+    {
+      "claim_id": "CLF-02",
+      "text": "通風閣樓仍然依靠通風和天花隔熱來處理熱。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR 把這些角色和屋頂表面分開分配。",
+      "limitations": "閣樓頁面沒有評論屋面產品。"
+    },
+    {
+      "claim_id": "CLF-03",
+      "text": "涼爽屋頂減少進入閣樓的熱；它不取代天花隔熱。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ESTAR-COOLROOF",
+        "ESTAR-ATTIC"
+      ],
+      "supports": "一個頁面降低吸收；另一個仍然要求隔熱來抵抗熱進入房間。",
+      "limitations": "閣樓空氣溫度改變多少並沒有寫出。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-COOLROOF",
+      "title": "Cool Roofs",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/products/cool-roofs",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR 說明屋頂會吸收陽光，並加熱建築與周圍空氣。涼爽屋頂因太陽反射率高而反射陽光，並因熱發射率高而把吸收的熱散出去。",
+      "limitations": "該頁說明的是產品特性，沒有給出每種氣候或每種屋頂都適用的節能百分比。反射表面也不能取代隔熱或氣密。"
+    },
+    {
+      "source_id": "ESTAR-ATTIC",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR 說明：冬季讓室外空氣流過通風閣樓，有助於讓閣樓保持較冷，降低冰壩的可能；隔熱與氣密則擋住樓下的熱與潮濕空氣。夏季時，通風良好的閣樓可把過熱空氣送出並帶走水氣，隔熱則減慢熱傳入室內。 soffit 通風口不應用隔熱材蓋住。若進氣口被堵住，且閣樓與室內沒有做好氣密，閣樓風扇可能把已調節的空氣抽上去，讓冷氣更費力。",
+      "limitations": "這描述的是常見的通風閣樓。不通風或納入空調範圍的閣樓是另一種構造，不應直接套用通風閣樓的做法。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "absorb",
+      "text": "預設的屋頂是一個吸收體"
+    },
+    {
+      "type": "paragraph",
+      "text": "涼爽屋頂頁面從普通情況開始：屋頂吸收陽光，那些熱進入建築和周圍空氣。閣樓空氣在那片屋頂的室內側。任何減少吸收的東西，都減少了可供閣樓使用的熱。該頁談的是表面特性，不是某一種氣候裡的某一個夏日下午。"
+    },
+    {
+      "type": "source_note",
+      "text": "反射率和發射率是被點名的兩個特性。",
+      "source_ids": [
+        "ESTAR-COOLROOF"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-properties",
+      "text": "先反射，再發射"
+    },
+    {
+      "type": "paragraph",
+      "text": "高太陽反射率代表更多太陽能量根本沒有進入屋頂。高熱發射率代表已經進入的熱更容易被散發，而不是被留住。ENERGY STAR 把這兩點當成涼爽屋頂比傳統表面更涼的原因。它沒有把它們換算成能源帳單上的百分比。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "attic-still",
+      "text": "閣樓頁面仍然適用"
+    },
+    {
+      "type": "paragraph",
+      "text": "即使是較涼的屋頂板，下面仍是 ENERGY STAR 所說、夏天會留住過熱空氣、並需要氣流把它送走的通風閣樓。天花上的隔熱仍然抵抗剩下的熱。氣密仍然擋住房間空氣把熱和水分往上帶。涼爽屋頂不會關上屋簷進氣口、密封檢修口，或填滿樑間。"
+    },
+    {
+      "type": "source_note",
+      "text": "通風和隔熱回答的是閣樓空氣。屋頂回答的是陽光。",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "together",
+      "text": "把它們當層，而不是對手"
+    },
+    {
+      "type": "paragraph",
+      "text": "把兩個頁面一起讀：屋頂可以少吸收陽光，天花仍然可以抵抗穿過來的熱。因為屋瓦會反射就省略隔熱，是發明了涼爽屋頂頁面沒有提供的交換。因為閣樓有隔熱就省略反射表面，也是這些頁面沒有要求的選擇。它們只是描述熱這趟旅程的不同部分。"
+    },
+    {
+      "type": "table",
+      "caption": "涼爽屋頂改變了什麼",
+      "headers": [
+        "層",
+        "改變",
+        "沒有動到"
+      ],
+      "rows": [
+        [
+          "屋頂表面",
+          "較少陽光被吸收；吸收的熱被散發",
+          "天花漏氣"
+        ],
+        [
+          "閣樓空氣",
+          "可能從較涼的屋頂板開始",
+          "若閣樓是通風的，仍需要通往室外的路徑"
+        ],
+        [
+          "天花隔熱",
+          "仍然是進入房間的阻力",
+          "不會因為選了某種屋瓦就被裝上"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "把反射率和發射率當成產品特性，而不是預測的帳單。",
+        "通風閣樓要保持通風不被堵住。",
+        "保留天花隔熱和氣密；屋頂沒有做那些工作。",
+        "不要發明這些頁面沒有印出的節能百分比。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "沒有節能數字",
+      "text": "ENERGY STAR 的涼爽屋頂頁沒有寫出你會省下的百分比。引用一個數字就是捏造。"
+    }
+  ],
+  "related_articles": [
+    "why-does-sunlight-on-the-roof-heat-the-rooms",
+    "why-is-the-attic-so-hot",
+    "why-is-the-upstairs-hotter-than-downstairs"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "COOL-ROOF-ATTIC",
+  "locale": "zh-TW",
+  "slug": "how-does-a-cool-roof-change-attic-heat",
+  "translation_of": "COOL-ROOF-ATTIC",
+  "topic_id": "heat-airflow"
+}

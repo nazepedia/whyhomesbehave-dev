@@ -54,7 +54,7 @@
       "source_type": "Government consumer guide",
       "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Durable%20Attics_081221.pdf",
       "published_at": "",
-      "accessed_at": "2026-12-31",
+      "accessed_at": "2027-01-02",
       "supports": "暖かく湿った空気が屋根裏の耐久性を脅かすこと、屋根裏へ排出されるキッチン・浴室・乾燥機の排気が主要な水分源であること。",
       "limitations": "消費者向けガイドです。カビや法規に触れていますが、法規集でも健康上の助言でもありません。"
     },
@@ -65,7 +65,7 @@
       "source_type": "Government guidance webpage",
       "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-in-your-home",
       "published_at": "2026-02-18",
-      "accessed_at": "2026-12-31",
+      "accessed_at": "2027-01-02",
       "supports": "浴室・キッチンの換気と乾燥機の排気先は屋外であり、屋根裏ではないこと。",
       "limitations": "一般的な原則であり、風量やダクト設計は示していません。"
     }
@@ -116,9 +116,14 @@
       "text": "ガイドは、濡れた断熱材、木材の変形、水染みを水分侵入の兆候として挙げていますが、これらは浴室排気だけに特有のものではありません。この記事は個別の屋根裏の状態を断定しません。"
     }
   ],
-  "related_articles": [],
+  "related_articles": [
+    "why-should-a-clothes-dryer-vent-outdoors",
+    "why-must-bath-and-kitchen-fans-not-dump-air-into-the-attic",
+    "how-can-air-leaks-carry-moisture-into-an-attic"
+  ],
   "related_topic_ids": [
-    "moisture"
+    "moisture",
+    "heat-airflow"
   ],
   "content_id": "BATH-DRYER-AIR-IN-ATTIC",
   "locale": "ja",

@@ -1,0 +1,208 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼冷牆邊停滯的空氣會一直濕？｜住宅現象研究室",
+  "meta_description": "美國環保署說要增加空氣流動。停滯的空氣讓冷牆維持在露點，房間中央卻感覺普通。",
+  "h1": "為什麼冷牆附近停滯的空氣會一直濕？",
+  "dek": "恆溫器讀的是房間中央。結露發生在貼著最冷表面、沒有被攪動的空氣裡。",
+  "answer_first": "美國環保署說要增加空氣流動——可行時打開門，必要時用風扇——因為停滯的空氣無法讓冷表面遠離結露。氣象局的定義說空氣到達露點就形成液體。困在沙發後面或角落裡的空氣，可以貼著外牆停在那個溫度，房間其他地方卻比較暖。CDC 說黴菌跟著水分留下的地方走，包括石膏板和織物。讓空氣動起來並沒有刪掉水氣。它只是不讓一個口袋一直又冷又飽和。",
+  "claim_ids": [
+    "STL-01",
+    "STL-02",
+    "STL-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD",
+    "NWS-DEWPOINT",
+    "CDC-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "STL-01",
+      "text": "貼著較冷牆面的空氣，可以比房間中央的空氣更早到達露點。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "露點是被冷卻的那包空氣的溫度，表面並非全部同一溫度。",
+      "limitations": "氣象局該頁沒有提到家具。"
+    },
+    {
+      "claim_id": "STL-02",
+      "text": "美國環保署把增加空氣流動列為限制結露的方法。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "簡要指南說可行時打開門，必要時使用風扇。",
+      "limitations": "它沒有保證風扇能修好缺少隔熱的牆。"
+    },
+    {
+      "claim_id": "STL-03",
+      "text": "持續潮濕的角落可以讓石膏板和織物長黴。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "CDC-MOLD"
+      ],
+      "supports": "CDC 點名了有水分時的這些材料。",
+      "limitations": "污漬不是菌種鑑定。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國環保署建議室內相對濕度低於 60%，理想是 30% 到 50%；漏水或濺濕後於 24 到 48 小時內弄乾；窗、牆或管線出現結露時應擦乾表面並降低水氣來源；淋浴時開浴室排風扇或窗戶；煮飯或使用洗碗機時排氣或開窗；乾衣機盡可能排到室外；必要時使用冷氣或除濕機。該頁也說明為冷水管加裝保溫可幫助減少結露，並可在可行時增加空氣流動。",
+      "limitations": "這是給一般民眾的說明，不能代替房屋檢查，也不能判定污漬是否為漏水，或提供醫療建議。"
+    },
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國國家氣象局把露點定義為：在氣壓不變時，空氣必須冷卻到相對濕度達 100% 的溫度。露點越高，空氣中的水氣越多。頁面上的例子是溫度 30、露點 30 時相對濕度 100%，以及溫度 80、露點 60 時相對濕度 50%；後者感覺更悶，因為露點較高。",
+      "limitations": "該頁談的是戶外體感。定義可以套用到室內空氣，但它不是住宅檢查指南，例子中的數字也不是室內目標值。"
+    },
+    {
+      "source_id": "CDC-MOLD",
+      "title": "Mold",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "source_type": "Public-health guidance",
+      "url": "https://www.cdc.gov/mold-health/about/index.html",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國疾病管制與預防中心說明黴菌生長在有水分的地方，包括漏水周圍或淹水之後；它可長在紙、木材、石膏板、地毯與織物上。室內濕度應盡量保持偏低，全天不高於 50%，必要時用冷氣或除濕機。清理黴菌的同時必須處理水分問題。淹水後應在 24 到 48 小時內弄乾。",
+      "limitations": "這是與健康相關的清理與預防說明，不是針對單一建築的診斷，也不是施工規範。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pocket",
+      "text": "冷牆製造一個局部氣候"
+    },
+    {
+      "type": "paragraph",
+      "text": "外牆向外散熱，所以室內這一面比隔間牆冷。氣象局說露點越高代表水氣越多，空氣冷卻到露點就出現液體。貼著油漆的那一寸空氣可以已經在露點，走進房間三英尺的空氣卻還沒有。這就是為什麼牆可以是潮的，房間仍然「感覺還好」。"
+    },
+    {
+      "type": "source_note",
+      "text": "露點是針對真正碰到表面的那包空氣。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "movement",
+      "text": "停滯的空氣是美國環保署要你改變的條件"
+    },
+    {
+      "type": "paragraph",
+      "text": "美國環保署的指南說，可行時打開門窗以增加通風或空氣流動，必要時使用風扇，同時把濕度保持在 60% 以下、理想 30% 到 50%。這裡的風扇不必是浴室排風才算數。那句話的重點是讓空氣掃過冷面，剛凝結過的空氣被還沒停在露點的空氣換掉。關上的門和一件家具做的是相反的事。"
+    },
+    {
+      "type": "paragraph",
+      "text": "只有室外空氣不比室內更濕時，開窗才有幫助。美國環保署把風扇建議和冷氣、除濕機放在一起，針對的是室外空氣會增加水分的時候。"
+    },
+    {
+      "type": "source_note",
+      "text": "空氣流動和濕度被列在一起，不是用來取代濕度。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "furniture",
+      "text": "家具等於故意做出那個口袋"
+    },
+    {
+      "type": "paragraph",
+      "text": "沙發、床或一疊紙箱貼著外牆，擋住了美國環保署描述的空氣流動。後面的空隙很小，房間裡一點水氣就會很快提高那裡的濕度，牆也保持冰冷，因為房間較暖的空氣碰不到它。人們常常在終於搬開家具時，才從變色或氣味發現潮濕。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mold",
+      "text": "留下的水分才是 CDC 警告的事"
+    },
+    {
+      "type": "paragraph",
+      "text": "CDC 說有水分時，黴菌可以長在石膏板、木材、紙和織物上，室內濕度應全天不高於 50%。一個從不乾的冷角落就是這個條件，即使走廊的濕度計看起來可以接受。只擦一個點、不改變停滯的空氣或濕度，等於把同樣的材料放回同樣的水分裡。"
+    },
+    {
+      "type": "source_note",
+      "text": "CDC 說清理的同時必須處理水分。",
+      "source_ids": [
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "冷牆邊的停滯空氣",
+      "headers": [
+        "布置",
+        "空氣在做什麼",
+        "機構線索"
+      ],
+      "rows": [
+        [
+          "房間開敞、空氣在動",
+          "冷面看到的是混合後的房間空氣",
+          "美國環保署要求流動"
+        ],
+        [
+          "家具貼牆",
+          "一小團空氣保持冰冷",
+          "結露可以藏起來"
+        ],
+        [
+          "濕度整天偏高",
+          "露點一直碰得到牆",
+          "CDC 的 50% 上限"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "大型家具和外牆之間留出空隙。",
+        "室外空氣沒有更濕時，用風扇讓房間空氣掃過冷角落。",
+        "如果空氣已經在動、牆仍然低於露點，就降低濕度。",
+        "在一兩天內弄乾潮濕的石膏板或織物。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "風扇不是除濕機",
+      "text": "讓空氣流動，改變的是哪一包空氣碰到牆。除非空氣被排到室外，或經過冷盤管，否則它不會把水從房子裡移除。"
+    }
+  ],
+  "related_articles": [
+    "why-do-closets-on-outside-walls-get-damp",
+    "why-do-cold-surfaces-collect-water-first",
+    "why-is-one-room-colder-than-the-rest-of-the-house"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "STILL-AIR-COLD-WALL",
+  "locale": "zh-TW",
+  "slug": "why-does-still-air-near-a-cold-wall-stay-wet",
+  "translation_of": "STILL-AIR-COLD-WALL",
+  "topic_id": "condensation"
+}

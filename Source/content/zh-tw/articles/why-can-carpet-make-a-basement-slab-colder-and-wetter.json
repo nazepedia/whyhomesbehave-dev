@@ -1,0 +1,122 @@
+{
+  "robots": "inherit",
+  "seo_title": "地下室地毯為什麼可能讓地坪又冷又濕｜住宅現象研究室",
+  "meta_description": "說明地毯如何隔開混凝土與室內空氣，使板更冷並讓凝結的水留在地毯裡。同時保留板下滲水是另一問題。",
+  "h1": "地下室的地毯為什麼可能讓地坪更冷、更濕？",
+  "dek": "地毯會把混凝土和房間空氣隔開。EPA 寫，這可能使板更冷，空氣中的水更容易凝在板上，地毯則一直接觸到這些水。",
+  "answer_first": "沒有下方隔熱的混凝土板常常比空氣冷。EPA 寫，地毯可能讓板更冷，因為它把板和房間空氣隔開；水分就凝在較冷的板上，並使地毯受潮。這還不包括水從板下上來的另一條路徑。",
+  "claim_ids": [
+    "CCSB-01",
+    "CCSB-02"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "CCSB-01",
+      "text": "地毯可能使混凝土板更冷，因為它隔熱於板上；空氣中的水分因此更容易凝在板上並弄濕地毯。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPA 地下室地板段寫明這個連鎖。",
+      "limitations": "用詞是「可能」。不是所有地毯、所有氣候都會如此，也不是禁止某一種地材的規定。"
+    },
+    {
+      "claim_id": "CCSB-02",
+      "text": "住宅水分頁另寫，混凝土上的地毯會吸水，並建議可清洗的小地毯；在某些氣候若要在混凝土上鋪固定地毯，可能需要板上的塑膠緩阻與墊高的底層。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 水分頁的地毯段落。",
+      "limitations": "「某些氣候」「可能需要」是頁面原詞。本文不把該句轉成施工說明。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2026-12-31",
+      "supports": "地毯可能使板更冷，凝結的水使地毯受潮；板下上來的水是分開的問題。",
+      "limitations": "沒有地毯種類或測試。不構成地材建議。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "混凝土上的地毯會吸水；某些氣候可能需要蒸氣阻隔與底層，頁面並偏好可清洗的小地毯。",
+      "limitations": "條件句，不是標準圖。不能用來驗收既有地板。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "地毯摸起來軟，不代表下面的混凝土和房間一樣暖。若地毯讓室內空氣碰不到板，板就更接近它下面的溫度。板一冷，凝結會發生在地毯底下，那裡又最難乾。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "insulation-works-both-ways",
+      "text": "隔熱的方向要看你隔開了誰"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 寫，沒有下方隔熱的板常常比空氣冷；地毯可能使這種情況更明顯，因為地毯讓板更冷。於是空氣中的水分凝在板上，地毯就被水沾上。這裡的「隔熱」不是優點清單，而是把房間的熱擋在板之外。"
+    },
+    {
+      "type": "source_note",
+      "text": "地毯使板更冷並導致凝結弄濕地毯，出自 EPA 裝修頁。",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-other-page-talks-about-absorption",
+      "text": "另一頁談的是地毯把水留住"
+    },
+    {
+      "type": "paragraph",
+      "text": "住宅水分頁從吸水寫：混凝土上的地毯會吸水分，並成為生物性污染物生長的地方。它建議使用可以拿起來清洗的小地毯。又說在某些氣候，若要在混凝土上安裝地毯，可能需要在混凝土上加塑膠蒸氣阻隔，再以含隔熱的底層蓋住，以避免水分問題。兩個「可能」都在句中。這和凝結是相鄰的問題：一個是板太冷，一個是材料把水留住，而且板下還可能有水上來。"
+    },
+    {
+      "type": "source_note",
+      "text": "混凝土上的地毯會吸水；某些氣候可能需要蒸氣阻隔與底層，頁面並偏好可清洗的小地毯。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要把這篇當成地板改造說明",
+      "text": "頁面沒有步驟、厚度或合格條件。它只解釋地毯為什麼會同時讓板更冷、又把凝結的水留在不容易乾的地方。"
+    }
+  ],
+  "related_articles": [
+    "why-can-an-uninsulated-slab-collect-condensation",
+    "why-can-water-vapor-come-up-through-a-concrete-slab",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "CARPET-COLDER-SLAB",
+  "locale": "zh-TW",
+  "slug": "why-can-carpet-make-a-basement-slab-colder-and-wetter",
+  "translation_of": "CARPET-COLDER-SLAB",
+  "topic_id": "condensation"
+}

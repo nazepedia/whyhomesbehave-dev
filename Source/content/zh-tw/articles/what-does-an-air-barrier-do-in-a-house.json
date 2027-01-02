@@ -1,0 +1,127 @@
+{
+  "robots": "inherit",
+  "seo_title": "住宅氣密層在做什麼｜住宅現象研究室",
+  "meta_description": "說明氣密層如何阻擋空氣以及空氣所夾帶的水蒸氣，以及它為什麼不能用隔熱材或緩阻層的名稱代替。",
+  "h1": "房子裡的氣密層在做什麼？",
+  "dek": "氣密層減緩空氣通過。它不是隔熱材的別名，也不是水氣緩阻層的別名。空氣若被擋住，夾在空氣裡的水蒸氣會一起被擋住。",
+  "answer_first": "氣密層的工作是減緩空氣在空調空間和非空調空間之間流動。BSD-106 寫這不是水氣緩阻層的典型工作；但空氣一旦帶著水蒸氣移動，擋住空氣也就擋住了這一份水。能源部手冊則說，先密封形成氣密，隔熱才是下一步的「緊密」。",
+  "claim_ids": [
+    "ABFN-01",
+    "ABFN-02",
+    "ABFN-03"
+  ],
+  "source_ids": [
+    "BSC-BSD-106",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "ABFN-01",
+      "text": "水氣緩阻層通常不是用來阻擋空氣；阻擋空氣是氣密層的功能。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106 的功能劃分。",
+      "limitations": "不表示某一種市售產品只有一種功能。"
+    },
+    {
+      "claim_id": "ABFN-02",
+      "text": "當氣密層控制了含濕空氣的移動，它也就控制了這一種水蒸氣遷移。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "該文寫：從最嚴格的意義說，氣密層在控制含濕空氣時也是水氣的屏障。",
+      "limitations": "這是功能上的結果，不是 perm 等級。不能把每種氣密材料都標成 Class I。"
+    },
+    {
+      "claim_id": "ABFN-03",
+      "text": "手冊要求在空調與非空調空間之間密封漏氣以形成有效氣密層；並說密封使房子氣密，隔熱使它緊密，順序是先堵漏再隔熱。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "2006 年手冊第二步與第三步的原文關係。",
+      "limitations": "「氣密」在手冊是目標用語，不是實測的零滲漏。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2026-12-31",
+      "supports": "氣密層對空氣、緩阻層對擴散的劃分，以及擋住含濕空氣時一併擋住水蒸氣。",
+      "limitations": "2011 年摘要。氣候構造建議不在本文。"
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "以密封形成氣密層，且順序在隔熱之前。",
+      "limitations": "2006 年手冊的步驟語言，不是氣密等級。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "氣密層回答的問題很窄：空氣能不能從這一側流到那一側？隔熱材回答的是：熱傳得有多慢？水氣緩阻層回答的是：水蒸氣擴散得有多慢？三個問題可以落在同一面牆上，但不是三個同義詞。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-first",
+      "text": "先是空氣"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106 寫，水氣緩阻層通常並非用來減緩空氣，那是氣密層的功能。能源部手冊把實作說成：花時間密封空調與非空調空間之間的漏氣，以形成有效的氣密層。密封使房子氣密，隔熱使它緊密；順序是先堵漏，再隔熱。"
+    },
+    {
+      "type": "source_note",
+      "text": "功能劃分見 BSD-106；先密封再隔熱見 2006 年手冊。",
+      "source_ids": [
+        "BSC-BSD-106",
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moist-air-is-the-overlap",
+      "text": "重疊發生在空氣帶著水的時候"
+    },
+    {
+      "type": "paragraph",
+      "text": "同一篇專業摘要說，混淆來自空氣裡常常有很多水蒸氣。空氣因壓力差移動時，水蒸氣跟著走。從最嚴格的意義說，控制了這團含濕空氣的氣密層，也就控制了這種水蒸氣遷移。這不把它變成擴散測試裡的某個 perm 等級。擋空氣和擋擴散仍然是兩件工作。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "連續才算層",
+      "text": "教育頁把整棟的 draft barrier 寫成連續氣密層。一個封好的插座旁邊若還有開著的管道井，空氣會走沒被封住的那一條。本文不列出要封哪些洞。"
+    }
+  ],
+  "related_articles": [
+    "what-does-a-vapor-retarder-do-that-an-air-barrier-does-not",
+    "why-does-insulation-not-replace-air-sealing",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "AIR-BARRIER-FUNCTION",
+  "locale": "zh-TW",
+  "slug": "what-does-an-air-barrier-do-in-a-house",
+  "translation_of": "AIR-BARRIER-FUNCTION",
+  "topic_id": "heat-airflow"
+}

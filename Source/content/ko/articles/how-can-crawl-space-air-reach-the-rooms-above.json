@@ -1,0 +1,169 @@
+{
+  "robots": "inherit",
+  "seo_title": "바닥 밑 공간의 공기는 어떻게 위층 방까지 도달할까요?｜주택 현상 연구실",
+  "meta_description": "습한 바닥 밑 공간의 공기가 누기와 확산을 통해 실내로 들어오고 액체 물이 모세관 작용으로 기초를 따라 올라오는 경로를 설명합니다.",
+  "h1": "바닥 밑 공간의 공기는 어떻게 위층으로 들어올까요?",
+  "dek": "바닥 밑 공간과 위층 사이에는 틈이 있으며 수증기가 통과할 수 있는 자재도 있습니다. 교육 자료는 누기와 확산을 별도의 경로로 제시합니다. 모세관 작용으로 액체 물이 기초와 벽 골조를 따라 더 위로 이동할 수도 있습니다.",
+  "answer_first": "Virginia Tech는 바닥 밑 공간의 공기가 누기를 통해 실내로 들어올 수 있고 습한 바닥 밑 공기의 수분도 확산을 통해 건물로 들어올 수 있다고 설명합니다. 또한 물은 모세관 작용으로 바닥 밑 공간에서 기초 벽과 벽 골조를 따라 올라갈 수 있습니다. 이 세 경로가 반드시 발생한다는 뜻은 아닙니다.",
+  "claim_ids": [
+    "CARR-01",
+    "CARR-02",
+    "CARR-03",
+    "CARR-04"
+  ],
+  "source_ids": [
+    "VT-EXT-MOISTURE-2020",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "CARR-01",
+      "text": "바닥 밑 공간과 실내 사이의 공기 누출은 수증기를 포함한 공기가 실내로 들어오는 경로 중 하나입니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "교육 자료의 공기 침투 목록.",
+      "limitations": "이동량을 정량화하지 않습니다. 바닥 밑 공간이 있는 모든 집에 습기 문제가 생긴다는 뜻은 아닙니다."
+    },
+    {
+      "claim_id": "CARR-02",
+      "text": "습한 바닥 밑 공기의 수증기는 확산을 통해 건물로 들어올 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "확산 원인 목록에 이 경로가 포함되어 있습니다.",
+      "limitations": "교육 자료는 증기압 차와 열의 영향이 크지 않으면 확산량은 보통 비교적 작다고 설명합니다."
+    },
+    {
+      "claim_id": "CARR-03",
+      "text": "모세관 작용의 예로 바닥 밑 공간의 물이 기초 벽과 벽 골조를 따라 다락까지 이동하는 경로가 제시됩니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "교육 자료의 모세관 작용 사례는 이동 목적지로 다락까지 언급합니다.",
+      "limitations": "이는 이동 경로의 예일 뿐 발생 빈도가 아니며 특정 다락의 물자국이 기초에서 비롯되었다는 증거도 아닙니다."
+    },
+    {
+      "claim_id": "CARR-04",
+      "text": "바닥 밑 공간의 흙 위에 플라스틱 시트를 덮는 것은 지면에서 수분이 들어오는 것을 막기 위한 방법입니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "미국 EPA의 주택 수분 관리 페이지는 지면에서 바닥 밑 공간으로 수분이 들어오는 것을 막기 위해 흙을 플라스틱으로 덮는 방법을 제시합니다.",
+      "limitations": "같은 문장은 바닥 밑 공간의 충분한 환기도 요구합니다. 시트를 덮으면 누기, 확산 또는 모세관 경로가 모두 사라진다고 하지 않으며 자재 두께도 제시하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "바닥 밑 공간과 관련된 누기, 확산, 기초를 따라 올라오는 모세관 작용이라는 세 가지 경로.",
+      "limitations": "일반적인 경로 목록이며 플라스틱 시트의 효과를 비교한 시험은 아닙니다."
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "지면에서 바닥 밑 공간으로 수분이 들어오는 것을 막기 위해 흙을 덮는 방법을 수분 발생원 제어의 예로 설명합니다.",
+      "limitations": "흙 덮기와 환기를 함께 설명합니다. 세 가지 수분 이동 경로를 모두 차단한다는 증거는 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "바닥 밑 공간의 공기는 나무 바닥이 하나 있다고 해서 위층과 무관해지는 것이 아닙니다. 틈이 있으면 공기 덩어리 전체가 위로 이동할 수 있고 자재를 통해 수증기가 천천히 이동할 수도 있습니다. 서로 연결된 작은 구멍이 있으면 액체 물이 기초를 따라 위로 이동할 수 있습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-and-vapor",
+      "text": "공기 덩어리로 이동하는 경우와 수증기가 자재를 통과하는 경우"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Tech는 바닥 밑 공간과 실내 사이의 '누기'를 공기 침투 경로로 분류합니다. 반면 '습한 바닥 밑 공기가 건물로 확산되는 현상'은 수증기 확산으로 별도 분류합니다. 전자는 틈 양쪽의 압력 차로 발생하고 후자는 농도 차로 수증기가 투습성 자재를 통과합니다. 교육 자료는 수분이 벽체 공간으로 들어갈 때 공기 경로가 확산보다 훨씬 많은 수분을 운반할 수 있다고 설명합니다. 그러나 그 배수는 바닥 밑 공간만을 대상으로 새로 수행한 실험 결과가 아닙니다."
+    },
+    {
+      "type": "source_note",
+      "text": "두 경로가 별도로 제시된 것은 Virginia Tech 자료입니다.",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "liquid-can-climb",
+      "text": "액체 물에는 자재를 따라 올라가는 별도의 경로도 있습니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "같은 교육 자료의 모세관 작용 예시는 바닥 밑 공간의 물이 기초 벽과 벽 골조를 따라 이동해 다락까지 도달할 수 있다고 설명합니다. 이는 공기 이동이 아닙니다. 미국 EPA는 수분 발생원 관점에서 설명하며 바닥 밑 공간의 흙을 플라스틱으로 덮어 지면에서 수분이 들어오는 것을 막는 방법을 제시합니다. 수분 발생원이 줄면 위층으로 운반될 수분도 줄어들 수 있지만, 이 설명은 세 가지 경로가 모두 사라진다고 말하지 않습니다."
+    },
+    {
+      "type": "table",
+      "caption": "수분이 위층으로 이동하는 세 가지 경로",
+      "headers": [
+        "경로",
+        "수분의 형태",
+        "자료가 반드시 발생한다고 설명하는가?"
+      ],
+      "rows": [
+        [
+          "누기.",
+          "공기 중 수증기.",
+          "아니요."
+        ],
+        [
+          "확산.",
+          "자재를 통과하는 수증기.",
+          "아니요. 보통 비교적 느린 경로입니다."
+        ],
+        [
+          "모세관 작용.",
+          "기초와 벽 골조를 따라 이동하는 액체 물.",
+          "아니요. 경로의 예이지 진단 결과가 아닙니다."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "흙을 덮어 지면에서 바닥 밑 공간으로 수분이 들어오는 것을 막는 방법은 수분 발생원 제어의 한 예입니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "이 글은 바닥 밑 공간을 밀폐해야 하는지 판단하지 않습니다",
+      "text": "미국 EPA는 같은 문장 안에서 바닥 밑 공간의 환기도 충분히 해야 한다고 요구합니다. 이는 오늘날 시행되는 일부 밀폐형 바닥 밑 공간 방식과 같은 설계가 아닙니다. 이 글은 공기와 수분이 위로 이동하는 이유를 설명할 뿐입니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-crawl-space-make-a-house-damp",
+    "why-should-bare-crawl-space-soil-be-covered",
+    "what-are-the-four-paths-moisture-uses-to-enter-a-house"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "CRAWL-AIR-REACHES-ROOMS",
+  "locale": "ko",
+  "slug": "how-can-crawl-space-air-reach-the-rooms-above",
+  "translation_of": "CRAWL-AIR-REACHES-ROOMS",
+  "topic_id": "moisture"
+}

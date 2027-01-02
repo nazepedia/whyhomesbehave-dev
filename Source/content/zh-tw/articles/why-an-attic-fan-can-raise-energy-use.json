@@ -1,0 +1,165 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼閣樓風扇可能增加能源使用？｜住宅現象研究室",
+  "meta_description": "ENERGY STAR 的警告很具體：堵住的屋簷和漏氣的天花讓風扇抽走已調節的空氣，冷卻設備就更費力。",
+  "h1": "為什麼閣樓風扇可能讓能源使用上升？",
+  "dek": "風扇不是自動就浪費。它在 ENERGY STAR 描述的情況下增加冷卻負荷：它正在把空氣從房間裡抽出去。",
+  "answer_first": "ENERGY STAR 說，如果屋簷進氣口被堵住，而且閣樓沒有和房子氣密隔開，閣樓風扇可能把已調節的空氣往上抽，讓冷卻設備更費力。更費力就是這些頁面支持的能源主張：冷卻系統必須補上風扇從房間偷走的空氣。該頁沒有說每一台閣樓風扇都會增加帳單，沒有給千瓦數字，也沒有討論不通風閣樓上的風扇。進氣暢通且天花密封，不在警告之內。",
+  "claim_ids": [
+    "AFE-01",
+    "AFE-02",
+    "AFE-03"
+  ],
+  "source_ids": [
+    "ESTAR-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "AFE-01",
+      "text": "屋簷被堵且天花漏氣時，閣樓風扇可以把已調節的空氣往上抽。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR 寫了那種情況。",
+      "limitations": "它沒有說所有閣樓風扇都這樣。"
+    },
+    {
+      "claim_id": "AFE-02",
+      "text": "那股抽力可以讓冷卻設備更費力。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "該頁把抽力和更費力的冷卻設備連在一起。",
+      "limitations": "沒有給出千瓦或帳單數字。"
+    },
+    {
+      "claim_id": "AFE-03",
+      "text": "「更費力」是能源使用可能上升的理由，不是一次實測的增加。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "同樣的冷卻工作做更多功，在其他條件不變時代表更多能源。",
+      "limitations": "其他故障可以主導帳單。該頁沒有分離出風扇的份額。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-ATTIC",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR 說明：冬季讓室外空氣流過通風閣樓，有助於讓閣樓保持較冷，降低冰壩的可能；隔熱與氣密則擋住樓下的熱與潮濕空氣。夏季時，通風良好的閣樓可把過熱空氣送出並帶走水氣，隔熱則減慢熱傳入室內。 soffit 通風口不應用隔熱材蓋住。若進氣口被堵住，且閣樓與室內沒有做好氣密，閣樓風扇可能把已調節的空氣抽上去，讓冷氣更費力。",
+      "limitations": "這描述的是常見的通風閣樓。不通風或納入空調範圍的閣樓是另一種構造，不應直接套用通風閣樓的做法。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-case",
+      "text": "警告有兩個條件"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR 寫的那句話裡，兩件事都必須成立。屋簷被堵住，所以風扇無法充分取得室外空氣。而且天花漏氣，所以房子和閣樓是連通的。在這兩個條件下，風扇的吸力到達房間。已調節的空氣——你已經付費冷卻過的空氣——往上並向外移動。"
+    },
+    {
+      "type": "source_note",
+      "text": "這個警告需要兩個條件都成立。",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "harder",
+      "text": "「更費力」就是能源陳述"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷卻設備更費力，是因為它必須冷卻一批新的室外空氣，那些空氣衝進來補上風扇移走的部分，或是它在對抗一股跟不上的氣流。ENERGY STAR 停在「更費力」。它沒有公布百分比、金額，或風扇機型的比較。任何具體的省電或浪費數字，都是寫作者加上的，不是來源。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "outside",
+      "text": "警告不適用的時候"
+    },
+    {
+      "type": "paragraph",
+      "text": "如果屋簷是開的，風扇可以讓室外空氣通過閣樓，這正是 ENERGY STAR 已經描述的夏天路徑：把過熱空氣送出去的氣流。如果天花是密封的，即使某個通風口部分被堵，風扇也比較難碰到房間空氣。該頁的警告是那個組合，不是僅僅有一台風扇。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-unvented",
+      "text": "不是每一種屋頂的指示"
+    },
+    {
+      "type": "paragraph",
+      "text": "該頁描述的是通風閣樓。不通風、在屋頂板隔熱的構造是另一種組裝，因為有這篇文章就去加一台風扇，是複製了錯誤的圖。在通風閣樓上有用的檢查是實體的：你能不能看到打開的屋簷通道，天花的洞有沒有密封？這兩件事實決定警告是否符合。"
+    },
+    {
+      "type": "table",
+      "caption": "閣樓風扇何時碰到冷卻帳單",
+      "headers": [
+        "屋簷",
+        "天花",
+        "ENERGY STAR 暗示什麼"
+      ],
+      "rows": [
+        [
+          "堵住",
+          "漏氣",
+          "風扇可以抽房間空氣；冷卻更費力"
+        ],
+        [
+          "暢通",
+          "密封",
+          "警告的兩個條件都不在"
+        ],
+        [
+          "堵住",
+          "密封",
+          "室外空氣較少，但對房間的抽力有限"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "在責怪或稱讚風扇之前，先檢查屋簷進氣口。",
+        "密封天花漏氣，讓風扇不能把房間當成進氣口。",
+        "不要引用這個頁面沒有給的百分比。",
+        "不要依這篇文章把這種風扇加到不通風閣樓上。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "一種情境，不是禁令",
+      "text": "ENERGY STAR 沒有說閣樓風扇永遠浪費能源。它說當它們抽走房子裡的空氣時，會讓冷卻設備更費力。"
+    }
+  ],
+  "related_articles": [
+    "why-blocked-soffit-vents-cause-trouble",
+    "why-is-the-attic-so-hot",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "ATTIC-FAN-ENERGY",
+  "locale": "zh-TW",
+  "slug": "why-an-attic-fan-can-raise-energy-use",
+  "translation_of": "ATTIC-FAN-ENERGY",
+  "topic_id": "heat-airflow"
+}

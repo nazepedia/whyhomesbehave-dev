@@ -1,0 +1,127 @@
+{
+  "robots": "inherit",
+  "seo_title": "What Does an Air Barrier Do in a House? | Why Homes Behave",
+  "meta_description": "Explains how an air barrier blocks airflow and the water vapor carried with it, and why it is not interchangeable with insulation or a vapor retarder.",
+  "h1": "What Does an Air Barrier Do in a House?",
+  "dek": "An air barrier slows air movement. It is not another name for insulation or a vapor retarder — though when airflow stops, the water vapor riding in that air stops with it.",
+  "answer_first": "An air barrier’s job is to slow air moving between conditioned and unconditioned spaces. BSD-106 notes this is not the typical job of a vapor retarder, yet because moving air carries water vapor, blocking airflow blocks that moisture too. The DOE brochure emphasizes sealing leaks first to form an air barrier before relying on insulation to tighten the thermal shell.",
+  "claim_ids": [
+    "ABFN-01",
+    "ABFN-02",
+    "ABFN-03"
+  ],
+  "source_ids": [
+    "BSC-BSD-106",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "ABFN-01",
+      "text": "Vapor retarders are not typically intended to stop air movement; stopping airflow is the air barrier’s role.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "Direct functional distinction in BSD-106.",
+      "limitations": "Does not mean a single commercial product can perform only one function."
+    },
+    {
+      "claim_id": "ABFN-02",
+      "text": "When an air barrier controls the movement of moisture-laden air, it also controls that form of water vapor transport.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106 explains that in the strictest sense, an air barrier acts as a vapor barrier when it controls moisture-laden air.",
+      "limitations": "That is a functional result, not a perm rating; it does not make every air barrier material Class I."
+    },
+    {
+      "claim_id": "ABFN-03",
+      "text": "The DOE brochure directs homeowners to seal leaks between conditioned and unconditioned spaces to create an effective air barrier, stating that sealing makes a house airtight and insulation makes it snug — seal first, then insulate.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "Order and wording in steps two and three of the 2006 brochure.",
+      "limitations": "“Airtight” is a goal in consumer guidance, not a measured zero-leakage standard."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2026-12-31",
+      "supports": "Separation of air barriers (airflow) from vapor retarders (diffusion), plus note that blocking moist air also blocks its vapor.",
+      "limitations": "2011 digest; climate-specific wall designs are outside this article."
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Sealing to form an air barrier before adding insulation.",
+      "limitations": "2006 brochure’s step language, not an airtightness rating."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "An air barrier answers a narrow question: can air pass from one side to the other? Insulation answers how slowly heat moves. A vapor retarder answers how slowly water vapor diffuses. All three questions can apply to the same wall, yet the terms are not synonyms."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-first",
+      "text": "Air comes first"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106 notes that vapor retarders are generally not meant to slow air movement — that is the role of the air barrier. The DOE brochure translates that into sequence: take the time to seal air leaks between conditioned and unconditioned spaces to establish an effective air barrier. Sealing makes the house airtight, and insulation makes it snug; air sealing comes before insulating."
+    },
+    {
+      "type": "source_note",
+      "text": "See BSD-106 for the functional distinction and the 2006 DOE brochure for the seal-before-insulating sequence.",
+      "source_ids": [
+        "BSC-BSD-106",
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moist-air-is-the-overlap",
+      "text": "The overlap happens when air carries water"
+    },
+    {
+      "type": "paragraph",
+      "text": "The same technical digest explains that confusion arises because air often carries substantial water vapor. When air moves under pressure differences, the water vapor rides along. In the strictest sense, an air barrier that stops moisture-laden air also controls that vapor transfer. That still does not give it a diffusion perm rating — blocking airflow and blocking diffusion remain two separate jobs."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "It only works as a barrier when continuous",
+      "text": "DOE’s building-science education page describes a house-wide draft barrier as a continuous air barrier. If one outlet is sealed while a nearby utility chase stands open, air will travel through the unsealed path. This article does not list which specific holes to seal."
+    }
+  ],
+  "related_articles": [
+    "what-does-a-vapor-retarder-do-that-an-air-barrier-does-not",
+    "why-does-insulation-not-replace-air-sealing",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "AIR-BARRIER-FUNCTION",
+  "locale": "en-US",
+  "slug": "what-does-an-air-barrier-do-in-a-house",
+  "translation_of": "AIR-BARRIER-FUNCTION",
+  "topic_id": "heat-airflow"
+}

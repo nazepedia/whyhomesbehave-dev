@@ -1,0 +1,313 @@
+{
+  "robots": "inherit",
+  "seo_title": "공기 누출은 어떻게 습기를 다락으로 옮길까요?｜주택 현상 연구실",
+  "meta_description": "따뜻한 실내 공기가 천장 틈을 통해 차가운 다락으로 누출되어 수증기를 운반하는 원리를 설명합니다. 굴뚝 효과, 압력, 공기 차단층, 단열과 환기의 관계를 살펴봅니다.",
+  "h1": "공기 누출은 어떻게 습기를 다락으로 옮길까요?",
+  "dek": "공기 누출은 열만 운반하지 않습니다. 겨울에는 수증기가 포함된 따뜻한 실내 공기가 천장 틈으로 차가운 다락에 들어가 저온 자재 표면에 응결할 수 있습니다.",
+  "answer_first": "공기 누출은 흐르는 공기와 함께 수증기를 운반합니다. 겨울에 실내 공기가 천장의 관통부를 통해 차가운 다락으로 들어가 이슬점 아래까지 냉각되면 지붕 바탕면 등 여러 표면에 수분이 남을 수 있습니다. 이러한 위험을 줄이려면 연속적인 천장 공기 차단층, 관통부 밀봉, 배기 덕트의 올바른 실외 배출과 적절하게 설계된 다락 환기가 함께 필요합니다.",
+  "claim_ids": [
+    "AIR-01",
+    "AIR-02",
+    "AIR-03",
+    "AIR-04",
+    "AIR-05",
+    "AIR-06"
+  ],
+  "source_ids": [
+    "AIR-ASHRAE-ENVELOPE",
+    "AIR-DOE-ATTIC-SEAL",
+    "AIR-DOE-AIRBARRIER",
+    "AIR-DOE-MOISTURE-FLOW",
+    "AIR-ENERGYSTAR-VENT"
+  ],
+  "claims": [
+    {
+      "claim_id": "AIR-01",
+      "text": "공기 누출은 자재를 통한 수증기 확산과 달리 흐르는 공기와 함께 수증기를 운반합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE",
+        "AIR-DOE-MOISTURE-FLOW"
+      ],
+      "supports": "ASHRAE와 미국 에너지부는 공기가 운반하는 수분과 자재를 통한 수증기 확산을 구분합니다.",
+      "limitations": "같은 건물 구조에서 두 메커니즘이 동시에 발생할 수 있습니다. 어느 쪽이 더 중요한지는 압력, 자재와 기후에 따라 다릅니다."
+    },
+    {
+      "claim_id": "AIR-02",
+      "text": "굴뚝 효과, 바람 압력과 기계 설비는 모두 압력 차를 만들어 다락 바닥의 틈으로 실내 공기를 이동시킬 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE"
+      ],
+      "supports": "ASHRAE는 바람, 기계 시스템과 굴뚝 효과가 건물 외피의 압력 차를 만드는 원인이라고 설명합니다.",
+      "limitations": "실제 공기 흐름의 방향은 높이, 날씨, 팬 작동과 누기 위치에 따라 달라집니다."
+    },
+    {
+      "claim_id": "AIR-03",
+      "text": "따뜻하고 습한 실내 공기가 차가운 다락으로 들어가 이슬점 아래로 냉각되면 차가운 지붕 바탕면이나 목재 표면에 수분을 남길 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE",
+        "AIR-DOE-AIRBARRIER"
+      ],
+      "supports": "ASHRAE는 외피 틈을 통한 공기 흐름이 구조 내부 결로를 일으킬 수 있다고 설명하고 미국 에너지부는 일반적인 환기형 다락에서 천장이 공기 차단층 역할을 한다고 설명합니다.",
+      "limitations": "결로 여부는 공기 중 수분량, 표면 온도, 지속 시간과 구조에 따라 다릅니다. 이 글은 특정 다락을 진단하지 않습니다."
+    },
+    {
+      "claim_id": "AIR-04",
+      "text": "다락 점검구, 조명, 배선, 천장 이음부와 덕트 통로 주변의 누기는 천장 공기 차단층을 끊을 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-DOE-ATTIC-SEAL",
+        "AIR-DOE-AIRBARRIER"
+      ],
+      "supports": "미국 에너지부는 천장 이음부와 배선, 전기 박스, 조명, 연통과 덕트 관통부를 밀봉해야 할 위치로 제시합니다.",
+      "limitations": "적절한 밀봉재는 방화 등급, 열 노출, 전기 요건과 지역 건축 규정에 따라 달라집니다."
+    },
+    {
+      "claim_id": "AIR-05",
+      "text": "다락 환기는 일부 수분을 제거할 수 있지만 주택에서 발생하는 많은 공기 누출을 대신 처리할 수는 없습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-ENERGYSTAR-VENT",
+        "AIR-DOE-ATTIC-SEAL"
+      ],
+      "supports": "ENERGY STAR는 환기가 다락의 열과 수분을 제거할 수 있다고 설명하며 미국 에너지부는 수분 문제를 막기 위해 다락 바닥의 기밀 처리를 권합니다.",
+      "limitations": "환기와 기밀의 구성은 다락이 환기형인지 비환기형인지에 따라 달라집니다."
+    },
+    {
+      "claim_id": "AIR-06",
+      "text": "욕실과 주방의 배기 덕트는 실외로 연결해야 하며 다락으로 수증기를 배출해서는 안 됩니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "AIR-DOE-ATTIC-SEAL",
+        "AIR-ENERGYSTAR-VENT"
+      ],
+      "supports": "미국 에너지부 다락 가이드는 덕트 통로와 관통부를 밀봉해야 할 곳으로 제시하며 ENERGY STAR는 주택 하부의 수분이 다락으로 들어오는 것을 막아야 한다고 설명합니다.",
+      "limitations": "인용 자료는 주로 다락 경계와 환기를 다룹니다. 배기구 종착점은 팬 제조사의 요건과 지역 기계·건축 규정에도 맞아야 합니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "AIR-ASHRAE-ENVELOPE",
+      "title": "Chapter 25: Heat, Air, and Moisture Control in Building Assemblies—Fundamentals",
+      "publisher": "ASHRAE",
+      "source_type": "Engineering handbook chapter",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch25/F25_Ch25_ip.aspx",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "바람 압력, 기계 설비의 압력, 굴뚝 효과가 외피 틈을 통해 공기를 움직이는 방식과 공기 누출이 수분을 운반해 국소적인 구조 내부 결로를 일으킬 수 있다는 설명.",
+      "limitations": "일반적인 건물 외피 기술 자료입니다. 실제 흐름의 방향과 양은 건물 높이, 날씨, 환기 설비와 누기 경로에 따라 달라집니다."
+    },
+    {
+      "source_id": "AIR-DOE-ATTIC-SEAL",
+      "title": "Air Sealing Existing Attics",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Building-science guidance",
+      "url": "https://bsesc.energy.gov/energy-basics/air-sealing-existing-attics",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "단열재를 추가하기 전에 다락 바닥의 관통부를 밀봉해야 하며 기밀 처리가 다락의 수분 문제 예방에 도움이 된다는 설명.",
+      "limitations": "일반적인 기존 환기형 다락의 상세입니다. 방화, 연소 기기와 전기 설비의 이격 거리에는 적절한 자재를 사용하고 자격을 갖춘 사람이 시공해야 합니다."
+    },
+    {
+      "source_id": "AIR-DOE-AIRBARRIER",
+      "title": "Air Barriers in Ventilated Attics",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Building-science guidance",
+      "url": "https://bsesc.energy.gov/energy-basics/air-barriers-ventilated-attics",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "일반적인 환기형 다락에서는 천장이 공기 차단층이며 배선, 조명, 덕트 등 설비 관통부를 밀봉해야 한다는 설명.",
+      "limitations": "단열층이 천장면에 있는 환기형 다락에 관한 설명입니다. 지붕면에 단열재가 있는 다락이나 비환기형 다락은 제어 경계가 다릅니다."
+    },
+    {
+      "source_id": "AIR-DOE-MOISTURE-FLOW",
+      "title": "Building Enclosure: Building Science—Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Building-science guidance",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "공기가 운반하는 수분을 별도의 수분 이동 경로로 다루며 기밀, 덕트 밀봉과 압력 균형이 관련된 제어 방법이라는 설명.",
+      "limitations": "입문 지침이며 공기 누출량을 계산하거나 특정 다락 표면에 결로가 생길지 예측하지 않습니다."
+    },
+    {
+      "source_id": "AIR-ENERGYSTAR-VENT",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "환기형 다락에서 적절한 단열과 기밀로 아래 실내의 열과 수분 유입을 막고 환기로 다락의 열과 수분을 제거한다는 설명.",
+      "limitations": "일반적인 환기형 다락 전략입니다. 환기량과 세부사항은 지붕 설계 및 기후에 따라 다르며 환기만으로 천장의 큰 누기 구멍을 보완할 수는 없습니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "다락 점검구를 통해 내부를 보면 건조해 보일 수 있지만 지붕 바탕면 아래에는 수분이 서서히 쌓이고 있을 수 있습니다. 가능한 이동 경로 중 하나는 아래 거주 공간에서 발생하는 공기 누출입니다. 실내 공기에는 수증기가 들어 있습니다. 압력 차가 그 공기를 천장 틈으로 차가운 다락에 밀어 넣으면 냉각된 공기가 저온 자재에 수분을 남길 수 있습니다. 따라서 다락의 수분 관리는 환기만의 문제가 아니라 주택과 다락 사이의 경계도 중요합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-carries-moisture",
+      "text": "공기 누출은 수증기를 운반합니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "수분은 건물 안에서 여러 경로로 이동합니다. 액체 물은 빗물이나 배관 누수로 들어올 수 있습니다. 수분은 모세관 작용이나 다공성 자재를 통한 수증기 확산으로도 이동할 수 있습니다. 공기 누출은 이와 달리 흐르는 공기가 그 안에 섞인 수증기를 함께 운반합니다. 공기가 틈을 통해 이동할 조건에서는 벽체나 다락 공간으로 운반되는 수분량이 자재를 통한 확산보다 훨씬 많을 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE와 미국 에너지부는 공기가 운반하는 수분과 수증기 확산을 구분하고 공기 누출을 수분 이동 경로로 다룹니다.",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE",
+        "AIR-DOE-MOISTURE-FLOW"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-air-moves-up",
+      "text": "왜 실내 공기가 위로 이동해 다락에 들어갈까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "추운 날씨에는 실내 공기가 대개 실외보다 따뜻합니다. 이 온도 차는 굴뚝 효과를 일으킬 수 있습니다. 공기 압력은 높이에 따라 달라지며 그 압력 분포로 인해 건물 위쪽 틈에서 공기가 빠져나갈 수 있습니다. 바람과 배기팬 같은 기계 설비도 압력 차를 키우거나 바꿉니다. 모든 주택에서 항상 공기가 같은 방향으로 흐르는 것은 아니지만 천장면은 이러한 힘에 대응해야 하는 중요한 경계입니다."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE는 바람, 기계 시스템과 굴뚝 효과가 압력 차를 만들고 공기를 건물 외피로 이동시키는 힘이라고 설명합니다.",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-in-cold-attic",
+      "text": "습한 실내 공기가 차가운 다락에 들어가면 어떤 일이 생길까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "겨울에는 지붕 바탕면, 못, 목재와 다른 다락 표면이 매우 차가워질 수 있습니다. 따뜻한 실내 공기가 위로 누출되어 이슬점 아래로 냉각되면 이런 표면에 수분이 응결할 수 있습니다. 더 추우면 수증기가 먼저 서리로 생겼다가 나중에 녹을 수 있습니다. 반복해서 젖으면 특히 잘 마르지 않는 곳에서 목재와 단열재에 영향을 줄 수 있습니다. 위험은 실내 수분량, 실외 날씨, 표면 온도, 누기량과 지속 시간에 따라 달라집니다."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE는 외피 틈을 통한 공기가 국소 결로를 일으킬 수 있다고 설명하고 미국 에너지부는 환기형 다락에서 천장 공기 차단층이 중요하다고 설명합니다.",
+      "source_ids": [
+        "AIR-ASHRAE-ENVELOPE",
+        "AIR-DOE-AIRBARRIER"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "common-leak-locations",
+      "text": "흔히 발생하는 누기 위치"
+    },
+    {
+      "type": "paragraph",
+      "text": "다락 바닥에는 여러 설비와 개구부가 있어 연속성이 끊깁니다. 흔한 위치에는 다락 점검구, 매립 조명, 천장 선풍기, 전기 박스, 배선 구멍, 배관 관통부, 칸막이 벽 상부, 연통 주변과 덕트 통로 등이 있습니다. 작은 구멍이 많이 있을 수도 있고 덕트 통로 또는 점검구 주변에 큰 틈이 있을 수도 있습니다. 개별 구멍이 얼마나 눈에 띄는지보다 전체 누기 경로가 더 중요합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "미국 에너지부는 기존 환기형 다락에서 단열재를 추가하기 전에 밀봉해야 할 곳으로 천장 이음부와 설비 관통부를 제시합니다.",
+      "source_ids": [
+        "AIR-DOE-ATTIC-SEAL",
+        "AIR-DOE-AIRBARRIER"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ventilation-is-not-enough",
+      "text": "환기만으로는 왜 충분하지 않을까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "환기형 다락은 실외 공기와 교환되도록 설계됩니다. 이러한 공기 흐름은 열과 수분 일부를 제거할 수 있지만 천장에서 실내 공기가 무제한으로 누출되는 문제까지 처리할 수는 없습니다. 더 나은 전략은 다락 경계를 연속적으로 유지하고 천장 관통부를 밀봉하며 환기 경로를 열어 두고 욕실 및 주방 배기 덕트가 실외로 연결되었는지 확인하는 것입니다. 이러한 조치는 서로 보완하는 것이며 서로 대체할 수 없습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "ENERGY STAR는 다락 환기의 역할을 설명하고 미국 에너지부는 수분 문제를 막기 위해 다락 바닥 관통부를 밀봉하도록 권고합니다.",
+      "source_ids": [
+        "AIR-ENERGYSTAR-VENT",
+        "AIR-DOE-ATTIC-SEAL"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "다락의 흔한 누기 위치와 유지해야 할 제어층",
+      "headers": [
+        "위치",
+        "중요한 이유",
+        "일반적인 제어 원칙"
+      ],
+      "rows": [
+        [
+          "다락 점검구.",
+          "천장면에 있는 큰 개구부입니다.",
+          "구조에 맞고 기밀성이 높으며 패킹과 단열재가 있는 덮개를 사용합니다."
+        ],
+        [
+          "조명 및 전기 개구부.",
+          "작은 틈이 여러 곳에 모이면 큰 누기 경로가 될 수 있습니다.",
+          "전기 및 방화 이격 조건을 충족하는 기밀 처리 방법을 사용합니다."
+        ],
+        [
+          "배관 및 배선 관통부.",
+          "개구부가 실내와 다락 공간을 연결합니다.",
+          "용도와 규정에 맞는 자재로 관통부 주변을 밀봉합니다."
+        ],
+        [
+          "덕트 통로 및 배기 파이프.",
+          "누출된 공기가 조절된 공기나 습한 공기를 다락으로 운반할 수 있습니다.",
+          "천장 경계를 밀봉하고 배기 덕트의 출구가 실외에 있는지 확인합니다."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-check",
+      "text": "다락 단열을 추가하기 전에 확인할 사항"
+    },
+    {
+      "type": "list",
+      "style": "ordered",
+      "items": [
+        "다락 쪽에서 물자국, 곰팡이처럼 보이는 흔적, 녹 또는 젖은 단열재가 있는지 확인합니다.",
+        "다락이 환기형인지 비환기형인지 확인합니다.",
+        "다락 점검구, 벽 상부, 배선과 배관 관통부, 조명과 덕트 통로를 확인합니다.",
+        "욕실이나 주방 배기 덕트가 올바르게 연결되어 있고 끝이 실외에 있는지 확인합니다.",
+        "처마와 지붕 환기 경로가 단열재로 막히지 않았는지 확인합니다.",
+        "연통, 연소 기기, 전기 설비와 방화 구조 주변의 작업은 적절한 전문가에게 맡깁니다."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "누기를 막으려고 다락 환기구를 막지 마세요",
+      "text": "천장 공기 차단층과 다락 환기 개구부는 환기형 다락에서 서로 다른 역할을 합니다. 목표는 주택 공기가 통제되지 않은 채 다락으로 새어 들어가는 것을 막으면서 설계된 실외 환기 경로를 유지하는 것입니다。"
+    }
+  ],
+  "related_articles": [
+    "can-adding-insulation-make-moisture-problems-worse",
+    "why-is-the-attic-so-hot",
+    "why-is-my-house-so-humid",
+    "why-does-a-bathroom-stay-humid-after-showering"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow",
+    "condensation"
+  ],
+  "content_id": "MOIST-AIR-LEAKS-ATTIC",
+  "locale": "ko",
+  "slug": "how-can-air-leaks-carry-moisture-into-an-attic",
+  "translation_of": "MOIST-AIR-LEAKS-ATTIC",
+  "topic_id": "moisture"
+}

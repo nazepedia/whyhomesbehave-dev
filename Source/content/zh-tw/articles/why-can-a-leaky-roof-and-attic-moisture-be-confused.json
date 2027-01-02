@@ -1,0 +1,208 @@
+{
+  "content_id": "why-can-a-leaky-roof-and-attic-moisture-be-confused",
+  "locale": "zh-TW",
+  "slug": "why-can-a-leaky-roof-and-attic-moisture-be-confused",
+  "translation_of": "why-can-a-leaky-roof-and-attic-moisture-be-confused",
+  "topic_id": "moisture",
+  "seo_title": "為什麼屋頂漏水與閣樓濕氣容易混淆？｜住宅現象研究室",
+  "meta_description": "屋頂滲漏與室內暖濕空氣在閣樓凝結，都可能造成濕保溫材與霉斑；需要追查水分路徑才能判斷原因。",
+  "h1": "為什麼屋頂漏水與閣樓濕氣容易混淆？",
+  "dek": "閣樓的水分可能從屋頂外部進入，也可能由室內空氣帶入，兩種機制會產生相似表面跡象。",
+  "answer_first": "屋頂漏水與閣樓濕氣容易混淆，是因為雨水滲入和室內水蒸氣冷凝都可能弄濕保溫材、木材並造成霉斑；必須追查水分來源，不能只憑水痕判斷。",
+  "claim_ids": [
+    "C7-01",
+    "C7-02",
+    "C7-03"
+  ],
+  "source_ids": [
+    "S-ATTIC-DOE",
+    "S-ATTIC-EPA"
+  ],
+  "claims": [
+    {
+      "claim_id": "C7-01",
+      "text": "閣樓水分可能來自屋頂滲漏、煙囪或其他穿透部位的防水不良、冰壩，以及室內水蒸氣進入閣樓後無法排出等不同途徑。",
+      "source_ids": [
+        "S-ATTIC-DOE",
+        "S-ATTIC-EPA"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    },
+    {
+      "claim_id": "C7-02",
+      "text": "屋頂滲漏與空氣冷凝都可能造成濕保溫材、霉味、木材變色或腐朽等重疊跡象，因此單一水痕或霉斑通常不足以確定原因。",
+      "source_ids": [
+        "S-ATTIC-DOE",
+        "S-ATTIC-EPA"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    },
+    {
+      "claim_id": "C7-03",
+      "text": "在寒冷氣候中，室內暖濕空氣若經天花板穿孔進入低溫閣樓，可能在冷表面凝結；浴室、廚房或乾衣機排氣若排向閣樓，也可能增加濕氣負荷。",
+      "source_ids": [
+        "S-ATTIC-EPA",
+        "S-ATTIC-DOE"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Remodeling Your Home and Indoor Air Quality、Guide to Durable Attics」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-ATTIC-DOE",
+      "title": "Guide to Durable Attics",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/sites/default/files/guide_to_durable_attics.pdf",
+      "supports": "列出可能的屋頂進水跡象，並說明閣樓水分可能來自屋面滲漏、屋頂穿透部位、冰壩，以及室內水蒸氣進入閣樓等不同方向。",
+      "limitations": "指南是一般住宅維護資料；外觀跡象只能提示可能原因，不能單獨確診漏水位置或水分來源。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-ATTIC-EPA",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "supports": "說明寒冷氣候中，室內溫暖潮濕空氣可能經天花板縫隙進入寒冷閣樓並凝結；浴室、廚房和乾衣機排氣若排入閣樓也會增加濕氣。",
+      "limitations": "所列機制為常見風險，不表示每一處閣樓水痕都來自室內冷凝。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "閣樓出現潮濕、霉味或木材變色時，人們常先想到屋頂漏水。但閣樓也可能因室內暖濕空氣上升、穿過天花板縫隙，在寒冷的屋頂板或木構件上凝結。兩者都會讓材料變濕，因此只看見水痕，未必能立即判斷水分來自屋外還是室內。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-ATTIC-DOE",
+        "S-ATTIC-EPA"
+      ],
+      "text": "本段「閣樓出現潮濕、霉味或木材變色時，人們常先想到屋頂漏水。但」的說明參照 Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-major-moisture-pathways",
+      "text": "閣樓濕氣可能來自兩個方向"
+    },
+    {
+      "type": "paragraph",
+      "text": "第一種是液態水從屋頂外部進入，例如屋面材料受損、煙囪或管線穿透部位的泛水處理不當，或冰壩造成水分進入屋面下方。美國能源部的閣樓指南列出濕保溫材、屋簷與檐板變形、屋面邊緣受損，以及閣樓木材腐朽等可能進水跡象。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-ATTIC-DOE"
+      ],
+      "text": "本段「第一種是液態水從屋頂外部進入，例如屋面材料受損、煙囪或管」的說明參照 Guide to Durable Attics；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "paragraph",
+      "text": "第二種是水蒸氣由室內進入閣樓。洗澡、煮食與室內活動會增加空氣中的水分；若天花板周圍有孔洞或縫隙，暖濕空氣可能流入較冷的閣樓並在表面凝結。浴室排風、廚房排風或乾衣機若排向閣樓而不是室外，也可能增加閣樓的水分負荷。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-ATTIC-EPA",
+        "S-ATTIC-DOE"
+      ],
+      "text": "本段「第二種是水蒸氣由室內進入閣樓。洗澡、煮食與室內活動會增加」的說明參照 Remodeling Your Home and Indoor Air Quality、Guide to Durable Attics；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-signs-overlap",
+      "text": "為什麼兩種問題容易混淆？"
+    },
+    {
+      "type": "paragraph",
+      "text": "無論水分是從屋頂漏入，還是室內空氣冷凝，都可能讓保溫材潮濕、木材出現變色或霉斑，也可能造成異味。部分痕跡還會隨著降雨、室外溫度、室內濕度與通風狀況變化。這些跡象有助於提出假設，但不能代替追查水分路徑。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-ATTIC-DOE",
+        "S-ATTIC-EPA"
+      ],
+      "text": "本段「無論水分是從屋頂漏入，還是室內空氣冷凝，都可能讓保溫材潮」的說明參照 Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-to-investigate-safely",
+      "text": "調查時應比較哪些線索？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "檢查屋面、泛水、煙囪周圍與其他穿透位置是否有損壞或雨水進入痕跡。",
+        "查看潮濕是否集中在屋簷附近、屋面接縫或特定穿透點周圍。",
+        "確認浴室、廚房與乾衣機排氣是否真正排到室外。",
+        "檢查天花板穿孔、閣樓入口與管線周圍是否有空氣洩漏路徑。",
+        "在不同天氣或季節記錄變化；若範圍不明或涉及結構安全，交由具相關經驗的專業人員調查。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-ATTIC-DOE",
+        "S-ATTIC-EPA"
+      ],
+      "text": "本段「調查時應比較哪些線索？」的說明參照 Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "不要只因閣樓有霉味就判定屋頂漏水，也不要只看到保溫材表面乾燥便排除曾經進水。閣樓檢查涉及屋頂承載、電線與可能受污染的材料；不熟悉環境時不應任意踩踏或拆除。",
+      "title": "不要只因閣樓有霉味就判定屋頂漏水"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-ATTIC-DOE",
+        "S-ATTIC-EPA"
+      ],
+      "text": "本段「調查時應比較哪些線索？」的說明參照 Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-attic-moisture",
+      "text": "重點整理"
+    },
+    {
+      "type": "paragraph",
+      "text": "屋頂漏水與閣樓冷凝的表面症狀可能重疊，但水分來源和改善方式不同。前者需要阻止雨水進入，後者則通常需要檢查室內空氣洩漏、排氣路徑與閣樓通風。先追查水分從哪裡來，再決定修繕方向，才能避免只處理表面症狀。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-ATTIC-DOE",
+        "S-ATTIC-EPA"
+      ],
+      "text": "本段「屋頂漏水與閣樓冷凝的表面症狀可能重疊，但水分來源和改善方」的說明參照 Guide to Durable Attics、Remodeling Your Home and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-with-carpet-feel-damper",
+    "why-can-a-house-in-a-humid-climate-need-different-strategies"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "risk_level": "YELLOW"
+}

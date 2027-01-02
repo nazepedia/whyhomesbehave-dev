@@ -1,0 +1,158 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Furniture Against a Wall Can Hide Condensation | Why Homes Behave",
+  "meta_description": "Explains why blocking circulation at a wall corner makes it harder for indoor air to warm a cold surface, allowing condensation to stay out of sight.",
+  "h1": "Why Can Furniture Against a Wall Hide Condensation Behind It?",
+  "dek": "Furniture separates indoor air from the wall corner. EPA recommends moving furniture away from wall corners to promote air and heat circulation, which carries warmth to cold surfaces.",
+  "answer_first": "When furniture blocks a wall corner, warmer room air cannot easily reach that surface. EPA pairs moving furniture away from wall corners with using fans, aiming to increase circulation that brings heat to cold surfaces. Furniture does not generate water; it can make an already cold surface harder to warm while keeping the resulting moisture out of view.",
+  "claim_ids": [
+    "FURC-01",
+    "FURC-02",
+    "FURC-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "EPA-MOLD-GUIDE-CH2"
+  ],
+  "claims": [
+    {
+      "claim_id": "FURC-01",
+      "text": "EPA recommends using fans and moving furniture away from wall corners to promote air and heat circulation.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "Part of the list of steps aimed at raising cold surface temperatures.",
+      "limitations": "It does not say all furniture placed against walls causes condensation, nor does it specify how much clearance to leave."
+    },
+    {
+      "claim_id": "FURC-02",
+      "text": "The page states that circulation carries heat to cold surfaces.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "The same sentence explains why increasing circulation matters.",
+      "limitations": "Does not quantify how much the surface temperature rises."
+    },
+    {
+      "claim_id": "FURC-03",
+      "text": "Increasing air circulation is one method listed in guidance for raising surface temperature and thereby reducing condensation moisture.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ],
+      "supports": "The schools and commercial buildings remediation chapter states that surface temperature can be raised through insulation or increased air circulation to prevent moisture from condensation.",
+      "limitations": "Not intended as a residential furniture placement code. It lists circulation alongside insulation as a way to raise surface temperature and gives no furniture dimensions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "Moving furniture away from wall corners promotes air and heat circulation, bringing heat to cold surfaces.",
+      "limitations": "General guidance with no distances or incidence rates. Cannot attribute all stains behind walls to furniture."
+    },
+    {
+      "source_id": "EPA-MOLD-GUIDE-CH2",
+      "title": "Mold Remediation in Schools and Commercial Buildings Guide: Chapter 2",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage (based on EPA 402-K-01-001, reprinted September 2008)",
+      "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-2",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Increasing air circulation is listed as a method to raise surface temperature and reduce moisture from condensation.",
+      "limitations": "Guidance for schools and commercial buildings, not a furniture layout standard."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "When a sofa or bookcase sits tight against an exterior wall, it traps a pocket of space that rarely swaps air with the rest of the room. If that surface was already relatively cold, it now has an even harder time receiving warmth from indoor air. Water can condense there while the middle of the room looks completely dry."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "circulation-is-how-heat-arrives",
+      "text": "Heat has to be carried to the surface by air"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA states that using fans and moving furniture away from wall corners promotes air and heat circulation. The next sentence explains why: circulation carries heat to cold surfaces. Furniture is mentioned because it blocks that path—not because upholstery gives off water."
+    },
+    {
+      "type": "source_note",
+      "text": "Moving furniture and delivering heat through circulation come from EPA’s home moisture page.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-other-guide-names-the-same-mechanism",
+      "text": "The other guide also frames circulation as raising surface temperature"
+    },
+    {
+      "type": "paragraph",
+      "text": "The remediation chapter for schools and commercial buildings states the formula even more briefly: to prevent moisture from condensation, you can raise the surface temperature or reduce the moisture in the air. Methods for raising surface temperature include insulating or increasing air circulation. The home page’s furniture advice is simply a room-scale example of the second method. Neither page claims that circulation removes water from the air."
+    },
+    {
+      "type": "table",
+      "caption": "How far these two pages let you infer about moisture behind furniture.",
+      "headers": [
+        "Inference",
+        "Stated in the sources?",
+        "What is still missing"
+      ],
+      "rows": [
+        [
+          "Blocking circulation makes a surface harder to warm",
+          "The home page links moving furniture to delivering heat.",
+          "No temperature-difference figures."
+        ],
+        [
+          "A colder surface is more likely to condense water",
+          "The remediation chapter lists raising surface temperature as a way to reduce condensation.",
+          "Does not claim that explains any specific stain behind a wall."
+        ],
+        [
+          "Furniture creates the water",
+          "Neither page says this.",
+          "Water vapor comes from moisture already in the air or another water source."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "Increasing air circulation is listed as a method to raise surface temperature and reduce moisture from condensation.",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Pulling furniture back is not a wall inspection",
+      "text": "If you find water after moving furniture away, it could still be condensation or liquid water coming from somewhere else. This article only explains why the guidance advises against leaving wall corners with stagnant air."
+    }
+  ],
+  "related_articles": [
+    "why-can-moving-air-warm-a-cold-surface",
+    "why-does-still-air-near-a-cold-wall-stay-wet",
+    "why-do-cold-surfaces-collect-water-first"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "FURNITURE-HIDES-CONDENSATION",
+  "locale": "en-US",
+  "slug": "why-can-furniture-against-a-wall-hide-condensation",
+  "translation_of": "FURNITURE-HIDES-CONDENSATION",
+  "topic_id": "condensation"
+}

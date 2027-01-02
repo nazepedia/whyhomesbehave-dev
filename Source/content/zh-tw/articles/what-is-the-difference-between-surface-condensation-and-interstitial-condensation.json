@@ -1,0 +1,376 @@
+{
+  "content_id": "whb-cond-03-04",
+  "locale": "zh-TW",
+  "slug": "what-is-the-difference-between-surface-condensation-and-interstitial-condensation",
+  "translation_of": "whb-cond-03-04",
+  "topic_id": "condensation",
+  "seo_title": "表面結露與構造內結露有什麼不同？｜住宅現象研究室",
+  "meta_description": "清楚區分可見的表面結露與隱藏於牆體或屋頂空腔內的構造內結露，解析空氣滲漏與水氣擴散差異、季節乾燥平衡與 Glaser 模型的條件限制。",
+  "h1": "表面結露與構造內結露有什麼不同？",
+  "dek": "兩者遵循相同的露點物理原理，但發生位置、可見性與乾燥難度截然不同；隱蔽於構造層內的結露往往難以察覺，長期累積的潛在後果也遠高於一般表面水霧。",
+  "answer_first": "表面結露發生在看得到的室內表面（如窗玻璃、鏡子或冷牆角），容易察覺也較容易乾燥；構造內結露則發生在牆體、屋頂或樓板等多層構造內部看不見的空腔與界面，多由空氣滲漏或水氣擴散帶入濕氣所致，一旦受潮速率大於乾燥能力，就可能造成隱藏黴菌、保溫失效或結構腐朽。實際風險高度取決於當地氣候、氣密連續性與材料透濕配置。",
+  "risk_level": "RED",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "NISTIR-4821"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "statement": "表面結露發生於可見的室內表面，當表面溫度低於或等於鄰近空氣露點溫度時出現；一般較容易被及時察覺並擦拭乾燥（U.S. EPA 建議受潮材料宜於 24–48 小時內乾透以抑制黴菌）。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S06"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle",
+      "text": "表面結露發生於可見的室內表面，當表面溫度低於或等於鄰近空氣露點溫度時出現；一般較容易被及時察覺並擦拭乾燥（U.S. EPA 建議受潮材料宜於 24–48 小時內乾透以抑制黴菌）。",
+      "risk_level": "GREEN",
+      "supports": "ISO 13788 及 EPA 的建築濕氣控制資料支持，表面結露取決於局部表面溫度與周圍空氣露點的關係；EPA 亦提供表面受潮與乾燥的一般指引。",
+      "limitations": "ISO 13788 提供簡化濕熱計算架構，EPA 指引則是通用住宅建議；個別表面仍須量測溫度與濕度。"
+    },
+    {
+      "claim_id": "C02",
+      "statement": "構造內結露（亦稱壁體內或屋頂構造內結露）發生於牆體、屋頂、樓板等多層圍護結構內部不可見的空腔或材料界面；由於難以目視發現且乾燥速度慢，若持續發生，可能導致保溫材受潮劣化、金屬件腐蝕、隱藏黴菌與木質構件腐朽。",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "構造內結露（亦稱壁體內或屋頂構造內結露）發生於牆體、屋頂、樓板等多層圍護結構內部不可見的空腔或材料界面；由於難以目視發現且乾燥速度慢，若持續發生，可能導致保溫材受潮劣化、金屬件腐蝕、隱藏黴菌與木質構件腐朽。",
+      "risk_level": "GREEN",
+      "supports": "ISO 13788、EPA 及 WHO 的潮濕／黴菌資料支持，構造內部的隱蔽受潮可能不易察覺，若長期存在可能影響材料耐久與室內空氣品質。",
+      "limitations": "資料提供一般風險說明，不代表某個牆體空腔已經受潮或滋生黴菌；需現場檢查確認。"
+    },
+    {
+      "claim_id": "C03",
+      "statement": "在多數住宅案例中，經由牆體縫隙與穿孔處之「空氣滲漏（對流搬運）」進入構造內部的水氣量，往往遠大於單純透過完整建材之「水氣擴散（diffusion）」；因此氣密層連續性通常比單獨挑選防潮膜更為關鍵。",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "在多數住宅案例中，經由牆體縫隙與穿孔處之「空氣滲漏（對流搬運）」進入構造內部的水氣量，往往遠大於單純透過完整建材之「水氣擴散（diffusion）」；因此氣密層連續性通常比單獨挑選防潮膜更為關鍵。",
+      "risk_level": "GREEN",
+      "supports": "EPA 的濕氣控制指南及 Building Science Corporation 的濕氣控制摘要說明，空氣滲漏可攜帶水分進入構造，而水氣擴散是不同的材料傳輸機制。",
+      "limitations": "兩種傳輸的相對比重受開孔大小、壓差、材料透濕性及氣候影響；不能將某一數量級差異套用於所有住宅。"
+    },
+    {
+      "claim_id": "C04",
+      "statement": "空氣滲漏與傳導性熱橋是不同的水分與熱量傳輸機制；但窗牆接點等構造交界可能同時存在氣密不連續與保溫缺陷，因此需要分別評估空氣路徑及固體熱流路徑。",
+      "source_ids": [
+        "S02",
+        "S04",
+        "NISTIR-4821"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "空氣滲漏與傳導性熱橋是不同的水分與熱量傳輸機制；但窗牆接點等構造交界可能同時存在氣密不連續與保溫缺陷，因此需要分別評估空氣路徑及固體熱流路徑。",
+      "supports": "NISTIR 4821 將窗牆接點及其他構造交界列為可能同時存在空氣滲漏、氣密層不連續、保溫缺陷與熱橋的位置；EPA 與 Building Science Corporation 亦分別說明空氣滲漏攜帶水氣及固體熱橋的不同作用。",
+      "limitations": "NISTIR 4821 提供建築節點缺陷案例，不表示每個節點都具備所有缺陷；ISO 13788 的簡化方法不模擬空氣滲漏，不能用它量化兩種機制的疊加程度。",
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C05",
+      "statement": "ISO 13788 提供的穩態 Glaser 計算方法可用於初步檢視構造層內的結露傾向，但因採用月平均穩態假設，忽略了毛細傳導、建材調濕緩衝、雨水滲入與空氣滲漏，故不可單憑簡易計算推定現場完全不會出現受潮風險。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline",
+      "text": "ISO 13788 提供的穩態 Glaser 計算方法可用於初步檢視構造層內的結露傾向，但因採用月平均穩態假設，忽略了毛細傳導、建材調濕緩衝、雨水滲入與空氣滲漏，故不可單憑簡易計算推定現場完全不會出現受潮風險。",
+      "risk_level": "GREEN",
+      "supports": "ISO 13788 與 ASHRAE Fundamentals 支持以簡化 Glaser 方法作為初步濕熱篩檢，並須注意其穩態與月平均假設。",
+      "limitations": "簡化模型沒有涵蓋所有動態濕熱現象，不能單憑計算結果宣稱實際構造完全不會受潮。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "ISO 13788 — Hygrothermal performance of building components and building elements",
+      "publisher": "International Organization for Standardization (ISO)",
+      "url": "https://www.iso.org/standard/51615.html",
+      "source_type": "standard",
+      "supports": "支持區分室內表面臨界濕度風險與構造內結露（Glaser 計算方法）之國際標準架構，以及該穩態模型在忽略毛細作用與氣流滲漏方面的已知限制。",
+      "limitations": "ISO 13788 屬於簡化穩態計算標準，實際工程在複雜氣候（如冷暖季交替或高濕高雨地區）常需進一步搭配瞬態濕熱模擬（如熱濕耦合分析）與現場檢驗。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance",
+      "source_type": "government",
+      "supports": "支持表面結露與隱藏構造內受潮之區別、空氣滲漏攜帶水氣進入空腔的風險、防潮層與氣候匹配原則，以及受潮與乾燥平衡的重要性。",
+      "limitations": "EPA 文件主要面向設計、施工與維護通則，特定牆體是否安全須視當地氣候區、室內壓差與詳細層疊斷面而定。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "支持水氣擴散、空氣對流濕氣傳遞、溫度梯度與材料透濕率（vapor permeance）等基礎物理理論。",
+      "limitations": "手冊提供一般建築物理原理，未針對單一既成住宅隱蔽部進行現況判定。",
+      "claim_ids": [
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S04",
+      "title": "BSD-012: Moisture Control for New Residential Buildings",
+      "publisher": "Building Science Corporation",
+      "url": "https://buildingscience.com/documents/digests/bsd-012-moisture-control-for-new-residential-buildings",
+      "source_type": "technical_institution",
+      "supports": "支持建築科學實務中「空氣滲漏通常比純水氣擴散攜帶更多水氣」以及「避免雙側低透濕防潮陷阱、保留乾燥路徑」之核心原則。",
+      "limitations": "BSC 技術摘要多根植於北美各氣候區建築經驗；鋼筋混凝土牆與輕型木構造牆在儲濕與乾燥行為上存在顯著差異，應用時需對應具體構造。",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S05",
+      "title": "WHO Guidelines for Indoor Air Quality: Dampness and Mould",
+      "publisher": "World Health Organization (WHO)",
+      "url": "https://www.who.int/publications/i/item/9789289041683",
+      "source_type": "intergovernmental",
+      "supports": "支持隱藏潮濕與構造內部持續積濕可能誘發黴菌增生與室內空氣品質疑慮之健康背景。",
+      "limitations": "報告著重於潮濕／黴菌暴露與健康的關聯，不直接提供建築外殼修復或開孔檢測施工規範。",
+      "claim_ids": [
+        "C02"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S06",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government",
+      "supports": "支持可見表面受潮與表面結露處理的 24–48 小時乾燥一般指引。",
+      "limitations": "此原則主要針對可觸及與可乾燥的室內表面；構造內隱蔽處一旦受潮，通常無法僅靠擦拭表面或短暫除濕解決。",
+      "claim_ids": [
+        "C01"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "NISTIR-4821",
+      "title": "NISTIR 4821: Envelope Design Guidelines for Federal Office Buildings: Thermal Integrity and Airtightness",
+      "publisher": "National Institute of Standards and Technology (NIST), U.S. Department of Commerce",
+      "source_type": "government",
+      "url": "https://www.wbdg.org/FFC/NIST/nist4821.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "NISTIR 4821 將窗牆接點、樓板牆面交界及牆屋頂接點列為可能出現空氣滲漏、氣密層中斷、保溫缺陷與熱橋的構造位置，並說明這些缺陷可能共同影響外殼熱濕性能。",
+      "limitations": "該指南以聯邦辦公建築設計與施工為背景，列出的是可能的構造缺陷案例；不能據此推定所有住宅牆體都存在這些問題。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "core-difference",
+      "text": "核心差異：發生位置、可見性與乾燥難度"
+    },
+    {
+      "type": "paragraph",
+      "text": "「結露」並不只發生在看得到的窗玻璃和浴室鏡子上。在建築物理裡，依據發生位置與後果嚴重度，一般會明確區分「表面結露（surface condensation）」與「構造內結露（interstitial condensation）」。兩者背後都是相同的物理原理——含水空氣冷卻到露點以下析出液態水——但它們對建築物帶來的潛在影響截然不同。"
+    },
+    {
+      "type": "table",
+      "caption": "表面結露與構造內結露之綜合比較",
+      "headers": [
+        "比較項目",
+        "表面結露（Surface Condensation）",
+        "構造內結露（Interstitial Condensation）"
+      ],
+      "rows": [
+        [
+          "發生位置",
+          "室內可見表面（玻璃、窗框、鏡子、冷外牆角落）",
+          "多層圍護結構內部（保溫層、牆體空腔、護牆板背面、屋頂木構內）"
+        ],
+        [
+          "肉眼可見性",
+          "高，通常可立即發現水霧或水珠",
+          "低，往往直到出現牆面水漬、鼓起、霉味或腐朽才察覺"
+        ],
+        [
+          "主要水氣來源",
+          "室內空氣中的濕氣直接接觸冷表面",
+          "經由縫隙滲漏的空氣（通常占主導）與穿過建材的水氣擴散"
+        ],
+        [
+          "乾燥與復原速度",
+          "較快，透過通風、擦拭或降低濕度即可處理",
+          "較慢，受阻於外覆層與低透濕材料，可能長期累積"
+        ],
+        [
+          "長期風險程度",
+          "視持續時間而定；若及時於 24–48 小時內乾燥，影響多限於局部表面",
+          "較高；若受潮長期大於乾燥，可能導致保溫失效、腐蝕、隱藏黴菌與結構劣化"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05",
+        "S06"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "表面與構造內結露分類及長期風險背景整理自 ISO 13788、U.S. EPA 濕氣控制指南與 WHO 報告；本表為風險概念比較，不代表單一住宅已存在隱蔽受潮。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-leakage-vs-diffusion",
+      "text": "濕氣怎麼鑽進牆裡？空氣滲漏 vs. 水氣擴散"
+    },
+    {
+      "type": "paragraph",
+      "text": "談到構造內結露，一般人最先想到的是「水蒸氣穿過牆壁」，也就是水氣擴散（vapor diffusion）。但建築科學研究與實務一再指出，真正把大量濕氣送進牆體或屋頂空腔的，往往不是透過完整石膏板或塗料的擴散作用，而是經由插座盒、管線穿孔、天花板燈具、窗框接縫等細小裂縫鑽入的「空氣滲漏（air leakage）」。"
+    },
+    {
+      "type": "table",
+      "caption": "濕氣進入構造內部的兩種主要途徑對照",
+      "headers": [
+        "傳輸機制",
+        "驅動力量",
+        "典型進入路徑",
+        "相對影響與控制重點"
+      ],
+      "rows": [
+        [
+          "空氣滲漏（對流搬運）",
+          "室內外風壓、煙囪效應（溫差浮力）、機械換氣壓差",
+          "窗框與牆體接縫、插座與開關盒、管線穿孔、閣樓檢修口",
+          "攜帶的水氣量通常遠高於純擴散；關鍵在於連續的氣密層"
+        ],
+        [
+          "水氣擴散（Vapor Diffusion）",
+          "構造兩側的水氣分壓差（高濃度向低濃度）",
+          "穿過石膏板、木材、保溫材、塗料等材料本體",
+          "速率相對慢，但仍須依當地氣候配置適當透濕層並保留乾燥方向"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "空氣滲漏與水氣擴散之相對作用整理自 U.S. EPA 濕氣控制文件與 Building Science Corporation 技術摘要；實際比重依牆體開孔程度與壓差條件而異。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "drying-balance-and-climate",
+      "text": "為什麼「能不能乾」比「有沒有進水氣」更關鍵？"
+    },
+    {
+      "type": "paragraph",
+      "text": "嚴格來說，絕大多數建築圍護結構在特定季節多少都會接觸到水氣。構造內是否會真正出問題，往往取決於「年度／季節性的受潮量與乾燥潛能是否失衡」。在寒冷冬季暖氣季節，水氣傾向從溫暖的室內往冰冷的外側移動；但在炎熱潮濕、長時間開冷氣的夏季（特別是亞熱帶或海洋性氣候），方向卻正好相反——室外暖濕空氣會往冷涼的室內側推動！"
+    },
+    {
+      "type": "paragraph",
+      "text": "這也解釋了為什麼「照抄寒冷地區做法」或「內外兩側都貼不透濕薄膜（雙層防潮陷阱）」反而容易釀禍。一旦少數濕氣透過施工縫隙或意外滲水進入夾層，卻找不到向室內或室外任一方向順利散失的路徑，它就會在涼冷的界面反覆凝結累積。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S04",
+        "NISTIR-4821"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "構造內部受潮、乾燥潛能及窗牆接點缺陷的說明參照 EPA、Building Science Corporation 與 NISTIR 4821；NISTIR 4821 指出構造交界可能同時存在氣密中斷、保溫缺陷及熱橋，但不代表每個節點都有全部缺陷。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "modeling-limits",
+      "text": "計算工具與現場的落差：ISO 13788（Glaser 法）的限制"
+    },
+    {
+      "type": "paragraph",
+      "text": "在建築設計階段，工程師常會參考國際標準 ISO 13788 中的 Glaser 計算方法，用月平均溫濕度與材料透濕率來檢核牆體內部是否可能達到露點。這是一個有用的基礎篩檢工具，但它屬於簡化穩態模型：它並不納入空氣滲漏帶入的對流水氣、材料的毛細吸水與調濕緩衝、外牆雨水侵入，以及日照造成的水氣反向驅動。因此即使紙面計算未顯示結露，實務上仍取決於施工氣密品質、雨水管理與室內空調使用方式。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "高風險特徵應交由專業評估",
+      "text": "若建築物出現難以用表面結露解釋的徵兆，例如內牆表面大片起泡剝落、持續性霉味但找不到可見水滴、或冬季以外季節冷氣房外牆內側異常濕冷，可能涉及隱藏式構造內受潮或滲漏。切勿自行貿然加貼不透氣的防潮壁紙或密封塗料覆蓋表面，以免反而切斷構造向室內乾燥的路徑；建議由具建築外殼經驗的專業人員以儀器（如濕度計、紅外線熱影像或局部檢視）確認。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C05"
+      ],
+      "text": "ISO 13788 Glaser 方法之適用範圍與假設限制整理自 ISO 標準與 ASHRAE 基礎手冊；不同構造系統須視氣候與施工細節進一步評估。"
+    }
+  ],
+  "related_articles": [
+    "what-role-does-thermal-bridging-play-in-window-condensation",
+    "why-can-a-skylight-collect-more-condensation",
+    "why-can-a-closet-door-show-condensation"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "robots": "inherit"
+}

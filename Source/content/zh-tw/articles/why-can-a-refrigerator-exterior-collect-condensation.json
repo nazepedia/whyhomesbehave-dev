@@ -1,0 +1,219 @@
+{
+  "content_id": "whb-zh-why-can-a-refrigerator-exterior-collect-condensation",
+  "locale": "zh-TW",
+  "slug": "why-can-a-refrigerator-exterior-collect-condensation",
+  "translation_of": "whb-zh-why-can-a-refrigerator-exterior-collect-condensation",
+  "topic_id": "condensation",
+  "seo_title": "為什麼冰箱外殼會積水珠？了解冰箱外部結露原因",
+  "meta_description": "冰箱外殼出現水珠，可能與室內濕度、表面溫度及防露加熱設計有關。了解結露條件、常見影響因素與檢查方向。",
+  "h1": "為什麼冰箱外殼會積水珠？",
+  "dek": "冰箱外殼的水珠通常是周圍濕空氣遇到較冷的外部表面後形成的結露。是否發生，取決於局部表面溫度有沒有低於周圍空氣的露點，也與機型的防露設計及環境濕度有關。",
+  "answer_first": "先看冰箱外殼的局部表面是否比周圍空氣冷到低於露點。潮濕天氣會提高結露機會；部分機型使用防露加熱器來提高門縫或櫃體局部溫度，但控制方式因型號而異。",
+  "claim_ids": [
+    "C01-01",
+    "C01-02",
+    "C01-03",
+    "C01-04"
+  ],
+  "source_ids": [
+    "ASHRAE16",
+    "NWS_DEW",
+    "GE_FRIDGE"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01-01",
+      "text": "當冰箱外殼的局部表面溫度低於接觸它的室內空氣露點時，空氣中的水蒸氣可能凝結成液態水珠。",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：National Weather Service（Dew Point vs. Humidity）：說明露點與空氣水氣含量的關係，可用來解釋環境濕度對結露的影響。",
+      "limitations": "適用限制包括：National Weather Service（Dew Point vs. Humidity）：氣象科普資料，沒有提供冰箱外殼的特定表面溫度或結露門檻。。資料提供一般原理或技術指引，不能單獨替代特定房屋現場量測。"
+    },
+    {
+      "claim_id": "C01-02",
+      "text": "室內空氣越潮濕，或冰箱局部表面越冷，表面達到露點條件的可能性通常越高；這種現象不必然代表冷媒系統故障。",
+      "source_ids": [
+        "GE_FRIDGE",
+        "NWS_DEW"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：GE Appliances（Refrigerator - Moisture on the Exterior）：說明部分冰箱設有防露加熱器、節能功能可能控制加熱器，以及門封條和安裝間隙等檢查項目。；National Weather Service（Dew Point vs. Humidity）：說明露點與空氣水氣含量的關係，可用來解釋環境濕度對結露的影響。",
+      "limitations": "適用限制包括：GE Appliances（Refrigerator - Moisture on the Exterior）：內容適用於 GE Appliances 所涵蓋的機型與功能，不可直接推定其他品牌或所有型號具有相同配置。；National Weather Service（Dew Point vs. Humidity）：氣象科普資料，沒有提供冰箱外殼的特定表面溫度或結露門檻。。資料提供一般原理或技術指引，不能單獨替代特定房屋現場量測。"
+    },
+    {
+      "claim_id": "C01-03",
+      "text": "部分冰箱型號設有防露加熱器，可能配置於冷凍室周圍或兩扇門之間；某些節能設定會關閉這類加熱器。",
+      "source_ids": [
+        "GE_FRIDGE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：GE Appliances（Refrigerator - Moisture on the Exterior）：說明部分冰箱設有防露加熱器、節能功能可能控制加熱器，以及門封條和安裝間隙等檢查項目。",
+      "limitations": "適用限制包括：GE Appliances（Refrigerator - Moisture on the Exterior）：內容適用於 GE Appliances 所涵蓋的機型與功能，不可直接推定其他品牌或所有型號具有相同配置。。資料提供一般原理或技術指引，不能單獨替代特定房屋現場量測。"
+    },
+    {
+      "claim_id": "C01-04",
+      "text": "門封條破損、門縫附近的氣流與安裝間隙等因素，也可能影響特定位置的外部水氣問題；實際設定與檢查方式應依機型說明為準。",
+      "source_ids": [
+        "GE_FRIDGE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：GE Appliances（Refrigerator - Moisture on the Exterior）：說明部分冰箱設有防露加熱器、節能功能可能控制加熱器，以及門封條和安裝間隙等檢查項目。",
+      "limitations": "適用限制包括：GE Appliances（Refrigerator - Moisture on the Exterior）：內容適用於 GE Appliances 所涵蓋的機型與功能，不可直接推定其他品牌或所有型號具有相同配置。。資料提供一般原理或技術指引，不能單獨替代特定房屋現場量測。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment: Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "說明表面結露的露點條件，以及窗框等局部冷點會影響表面溫度。",
+      "limitations": "資料以建築圍護結構與窗戶為主，並非針對所有冰箱機型的測試。",
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
+    },
+    {
+      "source_id": "NWS_DEW",
+      "title": "Dew Point vs. Humidity",
+      "publisher": "National Weather Service",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "supports": "說明露點與空氣水氣含量的關係，可用來解釋環境濕度對結露的影響。",
+      "limitations": "氣象科普資料，沒有提供冰箱外殼的特定表面溫度或結露門檻。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "GE_FRIDGE",
+      "title": "Refrigerator - Moisture on the Exterior",
+      "publisher": "GE Appliances",
+      "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17962",
+      "supports": "說明部分冰箱設有防露加熱器、節能功能可能控制加熱器，以及門封條和安裝間隙等檢查項目。",
+      "limitations": "內容適用於 GE Appliances 所涵蓋的機型與功能，不可直接推定其他品牌或所有型號具有相同配置。",
+      "accessed_at": "2027-01-01",
+      "source_type": "company",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-droplets-form",
+      "text": "水珠是怎麼形成的？"
+    },
+    {
+      "type": "paragraph",
+      "text": "冰箱內部需要維持低溫，部分外殼、門框或門縫附近的表面也可能因此比室內空氣冷。當潮濕的室內空氣接觸這些表面，若表面溫度低於空氣露點，靠近表面的空氣就可能達到飽和，水蒸氣轉成液態水，形成看得見的水珠。這與冰飲杯外壁出現水珠的原理相同。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW"
+      ],
+      "text": "本段「水珠是怎麼形成的？」參照National Weather Service資料；來源涵蓋說明露點與空氣水氣含量的關係，可用來解釋環境濕度對結露的影響。。適用限制為氣象科普資料，沒有提供冰箱外殼的特定表面溫度或結露門檻。；個別住宅仍須依現場條件判斷。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-changes-the-risk",
+      "text": "哪些條件會增加外殼結露機會？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "環境濕度偏高：雨季、潮濕廚房或室內除濕不足時，空氣露點可能升高。",
+        "局部表面偏冷：櫃體設計、門框結構、冷氣直吹或周圍散熱條件，可能使局部表面更容易低於露點。",
+        "防露功能設定：某些型號有防露加熱器或相關節能控制；若加熱器停止運作，特定部位可能更容易出現水珠。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "GE_FRIDGE"
+      ],
+      "text": "本段「哪些條件會增加外殼結露機會？」參照National Weather Service、GE Appliances資料；來源涵蓋說明露點與空氣水氣含量的關係，可用來解釋環境濕度對結露的影響。；說明部分冰箱設有防露加熱器、節能功能可能控制加熱器，以及門封條和安裝間隙等檢查項目。。適用限制為氣象科普資料，沒有提供冰箱外殼的特定表面溫度或結露門檻。；內容適用於 GE Appliances 所涵蓋的機型與功能，不可直接推定其他品牌或所有型號具有相同配置。；個別住宅仍須依現場條件判斷。"
+    },
+    {
+      "type": "paragraph",
+      "text": "GE Appliances 說明，部分機型的防露加熱器位於冷凍室周圍或冷藏門之間，並可能由 Energy Saver 功能控制。這只是部分機型的設計，不能假定每台冰箱都有相同的加熱器或控制選項。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "GE_FRIDGE"
+      ],
+      "text": "本段「哪些條件會增加外殼結露機會？」參照GE Appliances資料；來源涵蓋說明部分冰箱設有防露加熱器、節能功能可能控制加熱器，以及門封條和安裝間隙等檢查項目。。適用限制為內容適用於 GE Appliances 所涵蓋的機型與功能，不可直接推定其他品牌或所有型號具有相同配置。；個別住宅仍須依現場條件判斷。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-check",
+      "text": "可以先檢查什麼？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "確認水珠集中在門縫、門框、側板，還是整片外殼；位置有助於辨識是否與局部冷點或防露設計有關。",
+        "檢查門封條是否有裂損、變形或被食物包裝卡住，並確認冰箱四周保留原廠要求的散熱間隙。",
+        "查看該型號說明書，確認是否有防露或節能設定；不要在未查閱說明書前任意調整不熟悉的設定。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "GE_FRIDGE"
+      ],
+      "text": "本段「可以先檢查什麼？」參照GE Appliances資料；來源涵蓋說明部分冰箱設有防露加熱器、節能功能可能控制加熱器，以及門封條和安裝間隙等檢查項目。。適用限制為內容適用於 GE Appliances 所涵蓋的機型與功能，不可直接推定其他品牌或所有型號具有相同配置。；個別住宅仍須依現場條件判斷。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要只憑水珠判定故障",
+      "text": "若水珠持續大量出現、伴隨冰箱無法維持溫度、門封條明顯損壞，或水流進電氣部位，應依原廠指引聯絡合格維修人員。僅憑外殼有水珠，無法判定故障位置。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "GE_FRIDGE"
+      ],
+      "text": "本段「可以先檢查什麼？」參照GE Appliances資料；來源涵蓋說明部分冰箱設有防露加熱器、節能功能可能控制加熱器，以及門封條和安裝間隙等檢查項目。。適用限制為內容適用於 GE Appliances 所涵蓋的機型與功能，不可直接推定其他品牌或所有型號具有相同配置。；個別住宅仍須依現場條件判斷。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "判斷重點"
+    },
+    {
+      "type": "paragraph",
+      "text": "冰箱外殼結露的關鍵不是「冰箱裡有多冷」，而是外殼局部表面與室內空氣露點之間的關係。環境濕度、表面溫度和機型的防露設計共同決定結果。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "NWS_DEW",
+        "GE_FRIDGE"
+      ],
+      "text": "本段「判斷重點」參照National Weather Service、GE Appliances資料；來源涵蓋說明露點與空氣水氣含量的關係，可用來解釋環境濕度對結露的影響。；說明部分冰箱設有防露加熱器、節能功能可能控制加熱器，以及門封條和安裝間隙等檢查項目。。適用限制為氣象科普資料，沒有提供冰箱外殼的特定表面溫度或結露門檻。；內容適用於 GE Appliances 所涵蓋的機型與功能，不可直接推定其他品牌或所有型號具有相同配置。；個別住宅仍須依現場條件判斷。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "what-is-the-relationship-between-relative-humidity-and-condensation-risk",
+    "what-happens-when-warm-moist-air-hits-a-cold-surface"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

@@ -1,0 +1,203 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼密閉的房子會一直潮？｜住宅現象研究室",
+  "meta_description": "密閉的房子會把淋浴和煮飯的水氣留在室內，除非風扇排到室外。新風系統稀釋剩下的部分，不會消去水分來源。",
+  "h1": "為什麼比較密閉的房子反而會一直潮？",
+  "dek": "密閉減慢的是無意的換氣。人加上去的水分並不會跟著減慢。",
+  "answer_first": "在密閉的房子裡，淋浴、煮飯和晾衣仍會加水氣，漏出去帶走水氣的空氣卻變少。美國環保署的對應是把這些活動的空氣排走。ENERGY STAR 再加上被設計的新風，因為密閉的認證住宅應該有意地稀釋室內空氣。CDC 仍然希望濕度不高於 50%。",
+  "claim_ids": [
+    "TIG-01",
+    "TIG-02",
+    "TIG-03"
+  ],
+  "source_ids": [
+    "ESTAR-IAQ",
+    "EPA-MOLD",
+    "CDC-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "TIG-01",
+      "text": "會產生水分的活動仍然需要排氣或開窗。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "美國環保署列出這些做法來幫助降低濕度。",
+      "limitations": "室外空氣更濕時，開窗並沒有幫助。"
+    },
+    {
+      "claim_id": "TIG-02",
+      "text": "認證的密閉住宅搭配有意的新風與室外排氣。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ],
+      "supports": "ENERGY STAR 把兩項配備放在一起描述。",
+      "limitations": "該頁沒有描述每一個只打了密封膠的改建。"
+    },
+    {
+      "claim_id": "TIG-03",
+      "text": "不會因為房子比較密閉，濕度上限就提高。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "CDC-MOLD"
+      ],
+      "supports": "CDC 對住宅的「不高於 50%」是一般建議。",
+      "limitations": "達到 50% 不能證明牆體內部是乾的。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-IAQ",
+      "title": "Indoor Air Quality Features",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/newhomes/features-benefits/indoor-air-quality-features",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR 說明全屋新風系統會穩定送入室外空氣並稀釋室內污染物。烹飪會放出濕氣與其他污染物，美國能源部建議每次使用烤箱或爐具時使用排到室外的抽油煙機。洗澡的熱濕空氣會提高室內濕度，並可能導致黴菌；浴室排風應接到室外。",
+      "limitations": "該頁描述的是 ENERGY STAR 認證住宅的配備。許多既有住宅沒有這些風扇或全屋系統，不能假設結果相同。"
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國環保署建議室內相對濕度低於 60%，理想是 30% 到 50%；漏水或濺濕後於 24 到 48 小時內弄乾；窗、牆或管線出現結露時應擦乾表面並降低水氣來源；淋浴時開浴室排風扇或窗戶；煮飯或使用洗碗機時排氣或開窗；乾衣機盡可能排到室外；必要時使用冷氣或除濕機。該頁也說明為冷水管加裝保溫可幫助減少結露，並可在可行時增加空氣流動。",
+      "limitations": "這是給一般民眾的說明，不能代替房屋檢查，也不能判定污漬是否為漏水，或提供醫療建議。"
+    },
+    {
+      "source_id": "CDC-MOLD",
+      "title": "Mold",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "source_type": "Public-health guidance",
+      "url": "https://www.cdc.gov/mold-health/about/index.html",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國疾病管制與預防中心說明黴菌生長在有水分的地方，包括漏水周圍或淹水之後；它可長在紙、木材、石膏板、地毯與織物上。室內濕度應盡量保持偏低，全天不高於 50%，必要時用冷氣或除濕機。清理黴菌的同時必須處理水分問題。淹水後應在 24 到 48 小時內弄乾。",
+      "limitations": "這是與健康相關的清理與預防說明，不是針對單一建築的診斷，也不是施工規範。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sources-remain",
+      "text": "來源不會跟著變密閉"
+    },
+    {
+      "type": "paragraph",
+      "text": "人、淋浴、鍋子和濕衣服會放出水，和牆密不密閉無關。漏氣的房子裡，一部分水氣會從無意的縫隙離開。密閉的房子縫隙較小，所以同樣的淋浴會把室內濕度抬得更高，除非風扇把空氣送到室外。"
+    },
+    {
+      "type": "source_note",
+      "text": "美國環保署的降濕清單談的是這些活動，不是牆有多漏。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "designed-air",
+      "text": "密閉的房子應該有意通風"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR 認證住宅包含全屋新風，送入室外空氣並稀釋污染物，再加上排到室外的浴室與廚房風扇。該頁描述的是一套組合：控制漏氣，然後有意地通風。一棟被密封、卻沒有排氣的房子，不是那套組合。"
+    },
+    {
+      "type": "source_note",
+      "text": "認證住宅被描述為同時有新風與室外排氣。",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ceiling",
+      "text": "濕度仍然有公共衛生的上限"
+    },
+    {
+      "type": "paragraph",
+      "text": "CDC 說室內濕度盡量低、全天不高於 50%，必要時用冷氣或除濕機，並修漏水，讓黴菌沒有水分。密閉不改變這個上限。它改變的是日常居住多快會撞上這個上限。"
+    },
+    {
+      "type": "source_note",
+      "text": "CDC 的 50% 是全天上限，不是密閉程度的目標。",
+      "source_ids": [
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "observe",
+      "text": "可以觀察什麼"
+    },
+    {
+      "type": "paragraph",
+      "text": "確認浴室和廚房風扇是否把空氣送出建築。如果房子做過氣密，問有沒有加上被設計的新風。密閉浴室在淋浴後濕度偏高，是這個機制，不是油漆突然失效。"
+    },
+    {
+      "type": "table",
+      "caption": "密閉改變的是出口，不是來源",
+      "headers": [
+        "狀況",
+        "對水分的影響",
+        "缺的那一塊"
+      ],
+      "rows": [
+        [
+          "無意漏氣變少",
+          "水氣留得更久",
+          "排到室外"
+        ],
+        [
+          "沒有被設計的新風",
+          "稀釋變少",
+          "若房子已被密封，需要新風路徑"
+        ],
+        [
+          "只有除濕機沒有風扇",
+          "事後處理空氣",
+          "淋浴或煮飯時的排氣"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "用衛生紙看運轉中的浴室風扇是否往內吸，再找到室外的終點。",
+        "不要把房子密封卻讓淋浴水氣無處可去。",
+        "把 CDC 的 50% 當上限，不要把它當成隱藏漏水的證據。",
+        "在風扇運轉之後再讀濕度，不要只在蒸汽裡讀。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要隨便打洞讓房子「呼吸」",
+      "text": "隨便的洞不是通風系統。那是漏氣，在潮濕天氣還可能把水分帶進來。"
+    }
+  ],
+  "related_articles": [
+    "how-does-ventilation-remove-indoor-moisture",
+    "why-is-my-house-so-humid",
+    "why-does-a-bathroom-stay-humid-after-showering"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "TIGHT-HOUSE-HUMID",
+  "locale": "zh-TW",
+  "slug": "why-can-a-tight-house-stay-humid",
+  "translation_of": "TIGHT-HOUSE-HUMID",
+  "topic_id": "moisture"
+}

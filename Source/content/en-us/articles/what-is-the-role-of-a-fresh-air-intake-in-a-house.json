@@ -1,0 +1,214 @@
+{
+  "content_id": "what-is-the-role-of-a-fresh-air-intake-in-a-house",
+  "locale": "en-US",
+  "slug": "what-is-the-role-of-a-fresh-air-intake-in-a-house",
+  "translation_of": "what-is-the-role-of-a-fresh-air-intake-in-a-house",
+  "topic_id": "heat-airflow",
+  "seo_title": "What Role Does a Fresh-Air Intake Play in a Home? | Why Homes Behave",
+  "meta_description": "A fresh-air intake can bring outdoor air into a home or HVAC system to support ventilation and dilute pollutants, but not every forced-air system includes a fresh-air function.",
+  "h1": "What Role Does a Fresh-Air Intake Play in a Home?",
+  "dek": "A fresh-air intake is one entry point in a home's ventilation system and must be considered together with exhaust, filtration, indoor pollutant sources, and climate conditions.",
+  "answer_first": "A fresh-air intake introduces outdoor air into a home or HVAC system in a controlled manner to refresh indoor air. However, many conventional forced-air heating systems do not necessarily include mechanical outdoor-air ventilation.",
+  "claim_ids": [
+    "C6-01",
+    "C6-02",
+    "C6-03"
+  ],
+  "source_ids": [
+    "S-FRESH-EPA-ENTER",
+    "S-FRESH-EPA-REMODEL"
+  ],
+  "claims": [
+    {
+      "claim_id": "C6-01",
+      "text": "Outdoor air can enter a home through natural ventilation, infiltration through building gaps, or mechanical intake. Many conventional forced-air heating systems do not inherently provide mechanical outdoor-air ventilation.",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited source “How Does Outdoor Air Enter a Building?” covers the residential building-physics and system-design principles relevant to this claim and supports this basic explanation.",
+      "limitations": "The cited sources provide general principles and technical guidance, not an on-site inspection or numerical simulation of a specific home. Actual outcomes depend on construction, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C6-02",
+      "text": "A fresh-air intake brings outdoor air into a home or HVAC system in a controlled way, supplementing ventilation and helping dilute indoor pollutants. Not all systems use the same ductwork or controls.",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER",
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited sources “How Does Outdoor Air Enter a Building?” and “Addressing Indoor Environmental Concerns During Remodeling” cover the residential building-physics and system-design principles relevant to this claim and support this basic explanation.",
+      "limitations": "The cited sources provide general principles and technical guidance, not an on-site inspection or numerical simulation of a specific home. Actual outcomes depend on construction, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C6-03",
+      "text": "If a home becomes more airtight without maintaining adequate ventilation, indoor pollutants and moisture may be harder to remove. Air-sealing improvements should therefore be evaluated together with the overall ventilation strategy.",
+      "source_ids": [
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The cited source “Addressing Indoor Environmental Concerns During Remodeling” covers the residential building-physics and system-design principles relevant to this claim and supports this basic explanation.",
+      "limitations": "The cited sources provide general principles and technical guidance, not an on-site inspection or numerical simulation of a specific home. Actual outcomes depend on construction, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-FRESH-EPA-ENTER",
+      "title": "How does outdoor air enter a building?",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/how-does-outdoor-air-enter-building",
+      "supports": "Explains that outdoor air can enter homes through natural ventilation such as open windows, infiltration through building gaps, or mechanical means such as HVAC outdoor-air intakes.",
+      "limitations": "The page describes pathways by which air enters a home; it does not state that every residential system has an outdoor-air intake.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-FRESH-EPA-REMODEL",
+      "title": "Addressing Indoor Environmental Concerns During Remodeling",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/addressing-indoor-environmental-concerns-during-remodeling",
+      "supports": "Explains that indoor pollutants may accumulate when a home lacks natural or mechanical ventilation. Local exhaust equipment that removes pollutants and moisture outdoors also increases the amount of replacement outdoor air entering the home.",
+      "limitations": "The material provides general indoor-air-quality guidance. Required airflow and intake arrangements for an individual home must be confirmed based on design, use, and applicable codes.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A fresh-air intake is a controlled opening that allows outdoor air to enter a home or HVAC equipment. Its purpose is not simply to increase airflow, but to provide a ventilation source so that moisture and pollutants generated by indoor activities can be diluted or exhausted."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER",
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "This section's explanation of a fresh-air intake as a controlled entry for outdoor air is based on “How Does Outdoor Air Enter a Building?” and “Addressing Indoor Environmental Concerns During Remodeling.” These sources provide general technical principles and guidance; actual performance depends on construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "outdoor-air-entry-paths",
+      "text": "Where Does Outdoor Air Enter a Home?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Outdoor air may enter naturally through open windows, gaps around doors, and wall joints, or it may be introduced through a dedicated outdoor-air intake on an HVAC system. Bathroom and kitchen exhaust fans remove indoor air outdoors and may draw replacement air in through other paths. These pathways do not mean that every heating or cooling system has a fresh-air function."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER",
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "This section's explanation of natural and mechanical outdoor-air entry is based on “How Does Outdoor Air Enter a Building?” and “Addressing Indoor Environmental Concerns During Remodeling.” These sources provide general technical principles and guidance; actual performance depends on construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "role-of-fresh-air-intake",
+      "text": "What Does a Fresh-Air Intake Do?"
+    },
+    {
+      "type": "paragraph",
+      "text": "When connected to an HVAC system, a fresh-air intake can deliver outdoor air into the equipment or ductwork, where it may be mixed with return air or supplied directly to designated spaces according to the system design. This makes the ventilation path more controllable. Actual airflow, filtration, operating schedule, and the need for preheating or dehumidification depend on the equipment and engineering design."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER"
+      ],
+      "text": "This section's explanation of how an HVAC-connected fresh-air intake supplies outdoor air is based on “How Does Outdoor Air Enter a Building?” The source provides general technical principles and guidance; actual performance depends on construction, climate, and installation details."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fresh air helps renew indoor air, dilute some indoor pollutants, and work with exhaust systems to remove moisture and contaminants. However, outdoor air may also bring in unwanted substances or moisture when it contains smoke, pollen, or high humidity. More outdoor air is therefore not always better; outdoor-air quality, indoor pollutant sources, and climate must be considered."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "This section's explanation of fresh air's role in renewing indoor air and diluting pollutants is based on “Addressing Indoor Environmental Concerns During Remodeling.” The source provides general technical principles and guidance; actual performance depends on construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-intake-is-not-universal",
+      "text": "Why Doesn't Every Home Have a Fresh-Air Intake?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The EPA notes that most residential heating and cooling systems do not automatically bring in outdoor air mechanically. Conventional systems may primarily recirculate indoor air, while ventilation depends on open windows, infiltration through gaps, or local exhaust. After air-sealing improvements, air exchange that previously relied on leaks may decrease, so ventilation adequacy should be reassessed."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER",
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "This section's explanation that most residential heating and cooling systems do not automatically introduce outdoor air mechanically is based on “How Does Outdoor Air Enter a Building?” and “Addressing Indoor Environmental Concerns During Remodeling.” These sources provide general technical principles and guidance; actual performance depends on construction, climate, and installation details."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Check whether the equipment actually has an outdoor-air duct and intake damper rather than only an indoor return grille.",
+        "Determine whether incoming air is filtered and whether filters and intake grilles are maintained as designed.",
+        "Verify that local exhaust from bathrooms, kitchens, and other areas discharges outdoors, and consider the replacement-air path.",
+        "Reassess ventilation rates and indoor air quality after air-sealing work, window replacement, or remodeling."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "This section's explanation that many residential systems do not mechanically introduce outdoor air is based on “Addressing Indoor Environmental Concerns During Remodeling.” The source provides general technical principles and guidance; actual performance depends on construction, climate, and installation details."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "Do not connect an outdoor-air duct to an arbitrary return-air location or block an existing intake. Different HVAC systems have different airflow, pressure, and filtration requirements. Have a qualified HVAC professional assess any modifications first.",
+      "title": "Do Not Connect an Outdoor-Air Duct to an Arbitrary Return-Air Location"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER",
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "This section's explanation that most residential heating and cooling systems do not automatically introduce outdoor air mechanically is based on “How Does Outdoor Air Enter a Building?” and “Addressing Indoor Environmental Concerns During Remodeling.” These sources provide general technical principles and guidance; actual performance depends on construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-fresh-air",
+      "text": "Key Takeaways"
+    },
+    {
+      "type": "paragraph",
+      "text": "A fresh-air intake mechanically brings outdoor air into a home or HVAC system as part of an overall ventilation strategy. It works together with return air, exhaust, filtration, and humidity control. Whether a home has adequate fresh air cannot be determined simply by whether it has central air conditioning."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-FRESH-EPA-ENTER",
+        "S-FRESH-EPA-REMODEL"
+      ],
+      "text": "This section's explanation of fresh-air intakes as a mechanical outdoor-air entry point is based on “How Does Outdoor Air Enter a Building?” and “Addressing Indoor Environmental Concerns During Remodeling.” These sources provide general technical principles and guidance; actual performance depends on construction, climate, and installation details."
+    }
+  ],
+  "related_articles": [
+    "how-does-a-decentralized-ventilation-system-work",
+    "what-is-the-combined-effect-of-air-sealing-and-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "risk_level": "YELLOW"
+}

@@ -1,0 +1,289 @@
+{
+  "content_id": "how-does-relative-humidity-change-with-temperature",
+  "locale": "zh-TW",
+  "slug": "how-does-relative-humidity-change-with-temperature",
+  "translation_of": "how-does-relative-humidity-change-with-temperature",
+  "topic_id": "moisture",
+  "seo_title": "相對濕度如何隨溫度變化？RH、含濕量與露點",
+  "meta_description": "相對濕度取決於空氣中的水氣量與當前溫度；水氣量不變時，加熱通常使 RH 下降，冷卻則使 RH 上升。",
+  "h1": "相對濕度如何隨溫度改變？",
+  "dek": "RH 是相對於當前溫度的百分比，不是水氣總量。判斷結露時，露點與表面溫度尤其重要。",
+  "answer_first": "相對濕度是實際水氣量與當前溫度下飽和水氣量的比值；溫度改變會改變 RH，而空氣冷卻至露點時可能凝結。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "相對濕度是空氣中實際水蒸氣量相對於該溫度下飽和水蒸氣量的比例，以百分比表示。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「Discussion on Humidity」、「What Is Humidity?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "在水蒸氣含量不變時，升高空氣溫度通常會降低相對濕度；降低溫度則會提高相對濕度。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「Discussion on Humidity」、「What Is Humidity?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "當空氣冷卻到露點時，水氣達到飽和，進一步冷卻便可能形成液態凝結水。",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「What Is Humidity?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C04",
+      "text": "單看相對濕度百分比，不能完整判斷空氣實際含有多少水氣；還要考慮溫度或露點。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「Discussion on Humidity」、「NOAA National Weather Service Glossary — Relative Humidity」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Discussion on Humidity",
+      "publisher": "National Weather Service, Louisville",
+      "url": "https://www.weather.gov/lmk/humidity",
+      "supports": "說明相對濕度是實際水氣量相對於當前溫度下飽和水氣量的比例；相同水氣量下，冷空氣相對濕度較高、暖空氣較低。",
+      "limitations": "資料以氣象概念解說為主，並非住宅除濕設備選型或建築材料含水率指南。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "What Is Humidity?",
+      "publisher": "NOAA National Environmental Satellite, Data, and Information Service",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-humidity",
+      "supports": "定義絕對濕度、相對濕度與露點，說明空氣溫度改變時相對濕度會隨飽和水氣量改變。",
+      "limitations": "教育性簡介未提供特定住宅量測誤差或控制設定的建議。",
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "NOAA National Weather Service Glossary — Relative Humidity",
+      "publisher": "National Weather Service",
+      "url": "https://forecast.weather.gov/glossary.php?word=relative+humidity",
+      "supports": "指出相對濕度同時取決於水氣含量與溫度，不能單獨代表空氣中實際水氣總量。",
+      "limitations": "詞彙定義用於氣象語境；住宅局部微氣候還須考慮表面溫度與空氣交換。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "相對濕度（Relative Humidity, RH）不是空氣中水氣的絕對總量，而是「目前有多少水氣」相對於「在目前溫度下達到飽和所需水氣量」的百分比。因為飽和水氣量會隨溫度變化，所以即使沒有增加或移除水分，只要溫度改變，濕度計上的相對濕度也可能跟著改變。",
+      "claim_ids": [
+        "C01",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "美國國家氣象局與 NOAA 對相對濕度的定義均指出，其數值與空氣溫度有關。",
+      "claim_ids": [
+        "C01",
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "warming-and-cooling",
+      "text": "加熱與冷卻會造成什麼變化？"
+    },
+    {
+      "type": "paragraph",
+      "text": "假設一團空氣的水氣含量暫時保持不變：把它加熱，空氣在新溫度下距離飽和更遠，相對濕度通常下降；把它冷卻，飽和水氣量下降，相對濕度便會上升。這也是為什麼冬天加熱室內空氣後，濕度計可能顯示較低的 RH，即使房間裡的水氣並沒有被加熱本身移除。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "來源說明同一水氣含量下，溫度較高時相對濕度較低，溫度較低時相對濕度較高。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dew-point",
+      "text": "露點如何連結相對濕度？"
+    },
+    {
+      "type": "paragraph",
+      "text": "露點是空氣在水氣含量不變的情況下，冷卻到達飽和時的溫度。當物體表面比周圍空氣露點更冷，表面附近的空氣便可能降到飽和，水氣開始凝結成水滴。冷玻璃杯外壁的水珠，就是這個現象的日常例子。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "NOAA 將露點定義為水氣轉為液態、形成凝結的溫度條件。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-to-read-hygrometer",
+      "text": "濕度計應該怎麼看？"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "空氣被加熱",
+          "通常下降",
+          "不一定；若無加濕或除濕，水氣量可近似不變"
+        ],
+        [
+          "空氣被冷卻",
+          "通常上升",
+          "不一定；達露點後才可能開始凝結並減少氣態水氣"
+        ],
+        [
+          "額外加入水蒸氣",
+          "通常上升",
+          "會增加"
+        ],
+        [
+          "除濕設備移除水分",
+          "通常下降",
+          "會減少"
+        ]
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "headers": [
+        "情況",
+        "相對濕度可能如何變化",
+        "實際水氣含量是否必然改變"
+      ],
+      "caption": "溫度或水分變化對相對濕度與空氣含水量的影響"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "表格整理相對濕度與水氣量的基本關係；實際變化仍受氣壓、空氣混合與凝結等過程影響。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "比較不同房間或不同季節的濕度時，最好同時記錄溫度；若想了解空氣本身的含濕程度，可搭配露點或其他含濕量指標，而不要只比較 RH 百分比。",
+      "claim_ids": [
+        "C04"
+      ],
+      "title": "補充說明"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "NWS 指出相對濕度不直接代表空氣實際水氣量，並會隨溫度改變。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "重點整理"
+    },
+    {
+      "type": "paragraph",
+      "text": "相對濕度會隨溫度變動，即使空氣中的水氣量暫時不變也一樣。理解溫度、飽和水氣量與露點之間的關係，可以避免把加熱後 RH 下降誤認為水分已經被移除，也能更準確判斷冷表面是否有結露風險。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "資料來源支持本段所述的建築物理原理；實際結果仍會受材料、構造、氣候與使用條件影響。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low",
+    "what-happens-when-humid-air-meets-a-cold-duct",
+    "why-can-indoor-air-quality-and-humidity-be-linked"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

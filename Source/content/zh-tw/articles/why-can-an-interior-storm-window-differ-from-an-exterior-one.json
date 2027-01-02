@@ -1,0 +1,124 @@
+{
+  "robots": "inherit",
+  "seo_title": "室內防風窗為什麼和室外防風窗效果不同｜住宅現象研究室",
+  "meta_description": "說明 EPA 為何寫室內側防風窗比室外側更有助於提高冷表面溫度，以及這句話缺少的測試條件。",
+  "h1": "裝在室內的防風窗，為什麼和裝在室外的不一樣？",
+  "dek": "EPA 在提高冷表面溫度的句子裡加了一個括號：裝在室內側的防風窗，比裝在室外側的效果更好。頁面沒有附上實驗條件。",
+  "answer_first": "EPA 寫，為了提高會凝結的冷表面溫度，裝在室內側的防風窗比裝在室外側更好。這是該頁的比較句，沒有列出玻璃層數、間隙或氣候。不能把它讀成每一種室內外加窗都優於每一種室外產品。",
+  "claim_ids": [
+    "IVXS-01",
+    "IVXS-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "IVXS-01",
+      "text": "EPA 寫，裝在室內側的防風窗比裝在室外側的更能達到提高冷表面溫度的目的。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "這句出現在「用隔熱或防風窗提高冷表面溫度」的清單項括號中。",
+      "limitations": "沒有實驗條件、樣本或溫度差。不能比較市售產品，也不能推到所有氣候與窗框。"
+    },
+    {
+      "claim_id": "IVXS-02",
+      "text": "防風窗與窗周填縫被同一頁描述為使室內側玻璃較暖、減少該處凝結。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "窗戶水分一節的句子。",
+      "limitations": "沒有分開「室內側安裝」和「室外側安裝」在這第二句裡的差異。兩句必須一起讀，才不會把第二句誤當成已經量化了第一句。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "室內側防風窗優於室外側的比較句，以及外加窗與填縫使室內玻璃較暖的相關句子。",
+      "limitations": "沒有測試報告。比較限於該頁所說的提高冷表面溫度／減少凝結，不是能源評級。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "同樣叫防風窗，裝在原窗的哪一側，會改變哪一片玻璃被室內空氣接觸。EPA 對此只有一句比較，而且放在括號裡。這句話值得保留，也值得保留它沒有說的部分。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-parenthetical-comparison",
+      "text": "括號裡的比較"
+    },
+    {
+      "type": "paragraph",
+      "text": "在提高冷表面溫度的做法中，EPA 寫可以使用隔熱或防風窗，括號接著說：裝在室內側的防風窗比裝在室外側的效果更好。上下文是水分控制，不是全年節能排名。所謂更好，指的是這一條目的：讓那個會凝結的表面不那麼冷。"
+    },
+    {
+      "type": "source_note",
+      "text": "室內側優於室外側的句子，出自 EPA 水分控制清單，沒有另附測試。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-is-missing",
+      "text": "缺的是條件，不是方向可以隨便放大"
+    },
+    {
+      "type": "paragraph",
+      "text": "頁面後來又說，防風窗和填縫讓室內側玻璃較暖，減少那裡的凝結。這第二句沒有再重複室內或室外。所以不能用第二句證明第一句已經測量過各種產品。玻璃層數、兩層之間的距離、窗框是不是金屬、室外有多冷，都沒有出現。"
+    },
+    {
+      "type": "table",
+      "caption": "這一句比較能停在哪裡。",
+      "headers": [
+        "頁面有寫",
+        "頁面沒寫"
+      ],
+      "rows": [
+        [
+          "室內側安裝在該頁的目的上優於室外側。",
+          "優多少度，或在哪一種天氣。"
+        ],
+        [
+          "目的與冷表面凝結有關。",
+          "U 值、太陽能得熱或購買建議。"
+        ],
+        [
+          "外加窗整體上被說成可使室內玻璃較暖。",
+          "每一個市售產品都符合括號那句話。"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要把括號改成購物規則",
+      "text": "既有窗外若已經有水，位置在室內側、室外側或兩片玻璃之間，是不同的觀察。這篇只處理 EPA 對防風窗安裝側的那一個比較。"
+    }
+  ],
+  "related_articles": [
+    "why-do-storm-windows-keep-interior-glass-warmer",
+    "why-can-the-outside-of-a-window-get-condensation",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "INTERIOR-VS-EXTERIOR-STORM",
+  "locale": "zh-TW",
+  "slug": "why-can-an-interior-storm-window-differ-from-an-exterior-one",
+  "translation_of": "INTERIOR-VS-EXTERIOR-STORM",
+  "topic_id": "condensation"
+}

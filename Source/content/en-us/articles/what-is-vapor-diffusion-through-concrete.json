@@ -1,0 +1,284 @@
+{
+  "content_id": "what-is-vapor-diffusion-through-concrete",
+  "locale": "en-US",
+  "slug": "what-is-vapor-diffusion-through-concrete",
+  "translation_of": "what-is-vapor-diffusion-through-concrete",
+  "topic_id": "moisture",
+  "seo_title": "How Does Water Vapor Diffuse Through Concrete? The Mechanism and the Role of Vapor Retarders",
+  "meta_description": "Water vapor can move through porous materials such as concrete in response to vapor-pressure differences. The rate depends on the material's permeability and is distinct from leakage through cracks or capillary water absorption.",
+  "h1": "How Does Water Vapor Diffuse Through Concrete?",
+  "dek": "Concrete does not completely block water vapor. Vapor moves in response to the pressure difference across the material and its permeability, but this diffusion should not be confused with liquid-water leakage.",
+  "answer_first": "Vapor diffusion is the movement of water vapor through a material, driven by vapor-pressure differences and affected by the permeability of concrete and its coatings. A low-permeance layer can slow diffusion, but the wall's ability to dry must also be considered.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "Vapor diffusion is the movement of moisture through a material in vapor form. Its primary driving force is the difference in water-vapor pressure across the material.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The sources “Moisture in Basements: Causes and Solutions” and “Building Science Introduction—Moisture Flow” address the principles and practical issues relevant to this claim and provide a basis for general explanation; their support is limited to their actual content.",
+      "limitations": "The sources do not provide an on-site inspection or measurements of the specific home discussed here. Actual outcomes depend on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C02",
+      "text": "Concrete is not completely impermeable to water vapor. The extent of vapor transmission depends on the permeance and thickness of the concrete and its surface layers, as well as conditions on both sides.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The sources “Moisture in Basements: Causes and Solutions” and “Building Science Introduction—Moisture Flow” address the principles and practical issues relevant to this claim and provide a basis for general explanation; their support is limited to their actual content.",
+      "limitations": "The sources do not provide an on-site inspection or measurements of the specific home discussed here. Actual outcomes depend on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C03",
+      "text": "Vapor diffusion differs from liquid water flowing through cracks, capillary absorption, or moisture-laden air leaking through openings. These transport mechanisms must be evaluated separately.",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The source “Building Science Introduction—Moisture Flow” addresses the principles and practical issues relevant to this claim and provides a basis for general explanation, within the limits of its actual content.",
+      "limitations": "The sources do not provide an on-site inspection or measurements of the specific home discussed here. Actual outcomes depend on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C04",
+      "text": "A vapor retarder or coating with low permeance can slow vapor movement, but if both sides of an assembly restrict drying, moisture already present may have difficulty escaping.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The sources “Building Science Introduction—Moisture Flow” and “BSI-125: Concrete Basement Foundations” address the principles and practical issues relevant to this claim and provide a basis for general explanation, within the limits of their actual content.",
+      "limitations": "The sources do not provide an on-site inspection or measurements of the specific home discussed here. Actual outcomes depend on the building assembly, materials, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Moisture in basements: causes and solutions",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions",
+      "supports": "Defines vapor diffusion and notes that it is affected by material permeance and vapor-pressure differences. When conditions are more humid on the soil side, vapor may move through concrete walls and floors toward the interior.",
+      "limitations": "Describes general basement conditions and does not provide measured vapor-diffusion rates for a specific concrete mix or wall assembly.",
+      "accessed_at": "2027-01-01",
+      "source_type": "university",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "Explains that vapor diffusion is governed by both vapor-pressure differences and a material's vapor permeance, and that most materials can slow vapor diffusion but cannot stop it completely.",
+      "limitations": "Provides general building-science principles; the actual permeance of a material must be confirmed using product data, thickness, and installation conditions.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "BSI-125: Concrete Basement Foundations",
+      "publisher": "Building Science Corporation",
+      "url": "https://buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
+      "supports": "Explains that basement foundations must control groundwater and capillary water while providing an appropriate drying path for moisture that has entered the assembly.",
+      "limitations": "The article discusses basement-assembly design principles; it does not establish that all concrete walls should use the same interior and exterior material configuration.",
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Concrete looks hard and dense, but it is not completely sealed. It contains pores of different sizes through which moisture can move as either liquid water or water vapor. “Vapor diffusion” refers to moisture passing through a material in vapor form, not water flowing through a crack as it would in a plumbing leak.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The sources distinguish vapor diffusion from liquid water, capillary action, and moisture carried by air, and explain the roles of material permeance and vapor-pressure differences.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-drives-diffusion",
+      "text": "Why Does Water Vapor Pass Through Concrete?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Think of the two sides of a concrete wall as environments with different vapor pressures. When vapor pressure is higher on one side, water vapor tends to move toward the side with lower vapor pressure. The rate depends not only on the pressure difference but also on the material's ability to transmit vapor. Concrete mix, moisture content, thickness, and the presence of surface coatings all affect the outcome.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The sources support the building-physics principles described in this section; actual outcomes also depend on materials, assemblies, climate, and operating conditions.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-the-same-as-leaks",
+      "text": "Vapor Diffusion Is Not the Same as a Water Leak"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Liquid Water Flow",
+          "Rainwater or groundwater enters in liquid form",
+          "Visible water marks or pooling near cracks, joints, or penetrations"
+        ],
+        [
+          "Capillary Action",
+          "Liquid water moves through small pores",
+          "Dampness near the base of a wall, moisture within materials, or surface salt deposits"
+        ],
+        [
+          "Moisture Transported by Air",
+          "Moisture moves with air through gaps",
+          "Moisture transport may occur at openings, joints, or locations with pressure differences"
+        ],
+        [
+          "Vapor Diffusion",
+          "Water vapor passes through the material itself",
+          "Usually does not appear as a visible stream of water"
+        ]
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "headers": [
+        "Moisture-Transport Mechanism",
+        "Primary Form",
+        "Common Indicators"
+      ],
+      "caption": "Different Moisture-Transport Mechanisms in Homes and Their Common Indicators"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "This table conceptually summarizes four moisture-transport mechanisms described by DOE Building America. Symptoms may overlap, so appearance alone cannot establish a diagnosis.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vapor-retarders-and-drying",
+      "text": "Vapor Retarders Slow Vapor Movement, but Drying Direction Also Matters"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vapor-retarding coatings, membranes, and other low-permeance materials can reduce the rate at which vapor moves through an assembly. However, basement walls may contain moisture from before construction or may continue to be affected by moisture on the soil side. If materials that restrict drying are used on both sides, moisture within the wall may have greater difficulty escaping. Therefore, it is not enough to ask whether one material is “waterproof.” The drainage, capillary breaks, air control, and drying paths of the entire wall assembly must also be considered.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "PNNL explains the vapor-permeance characteristics of vapor retarders. Building Science Corporation emphasizes that basement assemblies must control moisture entry while allowing moisture that has entered to dry.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "Vapor diffusion is generally the transport of water vapor through a material. If water is visibly running or pooling on a wall, or an area becomes wet rapidly, check for liquid-water entry and air leakage as well rather than attributing the condition solely to vapor diffusion.",
+      "claim_ids": [
+        "C03"
+      ],
+      "title": "Additional Note"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "DOE Building America identifies liquid water, moisture carried by air, and vapor diffusion as distinct transport mechanisms.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "Key Takeaways"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vapor diffusion through concrete is governed by both material permeance and vapor-pressure differences. Understanding this helps prevent all basement moisture problems from being attributed to the idea that “concrete breathes” or to a single waterproofing layer. Actual design must consider drainage, capillary breaks, airtightness, and drying capacity together.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "The sources support the building-physics principles described in this section; actual outcomes also depend on materials, assemblies, climate, and operating conditions.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-basement-floor-feel-cold-and-damp",
+    "why-can-a-wet-basement-wall-dry-slowly",
+    "what-is-the-role-of-ventilation-in-moisture-control"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

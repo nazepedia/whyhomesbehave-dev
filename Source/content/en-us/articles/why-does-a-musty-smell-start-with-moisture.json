@@ -1,0 +1,195 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why a Musty Smell Starts with Moisture | Why Homes Behave",
+  "meta_description": "CDC says mold smells musty and grows where it is wet. Cleaning the odor without drying the water leaves the condition in place.",
+  "h1": "Why Does a Musty Smell Start with Moisture?",
+  "dek": "The smell is a clue that something stayed wet. It is not a measurement of which mold is there, and it is not solved by fragrance.",
+  "answer_first": "CDC says mold can smell musty, grows where there is moisture, and that if you see or smell it you should remove it and fix the water. EPA says drying wet materials within 24 to 48 hours usually prevents mold, and that indoor humidity should stay below 60 percent, ideally 30 to 50. The smell points at moisture first.",
+  "claim_ids": [
+    "MST-01",
+    "MST-02",
+    "MST-03"
+  ],
+  "source_ids": [
+    "CDC-MOLD",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "MST-01",
+      "text": "A musty smell is a reason to remove mold and fix the moisture, not only to deodorize.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "CDC-MOLD"
+      ],
+      "supports": "CDC says if you see or smell mold, remove it and fix the moisture problem.",
+      "limitations": "CDC does not identify species from a description of a smell."
+    },
+    {
+      "claim_id": "MST-02",
+      "text": "Drying within 24–48 hours usually prevents mold after a leak or spill.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA states that window.",
+      "limitations": "“In most cases” is not “in every material.”"
+    },
+    {
+      "claim_id": "MST-03",
+      "text": "Persistent mustiness is a moisture problem even before anyone names a mold.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "CDC-MOLD",
+        "EPA-MOLD"
+      ],
+      "supports": "Both agencies put moisture control ahead of odor treatment.",
+      "limitations": "The smell can have other causes; the pages discuss mold, not every odor."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "CDC-MOLD",
+      "title": "Mold",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "source_type": "Public-health guidance",
+      "url": "https://www.cdc.gov/mold-health/about/index.html",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "CDC states that mold grows where there is moisture, including around leaks or after flooding; that it can grow on paper, wood, drywall, carpet, and fabric; that indoor humidity should be kept as low as possible and no higher than 50 percent all day, with an air conditioner or dehumidifier if needed; and that mold cleanup also requires fixing the moisture problem. Wet materials should be dried within 24–48 hours after a flood.",
+      "limitations": "CDC describes health-related cleanup and prevention. It is not a diagnosis of one building or a repair specification."
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "EPA says to keep indoor relative humidity below 60 percent, ideally 30 to 50 percent; dry wet materials within 24–48 hours; treat condensation on windows, walls, or pipes as a sign to dry the surface and reduce the moisture source; run a bathroom fan or open a window when showering; exhaust or open windows when cooking or using a dishwasher; vent clothes dryers outdoors where possible; and use air conditioners or dehumidifiers when needed. It also says covering cold-water pipes with insulation helps prevent condensation, and that more air movement can help.",
+      "limitations": "This is general public guidance. It does not inspect a house, identify whether a stain is a leak, or give medical advice."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-clue",
+      "text": "A musty odor is a moisture clue"
+    },
+    {
+      "type": "paragraph",
+      "text": "CDC says mold can smell musty and that seeing or smelling it is a reason to remove it. The sentence that follows in their guidance is the important half: you also have to fix the moisture problem. A scent by itself does not name the species or prove the air is unsafe. It does say water has been available."
+    },
+    {
+      "type": "source_note",
+      "text": "CDC pairs the musty smell with removing mold and fixing moisture.",
+      "source_ids": [
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where",
+      "text": "Where that moisture usually is"
+    },
+    {
+      "type": "paragraph",
+      "text": "CDC lists leaks in roofs, windows, or pipes, and flooding, as places mold grows, and names paper, drywall, carpet, and fabric as materials it can use. EPA adds condensation on windows, walls, and pipes as a sign of high humidity. A closet that smells after a humid week may be condensation on stored fabric. A smell after a pipe leak is a different history. Both still start with water."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA treats condensation as a humidity signal alongside leaks.",
+      "source_ids": [
+        "EPA-MOLD",
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "time",
+      "text": "Time wet matters"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA says if wet materials are dried within 24 to 48 hours after a leak or spill, mold will not grow in most cases. CDC gives the same 24 to 48 hour window after a flood. A musty smell that arrives after materials stayed wet past that window is consistent with those statements. It is not a timer you can reset with spray."
+    },
+    {
+      "type": "source_note",
+      "text": "Both agencies use a 24–48 hour drying window.",
+      "source_ids": [
+        "EPA-MOLD",
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-perfume",
+      "text": "Fragrance does not change the water"
+    },
+    {
+      "type": "paragraph",
+      "text": "Covering the smell leaves the moisture CDC says must be fixed. Lower humidity with the steps EPA lists — exhaust, ventilation when outdoor air helps, air conditioning or a dehumidifier — and dry or remove materials that stayed wet. This page cannot tell you a room is safe to occupy."
+    },
+    {
+      "type": "table",
+      "caption": "What a musty smell does and does not establish",
+      "headers": [
+        "Observation",
+        "Consistent with the sources",
+        "Not established"
+      ],
+      "rows": [
+        [
+          "Musty odor",
+          "Moisture has been available for mold",
+          "Which species, or a medical diagnosis"
+        ],
+        [
+          "Smell after a flood",
+          "Materials may have stayed wet too long",
+          "That every item must be thrown away"
+        ],
+        [
+          "Smell plus wet windows",
+          "Humidity or a cold surface may be involved",
+          "That the foundation has failed"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Find the water before you mask the smell.",
+        "Dry new leaks within 24–48 hours.",
+        "Keep daily humidity toward CDC’s “no higher than 50 percent.”",
+        "Do not treat this page as a clearance test for a room."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Smell is not an inspection",
+      "text": "Hidden wet insulation or a wall cavity can smell without a visible patch. If the odor persists after surfaces are dry, someone needs to look in person."
+    }
+  ],
+  "related_articles": [
+    "can-condensation-lead-to-mold-growth",
+    "why-is-my-house-so-humid",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "MUSTY-SMELL-MOISTURE",
+  "locale": "en-US",
+  "slug": "why-does-a-musty-smell-start-with-moisture",
+  "translation_of": "MUSTY-SMELL-MOISTURE",
+  "topic_id": "moisture"
+}

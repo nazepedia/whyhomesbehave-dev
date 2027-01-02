@@ -1,0 +1,307 @@
+{
+  "content_id": "whb-b06-04",
+  "locale": "ko",
+  "slug": "how-does-roof-color-affect-attic-temperature",
+  "translation_of": "whb-b06-04",
+  "topic_id": "heat-airflow",
+  "seo_title": "지붕 색상은 다락 온도에 어떤 영향을 줄까? 태양 반사율·열방사율·단열 조건 해설｜주택 현상 연구실",
+  "meta_description": "밝은색 지붕은 반드시 다락을 더 시원하게 만들까요? 태양 반사율과 열방사율이 눈에 보이는 색보다 중요한 이유를 설명하고, 지붕의 노후화와 오염, 다락 단열과 환기, 기후 조건이 실제 온도 차이에 어떤 영향을 주는지 살펴봅니다.",
+  "h1": "지붕 색상은 다락 온도에 어떤 영향을 줄까?",
+  "dek": "지붕 색상은 태양 에너지를 얼마나 흡수하는지에 영향을 줍니다. 하지만 ‘지붕 표면이 더 시원해지는 것’과 ‘다락 및 실내가 시원해지는 것’ 사이에는 재료의 열방사율, 노후화와 오염, 다락 단열, 환기, 계절과 기후 등 여러 조건이 작용합니다.",
+  "answer_first": "일반적으로 밝은색이거나 태양 반사율이 높은 지붕재는 태양 에너지를 더 많이 반사하고 열을 덜 흡수하므로, 햇빛을 받았을 때 표면 온도가 열을 잘 흡수하는 어두운색 재료보다 낮아지고 낮 동안 다락 온도도 낮아지는 경향이 있습니다. 그러나 핵심 지표는 눈에 보이는 색상만이 아닙니다. 근적외선 반사 성능, 열방사율, 장기간 사용에 따른 노후화와 오염도 중요합니다. 또한 지붕 표면의 온도 저하가 다락과 아래 거주 공간으로 유입되는 열을 얼마나 줄이는지는 천장 단열층의 열저항, 다락 환기 여부, 복사 차단층의 배치, 에어컨 덕트가 다락에 있는지, 해당 지역에서 냉방과 난방 중 어느 쪽이 주된 수요인지에 따라 달라집니다.",
+  "claim_ids": [
+    "clm-b06-04-01",
+    "clm-b06-04-02",
+    "clm-b06-04-03",
+    "clm-b06-04-04",
+    "clm-b06-04-05"
+  ],
+  "source_ids": [
+    "src-crrc",
+    "src-lbnl-heat-island",
+    "src-doe-energysaver-cool-roofs",
+    "src-ornl-envelope",
+    "src-fsec-attics",
+    "src-abri-building-physics"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-04-01",
+      "statement": "햇빛을 받은 지붕 표면의 온도 상승을 좌우하는 핵심 복사 특성은 태양 반사율(albedo)과 열방사율(thermal emittance)이며, 두 특성이 함께 표면 온도에 영향을 줍니다. 쿨루프 평가에서는 두 특성을 통합해 나타내는 태양반사 지수(SRI)를 자주 사용합니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-crrc",
+        "src-lbnl-heat-island",
+        "src-doe-energysaver-cool-roofs"
+      ],
+      "text": "햇빛을 받은 지붕 표면의 온도 상승을 좌우하는 핵심 복사 특성은 태양 반사율(albedo)과 열방사율(thermal emittance)이며, 두 특성이 함께 표면 온도에 영향을 줍니다. 쿨루프 평가에서는 두 특성을 통합해 나타내는 태양반사 지수(SRI)를 자주 사용합니다.",
+      "supports": "인용 자료의 근거: Cool Roof Rating Council(CRRC)의 ‘What Is a Cool Roof?’는 태양 반사율, 열방사율, 태양반사 지수(SRI)의 정의와 재료의 노후화 및 오염이 반사 성능에 미치는 영향을 설명합니다. Lawrence Berkeley National Laboratory(LBNL) Heat Island Group의 ‘Cool Roofs’는 가시광선과 근적외선을 포함한 태양 복사 스펙트럼이 지붕의 흡수율, 쿨루프, 도시 열섬 현상과 관련되는 과학적 배경을 제시합니다. 미국 에너지부(DOE)의 ‘Consumer Guide to Cool Roofs’는 기후, 단열, 겨울철 난방과의 상충 관계를 고려해 쿨루프와 지붕 색상을 평가하는 원칙을 설명합니다.",
+      "limitations": "적용상의 한계: CRRC 평가값은 표준 시험 조건에서 표면 재료를 측정한 값으로, 특정 주택의 연간 냉방 에너지 절감량이나 실내 온도 저하를 단독으로 나타내지 않습니다. LBNL 자료가 다루는 도시 환경에서는 주변 건물의 그늘 등이 실제 일사량에 영향을 주므로 개별 건물의 결과는 주변 조건에 따라 달라집니다. DOE 자료는 일반적인 판단 지침이며, 구체적인 재료와 코팅은 지역 건축 규정, 경관 규정, 방수 구조와의 적합성도 확인해야 합니다. 이 자료들은 일반 원리와 기술 지침을 제공하며 개별 건물의 현장 측정을 대체하지 않습니다."
+    },
+    {
+      "claim_id": "clm-b06-04-02",
+      "statement": "태양 복사에는 가시광선뿐 아니라 상당한 양의 근적외선 에너지도 포함됩니다. 따라서 근적외선 반사 성능을 높인 특수 배합의 어두운색 또는 중간색 지붕재는 외관상 비슷한 기존 재료보다 열 흡수를 줄일 수 있습니다.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-lbnl-heat-island",
+        "src-crrc"
+      ],
+      "text": "태양 복사에는 가시광선뿐 아니라 상당한 양의 근적외선 에너지도 포함됩니다. 따라서 근적외선 반사 성능을 높인 특수 배합의 어두운색 또는 중간색 지붕재는 외관상 비슷한 기존 재료보다 열 흡수를 줄일 수 있습니다.",
+      "supports": "인용 자료의 근거: LBNL Heat Island Group의 ‘Cool Roofs’는 가시광선과 근적외선을 포함한 태양 복사 스펙트럼이 지붕의 흡수율과 쿨루프에 관련됨을 설명합니다. CRRC의 ‘What Is a Cool Roof?’는 태양 반사율, 열방사율, SRI의 정의와 노후화·오염이 반사 성능에 미치는 영향을 제시합니다.",
+      "limitations": "적용상의 한계: LBNL 자료가 다루는 도시 환경에서는 주변 건물의 그늘 등이 실제 일사량에 영향을 줍니다. CRRC 평가값은 표준 시험 조건에서 측정한 재료 특성으로, 특정 주택의 연간 냉방 에너지 절감량이나 실내 온도 저하를 직접 나타내지 않습니다. 이 자료들은 일반 원리와 기술 지침을 제공하며 개별 건물의 현장 측정을 대체하지 않습니다."
+    },
+    {
+      "claim_id": "clm-b06-04-03",
+      "statement": "먼지, 낙엽, 조류 번식, 자연 풍화는 시간이 지나면서 지붕 표면의 반사율을 낮춰 밝은색 지붕의 실제 열 차단 이점을 줄일 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-crrc",
+        "src-lbnl-heat-island"
+      ],
+      "text": "먼지, 낙엽, 조류 번식, 자연 풍화는 시간이 지나면서 지붕 표면의 반사율을 낮춰 밝은색 지붕의 실제 열 차단 이점을 줄일 수 있습니다.",
+      "supports": "인용 자료의 근거: CRRC의 ‘What Is a Cool Roof?’는 재료의 노후화와 오염이 반사 성능에 미치는 영향을 설명합니다. LBNL Heat Island Group의 ‘Cool Roofs’는 태양 복사 스펙트럼과 지붕의 흡수율, 쿨루프, 도시 열섬 현상의 관계를 설명합니다.",
+      "limitations": "적용상의 한계: CRRC 평가값은 표준 시험 조건에서 측정한 재료 특성으로, 특정 주택의 연간 냉방 에너지 절감량이나 실내 온도 저하를 단독으로 나타내지 않습니다. LBNL 자료가 다루는 도시 환경에서는 주변 건물의 그늘 등이 실제 일사량에 영향을 줍니다. 이 자료들은 일반 원리와 기술 지침을 제공하며 개별 건물의 현장 측정을 대체하지 않습니다."
+    },
+    {
+      "claim_id": "clm-b06-04-04",
+      "statement": "지붕 표면 온도 저하가 다락과 거주 공간에 미치는 실제 영향은 지붕 아래 구조에 크게 좌우됩니다. 천장 단열이 약하거나 다락 환기가 제한적이거나 에어컨 덕트가 다락에 있는 주택에서는 반사율 차이가 더 뚜렷할 수 있습니다. 반면 기존 단열층이 연속적이고 충분히 두꺼우면 지붕 색상만 바꾸어서는 실내 온도 변화가 작을 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-cool-roofs",
+        "src-ornl-envelope",
+        "src-fsec-attics",
+        "src-abri-building-physics"
+      ],
+      "text": "지붕 표면 온도 저하가 다락과 거주 공간에 미치는 실제 영향은 지붕 아래 구조에 크게 좌우됩니다. 천장 단열이 약하거나 다락 환기가 제한적이거나 에어컨 덕트가 다락에 있는 주택에서는 반사율 차이가 더 뚜렷할 수 있습니다. 반면 기존 단열층이 연속적이고 충분히 두꺼우면 지붕 색상만 바꾸어서는 실내 온도 변화가 작을 수 있습니다.",
+      "supports": "인용 자료의 근거: DOE의 ‘Consumer Guide to Cool Roofs’는 지붕 색상과 쿨루프를 기후, 단열, 겨울철 난방과 함께 평가하는 원칙을 제시합니다. Oak Ridge National Laboratory(ORNL)의 ‘A Web-Based Simulation Tool on the Performance of Different Roofing Systems’는 지붕 구성, 반사율, 다락 단열 두께의 조합에 따른 열 흐름 변화를 다룹니다. Florida Solar Energy Center(FSEC)의 ‘Performance Assessment of Photovoltaic Attic Ventilator Fans’는 태양광 다락 환기팬이 다락의 열환경과 환기 성능에 미치는 영향을 평가한 연구 사례입니다. 대만 내정부 건축연구소(ABRI)의 ‘屋頂隔熱對策全尺度節能實證之研究’는 대만의 아열대·강한 일사 환경에서 지붕 단열, 반사 코팅, 차양이 최상층의 열부하를 줄이는 원칙을 다룹니다.",
+      "limitations": "적용상의 한계: DOE 자료는 일반적인 판단 지침이며, 재료와 코팅은 지역 건축 규정, 경관 규정, 방수 구조와의 적합성을 확인해야 합니다. ORNL 시험 데이터 대부분은 북미 기후와 표준 지붕 구조를 바탕으로 하므로 대만에서 흔한 금속 골판 지붕, 단열 타일, 기와 지붕에는 물리 원리를 참고해 적용해야 합니다. FSEC 연구는 환기팬과 특정 시험 조건에 초점을 맞추며 지붕 색상이나 태양 반사율 제품을 비교한 연구가 아닙니다. ABRI 자료는 지역 기후에서 건물 외피의 물리 원리를 설명하며 특정 제조사의 코팅 효과를 보장하지 않습니다. 이 자료들은 일반 원리와 기술 지침을 제공하며 개별 건물의 현장 측정을 대체하지 않습니다."
+    },
+    {
+      "claim_id": "clm-b06-04-05",
+      "statement": "겨울철 난방 수요가 큰 기후 지역에서는 반사율이 높은 쿨루프가 겨울철 태양 복사로 얻는 수동 열량을 약간 줄일 수 있습니다. 또한 일부 춥고 습한 조건의 지붕에서는 이슬점과 결로 거동에도 주의를 기울여야 하므로 연중 기후 균형을 고려해 평가해야 합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-cool-roofs",
+        "src-ornl-envelope"
+      ],
+      "text": "겨울철 난방 수요가 큰 기후 지역에서는 반사율이 높은 쿨루프가 겨울철 태양 복사로 얻는 수동 열량을 약간 줄일 수 있습니다. 또한 일부 춥고 습한 조건의 지붕에서는 이슬점과 결로 거동에도 주의를 기울여야 하므로 연중 기후 균형을 고려해 평가해야 합니다.",
+      "supports": "인용 자료의 근거: DOE의 ‘Consumer Guide to Cool Roofs’는 쿨루프와 지붕 색상을 기후, 단열, 겨울철 난방과의 상충 관계를 고려해 평가하는 원칙을 제시합니다. ORNL의 ‘A Web-Based Simulation Tool on the Performance of Different Roofing Systems’는 지붕 구성, 반사율, 다락 단열 두께 조합에 따른 열 흐름 변화를 다룹니다.",
+      "limitations": "적용상의 한계: DOE 자료는 일반적인 판단 지침이며, 재료와 코팅은 지역 건축 규정, 경관 규정, 방수 구조와의 적합성을 확인해야 합니다. ORNL 시험 데이터 대부분은 북미 기후와 표준 지붕 구조를 바탕으로 하므로 대만에서 흔한 금속 골판 지붕, 단열 타일, 기와 지붕에는 물리 원리를 참고해 적용해야 합니다. 이 자료들은 일반 원리와 기술 지침을 제공하며 개별 건물의 현장 측정을 대체하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-crrc",
+      "title": "What Is a Cool Roof?",
+      "organization": "Cool Roof Rating Council(CRRC, 쿨루프 평가위원회)",
+      "source_type": "professional_organization",
+      "url": "https://coolroofs.org/resources/what-is-a-cool-roof",
+      "supports": "태양 반사율, 열방사율, 태양반사 지수(SRI)의 정의와 재료 노후화·오염이 반사 성능에 미치는 영향을 뒷받침합니다.",
+      "limitations": "평가값은 표준 시험 조건에서 표면 재료를 측정한 값으로, 특정 주택의 연간 냉방 에너지 절감량이나 실내 온도 저하를 단독으로 나타내지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Cool Roof Rating Council (CRRC)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-lbnl-heat-island",
+      "title": "Cool Roofs",
+      "organization": "Lawrence Berkeley National Laboratory(LBNL, 로렌스 버클리 국립연구소)",
+      "source_type": "research_lab",
+      "url": "https://heatisland.lbl.gov/coolscience/cool-roofs",
+      "supports": "가시광선과 근적외선을 포함한 태양 복사 스펙트럼이 지붕의 흡수율, 쿨루프, 도시 열섬 현상과 관련되는 과학적 배경을 뒷받침합니다.",
+      "limitations": "도시 환경과 주변 건물의 그늘은 실제 일사량에 영향을 주므로 개별 건물의 성능은 주변 조건에 따라 달라집니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL), Heat Island Group",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-doe-energysaver-cool-roofs",
+      "title": "Consumer Guide to Cool Roofs",
+      "organization": "미국 에너지부(U.S. Department of Energy, DOE)",
+      "source_type": "government",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-CoolRoofs_080921.pdf#page=1",
+      "supports": "쿨루프와 지붕 색상을 기후, 단열, 겨울철 난방과의 상충 관계를 고려해 평가하는 주택 관련 원칙을 뒷받침합니다.",
+      "limitations": "일반적인 판단 지침이며, 구체적인 재료와 코팅은 지역 건축 규정, 경관 규정, 방수 구조와의 적합성을 확인해야 합니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-ornl-envelope",
+      "title": "A Web-Based Simulation Tool on the Performance of Different Roofing Systems",
+      "organization": "Oak Ridge National Laboratory(ORNL, 오크리지 국립연구소)",
+      "source_type": "research_lab",
+      "url": "https://impact.ornl.gov/en/publications/a-web-based-simulation-tool-on-the-performance-of-different-roofi/",
+      "supports": "지붕 구성, 반사율, 다락 단열 두께의 조합에 따른 열 흐름 변화에 관한 연구 원칙을 뒷받침합니다.",
+      "limitations": "시험 데이터 대부분은 북미 기후와 표준 지붕 구조를 바탕으로 하므로 대만에서 흔한 금속 골판 지붕, 단열 타일, 기와 지붕에는 물리 원리를 참고해 적용해야 합니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Oak Ridge National Laboratory (ORNL)",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-fsec-attics",
+      "title": "Performance Assessment of Photovoltaic Attic Ventilator Fans",
+      "organization": "University of Central Florida, Florida Solar Energy Center(FSEC, 센트럴플로리다대학교 플로리다 태양에너지센터)",
+      "source_type": "university",
+      "url": "https://fsec.ucf.edu/en/publications/html/FSEC-GP-171-00/index.htm",
+      "supports": "태양광 다락 환기팬이 다락의 열환경과 환기 성능에 미치는 영향을 평가한 연구로, 환기가 열환경을 바꾸는 사례를 제공합니다.",
+      "limitations": "연구는 환기팬과 특정 시험 조건에 초점을 맞추며 지붕 색상이나 태양 반사율 제품을 비교한 연구가 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Florida Solar Energy Center (FSEC), University of Central Florida",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-abri-building-physics",
+      "title": "屋頂隔熱對策全尺度節能實證之研究",
+      "organization": "대만 내정부 건축연구소(ABRI)",
+      "source_type": "government",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39334",
+      "supports": "대만의 아열대·강한 일사 환경에서 지붕 단열, 반사 코팅, 차양이 최상층의 열부하를 줄이는 원칙을 뒷받침합니다.",
+      "limitations": "지역 기후에서 건물 외피의 물리 원리를 설명하는 자료이며 특정 제조사의 코팅 효과를 보장하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Architecture and Building Research Institute (ABRI), Taiwan",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "color-vs-radiative-properties",
+      "text": "눈에 보이는 ‘색상’만으로는 절반밖에 알 수 없습니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "밝은색 옷이 어두운색 옷보다 햇볕 아래에서 시원하다는 것은 익숙한 경험입니다. 지붕 표면에도 비슷한 물리 원리가 적용됩니다. 다만 건물 외피를 더 정확히 설명하려면 두 가지 표면 복사 특성을 살펴봐야 합니다. 첫째는 ‘태양 반사율’(solar reflectance)로, 태양 복사 중 흡수되지 않고 하늘로 반사되는 비율입니다. 둘째는 ‘열방사율’(thermal emittance)로, 흡수한 열을 적외선 형태로 방출하는 능력을 뜻합니다. CRRC와 같은 전문 평가기관은 두 특성을 ‘태양반사 지수(SRI)’로 통합해 햇빛을 받는 지붕재의 온도 특성을 비교하기도 합니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "태양 에너지는 눈에 보이는 빛에만 존재하는 것이 아니라 상당한 양의 근적외선에도 포함됩니다. 그래서 시장에는 ‘쿨 컬러’ 또는 어두운색 쿨루프 제품이 있습니다. 외관은 짙은 회색, 붉은 기와색, 갈색을 유지하면서도 눈에 보이지 않는 근적외선을 더 많이 반사하므로, 햇빛을 받을 때 외관이 비슷한 기존 도료보다 온도 상승이 작을 수 있습니다. 반대로 노출된 광택 금속은 밝게 보여도 열방사율이 낮으면 흡수한 열을 적외선으로 방출하기 어렵습니다. 따라서 실제 표면 온도는 열방사율이 높은 흰색 도장과 다를 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-crrc",
+        "src-lbnl-heat-island",
+        "src-doe-energysaver-cool-roofs"
+      ],
+      "claim_ids": [
+        "clm-b06-04-01",
+        "clm-b06-04-02"
+      ],
+      "text": "CRRC, LBNL Heat Island Group, 미국 에너지부 자료에 따르면 근적외선을 포함한 태양 반사율과 열방사율이 햇빛을 받는 지붕의 온도 상승에 영향을 줍니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "roof-aging-factor",
+      "text": "CRRC, LBNL Heat Island Group, 미국 에너지부 자료에 따르면 근적외선을 포함한 태양 반사율과 열방사율이 햇빛을 받는 지붕의 온도 상승에 영향을 줍니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "지붕은 오랜 기간 빗물, 먼지, 새 배설물, 그을음, 미생물 등에 노출됩니다. 습하고 비가 많은 기후에서는 밝은색 지붕이나 흰색 방수 코팅에 오염이 쌓이거나 조류가 번식하기 쉽습니다. 이러한 오염물은 태양 에너지를 더 많이 흡수해 실제 태양 반사율을 시간이 지날수록 낮춥니다. 평가 제도에서 ‘초기값’과 ‘노후화 후 값’을 구분하는 이유도 여기에 있습니다. 지붕 색상의 효과를 평가할 때 새 제품의 깨끗하고 하얀 외관만 보면 장기적인 차이를 과대평가할 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-crrc",
+        "src-lbnl-heat-island"
+      ],
+      "claim_ids": [
+        "clm-b06-04-03"
+      ],
+      "text": "CRRC와 LBNL 자료에 따르면 장기간의 오염과 풍화는 지붕재의 실제 태양 반사율을 낮춥니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "from-roof-to-indoor",
+      "text": "CRRC와 LBNL 자료에 따르면 장기간의 오염과 풍화는 지붕재의 실제 태양 반사율을 낮춥니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "‘지붕 표면 냉각’에서 ‘다락과 실내 냉각’까지의 완충 요인"
+    },
+    {
+      "type": "table",
+      "caption": "한여름 정오에 흰색 고반사 지붕의 표면 온도가 어두운색 지붕보다 뚜렷하게 낮아지더라도, 아래층 거실 온도가 같은 비율로 내려간다는 뜻은 아닙니다. 이 차이가 아래로 전달되는 과정에는 몇 가지 중요한 ‘필터’가 있습니다.",
+      "headers": [
+        "구조·환경 조건",
+        "지붕 색상 차이가 더 잘 드러나는 조건",
+        "지붕 색상 차이가 작아지는 조건"
+      ],
+      "rows": [
+        [
+          "천장·지붕 단열층",
+          "단열이 얇거나 빠져 있거나 열교가 많은 건물",
+          "연속적이고 열저항이 충분한 단열층이 있는 경우"
+        ],
+        [
+          "다락 환기와 그늘",
+          "환기가 잘되지 않고 지붕이 하루 종일 직사광선을 받는 경우",
+          "큰 나무나 인접 건물의 그늘이 있거나 환기가 양호하거나 이중 지붕 공기층이 있는 경우"
+        ],
+        [
+          "공조 설비와 덕트 위치",
+          "냉방 덕트가 비공조 다락 공간에 직접 설치된 경우",
+          "덕트와 공조기가 실내 공조 구역에 있거나 덕트리스 방식을 사용하는 경우"
+        ],
+        [
+          "지붕재 뒷면과 구조",
+          "얇은 금속판이나 밀착된 바탕판이 열을 다락으로 직접 전달하는 경우",
+          "기와 아래에 통기층이 있거나 공기층과 결합한 복사 차단층이 있는 경우"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-cool-roofs",
+        "src-ornl-envelope",
+        "src-fsec-attics",
+        "src-abri-building-physics"
+      ],
+      "claim_ids": [
+        "clm-b06-04-04"
+      ],
+      "text": "미국 에너지부, ORNL, FSEC, 대만 내정부 건축연구소의 원칙에 따르면 지붕 색상이 다락과 실내에 미치는 실제 영향은 단열, 환기, 그늘, 덕트 배치에 크게 좌우됩니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "climate-tradeoffs",
+      "text": "미국 에너지부, ORNL, FSEC, 대만 내정부 건축연구소의 원칙에 따르면 지붕 색상이 다락과 실내에 미치는 실제 영향은 단열, 환기, 그늘, 덕트 배치에 크게 좌우됩니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "기후 지역에 따른 계절별 상충 관계"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "기존 건물 조건을 간과하지 마세요",
+      "text": "지붕 과열을 개선할 때 지붕 색상과 반사 코팅이 자주 언급되지만, 일반적으로 ‘단열재 두께 늘리기’, ‘차양과 환기 개선’, ‘공기 누설 보수’와 함께 고려해야 합니다. 색상만 바꿔서는 천장의 열교나 틈새를 고칠 수 없으며, 적절한 방수·방습 설계를 대신할 수도 없습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-cool-roofs",
+        "src-ornl-envelope"
+      ],
+      "claim_ids": [
+        "clm-b06-04-05"
+      ],
+      "text": "미국 에너지부의 쿨루프 안내서와 ORNL 연구 원칙에 따르면 쿨루프의 효과는 지역의 냉방·난방 기간 비율과 지붕의 방습 조건을 종합해 평가해야 합니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-an-attic-stay-hot-even-after-sunset",
+    "what-is-the-difference-between-conduction-convection-and-radiation-in-a-house",
+    "how-does-insulation-in-a-wall-change-heat-flow",
+    "what-is-thermal-mass-and-how-does-it-affect-a-house"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}

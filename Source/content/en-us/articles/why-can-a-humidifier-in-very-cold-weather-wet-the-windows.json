@@ -1,0 +1,124 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why a Humidifier in Very Cold Weather Can Wet Windows | Why Homes Behave",
+  "meta_description": "Explains why running a humidifier in very cold weather leads to condensation on cold glass, and how EPA treats surface moisture as a sign the humidistat is set too high.",
+  "h1": "Why Can a Humidifier in Very Cold Weather Wet the Windows?",
+  "dek": "A humidifier adds water to the air while severe cold drives glass temperatures lower. EPA treats excess moisture on cold surfaces as a direct sign the humidistat is set too high and lists indoor humidity limits that drop as outdoor temperatures fall.",
+  "answer_first": "In very cold weather, window glass is colder and tolerates less indoor moisture. If a humidifier adds moisture past what that cold surface can tolerate, water condenses on the glass. EPA states that excessive moisture on windows and other cold surfaces means the humidistat is set too high and lists turning off the humidifier as a control step.",
+  "claim_ids": [
+    "HCWW-01",
+    "HCWW-02",
+    "HCWW-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "HCWW-01",
+      "text": "When cold surfaces collect excessive moisture, EPA treats the humidistat as set too high and lists turning off the humidifier among moisture-control actions.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "Window-moisture section and moisture-control checklist on the EPA page.",
+      "limitations": "Does not say humidifiers can never be used at any humidity level, and does not account for differences between window types."
+    },
+    {
+      "claim_id": "HCWW-02",
+      "text": "The page’s indoor relative humidity limit drops to 15% at -20 °F outdoors, compared with 35% at 20 °F outdoors.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "Values listed in the page’s table.",
+      "limitations": "The page’s table attribution is not completely consistent; these are not personal health or equipment-specific mandates."
+    },
+    {
+      "claim_id": "HCWW-03",
+      "text": "The page states that humidifiers are not recommended in buildings without a proper vapor barrier because moisture can accumulate and cause damage, and advises consulting a building contractor on that point.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "The original sentence explicitly advises consulting a contractor to determine whether the vapor barrier is adequate.",
+      "limitations": "This article cannot substitute for that assessment or determine whether a reader’s walls have an adequate vapor barrier."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "Connects cold-surface moisture to an overly high humidifier setting, shows lower cold-weather RH limits, and cautions against humidifiers without a proper vapor barrier.",
+      "limitations": "General guidance. Determining whether a vapor barrier is adequate is left to a contractor, not this article, and the page’s table attribution is not fully consistent."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A humidifier’s job is to add water to indoor air. During severe cold, the interior face of a window gets colder, so the same amount of moisture is more likely to exceed what the glass can keep dry. Water on the pane is the result of those two conditions overlapping."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-surface-is-the-indicator",
+      "text": "The Page Uses Water on Cold Surfaces as the Indicator"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA states that if excessive moisture collects on windows and other cold surfaces, your humidistat is set too high. Its control checklist is equally direct: when you notice moisture on windows and other surfaces, turn off appliances such as humidifiers or kerosene heaters. Both statements start from visible surface moisture rather than a single year-round humidity percentage."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-allowed-percentage-is-lower-in-deep-cold",
+      "text": "The Table Gives a Lower Percentage in Severe Cold"
+    },
+    {
+      "type": "paragraph",
+      "text": "On the same page, the listed indoor relative humidity limit is 35% at 20 °F outdoors and drops to 15% at -20 °F outdoors. The colder it gets outside, the less room the guidance leaves for adding moisture toward a mid-range indoor RH. That clashes with the intuition that a dry-feeling room can take extra humidity indefinitely: comfort reflects temperature and humidity together, whereas glass reacts only to its own surface temperature."
+    },
+    {
+      "type": "source_note",
+      "text": "Humidifier settings, the cold-weather RH limit table, and cold-surface moisture all appear on EPA’s home moisture-control page.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vapor-barriers-are-a-separate-caution",
+      "text": "Vapor Barriers Are Treated as a Separate Caution"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA also cautions that humidifiers are not recommended in buildings lacking a proper vapor barrier, because trapped moisture can accumulate and cause damage, and advises asking a building contractor whether a home’s vapor barrier is adequate. That is not something an article can diagnose remotely—it simply shows that EPA does not treat a humidifier as an appliance unrelated to the building envelope."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Turning It Off Is Not a Universal Command From This Article",
+      "text": "The page’s logic is that persistent excess moisture on cold surfaces signals a setting that is high relative to its guidance. It does not measure your glass or address medical situations where higher indoor humidity may be needed."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-humidifier-and-wet-windows-happen-together",
+    "why-does-colder-weather-lower-the-humidity-a-window-can-tolerate",
+    "why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "HUMIDIFIER-COLD-WEATHER-WINDOWS",
+  "locale": "en-US",
+  "slug": "why-can-a-humidifier-in-very-cold-weather-wet-the-windows",
+  "translation_of": "HUMIDIFIER-COLD-WEATHER-WINDOWS",
+  "topic_id": "condensation"
+}

@@ -1,0 +1,185 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼房子冬天感覺有穿堂風？｜住宅現象研究室",
+  "meta_description": "煙囪效應在冷天變強。室外空氣從房子低處進入，暖空氣從天花等高處漏氣離開。",
+  "h1": "為什麼房子在冬天感覺有穿堂風？",
+  "dek": "室外越冷，房子越用力把室外空氣從底部吸進來，以補上從頂部離開的暖空氣。",
+  "answer_first": "Building Science Corporation 說，有暖氣的建築裡，室外越冷、建築越高，煙囪效應越強。空氣從下方進入、從上方離開。地下室邊緣、低處插座或漏風的邊樑處的穿堂風，就是那股進氣。Building America 指南說要密封的天花開口——檢修口、風扇、燈具、管道——是讓進氣持續移動的出口。這些頁面沒有宣稱每一道穿堂風都是煙囪效應，也沒有給出你家的漏氣數字。",
+  "claim_ids": [
+    "DRF-01",
+    "DRF-02",
+    "DRF-03"
+  ],
+  "source_ids": [
+    "BSC-STACK",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "DRF-01",
+      "text": "更冷的室外空氣會加強煙囪效應，並在底部把空氣拉進來。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BSC-STACK"
+      ],
+      "supports": "BSC 寫了對溫度的依賴和進氣方向。",
+      "limitations": "它沒有說每一道穿堂風都由煙囪效應驅動。"
+    },
+    {
+      "claim_id": "DRF-02",
+      "text": "未密封的天花洞是房子頂端開著的出口。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "指南把檢修口、風扇、燈具和管道列為要密封的洞。",
+      "limitations": "關上它們不是某一地址的穿堂風實測減少量。"
+    },
+    {
+      "claim_id": "DRF-03",
+      "text": "讓那些出口開著，低處的進氣就會繼續移動。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-STACK",
+        "BASC-ATTIC"
+      ],
+      "supports": "煙囪效應需要上方出口和下方入口；天花洞是上方出口。",
+      "limitations": "風和其他風扇仍可以在天花密封後讓房子有穿堂風。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BSC-STACK",
+      "title": "BSI-075: How Do Buildings Stack Up?",
+      "publisher": "Building Science Corporation",
+      "source_type": "Building-science article",
+      "url": "https://buildingscience.com/documents/insights/bsi-075-how-do-buildings-stack-up",
+      "published_at": "2014-02-14",
+      "accessed_at": "2026-12-30",
+      "supports": "Building Science Corporation 說明煙囪效應的名稱來自煙囪。被加熱的建築可以像煙囪一樣：建築越高、室外越冷，效應越強。在有暖氣的建築裡，空氣傾向從上方流出、從下方流入。",
+      "limitations": "效應強弱取決於高度、室內外溫差，以及漏氣的位置。這篇文章不是某一戶的實測。"
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "Building America Solution Center 說明通風閣樓的天花氣密層應連續，並與隔熱材完整貼合。開口如檢修口、風扇、嵌燈、電箱與管道應密封。通風的椽間要裝擋板以保留通風通道。棉胎沒有鋪滿、露出樑木，是熱橋的一個例子。牛皮紙等容易撕裂的材料不應被當成氣密層。",
+      "limitations": "需要的隔熱程度隨氣候與採用的法規而不同。這份指南沒有給所有住宅一個統一的 R 值，談的是通風閣樓天花，而不是屋頂板內側隔熱。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-day",
+      "text": "冷天把效應調高"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSC 的兩個放大器是高度和室外寒冷。你無法在星期二改變高度。你確實感覺得到冷。溫和的日子可能幾乎沒有進氣。同樣的漏縫在遠低於室內溫度的夜裡會拉得更用力，因為浮力差更大。所以「只有一月才有穿堂風」可以是煙囪效應的真實描述，而不是一月才出現的新洞。"
+    },
+    {
+      "type": "source_note",
+      "text": "方向不變：低進、高出。",
+      "source_ids": [
+        "BSC-STACK"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where",
+      "text": "穿堂風被感覺到的地方"
+    },
+    {
+      "type": "paragraph",
+      "text": "進氣來自室外，所以它是冷的，而且在房子底部被感覺到：地下室、一樓地板線、較低的窗戶，以及剛好在進氣側的任何貫穿。在樓上，同一股流動感覺比較像熱在消失，而不是冷風，因為那是已經暖的空氣的出口。兩個樓層的抱怨是同一個迴路。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exits",
+      "text": "高處的洞讓迴路繼續跑"
+    },
+    {
+      "type": "paragraph",
+      "text": "閣樓氣密指南說要關上檢修口、風扇開口、嵌燈、電箱和管道，並保持與隔熱貼合的連續氣密層。那些是房子頂端的開口。讓它們開著，就給了煙囪效應 BSC 描述的出口。棉胎和牛皮紙不能代替那個密封。關上出口不會增加幾度；它移除的是一條路徑。"
+    },
+    {
+      "type": "source_note",
+      "text": "天花是出口那一面，通常不是冷風被感覺到的地方。",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-all",
+      "text": "不是每一道冬天的穿堂風都是這個迴路"
+    },
+    {
+      "type": "paragraph",
+      "text": "沒扣上的窗戶、風門卡住的烘衣機排氣管，或迎風打開的浴室風扇，都可以在沒有煙囪效應的情況下移動空氣。BSC 沒有清點這些，也沒有討論風壓。如果穿堂風在最冷、無風的夜裡最強，而且搭配樓上的熱在離開，煙囪的描述就符合。如果它在風打到某一面牆時最強，這兩個頁面就是錯誤的解釋。"
+    },
+    {
+      "type": "table",
+      "caption": "冬天的穿堂風，當作煙囪效應",
+      "headers": [
+        "位置",
+        "空氣",
+        "指南支持什麼"
+      ],
+      "rows": [
+        [
+          "房子低處",
+          "室外冷空氣進入",
+          "減少高處出口會減弱吸力"
+        ],
+        [
+          "天花和閣樓",
+          "暖空氣離開",
+          "密封列出的洞；不要依賴牛皮紙"
+        ],
+        [
+          "只有迎風的牆",
+          "這些頁面沒有解釋",
+          "去煙囪效應以外的地方找"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "注意穿堂風是跟著室外溫度，還是更跟著風。",
+        "把天花上的大開口密封起來，那是迴路的出口側。",
+        "不要蓋住屋簷進氣口；它們是閣樓通風，不是房間的穿堂風。",
+        "不要從這個解釋期待一個氣密數字。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "穿堂風和濕度一起旅行",
+      "text": "從上方離開的空氣可以把室內水分帶進冷閣樓。密封天花既是舒適的路徑，也是和這些漏氣一起被描述的水分路徑。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-stack-effect-in-a-house",
+    "why-does-indoor-humidity-rise-during-winter",
+    "how-can-air-leaks-carry-moisture-into-an-attic"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "DRAFTY-WINTER",
+  "locale": "zh-TW",
+  "slug": "why-does-a-house-feel-drafty-in-winter",
+  "translation_of": "DRAFTY-WINTER",
+  "topic_id": "heat-airflow"
+}

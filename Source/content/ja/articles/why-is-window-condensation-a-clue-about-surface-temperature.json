@@ -56,7 +56,7 @@
       "source_type": "Government guidance webpage",
       "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-in-your-home",
       "published_at": "2026-02-18",
-      "accessed_at": "2026-12-31",
+      "accessed_at": "2027-01-02",
       "supports": "窓の水分はガラスが冷たいことに関連し、室内側のガラスを暖かく保つと結露を減らせること。",
       "limitations": "故障判定や雨漏り試験を行う資料ではありません。"
     },
@@ -67,7 +67,7 @@
       "source_type": "Government weather explainer",
       "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
       "published_at": "",
-      "accessed_at": "2026-12-31",
+      "accessed_at": "2027-01-02",
       "supports": "露点に達した後、水蒸気が液体になるという定義。",
       "limitations": "屋外の霧や降水を扱う気象解説であり、窓の仕様資料ではありません。"
     },
@@ -78,7 +78,7 @@
       "source_type": "University extension fact sheet",
       "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
       "published_at": "",
-      "accessed_at": "2026-12-31",
+      "accessed_at": "2027-01-02",
       "supports": "露点は飽和温度であり、余分な水蒸気が液体に凝縮すること。",
       "limitations": "窓の種類や性能に関するデータはありません。"
     }
@@ -129,7 +129,11 @@
       "text": "水を拭き取って再び現れたとしても、同じ温度に関する手がかりが繰り返されたにすぎません。漏水と区別するには、水の位置、天候、液体の水が通る経路を確認する必要があります。"
     }
   ],
-  "related_articles": [],
+  "related_articles": [
+    "why-do-windows-get-condensation-on-the-inside",
+    "how-is-condensation-different-from-a-water-leak",
+    "does-wiping-condensation-solve-a-wet-window"
+  ],
   "related_topic_ids": [
     "condensation"
   ],

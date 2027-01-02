@@ -1,0 +1,124 @@
+{
+  "robots": "inherit",
+  "seo_title": "内窓型ストームウィンドウはなぜ外窓型と異なるのか｜住宅現象研究室",
+  "meta_description": "冷たい表面の温度を高めるうえで、EPAが内側に設置するストームウィンドウを外側設置より有効と記した理由と、その記述にない試験条件を説明します。",
+  "h1": "室内側に取り付けるストームウィンドウは、なぜ屋外側のものと異なるのか？",
+  "dek": "EPAは、結露する冷たい表面の温度を高める方法について、室内側に設置するストームウィンドウのほうが屋外側より効果的だと括弧書きで説明しています。ただし、そのページには試験条件が示されていません。",
+  "answer_first": "EPAは、結露する冷たい表面の温度を高めるには、室内側に設置するストームウィンドウのほうが屋外側に設置するものよりよいと記載しています。これは同ページにある比較表現です。ガラスの枚数、空気層の幅、気候条件は示されていないため、あらゆる内窓があらゆる外窓より優れているという意味には解釈できません。",
+  "claim_ids": [
+    "IVXS-01",
+    "IVXS-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "IVXS-01",
+      "text": "EPAは、冷たい表面の温度を高める目的では、室内側に設置するストームウィンドウのほうが屋外側に設置するものより有効だと記載しています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "この記述は「断熱材やストームウィンドウで冷たい表面の温度を高める」方法の箇条書きにある括弧内の説明です。",
+      "limitations": "試験条件、試料、温度差は示されていません。市販製品の比較や、すべての気候・窓枠への一般化はできません。"
+    },
+    {
+      "claim_id": "IVXS-02",
+      "text": "同じページでは、ストームウィンドウと窓周囲のコーキングにより室内側のガラスが暖かくなり、その部分の結露が減ると説明しています。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "窓の水分に関する節の記述です。",
+      "limitations": "この2つ目の記述では、室内側設置と屋外側設置の違いを分けて説明していません。最初の比較が定量的に検証されたと誤解しないよう、2つの記述を併せて読む必要があります。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "室内側に設置するストームウィンドウが屋外側より有効だとする比較、および外付け窓とコーキングによって室内側のガラスが暖かくなるという関連記述。",
+      "limitations": "試験報告書はありません。比較の範囲は、同ページが述べる冷たい表面の温度上昇と結露の低減であり、エネルギー性能評価ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "同じストームウィンドウでも、既存窓のどちら側に取り付けるかによって、室内の空気に接するガラス面が変わります。EPAの説明はこの点について一つの比較を括弧内に記しているだけです。その記述は参考になりますが、書かれていない条件も同時に考慮する必要があります。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-parenthetical-comparison",
+      "text": "括弧内に書かれた比較"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷たい表面の温度を高める方法として、EPAは断熱窓またはストームウィンドウを挙げ、括弧内で室内側に取り付けるストームウィンドウのほうが屋外側より効果的だと説明しています。文脈は住宅内の水分管理であり、年間を通じた省エネ性能の順位付けではありません。ここでいう「より効果的」とは、結露する表面をそれほど冷たくしないという、この項目の目的に関するものです。"
+    },
+    {
+      "type": "source_note",
+      "text": "室内側設置が屋外側設置より有効だという記述は、EPAの水分管理リストにありますが、別途試験結果は示されていません。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-is-missing",
+      "text": "不足しているのは条件であり、比較の範囲を広げる根拠ではありません"
+    },
+    {
+      "type": "paragraph",
+      "text": "同じページは後段で、ストームウィンドウとコーキングによって室内側のガラスが暖かくなり、そこに生じる結露が減るとも説明しています。しかし、この2つ目の記述では室内側か屋外側かを区別していません。したがって、これを根拠に、あらゆる製品を比較する試験が行われたと解釈することはできません。ガラスの枚数、2枚の間隔、窓枠が金属製かどうか、屋外の気温はいずれも記載されていません。"
+    },
+    {
+      "type": "table",
+      "caption": "この比較から言えることと言えないこと",
+      "headers": [
+        "ページに書かれていること",
+        "ページに書かれていないこと"
+      ],
+      "rows": [
+        [
+          "記載された目的において、室内側設置が屋外側設置より有効であること。",
+          "何度改善するのか、どの気象条件で成り立つのか。"
+        ],
+        [
+          "目的が冷たい表面の結露に関係すること。",
+          "U値、日射熱取得、製品購入の推奨。"
+        ],
+        [
+          "ストームウィンドウ全般が室内側のガラスを暖かくすると説明されていること。",
+          "市販されているすべての製品が括弧内の比較に当てはまること。"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "括弧内の説明を購入ルールに変えないでください",
+      "text": "既存窓の外側に水が付いている場合、室内側、屋外側、2枚のガラスの間では観察している状態が異なります。この記事が扱うのは、EPAによるストームウィンドウの設置側についての一つの比較だけです。"
+    }
+  ],
+  "related_articles": [
+    "why-do-storm-windows-keep-interior-glass-warmer",
+    "why-can-the-outside-of-a-window-get-condensation",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "INTERIOR-VS-EXTERIOR-STORM",
+  "locale": "ja",
+  "slug": "why-can-an-interior-storm-window-differ-from-an-exterior-one",
+  "translation_of": "INTERIOR-VS-EXTERIOR-STORM",
+  "topic_id": "condensation"
+}

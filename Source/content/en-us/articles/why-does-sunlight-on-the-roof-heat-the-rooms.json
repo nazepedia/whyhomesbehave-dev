@@ -1,0 +1,203 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Sunlight on the Roof Heats the Rooms | Why Homes Behave",
+  "meta_description": "The roof absorbs sunlight and heats the building. Attic air gets super-heated. Rooms feel it when that heat crosses insulation gaps, air leaks, or bare joists.",
+  "h1": "Why Does Sunlight on the Roof Heat the Rooms?",
+  "dek": "The sun does not shine into the bedroom. It heats the roof, the roof heats the attic, and the ceiling is the last plane that heat has to cross.",
+  "answer_first": "ENERGY STAR says roofs absorb sunlight and heat the building and the surrounding air. In summer that shows up as super-heated attic air, which ceiling insulation is meant to resist, while ventilation moves hot air out. The Building America guide says the resistance fails open where the air barrier is not continuous or not touching the insulation, and where joists are left exposed as thermal bridges. Sunlight heats the rooms by that chain. A cool roof shortens the first step by reflecting sunlight and emitting heat. No page states how many degrees a room will rise.",
+  "claim_ids": [
+    "SUN-01",
+    "SUN-02",
+    "SUN-03"
+  ],
+  "source_ids": [
+    "ESTAR-COOLROOF",
+    "ESTAR-ATTIC",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "SUN-01",
+      "text": "Roofs absorb sunlight and heat the building.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-COOLROOF"
+      ],
+      "supports": "ENERGY STAR states that, and describes reflectance and emittance as the way cool roofs reduce it.",
+      "limitations": "No degree rise and no savings percentage are given."
+    },
+    {
+      "claim_id": "SUN-02",
+      "text": "Super-heated attic air is what ceiling insulation resists on the way into the rooms.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR assigns insulation that role and ventilation the role of moving the hot air out.",
+      "limitations": "Resistance is not zero heat flow."
+    },
+    {
+      "claim_id": "SUN-03",
+      "text": "Ceiling leaks and exposed joists are paths that bypass the insulation.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "The guide requires a continuous air barrier in contact with insulation and calls exposed joists thermal bridging.",
+      "limitations": "It does not measure how much of a sunny afternoon each path explains."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-COOLROOF",
+      "title": "Cool Roofs",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/products/cool-roofs",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR states that roofs absorb sunlight and heat the building and the surrounding air. Cool roofs reflect sunlight because of high solar reflectance and release absorbed heat because of high thermal emittance.",
+      "limitations": "The page describes product properties. It does not state a savings percentage for every climate or roof, and a reflective surface does not replace insulation or air sealing."
+    },
+    {
+      "source_id": "ESTAR-ATTIC",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR explains that winter airflow through a vented attic helps keep the attic cold, which reduces ice-dam potential, while insulation and air sealing block heat and moist air from the rooms below. In summer, natural airflow in a well-vented attic moves super-heated air out and removes moisture, and insulation resists heat transfer into the house. Soffit vents should not be covered with insulation. If soffits are blocked and the attic is not sealed from the house, an attic fan can pull conditioned air upward and make cooling equipment work harder.",
+      "limitations": "This describes a common vented attic. An unvented or conditioned attic uses a different assembly and should not be altered by copying vented-attic steps."
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The Building America Solution Center says the ceiling air barrier in a vented attic should be continuous and in full contact with the insulation. Holes at the hatch, fans, recessed lights, electrical boxes, and plumbing stacks should be sealed. Baffles keep a ventilation channel at vented rafter bays. Batts that leave joists exposed are an example of thermal bridging. Materials that tear easily, such as kraft paper, should not be relied on as the air barrier.",
+      "limitations": "Required insulation levels vary by climate and adopted code. The guide does not set one R-value for every house, and it addresses vented-attic ceilings rather than insulated roof decks."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "first-step",
+      "text": "Sunlight becomes heat in the roof"
+    },
+    {
+      "type": "paragraph",
+      "text": "The cool-roof page is blunt about the ordinary roof: it absorbs sunlight and heats the building. The color and the surface decide how much is reflected instead. High solar reflectance and high thermal emittance are the properties that make a cool roof take in less and give off more. Until a surface does that, the sun’s energy is in the roofing, conducted toward the attic."
+    },
+    {
+      "type": "source_note",
+      "text": "The building is heated by the roof, not only the outdoor air.",
+      "source_ids": [
+        "ESTAR-COOLROOF"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "attic-air",
+      "text": "The attic is the middle of the chain"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR says summer leaves a vented attic full of super-heated air. Natural airflow is supposed to move that air out, which is why soffit vents must stay open. Insulation at the ceiling resists the remainder crossing into the house. A room under a thin or gapped ceiling is at the end of a short path from that hot air. A room under a continuous insulated ceiling still feels some transfer; resistance is not described as zero."
+    },
+    {
+      "type": "source_note",
+      "text": "Ventilation removes attic air. Insulation resists what remains.",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "last-plane",
+      "text": "Gaps and joists finish the trip"
+    },
+    {
+      "type": "paragraph",
+      "text": "The ceiling guide says the air barrier must be continuous and in full contact with the insulation. Holes at lights, fans, the hatch, and plumbing let attic air and room air trade places, which is a faster trip than conduction through a batt. Joists left exposed by the batts are thermal bridges: solid wood repeating across the ceiling, each one a warmer line when the attic is hot. Sunlight’s heat uses whichever of those paths is open."
+    },
+    {
+      "type": "source_note",
+      "text": "An air leak is not a bridge, and a bridge is not a leak. Both move heat.",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "no-degrees",
+      "text": "No page gives the room a number of degrees"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nothing cited here says a south roof adds a set number of degrees by noon, or that a reflective shingle saves a set percent. The chain is the claim: absorption, attic air, then the ceiling’s weak points. If the upstairs is hot only when the sun is on the roof, that chain is the explanation to test, not a furnace fault invented to match the feeling."
+    },
+    {
+      "type": "table",
+      "caption": "From sunlight to a warm room",
+      "headers": [
+        "Step",
+        "What happens",
+        "Which page"
+      ],
+      "rows": [
+        [
+          "Roof",
+          "Sunlight is absorbed and heats the building",
+          "Cool roofs"
+        ],
+        [
+          "Attic",
+          "Air becomes super-heated; vents should move it out",
+          "Attic ventilation"
+        ],
+        [
+          "Ceiling",
+          "Insulation resists; leaks and bare joists bypass it",
+          "Air sealing guide"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Follow the heat from the roof surface, not from the thermostat backward.",
+        "Keep soffit vents open so super-heated attic air can leave.",
+        "Seal ceiling leaks and do not leave joists as bare bridges.",
+        "Do not quote a degree rise or a savings percent these pages do not give."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "The sun is outside the insulation",
+      "text": "Rooms heat up when the ceiling lets attic heat through. Adding indoor fans stirs the result. It does not change the roof’s absorption."
+    }
+  ],
+  "related_articles": [
+    "how-does-a-cool-roof-change-attic-heat",
+    "why-does-heat-move-through-an-attic-floor",
+    "why-is-the-upstairs-hotter-than-downstairs"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "SUNLIGHT-ROOF-HEAT",
+  "locale": "en-US",
+  "slug": "why-does-sunlight-on-the-roof-heat-the-rooms",
+  "translation_of": "SUNLIGHT-ROOF-HEAT",
+  "topic_id": "heat-airflow"
+}

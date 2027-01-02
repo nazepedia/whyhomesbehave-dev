@@ -1,0 +1,222 @@
+{
+  "content_id": "how-does-a-decentralized-ventilation-system-work",
+  "locale": "zh-TW",
+  "slug": "how-does-a-decentralized-ventilation-system-work",
+  "translation_of": "how-does-a-decentralized-ventilation-system-work",
+  "topic_id": "heat-airflow",
+  "seo_title": "分散式通風系統如何運作？｜住宅現象研究室",
+  "meta_description": "分散式通風透過房間或局部設備送入室外空氣、排出室內空氣；部分型號還能利用熱交換芯回收能量。",
+  "h1": "分散式通風系統如何運作？",
+  "dek": "分散式通風把空氣供應與排出功能配置在局部設備，不一定需要全屋中央風管。",
+  "answer_first": "分散式通風系統以房間或局部設備提供送風、排風，部分無風管熱回收機型會交替排氣與送氣，利用蓄熱芯把部分熱量傳給新進空氣。",
+  "claim_ids": [
+    "C8-01",
+    "C8-02",
+    "C8-03"
+  ],
+  "source_ids": [
+    "S-VENT-ASHRAE-RECOVERY",
+    "S-VENT-ASHRAE-LOCAL"
+  ],
+  "claims": [
+    {
+      "claim_id": "C8-01",
+      "text": "分散式通風把送風或排風設備配置在個別房間、住宅單元或局部區域，而不是完全依賴一套中央風管系統。",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源「Ventilation and Infiltration」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    },
+    {
+      "claim_id": "C8-02",
+      "text": "部分無風管分散式熱回收設備利用蓄熱芯交替進行排氣與送氣；排氣階段儲存熱量，送氣階段再把部分熱量傳給進入的室外空氣。",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源「Air-to-Air Energy Recovery Equipment」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    },
+    {
+      "claim_id": "C8-03",
+      "text": "分散式 HRV/ERV 可在供應室外空氣與排出室內空氣時回收部分熱能；ERV 類型也可能涉及水蒸氣或潛熱的轉移，但實際能力依設備型式而定。",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL",
+        "S-VENT-ASHRAE-RECOVERY"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源「Ventilation and Infiltration、Air-to-Air Energy Recovery Equipment」涵蓋本主張涉及的建築物理、空氣流動或住宅設備原理，可支持此處的一般性說明。",
+      "limitations": "來源屬一般技術原理或指引，未對個別住宅進行現場檢查或數值模擬；實際結果仍須依房屋構造、設備、所在地氣候與使用條件判斷。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-VENT-ASHRAE-RECOVERY",
+      "title": "Air-to-Air Energy Recovery Equipment",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx",
+      "supports": "說明無風管、房間式分散通風設備可使用單一蓄熱芯，透過交替排氣與送氣來儲存和釋放熱量，並由多台設備同步運作。",
+      "limitations": "章節描述一類設備配置，市售分散式通風系統也可能採用不同核心、風機與控制架構。",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-VENT-ASHRAE-LOCAL",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 16: Ventilation and Infiltration",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx",
+      "supports": "說明分散式通風可以直接為個別住宅或空間送入室外空氣、排出室內空氣；HRV/ERV 型式可同時回收部分熱能與潛熱。",
+      "limitations": "章節涵蓋多種住宅與集合住宅配置，實際設備性能取決於型號、安裝、控制與維護。",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "分散式通風系統把新風送入與污濁空氣排出的功能，分配到住宅中的多個局部設備或房間，而不是完全依賴中央機房與遍布全屋的風管。它常被用於改造空間有限、難以新增大型風管的住宅或公寓，但系統形式並不只有一種。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY",
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "本段「分散式通風系統把新風送入與污濁空氣排出的功能，分配到住宅」的說明參照 Air-to-Air Energy Recovery Equipment、Ventilation and Infiltration；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "decentralized-ventilation-layout",
+      "text": "分散式通風是什麼配置？"
+    },
+    {
+      "type": "paragraph",
+      "text": "有些系統以不同設備分別負責送風與排風；有些則把風機和熱交換芯整合在房間外牆的無風管設備中。ASHRAE 將分散式通風描述為可直接向個別空間供應室外空氣、或從個別空間排出室內空氣的方式；部分設計會在同一住宅單元中搭配送風與排風設備。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "本段「有些系統以不同設備分別負責送風與排風；有些則把風機和熱交」的說明參照 Ventilation and Infiltration；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-single-room-heat-recovery-works",
+      "text": "單室式熱回收設備如何運作？"
+    },
+    {
+      "type": "paragraph",
+      "text": "一類常見的無風管單室式設備，使用具有蓄熱能力的陶瓷或蜂巢狀核心。設備先讓室內空氣向外排出，使核心吸收排氣中的部分熱量；接著反轉氣流方向，室外空氣通過已升溫的核心進入室內，帶回部分儲存的熱量。多台設備通常需要同步或交錯運作，以便整體維持送排風平衡。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY"
+      ],
+      "text": "本段「一類常見的無風管單室式設備，使用具有蓄熱能力的陶瓷或蜂巢」的說明參照 Air-to-Air Energy Recovery Equipment；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "paragraph",
+      "text": "另外也有分散式 HRV 或 ERV 設備，同時把室外空氣送入住宅並把室內空氣排出，讓兩股氣流在熱交換器中交換部分能量。HRV 主要回收顯熱；ERV 設計則可能額外轉移部分水蒸氣或潛熱。設備的熱回收能力、濾網與控制方式，必須依具體產品規格判斷。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "本段「另外也有分散式 HRV 或 ERV 設備，同時把室外空氣」的說明參照 Ventilation and Infiltration；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "advantages-and-design-considerations",
+      "text": "優點與設計限制"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "面向",
+        "可能的優點",
+        "需要評估的條件"
+      ],
+      "rows": [
+        [
+          "施工",
+          "可避免部分大型風管工程，適合既有建築改造。",
+          "需有合適的外牆開孔位置與電源，並處理防水、隔音與維修空間。"
+        ],
+        [
+          "換氣",
+          "可針對特定房間或住宅單元供排氣。",
+          "多台設備須協調風量，避免某些房間送排風失衡。"
+        ],
+        [
+          "能量回收",
+          "具熱回收功能的型號可減少部分通風造成的熱量流失。",
+          "回收效率依設備、氣流量、室外條件、濾網與安裝品質而變。"
+        ],
+        [
+          "維護",
+          "設備分布清楚，可在局部位置進行維護。",
+          "多台設備也代表多個濾網、風機與開口需要定期檢查。"
+        ]
+      ],
+      "caption": "分散式通風系統的安裝、換氣、能量回收及維護條件比較"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY",
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "本段「優點與設計限制」的說明參照 Air-to-Air Energy Recovery Equipment、Ventilation and Infiltration；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "分散式不等於每個房間都自動獲得足夠的新風。系統需要依房間用途、佔用人數、門縫回風路徑和設備風量規劃，並確認送風與排風的整體平衡。",
+      "title": "分散式不等於每個房間都自動獲得足夠的"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "本段「優點與設計限制」的說明參照 Ventilation and Infiltration；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-decentralized-ventilation",
+      "text": "重點整理"
+    },
+    {
+      "type": "paragraph",
+      "text": "分散式通風透過局部設備提供送風、排風或熱回收，能降低某些住宅改造時的風管需求。它的實際效果仍取決於設備類型、成對或同步控制、風量平衡、外牆施工與維護，不宜只依「有安裝新風機」就判斷通風已經足夠。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY",
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "本段「分散式通風透過局部設備提供送風、排風或熱回收，能降低某些」的說明參照 Air-to-Air Energy Recovery Equipment、Ventilation and Infiltration；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-role-of-a-fresh-air-intake-in-a-house",
+    "what-is-the-combined-effect-of-air-sealing-and-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "risk_level": "YELLOW"
+}

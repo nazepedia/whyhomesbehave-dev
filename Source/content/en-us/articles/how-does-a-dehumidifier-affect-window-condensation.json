@@ -1,0 +1,203 @@
+{
+  "content_id": "how-does-a-dehumidifier-affect-window-condensation",
+  "locale": "en-US",
+  "slug": "how-does-a-dehumidifier-affect-window-condensation",
+  "translation_of": "how-does-a-dehumidifier-affect-window-condensation",
+  "topic_id": "condensation",
+  "seo_title": "How Does a Dehumidifier Reduce Window Condensation? Dew Point and Indoor Humidity",
+  "meta_description": "A dehumidifier lowers the amount of moisture in indoor air and can lower the dew point, which may reduce condensation on cold windows. Results depend on glass temperature, moisture sources, and airflow.",
+  "h1": "How Does a Dehumidifier Affect Window Condensation?",
+  "dek": "By reducing the moisture content of indoor air, a dehumidifier can make it less likely for a cold window to fall below the dew point. However, dehumidification cannot repair leaks or make a poorly insulated window warmer.",
+  "answer_first": "A dehumidifier lowers indoor moisture content and the dew point, which may reduce window condensation. If the moisture comes from water intrusion or if the window surface is very cold, the underlying condition still needs to be addressed.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "After a dehumidifier removes water from indoor air, the air's moisture content and dew point will generally fall when the room temperature remains approximately constant. This makes a cold window less likely to fall below the dew point.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited sources, A Brief Guide to Mold, Moisture and Your Home, Understanding Indoor Condensation: Tips & Insights, and Residential Windows, Doors, & Skylights, cover the residential physics and moisture-control principles relevant to this basic mechanism.",
+      "limitations": "The sources provide general principles and technical guidance. They do not include an on-site inspection or numerical simulation of an individual home. Actual results depend on the building assembly, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C02",
+      "text": "Lowering indoor relative humidity generally reduces the likelihood of window condensation, but the actual result still depends on the interior window-surface temperature, outdoor weather, indoor moisture sources, and how evenly dehumidified air is distributed.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited sources, Understanding Indoor Condensation: Tips & Insights and Residential Windows, Doors, & Skylights, cover the residential physics and moisture-control principles relevant to this basic mechanism.",
+      "limitations": "The sources provide general principles and technical guidance. They do not include an on-site inspection or numerical simulation of an individual home. Actual results depend on the building assembly, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C03",
+      "text": "The EPA recommends keeping indoor relative humidity below 60% where possible, with an ideal range of about 30% to 50%. This is general indoor-moisture guidance, not a fixed setpoint for every home or situation.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited source, A Brief Guide to Mold, Moisture and Your Home, covers the residential moisture-control principles relevant to this general recommendation.",
+      "limitations": "The source provides general guidance and does not prescribe one setting for every climate or building. It does not include an on-site inspection or numerical simulation of an individual home."
+    },
+    {
+      "claim_id": "C04",
+      "text": "A dehumidifier cannot repair rainwater intrusion, plumbing leaks, ground moisture, or inadequate window insulation. If moisture continues to enter from these sources, dehumidification alone may not resolve the problem.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The cited sources, A Brief Guide to Mold, Moisture and Your Home and Residential Windows, Doors, & Skylights, cover the residential physics and moisture-control principles relevant to this explanation.",
+      "limitations": "The sources provide general principles and technical guidance. They do not include an on-site inspection or numerical simulation of an individual home. Actual results depend on the building assembly, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "supports": "Supports keeping indoor relative humidity below 60%, ideally around 30% to 50%, and identifies condensation on windows, walls, or pipes as a possible sign of excessive indoor moisture.",
+      "limitations": "This is general indoor moisture-prevention guidance and does not mean every climate or building should use the same humidity setting.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Understanding Indoor Condensation: Tips & Insights",
+      "publisher": "Fenestration and Glazing Industry Alliance",
+      "url": "https://fgiaonline.org/resources/homeowner-resources/understanding-indoor-condensation/",
+      "supports": "Supports the explanation that indoor humidity, low interior surface temperatures, and cold outdoor conditions work together to affect window condensation. At the same air temperature, higher relative humidity raises the dew point.",
+      "limitations": "This is homeowner education material and does not provide measured condensation-reduction results for dehumidifiers in different homes.",
+      "accessed_at": "2027-01-01",
+      "source_type": "industry_association",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "Supports the explanation that condensation can occur when the interior window surface falls below the dew point of humid indoor air, and recommends managing indoor humidity and using exhaust ventilation.",
+      "limitations": "This is general window guidance and does not cover dehumidifier selection or capacity calculations.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dehumidifier-and-dew-point",
+      "text": "How Can a Dehumidifier Reduce the Chance of Window Condensation?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A dehumidifier removes some of the water vapor from indoor air. When room temperature stays approximately the same, the air's moisture content and dew point generally fall. The window's interior surface must then become colder before condensation conditions are reached. If the glass was only slightly below the indoor dew point, reducing indoor moisture may lessen fogging or droplets."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "This explanation is based on A Brief Guide to Mold, Moisture and Your Home, Understanding Indoor Condensation: Tips & Insights, and Residential Windows, Doors, & Skylights. These sources provide general technical principles and practical guidance; actual performance depends on the home, climate, and construction details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "surface-and-room-conditions",
+      "text": "The Degree of Improvement Also Depends on the Window and Room"
+    },
+    {
+      "type": "paragraph",
+      "text": "The effect of dehumidification is not determined by the appliance setting alone. The interior window-surface temperature, outdoor temperature, thermal bridges in the frame, curtains, indoor moisture sources, and the location of the dehumidifier all influence the result. If air mixes poorly in a corner or near a window, a humidity reading from one location may not represent the conditions at every surface."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "This explanation is based on Understanding Indoor Condensation: Tips & Insights and Residential Windows, Doors, & Skylights. These sources provide general technical principles and practical guidance; actual performance depends on the home, climate, and construction details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidity-range",
+      "text": "How Should You Interpret Humidity Recommendations?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The U.S. Environmental Protection Agency recommends keeping indoor relative humidity below 60% where possible, with an ideal range of about 30% to 50%. This is general guidance for indoor moisture management; it does not mean every home, season, or climate must use exactly the same setting. If the air becomes too dry, energy use is high, or window condensation persists, also examine surface temperatures and moisture sources."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "This recommendation is based on A Brief Guide to Mold, Moisture and Your Home. The source provides general technical principles and practical guidance; actual requirements depend on the home, climate, and construction details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "limits-of-dehumidification",
+      "text": "A Dehumidifier Cannot Replace Repairing the Source of Water"
+    },
+    {
+      "type": "paragraph",
+      "text": "If moisture near a window comes from rain intrusion, a drainage problem in the frame, a leaking pipe inside the wall, or moisture from the ground, a dehumidifier can only remove some of the water vapor that reaches the air. It cannot repair the path through which water is entering. If the window itself is poorly insulated, reducing indoor humidity may improve condensation but may not eliminate the cold-surface problem. Identify the moisture source first, then determine whether the window, wall, or plumbing needs repair."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "This explanation is based on A Brief Guide to Mold, Moisture and Your Home and Residential Windows, Doors, & Skylights. These sources provide general technical principles and practical guidance; actual performance depends on the home, climate, and construction details."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "If water repeatedly collects in the same place after indoor humidity has been lowered, or if water marks are clearly associated with rainfall or plumbing use, investigate possible leaks or building defects. Do not simply keep increasing the dehumidifier's operating time.",
+      "title": "If Water Keeps Collecting in the Same Place After Dehumidification"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-single-pane-window-show-more-condensation",
+    "why-can-a-window-sill-collect-water-from-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

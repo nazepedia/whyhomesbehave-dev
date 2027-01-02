@@ -1,0 +1,213 @@
+{
+  "content_id": "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture",
+  "locale": "zh-TW",
+  "slug": "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture",
+  "translation_of": "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture",
+  "topic_id": "condensation",
+  "seo_title": "牆內冷水管為什麼會造成隱藏濕氣？",
+  "meta_description": "冷水管外表面若低於周圍空氣露點，可能產生管線結露。外牆低溫、空氣滲漏與保溫不連續會影響風險。",
+  "h1": "為什麼牆內的冷水管可能造成隱藏濕氣？",
+  "dek": "牆內冷水管可能因管壁低於周圍空氣露點而結露；妥善保溫、封閉空腔漏風並區分漏水來源，是理解問題的關鍵。",
+  "answer_first": "牆內冷水管表面太冷時，水氣可能凝結並被周邊材料吸收。外牆保溫、管線包覆與氣密細節都會改變風險。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "若冷水管外表面溫度低於周圍空氣露點，管外便可能凝結水滴；水氣可來自房間空氣，也可能由牆體縫隙進入管線周圍。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源「Building Science Introduction — Moisture Flow、Biological Contaminants and Indoor Air Quality」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "管線位於外牆或冷空腔時，冷表面、空氣滲漏與局部保溫不連續可能同時存在，增加管外結露機會。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Pipes in Exterior Walls、Building Science Introduction — Moisture Flow」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "管線保溫可使保溫層外表面較不容易低於周圍空氣露點；外牆管線還需考慮管後保溫與空腔氣密。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Pipes in Exterior Walls」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    },
+    {
+      "claim_id": "C04",
+      "text": "牆內長期潮濕可能影響周邊材料，但水跡或異味也可能來自管線漏水、雨水或其他來源，需依證據區分。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Building Science Introduction — Moisture Flow、Biological Contaminants and Indoor Air Quality」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Pipes in Exterior Walls",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/pipes-exterior-walls",
+      "supports": "支持在可能發生結露時替冷水管加保溫；外牆管線需考慮管後保溫與空腔氣密，避免冷空氣繞流。",
+      "limitations": "主要談外牆管線設計與保溫，未提供所有管材、氣候及使用條件的結露計算。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "支持濕空氣可經由孔隙與縫隙流入建築構造，並在低於露點的表面凝結。",
+      "limitations": "概論性資料，沒有針對某一管線包覆系統或個案作診斷。",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Biological Contaminants and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality",
+      "supports": "支持潮濕來源包括管線漏水與冷表面結露；未受控制的室內水分可促進不需要的生物性生長。",
+      "limitations": "側重室內空氣品質與潮濕管理，不能用來判定某處牆內管線是否結露。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pipe-sweating",
+      "text": "冷水管為什麼會在牆內造成水氣？"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷水管內的水溫可能低於周圍空氣溫度。只要管外表面低於附近空氣露點，空氣中的水蒸氣就會凝結在管壁，形成俗稱「管線冒汗」的水滴。若管線藏在牆內，水滴可能被保溫材、木作或牆板吸收，不一定會立即在室內表面出現。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "本段「冷水管內的水溫可能低於周圍空氣溫度。只要管外表面低於附近」的說明參照 Building Science Introduction — Moisture Flow、Biological Contaminants and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exterior-wall-pipe",
+      "text": "外牆管線的結露條件可能更複雜"
+    },
+    {
+      "type": "paragraph",
+      "text": "管線位於外牆時，外部低溫可能使管線周圍更冷；若牆體接縫或管線穿孔讓潮濕空氣流入，濕空氣便可能碰到冷管。管線保溫不連續、接縫未密合，或空腔有冷空氣繞流，也可能讓局部表面維持低溫。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "本段「管線位於外牆時，外部低溫可能使管線周圍更冷；若牆體接縫或」的說明參照 Pipes in Exterior Walls、Building Science Introduction — Moisture Flow；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "insulation-and-air-sealing",
+      "text": "管線保溫與牆體氣密要一起考慮"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷水管保溫的目的之一，是提高保溫層外表面的溫度，降低它低於周圍空氣露點的機會。美國能源部的外牆管線建議也提醒，若管線必須放在外牆，應讓管線與外側之間有適當空腔保溫，並封閉縫隙以避免冷空氣繞過保溫層。具體材料與厚度仍需配合管徑、環境與施工方式。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "本段「冷水管保溫的目的之一，是提高保溫層外表面的溫度，降低它低」的說明參照 Pipes in Exterior Walls；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "other-moisture-sources",
+      "text": "隱藏水分不一定都是結露"
+    },
+    {
+      "type": "paragraph",
+      "text": "牆內潮濕也可能來自管線接頭滲漏、雨水進入外牆或其他水源。結露通常與冷管表面和周圍空氣露點有關；漏水則可能在管線停止使用或天候改變後仍持續發生。僅憑局部水漬或異味不能確認原因，必要時應檢查管線、牆體水路和空氣滲漏位置。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "本段「牆內潮濕也可能來自管線接頭滲漏、雨水進入外牆或其他水源。」的說明參照 Building Science Introduction — Moisture Flow、Biological Contaminants and Indoor Air Quality；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "若牆內水氣反覆出現，不能只在室內表面塗防水漆遮蓋。應先確認水分是由管線漏水、管外結露還是外部滲水造成。",
+      "title": "若牆內水氣反覆出現"
+    }
+  ],
+  "related_articles": [
+    "what-is-interstitial-condensation-in-a-wall",
+    "how-does-exterior-insulation-change-interior-condensation-risk"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

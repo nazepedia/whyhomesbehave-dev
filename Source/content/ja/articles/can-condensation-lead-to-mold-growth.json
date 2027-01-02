@@ -1,0 +1,192 @@
+{
+  "robots": "inherit",
+  "seo_title": "結露はカビの発生につながる？｜住まいの現象研究室",
+  "meta_description": "結露は水分です。CDCはカビが水分のある場所で繁殖すると説明し、米国EPAは濡れた材料を24～48時間以内に乾かすことを推奨しています。",
+  "h1": "結露はカビの発生につながる？",
+  "dek": "カビが利用するのは湿度のパーセント値ではなく、濡れたままの材料です。結露は材料が濡れる経路の一つです。",
+  "answer_first": "水分が残れば、カビの発生につながる可能性があります。米国EPAは、濡れた場所を24～48時間以内に乾かせば、通常はカビの発生を防げると説明し、結露を減らすべき高湿度の兆候として扱っています。CDCはカビが水分のある場所で繁殖すると説明し、カビを除去すると同時に水分の問題も解決する必要があるとしています。一度曇った後に乾く鏡と、冬の間ずっと濡れている窓台は同じ状態ではありません。",
+  "claim_ids": [
+    "CMD-01",
+    "CMD-02",
+    "CMD-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD",
+    "CDC-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "CMD-01",
+      "text": "カビは、水分のある材料の上で繁殖します。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "CDC-MOLD"
+      ],
+      "supports": "CDCがそのように明記しています。",
+      "limitations": "結露が材料を濡らす唯一の経路だとは述べていません。"
+    },
+    {
+      "claim_id": "CMD-02",
+      "text": "濡れた後、24～48時間以内に乾燥させれば、通常はカビの発生を防げます。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "米国EPAは漏水や水はねについて、この時間の目安を示しています。",
+      "limitations": "「多くの場合」という説明であり、例外がないという意味ではありません。"
+    },
+    {
+      "claim_id": "CMD-03",
+      "text": "目に見えるカビを除去しても、水分の問題を解決しなければ対処は完了していません。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "CDC-MOLD"
+      ],
+      "supports": "CDCはカビを清掃するとともに水分の問題に対処する必要があると説明しています。",
+      "limitations": "このページはカビ除去の専門規格ではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "米国EPAは室内相対湿度を60%未満、理想的には30～50%に保つことを推奨しています。漏水や水はねの後は24～48時間以内に乾かし、窓、壁、配管に結露がある場合は表面を拭いて水分源を減らすよう説明しています。シャワー中は浴室の換気扇や窓を使い、調理や食器洗い機の使用中は排気または窓開けを行い、乾燥機はできるだけ屋外へ排気し、必要に応じて冷房や除湿機を使うことも挙げています。冷水管の保温や、可能な範囲で空気の流れを増やすことも結露の減少に役立つとしています。",
+      "limitations": "一般向けの説明であり、住宅検査の代わりにはなりません。汚れが漏水によるものかを判定したり、医療上の助言を行ったりするものではありません。"
+    },
+    {
+      "source_id": "CDC-MOLD",
+      "title": "Mold",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "source_type": "Public-health guidance",
+      "url": "https://www.cdc.gov/mold-health/about/index.html",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "CDCは、カビは漏水の周囲や浸水後など水分のある場所で繁殖し、紙、木材、石こうボード、カーペット、布地などに生えると説明しています。室内湿度はできるだけ低く保ち、一日を通して50%を超えないようにし、必要なら冷房や除湿機を使うよう勧めています。カビを清掃すると同時に水分の問題を解決する必要があり、浸水後は24～48時間以内に乾燥させるよう説明しています。",
+      "limitations": "健康に関係する清掃と予防の一般情報であり、個別建物の診断や施工規格ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "water",
+      "text": "結露は液体の水です"
+    },
+    {
+      "type": "paragraph",
+      "text": "曇った窓、表面に水滴が付いた配管、湿ったクローゼットの壁はいずれも、水蒸気が液体に変わった表面です。CDCが挙げるカビの発生条件は、石こうボード、木材、紙、布などの材料に水分があることです。湿度計のパーセント値が重要なのは、こうした表面が長く湿った状態になりやすくなるためです。そのため両機関とも湿度の上限について説明しています。"
+    },
+    {
+      "type": "source_note",
+      "text": "CDCはカビを、単なる臭いではなく材料上の水分と結び付けています。",
+      "source_ids": [
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "window-time",
+      "text": "乾燥できる時間が実際の境界になる"
+    },
+    {
+      "type": "paragraph",
+      "text": "米国EPAは、濡れた場所を24～48時間以内に乾かせば、ほとんどの場合カビは発生しないと説明しています。毎朝結露を拭き取り、その後きちんと乾燥する状態は、この推奨の範囲に入ります。木製の窓枠が何週間も濡れ続ける状態は、それとは異なります。"
+    },
+    {
+      "type": "source_note",
+      "text": "ここで示す24～48時間という目安は米国EPAによるものです。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "both",
+      "text": "清掃だけで乾燥させなければ、対処は不十分"
+    },
+    {
+      "type": "paragraph",
+      "text": "CDCは、カビが発生した場合は清掃と水分問題への対処の両方が必要だと説明しています。窓枠の汚れを塗りつぶしたり、香りで覆ったりしても露点は変わりません。湿度を下げ、繰り返し濡れることを止めなければ、清掃した場所が再び湿る可能性があります。"
+    },
+    {
+      "type": "source_note",
+      "text": "CDCは清掃と水分管理の両方を求めています。",
+      "source_ids": [
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-every-drop",
+      "text": "すべての水滴がカビになるわけではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "浴室の鏡が曇り、換気扇の運転中に乾くのは一般的な結露です。この記事では、それだけをカビと呼んでいません。資料が示すリスクは、材料が繰り返し、または長時間湿った状態になることです。"
+    },
+    {
+      "type": "table",
+      "caption": "結露の状況とカビのリスク",
+      "headers": [
+        "状況",
+        "水分が残る時間",
+        "資料での扱い"
+      ],
+      "rows": [
+        [
+          "鏡が曇り、その後乾く。",
+          "数分。",
+          "カビの発生として説明されていません。"
+        ],
+        [
+          "冬の間、窓台が毎朝濡れている。",
+          "何日も繰り返す。",
+          "乾燥させ、湿度を下げる必要があります。"
+        ],
+        [
+          "漏水と結露が重なっている。",
+          "48時間を超える可能性があります。",
+          "速やかに乾燥させ、水分の発生源を解決します。"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "新たに濡れた場所は24～48時間以内に乾かしてください。",
+        "可能であれば、室内湿度をCDCが示す50%以下の目安に保ちます。",
+        "汚れだけでなく、米国EPAが挙げる水分源にも対処します。",
+        "この記事でカビの種類を特定したり、建物の安全性を保証したりしないでください。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "これは健康診断ではありません",
+      "text": "CDCのページは一般向けの説明です。健康上の問題がある人や広範囲にカビが生じている場合は、資格を持つ専門家の支援が必要です。ここで扱う原理は、水分と時間の組み合わせです。"
+    }
+  ],
+  "related_articles": [
+    "why-does-a-musty-smell-start-with-moisture",
+    "why-do-windows-get-condensation-on-the-inside",
+    "does-wiping-condensation-solve-a-wet-window"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "CONDENSATION-AND-MOLD",
+  "locale": "ja",
+  "slug": "can-condensation-lead-to-mold-growth",
+  "translation_of": "CONDENSATION-AND-MOLD",
+  "topic_id": "condensation"
+}

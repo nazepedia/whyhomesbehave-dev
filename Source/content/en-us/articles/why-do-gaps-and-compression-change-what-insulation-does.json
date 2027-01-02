@@ -1,0 +1,159 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Gaps and Compression Change Insulation Performance | Why Homes Behave",
+  "meta_description": "Explains why gaps and compression reduce insulation performance and can contribute to condensation, and why loose-fill thickness alone does not establish R-value.",
+  "h1": "Why Do Gaps and Compression Change What Insulation Does?",
+  "dek": "A DOE brochure warns not to compress insulation and to provide complete coverage; gaps cut effectiveness and may cause condensation. Loose-fill thickness alone also cannot determine R-value.",
+  "answer_first": "Insulation relies on full, uncompressed coverage to slow heat flow. The 2006 Department of Energy brochure states that gaps lower effectiveness and may cause condensation, and that insulation should not be compressed. Another DOE page cautions that loose-fill thickness alone cannot be used to determine R-value.",
+  "claim_ids": [
+    "GCIN-01",
+    "GCIN-02",
+    "GCIN-03"
+  ],
+  "source_ids": [
+    "DOE-HOUSE-SYSTEM-2006",
+    "DOE-ADD-INSULATION"
+  ],
+  "claims": [
+    {
+      "claim_id": "GCIN-01",
+      "text": "The 2006 DOE brochure states: provide complete coverage and do not compress insulation; gaps reduce effectiveness and can cause condensation.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "Installation guidance in step 3 (“Insulate for Comfort”) of the brochure.",
+      "limitations": "Gives no formula relating gap share to performance loss, and does not claim every gap produces condensation."
+    },
+    {
+      "claim_id": "GCIN-02",
+      "text": "The depth or thickness of loose-fill insulation cannot be used as the sole factor to determine its R-value, especially in attics.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-ADD-INSULATION"
+      ],
+      "supports": "Note on DOE’s “Adding Insulation to an Existing Home” page.",
+      "limitations": "The page directs readers to consult an insulation table to estimate existing material R-value, without including that table on the page."
+    },
+    {
+      "claim_id": "GCIN-03",
+      "text": "The page calls for making sure a home is properly air-sealed before adding insulation.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-ADD-INSULATION"
+      ],
+      "supports": "The opening places an energy assessment and air sealing ahead of adding insulation.",
+      "limitations": "Does not say air sealing is no longer needed once insulation is installed."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Complete coverage without compression; gaps lower effectiveness and may cause condensation.",
+      "limitations": "2006 consumer brochure with no quantitative curves. Condensation is listed as a risk, not a prediction."
+    },
+    {
+      "source_id": "DOE-ADD-INSULATION",
+      "title": "Adding Insulation to an Existing Home",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guidance",
+      "url": "https://www.energy.gov/energysaver/adding-insulation-existing-home",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Loose-fill thickness alone cannot determine R-value; air sealing comes before adding insulation.",
+      "limitations": "Points readers to R-value reference data; not itself a material lookup table or installation manual."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "The R-value printed on insulation assumes it fills the space at its designed thickness and density. Crushed underfoot, stuffed into too small a cavity, or installed with a seam left open, it no longer matches the label."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "coverage-and-compression",
+      "text": "Coverage and compression"
+    },
+    {
+      "type": "paragraph",
+      "text": "After discussing air sealing, the 2006 brochure moves to insulation: provide complete coverage, and do not compress it. Gaps lower effectiveness and can cause condensation. Compression reduces the trapped still air that slows heat flow, while gaps leave heat and air an unobstructed path. The brochure gives no figure for how much performance remains after crushing a layer by a certain number of inches."
+    },
+    {
+      "type": "source_note",
+      "text": "Not compressing insulation and the risk that gaps reduce effectiveness and cause condensation come from the 2006 DOE brochure.",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "thickness-is-not-r-value",
+      "text": "Thickness alone is not R-value"
+    },
+    {
+      "type": "paragraph",
+      "text": "DOE’s page on insulating existing homes specifically notes that thickness cannot be the only factor used to determine loose-fill insulation’s R-value, especially in attics. Even after seeing how deep it is, you still need to know what material it is to estimate R-value with DOE’s reference data. The same page puts air sealing ahead of adding insulation, because gaps and air leaks do not disappear automatically under a thicker layer."
+    },
+    {
+      "type": "table",
+      "caption": "Three ways installed insulation departs from its labeled performance.",
+      "headers": [
+        "Condition",
+        "What the sources say changes",
+        "What the sources leave out"
+      ],
+      "rows": [
+        [
+          "Compressed",
+          "Should not be compressed; implies departure from full installation.",
+          "Percentage of R-value remaining."
+        ],
+        [
+          "Has gaps",
+          "Effectiveness drops, and condensation may occur.",
+          "How wide a gap has to be."
+        ],
+        [
+          "Measuring loose-fill depth alone",
+          "Cannot yield R-value on its own.",
+          "Substituting for material type."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "Loose-fill thickness alone cannot represent R-value; air sealing should precede adding insulation.",
+      "source_ids": [
+        "DOE-ADD-INSULATION"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "This is not an attic installation manual",
+      "text": "The brochure also mentions installation quality and recommended R-values, but gives no step-by-step guide. Spotting compressed material does not let you calculate how much to add from this article."
+    }
+  ],
+  "related_articles": [
+    "why-does-insulation-not-replace-air-sealing",
+    "can-adding-insulation-make-moisture-problems-worse",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "GAPS-COMPRESSION-INSULATION",
+  "locale": "en-US",
+  "slug": "why-do-gaps-and-compression-change-what-insulation-does",
+  "translation_of": "GAPS-COMPRESSION-INSULATION",
+  "topic_id": "heat-airflow"
+}

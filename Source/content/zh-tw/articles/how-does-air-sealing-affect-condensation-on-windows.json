@@ -1,0 +1,246 @@
+{
+  "content_id": "whb-zh-how-does-air-sealing-affect-condensation-on-windows",
+  "locale": "zh-TW",
+  "slug": "how-does-air-sealing-affect-condensation-on-windows",
+  "translation_of": "whb-zh-how-does-air-sealing-affect-condensation-on-windows",
+  "topic_id": "condensation",
+  "seo_title": "氣密改善會減少窗戶結露嗎？氣密、通風與室內濕度",
+  "meta_description": "氣密改善能減少不受控的冷風與濕空氣流動，但也可能讓室內水氣更容易累積。窗戶結露仍取決於表面溫度、露點與換氣管理。",
+  "h1": "氣密改善如何影響窗戶結露？",
+  "dek": "氣密改善對窗戶結露的影響不是單向的。它能減少窗框周圍的非預期漏風，並降低濕空氣進入某些冷區的機會；但房屋變得更密閉後，若沒有適當排風或換氣，室內水氣也可能累積，使玻璃更容易低於露點。",
+  "answer_first": "有效的作法不是單純封住所有縫隙，而是把不受控漏風與有計畫的通風分開管理。窗戶的結露條件仍是室內空氣露點與玻璃表面溫度的比較。",
+  "claim_ids": [
+    "C04-01",
+    "C04-02",
+    "C04-03",
+    "C04-04"
+  ],
+  "source_ids": [
+    "DOE_VENT",
+    "EPA_MOISTURE",
+    "ENERGYSTAR",
+    "ASHRAE16"
+  ],
+  "claims": [
+    {
+      "claim_id": "C04-01",
+      "text": "不受控的空氣流動可能把濕空氣帶到較冷的建築表面，造成結露；適當的氣密可減少這類非預期空氣路徑。",
+      "source_ids": [
+        "DOE_VENT",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：說明濕空氣接觸冷表面可能結露，並指出氣密後可能需要受控通風以避免污染物和濕氣累積。；說明通風除濕取決於室外與室內露點比較，並解釋排出淋浴或烹飪產生的高濕空氣可降低室內濕氣負荷。",
+      "limitations": "引用來源的適用限制包括：文件屬美國住宅通風指南；設備配置、法規與通風量須依所在地建築條件及規範評估。；文件涵蓋多種建築用途；個別住宅的通風方案仍需考慮氣候、空調與壓力平衡。。因此，本主張僅適用於來源所述條件，不代表所有住宅或現場情況都必然如此。"
+    },
+    {
+      "claim_id": "C04-02",
+      "text": "窗戶內側表面溫度低於室內空氣露點時會結露；窗框與粗糙開口間的保溫及窗戶周圍施工品質會影響局部表面狀況。",
+      "source_ids": [
+        "ENERGYSTAR",
+        "ASHRAE16"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：說明窗戶內側表面低於室內露點時會結露，並提出窗框與粗糙開口間需適當保溫、窗飾應允許空氣流過窗面等建議。；說明窗戶局部冷點與表面結露條件，支持結露取決於表面溫度與露點。",
+      "limitations": "引用來源的適用限制包括：指南以美國產品選購與安裝為主，不能替代所在地的施工規範或現場檢查。；資料並未評估本地住宅完成氣密改善前後的實際結露量。。因此，本主張僅適用於來源所述條件，不代表所有住宅或現場情況都必然如此。"
+    },
+    {
+      "claim_id": "C04-03",
+      "text": "氣密良好的房屋若缺乏適當通風，室內水氣與污染物可能累積，因此氣密改善常需搭配受控通風。",
+      "source_ids": [
+        "DOE_VENT"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：說明濕空氣接觸冷表面可能結露，並指出氣密後可能需要受控通風以避免污染物和濕氣累積。",
+      "limitations": "引用來源的適用限制包括：文件屬美國住宅通風指南；設備配置、法規與通風量須依所在地建築條件及規範評估。。因此，本主張僅適用於來源所述條件，不代表所有住宅或現場情況都必然如此。"
+    },
+    {
+      "claim_id": "C04-04",
+      "text": "通風是否能降低室內水氣，取決於室外空氣露點是否低於室內；但從浴室或烹飪區排出高濕空氣，仍可降低室內濕氣負荷。",
+      "source_ids": [
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源提供的依據包括：說明通風除濕取決於室外與室內露點比較，並解釋排出淋浴或烹飪產生的高濕空氣可降低室內濕氣負荷。",
+      "limitations": "引用來源的適用限制包括：文件涵蓋多種建築用途；個別住宅的通風方案仍需考慮氣候、空調與壓力平衡。。因此，本主張僅適用於來源所述條件，不代表所有住宅或現場情況都必然如此。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE_VENT",
+      "title": "Consumer Guide to Home Ventilation",
+      "publisher": "美國能源部（U.S. Department of Energy）",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf#page=2",
+      "supports": "說明濕空氣接觸冷表面可能結露，並指出氣密後可能需要受控通風以避免污染物和濕氣累積。",
+      "limitations": "文件屬美國住宅通風指南；設備配置、法規與通風量須依所在地建築條件及規範評估。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "美國環境保護署（U.S. EPA）",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "supports": "說明通風除濕取決於室外與室內露點比較，並解釋排出淋浴或烹飪產生的高濕空氣可降低室內濕氣負荷。",
+      "limitations": "文件涵蓋多種建築用途；個別住宅的通風方案仍需考慮氣候、空調與壓力平衡。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "ENERGYSTAR",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR（美國環境保護署與能源部共同推動的能源效率計畫）",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "說明窗戶內側表面低於室內露點時會結露，並提出窗框與粗糙開口間需適當保溫、窗飾應允許空氣流過窗面等建議。",
+      "limitations": "指南以美國產品選購與安裝為主，不能替代所在地的施工規範或現場檢查。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "說明窗戶局部冷點與表面結露條件，支持結露取決於表面溫度與露點。",
+      "limitations": "資料並未評估本地住宅完成氣密改善前後的實際結露量。",
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-air-sealing-changes",
+      "text": "氣密改善改變了什麼？"
+    },
+    {
+      "type": "paragraph",
+      "text": "氣密改善主要是減少空氣透過窗框、牆體接縫、管線穿孔或其他縫隙的不受控流動。這有助於減少冷風、降低某些濕空氣被帶入建築構造的機會，也能讓室內空調更容易控制。但氣密並不會自動降低室內產生的水蒸氣。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "EPA_MOISTURE"
+      ],
+      "text": "本段依據「Consumer Guide to Home Ventilation」、「Moisture Control Guidance for Building Design, Construction and Maintenance」等來源整理；相關資料支持的範圍包括：說明濕空氣接觸冷表面可能結露，並指出氣密後可能需要受控通風以避免污染物和濕氣累積。；說明通風除濕取決於室外與室內露點比較，並解釋排出淋浴或烹飪產生的高濕空氣可降低室內濕氣負荷。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-window-condensation-may-remain",
+      "text": "為什麼改善氣密後仍可能有窗戶結露？"
+    },
+    {
+      "type": "paragraph",
+      "text": "窗戶結露的直接條件，是玻璃內側表面溫度低於室內空氣露點。若玻璃本身隔熱能力有限、窗框有熱橋，或室內濕氣偏高，即使周圍漏風減少，結露仍可能發生。ENERGY STAR 也提醒，窗框與粗糙開口之間的空間應適當保溫，並讓窗面保持一定的空氣流動。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ENERGYSTAR",
+        "ASHRAE16"
+      ],
+      "text": "本段依據「Residential Windows, Doors, & Skylights」、「2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers」等來源整理；相關資料支持的範圍包括：說明窗戶內側表面低於室內露點時會結露，並提出窗框與粗糙開口間需適當保溫、窗飾應允許空氣流過窗面等建議。；說明窗戶局部冷點與表面結露條件，支持結露取決於表面溫度與露點。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tightness-and-ventilation",
+      "text": "氣密之後，通風管理更重要"
+    },
+    {
+      "type": "paragraph",
+      "text": "房屋變得更密閉後，原本透過縫隙排出的部分水氣可能停留在室內。美國能源部的住宅通風指南指出，完成氣密後可能需要加入受控通風，以避免濕氣與室內污染物累積。換句話說，應減少不受控漏風，但不能把氣密誤解為完全不需要換氣。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT"
+      ],
+      "text": "本段依據「Consumer Guide to Home Ventilation」等來源整理；相關資料支持的範圍包括：說明濕空氣接觸冷表面可能結露，並指出氣密後可能需要受控通風以避免污染物和濕氣累積。"
+    },
+    {
+      "type": "paragraph",
+      "text": "也要注意，開窗換氣不一定在任何天氣都能除濕。EPA 的建築濕度控制指引指出，只有當進入的室外空氣露點低於室內空氣露點時，單靠通風才會降低室內水氣；在炎熱潮濕時段，外氣可能反而增加濕氣負荷。從浴室或廚房直接排出高濕空氣，則可減少水氣在室內擴散。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE"
+      ],
+      "text": "本段依據「Moisture Control Guidance for Building Design, Construction and Maintenance」等來源整理；相關資料支持的範圍包括：說明通風除濕取決於室外與室內露點比較，並解釋排出淋浴或烹飪產生的高濕空氣可降低室內濕氣負荷。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "balanced-approach",
+      "text": "較完整的處理思路"
+    },
+    {
+      "type": "list",
+      "items": [
+        "先修補窗框與牆體接縫等不受控漏風處，並確認窗框周圍有適當保溫。",
+        "在淋浴、烹飪與室內晾衣等時段，使用排到室外的排風設備。",
+        "依室內外露點、空調運轉與季節判斷是否適合開窗換氣。",
+        "若窗面仍結露，量測室內溫濕度與玻璃表面溫度，確認問題是室內水氣偏高、玻璃偏冷，還是兩者共同造成。"
+      ],
+      "style": "ordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "EPA_MOISTURE",
+        "ENERGYSTAR"
+      ],
+      "text": "本段依據「Consumer Guide to Home Ventilation」、「Moisture Control Guidance for Building Design, Construction and Maintenance」、「Residential Windows, Doors, & Skylights」等來源整理；相關資料支持的範圍包括：說明濕空氣接觸冷表面可能結露，並指出氣密後可能需要受控通風以避免污染物和濕氣累積。；說明通風除濕取決於室外與室內露點比較，並解釋排出淋浴或烹飪產生的高濕空氣可降低室內濕氣負荷。；說明窗戶內側表面低於室內露點時會結露，並提出窗框與粗糙開口間需適當保溫、窗飾應允許空氣流過窗面等建議。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "氣密與換氣不是互相排斥",
+      "text": "比較理想的住宅做法是控制非預期的空氣滲漏，再以適當的排風或機械換氣提供可管理的空氣交換。通風量與設備規格應依建築、氣候及當地規範評估。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT"
+      ],
+      "text": "本段依據「Consumer Guide to Home Ventilation」等來源整理；相關資料支持的範圍包括：說明濕空氣接觸冷表面可能結露，並指出氣密後可能需要受控通風以避免污染物和濕氣累積。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "判斷重點"
+    },
+    {
+      "type": "paragraph",
+      "text": "氣密改善能控制空氣路徑，卻不能取代濕氣管理。要降低窗戶結露，需要同時處理室內水氣來源、受控通風、窗框保溫與玻璃內側表面溫度。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "ENERGYSTAR",
+        "EPA_MOISTURE"
+      ],
+      "text": "本段依據「Consumer Guide to Home Ventilation」、「Residential Windows, Doors, & Skylights」、「Moisture Control Guidance for Building Design, Construction and Maintenance」等來源整理；相關資料支持的範圍包括：說明濕空氣接觸冷表面可能結露，並指出氣密後可能需要受控通風以避免污染物和濕氣累積。；說明窗戶內側表面低於室內露點時會結露，並提出窗框與粗糙開口間需適當保溫、窗飾應允許空氣流過窗面等建議。；說明通風除濕取決於室外與室內露點比較，並解釋排出淋浴或烹飪產生的高濕空氣可降低室內濕氣負荷。"
+    }
+  ],
+  "related_articles": [
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "why-can-a-cold-wall-in-a-corner-show-mold",
+    "what-is-the-relationship-between-relative-humidity-and-condensation-risk"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

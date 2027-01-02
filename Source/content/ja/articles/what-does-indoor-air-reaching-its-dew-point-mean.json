@@ -1,0 +1,146 @@
+{
+  "claim_ids": [
+    "IDPM-01",
+    "IDPM-02",
+    "IDPM-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT-RH",
+    "VT-EXT-MOISTURE-2020",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "IDPM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT-RH"
+      ],
+      "text": "露点とは、気圧が一定のとき、相対湿度が100%になるまで空気を冷やす必要がある温度です。さらに冷やすと水蒸気は液体になります。",
+      "supports": "米国国立気象局による定義です。",
+      "limitations": "ページの液体の例は霧や降水で、屋外の体感を扱っています。気圧一定という条件は定義の一部です。"
+    },
+    {
+      "claim_id": "IDPM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "text": "相対湿度が100%になると空気は飽和し、その温度が露点と呼ばれます。それを超える水蒸気は液体に凝結します。",
+      "supports": "教材の定義は気象局と一致し、暖かい空気ほど多くの水蒸気を含めることも補足しています。",
+      "limitations": "室内専用の補正式は示されていません。"
+    },
+    {
+      "claim_id": "IDPM-03",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "text": "住宅では、この液体は寒い日の窓の室内側など、冷たい表面で観察されることがよくあります。",
+      "supports": "EPAは、温度が下がると窓の室内側など冷たい表面に水分が凝結する例を示しています。",
+      "limitations": "部屋全体の空気が先に露点に達する必要があるとは述べていません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT-RH",
+      "title": "Dew Point vs Humidity",
+      "publisher": "National Weather Service",
+      "source_type": "Government weather explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "気圧一定での露点の定義と、その温度を下回ると水蒸気が液体になることを裏付けます。",
+      "limitations": "屋外向けの説明です。霧、降水、夏の快適範囲を室内現象の名称や目標値として直接使うことはできません。"
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "飽和、露点、余分な水蒸気が凝結することについての住宅向け教材の説明です。",
+      "limitations": "数値表はありません。"
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "冷たい表面、とくに窓が住宅内で目に見える結露の場所になることを裏付けます。",
+      "limitations": "これは一例であり、唯一の結露場所という意味ではありません。"
+    }
+  ],
+  "related_articles": [
+    "why-an-outdoor-dew-point-chart-is-not-an-indoor-target",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-can-cooling-air-push-water-vapor-into-liquid"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "INDOOR-DEW-POINT-MEANING",
+  "slug": "what-does-indoor-air-reaching-its-dew-point-mean",
+  "translation_of": "INDOOR-DEW-POINT-MEANING",
+  "topic_id": "condensation",
+  "robots": "inherit",
+  "locale": "ja",
+  "seo_title": "室内の空気が露点に達するとはどういう意味か｜住宅現象研究室",
+  "meta_description": "露点の定義から室内空気の飽和を説明し、部屋全体が霧になるのではなく、通常は冷たい表面に先に水滴が現れる理由を解説します。",
+  "h1": "室内の空気が露点に達するとは、どういう意味？",
+  "dek": "露点は温度です。気圧が一定のとき、空気がこの温度まで冷えると相対湿度は100%になります。さらに冷えると、余分な水蒸気は液体になります。",
+  "answer_first": "露点に達したということは、その空気のかたまりがその気圧で飽和したことを意味します。米国国立気象局の定義では、さらに冷やすと水蒸気は液体として空気から取り除かれます。室内では、その液体は通常、すでに露点まで冷えている表面に現れ、部屋全体が突然霧に包まれるわけではありません。",
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "「露点に達する」とは、湿度計が故障したという意味でも、空気が突然水を生み出すという意味でもありません。温度条件のことです。その空気のかたまりがそこまで冷えると、飽和します。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-temperature-at-constant-pressure",
+      "text": "気圧一定のもとで定まる温度です"
+    },
+    {
+      "type": "paragraph",
+      "text": "米国国立気象局によると、露点は気圧が一定のとき、相対湿度が100%になるまで空気を冷やす必要がある温度です。この点に達すると、空気はそれ以上の水分を気体のまま保持できません。さらに冷えると、水蒸気は液体として現れます。Virginia Techの住宅向け解説も、相対湿度100%を飽和とし、その温度を露点と呼んでいます。"
+    },
+    {
+      "type": "source_note",
+      "text": "定義は米国国立気象局とVirginia Techの資料にあります。気象局は屋外で液体として現れる例に霧や降水を挙げています。",
+      "source_ids": [
+        "NWS-DEWPOINT-RH",
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-room-rarely-does-this-all-at-once",
+      "text": "部屋全体が同時に露点に達することはあまりありません"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAが住宅の例として挙げるのは冷たい表面です。温度が下がると、窓の室内側に水分が凝結します。ガラスは部屋の中央の空気よりずっと冷たい場合があります。そのため、住宅で「室内の空気が露点に達する」と考えるときは、どの場所の空気なのか、どの表面に接しているのかを考える必要があります。部屋の中央で湿度計が50%を示していても、この疑問には答えられません。"
+    },
+    {
+      "type": "source_note",
+      "text": "冷たい表面、とくに窓は、住宅内で目に見える結露の場所です。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "気象ページの快適範囲をリビングにそのまま当てはめないでください",
+      "text": "そのページにある露点55、65などの範囲は、夏の屋外での体感に関するものです。定義は応用できますが、数値範囲は応用できません。別の記事で、その図を室内目標として使えない理由を説明しています。"
+    }
+  ]
+}

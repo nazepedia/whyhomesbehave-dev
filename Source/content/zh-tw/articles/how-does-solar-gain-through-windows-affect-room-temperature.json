@@ -1,0 +1,295 @@
+{
+  "content_id": "whb-how-does-solar-gain-through-windows-affect-room-temperature",
+  "locale": "zh-TW",
+  "slug": "how-does-solar-gain-through-windows-affect-room-temperature",
+  "translation_of": "whb-how-does-solar-gain-through-windows-affect-room-temperature",
+  "topic_id": "heat-airflow",
+  "risk_level": "GREEN",
+  "seo_title": "窗戶日照的熱如何影響房間溫度？SHGC與遮陽解析｜住宅現象研究室",
+  "meta_description": "說明太陽短波輻射透過窗戶轉換為室內熱量的雙重路徑，比較太陽得熱係數（SHGC）與 U 值差異，並分析方位、太陽高度角及內外遮陽的條件差異。",
+  "h1": "窗戶日照的熱如何影響房間溫度？",
+  "dek": "陽光穿透玻璃後不只讓地板發亮，更會把光能轉成難以迅速散去的熱能；實際使室溫上升多少，取決於窗戶朝向、SHGC、遮陽位置、通風與室內熱容量。",
+  "answer_first": "窗戶日照得熱會透過兩種方式推高室內感受與溫度：大部分短波太陽輻射直接穿過玻璃，被地板、牆面與家具吸收後轉為熱；另一部分則被玻璃吸收升溫，再向室內對流與輻射散熱。由於普通玻璃對室內物體發出的長波紅外線穿透率低，且關窗時缺乏室外對流交換，熱量容易持續累積。實際影響幅度取決於太陽得熱係數（SHGC）、窗戶方位與日照角度、外遮陽或內遮陽配置，以及室內通風與空調條件。",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "太陽短波輻射可穿過窗玻璃進入室內，並被地板、牆面與家具吸收；被吸收的能量轉為熱，構成窗戶日照得熱的一部分。",
+      "supports": "引用來源「Windows & Daylighting Group Resources、ASHRAE Handbook — Fundamentals」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "部分太陽能量會先被玻璃吸收，使玻璃升溫，再透過室內外對流與長波熱輻射向兩側傳熱；各方向分配受玻璃與環境條件影響。",
+      "supports": "引用來源「Windows & Daylighting Group Resources、ASHRAE Handbook — Fundamentals」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "SHGC 表示窗戶使太陽熱進入室內的比例，U-factor 則描述溫差造成的整窗熱傳；兩者代表不同性能面向，不能互相替代。",
+      "supports": "引用來源「Windows & Daylighting Group Resources、Fenestration Energy Performance Ratings (SHGC & U-Factor)、Types of Insulation」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ],
+      "text": "窗戶朝向、太陽高度角與遮陽位置會改變直射日光進入室內的時間與強度；外遮陽通常能在太陽能量穿過玻璃前攔截一部分日照。",
+      "supports": "引用來源「Types of Insulation、ASHRAE Handbook — Fundamentals」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "日照得熱策略須配合氣候與季節；寒冷季節的被動式太陽能設計可利用窗戶得熱與熱質量，而炎熱時段則可能需要遮陽以控制過熱。",
+      "supports": "引用來源「Windows & Daylighting Group Resources、Types of Insulation」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "WINDOW and THERM Software Tools for Window Thermal and Solar Performance",
+      "organization": "勞倫斯柏克萊國家實驗室（Lawrence Berkeley National Laboratory, LBNL）",
+      "url": "https://windows.lbl.gov/software-tools",
+      "source_type": "national_lab",
+      "supports": "支持窗戶光熱物理機制、低輻射鍍膜（Low-E）對短波與長波輻射的調控原理，以及內外遮陽在阻熱上的差異。",
+      "limitations": "研究背景以典型玻璃系統與實驗測試條件為主，實際室內溫度上升幅度仍受到牆體蓄熱、房間大小與通風狀況影響。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-03",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL)"
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "Residential Product Certification",
+      "organization": "美國國家門窗評級委員會（National Fenestration Rating Council, NFRC）",
+      "url": "https://nfrc.org/residential/",
+      "source_type": "rating_organization",
+      "supports": "NFRC 說明 SHGC 代表窗戶允許進入室內的太陽熱比例，並將其與 U-factor 等其他性能指標分開評級，可支持本文對日射得熱係數的解釋。",
+      "limitations": "評級提供標準化產品比較資訊，並未模擬本文所述住宅的朝向、遮陽、天候、室內熱質量或全年逐時溫度。",
+      "claim_ids": [
+        "CLM-03"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "National Fenestration Rating Council (NFRC)"
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Guide to Passive Solar Home Design",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf",
+      "source_type": "government",
+      "supports": "DOE 被動式太陽能住宅指南說明太陽能量如何進入室內、被表面吸收並由熱質量儲存，以及遮陽與熱量分配的設計概念。",
+      "limitations": "指南著重被動式太陽能設計原理，沒有針對本文特定房屋的方位、玻璃規格或氣候提供個別計算。",
+      "claim_ids": [
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
+      "organization": "美國冷凍空調工程師學會（ASHRAE）",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
+      "source_type": "professional_association",
+      "supports": "支持開窗（fenestration）太陽輻射得熱、玻璃光學吸收透射與長波熱平衡，以及太陽幾何高度角對立面日照強度的計算原理。",
+      "limitations": "手冊提供標準化工程計算模型，實務中周邊建物反光、樹木遮蔭動態變化與窗框陰影都會改變實際得熱。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-04"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-paths-of-solar-gain",
+      "text": "陽光進到屋內後，怎麼變成「揮之不去的熱」？"
+    },
+    {
+      "type": "paragraph",
+      "text": "即使室外氣溫不算特別高，只要午後陽光斜照進關閉的房間，裡頭很快就會變得暖烘烘。這是因為太陽短波輻射抵達窗戶後，會透過兩條路徑形成室內「日照得熱」（solar heat gain）："
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "直接穿透：一部分短波太陽能（含可見光與近紅外線）穿過玻璃，照射到地板、地毯、沙發與牆面上並被吸收轉換成熱能，這些被曬熱的物體再加熱周圍空氣。",
+        "吸收後再放熱：另一部分能量先被玻璃本身或窗框吸收而升溫，接著再以對流與長波紅外輻射的方式，分別向室內與室外散熱。"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "當室內家具與地板變熱後，會向外發射波長較長的紅外輻射；普通玻璃對這類長波輻射的穿透率很低，因此熱量不易直接「射回室外」。再加上窗戶關閉時阻斷了室內外空氣對流交換，熱氣便逐步累積，這就是常聽到的溫室蓄熱效應。同時，接近被曬熱玻璃與地板的人，即使冷氣已經開啟，也可能因輻射熱交換而覺得臉側或腳邊很炙熱。"
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於窗戶透射、吸收再放熱與長波輻射受阻的物理說明，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "shgc-vs-u-factor",
+      "text": "看懂兩個核心指標：SHGC 與 U 值不一樣"
+    },
+    {
+      "type": "paragraph",
+      "text": "評估窗戶熱性能時，最容易混淆的兩個參數是「太陽得熱係數」（SHGC）與「U 值」（U-factor）。它們反映的是截然不同的熱傳過程，必須同時搭配當地氣候與建築方位一起判斷。"
+    },
+    {
+      "type": "table",
+      "caption": "窗戶關鍵熱性能指標與遮陽策略對照",
+      "headers": [
+        "指標或策略",
+        "主要反映的機制",
+        "數值／作法意義",
+        "使用時的條件考量"
+      ],
+      "rows": [
+        [
+          "SHGC（太陽得熱係數）",
+          "短波日照轉換為室內總得熱的比例",
+          "介於 0 到 1；越低代表擋掉越多日照熱",
+          "炎熱多日照立面通常傾向較低 SHGC；寒帶冬暖取向則可能保留較高值"
+        ],
+        [
+          "U 值（U-factor）",
+          "溫差導致的非日照熱傳導快慢",
+          "數值越低，代表玻璃窗框整體隔熱保溫越好",
+          "冬夏室內外溫差越大時越重要，但無法單獨反映強日照防熱能力"
+        ],
+        [
+          "外遮陽（屋簷、外百葉、植栽）",
+          "在抵達玻璃前攔截太陽輻射",
+          "吸收與反射的熱大多留在室外散去",
+          "防熱效果通常較顯著，但需考慮風壓、結構、日照視野與維護"
+        ],
+        [
+          "內遮陽（窗簾、內百葉）",
+          "反射部分光線並減緩直曬感",
+          "部分輻射已穿過玻璃，轉熱留在窗與簾之間",
+          "淺色背襯可反射較多光能，但若無法即時排出夾層熱氣，室溫仍會受影響"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "現代常見的低輻射玻璃（Low-E glass）即是透過極薄鍍膜調整光譜特性，在盡可能保留可見光採光的同時，視配方決定是否反射較多近紅外太陽能（降低 SHGC），並減少長波熱輻射交換（改善 U 值）。"
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於 SHGC、U 值標準定義及 Low-E 與內外遮陽差異的說明，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "orientation-and-sun-angle",
+      "text": "方位與季節高度角：為什麼東西向窗戶特別容易悶熱？"
+    },
+    {
+      "type": "paragraph",
+      "text": "同樣一扇窗戶，裝在不同方向表現會差很多。以北半球中低緯度地區為例，夏季正午太陽高度角較高，南向窗戶較容易被適當深度的水平遮陽簷或陽台擋掉大部分直曬；然而早晨的東向與午後的西向陽光，太陽高度角較低且幾乎平射進室內，水平屋簷往往遮不住，必須仰賴垂直遮陽板、可調外百葉或外部植栽才能有效攔截。"
+    },
+    {
+      "type": "paragraph",
+      "text": "尤其西曬房間在午後陽光來臨時，室外氣溫通常也處於一天中偏高的時段，牆面蓄熱、空氣高溫與低角度強日照三者疊加，便容易讓房間一路熱到傍晚。"
+    },
+    {
+      "type": "source_note",
+      "text": "本段關於太陽高度角、方位差異與遮陽型態匹配的說明，參考以下來源。",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "日照得熱不全是壞事，關鍵看季節與氣候",
+      "text": "在冬季寒冷且日照珍貴的地區或高海拔住宅，適度讓低角度冬季陽光從朝南窗戶（南半球為朝北）照進高熱容量地面，反而能形成「被動式太陽能採暖」效益，減輕白天暖氣需求。不過在長年炎熱潮濕的地區，遮蔽多餘日照通常才是主要課題。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "加裝隔熱膜或外遮陽時的實務提醒",
+      "text": "若考慮在既有窗戶貼隔熱膜或更換低 SHGC 玻璃，應先確認與既有鍍膜及玻璃材質的相容性，以免造成熱應力破裂或影響原廠保固；同時也要兼顧緊急逃生、自然採光、通風功能及大樓外觀與耐風法規要求。"
+    },
+    {
+      "type": "source_note",
+      "text": "關於被動式太陽能季別權衡與門窗選用注意事項，參考以下來源。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-an-upstairs-bedroom-be-hotter-at-night",
+    "why-can-a-house-with-good-insulation-still-feel-cold",
+    "how-does-a-ceiling-fan-change-perceived-temperature"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}

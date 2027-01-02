@@ -43,7 +43,7 @@
       "source_type": "Government guidance webpage",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
       "published_at": "2026-02-17",
-      "accessed_at": "2026-12-31",
+      "accessed_at": "2027-01-02",
       "supports": "カーペットがスラブをさらに冷やし、結露水がカーペットを濡らす可能性があること。スラブ下からの水の侵入は別の問題であること。",
       "limitations": "カーペットの種類や試験結果は示されておらず、床材の推奨を構成するものではありません。"
     },
@@ -54,7 +54,7 @@
       "source_type": "Government guidance webpage",
       "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-in-your-home",
       "published_at": "2026-02-18",
-      "accessed_at": "2026-12-31",
+      "accessed_at": "2027-01-02",
       "supports": "コンクリート上のカーペットが水分を吸収すること、一部の気候では防湿層と下地が必要になる可能性があること、洗える小型ラグを勧めていること。",
       "limitations": "条件付きの説明であり、標準的な施工図ではありません。既存床の検査基準にもなりません。"
     }
@@ -105,9 +105,14 @@
       "text": "資料には施工手順、厚さ、合格基準は示されていません。カーペットがスラブを冷やし、結露水を乾きにくい場所に保持することがある理由を説明するものです。"
     }
   ],
-  "related_articles": [],
+  "related_articles": [
+    "why-can-an-uninsulated-slab-collect-condensation",
+    "why-can-water-vapor-come-up-through-a-concrete-slab",
+    "why-do-basements-feel-damp-in-summer"
+  ],
   "related_topic_ids": [
-    "condensation"
+    "condensation",
+    "moisture"
   ],
   "content_id": "CARPET-COLDER-SLAB",
   "locale": "ja",

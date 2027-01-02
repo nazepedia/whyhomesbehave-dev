@@ -1,0 +1,160 @@
+{
+  "robots": "inherit",
+  "seo_title": "多孔材料為什麼會芯吸液態水｜住宅現象研究室",
+  "meta_description": "解釋毛細作用如何讓液態水在混凝土、外牆板縫與基礎中移動，包括向上，而不必先變成水蒸氣。",
+  "h1": "多孔材料為什麼會把液態水吸進去？",
+  "dek": "細小的孔隙像一串相連的管道。水可以在其中被表面張力帶走，包括向上。混凝土板、重疊的外牆板和基礎牆都出現在這類例子裡。",
+  "answer_first": "毛細作用是液態水在多孔材料或細縫中被吸著移動，不必先變成水蒸氣。延伸教材舉的例子包括外牆板重疊處、混凝土板的孔隙，以及從地板下經基礎和牆骨往上。水在條件合適時可以向上走。",
+  "claim_ids": [
+    "PMWK-01",
+    "PMWK-02",
+    "PMWK-03"
+  ],
+  "source_ids": [
+    "VT-EXT-MOISTURE-2020",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "PMWK-01",
+      "text": "毛細作用是水（通常是雨水或地下水）在多孔材料或細縫中被吸著走。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech 如此定義，並與大量液態水輸送、空氣滲入、蒸氣擴散並列。",
+      "limitations": "定義沒有給出某一種混凝土或木材的吸水率。"
+    },
+    {
+      "claim_id": "PMWK-02",
+      "text": "常見路徑包括外牆板重疊縫的滲入、混凝土板孔隙或裂縫把水向上吸，以及水從地板下經基礎牆和牆骨進入閣樓。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "教材列出這些例子。",
+      "limitations": "例子不是發生率，也不是認定某一道牆骨已經濕了。教材提到的毛細中斷做法屬於施工階段說明，本文不轉成改裝步驟。"
+    },
+    {
+      "claim_id": "PMWK-03",
+      "text": "條件合適時，水可以向上進入建築表面的縫隙；能源部手冊亦寫水會芯吸通過混凝土板或多層板的小縫。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020",
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "Virginia Tech 以流量、表面張力與空氣運動說明水可以逆重力；能源部手冊把混凝土板和重疊板縫作為芯吸例子。",
+      "limitations": "兩份都是一般說明，沒有計算某一條縫的上升高度。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "毛細作用的定義、向上移動的條件，以及外牆板、混凝土板、基礎與牆骨的例子。",
+      "limitations": "一般事實說明。施工期的封孔、加大縫或板下緩阻層不是本文的指示。"
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "水芯吸通過多孔材料（如混凝土板）或微小裂縫（如重疊外牆板）。",
+      "limitations": "2006 年手冊中的一句例子，沒有材料參數。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "一塊材料可以沒有破洞，仍然把水從濕的一側送到另一側。孔隙若夠細、又互相連通，液態水會被吸在裡面走，這和空氣裡的水蒸氣擴散不是同一件事。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-capillary-action-is",
+      "text": "毛細是液態水在細縫裡被帶走"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virginia Tech 把毛細作用定義為：水，通常是雨水或地下水，在多孔材料中或細小裂縫之間被吸著移動。它是四條路徑之一，處理的是已經成液體的水，不是先要求空氣到達露點。"
+    },
+    {
+      "type": "source_note",
+      "text": "定義出自 Virginia Tech 2020 年水分說明。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "it-can-move-up",
+      "text": "向上不需要一個水泵"
+    },
+    {
+      "type": "paragraph",
+      "text": "同一份教材問：水不是永遠往低處流嗎？然後回答不是。在流量、表面張力和空氣運動等條件配合時，水可以進入水平或垂直的縫，並朝任何方向走，包括向上。具體例子有：外牆板重疊處之間的水、混凝土板孔隙或裂縫把水向上吸、以及水從地板下空間經基礎牆和牆骨走到閣樓。能源部手冊用較短的清單說同一件事：混凝土板這類多孔材料，以及外牆板重疊的小縫，都會芯吸。"
+    },
+    {
+      "type": "table",
+      "caption": "芯吸例子和它們還沒有證明的事。",
+      "headers": [
+        "教材裡的例子",
+        "說明的機制",
+        "不能直接變成"
+      ],
+      "rows": [
+        [
+          "混凝土板的孔隙",
+          "地下水或雨水可被向上吸。",
+          "這塊板的含水率。"
+        ],
+        [
+          "外牆板重疊縫",
+          "細縫可以吸水，不一定要有大洞。",
+          "某一種板材的缺陷判定。"
+        ],
+        [
+          "基礎牆與牆骨",
+          "地板下的水可以沿著材料往上，甚至到達閣樓的描述出現在教材中。",
+          "你的閣樓水漬就是這條路徑。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "向上芯吸的條件與例子見 Virginia Tech；混凝土與重疊板縫的短例見能源部 2006 年手冊。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020",
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "機制沒有附上上升高度",
+      "text": "沒有資料可以在這裡算出水能爬多高。也沒有資料說封住表面就一定切斷毛細。那要看孔隙是否連續，已經超出這兩份一般說明。"
+    }
+  ],
+  "related_articles": [
+    "why-can-water-vapor-come-up-through-a-concrete-slab",
+    "what-are-the-four-paths-moisture-uses-to-enter-a-house",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "POROUS-MATERIALS-WICK",
+  "locale": "zh-TW",
+  "slug": "why-can-porous-materials-wick-liquid-water",
+  "translation_of": "POROUS-MATERIALS-WICK",
+  "topic_id": "moisture"
+}

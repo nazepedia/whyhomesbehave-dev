@@ -1,0 +1,40 @@
+{
+  "project_name": "Why Homes Behave",
+  "brand": {
+    "name": {
+      "en-US": "Why Homes Behave",
+      "zh-TW": "住宅現象研究室",
+      "ja": "住まいの現象研究室",
+      "ko": "주택 현상 연구실"
+    }
+  },
+  "tagline": {
+    "en-US": "The science behind moisture, heat, and airflow.",
+    "zh-TW": "解讀住宅中的濕氣、熱與空氣流動。",
+    "ja": "住まいの湿気・熱・空気の流れを科学的に読み解く。",
+    "ko": "주택의 습기, 열, 공기 흐름의 과학을 이해합니다."
+  },
+  "primary_locale": "en-US",
+  "enabled_locales": [
+    "en-US",
+    "zh-TW",
+    "ja",
+    "ko"
+  ],
+  "disabled_locales": [],
+  "base_url": "https://why-homes-behave.pages.dev",
+  "deployment_status": "production-index",
+  "sitemap_changefreq": "weekly",
+  "framework": {
+    "name": "Bootstrap",
+    "version": "5.3.9",
+    "distribution": "local-vendor"
+  },
+  "hosting": "Cloudflare Pages",
+  "backend": false,
+  "database": false,
+  "ads_enabled": true,
+  "adsense_publisher_id": "ca-pub-3528724557337358",
+  "report_problem_url": "https://github.com/nazepedia/whyhomesbehave/issues",
+  "google_site_verification": "meKdVXxfwaXDjPJn-dncmbg5UvcTlQ5M-t5t3niD_X0"
+}

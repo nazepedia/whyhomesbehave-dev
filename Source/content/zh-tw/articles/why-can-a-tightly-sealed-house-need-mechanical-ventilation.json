@@ -1,0 +1,227 @@
+{
+  "content_id": "why-can-a-tightly-sealed-house-need-mechanical-ventilation",
+  "locale": "zh-TW",
+  "slug": "why-can-a-tightly-sealed-house-need-mechanical-ventilation",
+  "translation_of": "why-can-a-tightly-sealed-house-need-mechanical-ventilation",
+  "topic_id": "heat-airflow",
+  "seo_title": "氣密良好的住宅為何仍需要機械通風？室內空氣品質解析",
+  "meta_description": "氣密化能減少非預期漏風，卻不保證新鮮空氣足夠。了解室內水氣、污染物與全屋機械通風的角色。",
+  "h1": "為什麼氣密良好的房子需要機械通風？",
+  "dek": "減少漏風有助能源效率，但烹調、洗澡與日常活動仍會產生水氣和污染物，需要有計畫的空氣交換。",
+  "answer_first": "氣密良好的住宅減少非預期空氣滲入，但也可能降低自然換氣量。室內仍會產生水氣與污染物，因此需要透過合適的自然或機械通風把室內空氣排出、引入室外空氣；氣密與通風應該互相配合，而不是二選一。",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "氣密良好的住宅會減少非預期的空氣滲入，但這不代表室內能因此獲得足夠的新鮮空氣交換。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPA 說明氣密改善可能減少污染物被稀釋的機會；另一篇 EPA 指引也指出室外空氣可經自然通風、滲入或機械方式進入建築。",
+      "limitations": "資料說明空氣進入住宅的常見途徑，並未為個別房屋計算必要換氣量或判定其氣密程度。"
+    },
+    {
+      "claim_id": "CL02",
+      "text": "日常活動會產生水氣與室內污染物；通風不足時，部分污染物及濕氣可能在室內累積。",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "EPA 指出，氣密化後若沒有適當室內空氣品質措施，污染物及濕氣問題可能累積；這支持將日常污染物與水氣來源和換氣能力一併考慮。",
+      "limitations": "來源討論的是一般住宅改造與室內空氣品質風險，沒有量測本文所指住家的污染物濃度或濕度。"
+    },
+    {
+      "claim_id": "CL03",
+      "text": "機械通風可用排氣、送氣、平衡式或能量回收系統，以較可控方式進行室內外空氣交換。",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOE Building Science Education 的全屋通風資料列出排氣式、送氣式、平衡式及能量回收通風等類型，說明機械設備可控制室外空氣供給與室內空氣排出。",
+      "limitations": "資料為系統概述，沒有給出所有住宅通用的設計風量；風量與設備選型應按住宅設計及適用規範計算。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Energy, Weatherization and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality",
+      "source_type": "government_agency",
+      "supports": "氣密與隔熱改善若沒有維持適當通風，室內污染物及水氣可能累積；通風有助稀釋污染物與管理濕氣。",
+      "limitations": "EPA 頁面提供一般室內空氣品質資訊，不為個別家庭指定通風量或設備型式。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "HVAC Whole-House Ventilation",
+      "publisher": "Building Science Education, U.S. Department of Energy",
+      "url": "https://bsesc.energy.gov/energy-basics/hvac-whole-house-ventilation-0",
+      "source_type": "government_agency",
+      "supports": "全屋機械通風可透過排氣、送氣、平衡式或能量回收方式，引入室外空氣並排出室內空氣。",
+      "limitations": "頁面屬通風系統概述，具體風量應依住宅規模、設計與所在地法規計算。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "How does outdoor air enter a building?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/how-does-outdoor-air-enter-building",
+      "source_type": "government_agency",
+      "supports": "室外空氣可透過自然通風、縫隙滲入或機械方式進出；多數一般住宅強制送風系統不一定會主動引入新鮮室外空氣。",
+      "limitations": "頁面屬美國住宅環境背景，其他國家的住宅通風規範及設備配置可能不同。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "氣密良好的住宅能減少冷暖空氣從門窗縫隙和建築接縫中不受控制地流失，通常有助於能源效率與舒適度。但氣密並不等於通風：若室外空氣進入量變少，而住戶仍持續烹調、洗澡、清潔、呼吸或使用家具與建材，室內產生的水氣和污染物便可能較難排出。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "EPA 說明氣密化與通風之間的關係，以及室外空氣的自然、滲入與機械進入途徑。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airtight-is-not-ventilated",
+      "text": "氣密與通風是兩件不同的事"
+    },
+    {
+      "type": "paragraph",
+      "text": "氣密性描述建築外殼對非預期空氣流動的限制；通風則是有意識地把室外空氣引入，並把室內空氣排出或轉移。住宅可以同時做到外殼氣密與設計良好的機械通風：前者降低不必要的漏風，後者則提供較可控制的空氣交換。"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 指出，許多一般住宅的供暖與冷房系統並不一定會機械式引入新鮮室外空氣。空調風機讓室內空氣循環，不代表它必然完成了全屋通風。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "EPA 對滲入、自然通風、機械通風及一般 HVAC 不必然引入室外空氣的說明支持本節。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-accumulates-indoors",
+      "text": "通風不足時，哪些東西可能累積？"
+    },
+    {
+      "type": "paragraph",
+      "text": "日常生活會持續產生水氣，例如洗澡、烹調及室內晾衣；室內活動也可能釋放揮發性有機化合物、微粒與其他污染物。若通風量不足，這些物質可能留在室內較久。EPA 特別提醒，住宅能源改善若沒有同時維持適當通風，可能對室內空氣品質造成不利影響。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01"
+      ],
+      "text": "EPA 的能源氣密化與室內空氣品質資料支持水氣與污染物在通風不足時累積的風險。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mechanical-ventilation-options",
+      "text": "機械通風有哪些形式？"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "系統類型",
+        "基本做法",
+        "設計上的考量"
+      ],
+      "rows": [
+        [
+          "排氣式",
+          "以風機排出室內空氣，補氣由預留進氣口或建築縫隙進入。",
+          "補氣路徑、室內壓力及空氣來源品質。"
+        ],
+        [
+          "送氣式",
+          "以風機把室外空氣送入室內，部分室內空氣經縫隙或排氣路徑離開。",
+          "過濾、室內壓力與水氣控制。"
+        ],
+        [
+          "平衡式",
+          "機械送入與排出相近的空氣量。",
+          "風量平衡、管路配置與維護。"
+        ],
+        [
+          "能量回收式",
+          "在換氣過程中回收部分熱量；部分系統亦可處理水氣交換。",
+          "設備類型、氣候、濾網與熱交換核心維護。"
+        ]
+      ],
+      "caption": "住宅常見全屋機械通風系統的類型與運作方式"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "系統類型依 DOE Building Science Education 的全屋通風概述整理；不同產品的功能與效率需以規格為準。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-much-ventilation",
+      "text": "需要多少通風量？"
+    },
+    {
+      "type": "paragraph",
+      "text": "通風需求不能只用「房子很密」或「窗戶常開」來判定。設計通常要考慮住宅面積、房間數、居住人數、污染源、浴室與廚房局部排氣，以及所在地採用的建築規範或標準。通風也不是越多越好：引入室外空氣可能增加冷暖負荷，若室外空氣潮濕或污染，還需要適當的過濾與濕度控制。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "EPA 與 DOE 說明通風與室內空氣品質的關係；實際風量需依適用規範和住宅設計計算，來源未給出單一通用數字。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "不要自行封閉既有通風設備",
+      "text": "浴室、廚房排氣及全屋通風設備可能是室內空氣品質設計的一部分。調整或停用前，應先確認系統用途、燃燒設備安全要求及所在地規範。"
+    },
+    {
+      "type": "paragraph",
+      "text": "氣密化與機械通風並不矛盾。良好的住宅設計，是減少不可控漏風，同時提供足夠且有計畫的室外空氣交換，讓能源效率與室內空氣品質能一起被考慮。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "本文以 EPA 與 DOE 的通風及室內空氣品質資料整理，不對個別住宅進行污染物或通風量診斷。"
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

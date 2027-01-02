@@ -1,0 +1,213 @@
+{
+  "content_id": "whb-moisture-zh-tw-001",
+  "locale": "zh-TW",
+  "slug": "why-can-a-basement-stay-damp-after-dehumidifying",
+  "translation_of": "whb-moisture-zh-tw-001",
+  "topic_id": "moisture",
+  "seo_title": "地下室用了除濕機，為什麼還是潮濕？可能不只空氣濕度",
+  "meta_description": "地下室除濕後仍潮濕，可能與地下水、雨水排水、混凝土毛細吸水及冷表面結露有關。了解除濕機能處理什麼，以及水分來源為何需要另外處理。",
+  "h1": "地下室用了除濕機，為什麼還是潮濕？",
+  "dek": "除濕機能降低空氣中的水氣，卻不一定能阻止水分從土壤、基礎牆或地坪持續進入。",
+  "answer_first": "地下室用了除濕機仍然潮濕，常見原因是空氣中的水氣只是結果，水分來源卻仍存在。雨水或地下水可能從基礎周邊進入，土壤水分也可能經由混凝土毛細作用或水蒸氣傳輸進入；若潮濕空氣接觸低溫牆面或地坪，還可能形成結露。除濕機可以處理部分空氣水氣負荷，但不能代替排水、止漏或修復滲水路徑。",
+  "claim_ids": [
+    "WHB-MOI-001-C01",
+    "WHB-MOI-001-C02",
+    "WHB-MOI-001-C03",
+    "WHB-MOI-001-C04"
+  ],
+  "source_ids": [
+    "WHB-MOI-001-S01",
+    "WHB-MOI-001-S02",
+    "WHB-MOI-001-S03",
+    "WHB-MOI-001-S04"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "WHB-MOI-001-C01",
+      "text": "住宅中的水分可透過液態水流、毛細作用、空氣攜帶水氣及水蒸氣擴散等不同機制移動。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-001-S01"
+      ],
+      "supports": "引用來源提供的依據包括：U.S. Department of Energy, Building Science Education（Building Enclosure: Building Science - Intro Moisture Flow）：說明建築水分移動的四種主要機制，包括液態水、毛細作用、空氣攜濕與水蒸氣擴散。",
+      "limitations": "適用限制包括：U.S. Department of Energy, Building Science Education（Building Enclosure: Building Science - Intro Moisture Flow）：提供一般建築物理原理，不能單憑此頁判定特定地下室的實際滲水位置或程度。。這些資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
+    },
+    {
+      "claim_id": "WHB-MOI-001-C02",
+      "text": "地下室基礎可能受到雨水逕流、地下水、潮濕土壤、管線漏水及水蒸氣移動影響；混凝土基礎並不代表水分完全無法通過。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-001-S02",
+        "WHB-MOI-001-S04"
+      ],
+      "supports": "引用來源提供的依據包括：U.S. Department of Energy, Building Science Education（Water-Resistant Material (Water-Managed Foundation)）：列出地下室及基礎可能面對的雨水、地下水、潮濕空氣、水蒸氣與管線漏水等水分威脅。；Building Science Corporation（BSI-125: Concrete Basement Foundations）：說明地下室牆體與地坪的水分控制、混凝土與土壤接觸，以及暖濕室內空氣接觸冷基礎表面時的結露風險。",
+      "limitations": "適用限制包括：U.S. Department of Energy, Building Science Education（Water-Resistant Material (Water-Managed Foundation)）：屬於建築構造概述；實際控制方式仍需依土壤、氣候、基礎形式及現場狀況設計。；Building Science Corporation（BSI-125: Concrete Basement Foundations）：文章著重特定地下室構造與設計原則，不能取代現場檢測、建築規範或工程師評估。。這些資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
+    },
+    {
+      "claim_id": "WHB-MOI-001-C03",
+      "text": "屋頂雨水若未被導離建築物，可能使基礎周圍土壤飽水，增加水分向地下室滲入的機會。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-001-S03"
+      ],
+      "supports": "引用來源提供的依據包括：U.S. Department of Energy, Building Science Education（Stormwater Gutters Downspouts）：說明屋頂逕流若未導離基礎，可能使周邊土壤飽水並增加水分滲入室內的風險。",
+      "limitations": "適用限制包括：U.S. Department of Energy, Building Science Education（Stormwater Gutters Downspouts）：所列排水作法是一般建築管理原則，不代表適用於所有地形、排水法規或基地條件。。這些資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
+    },
+    {
+      "claim_id": "WHB-MOI-001-C04",
+      "text": "潮濕空氣接觸較冷的地下室表面時，可能因表面溫度低於露點而結露。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WHB-MOI-001-S04"
+      ],
+      "supports": "引用來源提供的依據包括：Building Science Corporation（BSI-125: Concrete Basement Foundations）：說明地下室牆體與地坪的水分控制、混凝土與土壤接觸，以及暖濕室內空氣接觸冷基礎表面時的結露風險。",
+      "limitations": "適用限制包括：Building Science Corporation（BSI-125: Concrete Basement Foundations）：文章著重特定地下室構造與設計原則，不能取代現場檢測、建築規範或工程師評估。。這些資料提供一般原理或技術指引，不能單獨替代特定建築的現場量測。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WHB-MOI-001-S01",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "supports": "說明建築水分移動的四種主要機制，包括液態水、毛細作用、空氣攜濕與水蒸氣擴散。",
+      "limitations": "提供一般建築物理原理，不能單憑此頁判定特定地下室的實際滲水位置或程度。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-001-S02",
+      "title": "Water-Resistant Material (Water-Managed Foundation)",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/water-resistant-material-water-managed-foundation",
+      "supports": "列出地下室及基礎可能面對的雨水、地下水、潮濕空氣、水蒸氣與管線漏水等水分威脅。",
+      "limitations": "屬於建築構造概述；實際控制方式仍需依土壤、氣候、基礎形式及現場狀況設計。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-001-S03",
+      "title": "Stormwater Gutters Downspouts",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/stormwater-gutters-downspouts",
+      "supports": "說明屋頂逕流若未導離基礎，可能使周邊土壤飽水並增加水分滲入室內的風險。",
+      "limitations": "所列排水作法是一般建築管理原則，不代表適用於所有地形、排水法規或基地條件。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "WHB-MOI-001-S04",
+      "title": "BSI-125: Concrete Basement Foundations",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/building-science-insights-newsletters/bsi-125-concrete-basement-foundations",
+      "supports": "說明地下室牆體與地坪的水分控制、混凝土與土壤接觸，以及暖濕室內空氣接觸冷基礎表面時的結露風險。",
+      "limitations": "文章著重特定地下室構造與設計原則，不能取代現場檢測、建築規範或工程師評估。",
+      "accessed_at": "2027-01-01",
+      "published_at": "2021-07-20",
+      "source_type": "professional_organization"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "地下室除濕機持續運轉，濕度計數字也下降了，牆角、地面或收納物卻依然有潮氣，這並不矛盾。除濕機主要移除空氣中的水分；若水分仍不斷從外部土壤、基礎構造或室內漏水來源補進來，設備就可能一直在處理新的水氣負荷。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-001-S01",
+        "WHB-MOI-001-S02"
+      ],
+      "text": "本段「地下室用了除濕機，為什麼還是潮濕？」參照U.S. Department of Energy, Building Science Education資料；來源涵蓋說明建築水分移動的四種主要機制，包括液態水、毛細作用、空氣攜濕與水蒸氣擴散。；列出地下室及基礎可能面對的雨水、地下水、潮濕空氣、水蒸氣與管線漏水等水分威脅。。適用限制為提供一般建築物理原理，不能單憑此頁判定特定地下室的實際滲水位置或程度。；屬於建築構造概述；實際控制方式仍需依土壤、氣候、基礎形式及現場狀況設計。；個別住宅仍須依構造與現場條件判斷。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dehumidifier-and-water-source",
+      "text": "除濕機能降低水氣，卻不會自動排除水源"
+    },
+    {
+      "type": "paragraph",
+      "text": "建築中的水分移動不只有水蒸氣。雨水或地下水可能以液態水形式進入；水分也可能沿多孔材料的細小孔隙移動，或隨空氣流動進入室內。除濕機可降低室內空氣的水蒸氣含量，但它不會修補裂縫、疏通排水系統，也不會阻止基礎外側的水壓或滲漏。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-001-S01",
+        "WHB-MOI-001-S02"
+      ],
+      "text": "本段「除濕機能降低水氣，卻不會自動排除水源」參照U.S. Department of Energy, Building Science Education資料；來源涵蓋說明建築水分移動的四種主要機制，包括液態水、毛細作用、空氣攜濕與水蒸氣擴散。；列出地下室及基礎可能面對的雨水、地下水、潮濕空氣、水蒸氣與管線漏水等水分威脅。。適用限制為提供一般建築物理原理，不能單憑此頁判定特定地下室的實際滲水位置或程度。；屬於建築構造概述；實際控制方式仍需依土壤、氣候、基礎形式及現場狀況設計。；個別住宅仍須依構造與現場條件判斷。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "common-basement-moisture-paths",
+      "text": "地下室常見的潮濕路徑"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**地表雨水與排水問題：**天溝、落水管或地面坡度若讓雨水集中在房屋周圍，土壤可能變得更潮濕，水分因而有更多機會接近基礎。",
+        "**土壤與混凝土傳濕：**地下室牆面及地坪與土壤接觸，水分可能透過毛細作用或水蒸氣傳輸影響室內；裂縫、接縫及穿管位置也可能形成局部路徑。",
+        "**表面結露：**即使沒有明顯漏水，較暖且含濕的空氣接觸低溫牆面或地面，也可能在表面形成水珠。"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-001-S01",
+        "WHB-MOI-001-S02",
+        "WHB-MOI-001-S03",
+        "WHB-MOI-001-S04"
+      ],
+      "text": "本段「地下室常見的潮濕路徑」參照U.S. Department of Energy, Building Science Education、Building Science Corporation資料；來源涵蓋說明建築水分移動的四種主要機制，包括液態水、毛細作用、空氣攜濕與水蒸氣擴散。；列出地下室及基礎可能面對的雨水、地下水、潮濕空氣、水蒸氣與管線漏水等水分威脅。。適用限制為提供一般建築物理原理，不能單憑此頁判定特定地下室的實際滲水位置或程度。；屬於建築構造概述；實際控制方式仍需依土壤、氣候、基礎形式及現場狀況設計。；個別住宅仍須依構造與現場條件判斷。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "observe-before-adjusting",
+      "text": "觀察水分型態，比一味調低設定更有用"
+    },
+    {
+      "type": "paragraph",
+      "text": "可先留意潮濕是否在下雨後加重、是否集中於牆地交界或裂縫附近，以及牆面是否只有在特定季節或溫差較大時出現水珠。這些現象只能提供排查方向，不能單獨證明原因。若有持續出水、牆面剝落、異味或反覆潮濕，應優先查明漏水與排水來源，再評估除濕設備的容量及運轉方式。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-001-S02",
+        "WHB-MOI-001-S03",
+        "WHB-MOI-001-S04"
+      ],
+      "text": "本段「觀察水分型態，比一味調低設定更有用」參照U.S. Department of Energy, Building Science Education、Building Science Corporation資料；來源涵蓋列出地下室及基礎可能面對的雨水、地下水、潮濕空氣、水蒸氣與管線漏水等水分威脅。；說明屋頂逕流若未導離基礎，可能使周邊土壤飽水並增加水分滲入室內的風險。。適用限制為屬於建築構造概述；實際控制方式仍需依土壤、氣候、基礎形式及現場狀況設計。；所列排水作法是一般建築管理原則，不代表適用於所有地形、排水法規或基地條件。；個別住宅仍須依構造與現場條件判斷。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "若地下室有持續積水或明顯滲漏，不宜只靠加大除濕機處理。先確認雨水排放、管線與基礎進水路徑；涉及結構裂縫或地下水壓時，應由合格專業人員現場評估。",
+      "title": "先確認持續水源，再調整除濕"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "WHB-MOI-001-S02",
+        "WHB-MOI-001-S03"
+      ],
+      "text": "本段「觀察水分型態，比一味調低設定更有用」參照U.S. Department of Energy, Building Science Education資料；來源涵蓋列出地下室及基礎可能面對的雨水、地下水、潮濕空氣、水蒸氣與管線漏水等水分威脅。；說明屋頂逕流若未導離基礎，可能使周邊土壤飽水並增加水分滲入室內的風險。。適用限制為屬於建築構造概述；實際控制方式仍需依土壤、氣候、基礎形式及現場狀況設計。；所列排水作法是一般建築管理原則，不代表適用於所有地形、排水法規或基地條件。；個別住宅仍須依構造與現場條件判斷。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-crawl-space-with-a-vapor-barrier-still-be-damp",
+    "what-role-does-soil-moisture-play-under-a-slab",
+    "what-is-the-difference-between-absolute-humidity-and-relative-humidity"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

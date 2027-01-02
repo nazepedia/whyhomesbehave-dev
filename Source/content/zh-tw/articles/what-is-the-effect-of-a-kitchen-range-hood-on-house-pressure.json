@@ -1,0 +1,205 @@
+{
+  "slug": "what-is-the-effect-of-a-kitchen-range-hood-on-house-pressure",
+  "topic_id": "heat-airflow",
+  "seo_title": "廚房油煙機會如何改變房屋內外壓力？",
+  "meta_description": "排到室外的油煙機會移除室內空氣；補氣不足時可能使住宅降壓，並在特定條件下造成燃燒設備煙道倒灌。",
+  "h1": "廚房油煙機對房屋壓力有什麼影響？",
+  "dek": "油煙機排出的空氣必須有補氣來源；住宅氣密程度、排氣量與燃燒設備會共同決定壓力結果。",
+  "answer_first": "排到室外的廚房油煙機會把室內空氣排走。若補氣不足，住宅可能形成負壓，空氣便會從門窗縫隙或其他開口補入。若負壓足以干擾自然排氣式燃燒設備，還可能造成煙道倒灌，因此高排氣量設備與燃燒設備應一起評估。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "排到室外的廚房油煙機會把室內空氣排出住宅；在沒有足夠補氣時，室內壓力可能相對室外下降。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「HVAC Kitchen Exhaust」、「RR-1401: Design Challenges of the NIST Net Zero Energy Residential Test Facility」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "住宅補氣可能經由門窗縫隙、建築穿孔或刻意設計的補氣系統進入；房屋氣密程度與其他同時運作的排氣設備會改變壓力反應。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「Best Practices for Indoor Air Quality when Remodeling Your Home」、「RR-1401: Design Challenges of the NIST Net Zero Energy Residential Test Facility」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "若降壓程度足以影響自然排氣式燃燒設備，煙道可能發生倒灌，讓燃燒產物進入室內，形成一氧化碳等安全風險。",
+      "source_ids": [
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "來源 「Best Practices for Indoor Air Quality when Remodeling Your Home」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "HVAC Kitchen Exhaust",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/hvac-kitchen-exhaust",
+      "source_type": "Government technical resource",
+      "supports": "廚房排氣罩應將烹調產生的水氣、氣味、油脂微粒與燃氣爐具相關污染物排到室外。",
+      "limitations": "內容著重排氣罩功能，不提供各種住宅的壓力計算。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Best Practices for Indoor Air Quality when Remodeling Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/best-practices-indoor-air-quality-when-remodeling-your-home",
+      "source_type": "Government technical resource",
+      "supports": "大量排氣可能使住宅降壓，並將燃燒設備煙道中的空氣與燃燒產物拉回室內；廚房排氣罩是可能造成降壓的設備之一。",
+      "limitations": "說明安全機制，個別風險仍須現場檢查與測量。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "RR-1401: Design Challenges of the NIST Net Zero Energy Residential Test Facility",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/reports/rr-1401-design-challenges-nist-net-zero-energy-residential-test-facility/view",
+      "source_type": "Building-science technical resource",
+      "supports": "密閉程度高的住宅使用廚房排氣罩、乾衣機等排氣設備時可能降壓，部分情況需要補氣。",
+      "limitations": "報告討論特定高性能住宅設計，不應直接視為所有建築的補氣容量規格。",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "廚房油煙機若以風管排到室外，每分鐘都會把一定體積的室內空氣帶走。被排出的空氣需要由其他路徑補進來；當補氣量不足時，住宅內部壓力可能低於室外，形成所謂的負壓。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-hood-changes-pressure",
+      "text": "油煙機如何改變室內壓力？"
+    },
+    {
+      "type": "paragraph",
+      "text": "補氣可能從門窗縫隙、牆體穿孔、其他通風口或專門設計的補氣設備進入。房屋越氣密、油煙機排氣量越大，或浴室排風扇與乾衣機同時運轉，壓力變化就越值得留意。不過，並非每台油煙機都會造成顯著負壓；實際結果要看風量、風管阻力、房屋漏氣程度與補氣路徑。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "combustion-safety",
+      "text": "為什麼燃燒設備需要特別注意？"
+    },
+    {
+      "type": "paragraph",
+      "text": "部分熱水器、暖爐或其他燃燒設備依賴自然抽力，把煙氣經煙道排到室外。如果住宅降壓足以抵銷煙道抽力，煙氣就可能倒流進屋內。美國環境保護署指出，浴室排風扇、廚房排氣罩與乾衣機等排氣設備都可能參與住宅降壓；因此，不能只看油煙機是否正常吸煙，也要考慮同一住宅內的燃燒設備。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "factors-that-change-outcome",
+      "text": "哪些因素會影響結果？"
+    },
+    {
+      "type": "list",
+      "items": [
+        "油煙機的實際排氣量與風管長度、彎頭及阻力。",
+        "住宅的氣密程度，以及門窗、壁爐和其他開口能否提供補氣。",
+        "是否同時使用浴室排風扇、乾衣機或其他排氣設備。",
+        "住宅內是否有自然排氣式燃燒設備，以及設備的進氣與煙道設計。"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "若住宅有自然排氣式燃燒設備，或油煙機排氣量很大，應由合格 HVAC／燃燒安全專業人員檢查補氣設計、室內壓力與倒灌情形。單純打開一扇窗是否足夠，不能在未測量前一概而論。",
+      "title": "補氣與燃燒安全需整體評估",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "本段的可查核資訊依據所列來源；實際結果仍取決於建築構造、氣候與設備條件。"
+    }
+  ],
+  "related_articles": [
+    "how-does-a-clothes-dryer-vent-affect-indoor-air",
+    "why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-004",
+  "translation_of": "WHB-ZHTW-009-004",
+  "locale": "zh-TW"
+}

@@ -1,0 +1,191 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why a Dryer Should Vent Outdoors | Why Homes Behave",
+  "meta_description": "A dryer is built to pull water out of clothes. EPA says vent it outdoors where possible. A hood that recirculates is a different machine.",
+  "h1": "Why Should a Clothes Dryer Vent Outdoors?",
+  "dek": "The water that left the clothes is now in the exhaust. If the hose ends indoors, the house just got that water back.",
+  "answer_first": "EPA lists venting clothes dryers to the outside, where possible, as a way to reduce indoor humidity, and notes that combustion appliances add water vapor unless they are vented. ENERGY STAR separately says kitchen exhaust should go outdoors rather than recirculate. The same logic applies: moving air in a circle does not remove water from the building.",
+  "claim_ids": [
+    "DRY-01",
+    "DRY-02",
+    "DRY-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD",
+    "ESTAR-IAQ"
+  ],
+  "claims": [
+    {
+      "claim_id": "DRY-01",
+      "text": "Venting a clothes dryer outdoors is an EPA humidity-control action where it is possible.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "The brief guide lists it with other moisture-producing appliances.",
+      "limitations": "“Where possible” leaves room for listed condensing dryers."
+    },
+    {
+      "claim_id": "DRY-02",
+      "text": "Unvented combustion appliances add water vapor.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA says combustion appliances produce water vapor and raise humidity unless vented.",
+      "limitations": "Not every dryer is a combustion appliance."
+    },
+    {
+      "claim_id": "DRY-03",
+      "text": "Sending moist exhaust outdoors is the same idea ENERGY STAR applies to kitchen hoods.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ],
+      "supports": "The page says vented hoods remove cooking humidity; recirculating does not send it outdoors.",
+      "limitations": "A kitchen hood is not a dryer duct. The analogy is about the destination of vapor, not about duct design."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "EPA says to keep indoor relative humidity below 60 percent, ideally 30 to 50 percent; dry wet materials within 24–48 hours; treat condensation on windows, walls, or pipes as a sign to dry the surface and reduce the moisture source; run a bathroom fan or open a window when showering; exhaust or open windows when cooking or using a dishwasher; vent clothes dryers outdoors where possible; and use air conditioners or dehumidifiers when needed. It also says covering cold-water pipes with insulation helps prevent condensation, and that more air movement can help.",
+      "limitations": "This is general public guidance. It does not inspect a house, identify whether a stain is a leak, or give medical advice."
+    },
+    {
+      "source_id": "ESTAR-IAQ",
+      "title": "Indoor Air Quality Features",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/newhomes/features-benefits/indoor-air-quality-features",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR says a whole-house fresh-air system delivers a consistent amount of outdoor air and dilutes indoor contaminants. Cooking emits humidity and other pollutants, and the U.S. Department of Energy recommends a vented range hood whenever an oven or range is used. Hot, humid air from baths and showers can raise indoor humidity and may lead to mold; bathroom exhaust should vent outdoors.",
+      "limitations": "The page describes features of ENERGY STAR certified homes. Many existing houses do not have these fans or a whole-house system, so the same result should not be assumed."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-water-goes",
+      "text": "The dryer moved the water; it did not destroy it"
+    },
+    {
+      "type": "paragraph",
+      "text": "Drying clothes is a transfer. Liquid water in the fabric becomes vapor in the exhaust stream. EPA’s humidity list treats the dryer as an appliance that should send that stream outdoors where possible. Ending the hose in a laundry room, garage, or crawl space parks the water inside the building envelope."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA names outdoor dryer venting as a humidity-control action.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "combustion",
+      "text": "Combustion dryers add vapor by chemistry too"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA notes that combustion appliances such as some stoves and heaters produce water vapor and raise humidity unless vented outdoors. A gas dryer is in that family of appliances. Venting it is not only about lint. It is about where the water from the flame and from the clothes both go."
+    },
+    {
+      "type": "source_note",
+      "text": "EPA states that unvented combustion appliances increase humidity.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-hood",
+      "text": "Recirculation is the wrong picture"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR says cooking humidity should be exhausted outdoors with a vented hood, and that DOE recommends using that hood whenever the range or oven is on. A recirculating device can filter particles and still return water vapor to the room. Do not treat a dryer booster that dumps into the house as if it were that outdoor hood."
+    },
+    {
+      "type": "source_note",
+      "text": "ENERGY STAR contrasts outdoor kitchen exhaust with leaving cooking humidity indoors.",
+      "source_ids": [
+        "ESTAR-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "check-the-end",
+      "text": "Check the end of the hose"
+    },
+    {
+      "type": "paragraph",
+      "text": "Follow the duct to daylight or to an outdoor cap. A duct that stops in the attic is not outdoors. Crushed vinyl hose and a missing flapper are installation details this page cannot see, but the destination is a yes-or-no question."
+    },
+    {
+      "type": "table",
+      "caption": "Where dryer exhaust ends",
+      "headers": [
+        "Termination",
+        "Moisture result",
+        "Status"
+      ],
+      "rows": [
+        [
+          "Outdoor wall or roof cap",
+          "Water leaves the building",
+          "Matches EPA’s “outside” direction"
+        ],
+        [
+          "Laundry room or garage",
+          "Water returns indoors",
+          "Not outdoor venting"
+        ],
+        [
+          "Attic or crawl space",
+          "Water enters a concealed assembly",
+          "Still inside the building"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Find the outdoor cap before assuming the dryer is vented.",
+        "Do not add indoor heat by dumping dryer exhaust into a room.",
+        "Keep the path short and uncrushed; this page does not size the duct.",
+        "Lint is a fire concern as well as an airflow concern; follow the appliance instructions."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Some condensing dryers are designed not to use an outdoor duct",
+      "text": "EPA says “where possible.” A listed condensing or heat-pump dryer that collects water in a tank is a different product. Read the appliance label rather than forcing a duct onto a machine that was not built for one."
+    }
+  ],
+  "related_articles": [
+    "why-does-drying-laundry-indoors-raise-humidity",
+    "how-does-ventilation-remove-indoor-moisture",
+    "why-is-my-house-so-humid"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "DRYER-VENT-OUTDOORS",
+  "locale": "en-US",
+  "slug": "why-should-a-clothes-dryer-vent-outdoors",
+  "translation_of": "DRYER-VENT-OUTDOORS",
+  "topic_id": "moisture"
+}

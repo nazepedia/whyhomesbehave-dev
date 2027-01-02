@@ -1,0 +1,288 @@
+{
+  "content_id": "whb-what-is-the-difference-between-a-vented-and-unvented-attic",
+  "locale": "en-US",
+  "slug": "what-is-the-difference-between-a-vented-and-unvented-attic",
+  "translation_of": "whb-what-is-the-difference-between-a-vented-and-unvented-attic",
+  "topic_id": "heat-airflow",
+  "risk_level": "YELLOW",
+  "seo_title": "Vented vs. Unvented Attics: Thermal Boundaries and Moisture Control | Why Homes Behave",
+  "meta_description": "Compare vented and unvented (conditioned) attics, including thermal and air-control boundaries, ductwork, condensation management, and code requirements. No single design is right for every home.",
+  "h1": "What Is the Difference Between a Vented and Unvented Attic?",
+  "dek": "The key difference is not simply whether vents are present. It is whether the home's thermal and air-control boundaries are at the ceiling or beneath the roof deck. The better choice depends on climate, duct location, and moisture-control detailing.",
+  "answer_first": "A vented attic places the home's thermal and air-control boundaries at the ceiling, leaving the attic connected to outdoor air. This can help remove heat in summer and some moisture in winter. An unvented (conditioned or sealed) attic moves those boundaries to the underside of the roof deck and closes exterior vents, bringing attic conditions closer to the living space. It is often considered when ducts or equipment must be located in the attic. Neither design is universally better; they differ in condensation control, code insulation requirements, and how roof leaks can be detected.",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "A vented attic generally places the home's thermal and air-control boundaries at the attic floor or top-floor ceiling. An unvented attic moves those boundaries to the underside of the roof rafters or roof deck, bringing the attic inside the conditioned building enclosure.",
+      "supports": "The cited resources, “Air Sealing and Insulating Ceilings in Vented Attics” and “Types of Insulation,” address the heat, air, and moisture principles relevant to this claim.",
+      "limitations": "These sources provide general technical principles, not an inspection or simulation of an individual home. Actual performance depends on the assembly, climate, applicable codes, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "A vented attic uses designed outdoor-air intake and exhaust paths to reduce summer heat buildup and, in some climates, help remove moisture that enters the attic. Ventilation does not replace ceiling air-sealing.",
+      "supports": "The cited resources, “Air Sealing and Insulating Ceilings in Vented Attics” and the “ASHRAE Handbook—Fundamentals,” address the building-science principles relevant to this claim.",
+      "limitations": "These sources provide general technical principles, not an inspection or simulation of an individual home. Actual performance depends on the assembly, climate, applicable codes, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "An unvented attic requires a continuous air-control, insulation, and moisture-management strategy suited to the climate and roof assembly. The design must keep moisture-sensitive roof layers at suitable temperatures and limit humid-air entry.",
+      "supports": "The cited resources, “Air Sealing and Insulating Ceilings in Vented Attics” and “Types of Insulation,” address the heat, air, and moisture principles relevant to this claim.",
+      "limitations": "These sources provide general technical principles, not an inspection or simulation of an individual home. Actual performance depends on the assembly, climate, applicable codes, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "Whether an unvented roof assembly is permitted, and what insulation configuration it requires, may depend on the adopted residential code, climate zone, and material properties. Evaluate the complete roof assembly under the locally applicable code.",
+      "supports": "The cited resources, “Air Sealing and Insulating Ceilings in Vented Attics” and the “2021 International Residential Code—Chapter 8: Roof-Ceiling Construction,” provide relevant building-science and code context for this claim.",
+      "limitations": "These sources provide general technical principles, not an inspection or simulation of an individual home. Actual performance depends on the assembly, climate, applicable codes, and operating conditions."
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "Closing existing vents without first designing an appropriate roof thermal and moisture-control assembly can change ventilation and drying paths, increasing moisture-accumulation risk. Have a professional familiar with local codes assess the retrofit first.",
+      "supports": "The cited resources, “Air Sealing and Insulating Ceilings in Vented Attics” and the “2021 International Residential Code—Chapter 8: Roof-Ceiling Construction,” provide relevant building-science and code context for this claim.",
+      "limitations": "These sources provide general technical principles, not an inspection or simulation of an individual home. Actual performance depends on the assembly, climate, applicable codes, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "organization": "Pacific Northwest National Laboratory / U.S. Department of Energy (PNNL / U.S. DOE)",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "source_type": "national_lab",
+      "supports": "Supports practical guidance on boundary placement, soffit and ridge ventilation, duct location, condensation-plane control, and why vents should not be blocked indiscriminately.",
+      "limitations": "Based on North American wood-framed pitched roofs and climate zones; details do not transfer directly to concrete flat roofs or assemblies with different waterproofing systems.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "Types of Insulation",
+      "organization": "U.S. Department of Energy (DOE)",
+      "url": "https://bsesc.energy.gov/energy-basics/types-insulation",
+      "source_type": "government",
+      "supports": "Supports basic explanations of how attic insulation and ventilation affect heating and cooling loads, and how temperature extremes affect equipment in attics.",
+      "limitations": "General residential educational material; it does not provide climate-specific engineering ratios or roof-inspection code requirements.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-03"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE), Building Science Education",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "2021 International Residential Code — Chapter 8: Roof-Ceiling Construction",
+      "organization": "International Code Council (ICC)",
+      "url": "https://codes.iccsafe.org/content/IRC2021P2/chapter-8-roof-ceiling-construction",
+      "source_type": "model_code",
+      "supports": "Supports the IRC/IECC code framework for condensation control, climate zones, and fire protection in unvented attic assemblies.",
+      "limitations": "Insulation R-value ratios, protective-barrier requirements, and code provisions vary by edition and local adoption. Check the applicable local code before construction.",
+      "claim_ids": [
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "International Code Council (ICC)"
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 25: Heat, Air, and Moisture Control in Building Assemblies",
+      "organization": "American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE)",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch25/F25_Ch25_si.aspx",
+      "source_type": "professional_association",
+      "supports": "Supports attic air-exchange and heat-air-moisture principles, including buoyancy- and wind-driven ventilation and condensation when moisture reaches a cold roof deck.",
+      "limitations": "This engineering handbook focuses on physical principles and models; it cannot account for an individual building's leak history or construction defects.",
+      "claim_ids": [
+        "CLM-02"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "boundary-location",
+      "text": "The Key Is Not the Number of Vents, but Where the Thermal Boundary Is Located"
+    },
+    {
+      "type": "paragraph",
+      "text": "For pitched-roof attic design, the two most common approaches are vented and unvented attics (also called sealed or conditioned attics). A useful way to understand the difference is to look at a building section and ask: where should the home's insulation and air-control boundary be drawn?"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Vented attic: Draw the boundary at the top-floor ceiling. The living space is protected below it, while the attic is intentionally connected to outdoor air through soffit inlets and ridge or other high-level exhaust vents. The attic remains unconditioned.",
+        "Unvented attic: Move the boundary upward to the underside of the roof rafters or roof deck. The enclosure has no exterior attic vents, and the attic is brought inside the home's thermal and air-control boundary, with conditions closer to indoors."
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "The definitions of thermal- and air-boundary placement in the two attic designs are based on the following sources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "side-by-side-comparison",
+      "text": "Key Differences Between Vented and Unvented Attics"
+    },
+    {
+      "type": "table",
+      "caption": "Main Features of Vented vs. Unvented Attics",
+      "headers": [
+        "Comparison",
+        "Vented attic",
+        "Unvented / conditioned attic"
+      ],
+      "rows": [
+        [
+          "Thermal and air-control boundary",
+          "Ceiling plane",
+          "Underside of roof rafters / roof deck"
+        ],
+        [
+          "Attic temperature and humidity",
+          "Closer to outdoor conditions (hot in summer, cold in winter)",
+          "Closer to indoor conditioned conditions (smaller temperature swings)"
+        ],
+        [
+          "HVAC ducts in the attic",
+          "Exposed to temperature extremes, with greater heat-loss and condensation risks",
+          "Located inside the thermal boundary, greatly reducing temperature-related duct loads"
+        ],
+        [
+          "Moisture-removal strategy",
+          "Relies on outdoor-air intake and exhaust to promote drying",
+          "Uses airtight, vapor-impermeable insulation to control roof-deck temperature and vapor diffusion"
+        ],
+        [
+          "Suitability for roof geometry",
+          "Well suited to simple pitched roofs with straightforward intake and exhaust paths",
+          "Can suit complex roofs where continuous ventilation paths are difficult to design"
+        ],
+        [
+          "Common management considerations",
+          "Requires careful ceiling air-sealing, including lights and access hatches, and unobstructed soffit inlets",
+          "Must meet code insulation ratios and fire-protection requirements; roof leaks may be harder to spot"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "This comparison of system performance, duct-location advantages, and maintenance considerations is based on the following sources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-and-climate-rules",
+      "text": "Why Do Unvented Attics Require More Careful Moisture and Code Design?"
+    },
+    {
+      "type": "paragraph",
+      "text": "In a vented attic, clear intake and exhaust paths—such as balanced, unobstructed openings at the soffits and ridge—allow summer heat to be carried away by natural forces or wind. In cold climates, ventilation can also help remove small amounts of indoor moisture and keep the roof deck colder, reducing the risk of snow melting and refreezing into ice dams."
+    },
+    {
+      "type": "paragraph",
+      "text": "With an unvented attic, outdoor air no longer enters to help dry the underside of the roof deck. The assembly therefore has less tolerance for design errors: if warm, humid indoor air passes through vapor-permeable insulation and reaches a cold roof deck in winter, moisture can condense on the back of the sheathing. Code frameworks such as the IRC specify climate-dependent requirements for air-impermeable insulation at the condensation-control surface—for example, closed-cell spray foam or rigid insulation above the roof deck—to keep that surface warm enough relative to the indoor dew point. Exact ratios and fire-protection requirements vary by code edition and local adoption."
+    },
+    {
+      "type": "source_note",
+      "text": "The discussion of ventilation and drying, ice-dam risk, and code frameworks for condensation control in unvented attics is based on the following sources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "There Is No Attic Design That Is Always Better",
+      "text": "The choice depends on local climate and humidity, whether HVAC equipment and ducts must be located in the attic, roof complexity, waterproofing maintenance, budget, and local building codes. When properly designed and installed, either system can perform reliably."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do Not Close Existing Attic Vents Without an Assessment",
+      "text": "Some homeowners may want to block soffit or ridge vents because the attic is too hot in summer or too cold in winter. Simply closing vents without first installing an engineered, code-compliant air-sealing, insulation, and moisture-control system at the roof deck can trap moisture and lead to condensation, sheathing decay, or mold. If spray foam is applied to the underside of the roof, also check how future leaks will be detected and confirm thermal or ignition-barrier and local code requirements."
+    },
+    {
+      "type": "source_note",
+      "text": "The warning against arbitrarily blocking existing vents, along with retrofit, code, and roof-inspection considerations, is based on the following sources.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-duct-in-an-unconditioned-space-lose-heat",
+    "why-can-a-closed-attic-hatch-cause-heat-problems",
+    "why-can-an-upstairs-bedroom-be-hotter-at-night"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit"
+}

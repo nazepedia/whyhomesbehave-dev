@@ -1,0 +1,226 @@
+{
+  "slug": "why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air",
+  "topic_id": "moisture",
+  "seo_title": "Why Can a Leaky Duct in a Crawl Space Draw in Moist Air?",
+  "meta_description": "A leaking return duct may draw damp air and contaminants from a crawl space into the home; supply-duct leakage has a different pressure effect. Learn about the two leakage paths and how to address them.",
+  "h1": "Why Can a Leaky Duct in a Crawl Space Draw in Moist Air?",
+  "dek": "The key is not simply whether a duct leaks, but whether the leak is on the supply or return side and what pressure exists in the surrounding space while the fan is operating.",
+  "answer_first": "If a leak is on the return side, the operating fan may draw damp crawl-space air, soil gases, and other contaminants into the return duct and then deliver them indoors. A supply-side leak usually sends conditioned air into the crawl space and may depressurize the home, drawing humid outdoor air through other gaps.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "The inside of a return duct is under relatively negative pressure. If there is a leak in a crawl space, the operating fan may draw the space's humid air, soil gases, or other contaminants into the return system.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The sources “BSD-012: Moisture Control for New Residential Buildings” and “Info-803: Unsealed Conditioning Equipment Outside Conditioned Space” cover principles and practical issues relevant to this claim and provide general supporting guidance; the scope of support is limited to what the sources actually discuss.",
+      "limitations": "The sources do not include an on-site inspection or measurements of the specific home discussed here. Actual results depend on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C02",
+      "text": "The airflow direction of a supply-duct leak differs from that of a return-duct leak. A supply-side leak often sends conditioned air into the crawl space and may depressurize the living space, encouraging humid outdoor air to enter through other gaps.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The source “BSD-012: Moisture Control for New Residential Buildings” covers principles and practical issues relevant to this claim and provides general supporting guidance; the scope of support is limited to what the source actually discusses.",
+      "limitations": "The sources do not include an on-site inspection or measurements of the specific home discussed here. Actual results depend on the building assembly, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C03",
+      "text": "Ducts in unconditioned spaces that are not sealed or adequately insulated may waste energy and increase the likelihood of condensation on duct surfaces.",
+      "source_ids": [
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The source “HVAC Sealed and Insulated Metal Ducts” covers principles and practical issues relevant to this claim and provides general supporting guidance; the scope of support is limited to what the source actually discusses.",
+      "limitations": "The sources do not include an on-site inspection or measurements of the specific home discussed here. Actual results depend on the building assembly, materials, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "BSD-012: Moisture Control for New Residential Buildings",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/digests/bsd-012-moisture-control-for-new-residential-buildings",
+      "source_type": "Building-science technical resource",
+      "supports": "A leaking return duct in a vented crawl space may draw soil gases, moisture, and other contaminants indoors. Supply-duct leakage may depressurize the home and encourage humid outdoor air to infiltrate.",
+      "limitations": "The article provides building-science principles and design recommendations, not field-test results for every home.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Info-803: Unsealed Conditioning Equipment Outside Conditioned Space",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/information-sheets/information-sheet-wrong-unsealed-conditioning-equipment-outside-conditioned-space",
+      "source_type": "Building-science technical resource",
+      "supports": "An unsealed return system located in an unconditioned crawl space may draw moisture and contaminants from the surrounding air and carry them into the building through the HVAC equipment.",
+      "limitations": "The case examples should not be taken to mean that every system has the same airflow or degree of contamination.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "HVAC Sealed and Insulated Metal Ducts",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/hvac-sealed-and-insulated-metal-ducts",
+      "source_type": "Government technical resource",
+      "supports": "Ducts located in unconditioned spaces should be sealed and insulated to reduce air leakage, heat loss, and condensation on duct surfaces.",
+      "limitations": "The resource explains general duct-treatment principles and does not quantify the moisture load in a particular crawl space.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A crawl space is often connected to the soil, outdoor air, and gaps in the floor assembly, and its humidity may be higher than indoors. If an HVAC return duct leaks in this location, the operating fan may draw surrounding air into the return duct and then deliver it indoors. This is the main mechanism by which return-duct leakage can draw in moist air.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The verifiable information in this section is based on the listed sources; actual outcomes depend on the building construction, climate, and equipment conditions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "return-vs-supply-leaks",
+      "text": "Return-Duct Leakage Is Not the Same as Supply-Duct Leakage"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Leak Location",
+        "Main Airflow Direction",
+        "Possible Effect"
+      ],
+      "rows": [
+        [
+          "Return-side leak",
+          "Crawl space → return duct → HVAC equipment",
+          "Can carry damp air, soil gases, or other contaminants into the indoor air system"
+        ],
+        [
+          "Supply-side leak",
+          "Supply duct → crawl space",
+          "Wastes conditioned air; in some system configurations it may depressurize the home and draw outdoor air in through other openings"
+        ]
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "caption": "Airflow Directions and Potential Effects of Supply- and Return-Side Duct Leaks in a Crawl Space"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The direction depends on the pressure in the duct section where the leak occurs. Not all duct leaks should be described as drawing humid air inward."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-moisture-can-worsen",
+      "text": "Why Can Moisture Problems Become More Pronounced?"
+    },
+    {
+      "type": "paragraph",
+      "text": "In hot, humid climates, a return duct may draw warm, moisture-laden crawl-space air into a cooler HVAC system. Supply leakage may depressurize the home and draw humid outdoor air in through other gaps. When humid air contacts a colder duct or building surface, condensation may occur if the surface is below the dew point. Actual risk depends on air moisture content, surface temperature, system operating time, and leakage rate.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "The verifiable information in this section is based on the listed sources; actual outcomes depend on the building construction, climate, and equipment conditions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "practical-response",
+      "text": "How to Address the Problem"
+    },
+    {
+      "type": "list",
+      "items": [
+        "First determine whether the leak is on the supply or return side; the airflow direction and effect on home pressure differ.",
+        "Inspect joints, damaged ducts, loose flexible connections, and equipment cabinets, then repair them using sealants suitable for duct systems.",
+        "For ducts in unconditioned spaces, assess insulation and condensation-control requirements based on the local climate and equipment specifications.",
+        "If the crawl space contains combustion appliances, persistent dampness, or unusual odors, a qualified HVAC or building professional should also inspect pressure conditions and combustion safety."
+      ],
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "The improvement recommendations are based on building-science and DOE duct-sealing principles; actual repair methods must suit the duct material, equipment, and local codes."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "Simply placing a dehumidifier in the crawl space may not solve the problem of a return duct continuously drawing in humid air. If the duct leakage and pressure relationship are not corrected, the moisture source may remain.",
+      "title": "Identify the Leakage Location and Direction First",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The verifiable information in this section is based on the listed sources; actual outcomes depend on the building construction, climate, and equipment conditions."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-closed-crawl-space-still-have-moisture-issues",
+    "how-does-air-leakage-at-electrical-outlets-affect-comfort"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-003",
+  "translation_of": "WHB-ZHTW-009-003",
+  "locale": "en-US"
+}

@@ -1,0 +1,246 @@
+{
+  "content_id": "whb-zh-how-does-air-sealing-affect-condensation-on-windows",
+  "locale": "en-US",
+  "slug": "how-does-air-sealing-affect-condensation-on-windows",
+  "translation_of": "whb-zh-how-does-air-sealing-affect-condensation-on-windows",
+  "topic_id": "condensation",
+  "seo_title": "Does Air Sealing Reduce Window Condensation? Air Tightness, Ventilation, and Indoor Humidity",
+  "meta_description": "Air sealing can reduce uncontrolled drafts and the movement of humid air, but it may also allow indoor moisture to accumulate if ventilation is inadequate. Window condensation still depends on surface temperature, dew point, and ventilation management.",
+  "h1": "How Does Air Sealing Affect Window Condensation?",
+  "dek": "The effect of air sealing on window condensation is not one-directional. It can reduce unintended drafts around window frames and limit the entry of humid air into some cold areas. However, a tighter home may accumulate more indoor moisture if exhaust ventilation or planned air exchange is inadequate, making it easier for glass to fall below the dew point.",
+  "answer_first": "The effective approach is not simply to seal every gap, but to manage uncontrolled air leakage separately from planned ventilation. The direct condition for window condensation remains the comparison between the indoor-air dew point and the glass surface temperature.",
+  "claim_ids": [
+    "C04-01",
+    "C04-02",
+    "C04-03",
+    "C04-04"
+  ],
+  "source_ids": [
+    "DOE_VENT",
+    "EPA_MOISTURE",
+    "ENERGYSTAR",
+    "ASHRAE16"
+  ],
+  "claims": [
+    {
+      "claim_id": "C04-01",
+      "text": "Uncontrolled airflow can carry humid air to colder building surfaces and cause condensation. Appropriate air sealing can reduce these unintended air paths.",
+      "source_ids": [
+        "DOE_VENT",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited sources explain that humid air may condense when it contacts a cold surface, and that controlled ventilation may be needed after air sealing to prevent pollutants and moisture from accumulating. They also explain that ventilation-based moisture removal depends on comparing indoor and outdoor dew points, and that exhausting humid air from showers or cooking can reduce the indoor moisture load.",
+      "limitations": "The cited material includes U.S. residential ventilation guidance. Equipment configuration, applicable codes, and ventilation rates must be evaluated for the local building and requirements. The documents cover several building uses; an individual home's ventilation strategy must also account for climate, air conditioning, and pressure balance. This claim applies to the conditions described by the sources and is not a guarantee for every home or site."
+    },
+    {
+      "claim_id": "C04-02",
+      "text": "Condensation occurs when the interior window-surface temperature falls below the indoor-air dew point. Insulation between the window frame and rough opening, as well as the quality of installation around the window, can affect local surface conditions.",
+      "source_ids": [
+        "ENERGYSTAR",
+        "ASHRAE16"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited sources explain that condensation forms when the interior window surface falls below the indoor dew point. They also recommend appropriate insulation between the frame and rough opening and window coverings that allow air to flow over the glass. The sources further describe local cold spots around windows and support assessing condensation by comparing surface temperature with dew point.",
+      "limitations": "The guidance focuses on U.S. product selection and installation and does not replace local construction requirements or an on-site inspection. The material does not measure the actual amount of condensation before and after air-sealing work in local homes. This claim applies to the conditions described by the sources and is not a guarantee for every home or site."
+    },
+    {
+      "claim_id": "C04-03",
+      "text": "A well-sealed home may accumulate indoor moisture and pollutants if it lacks adequate ventilation. Air-sealing improvements therefore often need to be paired with controlled ventilation.",
+      "source_ids": [
+        "DOE_VENT"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited source explains that humid air may condense when it contacts a cold surface and that controlled ventilation may be needed after air sealing to prevent pollutants and moisture from accumulating.",
+      "limitations": "The source is U.S. residential ventilation guidance. Equipment configuration, applicable codes, and ventilation rates must be evaluated for the local building and requirements. This claim applies to the conditions described by the source and is not a guarantee for every home or site."
+    },
+    {
+      "claim_id": "C04-04",
+      "text": "Whether ventilation reduces indoor moisture depends on whether the outdoor-air dew point is lower than the indoor-air dew point. However, exhausting highly humid air from bathrooms or cooking areas can still reduce the indoor moisture load.",
+      "source_ids": [
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited source explains that ventilation-based moisture removal depends on comparing outdoor and indoor dew points, and that exhausting humid air produced by showers or cooking can reduce the indoor moisture load.",
+      "limitations": "The document covers several building uses. An individual home's ventilation strategy must also consider climate, air conditioning, and pressure balance. This claim applies to the conditions described by the source and is not a guarantee for every home or site."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE_VENT",
+      "title": "Consumer Guide to Home Ventilation",
+      "publisher": "美國能源部（U.S. Department of Energy）",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeVentilation_081021.pdf#page=2",
+      "supports": "Explains that humid air may condense when it contacts a cold surface and notes that controlled ventilation may be needed after air sealing to prevent pollutants and moisture from accumulating.",
+      "limitations": "This is U.S. residential ventilation guidance. Equipment configuration, applicable codes, and ventilation rates must be evaluated for the local building and requirements.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "美國環境保護署（U.S. EPA）",
+      "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+      "supports": "Explains that ventilation removes moisture when outdoor-air dew point conditions are favorable, and that exhausting highly humid air from showers or cooking can reduce the indoor moisture load.",
+      "limitations": "The document covers several building uses. An individual home's ventilation strategy must also consider climate, air conditioning, and pressure balance.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "ENERGYSTAR",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR（美國環境保護署與能源部共同推動的能源效率計畫）",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "Explains that condensation occurs when the interior window surface falls below the indoor dew point. It also recommends appropriate insulation between the window frame and rough opening and window coverings that allow air to flow over the glass.",
+      "limitations": "The guide focuses on U.S. product selection and installation and does not replace local construction requirements or an on-site inspection.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "Explains local cold spots around windows and surface-condensation conditions, supporting the principle that condensation depends on surface temperature and dew point.",
+      "limitations": "The material does not evaluate the actual amount of condensation before and after air-sealing improvements in local homes.",
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-air-sealing-changes",
+      "text": "What Does Air Sealing Change?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Air sealing primarily reduces uncontrolled airflow through gaps around window frames, wall joints, service penetrations, and other openings. This can reduce drafts, limit the chance that humid air will be carried into certain parts of the building assembly, and make indoor heating and cooling easier to control. However, air sealing does not automatically reduce the water vapor generated inside the home."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "EPA_MOISTURE"
+      ],
+      "text": "This section is based on Consumer Guide to Home Ventilation and Moisture Control Guidance for Building Design, Construction and Maintenance. The cited materials explain that humid air may condense on cold surfaces, that controlled ventilation may be needed after air sealing, and that ventilation-based moisture removal depends on indoor and outdoor dew-point conditions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-window-condensation-may-remain",
+      "text": "Why Can Window Condensation Remain After Air-Sealing Improvements?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The direct condition for window condensation is that the interior glass surface is colder than the indoor-air dew point. If the glass has limited insulating performance, the frame contains thermal bridges, or indoor moisture levels are high, condensation may still occur even after nearby air leakage has been reduced. ENERGY STAR also notes that the space between the frame and rough opening should be properly insulated and that window coverings should allow some airflow over the glass."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ENERGYSTAR",
+        "ASHRAE16"
+      ],
+      "text": "This section is based on Residential Windows, Doors, & Skylights and the 2016 ASHRAE Handbook—HVAC Systems and Equipment, Chapter 22, Humidifiers. The cited materials explain the dew-point condition for window condensation, frame-to-opening insulation, airflow across window surfaces, and local cold spots."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tightness-and-ventilation",
+      "text": "Ventilation Management Becomes More Important After Air Sealing"
+    },
+    {
+      "type": "paragraph",
+      "text": "When a home becomes more airtight, some moisture that previously escaped through gaps may remain indoors. The U.S. Department of Energy's residential ventilation guide notes that controlled ventilation may be needed after air sealing to prevent moisture and indoor pollutants from accumulating. In other words, uncontrolled air leakage should be reduced, but air sealing should not be mistaken for eliminating the need for ventilation."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT"
+      ],
+      "text": "This section is based on Consumer Guide to Home Ventilation. The cited material explains that controlled ventilation may be needed after air sealing to prevent pollutants and moisture from accumulating."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is also important to remember that opening windows does not dehumidify under every weather condition. The EPA's moisture-control guidance explains that ventilation alone reduces indoor moisture only when the dew point of incoming outdoor air is lower than the indoor-air dew point. During hot, humid periods, outdoor air may instead add to the indoor moisture load. Directly exhausting humid air from bathrooms and kitchens can still reduce the amount of moisture spreading through the home."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOISTURE"
+      ],
+      "text": "This section is based on Moisture Control Guidance for Building Design, Construction and Maintenance. The cited material explains that ventilation-based moisture removal depends on indoor and outdoor dew points and that exhausting humid air from showers or cooking can reduce the indoor moisture load."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "balanced-approach",
+      "text": "A More Complete Approach"
+    },
+    {
+      "type": "list",
+      "items": [
+        "First, repair uncontrolled air leaks around window frames, wall joints, and other openings, and confirm that the area around the frame has suitable insulation.",
+        "Use exhaust equipment that vents outdoors during showers, cooking, and indoor clothes drying.",
+        "Decide whether window ventilation is appropriate based on indoor and outdoor dew points, air-conditioning operation, and the season.",
+        "If condensation remains on the glass, measure indoor temperature and humidity as well as glass surface temperature to determine whether the main issue is high indoor moisture, cold glass, or a combination of both."
+      ],
+      "style": "ordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "EPA_MOISTURE",
+        "ENERGYSTAR"
+      ],
+      "text": "This section is based on Consumer Guide to Home Ventilation, Moisture Control Guidance for Building Design, Construction and Maintenance, and Residential Windows, Doors, & Skylights. The cited materials support the roles of controlled ventilation after air sealing, indoor and outdoor dew points, exhaust of humid air, and window-surface condensation conditions."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Air Sealing and Ventilation Are Not Opposing Goals",
+      "text": "A sound residential approach is to control unintended air leakage and then provide manageable air exchange through suitable exhaust or mechanical ventilation. Ventilation rates and equipment specifications should be evaluated for the building, climate, and local requirements."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT"
+      ],
+      "text": "This section is based on Consumer Guide to Home Ventilation. The cited material explains that controlled ventilation may be needed after air sealing to prevent pollutants and moisture from accumulating."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "Key Takeaway"
+    },
+    {
+      "type": "paragraph",
+      "text": "Air sealing controls the paths through which air moves, but it does not replace moisture management. Reducing window condensation requires attention to indoor moisture sources, controlled ventilation, insulation around the window frame, and the temperature of the interior glass surface."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "DOE_VENT",
+        "ENERGYSTAR",
+        "EPA_MOISTURE"
+      ],
+      "text": "This summary is based on Consumer Guide to Home Ventilation, Residential Windows, Doors, & Skylights, and Moisture Control Guidance for Building Design, Construction and Maintenance. The cited materials support the roles of controlled ventilation, window-surface temperature and dew point, and moisture removal through ventilation."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "why-can-a-cold-wall-in-a-corner-show-mold",
+    "what-is-the-relationship-between-relative-humidity-and-condensation-risk"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

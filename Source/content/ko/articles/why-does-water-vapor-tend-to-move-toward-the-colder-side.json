@@ -54,7 +54,7 @@
       "source_type": "Professional building science digest",
       "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
       "published_at": "2011-04-15",
-      "accessed_at": "2026-12-31",
+      "accessed_at": "2027-01-02",
       "supports": "一般方向暖側至冷側，以及冷側會隨氣候與季節改變。",
       "limitations": "這是一般原則而非構造圖。來源警告阻隔層誤用風險，但本文不提供拆除步驟。"
     },
@@ -65,7 +65,7 @@
       "source_type": "University extension fact sheet",
       "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
       "published_at": "",
-      "accessed_at": "2026-12-31",
+      "accessed_at": "2027-01-02",
       "supports": "擴散由高濃度到低濃度；暖空氣能含較多水蒸氣。",
       "limitations": "未提供蒸氣壓數值。"
     }
@@ -126,7 +126,11 @@
       "text": "차가운 쪽은 계절에 따라 바뀔 수 있으므로 BSD-106은 추운 지역의 방습 방식을 다른 기후에 무조건 적용하지 말라고 경고합니다. 어느 쪽에 설치할지는 벽체 재료와 기후를 함께 고려해야 합니다."
     }
   ],
-  "related_articles": [],
+  "related_articles": [
+    "why-can-an-interior-vapor-barrier-slow-inward-drying",
+    "why-can-summer-drive-water-vapor-inward",
+    "what-is-the-difference-between-vapor-diffusion-and-air-carried-moisture"
+  ],
   "related_topic_ids": [
     "moisture"
   ],

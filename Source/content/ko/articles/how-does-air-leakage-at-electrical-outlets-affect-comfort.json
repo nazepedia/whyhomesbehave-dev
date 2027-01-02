@@ -1,0 +1,228 @@
+{
+  "slug": "how-does-air-leakage-at-electrical-outlets-affect-comfort",
+  "topic_id": "heat-airflow",
+  "seo_title": "콘센트 주변의 공기 누출은 실내 쾌적성에 어떤 영향을 줄까요?｜주택 현상 연구실",
+  "meta_description": "외벽 콘센트와 스위치 박스의 틈은 벽체 내부나 외기와 연결되는 공기 경로가 될 수 있습니다. 찬바람, 열 손실과 습기에 미치는 영향을 설명합니다.",
+  "h1": "콘센트 주변의 공기 누출은 쾌적성에 어떤 영향을 줄까요?",
+  "dek": "콘센트 자체가 공기를 만들어 내는 것은 아닙니다. 외벽 내부의 틈이나 배선 관통부와 연결되어 있으면 공기가 실내로 이동하는 경로가 될 수 있습니다.",
+  "answer_first": "외벽에 설치된 콘센트나 스위치 박스 주변에 틈이 있으면 벽체 공간이나 외부의 공기가 실내로 들어올 수 있습니다. 겨울에는 찬바람과 열 손실을 일으키고 습한 공기가 벽체 내부로 이동할 수도 있습니다. 다만 모든 콘센트에서 공기가 새는 것은 아니며 원인은 벽체 구성과 기밀층의 연속성에 달려 있습니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "콘센트와 스위치 박스 주변의 틈은 벽체 내부나 외부와 실내를 연결하는 공기 누출 경로가 될 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "DOE의 주택 기밀 안내서는 외벽 전기 박스와 배선 관통부를 공기 누출 점검 위치로 다룹니다.",
+      "limitations": "모든 콘센트에서 누기가 발생하는 것은 아니며 현장 확인 없이 원인을 특정할 수 없습니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "공기 누출은 외풍과 열 손실을 일으키고 공기와 함께 수증기를 이동시킬 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "건축 과학 자료는 압력 차에 따른 누기가 열과 수증기를 운반한다고 설명합니다.",
+      "limitations": "특정 주택의 누기량이나 열 손실량을 측정하지 않았습니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "전기 박스 주변의 기밀 처리는 전기 안전과 방화 조건에 맞는 자재로 수행해야 합니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "전기 시공 및 건물 외피 시공 자료는 전기 박스 주변 처리에 안전 조건과 적합한 자재가 필요하다고 설명합니다.",
+      "limitations": "이 글은 DIY 전기 작업이나 방화 구획 시공 방법을 지정하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Electrical Wiring and Air Sealing",
+      "publisher": "美國能源部 Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/electrial-wiring-and-air-sealing",
+      "source_type": "官方技術資料",
+      "supports": "전기 박스, 벽체 내부 배선과 외벽 관통부가 공기 누출 경로가 될 수 있다는 점.",
+      "limitations": "일반적인 기밀 개선 안내이며 개별 박스의 상태를 진단하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "美國能源部 Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "source_type": "官方技術資料",
+      "supports": "공기 누출이 열과 수증기를 운반하는 방식.",
+      "limitations": "안전한 전기 시공 절차나 지역별 규정을 대체하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Getting Started: Seal and Insulate DIY Guide",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/getting-started",
+      "source_type": "官方技術資料",
+      "supports": "공기 누출이 열과 수증기를 운반하는 방식.",
+      "limitations": "안전한 전기 시공 절차나 지역별 규정을 대체하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "외벽의 콘센트와 스위치는 벽체 내부 배선이 지나가는 개구부에 설치됩니다. 박스와 벽 마감 사이, 배선 관통부 또는 벽체 내부 기밀층에 틈이 있으면 벽체 속 공기나 외기가 실내로 이동할 수 있습니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "외벽 전기 박스와 배선 관통부는 기밀 조사에서 확인하는 위치 중 하나입니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "comfort-effects",
+      "text": "콘센트 주변에 공기 통로가 생기는 이유"
+    },
+    {
+      "type": "paragraph",
+      "text": "겨울에는 찬 공기가 들어와 바닥이나 벽 주변에서 외풍을 느끼거나 난방한 공기가 밖으로 빠져나갈 수 있습니다. 공기가 벽체 내부에서 흐르면 습기를 포함한 공기도 함께 이동할 수 있습니다. 다만 콘센트 근처에서 찬바람이 느껴져도 원인이 반드시 박스 자체인 것은 아닙니다.",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "공기 누출은 열뿐 아니라 수증기도 운반할 수 있습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "indoor-air-quality",
+      "text": "외풍과 습기에 미치는 영향"
+    },
+    {
+      "type": "paragraph",
+      "text": "전기 박스 주변을 기밀 처리할 때는 전기 설비의 안전, 발열과 필요한 방화 성능을 고려해야 합니다. 일반 실란트나 단열재를 무조건 채우지 말고 용도에 맞는 자재와 시공 방법을 사용하세요.",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S02"
+      ],
+      "text": "전기 설비 주변 작업은 전기 안전과 방화 요건을 충족해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "safe-sealing",
+      "text": "안전을 우선한 처리"
+    },
+    {
+      "type": "paragraph",
+      "text": "콘센트 주변의 공기 누출은 벽체 기밀층이 끊기는 한 가지 가능성입니다. 찬바람이나 습기의 원인을 판단하려면 벽체 전체의 기밀 경로를 확인해야 합니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "이 문단에서 확인할 수 있는 정보는 기재된 출처에 근거합니다. 실제 결과는 건물 구조, 기후와 설비 조건에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-to-check",
+      "text": "핵심 정리"
+    },
+    {
+      "type": "list",
+      "items": [
+        "외벽, 차고와 맞닿은 벽, 바닥 밑 공간 위쪽 또는 비공조 공간과 맞닿은 경계에 있는 콘센트.",
+        "커버 주변에서 지속적인 기류가 느껴지거나 특정 풍향 또는 배기 설비 작동 시 뚜렷한 찬바람이 생기는 위치.",
+        "같은 벽면의 여러 전기 박스, 배관 관통부 또는 벽 상부 접합부에서 동시에 공기 누출 징후가 나타나는 구역."
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "위 항목은 기밀 원리에 따라 정리한 점검 방향이며 모든 외벽 콘센트에서 공기가 샌다는 뜻은 아닙니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "콘센트 주변 작업에는 감전과 화재 위험이 있습니다. 적합한 자재와 공법을 확인하고 필요하면 자격을 갖춘 전문가에게 맡기세요.",
+      "title": "전기 설비 내부에 자재를 억지로 채우지 마세요",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "이 문단에서 확인할 수 있는 정보는 기재된 출처에 근거합니다. 실제 결과는 건물 구조, 기후와 설비 조건에 따라 달라집니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-leaky-duct-in-a-crawl-space-pull-in-moist-air",
+    "why-can-a-concrete-slab-on-grade-feel-cold-in-winter"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-010",
+  "translation_of": "WHB-ZHTW-009-010",
+  "locale": "ko"
+}

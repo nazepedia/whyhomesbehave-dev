@@ -1,0 +1,279 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Does Indoor Humidity Rise During Winter? | Why Homes Behave",
+  "meta_description": "Heated winter air usually has lower relative humidity, yet indoor humidity can rise. Learn how household moisture, ventilation, and cold surfaces interact.",
+  "h1": "Why Does Indoor Humidity Rise During Winter?",
+  "dek": "Winter does not automatically make a home humid or dry. Cold outdoor air usually has little water vapor, but closed windows, indoor moisture sources, and cold building surfaces can still create high readings and condensation.",
+  "answer_first": "Indoor humidity can rise in winter when showers, cooking, breathing, laundry, or leaks add water faster than the home removes it. At the same time, cold windows and wall areas can reach the dew point. Heating outdoor air tends to lower its relative humidity, so the result depends on both moisture added indoors and how air is exchanged.",
+  "claim_ids": [
+    "WINTER-01",
+    "WINTER-02",
+    "WINTER-03",
+    "WINTER-04",
+    "WINTER-05",
+    "WINTER-06"
+  ],
+  "source_ids": [
+    "WINTER-UMN-MOISTURE",
+    "WINTER-CCI-RH",
+    "WINTER-EPA-MOISTURE",
+    "WINTER-ASHRAE-RESIDENTIAL"
+  ],
+  "claims": [
+    {
+      "claim_id": "WINTER-01",
+      "text": "Cold outdoor air often contains less water vapor than indoor air, even when its outdoor relative humidity is high.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WINTER-CCI-RH"
+      ],
+      "supports": "The Canadian Conservation Institute explains that cold air has a low moisture capacity and shows how heating it changes relative humidity.",
+      "limitations": "The exact moisture content depends on outdoor temperature and vapor pressure; outdoor RH alone is not enough to compare moisture amounts."
+    },
+    {
+      "claim_id": "WINTER-02",
+      "text": "When cold outdoor air enters and is heated indoors without adding water, its relative humidity usually falls.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WINTER-CCI-RH"
+      ],
+      "supports": "The Canadian Conservation Institute describes the drop in relative humidity when cold air is heated.",
+      "limitations": "This describes the air parcel before moisture is added by occupants, humidifiers, or building materials."
+    },
+    {
+      "claim_id": "WINTER-03",
+      "text": "Indoor humidity can nevertheless rise when daily moisture sources continue while windows and outdoor-air ventilation are reduced.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "WINTER-UMN-MOISTURE",
+        "WINTER-EPA-MOISTURE"
+      ],
+      "supports": "University of Minnesota Extension lists bathing, cooking, dishwashing, breathing, and other sources; EPA guidance discusses moisture removal and ventilation.",
+      "limitations": "The result depends on moisture production, ventilation rate, air leakage, and the building. Closed windows alone do not prove why a particular home is humid."
+    },
+    {
+      "claim_id": "WINTER-04",
+      "text": "A room can show condensation even when its average relative humidity seems moderate, because a cold window or wall surface may be below the indoor dew point.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WINTER-CCI-RH",
+        "WINTER-EPA-MOISTURE"
+      ],
+      "supports": "The Canadian Conservation Institute explains condensation when warm humid air encounters cool surfaces, and EPA guidance addresses condensation control in buildings.",
+      "limitations": "A surface-temperature and dew-point comparison is needed to assess the specific risk; a room humidity meter alone cannot identify every cold spot."
+    },
+    {
+      "claim_id": "WINTER-05",
+      "text": "Heating changes relative humidity but does not itself remove water vapor from the room.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "WINTER-CCI-RH",
+        "WINTER-ASHRAE-RESIDENTIAL"
+      ],
+      "supports": "The psychrometric explanation from the Canadian Conservation Institute distinguishes heating air from adding or removing moisture; ASHRAE discusses humidification and dehumidification as separate functions.",
+      "limitations": "This assumes no condensation, leakage, ventilation, or moisture exchange occurs during the temperature change."
+    },
+    {
+      "claim_id": "WINTER-06",
+      "text": "Adding moisture with a humidifier can increase condensation risk on the coldest surfaces if the indoor humidity is raised too far.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "WINTER-ASHRAE-RESIDENTIAL",
+        "WINTER-EPA-MOISTURE"
+      ],
+      "supports": "ASHRAE warns that over-humidification can cause condensate on cold surfaces, while EPA guidance emphasizes controlling moisture in building assemblies.",
+      "limitations": "The safe operating range depends on outdoor temperature, window performance, enclosure design, and the coldest surface temperature."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "WINTER-UMN-MOISTURE",
+      "title": "Controlling moisture problems in your home",
+      "publisher": "University of Minnesota Extension",
+      "source_type": "University extension guidance",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/controlling-moisture-problems-in-your-home",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "Lists common indoor moisture sources, winter condensation symptoms, and steps to identify and reduce moisture.",
+      "limitations": "This is practical guidance from a cold-climate U.S. extension program. Recommendations and comfort targets should not be treated as universal code requirements for every climate or building."
+    },
+    {
+      "source_id": "WINTER-CCI-RH",
+      "title": "Incorrect relative humidity",
+      "publisher": "Canadian Conservation Institute",
+      "source_type": "Government technical guidance",
+      "url": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity.html",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "Explains how heating cold outdoor air lowers relative humidity, and how cooling warm humid air raises relative humidity; it also describes condensation at cold surfaces.",
+      "limitations": "The page is written for preservation of museum collections and materials, not as a household humidity standard. Its psychrometric explanation is general, but its numerical collection targets should not be applied to homes."
+    },
+    {
+      "source_id": "WINTER-EPA-MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government technical guidance",
+      "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100HF07.TXT",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "Describes moisture sources, ventilation, air movement, and the need to control liquid water and condensation in buildings.",
+      "limitations": "This is a broad building-design and maintenance guide. It is not a diagnostic report for a specific house, and its examples should be interpreted in their stated climate and construction context."
+    },
+    {
+      "source_id": "WINTER-ASHRAE-RESIDENTIAL",
+      "title": "Chapter 1: Residential Space Conditioning",
+      "publisher": "ASHRAE",
+      "source_type": "Engineering handbook chapter",
+      "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch01/a23_ch01_si.aspx",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "Discusses ventilation and humidity in residential systems, including how outdoor air can add moisture loads in hot-humid conditions and how over-humidification can cause condensation on cold surfaces.",
+      "limitations": "The chapter covers multiple residential HVAC designs and is not a simple rule for setting one winter humidity percentage in all homes."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "People often expect winter to make a home dry. Cold outdoor air usually carries relatively little water vapor, and heating that air lowers its relative humidity. Yet winter is also a season when many homes develop window condensation, damp corners, or musty closets. The apparent contradiction becomes easier to understand when moisture sources, air exchange, and surface temperature are considered separately."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-air-and-relative-humidity",
+      "text": "Cold air and relative humidity are not the same thing"
+    },
+    {
+      "type": "paragraph",
+      "text": "Relative humidity compares the water vapor in air with the amount that air could hold at its current temperature. Cold air has a lower saturation capacity than warm air. So outdoor air can report a high relative-humidity percentage while still containing less water vapor than warm indoor air. When that cold air enters a heated home, its relative humidity falls unless moisture is added."
+    },
+    {
+      "type": "source_note",
+      "text": "The Canadian Conservation Institute explains that heating cold air lowers relative humidity, while cooling humid air raises it.",
+      "source_ids": [
+        "WINTER-CCI-RH"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-homes-can-still-get-humid",
+      "text": "Why a closed home can still become humid"
+    },
+    {
+      "type": "paragraph",
+      "text": "The outdoor air is only one part of the balance. People breathe and perspire. Showers, cooking, dishwashing, indoor clothes drying, plants, and unvented appliances add moisture. A plumbing leak or damp crawlspace can add more. If windows remain closed and exhaust fans are weak or rarely used, those sources may add water faster than the home removes it. The result can be rising indoor humidity even during a cold spell."
+    },
+    {
+      "type": "source_note",
+      "text": "University of Minnesota Extension lists common household moisture sources; EPA guidance explains moisture control and removal in buildings.",
+      "source_ids": [
+        "WINTER-UMN-MOISTURE",
+        "WINTER-EPA-MOISTURE"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "How winter air changes as it enters a home",
+      "headers": [
+        "Stage",
+        "What changes",
+        "What does not automatically happen"
+      ],
+      "rows": [
+        [
+          "Cold outdoor air",
+          "Often has a low water-vapor content, even at a high outdoor RH.",
+          "High outdoor RH does not mean it contains more water than indoor air."
+        ],
+        [
+          "Air is heated indoors",
+          "Relative humidity falls if no moisture is added.",
+          "Heating alone does not remove the water already present."
+        ],
+        [
+          "Household activities add moisture",
+          "Indoor vapor content and dew point can rise.",
+          "A lower RH reading is not guaranteed just because the room is warm."
+        ],
+        [
+          "Moist air touches a cold surface",
+          "The surface may fall below dew point and collect condensation.",
+          "A room-average RH reading does not describe every surface."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-surfaces-and-condensation",
+      "text": "Cold surfaces can become wet before the whole room feels damp"
+    },
+    {
+      "type": "paragraph",
+      "text": "Windows, exterior corners, metal frames, and areas behind furniture may be much colder than the center of the room. When indoor air reaches one of these surfaces, the air next to the surface cools. If the surface is below the air dew point, water can form there. This is why a person may see droplets on glass while a hygrometer in the middle of the room shows a seemingly ordinary value."
+    },
+    {
+      "type": "source_note",
+      "text": "The Canadian Conservation Institute describes condensation when warm humid air contacts a cool surface; EPA guidance treats condensation as a building-moisture concern.",
+      "source_ids": [
+        "WINTER-CCI-RH",
+        "WINTER-EPA-MOISTURE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ventilation-and-humidifiers",
+      "text": "Ventilation and humidifiers can move the balance in either direction"
+    },
+    {
+      "type": "paragraph",
+      "text": "Winter ventilation can remove indoor moisture when the replacement outdoor air is drier in absolute terms. But the amount of ventilation must be appropriate for the home and local conditions. At the other extreme, a humidifier adds vapor; if it raises indoor humidity beyond what cold windows and walls can tolerate, condensation may increase. The correct approach is not to chase one universal RH number but to consider outdoor temperature, window performance, moisture sources, and observed condensation."
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE describes the moisture effects of ventilation and over-humidification; University of Minnesota Extension emphasizes source control and appropriate ventilation.",
+      "source_ids": [
+        "WINTER-ASHRAE-RESIDENTIAL",
+        "WINTER-UMN-MOISTURE"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-simple-winter-check",
+      "text": "A practical way to investigate winter humidity"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Record indoor temperature and RH in the same place at similar times for several days.",
+        "Note showers, cooking, clothes drying, humidifier use, and exhaust-fan operation.",
+        "Check whether condensation is limited to one cold window or appears on several surfaces.",
+        "Compare readings before and after short periods of ventilation, while considering outdoor temperature and moisture conditions.",
+        "Look for plumbing leaks or persistent dampness rather than treating every wet surface as an air-humidity problem."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do not use a museum humidity target as a household rule",
+      "text": "Some technical sources explain relative humidity using museum collections or specialized buildings. Those explanations can teach the physics, but their target percentages are not automatically appropriate for an occupied home."
+    }
+  ],
+  "related_articles": [
+    "why-is-my-house-so-humid",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "MOISTURE-WINTER-RH",
+  "locale": "en-US",
+  "slug": "why-does-indoor-humidity-rise-during-winter",
+  "translation_of": "MOISTURE-WINTER-RH",
+  "topic_id": "moisture"
+}

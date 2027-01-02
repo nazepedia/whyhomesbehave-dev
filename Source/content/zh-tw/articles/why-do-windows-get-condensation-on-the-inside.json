@@ -1,0 +1,314 @@
+{
+  "robots": "inherit",
+  "seo_title": "窗戶內側為什麼會結露？露點、玻璃溫度與窗框影響｜住宅現象研究室",
+  "meta_description": "了解窗戶室內側結露的露點條件，以及玻璃下緣、窗框、窗簾與室內水氣如何影響結露；並釐清通風實驗能與不能證明的事。",
+  "h1": "窗戶內側為什麼會結露？",
+  "dek": "當玻璃或窗框比附近室內空氣的露點更冷時，室內側就可能出現水珠。窗戶構造、遮蔽物及室內水氣都會影響這個溫度比較。",
+  "answer_first": "當朝向室內的玻璃或窗框，低於貼近它的室內空氣露點時，水分就可能在窗戶內側凝結。室內水氣提供了水蒸氣，而較冷的玻璃、窗框邊緣、熱橋，以及有時拉上的窗簾，則形成容易結露的冷表面。窗戶出現水珠，本身並不能證明有漏水或窗戶已經失效。",
+  "claim_ids": [
+    "WCOND-01",
+    "WCOND-02",
+    "WCOND-03",
+    "WCOND-04",
+    "WCOND-05",
+    "WCOND-06"
+  ],
+  "source_ids": [
+    "ASHRAE-FENESTRATION-2025",
+    "ASHRAE-MOISTURE-CONTROL-2025",
+    "DOE-FLEXIBLE-RESIDENTIAL-2013",
+    "UMN-MOISTURE-CONTROL"
+  ],
+  "claims": [
+    {
+      "claim_id": "WCOND-01",
+      "text": "當窗戶朝向室內的一面，比緊貼玻璃的室內空氣露點更冷時，水氣便可能在該表面凝結。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ASHRAE-FENESTRATION-2025"
+      ],
+      "supports": "ASHRAE 指出，當窗戶等開口部位的表面溫度低於室內空氣露點時，水蒸氣會在表面凝結。這是本文使用的物理門檻。",
+      "limitations": "露點與表面溫度會隨位置和時間改變。房間中央的濕度讀數，不能代表玻璃表面溫度，也不能完整描述緊貼玻璃的薄層空氣。"
+    },
+    {
+      "claim_id": "WCOND-02",
+      "text": "單層玻璃、沒有斷熱構造的鋁框，以及玻璃周邊的邊部密封區，都可能形成較冷的窗戶部位，增加結露機會。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ASHRAE-FENESTRATION-2025"
+      ],
+      "supports": "ASHRAE 將這些窗戶構造列為常見結露位置或熱橋。",
+      "limitations": "這些是增加表面低溫機率的機制，不是對個別窗戶的診斷。窗戶幾何、安裝方式、天氣、室內條件及表面氣流也會影響結果。"
+    },
+    {
+      "claim_id": "WCOND-03",
+      "text": "室內百葉窗、捲簾及窗簾可能增加室內空氣與玻璃之間的熱阻，使窗面溫度下降，因而增加結露機會。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ASHRAE-FENESTRATION-2025"
+      ],
+      "supports": "ASHRAE 說明，室內側的窗戶附屬物會增加熱阻並降低窗戶表面溫度。",
+      "limitations": "實際影響取決於遮蔽物形式、間距、窗型、室內條件及氣流；不能據此認定所有窗簾或百葉窗都會造成結露。"
+    },
+    {
+      "claim_id": "WCOND-04",
+      "text": "窗戶外側的結露可能與室內側不同：夜間長波輻射冷卻可能使朝向室外的表面降至周圍室外空氣的露點。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ASHRAE-MOISTURE-CONTROL-2025"
+      ],
+      "supports": "ASHRAE 說明，當長波輻射使室外表面冷卻至周圍空氣露點時，外側表面可能結露。",
+      "limitations": "本文主要討論室內側結露。外側結露會受表面暴露狀況、天空條件、天氣與構造特性影響，不能只用室內濕度解釋。"
+    },
+    {
+      "claim_id": "WCOND-05",
+      "text": "洗澡、煮食、洗碗與呼吸等日常活動會增加室內水氣；植物、加濕器、管線漏水與潮濕土壤也可能是住宅水氣來源。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "UMN-MOISTURE-CONTROL"
+      ],
+      "supports": "明尼蘇達大學推廣教育列出這些日常活動及其他住宅水氣來源。",
+      "limitations": "清單只列出可能來源，不能判定各來源的相對貢獻，也不能判定某一住宅的實際成因。"
+    },
+    {
+      "claim_id": "WCOND-06",
+      "text": "一項佛羅里達住宅研究設施實驗中，緊密氣密測試住宅在機械通風停止期間觀察到窗戶結露，而供氣通風風扇運轉期間則未觀察到結露。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-FLEXIBLE-RESIDENTIAL-2013"
+      ],
+      "supports": "該報告記錄了第二個冬季實驗中交替進行的通風時段，以及相對應的窗戶結露觀察。",
+      "limitations": "此結果僅適用於該測試設施、單層玻璃窗、室內水氣負荷、天氣及通風配置，不能推廣成所有住宅都適用的通風處方。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ASHRAE-FENESTRATION-2025",
+      "title": "2025 ASHRAE Handbook—Fundamentals, Chapter 15: Fenestration",
+      "publisher": "ASHRAE",
+      "source_type": "Technical handbook chapter",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch15/F25_Ch15_ip.aspx",
+      "published_at": "",
+      "accessed_at": "2026-12-19",
+      "supports": "窗戶室內側的結露門檻與室內空氣露點之間的關係；單層玻璃、非斷熱鋁框及玻璃邊部密封區較低的表面溫度；以及室內百葉、遮陽簾與窗簾對窗戶表面溫度的影響。",
+      "limitations": "這是一般技術指引，並非對特定窗戶所做的測量。手冊說明相關機制與抗結露評估方法，但無法判定某個特定地址發生結露的原因。"
+    },
+    {
+      "source_id": "ASHRAE-MOISTURE-CONTROL-2025",
+      "title": "2025 ASHRAE Handbook—Fundamentals, Chapter 25: Heat, Air, and Moisture Control in Building Assemblies—Fundamentals",
+      "publisher": "ASHRAE",
+      "source_type": "Technical handbook chapter",
+      "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch25/F25_Ch25_ip.aspx",
+      "published_at": "",
+      "accessed_at": "2026-12-19",
+      "supports": "表面結露的一般形成條件，以及當輻射冷卻使室外表面溫度降至周圍室外空氣的露點時，該表面也可能出現水氣凝結的情況。",
+      "limitations": "本章廣泛討論建築構造組件，無法據此確認特定複層玻璃單元的性能或狀況，也不能診斷玻璃片之間是否有水氣。"
+    },
+    {
+      "source_id": "DOE-FLEXIBLE-RESIDENTIAL-2013",
+      "title": "Flexible Residential Test Facility: Impact of Infiltration and Ventilation on Measured Heating Season Energy and Moisture Levels",
+      "publisher": "U.S. Department of Energy / National Renewable Energy Laboratory; archival record by Florida Solar Energy Center, University of Central Florida",
+      "source_type": "Government research report (repository record for NREL/SR-5500-60118, 2013)",
+      "url": "https://stars.library.ucf.edu/fsec/197/",
+      "published_at": "",
+      "accessed_at": "2026-12-20",
+      "supports": "佛羅里達太陽能研究中心的機構典藏頁提供 DOE／NREL 研究報告的書目資訊與 PDF 下載。報告描述兩間佛羅里達實驗住宅；第二個冬季中，較氣密住宅以約兩週開啟、約兩週關閉的週期，操作 63 CFM 連續供氣通風。研究在停止通風期間觀察到窗戶結露，在通風期間則未觀察到，並比較室內露點與實測窗面溫度。",
+      "limitations": "這是佛羅里達太陽能研究中心典藏的 DOE／NREL 研究報告，研究條件為模擬佛羅里達中部舊式住宅的受控測試設施、單層玻璃窗及特定室內水氣產生時程。結果不能證明持續通風或開窗適用於所有氣候與住宅；頁面提供的是研究報告紀錄，不是個別住宅診斷。"
+    },
+    {
+      "source_id": "UMN-MOISTURE-CONTROL",
+      "title": "Controlling moisture problems in your home",
+      "publisher": "University of Minnesota Extension",
+      "source_type": "University extension guidance",
+      "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/controlling-moisture-problems-in-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-19",
+      "supports": "洗澡、烹飪、洗碗及呼吸等日常活動會增加室內水氣；其他可能來源包括植物、加濕器、管線漏水、未排氣至室外的設備、潮濕的室外空氣及潮濕土壤。",
+      "limitations": "這份指引列出常見水氣來源及一般性的濕氣控制方法，但無法判定個別住宅實際是哪一種來源造成問題。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "窗戶朝向室內的一面出現水珠，通常是兩個條件碰在一起：室內空氣含有水蒸氣，而玻璃或窗框又冷到足以讓水蒸氣凝結。真正值得問的，不只是房間感覺濕不濕，而是那個表面的溫度是否低於貼近它的空氣露點。"
+    },
+    {
+      "type": "source_note",
+      "text": "室內水氣來源不只有看得見的漏水。洗澡、煮食、洗碗與呼吸等日常活動都會增加水蒸氣；植物、加濕器、管線漏水及潮濕土壤也可能提供水分。這些只是可能來源，不能據此判定某一間住宅的實際原因。",
+      "source_ids": [
+        "UMN-MOISTURE-CONTROL"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-dew-point-threshold",
+      "text": "玻璃比室內空氣冷，這才是關鍵"
+    },
+    {
+      "type": "paragraph",
+      "text": "房間內的空氣並不是每個位置都保持同一個溫度。房間中央可能很舒適，但窗戶朝向室內的一面卻冷得多。露點是空氣中既有的水蒸氣達到飽和時的溫度。當室內側玻璃低於附近室內空氣的露點，部分水蒸氣就會在玻璃表面變成液態水。若表面低於冰點，水珠也可能進一步結霜或結冰。"
+    },
+    {
+      "type": "paragraph",
+      "text": "因此，即使房間感覺沒有特別潮濕，窗戶仍然可能出現水珠。房間中央測得的相對濕度，只描述感測器所在位置及其溫度下的空氣狀態；它並沒有告訴我們玻璃有多冷，也無法完整代表緊貼玻璃的薄層空氣。結露門檻必須比較局部空氣露點與局部表面溫度。"
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE 將窗戶結露條件描述為：比較朝向室內的窗面溫度，以及緊貼該窗面的室內空氣露點。",
+      "source_ids": [
+        "ASHRAE-FENESTRATION-2025"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-some-window-areas-are-colder",
+      "text": "為什麼窗戶下緣與窗框可能先出現水珠"
+    },
+    {
+      "type": "paragraph",
+      "text": "窗戶並不是溫度完全一致的平面。單層玻璃在寒冷天氣中通常比較容易散失熱量；沒有斷熱構造的鋁框，則可能把室內側的熱快速傳向室外。玻璃與間隔條或邊部密封區的交界，也可能形成熱橋。ASHRAE 指出，這些位置常見結露，是因為它們朝向室內的表面可能更冷。"
+    },
+    {
+      "type": "paragraph",
+      "text": "中空玻璃的下緣有時也特別冷。ASHRAE 說明，當中空層內側與外側玻璃溫度不同時，腔體內的填充氣體可能形成循環。這種流動方式再加上邊部密封區的導熱，可能使室內側玻璃的下方更冷。因此，水珠的分布可能跟隨表面溫度，而不是沿著漏水路徑出現。"
+    },
+    {
+      "type": "table",
+      "caption": "不同窗戶構造可能如何改變室內側最冷的表面。這些是物理機制，不是對任何特定產品的評級。",
+      "headers": [
+        "窗戶特徵",
+        "可能的熱傳影響",
+        "這個機制不能證明什麼"
+      ],
+      "rows": [
+        [
+          "單層玻璃",
+          "寒冷天氣下，朝向室內的玻璃表面可能相對較冷。",
+          "不能證明窗戶故障；室內露點與室外條件仍然重要。"
+        ],
+        [
+          "沒有斷熱構造的鋁框",
+          "鋁框可能容易將熱傳向較冷的室外側。",
+          "不能據此認定所有鋁框的性能都相同。"
+        ],
+        [
+          "玻璃邊部密封區／間隔條",
+          "熱橋可能使玻璃周邊比中央更冷。",
+          "不能單憑這點判定密封失效，或判定水氣位於玻璃夾層內。"
+        ],
+        [
+          "室內百葉窗、捲簾或窗簾",
+          "增加熱阻後，室內空氣傳給窗戶的熱量可能減少，玻璃表面因而降溫。",
+          "不代表所有窗戶遮蔽物都會造成結露；間距和氣流也會影響結果。"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "window-coverings-and-airflow",
+      "text": "拉上窗簾為什麼可能改變結露情況"
+    },
+    {
+      "type": "paragraph",
+      "text": "百葉窗、捲簾、防蟲紗網及窗簾都會影響室內空氣與玻璃之間的熱交換。它們在室內空氣與窗面之間增加了熱阻，玻璃從房間得到的熱量可能因此減少，表面也就變得更冷，即使室內恆溫器的設定完全沒有改變。當表面溫度接近或低於附近空氣的露點時，結露機會便會增加。"
+    },
+    {
+      "type": "paragraph",
+      "text": "窗戶遮蔽物也可能減少室內空氣流過玻璃的程度，改變遮蔽物與玻璃之間狹小空間的熱交換。這就是為什麼同一扇窗，在窗簾完全拉上與打開時可能出現不同結果。並不是布料憑空製造水，而是它改變了原本就含有水蒸氣的空氣與冷表面之間的熱條件。"
+    },
+    {
+      "type": "source_note",
+      "text": "上述窗戶構造、玻璃邊部溫度，以及室內遮蔽物可能造成的影響，均可在 ASHRAE 的窗戶章節找到技術說明。",
+      "source_ids": [
+        "ASHRAE-FENESTRATION-2025"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "inside-outside-and-between-panes",
+      "text": "先確認水珠究竟出現在窗戶哪一側"
+    },
+    {
+      "type": "paragraph",
+      "text": "「窗戶結露」可能指不同位置，位置會影響判斷。若水珠在室內側，就要比較室內空氣露點與室內側玻璃溫度；若水珠在室外側，則要看室外空氣與室外表面冷卻的情況。夜間表面向晴朗天空散熱，有時會使外側玻璃降至室外空氣的露點。兩種狀況從室內看起來可能相似，但水氣來源並不相同。"
+    },
+    {
+      "type": "source_note",
+      "text": "ASHRAE 另有說明室外表面因輻射冷卻而降至室外空氣露點、進而產生外側結露的情況；這與室內側結露應分開判斷。",
+      "source_ids": [
+        "ASHRAE-MOISTURE-CONTROL-2025"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "若霧氣或水分出現在兩片玻璃之間，則是另一種觀察結果。本文引用的資料說明的是表面結露與窗戶熱傳的一般機制，並沒有提供如何診斷特定中空玻璃腔體的方法。不要只靠這篇一般原理解說，就判定中空玻璃密封失效或認定必須進行某種維修。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-a-controlled-house-study-shows",
+      "text": "通風研究說明：不同條件必須一起看"
+    },
+    {
+      "type": "paragraph",
+      "text": "美國能源部的一份研究報告提供了一個有用、但適用範圍很有限的例子。在佛羅里達住宅研究設施的第二個冬季實驗中，一間氣密程度較高的測試住宅，以兩週為一個時段，交替進行連續機械供氣通風及停止通風。報告觀察到，沒有通風的時段出現窗戶結露；供氣風扇運轉時則沒有觀察到結露。報告也記錄到，在寒冷夜間，該住宅的窗戶溫度可能低於室內露點。"
+    },
+    {
+      "type": "paragraph",
+      "text": "這個結果把三個變數連在一起：室內水氣、通風或空氣交換，以及窗戶表面溫度。但它不能證明所有住宅只要打開窗戶或持續開風扇就能解決問題。該研究針對特定測試設施、單層玻璃窗、設定好的室內水氣量、佛羅里達天氣與特定通風配置；換到其他氣候，室外空氣含水量可能不同，通風對冷暖房的影響也可能不同。"
+    },
+    {
+      "type": "source_note",
+      "text": "佛羅里達測試住宅研究記錄了約兩週開啟、約兩週關閉通風設備的循環，以及相應的窗戶結露觀察。這項結果只適用於該測試住宅及其操作條件。",
+      "source_ids": [
+        "DOE-FLEXIBLE-RESIDENTIAL-2013"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "common-misreadings",
+      "text": "容易忽略部分物理條件的常見說法"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "「房間感覺乾燥，窗戶就不會結露。」即使房間不覺得潮濕，冷表面仍可能低於空氣露點。",
+        "「有水就代表窗戶漏水。」結露是水蒸氣在冷表面變成液態水；雨水滲入與管線漏水則是不同的水分路徑。",
+        "「一定是通風不好。」通風與室內水氣很重要，但窗戶構造、寒冷天氣、表面氣流及窗簾也會改變結果。",
+        "「整片玻璃的溫度都一樣。」窗框、邊部密封區與玻璃下緣，都可能比玻璃中央更冷。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-to-understand-the-pattern",
+      "text": "如何描述結露現象，而不是直接猜測維修方式"
+    },
+    {
+      "type": "paragraph",
+      "text": "比較有用的觀察紀錄包括：水珠出現在室內側、室外側還是玻璃夾層；水珠是否集中在窗框或下緣；當時的室外天氣；窗簾或百葉窗是否拉上；以及當時的室內溫度與相對濕度。如果能測量表面溫度，應該將室內側玻璃溫度與室內露點比較，而不是只看房間中央的濕度數字。"
+    },
+    {
+      "type": "paragraph",
+      "text": "這些觀察能協助區分冷表面結露與其他進水路徑，但不能代替現場檢查。反覆出現的水分可能弄濕窗台、裝修表面及周邊材料。本文解釋的是室內側結露可能發生的物理條件，不會遠端判斷隱蔽損壞、建議更換窗戶，也不會替特定住宅指定通風量。"
+    }
+  ],
+  "related_articles": [
+    "why-is-my-house-so-humid"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "article-window-interior-condensation",
+  "locale": "zh-TW",
+  "slug": "why-do-windows-get-condensation-on-the-inside",
+  "translation_of": "article-window-interior-condensation",
+  "topic_id": "condensation"
+}

@@ -1,0 +1,122 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Attic Baffles Sit Between Insulation and Soffit Vents | Why Homes Behave",
+  "meta_description": "Explains how attic baffles preserve the soffit intake airflow path and keep insulation from getting wet or blocking ventilation at the eaves.",
+  "h1": "Why Do Attic Baffles Sit Between Insulation and Soffit Vents?",
+  "dek": "If loose insulation blocks a soffit intake, outdoor air cannot enter and the material itself may get wet. DOE guidance explains that baffles preserve the airflow path while keeping insulation away from the eaves.",
+  "answer_first": "The Durable Attics guide describes baffles—or rafter vents—as spacers attached between rafters near the floor plate. They allow air and water entering through soffit vents to drain away, and keep batt or loose-fill insulation away from the eaves where it could get wet or dirty.",
+  "claim_ids": [
+    "ABSV-01",
+    "ABSV-02"
+  ],
+  "source_ids": [
+    "DOE-DURABLE-ATTICS",
+    "DOE-BSESC-WIND-WASH"
+  ],
+  "claims": [
+    {
+      "claim_id": "ABSV-01",
+      "text": "Baffles allow air and water entering at soffit vents to drain away and keep insulation clear of eaves where it may become wet or dirty.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ],
+      "supports": "The guide’s description of ridge baffles / rafter vents.",
+      "limitations": "The installation description is general, not a detail drawn for a specific roof. That improper ventilation can trap moisture and damage insulation and wood is a risk statement on the same page, not a diagnosis."
+    },
+    {
+      "claim_id": "ABSV-02",
+      "text": "Wind washing can occur in attics with soffit venting and anywhere conditioned space adjoins unconditioned space.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ],
+      "supports": "DOE’s Building Science Education page notes where wind washing happens.",
+      "limitations": "That page addresses new homes and does not say every eave must receive the same type of baffle."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-DURABLE-ATTICS",
+      "title": "Consumer Guide to Durable Attics (DOE/EE-2466)",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guide",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Durable%20Attics_081221.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Placement and dual role of baffles: letting soffit intake air/water pass through and keeping insulation away from the eaves.",
+      "limitations": "General description in a consumer guide, not a product installation manual."
+    },
+    {
+      "source_id": "DOE-BSESC-WIND-WASH",
+      "title": "Soffit and Fascia are Installed: Reducing Wind Washing",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Government building science education page",
+      "url": "https://bsesc.energy.gov/energy-basics/soffit-and-fascia-are-installed-reducing-wind-washing",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Wind washing can occur in attics with vented soffits.",
+      "limitations": "Education page for new construction; does not mandate retrofits for existing homes."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Soffit vents need an unobstructed channel so outdoor air can enter the attic. If loose-fill insulation spreads all the way into the eaves, it both blocks that channel and sits where water could enter. Baffles are used to keep those two functions separate."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-the-baffle-is-doing",
+      "text": "The two jobs a baffle performs"
+    },
+    {
+      "type": "paragraph",
+      "text": "The guide explains that baffles, or rafter vents, are dividers fastened to the attic rafters near the attic floor. They let air and any water entering through soffit vents pass and drain away, and they keep batt or loose-fill insulation away from the eaves so the material does not get wet or dirty. The same page notes that improper attic ventilation can trap moisture and potentially damage insulation and wood. A baffle is not decorative—it protects both the ventilation path and the insulation."
+    },
+    {
+      "type": "source_note",
+      "text": "The dual function of baffles comes from the Consumer Guide to Durable Attics.",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "wind-can-also-wash-through-the-same-edge",
+      "text": "Wind can also wash through the same eave edge"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Building Science Education page notes that wind washing—unconditioned air moving through an assembly and reducing its intended thermal performance—can occur in soffit-vented attics. Keeping intake air above the insulation rather than pushing through it connects directly to this spot. That page addresses continuous air-blocking layers in new construction and cannot be turned directly into an instruction sheet for older homes."
+    },
+    {
+      "type": "source_note",
+      "text": "Wind washing can occur in attics with vented soffits.",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do not open up eaves based on this article",
+      "text": "The guide also lists signs of possible water intrusion—such as warped eave wood and wet insulation—and advises having a home performance contractor investigate. The description of baffles explains a pathway, not a DIY roof project."
+    }
+  ],
+  "related_articles": [
+    "why-blocked-soffit-vents-cause-trouble",
+    "what-is-wind-washing-in-an-attic",
+    "why-should-a-vented-attic-stay-cold-in-winter"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "ATTIC-BAFFLES-SOFFIT",
+  "locale": "en-US",
+  "slug": "why-do-attic-baffles-sit-between-insulation-and-soffit-vents",
+  "translation_of": "ATTIC-BAFFLES-SOFFIT",
+  "topic_id": "heat-airflow"
+}

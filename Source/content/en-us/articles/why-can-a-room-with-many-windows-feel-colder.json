@@ -1,0 +1,218 @@
+{
+  "content_id": "why-can-a-room-with-many-windows-feel-colder",
+  "locale": "en-US",
+  "slug": "why-can-a-room-with-many-windows-feel-colder",
+  "translation_of": "why-can-a-room-with-many-windows-feel-colder",
+  "topic_id": "heat-airflow",
+  "seo_title": "Why Can a Room with Many Windows Feel Colder? | Why Homes Behave",
+  "meta_description": "A room with many windows may feel cool because of low glazing surface temperatures, heat transfer, and radiant cooling from cold windows. Window performance and airtightness also affect the outcome.",
+  "h1": "Why Can a Room with Many Windows Feel Colder?",
+  "dek": "Human thermal sensation depends not only on air temperature but also on the temperature of surrounding surfaces, such as windows, and on airflow.",
+  "answer_first": "A room with many windows may feel colder because the glazing surfaces are cooler than other indoor surfaces, increasing radiant heat loss toward the windows and creating an uneven radiant environment. Window airtightness and glazing performance also affect comfort.",
+  "claim_ids": [
+    "C5-01",
+    "C5-02",
+    "C5-03"
+  ],
+  "source_ids": [
+    "S-WINDOW-ASHRAE",
+    "S-WINDOW-DOE",
+    "S-WINDOW-HEAT"
+  ],
+  "claims": [
+    {
+      "claim_id": "C5-01",
+      "text": "Window glazing and frames are part of the building enclosure and exchange heat with the outdoors through conduction, convection, and radiation. Window performance and area affect the indoor thermal environment.",
+      "source_ids": [
+        "S-WINDOW-DOE",
+        "S-WINDOW-HEAT"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited sources, “High-Performance Window Systems: Glass” and “Heat Flow,” cover physical mechanisms and residential-design principles relevant to this claim and support the general explanation.",
+      "limitations": "The sources provide general principles or technical guidance and do not include on-site testing or numerical simulations for an individual home. Actual results depend on construction, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C5-02",
+      "text": "In winter, if the interior window surface is markedly colder than other indoor surfaces, occupants experience an uneven radiant environment and may feel cold or uncomfortable even when the air-temperature reading appears adequate.",
+      "source_ids": [
+        "S-WINDOW-ASHRAE"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The source “Thermal Comfort” covers physical mechanisms and residential-design principles relevant to this claim and supports the general explanation.",
+      "limitations": "The sources provide general principles or technical guidance and do not include on-site testing or numerical simulations for an individual home. Actual results depend on construction, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C5-03",
+      "text": "Design features such as double or triple glazing, low-emissivity coatings, and insulated frames can reduce heat transfer through windows and help raise interior surface temperatures and improve comfort.",
+      "source_ids": [
+        "S-WINDOW-DOE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The source “High-Performance Window Systems: Glass” covers physical mechanisms and residential-design principles relevant to this claim and supports the general explanation.",
+      "limitations": "The sources provide general principles or technical guidance and do not include on-site testing or numerical simulations for an individual home. Actual results depend on construction, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-WINDOW-ASHRAE",
+      "title": "Thermal Comfort",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx",
+      "supports": "Explains that cold windows and uninsulated walls may create an uneven radiant environment, causing thermal discomfort even when indoor air temperature is acceptable.",
+      "limitations": "The chapter discusses general thermal-comfort principles; it does not mean every window or room will produce the same degree of discomfort.",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-WINDOW-DOE",
+      "title": "High-Performance Window Systems: Glass",
+      "publisher": "U.S. Department of Energy (DOE), Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/high-performance-window-systems-glass",
+      "supports": "Explains that glass transfers heat and describes how designs such as multiple glazing layers, low-emissivity coatings, and insulated frames reduce heat transfer and improve comfort.",
+      "limitations": "The resource describes window-design features and does not provide calculations for window area, climate, or heat loss in a specific home.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-WINDOW-HEAT",
+      "title": "Heat Flow",
+      "publisher": "U.S. Department of Energy (DOE), Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/heat-flow",
+      "supports": "Explains the three basic mechanisms of heat transfer in buildings—conduction, convection, and radiation—which can be used to understand heat exchange between windows and indoor air.",
+      "limitations": "This is a basic explanation of physical principles and cannot independently quantify the performance of an individual window.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A room with many windows may feel colder than other rooms in winter even when the air-temperature readings are similar. The reason may not be that the air itself is especially cold, but that the interior window surfaces are cool and change the body's heat exchange with surrounding surfaces."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-ASHRAE",
+        "S-WINDOW-DOE",
+        "S-WINDOW-HEAT"
+      ],
+      "text": "This section draws on “Thermal Comfort,” “High-Performance Window Systems: Glass,” and “Heat Flow.” The sources provide general technical principles and practical guidance; actual conditions depend on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "window-heat-transfer",
+      "text": "Why Do Windows Facilitate Heat Exchange?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Windows are part of the building enclosure, and heat can pass through glazing, frames, and joints. Heat transfer includes conduction through solids, convection caused by airflow, and radiation between surfaces. The number of glazing layers, coatings, frame materials, and installation details all affect window thermal performance."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-DOE",
+        "S-WINDOW-HEAT"
+      ],
+      "text": "This section draws on “High-Performance Window Systems: Glass” and “Heat Flow.” The sources provide general technical principles and practical guidance; actual conditions depend on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-window-radiant-discomfort",
+      "text": "How Do Cold Windows Affect Thermal Sensation?"
+    },
+    {
+      "type": "paragraph",
+      "text": "People exchange heat not only with the air in a room but also through radiation with surrounding surfaces such as windows, walls, and floors. If an interior window surface is much colder than nearby surfaces in winter, the side of the body facing the window experiences a cooler radiant environment. ASHRAE describes this uneven radiant condition as radiant asymmetry; it can cause discomfort even when indoor air temperature is not low."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-ASHRAE"
+      ],
+      "text": "This section draws on “Thermal Comfort.” The source provides general technical principles and practical guidance; actual conditions depend on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "paragraph",
+      "text": "The larger the window area, the more significant heat exchange between the room and the glazing may become. However, the number of windows alone cannot determine the outcome. U-factor, glazing layers, frame design, airtightness, curtains, solar exposure, and room layout can all affect the experience. High-performance glazing systems use features such as multiple panes and low-emissivity coatings to reduce heat transfer and improve comfort near windows."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-DOE",
+        "S-WINDOW-HEAT"
+      ],
+      "text": "This section draws on “High-Performance Window Systems: Glass” and “Heat Flow.” The sources provide general technical principles and practical guidance; actual conditions depend on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-check-near-windows",
+      "text": "How Should You Interpret a Cold Sensation Near a Window?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Compare air temperatures near the window and in the center of the room to see whether localized differences exist.",
+        "Check whether there is noticeable airflow around the frame or joints; a draft sensation may involve air leakage rather than only a cold glass surface.",
+        "Compare nighttime and daytime conditions and clear and cloudy weather, because solar exposure changes the thermal conditions of windows and interior surfaces.",
+        "Check the glazing, frame, and installation condition; performance cannot be inferred from the number of windows alone."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-ASHRAE",
+        "S-WINDOW-DOE"
+      ],
+      "text": "This section draws on “Thermal Comfort” and “High-Performance Window Systems: Glass.” The sources provide general technical principles and practical guidance; actual conditions depend on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "Feeling cold may result from radiant effects of cold surfaces, moving cold air, or both. A single indoor temperature reading cannot fully describe thermal comfort.",
+      "title": "Feeling cold may result from radiant cooling from cold surfaces or other factors."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-ASHRAE",
+        "S-WINDOW-HEAT"
+      ],
+      "text": "This section draws on “Thermal Comfort” and “Heat Flow.” The sources provide general technical principles and practical guidance; actual conditions depend on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-many-windows",
+      "text": "Key Takeaways"
+    },
+    {
+      "type": "paragraph",
+      "text": "A room with many windows may feel colder because of heat transfer through the glazing and frames and radiant asymmetry caused by cold windows. Assessment should consider window performance, airtightness at joints, and the temperatures of surrounding surfaces rather than relying only on room air temperature."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WINDOW-ASHRAE",
+        "S-WINDOW-DOE",
+        "S-WINDOW-HEAT"
+      ],
+      "text": "This section draws on “Thermal Comfort,” “High-Performance Window Systems: Glass,” and “Heat Flow.” The sources provide general technical principles and practical guidance; actual conditions depend on the home's construction, climate, and installation details."
+    }
+  ],
+  "related_articles": [
+    "how-does-a-thermal-camera-reveal-heat-loss",
+    "why-can-a-house-with-a-wood-stove-have-uneven-heating"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "risk_level": "GREEN"
+}

@@ -1,0 +1,215 @@
+{
+  "content_id": "how-does-a-heat-recovery-ventilator-affect-condensation",
+  "locale": "ko",
+  "slug": "how-does-a-heat-recovery-ventilator-affect-condensation",
+  "translation_of": "how-does-a-heat-recovery-ventilator-affect-condensation",
+  "topic_id": "condensation",
+  "seo_title": "열회수 환기장치(HRV)는 실내 습도와 결로에 어떤 영향을 줄까?",
+  "meta_description": "HRV는 환기로 실내 수분 일부를 배출하면서 열을 회수해 겨울철 창문 결로를 줄일 수 있습니다. 효과는 기후, 풍량과 실내 수분 발생원에 따라 달라집니다.",
+  "h1": "열회수 환기장치는 결로에 어떤 영향을 줄까요?",
+  "dek": "HRV는 제습기가 아니지만 실외 공기가 건조한 계절에는 적절한 환기로 실내 수분을 줄일 수 있습니다. ERV, 제상과 풍량 균형에 따라 결과가 달라집니다.",
+  "answer_first": "HRV는 환기로 실내 수분 일부를 배출하면서 열을 회수합니다. 겨울에는 창문 결로 위험을 낮출 수 있습니다. ERV는 수분 일부도 회수하며 HRV의 열교환 코어 자체에도 결로나 착상이 생길 수 있습니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "HRV는 실내 공기를 배출하면서 배기의 열 일부를 급기에 전달해 일반 환기로 인한 열손실을 줄입니다. 일반적인 HRV는 주로 열을 회수하며 수분 회수가 주된 기능은 아닙니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "“Ventilation and the indoor environment”와 “Heat recovery ventilation guide for houses”는 HRV가 배기에서 열을 회수하는 원리를 설명합니다.",
+      "limitations": "이는 일반적인 원리와 기술 지침이며 개별 주택 설비를 현장에서 측정한 자료는 아닙니다. 실제 결과는 구조, 기후, 설비와 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "추운 계절에 실외 공기가 건조하다면 적절한 환기로 실내 수분을 배출해 절대 수분량과 상대습도를 낮추고 차가운 창 표면의 결로를 줄일 수 있습니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "“Ventilation and the indoor environment”와 “Heat recovery ventilation guide for houses”는 환기와 실내 습도, 창문 결로의 관계를 설명합니다.",
+      "limitations": "이는 일반적인 원리와 기술 지침이며 개별 주택의 결로량을 측정한 자료는 아닙니다. 실제 효과는 기후와 환기량 등에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "ERV는 배기와 급기 사이에서 수분 일부도 전달하므로 실내 습도에 미치는 영향이 HRV와 다릅니다. 여름에 습한 실외 공기를 들여오는 경우에는 냉방이나 제습 부하도 평가해야 합니다.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "“Ventilation and the indoor environment”와 “Heat recovery ventilation guide for houses”는 ERV가 열뿐 아니라 수분도 교환한다고 설명합니다.",
+      "limitations": "이는 일반적인 원리와 기술 지침이며 개별 주택의 습도나 냉방 부하를 측정한 자료는 아닙니다."
+    },
+    {
+      "claim_id": "C04",
+      "text": "추운 조건에서는 HRV의 열교환 코어에 결로나 착상이 생길 수 있습니다. 일부 제품은 제상 운전과 응축수 배수가 필요하며 제어 방식은 기종에 따라 다릅니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "“Heat recovery ventilation guide for houses”와 “Heat Recovery Ventilators”는 추운 조건에서 열교환 코어의 착상과 배수 필요성을 설명합니다.",
+      "limitations": "이는 일반적인 원리와 기술 지침이며 특정 주택이나 기종을 측정한 자료는 아닙니다. 제상 제어와 운전 조건은 제품마다 다릅니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Ventilation and the indoor environment",
+      "publisher": "Health Canada",
+      "url": "https://www.canada.ca/en/health-canada/services/publications/healthy-living/ventilation-indoor-environment.html",
+      "supports": "HRV가 실내 공기를 배출하면서 열을 회수한다는 점, 겨울에 건조한 실외 공기로 실내 수분을 희석하면 상대습도와 창문 결로가 줄 수 있다는 점, ERV는 수분 일부도 전달한다는 점을 설명합니다.",
+      "limitations": "주로 캐나다 주택과 기후를 배경으로 한 자료입니다. 효과는 지역, 환기량, 설비 조정과 실내 수분 부하에 따라 달라집니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Heat recovery ventilation guide for houses",
+      "publisher": "City of Vancouver",
+      "url": "https://vancouver.ca/files/cov/heat-recovery-ventilation-guide-for-houses.pdf",
+      "supports": "HRV의 열교환과 수분 배출, ERV의 열·수분 교환, 환기량 제어 개념을 설명합니다.",
+      "limitations": "온대 및 한랭 기후의 주택을 대상으로 한 안내서입니다. 설비 유형과 지역 규정은 다를 수 있습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Heat Recovery Ventilators",
+      "publisher": "Natural Resources Canada",
+      "url": "https://prod-natural-resources.azure.cloud.nrcan-rncan.gc.ca/sites/nrcan/files/oee/files/pdf/publications/HRV_EN.pdf",
+      "supports": "신축 주택에서는 자재 수분을 배출하기 위해 지속적인 환기가 필요할 수 있다는 점과 추운 조건에서 열교환 코어에 착상이 생기고 배수가 필요하다는 점을 설명합니다.",
+      "limitations": "비교적 오래된 안내서이므로 제시된 제상 온도와 제어 방식을 모든 최신 기종에 적용할 수는 없습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "hrv-moisture",
+      "text": "HRV는 실내 수분을 어떻게 바꿀까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "열회수 환기장치(HRV)는 실내 공기를 실외로 배출하는 동시에 신선한 실외 공기를 들여옵니다. 열교환 코어는 배기의 열 일부를 급기로 전달해 환기로 인한 열손실을 줄입니다. 일반적인 HRV는 주로 열을 회수하며 ERV처럼 수분을 의도적으로 전달하는 장치는 아닙니다.",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "이 문단은 “Ventilation and the indoor environment”와 “Heat recovery ventilation guide for houses”를 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후와 설비 조정에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "winter-condensation-effect",
+      "text": "추운 계절에는 창문 결로를 줄일 수 있습니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "겨울철 실외의 차가운 공기는 일반적으로 수분을 많이 포함하지 않습니다. 공기가 실내로 들어와 데워지면 상대습도는 낮아집니다. 실내의 습한 공기를 지속적으로 일부 배출하면 실내 수분량과 이슬점도 낮아질 수 있습니다. 그 결과 창 유리 표면 온도가 실내 이슬점 아래로 내려갈 가능성이 줄어 결로가 감소할 수 있습니다.",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "이 문단은 “Ventilation and the indoor environment”와 “Heat recovery ventilation guide for houses”를 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후와 설비 조정에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "hrv-versus-erv",
+      "text": "HRV와 ERV는 습도에 미치는 영향이 다릅니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "ERV는 열을 회수할 뿐 아니라 두 공기 흐름 사이에서 수분 일부도 전달합니다. 겨울에는 실내 습도를 어느 정도 유지해 지나친 건조를 줄일 수 있습니다. 반면 주택의 수분 부하가 크다면 수분이 보존되어 실내 습도가 낮아지기 어려울 수도 있습니다. 여름에 실외 공기가 습한 경우 HRV와 ERV의 효과는 기후, 제어 전략과 냉방 시스템에 따라 달라집니다. 환기를 하면 언제나 실내가 건조해지는 것은 아닙니다.",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "이 문단은 “Ventilation and the indoor environment”와 “Heat recovery ventilation guide for houses”를 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후와 설비 조정에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "core-condensation-frost",
+      "text": "장치 자체에도 결로나 착상이 생길 수 있습니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "겨울에 배기가 열교환 코어 안에서 냉각되면 수분이 코어 표면에 응결할 수 있습니다. 더 추워지면 서리가 생겨 기류를 방해할 수도 있습니다. 일부 장치는 제상 운전을 시작하고 응축수를 적절한 배수 지점으로 보내야 합니다. 제상 방식, 작동 온도와 배수 요구 사항은 기종마다 다르므로 제품 설명서에서 확인해야 합니다.",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "이 문단은 “Heat recovery ventilation guide for houses”와 “Heat Recovery Ventilators”를 참고했습니다. 출처는 일반적인 기술 원리와 실무 지침을 제공하며 실제 성능은 주택 구조, 기후와 설비 조정에 따라 달라집니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "HRV는 실내 수분 관리에 도움이 되지만 누수, 벽체 내부 습기나 단열 결함을 자동으로 수리하지는 않습니다. 환기량이 지나치게 많으면 실내가 너무 건조해질 수도 있습니다. 거주 인원, 수분 발생원, 기후와 설비 조정에 따라 환기량을 결정해야 합니다.",
+      "title": "HRV는 실내 수분 관리를 돕습니다"
+    }
+  ],
+  "related_articles": [
+    "what-role-does-air-movement-play-in-reducing-condensation",
+    "how-does-a-dehumidifier-affect-window-condensation"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

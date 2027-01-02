@@ -1,0 +1,200 @@
+{
+  "content_id": "why-can-a-house-with-a-wood-stove-have-uneven-heating",
+  "locale": "en-US",
+  "slug": "why-can-a-house-with-a-wood-stove-have-uneven-heating",
+  "translation_of": "why-can-a-house-with-a-wood-stove-have-uneven-heating",
+  "topic_id": "heat-airflow",
+  "seo_title": "Why Does a Home with a Wood Stove Have Uneven Heating? | Why Homes Behave",
+  "meta_description": "The area around a wood stove may be warm while other rooms remain cool. This can relate to radiant and convective heat transfer, floor layout, air circulation, and the home's insulation.",
+  "h1": "Why Does a Home with a Wood Stove Have Uneven Heating?",
+  "dek": "A wood stove provides a localized heat source, but how heat reaches other rooms depends on the heat-transfer mode, airflow paths, and the building enclosure.",
+  "answer_first": "A home with a wood stove often heats unevenly because heat is initially concentrated around the appliance, warm air rises, and the room layout and heat loss through the building enclosure restrict heat distribution.",
+  "claim_ids": [
+    "C1-01",
+    "C1-02",
+    "C1-03"
+  ],
+  "source_ids": [
+    "S-WOOD-ASHRAE",
+    "S-WOOD-CMHC"
+  ],
+  "claims": [
+    {
+      "claim_id": "C1-01",
+      "text": "A wood stove does not necessarily heat an entire room in one uniform way. A radiant stove primarily transfers heat to surrounding surfaces through infrared radiation, whereas a convective stove warms indoor air as it passes over hot surfaces and then promotes air circulation.",
+      "source_ids": [
+        "S-WOOD-ASHRAE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited source, “Residential In-Space Heating Equipment,” covers heat-transfer and residential-construction principles relevant to this claim and supports the basic mechanism described here.",
+      "limitations": "The source provides general technical principles or guidance and does not include field testing or numerical simulations for an individual home. Actual results vary with construction, climate, regulations, and operating conditions."
+    },
+    {
+      "claim_id": "C1-02",
+      "text": "Warm air generally rises and moves near the ceiling before descending along walls. This natural-convection circulation takes time to develop, so room height, stair openings, barriers above doorways, and the layout affect whether heat reaches other rooms.",
+      "source_ids": [
+        "S-WOOD-CMHC"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The cited source, “A Guide to Residential Wood Heating,” covers heat-transfer and residential-construction principles relevant to this claim and supports the basic mechanism described here.",
+      "limitations": "The source provides general technical principles or guidance and does not include field testing or numerical simulations for an individual home. Actual results vary with construction, climate, regulations, and operating conditions."
+    },
+    {
+      "claim_id": "C1-03",
+      "text": "If rooms farther from the stove have greater heat loss through the building enclosure, heat carried by natural convection alone may not offset that loss. Other rooms may therefore remain cool even when the room containing the stove is hot.",
+      "source_ids": [
+        "S-WOOD-CMHC"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "The cited source, “A Guide to Residential Wood Heating,” covers heat-transfer and residential-construction principles relevant to this claim and supports the basic mechanism described here.",
+      "limitations": "The source provides general technical principles or guidance and does not include field testing or numerical simulations for an individual home. Actual results vary with construction, climate, regulations, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-WOOD-ASHRAE",
+      "title": "Residential In-Space Heating Equipment",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/S20/IP/S20_Ch34/S20_ch34_ip.aspx",
+      "supports": "Explains the main heat-transfer modes of radiant and convective wood stoves and how convective appliances warm the surrounding air.",
+      "limitations": "The content describes equipment principles. Actual heat distribution from an individual stove depends on its model, installation location, room conditions, and operating method.",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-WOOD-CMHC",
+      "title": "A Guide to Residential Wood Heating",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "url": "https://www.montana.edu/extension/forestry/resources/pdf/Guide2ResidentialWoodHeating.pdf",
+      "supports": "Explains the warm-air convection circulation created by space heaters, how warm air tends to accumulate near ceilings, and how stairways, doorways, and fans affect heat movement.",
+      "limitations": "The guide was published in 2008. It is useful for explaining basic physics and layout factors but should not replace current local codes, stove-manufacturer instructions, or professional installation advice.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Having a wood stove does not mean the entire home will warm evenly like a central heating system. A wood stove typically heats nearby air and surfaces first, then relies on radiation, natural convection, and airflow within the house to move heat elsewhere. Temperature differences among rooms often result from the combined effects of the heat source location, spatial layout, and insulation performance of the building enclosure."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-ASHRAE",
+        "S-WOOD-CMHC"
+      ],
+      "text": "This section draws on “Residential In-Space Heating Equipment” and “A Guide to Residential Wood Heating.” These sources provide general technical principles and practical guidance; actual performance depends on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "wood-stove-heating-modes",
+      "text": "How Does a Wood Stove Transfer Heat into a Room?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Different stove designs transfer heat in different ways. The hot exterior of a radiant wood stove emits thermal energy toward surrounding surfaces. A convective stove uses air channels between inner and outer walls to heat cooler indoor air, which then rises. The former tends to create a stronger radiant-heat sensation for people near the stove, while the latter more directly promotes indoor air circulation."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-ASHRAE"
+      ],
+      "text": "This section draws on “Residential In-Space Heating Equipment.” The source provides general technical principles and practical guidance; actual performance depends on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-heat-does-not-spread-evenly",
+      "text": "Why Is Heat Not Distributed Evenly?"
+    },
+    {
+      "type": "paragraph",
+      "text": "When heated, warm air generally becomes less dense and rises, forming a warm airflow near the ceiling. If there is an open stairwell, some heat may gradually move to the upper floor. However, door headers, enclosed hallways, partitions, and narrow openings can restrict air exchange. This natural circulation develops relatively slowly, and its effect may be less noticeable when the stove operates intermittently."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-CMHC"
+      ],
+      "text": "This section draws on “A Guide to Residential Wood Heating.” The source provides general technical principles and practical guidance; actual performance depends on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "paragraph",
+      "text": "The ability of a room to retain heat also matters. If exterior walls, windows, floors, or ceilings allow substantial heat transfer or air leakage, distant rooms will continue losing heat. Even when warm air reaches them, the incoming heat may not keep up with local heat loss, creating the experience of a warm area near the stove and cold rooms elsewhere."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-CMHC"
+      ],
+      "text": "This section draws on “A Guide to Residential Wood Heating.” The source provides general technical principles and practical guidance; actual performance depends on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-changes-heat-distribution",
+      "text": "What Factors Change Heat Distribution?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Stove location and type: radiant and convective models transfer heat differently.",
+        "Floors and openings: stairways, double-height spaces, and openings above doorways affect air exchange.",
+        "Building-envelope condition: insulation and airtightness of windows, exterior walls, and floors affect how quickly each room loses heat.",
+        "Air circulation: fans may help mix the air, but the result depends on airflow direction, volume, and whether the space has a return-air path."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-ASHRAE",
+        "S-WOOD-CMHC"
+      ],
+      "text": "This section draws on “Residential In-Space Heating Equipment” and “A Guide to Residential Wood Heating.” These sources provide general technical principles and practical guidance; actual performance depends on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "Do not build an enclosure around a wood stove and connect it to ordinary HVAC ductwork yourself. Exhaust, combustion-air supply, and indoor pressure conditions for combustion appliances involve carbon-monoxide and backdraft risks. Any duct or fan modifications should be assessed by a qualified professional familiar with combustion appliances.",
+      "title": "Do Not Enclose a Wood Stove Yourself"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-CMHC"
+      ],
+      "text": "This section draws on “A Guide to Residential Wood Heating.” The source provides general technical principles and practical guidance; actual performance depends on the home's construction, climate, and installation details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-wood-stove",
+      "text": "Key Takeaways"
+    },
+    {
+      "type": "paragraph",
+      "text": "Uneven heating from a wood stove is usually not caused by a single factor. The result depends on whether the stove transfers heat mainly by radiation or convection, whether warm air has a path to other rooms, and how easily distant rooms lose heat. Improvements should begin with understanding overall airflow and heat loss through the building enclosure rather than blaming the stove's output alone."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-WOOD-ASHRAE",
+        "S-WOOD-CMHC"
+      ],
+      "text": "This section draws on “Residential In-Space Heating Equipment” and “A Guide to Residential Wood Heating.” These sources provide general technical principles and practical guidance; actual performance depends on the home's construction, climate, and installation details."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-room-with-many-windows-feel-colder",
+    "what-is-the-combined-effect-of-air-sealing-and-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "risk_level": "YELLOW"
+}

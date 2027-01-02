@@ -43,7 +43,7 @@
       "source_type": "Government guidance webpage",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
       "published_at": "2026-02-17",
-      "accessed_at": "2026-12-31",
+      "accessed_at": "2027-01-02",
       "supports": "地毯可能使板更冷，凝結水會弄濕地毯；板下上升的水是另一個問題。",
       "limitations": "未提供地毯種類或測試結果，不構成地材建議。"
     },
@@ -54,7 +54,7 @@
       "source_type": "Government guidance webpage",
       "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-in-your-home",
       "published_at": "2026-02-18",
-      "accessed_at": "2026-12-31",
+      "accessed_at": "2027-01-02",
       "supports": "混凝土上的地毯會吸水；某些氣候可能需要隔汽層與底層，頁面並偏好可清洗的小地毯。",
       "limitations": "這是條件式說明，不是標準施工圖，也不能用來驗收既有地板。"
     }
@@ -105,9 +105,14 @@
       "text": "자료에는 시공 순서, 두께 또는 합격 기준이 제시되어 있지 않습니다. 카펫이 슬래브를 차갑게 만들고 결로수를 잘 마르지 않는 곳에 머물게 할 수 있는 이유를 설명할 뿐입니다."
     }
   ],
-  "related_articles": [],
+  "related_articles": [
+    "why-can-an-uninsulated-slab-collect-condensation",
+    "why-can-water-vapor-come-up-through-a-concrete-slab",
+    "why-do-basements-feel-damp-in-summer"
+  ],
   "related_topic_ids": [
-    "condensation"
+    "condensation",
+    "moisture"
   ],
   "content_id": "CARPET-COLDER-SLAB",
   "locale": "ko",

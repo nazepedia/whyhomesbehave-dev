@@ -1,0 +1,184 @@
+{
+  "robots": "inherit",
+  "seo_title": "住宅裡的熱橋是什麼？｜住宅現象研究室",
+  "meta_description": "熱橋是熱經由隔熱沒有蓋住的構架傳導，例如冷空間上方的樓板，或露出來的閣樓樑。",
+  "h1": "住宅裡的熱橋是什麼？",
+  "dek": "空隙裡的隔熱沒有把空隙之間的木材一起隔熱。那根木材就是從冷側到暖側的橋。",
+  "answer_first": "Building America Solution Center 用熱橋這個名字，指熱經由構架傳導。未調節地下室或通風地板下空間上方的樓板會這樣失熱，也會因漏氣失熱。在通風閣樓裡，露出樑木的棉胎是同一種橋。構架是實體的、重複的，並且同時接觸冷側和房間。兩份指南都沒有設定一個 R 值，也沒有說房間會因此冷上某一個度數。",
+  "claim_ids": [
+    "BRG-01",
+    "BRG-02",
+    "BRG-03"
+  ],
+  "source_ids": [
+    "BASC-FLOOR",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "BRG-01",
+      "text": "未調節地下室或通風地板下空間上方的樓板，會經由構架傳導而失熱。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "指南把那種傳導稱為熱橋，並把漏氣稱為第二條路徑。",
+      "limitations": "它沒有說每一片冷地板都只是熱橋。"
+    },
+    {
+      "claim_id": "BRG-02",
+      "text": "露出樑木的閣樓棉胎是一種熱橋。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "天花指南直接給了這個例子。",
+      "limitations": "沒有規定蓋住樑要多少 R 值。"
+    },
+    {
+      "claim_id": "BRG-03",
+      "text": "密封漏氣不會移除通過構架的熱流。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BASC-FLOOR"
+      ],
+      "supports": "指南把熱橋和漏氣列為分開的機制。",
+      "limitations": "更緊的樓板在樑的位置仍可能感覺較冷。該頁沒有說冷多少。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BASC-FLOOR",
+      "title": "Floor Above Unconditioned Basement or Vented Crawlspace",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/floor-above-unconditioned-basement-or-vented-crawlspace",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "這份指南說明，未調節地下室或通風地板下空間上方的樓板，會經由構架傳導而失熱（熱橋），也會因漏氣而失熱。合板或 OSB 樓板襯板在接縫與貫穿處處理好之後，可以作為氣密層。在某些氣候，尤其管線或風管位於下方空間時，改為在地下室或地板下空間的牆面隔熱，可以把該空間納入熱邊界，而不只是在樓板隔熱。",
+      "limitations": "要在樓板還是下方牆面隔熱，取決於氣候、空間用途與設備位置。這不是對某一間偏冷房間的診斷。"
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "Building America Solution Center 說明通風閣樓的天花氣密層應連續，並與隔熱材完整貼合。開口如檢修口、風扇、嵌燈、電箱與管道應密封。通風的椽間要裝擋板以保留通風通道。棉胎沒有鋪滿、露出樑木，是熱橋的一個例子。牛皮紙等容易撕裂的材料不應被當成氣密層。",
+      "limitations": "需要的隔熱程度隨氣候與採用的法規而不同。這份指南沒有給所有住宅一個統一的 R 值，談的是通風閣樓天花，而不是屋頂板內側隔熱。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "name",
+      "text": "這個名字就是字面意思"
+    },
+    {
+      "type": "paragraph",
+      "text": "橋連接兩側。在這些指南裡，兩側是被調節的房間，以及較冷的閣樓、地下室或地板下空間。即使旁邊的空腔填了隔熱，木或鋼構架仍然跨過那個空隙。熱通過構架比通過隔熱更容易，所以室內表面可以沿著每一根柱或樑比較冷。"
+    },
+    {
+      "type": "source_note",
+      "text": "閣樓指南的例子是露出樑木的棉胎。",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "floor",
+      "text": "冷空間上方的樓板做了兩次"
+    },
+    {
+      "type": "paragraph",
+      "text": "樓板指南說那些樓板經由構架傳導而失熱，它稱之為熱橋，也因漏氣而失熱。合板或 OSB 樓板襯板在接縫和貫穿處處理好之後可以當氣密層，這處理的是空氣路徑。它沒有拿掉實體構架。在某些氣候，尤其管線或風管在下方空間時，指南說可以改為在地下室或地板下空間的牆面隔熱，把該空間納入熱邊界，而不只是在樓板隔熱。"
+    },
+    {
+      "type": "source_note",
+      "text": "要在哪一個面隔熱，取決於氣候和空間裡有什麼。",
+      "source_ids": [
+        "BASC-FLOOR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-hole",
+      "text": "橋和洞不是同一件事"
+    },
+    {
+      "type": "paragraph",
+      "text": "漏氣是洞：空氣穿過去並帶走熱。熱橋是實體：沒有東西在「漏」，是材料本身在傳導。一片樓板可以同時又漏風又有熱橋，所以樓板指南兩個都點名。密封樓板襯板的接縫，只回答了空氣那一半。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "feel",
+      "text": "你能下和不能下的結論"
+    },
+    {
+      "type": "paragraph",
+      "text": "天花上較冷的一條，或地板永遠沒有恆溫器暗示的那麼暖，和熱橋一致。它不是隔熱 R 值的證明，也不是黴菌診斷。閣樓指南的限制適用：程度隨氣候和法規而不同，露出的樑是例子，不是你家房間的測量。"
+    },
+    {
+      "type": "table",
+      "caption": "橋與漏氣",
+      "headers": [
+        "路徑",
+        "什麼在移動",
+        "指南裡的例子"
+      ],
+      "rows": [
+        [
+          "熱橋",
+          "熱通過實體構架",
+          "露出的閣樓樑；地下室上方的樓板樑"
+        ],
+        [
+          "漏氣",
+          "空氣，以及它帶走的熱",
+          "未密封的樓板接縫和貫穿"
+        ],
+        [
+          "兩者",
+          "一片樓板可以同時發生",
+          "樓板指南把它們列在一起"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "看隔熱是停在構架旁邊，還是把構架也蓋住。",
+        "空氣路徑要另外密封；穿堂風停了，熱橋還在。",
+        "不要從地板有多冷發明一個 R 值。",
+        "指南裡的地下室牆面做法依氣候而定，不是通用的樓板規則。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "鋼或木，重點都是那條實體路徑",
+      "text": "指南的例子是比旁邊隔熱更容易導熱的構架。它們沒有公布一根樑的溫降。"
+    }
+  ],
+  "related_articles": [
+    "why-is-one-room-colder-than-the-rest-of-the-house",
+    "why-does-heat-move-through-an-attic-floor",
+    "why-do-rooms-over-garages-feel-cold"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "THERMAL-BRIDGING",
+  "locale": "zh-TW",
+  "slug": "what-is-thermal-bridging-in-a-house",
+  "translation_of": "THERMAL-BRIDGING",
+  "topic_id": "heat-airflow"
+}

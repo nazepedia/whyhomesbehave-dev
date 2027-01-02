@@ -1,0 +1,102 @@
+{
+  "robots": "inherit",
+  "seo_title": "屋根裏のウィンドウォッシングとは？｜住まいの現象研究室",
+  "meta_description": "ウィンドウォッシングによって空調されていない空気が断熱層を通過または迂回し、屋根裏や隣接空間の熱性能を損なう仕組みを説明します。",
+  "h1": "屋根裏におけるウィンドウォッシングとは？",
+  "dek": "ウィンドウォッシングとは、空調されていない空気が構造内やその周囲を流れ、意図された熱性能を低下させる現象です。米国エネルギー省の資料では、軒先換気のある屋根裏や、空調空間が非空調空間に隣接する場所で起こると説明されています。",
+  "answer_first": "ウィンドウォッシングは、空調されていない空気の流れが構造の本来の熱性能を弱める現象です。屋根裏では軒先から入る空気が関係します。空気が断熱材の上に設けられた通路を通らず、断熱材そのものを通過すると、断熱材は静かな覆いとして機能しにくくなります。この説明は新築住宅向けの教育資料に基づいています。",
+  "claim_ids": [
+    "WWAT-01",
+    "WWAT-02"
+  ],
+  "source_ids": [
+    "DOE-BSESC-WIND-WASH"
+  ],
+  "claims": [
+    {
+      "claim_id": "WWAT-01",
+      "text": "ウィンドウォッシングとは、空調されていない空気が新築住宅の内部または周囲を流れ、意図された熱性能を弱めることです。軒先を換気する屋根裏や、空調空間が非空調空間に隣接する場所で起こる場合があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ],
+      "supports": "建築科学の教育ページにある定義と発生場所。",
+      "limitations": "このページは新築住宅の風よけと気流制御層を扱っており、既存住宅の検査報告ではありません。"
+    },
+    {
+      "claim_id": "WWAT-02",
+      "text": "住宅全体のドラフトバリアは、漏気を防ぐ連続した気密層として説明され、水、熱、水蒸気の制御層を他の材料とともに兼ねることもできます。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ],
+      "supports": "同ページにあるドラフトバリアの説明。",
+      "limitations": "「統合できる」とは、すべての気密材が自動的にすべての機能を備えるという意味ではありません。製品一覧もありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-BSESC-WIND-WASH",
+      "title": "Soffit and Fascia are Installed: Reducing Wind Washing",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "source_type": "Government building science education page",
+      "url": "https://bsesc.energy.gov/energy-basics/soffit-and-fascia-are-installed-reducing-wind-washing",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "ウィンドウォッシングの定義、発生場所、連続した気流制御層の説明。",
+      "limitations": "新築住宅向けの教育資料です。既存の屋根裏を診断するものではなく、熱損失率も示していません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "断熱材にとって問題なのは、厚さが足りないことだけではありません。空気が内部や端部を絶えず流れることも問題です。その空気が屋外や屋根裏の非空調空気である場合、米国エネルギー省の教育資料はこの現象をウィンドウォッシングと呼び、構造が本来の熱性能を発揮できなくなると説明しています。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-it-happens",
+      "text": "この現象が起こる場所"
+    },
+    {
+      "type": "paragraph",
+      "text": "定義によると、ウィンドウォッシングとは、非空調空気が本来の熱性能を弱める形で新築住宅の内部または周囲を流れることです。発生場所には、軒先が換気される屋根裏や、空調空間が非空調空間に隣接する場所が含まれます。軒先からの風が断熱材の上に設けられた換気通路ではなく、断熱材の隙間へ入り込むと、材料内部の空気は静止した状態を保てません。多くの断熱材は、内部の空気が静止していることによって断熱性能を発揮します。"
+    },
+    {
+      "type": "source_note",
+      "text": "定義と発生場所は、米国エネルギー省の建築科学教育ページに基づいています。",
+      "source_ids": [
+        "DOE-BSESC-WIND-WASH"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-page-answers-with-a-continuous-layer",
+      "text": "資料が示す対策は、断熱材を増やすことではなく連続したバリア"
+    },
+    {
+      "type": "paragraph",
+      "text": "このページは、住宅全体のドラフトバリアを漏気を防ぐ連続した気密層として説明しています。また、他の材料と統合して、水、熱、水蒸気の制御層を兼ねることもできるとしています。重要なのは連続性です。風が断熱材そのものを通り抜けるなら、それはこのバリアではありません。この資料は新築住宅の教育用であり、既存住宅にも同じ壁の納まりを使う必要があるとは述べていません。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "ウィンドウォッシングと通常の屋根裏換気を混同しない",
+      "text": "換気屋根裏には、制御された給気と排気が必要です。ウィンドウォッシングとは、空気が本来通るべきでない場所、つまり風を通すべきでない断熱層を通ってしまう現象です。耐久性のある屋根裏に関するガイドのバッフルは、この二つの経路を分けるためのものです。それは関連する別の記事の説明であり、このページが詳細な接合部を示しているわけではありません。"
+    }
+  ],
+  "related_articles": [
+    "why-do-attic-baffles-sit-between-insulation-and-soffit-vents",
+    "why-is-the-attic-so-hot",
+    "what-does-an-air-barrier-do-in-a-house"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "WIND-WASHING-ATTIC",
+  "locale": "ja",
+  "slug": "what-is-wind-washing-in-an-attic",
+  "translation_of": "WIND-WASHING-ATTIC",
+  "topic_id": "heat-airflow"
+}

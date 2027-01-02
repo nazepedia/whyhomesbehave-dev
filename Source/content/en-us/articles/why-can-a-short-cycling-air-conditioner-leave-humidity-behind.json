@@ -1,0 +1,187 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why a Short-Cycling AC Can Leave Humidity Behind | Why Homes Behave",
+  "meta_description": "Explains why an air conditioner that cools air too quickly and runs too briefly may fail to remove excess moisture, and why this cannot diagnose an oversized unit remotely.",
+  "h1": "Why Can a Short-Cycling Air Conditioner Leave Humidity Behind?",
+  "dek": "An air conditioner needs enough run time to condense moisture onto its cooling coil. EPA notes that in hot climates, cooling the air too fast can cut runtime short enough to leave excess moisture behind—without diagnosing any specific unit as oversized.",
+  "answer_first": "In hot, humid conditions, if an air conditioner drops air temperature too quickly and shuts off after a short run, it may not run long enough to condense excess water vapor out of the air. That is a condition noted in public guidance, not a remote diagnosis that your equipment is improperly sized.",
+  "claim_ids": [
+    "ACSC-01",
+    "ACSC-02",
+    "ACSC-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "EPA-MOLD-GUIDE-CH2",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "ACSC-01",
+      "text": "In other hot regions, an air conditioner that cools the air too quickly may not run long enough to remove excess moisture from the air.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "In its climate comparison, EPA’s moisture page notes that cooling air too quickly in hot regions may shorten run time enough to leave excess moisture behind.",
+      "limitations": "Describes a possibility, not a test of any specific unit, and does not define how many minutes count as “too fast.” Cannot be used alone to judge equipment sizing."
+    },
+    {
+      "claim_id": "ACSC-02",
+      "text": "When outdoor air is warm and humid, lowering indoor moisture can rely on dehumidification rather than assuming bringing in outdoor air will dry the space.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ],
+      "supports": "EPA’s mold remediation guide for schools and commercial buildings states to use dehumidification when outdoor air is warm and humid, and lists added ventilation only when outdoor air is cool and dry.",
+      "limitations": "Targeted at schools and commercial buildings rather than residential HVAC sizing; gives no dehumidifier capacity recommendation."
+    },
+    {
+      "claim_id": "ACSC-03",
+      "text": "DOE’s 2006 consumer booklet links oversized or poorly installed HVAC systems to higher energy bills, poorer comfort, and moisture or indoor air quality problems.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "The booklet states those potential consequences and points to a contractor performing sizing calculations with ACCA Manual J.",
+      "limitations": "A 2006 consumer overview, not a current equipment code, and includes no Manual J calculation. It directs signs of structural damage to a professional engineer. This article evaluates no specific unit."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "Notes that in hot regions, an AC cooling air too fast may fail to run long enough to remove excess moisture, and lists dehumidification and air conditioning for reducing indoor moisture in hot, humid climates.",
+      "limitations": "General homeowner guidance with no test conditions, brand performance data, or claim that every short-running AC causes humidity problems."
+    },
+    {
+      "source_id": "EPA-MOLD-GUIDE-CH2",
+      "title": "Mold Remediation in Schools and Commercial Buildings Guide: Chapter 2",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage (based on EPA 402-K-01-001, reprinted September 2008)",
+      "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-2",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "States that dehumidification—not simple ventilation—is used to reduce moisture when outdoor air is warm and humid.",
+      "limitations": "From EPA’s school and commercial building mold remediation chapter (EPA 402-K-01-001, reprinted September 2008); not a residential AC spec sheet and not a health risk assessment."
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Links oversized or poorly installed HVAC to bills, comfort, and moisture issues, and directs sizing calculations to ACCA Manual J rather than homeowner guesswork.",
+      "limitations": "January 2006 consumer booklet; does not define how large is oversized, authorize opening equipment, or provide a diagnostic workflow."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A room can clearly feel cooler from the AC while the humidity still feels sticky. That gap does not necessarily mean a hygrometer is broken. Pulling moisture out of air requires time for water vapor to condense onto a cold coil; knocking down air temperature quickly does not automatically mean the water has been removed."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "runtime-and-moisture",
+      "text": "Run Time Controls Whether Moisture Leaves the Air"
+    },
+    {
+      "type": "paragraph",
+      "text": "In comparing moisture issues across climates, EPA adds a concrete caveat: in hot regions, an air conditioner that cools the air too fast may not run long enough to strip out excess moisture. The sentence links “cools too fast” directly to “insufficient run time”—it does not assume that running an AC automatically guarantees dehumidification."
+    },
+    {
+      "type": "source_note",
+      "text": "The scope of EPA’s home moisture page is that an AC cooling too quickly may run too briefly and leave moisture behind.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "outdoor-air-is-not-always-drier",
+      "text": "Warm, Humid Outdoor Air Is Not a Drying Shortcut"
+    },
+    {
+      "type": "paragraph",
+      "text": "A second EPA guide splits outdoor air into two cases: when outdoor air is cool and dry, increased ventilation can lower indoor moisture; when it is warm and humid, dehumidification is the listed approach. Opening a window or pulling in fresh air while running cooling does not automatically dry a house—warm, humid outdoor air can itself be a moisture load."
+    },
+    {
+      "type": "source_note",
+      "text": "Using dehumidification for warm, humid outdoor air—and ventilation for cool, dry outdoor air—comes from EPA’s school and commercial building guide, not a single-family residential spec.",
+      "source_ids": [
+        "EPA-MOLD-GUIDE-CH2"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sizing-is-not-this-page",
+      "text": "The Booklet Links Oversizing to Moisture, Without Giving You a Yardstick"
+    },
+    {
+      "type": "paragraph",
+      "text": "DOE’s 2006 system booklet notes that oversized or poorly installed HVAC systems can raise energy bills, lower comfort, and create moisture and air-quality problems. It then directs sizing to a contractor using ACCA Manual J. It never defines “shuts off quickly” in minutes and never invites homeowners to declare a unit oversized on their own."
+    },
+    {
+      "type": "table",
+      "caption": "What each source document says—and stops short of saying.",
+      "headers": [
+        "Source",
+        "How It Links AC and Moisture",
+        "What It Does Not Do"
+      ],
+      "rows": [
+        [
+          "EPA home moisture page",
+          "Cooling too fast with short run times may leave excess moisture behind.",
+          "Does not judge the tonnage of any specific unit."
+        ],
+        [
+          "EPA school & commercial mold guide",
+          "Uses dehumidification in warm, humid outdoor air and extra ventilation only in cool, dry outdoor air.",
+          "Not a residential AC buying standard."
+        ],
+        [
+          "2006 DOE system booklet",
+          "Notes oversized or poorly installed systems can cause moisture issues; points sizing to Manual J.",
+          "Includes no calculation and does not replace current codes or on-site testing."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "Oversized or poorly installed HVAC can affect bills, comfort, and moisture; sizing is directed to ACCA Manual J rather than homeowner estimation.",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do Not Use This Article to Replace Equipment Remotely",
+      "text": "Short cycles paired with lingering humidity can also involve indoor moisture sources, filters, airflow, thermostat setpoints, or outdoor humidity. This article explains why run time and oversizing appear in public guidance—not what is happening in your specific system."
+    }
+  ],
+  "related_articles": [
+    "why-does-an-air-conditioner-remove-humidity",
+    "why-can-ventilating-with-humid-outdoor-air-raise-indoor-moisture",
+    "how-does-a-dehumidifier-remove-water-from-air"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "AC-SHORT-CYCLE-HUMIDITY",
+  "locale": "en-US",
+  "slug": "why-can-a-short-cycling-air-conditioner-leave-humidity-behind",
+  "translation_of": "AC-SHORT-CYCLE-HUMIDITY",
+  "topic_id": "moisture"
+}

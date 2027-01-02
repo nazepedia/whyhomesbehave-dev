@@ -1,0 +1,122 @@
+{
+  "robots": "inherit",
+  "seo_title": "ストームウィンドウが室内側のガラスを暖かく保つ理由｜住まいの現象研究室",
+  "meta_description": "EPAがストームウィンドウと窓まわりのシーリングによって室内側のガラスが暖かくなり、その表面の結露が減ると説明する理由を紹介します。",
+  "h1": "ストームウィンドウはなぜ室内側のガラスを暖かくするの？",
+  "dek": "EPAはストームウィンドウとシーリングを合わせて説明し、室内側のガラスを暖かくして、その場所での結露を減らすとしています。これは表面温度の説明であり、製品比較ではありません。",
+  "answer_first": "結露は冷えすぎた表面に生じます。EPAは、ストームウィンドウと窓まわりのシーリングによって室内側のガラスが暖かく保たれ、その場所での水分の凝結が減ると説明しています。すべてのストームウィンドウが同じ性能だとも、結露がなくなるとも述べていません。",
+  "claim_ids": [
+    "STWG-01",
+    "STWG-02",
+    "STWG-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "STWG-01",
+      "text": "結露する冷たい表面の温度を高めることは、EPAが挙げる水分管理方法です。ストームウィンドウはそのページに記載された方法の一つです。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAは断熱またはストームウィンドウによって冷たい表面の温度を高められると説明しています。",
+      "limitations": "ストームウィンドウ同士の比較も、温度上昇の数値も示されていません。"
+    },
+    {
+      "claim_id": "STWG-02",
+      "text": "ストームウィンドウと窓まわりのシーリングは、室内側のガラスを暖かく保ち、その場所での水分の凝結を減らします。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAは窓の水分に関する節で、この結果を直接説明しています。",
+      "limitations": "ストームウィンドウとシーリングを一緒に記述しており、それぞれの寄与を分けていません。結露が起こらなくなるとも述べていません。"
+    },
+    {
+      "claim_id": "STWG-03",
+      "text": "窓ガラスに過剰な水分が凝結するのは、ガラスが冷たいからです。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "同じページで窓の水分の直接的な原因として説明されています。",
+      "limitations": "どのガラスも測定されていません。室内の水蒸気量も別の条件です。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "ストームウィンドウによる冷たい表面温度の改善、ストームウィンドウとシーリングによる室内側ガラスの温度上昇と結露の減少、ガラスが冷たいことによる窓の結露。",
+      "limitations": "一般的な指針であり、製品試験や温度差はありません。ほかの水分源への対処に代わるとも述べていません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "追加の窓層は、水を作るものでも、水を消すものでもありません。EPAが説明しているのは、もっと限定された作用です。室内側のガラスをそれほど冷たくしないことで、そのガラス上で水が凝結するのを減らします。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "warmer-glass-is-the-claim",
+      "text": "資料が述べているのはガラスが暖かくなることであり、窓全体の性能評価ではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "水分に関するページでは、結露する冷たい表面の温度を高める方法として、断熱またはストームウィンドウを挙げています。窓についてはさらに具体的に、ストームウィンドウと窓まわりのシーリングが室内側のガラスを暖かく保ち、その場所での水分の凝結を減らすと説明しています。どちらの記述も表面温度の仕組みに関するものです。"
+    },
+    {
+      "type": "source_note",
+      "text": "ストームウィンドウとシーリングが室内側のガラスを暖かく保つという説明は、EPAの住宅内水分に関するページに記載されています。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-glass-is-still-the-reason-water-appears",
+      "text": "水が現れるのは、依然としてガラスが冷たいから"
+    },
+    {
+      "type": "paragraph",
+      "text": "同じページは、窓ガラスに過剰な水分が凝結するのはガラスが冷たいからだと説明しています。したがってストームウィンドウが役立つとすれば、この「冷たさ」を変えるからです。室内の水蒸気が多ければ、ガラスが少し暖かくなっても露点を下回ることがあります。ページは何度暖かくなるかを示しておらず、ストームウィンドウとシーリングの効果も分けていません。"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "「外窓を追加すれば水はもう付かない」。ページが述べているのは減少であり、消滅ではありません。",
+        "「外窓とシーリングの効果は同じ」。記述では両者の寄与を分けていません。",
+        "「これで古い窓を交換すべきか判断できる」。交換については扱っていません。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "室内側と屋外側のストームウィンドウも同じとは限らない",
+      "text": "同じページには、室内側に取り付けたストームウィンドウの方が、屋外側に取り付けたものより効果が高いという説明もあります。それは次の比較事項であり、この記事が構造の詳細図を証明しているわけではありません。"
+    }
+  ],
+  "related_articles": [
+    "why-can-an-interior-storm-window-differ-from-an-exterior-one",
+    "why-does-caulking-around-a-window-change-interior-glass-temperature",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "STORM-WINDOWS-WARMER-GLASS",
+  "locale": "ja",
+  "slug": "why-do-storm-windows-keep-interior-glass-warmer",
+  "translation_of": "STORM-WINDOWS-WARMER-GLASS",
+  "topic_id": "condensation"
+}

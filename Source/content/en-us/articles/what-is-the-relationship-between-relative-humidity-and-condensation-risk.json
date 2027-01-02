@@ -1,0 +1,303 @@
+{
+  "content_id": "whb-cond-relative-humidity-risk-01",
+  "locale": "en-US",
+  "slug": "what-is-the-relationship-between-relative-humidity-and-condensation-risk",
+  "translation_of": "whb-cond-relative-humidity-risk-01",
+  "topic_id": "condensation",
+  "seo_title": "Relative Humidity and Condensation Risk: Understanding Dew Point and Surface Temperature",
+  "meta_description": "Higher relative humidity generally means air is closer to saturation, but condensation still depends on whether a surface is colder than the dew point. The same relative-humidity percentage at different temperatures does not represent the same amount of moisture.",
+  "h1": "What Is the Relationship Between Relative Humidity and Condensation Risk?",
+  "dek": "Relative humidity is an important indicator of how close air is to saturation, but it cannot by itself determine whether condensation will occur. Surface condensation becomes possible when a window, wall, or pipe is colder than the dew point of the air in contact with it. The dew point, in turn, reflects the moisture state of the air.",
+  "answer_first": "High relative humidity generally narrows the difference between air temperature and dew point, making it easier for a cold surface to reach condensation conditions. However, the same relative-humidity percentage at different temperatures can represent different actual moisture contents, so temperature, dew point, and surface conditions must be considered together.",
+  "claim_ids": [
+    "C10-01",
+    "C10-02",
+    "C10-03",
+    "C10-04"
+  ],
+  "source_ids": [
+    "NWS_DEW",
+    "EPA_MOISTURE",
+    "ASHRAE16",
+    "ENERGYSTAR",
+    "EPA_MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "C10-01",
+      "text": "Relative humidity is the ratio of the actual water-vapor pressure in air to the saturation vapor pressure at the same temperature. It is therefore affected by both the moisture state of the air and its temperature.",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The National Weather Service's explanations of dew point and humidity, together with EPA building-moisture material, support the definition of relative humidity as a ratio to saturation at the same temperature and show that it changes with temperature.",
+      "limitations": "The meteorological material uses outdoor air as its example. Indoor assessment still requires measurements of indoor temperature and moisture conditions; outdoor comfort cannot be used as a direct proxy."
+    },
+    {
+      "claim_id": "C10-02",
+      "text": "When other conditions are equal, higher relative humidity generally means the air is closer to saturation and the gap between dew point and air temperature is smaller.",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "risk_level": "GREEN",
+      "supports": "National Weather Service dew-point examples show that the same relative humidity can correspond to different dew points at different air temperatures. EPA material also explains that temperature changes affect relative humidity.",
+      "limitations": "Temperature and moisture conditions must be considered in comparisons; a single relative-humidity reading is insufficient to calculate the absolute moisture content of different rooms."
+    },
+    {
+      "claim_id": "C10-03",
+      "text": "Condensation may occur when a surface is colder than the dew point of the air in contact with it. At the same indoor relative humidity, windows and walls can have different condensation risks because their surface temperatures differ.",
+      "source_ids": [
+        "ASHRAE16",
+        "ENERGYSTAR"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE condensation principles and ENERGY STAR window guidance state that a surface is subject to condensation when its temperature falls below the dew point of the air in contact with it.",
+      "limitations": "The sources describe general physical conditions and window examples. They do not imply that different walls and window frames will condense simultaneously at the same indoor humidity; local surface temperatures must be assessed individually."
+    },
+    {
+      "claim_id": "C10-04",
+      "text": "The EPA recommends reducing excessive indoor humidity to limit mold risk and identifies source exhaust, air conditioning, and dehumidifiers as moisture-control methods. Its recommended range is not a fixed threshold that guarantees no surface will condense.",
+      "source_ids": [
+        "EPA_MOLD"
+      ],
+      "risk_level": "GREEN",
+      "supports": "The EPA's “Ten Things You Should Know about Mold” recommends keeping indoor humidity between 30% and 60% and exhausting moisture sources such as bathrooms, clothes drying, and cooking.",
+      "limitations": "This range is general advice for reducing mold risk, not a guaranteed condensation-prevention threshold for all climates, glazing types, or surface temperatures."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS_DEW",
+      "title": "Dew Point vs. Humidity",
+      "publisher": "U.S. National Weather Service",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "supports": "Explains that relative humidity is affected by temperature, while dew point more directly reflects the moisture state of the air.",
+      "limitations": "The meteorological material explains atmospheric conditions; assessing condensation on building surfaces also requires the actual surface temperature.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOISTURE",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0",
+      "supports": "Provides the physical definition of relative humidity, a dew-point/relative-humidity chart, and an explanation of condensation when air reaches its dew point and contacts a cold surface.",
+      "limitations": "The psychrometric-chart examples in the document use specific pressure and temperature conditions and should not be treated as fixed thresholds for every room.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "ASHRAE16",
+      "title": "2016 ASHRAE Handbook—HVAC Systems and Equipment：Chapter 22, Humidifiers",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/COVID-19/SI_S16_Ch22Humidifiers.pdf",
+      "supports": "Explains that indoor surfaces below the dew point can condense and that windows and localized thermal bridges create surface-temperature differences.",
+      "limitations": "The chapter is not a regulation or universal setting for household humidity control.",
+      "accessed_at": "2027-01-01",
+      "source_type": "standards_body",
+      "published_at": ""
+    },
+    {
+      "source_id": "ENERGYSTAR",
+      "title": "Residential Windows, Doors, & Skylights",
+      "publisher": "ENERGY STAR, the energy-efficiency program jointly administered by the U.S. Environmental Protection Agency and Department of Energy",
+      "url": "https://www.energystar.gov/products/res_windows_doors_skylights",
+      "supports": "Confirms that the interior surface of a window can condense when it falls below the indoor-air dew point and notes that indoor humidity management can help reduce window condensation.",
+      "limitations": "The guide uses windows as examples and cannot independently determine condensation risk for walls or other materials.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government_program",
+      "published_at": ""
+    },
+    {
+      "source_id": "EPA_MOLD",
+      "title": "Ten Things You Should Know about Mold",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/ten-things-you-should-know-about-mold",
+      "supports": "Recommends keeping indoor relative humidity within a lower range and using exhaust ventilation, air conditioning, or dehumidification to reduce moisture conditions that support mold growth.",
+      "limitations": "Humidity recommendations in general prevention guidance are not guaranteed values for every climate, building assembly, or surface temperature.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-rh-tells-us",
+      "text": "What Does Relative Humidity Tell Us?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Relative humidity indicates how the current water-vapor pressure in air compares with the saturation vapor pressure at the same temperature. The closer the value is to 100%, the closer the air is to saturation. Because saturation vapor pressure changes with temperature, however, relative humidity alone does not represent the total amount of moisture in the air."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "text": "The National Weather Service's dew-point and humidity explanations and the EPA building-moisture guide provide the basic definitions linking relative humidity, saturation, and dew point."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-temperature-matters",
+      "text": "Why Doesn't the Same Relative Humidity Always Mean the Same Moisture Content?"
+    },
+    {
+      "type": "paragraph",
+      "text": "At saturation, warmer air can have a higher water-vapor pressure. Therefore, two rooms at different temperatures can have the same relative humidity but different dew points. Conversely, when air is heated without changing its moisture content, relative humidity generally falls while the dew point remains approximately the same."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE"
+      ],
+      "text": "National Weather Service examples show that relative humidity changes with air temperature; the same percentage does not indicate the same moisture condition at different temperatures."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "surface-temperature-controls-condensation",
+      "text": "Condensation Also Depends on Surface Temperature"
+    },
+    {
+      "type": "paragraph",
+      "text": "Condensation does not automatically occur just because an indoor hygrometer shows a particular percentage. ASHRAE and ENERGY STAR explain that a surface is subject to condensation when its temperature falls below the dew point of the air in contact with it. Thus, at the same room humidity, poorly insulated glass, metal window frames, or thermal-bridge locations may develop droplets before warmer wall surfaces do."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "ENERGYSTAR"
+      ],
+      "text": "ASHRAE condensation principles and ENERGY STAR window guidance support comparing local glass or wall surface temperatures with the indoor-air dew point."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "What to observe",
+        "What it can tell you",
+        "What it cannot tell you on its own"
+      ],
+      "rows": [
+        [
+          "Relative humidity (RH)",
+          "How close is the air to saturation at its current temperature?",
+          "It cannot determine by itself which surface will condense."
+        ],
+        [
+          "Dew point",
+          "To what temperature would the air need to cool to become saturated?",
+          "It cannot by itself show whether a surface is already below the dew point."
+        ],
+        [
+          "Surface temperature",
+          "How cold is the surface of a window, wall, or pipe?",
+          "It does not indicate the moisture state of the air and must be compared with the dew point."
+        ]
+      ],
+      "caption": "What Relative Humidity, Dew Point, and Surface Temperature Each Tell You"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE",
+        "ASHRAE16"
+      ],
+      "text": "The physical basis for dew point and surface condensation is drawn from NWS, EPA, and ASHRAE material. Relative humidity, dew point, and surface temperature answer different questions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "humidity-management",
+      "text": "What Should Indoor Humidity Be?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The EPA's mold-prevention material recommends reducing excessive indoor humidity and gives a relative-humidity range of 30% to 60% as a management target for reducing mold risk. It also recommends exhausting moisture from bathrooms, clothes drying, and other sources outdoors, and using air conditioning or dehumidification when needed. This is general management advice; staying below a particular percentage does not guarantee that every window and wall will remain free of condensation."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "EPA_MOLD"
+      ],
+      "text": "EPA mold-prevention guidance recommends maintaining indoor humidity between 30% and 60% and exhausting moisture generated by bathrooms, cooking, and other activities."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "A Humidity Percentage Is Not a Universal Safety Threshold",
+      "text": "In cold weather, with single-pane glass, metal window frames, or localized insulation deficiencies, cold surfaces may still fall below the dew point even when indoor relative humidity is not particularly high. Conversely, warmer surfaces may not immediately develop visible droplets even at higher indoor relative humidity."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "ASHRAE16",
+        "ENERGYSTAR",
+        "EPA_MOLD"
+      ],
+      "text": "EPA humidity recommendations should be understood together with ASHRAE and ENERGY STAR surface-condensation principles: indoor humidity management does not replace inspection of locally cold surfaces."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "practical-check",
+      "text": "A More Complete Assessment"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Record room temperature and relative humidity, then calculate or read the dew point.",
+        "Measure surface temperatures at likely condensation locations, such as the lower edge of window glass, window frames, or exterior-wall corners.",
+        "If the surface temperature is below the dew point, condensation conditions exist. If not, leaks or other moisture sources should still be considered.",
+        "Observe whether dampness changes with the season, cooking, showering, or ventilation operation."
+      ],
+      "style": "ordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "EPA_MOISTURE",
+        "ASHRAE16"
+      ],
+      "text": "These observation steps follow the dew-point and surface-temperature principles described by NWS, EPA, and ASHRAE. Measurements should still be considered alongside other possible causes, such as leaks."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway",
+      "text": "Key Point"
+    },
+    {
+      "type": "paragraph",
+      "text": "Relative humidity helps characterize indoor air, while dew point indicates how far the air can cool before becoming saturated. A proper condensation assessment compares dew point with local surface temperature; it cannot be based on a single humidity percentage."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "NWS_DEW",
+        "ASHRAE16",
+        "EPA_MOLD"
+      ],
+      "text": "The conclusions are based on the NWS explanation of dew point, ASHRAE surface-condensation conditions, and EPA recommendations for indoor humidity management."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-dew-point-and-why-does-it-matter-indoors",
+    "what-happens-when-warm-moist-air-hits-a-cold-surface",
+    "why-can-a-cold-wall-in-a-corner-show-mold"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit"
+}

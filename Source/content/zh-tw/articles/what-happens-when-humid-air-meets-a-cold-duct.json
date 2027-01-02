@@ -1,0 +1,241 @@
+{
+  "content_id": "what-happens-when-humid-air-meets-a-cold-duct",
+  "locale": "zh-TW",
+  "slug": "what-happens-when-humid-air-meets-a-cold-duct",
+  "translation_of": "what-happens-when-humid-air-meets-a-cold-duct",
+  "topic_id": "moisture",
+  "seo_title": "潮濕空氣遇到冰冷風管會怎樣？露點與凝結水",
+  "meta_description": "當風管表面低於周圍空氣的露點，水氣可能凝結成水滴；保溫不連續、接縫漏氣及高濕度都會增加風管受潮風險。",
+  "h1": "潮濕空氣碰到冰冷風管時會發生什麼事？",
+  "dek": "風管外壁是否結露，取決於表面溫度與周圍空氣露點的關係，而不只是冷氣設定溫度。",
+  "answer_first": "潮濕空氣接觸低於露點的風管表面時會凝結；適當隔熱、氣密與凝結水排放有助降低水分對風管及鄰近材料的影響。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "當潮濕空氣接觸低於該空氣露點的風管外表面時，水蒸氣可能凝結成液態水。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「Should You Have the Air Ducts in Your Home Cleaned?」、「Building Science Introduction — Moisture Flow」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "未充分隔熱或密封的冷風管，在溫暖潮濕的非空調空間中較容易形成凝結水，水分可能進一步影響風管、保溫層及鄰近材料。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "來源 「Sufficient Cavity Space for Flex Ducts」、「Should You Have the Air Ducts in Your Home Cleaned?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "降低風管外表面凝結風險，通常需同時檢查保溫層連續性、接縫氣密性及周圍空氣的濕度。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "來源 「Sufficient Cavity Space for Flex Ducts」、「Should You Have the Air Ducts in Your Home Cleaned?」 涵蓋此主張涉及的原理或實務議題，可作為一般性說明依據；支持範圍以來源實際內容為限。",
+      "limitations": "來源未對本文所指個別住宅進行現場檢查或測量；實際結果仍須依建築構造、材料、氣候、設備及使用條件判斷。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Sufficient Cavity Space for Flex Ducts",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/resource-guides/sufficient-cavity-space-flex-ducts",
+      "supports": "說明溫暖潮濕空氣接觸輸送冷氣的低溫風管表面時可能凝結，未充分隔熱的風管可造成鏽蝕及周邊材料黴菌風險。",
+      "limitations": "文章以風管配置與安裝為主，未提供所有風管系統的通用露點或隔熱厚度數值。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Should You Have the Air Ducts in Your Home Cleaned?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned",
+      "supports": "定義當表面溫度低於周圍空氣露點時會發生凝結，並建議適當密封、隔熱風管及妥善排出冷卻盤管凝結水。",
+      "limitations": "資料主要討論住宅風管受潮及維護，不代表所有風管出水都源自同一位置或原因。",
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "說明空氣可攜帶水氣，當潮濕空氣流經低於露點的表面時會凝結。",
+      "limitations": "提供一般水分傳輸原理，具體凝結量仍取決於空氣含濕量、表面溫度與氣流條件。",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "冷氣運轉時，送風管內部溫度會下降。如果管外的空氣溫暖而潮濕，水氣便可能在風管外壁遇冷。只要外壁溫度低於周圍空氣的露點，空氣中的部分水蒸氣就會轉成水滴，這種現象和夏天冰飲杯外壁冒水珠的原理相同。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "text": "EPA 與 DOE Building America 資料以露點解釋冷表面凝結及空氣攜濕的機制。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-condensation-appears",
+      "text": "凝結水可能出現在哪裡？"
+    },
+    {
+      "type": "paragraph",
+      "text": "如果風管位於閣樓、爬行空間、車庫或其他未空調區域，周圍空氣可能比風管表面溫暖且潮濕。當保溫不足、接縫漏氣，或保溫層有破損時，風管外表面便更容易與潮濕空氣接觸。凝結水可能停留在金屬表面，也可能被保溫材料吸收，最後波及天花板、木材或其他鄰近部位。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "PNNL 說明未充分隔熱的冷風管可造成周圍材料受潮；EPA 建議密封及隔熱位於非空調空間的風管。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-insulation-matters",
+      "text": "風管保溫與氣密為什麼重要？"
+    },
+    {
+      "type": "paragraph",
+      "text": "保溫層能降低外部表面變得過冷的機會；接縫密封則能減少潮濕空氣接觸冷表面的機會。若保溫材料接縫沒有連續封合，或管道穿越牆體時留下空隙，局部仍可能形成冷點。只增加保溫厚度而忽略破損、漏氣或周圍濕度，也未必能解決所有凝結問題。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "來源強調風管隔熱、密封與凝結水管理；實際修復方式應依風管材料、位置及系統設計選擇。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "distinguish-normal-condensate",
+      "text": "不要把所有水都當成風管外壁凝結"
+    },
+    {
+      "type": "paragraph",
+      "text": "空調冷卻盤管本來就會從空氣中移除水分，凝結水應由集水盤及排水管順利排走。若排水盤積水、排水管堵塞或風管接頭漏水，水可能從系統其他部位出現。觀察水跡位置、風管外表面是否有水珠，以及保溫層是否潮濕，有助於縮小問題範圍。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02"
+      ],
+      "text": "EPA 指出冷卻盤管、凝結水盤及排水狀況都是風管系統受潮管理的重要環節。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "若保溫層已濕透、天花板出現水漬，或風管內有持續積水與異味，宜由合格 HVAC 技術人員檢查系統，而不是只在外面加貼材料。",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "title": "注意事項"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "PNNL 與 EPA 資料均指出風管受潮需處理水分來源，並檢查隔熱、密封及冷卻盤管排水。",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "重點整理"
+    },
+    {
+      "type": "paragraph",
+      "text": "潮濕空氣遇到冰冷風管，關鍵在於風管表面是否低於露點。連續的保溫、接縫氣密及適當的室內濕度控制，可以降低外壁凝結風險；若已經出水，還需要區分外壁凝結、冷卻盤管排水及管線漏水。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "資料來源支持本段所述的建築物理原理；實際結果仍會受材料、構造、氣候與使用條件影響。",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "how-does-relative-humidity-change-with-temperature",
+    "what-is-the-role-of-ventilation-in-moisture-control",
+    "why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

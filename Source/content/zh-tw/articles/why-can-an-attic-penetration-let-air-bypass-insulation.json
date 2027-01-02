@@ -1,0 +1,148 @@
+{
+  "robots": "inherit",
+  "seo_title": "閣樓開孔為什麼會讓空氣繞過隔熱層｜住宅現象研究室",
+  "meta_description": "說明電線、風管、燈具與閣樓入口等孔洞如何讓空氣繞過隔熱材，以及資料要求在樓板處處理這些通道。",
+  "h1": "閣樓的貫穿孔，為什麼會讓空氣繞過隔熱材？",
+  "dek": "隔熱材鋪在樓板上時，空氣若從電線孔、風管或閣樓入口繞過去，就沒有穿過那層材料。能源部稱這類隱藏通道為 bypass。",
+  "answer_first": "若頂樓和閣樓之間的孔洞沒有密封，室內空氣可以從電線、管線、燈具、風管和閣樓入口繞過隔熱層。2006 年手冊把這種隱藏通道稱為 bypass，並說它們通常要在閣樓樓板處密封。耐久閣樓指南則點名要檢查這些位置。",
+  "claim_ids": [
+    "ATPB-01",
+    "ATPB-02"
+  ],
+  "source_ids": [
+    "DOE-DURABLE-ATTICS",
+    "DOE-HOUSE-SYSTEM-2006"
+  ],
+  "claims": [
+    {
+      "claim_id": "ATPB-01",
+      "text": "許多住宅在頂層樓板與閣樓之間缺乏足夠氣密；應檢查風管、電線、管線、燈具與閣樓入口周圍的縫。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ],
+      "supports": "《Consumer Guide to Durable Attics》的密封步驟。",
+      "limitations": "清單是檢查位置，不是證明每一個孔都在漏。指南並建議由住宅性能承包商判斷水分是否進入閣樓。"
+    },
+    {
+      "claim_id": "ATPB-02",
+      "text": "bypass 是隱藏的管道、靜壓箱或其他空氣空間，閣樓或地板下的空氣經此與住家連通；手冊說它們通常在閣樓樓板以填縫、硬質板和噴發泡密封。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ],
+      "supports": "2006 年手冊對 bypass 的定義與典型密封位置。",
+      "limitations": "密封材料是手冊舉例，不是本文的施工指示。手冊要求有結構損壞時聯繫專業工程師。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "DOE-DURABLE-ATTICS",
+      "title": "Consumer Guide to Durable Attics (DOE/EE-2466)",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guide",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Durable%20Attics_081221.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "頂樓與閣樓之間常缺氣密；檢查風管、電線、管線、燈具和入口。",
+      "limitations": "消費者指南 DOE/EE-2466。檢查清單不是氣密測試結果。"
+    },
+    {
+      "source_id": "DOE-HOUSE-SYSTEM-2006",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "bypass 的定義，以及通常在閣樓樓板密封的說法。",
+      "limitations": "2006 年手冊中的定義與材料舉例，不是工法許可。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "閣樓隔熱材的熱阻，只作用在熱和空氣真的要穿過它的時候。一個通往樓下的孔，等於在材料旁邊開了一條空氣通道。通道裡的空氣不會排隊通過玻璃纖維。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-guide-lists-the-holes",
+      "text": "指南點名的是貫穿，不是整片樓板"
+    },
+    {
+      "type": "paragraph",
+      "text": "耐久閣樓指南寫：許多住宅在頂層和閣樓之間缺乏足夠的氣密。它要人檢查風管、電線、管線、燈具和閣樓入口周圍的縫。這些都是樓板被打穿之後留下的邊緣。暖而濕的空氣若從廚房、浴室或烘衣路徑來到這裡，走的就是這些邊緣。"
+    },
+    {
+      "type": "source_note",
+      "text": "貫穿位置的清單出自能源部耐久閣樓指南。",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "bypass-is-the-name-for-the-hidden-path",
+      "text": "手冊把隱藏通道叫做 bypass"
+    },
+    {
+      "type": "paragraph",
+      "text": "2006 年手冊定義：bypass 是隱藏的通道、靜壓箱或其他空氣空間，閣樓或地板下的空氣經由它們與住家連通。它說這些通道通常在閣樓樓板密封。也就是說，要擋的是空氣進入隔熱層所在的那個平面，而不是在隔熱材上面再蓋一層希望空氣自己停住。"
+    },
+    {
+      "type": "table",
+      "caption": "孔洞和隔熱層的關係。",
+      "headers": [
+        "位置",
+        "空氣可能怎麼走",
+        "不能因此斷定"
+      ],
+      "rows": [
+        [
+          "電線、管線、燈具邊緣",
+          "繞過樓板上的隔熱材。",
+          "這個孔現在一定在漏。"
+        ],
+        [
+          "閣樓入口",
+          "入口蓋板本身可能是樓板上的一塊缺口。",
+          "入口的隔熱值已經足夠。"
+        ],
+        [
+          "風管穿過處",
+          "風管周圍的縫是另一條通道。",
+          "風管內部的風量。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "bypass 的定義，以及通常在閣樓樓板密封的說法。",
+      "source_ids": [
+        "DOE-HOUSE-SYSTEM-2006"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "清單不是自己去噴發泡的理由",
+      "text": "手冊舉了填縫和噴發泡，但也把結構安全留給專業人員。本文只解釋空氣為什麼可以不經過隔熱材。"
+    }
+  ],
+  "related_articles": [
+    "how-can-air-leaks-carry-moisture-into-an-attic",
+    "why-does-heat-move-through-an-attic-floor",
+    "why-seal-air-leaks-before-adding-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "ATTIC-PENETRATION-BYPASS",
+  "locale": "zh-TW",
+  "slug": "why-can-an-attic-penetration-let-air-bypass-insulation",
+  "translation_of": "ATTIC-PENETRATION-BYPASS",
+  "topic_id": "heat-airflow"
+}

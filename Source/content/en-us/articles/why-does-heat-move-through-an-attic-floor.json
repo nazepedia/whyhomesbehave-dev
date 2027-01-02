@@ -1,0 +1,185 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Heat Moves Through an Attic Floor | Why Homes Behave",
+  "meta_description": "The attic floor is the ceiling of the rooms. Insulation resists heat crossing it. Air leaks and bare joists are paths the insulation does not close.",
+  "h1": "Why Does Heat Move Through an Attic Floor?",
+  "dek": "In summer the attic is full of super-heated air. In winter the rooms are the warm side. Either way the ceiling is the plane heat and air try to cross.",
+  "answer_first": "ENERGY STAR says insulation at a vented attic resists heat transfer into the house, while air sealing blocks heat and moist air from the rooms. The Building America Solution Center adds the conditions: the air barrier should be continuous and in full contact with the insulation, holes should be sealed, and batts that leave joists exposed are thermal bridges. Heat moves through that floor because the ceiling is the boundary under a hot or cold attic, and because gaps and wood framing are not the same as a continuous insulated plane. No page here sets one R-value for every house.",
+  "claim_ids": [
+    "ATF-01",
+    "ATF-02",
+    "ATF-03"
+  ],
+  "source_ids": [
+    "ESTAR-ATTIC",
+    "BASC-ATTIC"
+  ],
+  "claims": [
+    {
+      "claim_id": "ATF-01",
+      "text": "Insulation resists attic heat moving into the house, and air sealing blocks air that would carry heat across.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ],
+      "supports": "ENERGY STAR states both roles for a vented attic.",
+      "limitations": "It does not give one R-value or a savings figure."
+    },
+    {
+      "claim_id": "ATF-02",
+      "text": "Exposed joists and open ceiling holes are paths around the insulation.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "BASC-ATTIC"
+      ],
+      "supports": "The guide calls exposed joists thermal bridging and lists the holes to seal.",
+      "limitations": "It does not measure how many degrees those paths add in one room."
+    },
+    {
+      "claim_id": "ATF-03",
+      "text": "Heat crosses the attic floor whenever the air barrier or the insulation is incomplete.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "ESTAR-ATTIC",
+        "BASC-ATTIC"
+      ],
+      "supports": "The two guides describe those layers as the boundary under attic heat.",
+      "limitations": "A code-compliant ceiling can still transfer some heat. Incomplete is not the only case."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ESTAR-ATTIC",
+      "title": "About Attic Ventilation",
+      "publisher": "ENERGY STAR",
+      "source_type": "Government energy-efficiency guidance",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/about-attic-ventilation",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "ENERGY STAR explains that winter airflow through a vented attic helps keep the attic cold, which reduces ice-dam potential, while insulation and air sealing block heat and moist air from the rooms below. In summer, natural airflow in a well-vented attic moves super-heated air out and removes moisture, and insulation resists heat transfer into the house. Soffit vents should not be covered with insulation. If soffits are blocked and the attic is not sealed from the house, an attic fan can pull conditioned air upward and make cooling equipment work harder.",
+      "limitations": "This describes a common vented attic. An unvented or conditioned attic uses a different assembly and should not be altered by copying vented-attic steps."
+    },
+    {
+      "source_id": "BASC-ATTIC",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The Building America Solution Center says the ceiling air barrier in a vented attic should be continuous and in full contact with the insulation. Holes at the hatch, fans, recessed lights, electrical boxes, and plumbing stacks should be sealed. Baffles keep a ventilation channel at vented rafter bays. Batts that leave joists exposed are an example of thermal bridging. Materials that tear easily, such as kraft paper, should not be relied on as the air barrier.",
+      "limitations": "Required insulation levels vary by climate and adopted code. The guide does not set one R-value for every house, and it addresses vented-attic ceilings rather than insulated roof decks."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "boundary",
+      "text": "The attic floor is the thermal boundary"
+    },
+    {
+      "type": "paragraph",
+      "text": "In summer, ENERGY STAR says a vented attic collects super-heated air, and insulation resists that heat moving into the house. In winter the same insulation, with air sealing, blocks heat from the rooms so the attic can stay cold. The “floor” of the attic is the ceiling you live under. Heat crosses it in whichever direction the attic and the rooms differ."
+    },
+    {
+      "type": "source_note",
+      "text": "Insulation resists the transfer. It is not described as stopping it absolutely.",
+      "source_ids": [
+        "ESTAR-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air",
+      "text": "Air carries heat the insulation never touches"
+    },
+    {
+      "type": "paragraph",
+      "text": "ENERGY STAR pairs insulation with air sealing because moist, heated room air can move through ceiling leaks into the attic. The Solution Center lists the usual holes: the hatch, bath fans, recessed lights, electrical boxes, and plumbing stacks. Air that takes those paths does not have to conduct slowly through the insulation. It arrives on the other side already warm."
+    },
+    {
+      "type": "source_note",
+      "text": "An air barrier has to be continuous, and in contact with the insulation.",
+      "source_ids": [
+        "BASC-ATTIC"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "bridges",
+      "text": "Wood joists are a built-in bridge"
+    },
+    {
+      "type": "paragraph",
+      "text": "The same guide says batts that leave joists exposed are an example of thermal bridging. The wood is a solid path from the attic side to the ceiling side, repeated every bay. Covering only the cavities leaves a grid of warmer or colder lines. Materials that tear easily, such as kraft paper facing, should not be relied on as the air barrier that is supposed to sit with that insulation."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "no-r",
+      "text": "There is no universal thickness on these pages"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Solution Center says required insulation levels vary by climate and code, and it does not set one R-value for every house. ENERGY STAR’s ventilation page likewise tells you what insulation does — resist heat — not how many inches to buy. Adding thickness over open holes, or over blocked soffit vents, misses the assembly both pages describe."
+    },
+    {
+      "type": "table",
+      "caption": "Paths across the attic floor",
+      "headers": [
+        "Path",
+        "What crosses",
+        "What the guides ask"
+      ],
+      "rows": [
+        [
+          "Through insulation",
+          "Heat, resisted",
+          "Keep the insulation continuous"
+        ],
+        [
+          "Through ceiling leaks",
+          "Warm, often moist air",
+          "Seal hatch, fans, lights, plumbing"
+        ],
+        [
+          "Through exposed joists",
+          "Heat by conduction",
+          "Do not leave the framing as a bare bridge"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Seal the large ceiling holes before expecting insulation to do the whole job.",
+        "Keep insulation in contact with the air barrier, not draped with gaps.",
+        "Keep soffit channels open; do not bury the intake vents.",
+        "Do not copy a neighbor’s thickness as if these pages required it."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Vented attic, not every roof",
+      "text": "Both pages describe a vented attic with insulation at the ceiling. An unvented roof deck is a different assembly and should not be “fixed” by copying these steps."
+    }
+  ],
+  "related_articles": [
+    "why-is-the-attic-so-hot",
+    "why-seal-air-leaks-before-adding-insulation",
+    "what-is-thermal-bridging-in-a-house"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "HEAT-THROUGH-ATTIC-FLOOR",
+  "locale": "en-US",
+  "slug": "why-does-heat-move-through-an-attic-floor",
+  "translation_of": "HEAT-THROUGH-ATTIC-FLOOR",
+  "topic_id": "heat-airflow"
+}

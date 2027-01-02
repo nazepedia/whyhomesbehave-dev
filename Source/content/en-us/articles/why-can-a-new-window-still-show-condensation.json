@@ -1,0 +1,313 @@
+{
+  "content_id": "whb-cond-03-09",
+  "locale": "en-US",
+  "slug": "why-can-a-new-window-still-show-condensation",
+  "translation_of": "whb-cond-03-09",
+  "topic_id": "condensation",
+  "seo_title": "Why Can a New Window Still Develop Condensation? | Home Behavior Research",
+  "meta_description": "Explore five common reasons condensation may persist—or appear for the first time—after new windows are installed: reduced incidental ventilation due to improved airtightness, moisture released while building materials dry, differences in product specifications, installation thermal bridges and obstructive curtains, and indoor moisture sources combined with extreme weather.",
+  "h1": "Why Can a New Window Still Develop Condensation?",
+  "dek": "A new window can improve airtightness and thermal resistance, but it cannot dehumidify the home. Better airtightness may reduce unintended air exchange through old gaps, making previously unnoticed indoor moisture problems visible.",
+  "answer_first": "Condensation on a new window does not necessarily mean the window is defective. It often depends on five groups of conditions: a highly airtight replacement window may eliminate incidental ventilation through the old frame and allow moisture to accumulate; renovation materials may still release residual moisture; the new product may not have a thermally broken frame or warm-edge double glazing; installation thermal bridges or curtains may restrict airflow; and indoor moisture-generating activities or extreme cold may contribute. First determine whether moisture is on the room-side surface, outdoors, or between the panes, then assess temperature, humidity, and airflow.",
+  "risk_level": "YELLOW",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "text": "Replacing a leaky window with a more airtight one can reduce unintended air exchange through the frame. Unless adequate ventilation is maintained mechanically, through exhaust, or by other means, indoor moisture may accumulate more readily. The actual effect depends on outdoor moisture content, occupant activities, and the ventilation setup.",
+      "risk_level": "GREEN",
+      "supports": "The cited resources—“Energy Saver: Ventilation,” “Mould in Housing: Condensation on Windows and Moisture Management,” and “Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control”—address the physical mechanisms or residential design principles behind this claim and support it as a general explanation.",
+      "limitations": "The sources provide general principles or technical guidance; they do not include an on-site inspection or numerical simulation of any particular home. Actual results depend on the building assembly, climate, equipment, and occupancy conditions."
+    },
+    {
+      "claim_id": "C02",
+      "source_ids": [
+        "S03",
+        "S05"
+      ],
+      "text": "Cement mortar, joint compound, wood, and other wet-applied materials in newly built or renovated homes may retain moisture after construction and gradually release it into indoor air as they dry. The amount and duration depend on the materials, their moisture content at installation, and drying conditions.",
+      "risk_level": "GREEN",
+      "supports": "The cited resources—“Mould in Housing: Condensation on Windows and Moisture Management” and “Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control”—address the physical mechanisms or residential design principles behind this claim and support it as a general explanation.",
+      "limitations": "The sources provide general principles or technical guidance; they do not include an on-site inspection or numerical simulation of any particular home. Actual results depend on the building assembly, climate, equipment, and occupancy conditions."
+    },
+    {
+      "claim_id": "C03",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "text": "New windows do not all have the same performance. Glazing layers, Low-E coatings, gas fills, spacers, and whether the frame has a thermal break all affect whole-window heat transfer and interior surface temperatures. Condensation can therefore still occur under humid or cold conditions.",
+      "risk_level": "GREEN",
+      "supports": "The cited resources—“Energy Saver: Windows, Doors, and Skylights” and “Purchasing Energy-Efficient Residential Windows, Doors, and Skylights”—address the physical mechanisms or residential design principles behind this claim and support it as a general explanation.",
+      "limitations": "The sources provide general principles or technical guidance; they do not include an on-site inspection or numerical simulation of any particular home. Actual results depend on the building assembly, climate, equipment, and occupancy conditions."
+    },
+    {
+      "claim_id": "C04",
+      "source_ids": [
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "text": "Discontinuities in insulation or airtightness where the frame meets the wall can create localized cold spots or air leaks. Heavy curtains and furniture may also reduce the amount of warm air reaching the glass, leaving parts of the surface colder. These factors should be checked separately; not all condensation originates in the window unit itself.",
+      "risk_level": "GREEN",
+      "supports": "The cited resources—“Mould in Housing: Condensation on Windows and Moisture Management,” “Purchasing Energy-Efficient Residential Windows, Doors, and Skylights,” and “Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control”—address the physical mechanisms or residential design principles behind this claim and support it as a general explanation.",
+      "limitations": "The sources provide general principles or technical guidance; they do not include an on-site inspection or numerical simulation of any particular home. Actual results depend on the building assembly, climate, equipment, and occupancy conditions."
+    },
+    {
+      "claim_id": "C05",
+      "source_ids": [
+        "S06",
+        "S03"
+      ],
+      "text": "Showers, cooking, indoor clothes drying, and humidifiers add moisture to indoor air. Reducing moisture sources, using appropriate exhaust ventilation, and controlling indoor humidity can reduce dampness and mold risk, but cannot guarantee that every window type will remain condensation-free in all weather.",
+      "risk_level": "GREEN",
+      "supports": "The cited resources—“A Brief Guide to Mold, Moisture and Your Home” and “Mould in Housing: Condensation on Windows and Moisture Management”—address the physical mechanisms or residential design principles behind this claim and support it as a general explanation.",
+      "limitations": "The sources provide general principles or technical guidance; they do not include an on-site inspection or numerical simulation of any particular home. Actual results depend on the building assembly, climate, equipment, and occupancy conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Energy Saver: Ventilation",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/energysaver/ventilation",
+      "source_type": "government",
+      "supports": "Supports the principle that improving building-envelope airtightness (for example, by replacing old, leaky windows) reduces unintended air exchange, making it important to balance mechanical ventilation with indoor moisture dilution.",
+      "limitations": "The DOE page provides general system-level information. Actual ventilation requirements must be calculated based on home volume, occupancy, moisture generation, and climate.",
+      "claim_ids": [
+        "C01"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Energy Saver: Windows, Doors, and Skylights",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/energysaver/windows-doors-and-skylights",
+      "source_type": "government",
+      "supports": "Supports the fact that window specifications—including single, double, or triple glazing; frame materials; thermal breaks; Low-E coatings; and spacers—can produce substantial differences in thermal performance and surface temperature.",
+      "limitations": "Does not provide product-comparison data for specific brands or product lines in a particular region or market.",
+      "claim_ids": [
+        "C03"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Mould in Housing: Condensation on Windows and Moisture Management",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "url": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/content/en/mould-information-for-occupants.pdf",
+      "source_type": "government",
+      "supports": "Supports explanations of the “airtightness paradox,” in which condensation appears for the first time after replacing leaky old windows with airtight new ones; moisture release during early new construction or renovation; and management of everyday indoor moisture sources.",
+      "limitations": "The CMHC guidance primarily addresses homes in cold-winter climates. In hot, humid summer climates, improved airtightness must also be paired with dehumidification and latent-load management through air conditioning.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04",
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S04",
+      "title": "Residential Product Certification",
+      "publisher": "National Fenestration Rating Council (NFRC)",
+      "url": "https://nfrc.org/residential/",
+      "source_type": "rating_organization",
+      "supports": "NFRC residential product certification explains third-party ratings for windows, doors, and skylights, including U-factor, SHGC, visible transmittance, air leakage, and condensation-resistance metrics. It supports the discussion of whole-product performance labels.",
+      "limitations": "NFRC ratings compare product performance based on standardized testing or simulation. They do not guarantee that condensation will never occur under specific installation conditions, nor do they diagnose installation-joint problems.",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S05",
+      "title": "Keeping the Heat In — Chapter 4: Comprehensive Air Leakage Control",
+      "publisher": "Natural Resources Canada (NRCan)",
+      "url": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/pdf/housing/Chapter4_e.pdf",
+      "source_type": "government",
+      "supports": "Supports an integrated explanation of how moisture released during the drying period of new construction, ventilation management after airtightness improvements, installation thermal bridges around windows, and airflow affect condensation risk.",
+      "limitations": "NRCan materials are primarily based on experience in Canada's cold climate, but the physical principles of airtightness and building-material drying are broadly applicable.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S06",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government",
+      "supports": "Supports keeping indoor relative humidity below 60% (with 30%–50% often cited as an ideal range) and exhausting moisture-generating rooms directly outdoors.",
+      "limitations": "This is general indoor mold-prevention guidance. During extreme cold snaps, brief condensation may still occur on some frames or lower glass edges even when indoor relative humidity is 40%–50%.",
+      "claim_ids": [
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "airtightness-paradox",
+      "text": "Why Might Condensation Appear for the First Time After Replacing Windows? The Airtightness Paradox"
+    },
+    {
+      "type": "paragraph",
+      "text": "After investing in new airtight windows, many homeowners expect condensation to disappear completely. Yet during a cold spell, moisture may still appear along the lower edge of the glass. This is a familiar building-physics phenomenon: sometimes the issue is not inadequate insulation in the new window, but that it has finally sealed gaps that used to leak air continuously."
+    },
+    {
+      "type": "paragraph",
+      "text": "In cold, dry winter climates, old leaky windows waste energy and admit cold drafts, but they can also provide unintended, continuous natural ventilation. Dry outdoor air enters and dilutes moisture from showers, cooking, and breathing. When airtight replacement windows are installed, this passive moisture-removal path may disappear. If exhaust fans, ventilation systems, or dehumidification practices are not adjusted, the indoor dew point can rise until it reaches the temperature of the frame or lower glass edge."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "The relationship between improved airtightness, reduced unintended ventilation, and indoor humidity is summarized from building-envelope guidance by the U.S. DOE, CMHC, and NRCan. Actual humidity changes depend on local outdoor moisture content and mechanical ventilation."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "five-causes-table",
+      "text": "Five Common Conditions That Can Cause Condensation on New Windows"
+    },
+    {
+      "type": "table",
+      "caption": "Five major factors that can still cause condensation after window replacement",
+      "headers": [
+        "Condition",
+        "Physical mechanism and common examples",
+        "Where condensation typically appears",
+        "Can it change over time or with conditions?"
+      ],
+      "rows": [
+        [
+          "1. Major improvement in airtightness",
+          "Unintended moisture removal through leaks in the old window is reduced, allowing indoor moisture to accumulate.",
+          "Fine mist or droplets appear along the lower edges of several windows at once.",
+          "Depends on whether reliable mechanical ventilation or humidity control is established."
+        ],
+        [
+          "2. Drying period for renovation and building materials",
+          "Mortar, joint compound, paint, sealants, and new woodwork continue releasing residual moisture.",
+          "Humidity is elevated throughout a newly renovated room or floor.",
+          "Usually temporary; it may last weeks to months depending on ventilation and season."
+        ],
+        [
+          "3. Differences in product specifications",
+          "A “new window” may still use single glazing, a non-thermally-broken aluminum frame, or a conventional aluminum spacer.",
+          "Moisture first appears on the metal frame and around the glass perimeter.",
+          "Depends on whether the frame is thermally broken, the number of glazing layers, and spacer performance."
+        ],
+        [
+          "4. Installation and local microclimate",
+          "Thermal bridges at the wall-to-window interface, a deeply recessed sill, relocated air outlets, or heavy blackout curtains.",
+          "A particular window, corner, or area behind curtains.",
+          "Often noticeably different from windows in more exposed areas."
+        ],
+        [
+          "5. Weather extremes and indoor moisture load",
+          "A sharp cold snap combined with indoor clothes drying, humidifiers, boiling food, or showers without outdoor exhaust.",
+          "Most noticeable the morning after a very cold night.",
+          "Keeping indoor humidity below 60% (often ideally 30%–50%) will generally help."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "claim_ids": [
+        "C02",
+        "C03",
+        "C04",
+        "C05"
+      ],
+      "text": "These five factors are synthesized from resources provided by the U.S. DOE, CMHC, NFRC, NRCan, and U.S. EPA. A home may have more than one condition at the same time; product quality alone does not explain every case."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "inside-vs-outside-new",
+      "text": "Do Not Miss This Key Detail: Are the Droplets on the Indoor or Outdoor Surface?"
+    },
+    {
+      "type": "paragraph",
+      "text": "High-performance double-glazed Low-E windows, or even triple glazing, can sometimes look fogged up in the morning. On closer inspection, droplets may be on the outdoor surface. This does not mean the window is defective; it can be a side effect of effective insulation. Indoor heat is retained, while the exterior pane loses heat on a clear, calm night and may cool below the outdoor dew point, temporarily forming dew or light frost. It usually clears as the sun warms the glass."
+    },
+    {
+      "type": "paragraph",
+      "text": "By contrast, moisture between the sealed panes that cannot be wiped away is unrelated to indoor humidity or the airtightness paradox. It more likely indicates failure of the insulated glass unit's edge seal; contact the installer for an assessment."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "when-to-check-installation",
+      "text": "How Can You Distinguish Humidity Conditions from an Installation Defect?"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Comparing multiple windows is more informative than examining just one.",
+      "text": "If all windows develop a small amount of mist along their lower edges only on unusually cold, damp mornings, and it quickly improves after ventilation or dehumidification, overall indoor humidity and weather are more likely contributors. If only one new window has a noticeable cold draft, localized wetness around frame joints, or an unusually cold wall-to-window junction, inspect its weatherstripping, drainage openings, and the foam insulation around the installation perimeter."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Do Not Mistake an Airtight Window for a Moisture-Free System",
+      "text": "A window cannot actively dehumidify a home or supply fresh air. Managing condensation risk in an airtight home requires evaluating envelope insulation together with source exhaust and appropriate ventilation. The most suitable humidity range varies by climate zone and household habits."
+    }
+  ],
+  "related_articles": [
+    "how-does-double-glazing-change-condensation-risk",
+    "what-role-does-thermal-bridging-play-in-window-condensation",
+    "how-do-window-treatments-affect-condensation"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "robots": "inherit"
+}

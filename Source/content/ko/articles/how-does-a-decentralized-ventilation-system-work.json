@@ -1,0 +1,222 @@
+{
+  "content_id": "how-does-a-decentralized-ventilation-system-work",
+  "locale": "ko",
+  "slug": "how-does-a-decentralized-ventilation-system-work",
+  "translation_of": "how-does-a-decentralized-ventilation-system-work",
+  "topic_id": "heat-airflow",
+  "seo_title": "분산형 환기 시스템은 어떻게 작동할까요?｜주택 현상 연구실",
+  "meta_description": "분산형 환기는 방별 장치로 외기를 공급하고 실내 공기를 배출합니다. 일부 열회수형 모델은 배기와 급기를 교대로 수행하며 축열 코어로 열을 회수합니다.",
+  "h1": "분산형 환기 시스템은 어떻게 작동할까요?",
+  "dek": "분산형 환기는 급기와 배기 기능을 국소 장치에 나누어 배치합니다. 집 전체에 중앙 덕트를 반드시 설치할 필요는 없습니다.",
+  "answer_first": "분산형 환기 시스템은 각 방이나 국소 장치를 이용해 외기를 공급하고 실내 공기를 배출합니다. 일부 덕트리스 열회수형 모델은 배기와 급기를 번갈아 전환하며 축열 코어에 열을 저장했다가 새로 들어오는 공기에 전달합니다.",
+  "claim_ids": [
+    "C8-01",
+    "C8-02",
+    "C8-03"
+  ],
+  "source_ids": [
+    "S-VENT-ASHRAE-RECOVERY",
+    "S-VENT-ASHRAE-LOCAL"
+  ],
+  "claims": [
+    {
+      "claim_id": "C8-01",
+      "text": "분산형 환기는 중앙 덕트 시스템에만 의존하지 않고 개별 방, 주거 단위 또는 국소 구역에 급기·배기 장치를 배치합니다.",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE의 「Ventilation and Infiltration」은 개별 공간에 외기를 공급하거나 개별 공간에서 실내 공기를 배출하는 분산형 방식을 다룹니다.",
+      "limitations": "일반적인 기술 원리에 관한 설명이며 특정 주택의 현장 조사나 수치 시뮬레이션은 아닙니다. 실제 성능은 건물 구조, 장비, 기후와 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C8-02",
+      "text": "일부 덕트리스 분산형 열회수 장치는 축열 코어를 사용해 배기와 급기를 교대로 수행합니다. 배기 단계에서 열을 저장하고 급기 단계에서 들어오는 외기에 그 일부를 전달합니다.",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE의 「Air-to-Air Energy Recovery Equipment」는 하나의 축열 코어를 이용해 배기와 급기를 번갈아 전환하면서 열을 저장하고 방출하는 실내 설치형 환기 장치를 설명합니다.",
+      "limitations": "해당 장은 한 가지 장비 구성을 설명합니다. 시판 분산형 환기 시스템은 다른 코어, 팬과 제어 방식을 사용할 수 있습니다."
+    },
+    {
+      "claim_id": "C8-03",
+      "text": "분산형 HRV/ERV는 외기를 공급하면서 실내 공기를 배출하고 일부 열을 회수할 수 있습니다. ERV 유형은 수증기나 잠열도 이동시킬 수 있지만 실제 능력은 장비 유형에 따라 다릅니다.",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL",
+        "S-VENT-ASHRAE-RECOVERY"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE의 「Ventilation and Infiltration」 및 「Air-to-Air Energy Recovery Equipment」는 HRV/ERV의 현열 및 잠열 회수 원리를 설명합니다.",
+      "limitations": "실제 장비 성능은 모델, 설치, 제어와 유지관리에 따라 달라집니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-VENT-ASHRAE-RECOVERY",
+      "title": "Air-to-Air Energy Recovery Equipment",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx",
+      "supports": "덕트리스 실내 분산 환기 장치 일부가 하나의 축열 코어를 사용해 배기와 급기를 교대로 수행하며 열을 저장하고 방출하는 원리.",
+      "limitations": "해당 장에서 설명하는 구성은 한 종류의 장비 예시이며 모든 시판 분산형 환기 시스템에 해당하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-VENT-ASHRAE-LOCAL",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 16: Ventilation and Infiltration",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx",
+      "supports": "분산형 환기가 개별 주택이나 공간에 외기를 직접 공급하고 실내 공기를 배출하는 방식, HRV/ERV 유형에서 열이나 잠열 일부를 회수할 수 있다는 설명.",
+      "limitations": "다양한 주택 및 공동주택 구성을 다룹니다. 실제 장비 성능은 모델, 설치, 제어와 유지관리에 따라 다릅니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "분산형 환기 시스템은 신선한 공기 공급과 오염된 공기 배출 기능을 중앙 기계실과 집 전체에 설치한 덕트에만 의존하지 않고 여러 국소 장치나 각 방의 장비에 나누어 수행합니다. 대형 덕트를 새로 설치하기 어려운 기존 주택이나 공동주택의 개보수에 사용되기도 하지만 방식은 하나가 아닙니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY",
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "분산형 환기가 신선한 공기 공급과 실내 공기 배출을 주택 내 국소 장치에 분산한다는 설명은 ASHRAE의 두 자료에 근거합니다. 실제 성능은 건물 구조, 기후와 시공 세부사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "decentralized-ventilation-layout",
+      "text": "분산형 환기는 어떤 배치인가요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "급기와 배기를 별도의 장치로 수행하는 시스템도 있고 팬과 열교환 코어를 외벽에 설치하는 덕트리스 장치에 통합한 시스템도 있습니다. ASHRAE는 분산형 환기를 개별 공간에 외기를 공급하거나 개별 공간에서 실내 공기를 배출하는 방식으로 설명합니다. 설계에 따라 같은 주거 단위에서 급기 장치와 배기 장치를 함께 사용하기도 합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "분산형 환기의 배치에 관한 설명은 ASHRAE의 「Ventilation and Infiltration」에 근거합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-single-room-heat-recovery-works",
+      "text": "단일 방 열회수 장치는 어떻게 작동할까요?"
+    },
+    {
+      "type": "paragraph",
+      "text": "일반적인 덕트리스 단일 방 장치 중 하나는 세라믹이나 벌집형 축열 코어를 사용합니다. 먼저 실내 공기를 실외로 배출해 코어에 배기열을 저장합니다. 다음에는 기류 방향을 바꾸어 외기를 따뜻해진 코어로 통과시켜 실내로 들이고 저장된 열의 일부를 되돌려 줍니다. 주택 전체의 급기와 배기 균형을 유지하기 위해 여러 장치를 동기화하거나 교대로 작동시킬 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY"
+      ],
+      "text": "축열 코어를 사용하는 단일 방 열회수 방식은 ASHRAE의 「Air-to-Air Energy Recovery Equipment」에 근거합니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "분산형 HRV 또는 ERV도 있습니다. 이 장치들은 외기를 공급하면서 실내 공기를 배출하고 열교환기에서 두 기류 사이로 일부 에너지를 전달합니다. HRV는 주로 현열을 회수합니다. ERV는 설계에 따라 수증기나 잠열 일부도 이동시킵니다. 열회수 능력, 필터와 제어 방식은 제품 사양을 바탕으로 판단해야 합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "분산형 HRV/ERV의 열회수에 관한 설명은 ASHRAE의 「Ventilation and Infiltration」에 근거합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "advantages-and-design-considerations",
+      "text": "장점과 설계상 제약"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "항목",
+        "가능한 장점",
+        "평가해야 할 조건"
+      ],
+      "rows": [
+        [
+          "시공",
+          "대형 덕트 공사의 일부를 피할 수 있어 기존 건물 개보수에 적합할 수 있습니다.",
+          "외벽 개구부 위치, 전원, 방수, 방음과 유지관리 공간을 확보해야 합니다."
+        ],
+        [
+          "환기",
+          "특정 방이나 주거 단위별로 급기와 배기를 수행할 수 있습니다.",
+          "여러 장치의 풍량을 조정해 방별 급기·배기 불균형을 피해야 합니다."
+        ],
+        [
+          "에너지 회수",
+          "열회수 기능이 있는 모델은 환기로 인한 열 손실 일부를 줄일 수 있습니다.",
+          "회수 효율은 장비, 풍량, 실외 조건, 필터와 설치 품질에 따라 달라집니다."
+        ],
+        [
+          "유지관리",
+          "장치 위치가 분명해 국소적으로 점검할 수 있습니다.",
+          "장치가 여러 대라면 필터, 팬과 외벽 개구부도 여러 곳에서 점검해야 합니다."
+        ]
+      ],
+      "caption": "분산형 환기의 설치, 환기, 열회수 및 유지관리 조건 비교"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY",
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "분산형 환기의 장점과 설계 조건은 ASHRAE의 두 자료를 바탕으로 정리했습니다."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "text": "분산형이라고 해서 모든 방에 충분한 외기가 자동으로 공급되는 것은 아닙니다. 방의 용도, 거주 인원, 문 아래 환기 경로와 장치 풍량을 고려하고 급기와 배기의 전체 균형을 확인해야 합니다.",
+      "title": "분산형이어도 환기량 계획은 필요합니다"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "분산형 환기 계획과 급배기 균형에 관한 설명은 ASHRAE의 「Ventilation and Infiltration」에 근거합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-decentralized-ventilation",
+      "text": "핵심 정리"
+    },
+    {
+      "type": "paragraph",
+      "text": "분산형 환기는 국소 장치를 통해 급기, 배기 또는 열회수를 수행해 개보수 시 필요한 덕트 공사를 줄일 수 있습니다. 실제 효과는 장비 유형, 짝을 이루는 장치의 교대 또는 동기 제어, 풍량 균형, 외벽 시공과 유지관리에 따라 달라집니다. '환기 장치를 설치했다'는 사실만으로 환기가 충분하다고 판단할 수는 없습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-VENT-ASHRAE-RECOVERY",
+        "S-VENT-ASHRAE-LOCAL"
+      ],
+      "text": "이 요약은 ASHRAE의 축열식 열회수 장치와 분산형 환기 설명에 근거합니다."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-role-of-a-fresh-air-intake-in-a-house",
+    "what-is-the-combined-effect-of-air-sealing-and-insulation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "risk_level": "YELLOW"
+}

@@ -1,0 +1,194 @@
+{
+  "content_id": "why-can-an-open-stairwell-affect-temperature-distribution",
+  "locale": "en-US",
+  "slug": "why-can-an-open-stairwell-affect-temperature-distribution",
+  "translation_of": "why-can-an-open-stairwell-affect-temperature-distribution",
+  "topic_id": "heat-airflow",
+  "seo_title": "Why Does an Open Stairwell Affect Indoor Temperatures? Understanding the Stack Effect",
+  "meta_description": "An open stairwell creates an air pathway connecting different floors. Indoor-outdoor temperature differences can drive the stack effect and change the distribution of air and heat between levels.",
+  "h1": "Why Can an Open Stairwell Affect Temperature Distribution?",
+  "dek": "A stairwell may make air exchange between floors easier. Indoor-outdoor temperature differences and building height influence the direction of airflow.",
+  "answer_first": "An open stairwell connects different floors into a vertical space, allowing air to move between levels. If indoor-outdoor temperature differences produce a stack effect, pressure differences can drive airflow at lower and higher levels and affect floor temperatures. The actual effect depends on building height, airtightness, wind, and equipment operation.",
+  "claim_ids": [
+    "CL01",
+    "CL02",
+    "CL03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02"
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "text": "An open stairwell forms a vertical passage connecting upper and lower levels, potentially allowing air to move more easily between floors.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "Chapter 4 of the ASHRAE Handbook identifies vertical passages such as stairwells as locations where the stack effect can occur, explaining that connected vertical spaces can provide pathways for air exchange between different heights.",
+      "limitations": "The chapter primarily discusses vertical shafts in tall buildings. Airflow rates and effects in a typical residential stairwell may be smaller, so numerical values for high-rise buildings should not be applied directly."
+    },
+    {
+      "claim_id": "CL02",
+      "text": "Indoor-outdoor temperature differences cause air density and pressure to vary with height, creating a stack effect. Its direction can change with the seasonal temperature relationship.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "GREEN",
+      "supports": "ASHRAE explains that indoor-outdoor temperature differences cause changes in air density and vertical pressure distribution; the pressure direction may be opposite in winter and summer.",
+      "limitations": "The chapter describes the stack effect at the building scale. The direction and strength in an actual home are also affected by wind, airtightness, equipment, and the state of openings."
+    },
+    {
+      "claim_id": "CL03",
+      "text": "The actual effect of a stairwell on temperature distribution depends on floor height, the airtightness of doors, windows, and the building envelope, wind, and the operation of indoor equipment.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "ASHRAE identifies building height and indoor-outdoor density differences as important factors in stack-effect pressure differences, supporting consideration of both floor height and temperature difference. Other airflow pathways also affect the outcome.",
+      "limitations": "The source does not provide a single calculation value for typical homes, and the dominant factor in a specific house cannot be determined without on-site pressure and temperature measurements."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "CHAPTER 4. TALL BUILDINGS",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch04/a23_ch04_si.aspx",
+      "source_type": "professional_association",
+      "supports": "The stack effect is related to indoor-outdoor temperature differences, vertical passages, and building height. In winter, air may enter at lower levels and exit at higher levels; the direction may reverse in summer.",
+      "limitations": "The chapter primarily discusses shafts and vertical passages in tall buildings. The effect in a typical home is usually smaller and more strongly affected by airtightness and wind conditions.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "CHAPTER 4. TALL BUILDINGS",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/A15/SI/a15_ch04/a15_ch04_si.aspx",
+      "source_type": "professional_association",
+      "supports": "Pressure differences in vertically connected spaces are related to building height and indoor-outdoor temperature differences. When the temperature relationship changes, the airflow direction may reverse.",
+      "limitations": "This is a building-engineering principle; the effect in a particular home cannot be quantified without information about its height, airtightness, and pressure conditions.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "An open stairwell connects the first and second floors through a larger shared vertical space. When there are no doors or partitions between levels, air can move not only within individual rooms but also up and down the stairwell. If a significant indoor-outdoor temperature difference exists, this vertical pathway may contribute to the building's stack effect and influence temperature and pressure distribution between floors."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "ASHRAE identifies vertical passages such as stairwells as spaces associated with the stack effect and explains that pressure differences are related to temperature differences and height."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "stairwell-as-vertical-path",
+      "text": "Why Does a Stairwell Become an Airflow Pathway?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A stairwell usually connects multiple floors. If the spaces above and below remain open, air can move between levels. This movement may result from temperature differences at different indoor heights, indoor-outdoor pressure differences, wind, or pressure changes caused by HVAC equipment. A stairwell is therefore more than a circulation space; it may also form part of the home's internal air-distribution system."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "ASHRAE's discussion of vertical passages and the stack effect supports the possibility that a stairwell can affect air exchange between floors."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "stack-effect-seasonal-direction",
+      "text": "How Does the Stack Effect Differ Between Winter and Summer?"
+    },
+    {
+      "type": "paragraph",
+      "text": "In winter, indoor air is usually warmer and less dense than outdoor air. A building may therefore develop a pressure pattern in which air enters at lower levels and exits at higher levels. In summer, if outdoor air is warmer than indoor air, this direction may reverse. ASHRAE notes that stack-effect pressure differences are related to vertical height and indoor-outdoor air-density differences, so taller connected spaces and larger temperature differences may make the effect more pronounced."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The relationship between seasonal direction, height, and temperature difference is supported by the ASHRAE building-engineering chapter."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-room-temperatures-change",
+      "text": "How Can This Change Temperatures on Different Floors?"
+    },
+    {
+      "type": "paragraph",
+      "text": "As warm air moves upward, the second floor or the area above the stairwell may be warmer than the first floor, but this is not a universal pattern in every home. If the stairwell is near a cold roof, exterior wall, or large glass area, surface heat exchange may alter local comfort. Wind, exhaust equipment, or HVAC supply and return airflow can also create pressure differences that change airflow from what a simple winter stack-effect model would predict."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "This section applies the stack-effect principle to residential settings. The sources do not provide fixed temperature differences between floors in typical homes."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "factors-that-change-stairwell-effect",
+      "text": "Which Conditions Can Strengthen or Weaken the Effect?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Whether the stairwell is fully open or has doors, screens, or closable partitions.",
+        "The height of the home and the degree of vertical connection between floors.",
+        "Airtightness around exterior walls, the roof, windows, and floor assemblies.",
+        "Indoor-outdoor temperature difference, wind direction, and wind speed.",
+        "Pressure changes caused by bathroom exhaust fans, kitchen range hoods, fireplaces, and HVAC equipment."
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "ASHRAE material explains the relationship between height, indoor-outdoor density differences, and pressure distribution. Other residential conditions alter the actual airflow paths."
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Do Not Attribute Every Floor-to-Floor Temperature Difference to the Stairwell",
+      "text": "Roof insulation, solar gain through windows, pipe and duct layouts, and different room heat loads can also cause temperature differences between floors. To identify the cause, observe temperatures, door and window conditions, and equipment operation together."
+    },
+    {
+      "type": "paragraph",
+      "text": "An open stairwell creates the possibility of vertical air exchange, but the magnitude of its effect is not determined solely by whether the stairs are open. Building height, airtightness, season, wind, and equipment operation together determine where air flows and where heat accumulates."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "The cited stack-effect material primarily concerns tall buildings. Applying it to homes is a cautious extension of the physical principles and cannot be used to directly quantify the effect in a particular house."
+    }
+  ],
+  "related_articles": [],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

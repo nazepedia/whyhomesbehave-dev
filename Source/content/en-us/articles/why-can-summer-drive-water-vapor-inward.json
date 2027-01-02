@@ -1,0 +1,126 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Summer Can Drive Water Vapor Inward | Why Homes Behave",
+  "meta_description": "Distinguishes inward vapor diffusion during summer from humid outdoor air leaking indoors—two separate moisture pathways.",
+  "h1": "Why Can Summer Drive Water Vapor Inward?",
+  "dek": "When outdoor air is hot and humid in summer, the higher vapor concentration may be outside the wall. Diffusion can reverse inward, and air leaks also bring in whole parcels of humid outdoor air. The two pathways need to be kept separate.",
+  "answer_first": "Virginia Tech lists “outdoor moisture entering a building in summer” as one cause of vapor diffusion, and lists summer outdoor air infiltration as a separate airflow path that adds indoor humidity. Because the colder side can shift to the interior, the direction is no longer the familiar winter pattern from inside to outside.",
+  "claim_ids": [
+    "SVIN-01",
+    "SVIN-02",
+    "SVIN-03"
+  ],
+  "source_ids": [
+    "VT-EXT-MOISTURE-2020",
+    "BSC-BSD-106"
+  ],
+  "claims": [
+    {
+      "claim_id": "SVIN-01",
+      "text": "In summer, outdoor moisture entering a building by diffusion is listed as one cause of vapor diffusion.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Listed under diffusion causes in the fact sheet.",
+      "limitations": "Does not happen in every summer climate, and no amount is quantified."
+    },
+    {
+      "claim_id": "SVIN-02",
+      "text": "In summer, outdoor air infiltrating indoors adds humidity to indoor air.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Listed separately under air infiltration in the same fact sheet, distinct from diffusion.",
+      "limitations": "Infiltration and diffusion should not be combined into a single figure."
+    },
+    {
+      "claim_id": "SVIN-03",
+      "text": "Because the colder side can change, summer and winter strategies cannot be assumed to be the same.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106’s seasonal qualification.",
+      "limitations": "Does not prescribe a wall assembly for any specific climate zone."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Inward diffusion in summer, and summer outdoor air infiltration adding indoor humidity.",
+      "limitations": "The two pathways are listed separately. No flow rates are given."
+    },
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2026-12-31",
+      "supports": "Because the cold side differs between summer and winter, strategies differ accordingly.",
+      "limitations": "Principle-level statement with no construction details."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "The winter story is usually indoor moisture moving outward. In summer, when outdoors is warmer and more humid, the higher concentration can be outside. The water-vapor arrow can reverse—and air leaks can separately pull in whole parcels of humid air."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "diffusion-can-reverse",
+      "text": "Diffusion can reverse direction"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under causes of diffusion, Virginia Tech lists outdoor moisture entering a building during summer. The same list includes moisture from showers and cooking passing outward through finishes and damp crawl space air entering the building. Direction depends on which side has the higher concentration—a wall does not have a fixed outward-only mode. BSD-106 uses the shifting cold side to explain why summer and winter must be thought about separately."
+    },
+    {
+      "type": "source_note",
+      "text": "Inward summer diffusion appears in Virginia Tech; differing seasonal strategies appear in BSD-106.",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020",
+        "BSC-BSD-106"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "leaks-carry-a-separate-parcel",
+      "text": "Infiltration brings in a separate parcel of air"
+    },
+    {
+      "type": "paragraph",
+      "text": "The fact sheet places summer outdoor air entering indoors and raising indoor humidity under air infiltration rather than diffusion. Open windows, makeup air pulled in by exhaust fans, or wind-driven leaks take this path. It can carry far more moisture than diffusion through the same wall—that is the fact sheet’s general comparison for wall cavities, not a new summer-specific multiplier."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Not every summer wall pushes vapor inward",
+      "text": "In dry summer climates, outdoor water vapor may be low. The source’s “summer” must be read together with “more humid outdoors.” This article does not diagnose any wall by calendar month."
+    }
+  ],
+  "related_articles": [
+    "why-does-water-vapor-tend-to-move-toward-the-colder-side",
+    "why-can-ventilating-with-humid-outdoor-air-raise-indoor-moisture",
+    "what-is-the-difference-between-vapor-diffusion-and-air-carried-moisture"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "SUMMER-VAPOR-INWARD",
+  "locale": "en-US",
+  "slug": "why-can-summer-drive-water-vapor-inward",
+  "translation_of": "SUMMER-VAPOR-INWARD",
+  "topic_id": "moisture"
+}

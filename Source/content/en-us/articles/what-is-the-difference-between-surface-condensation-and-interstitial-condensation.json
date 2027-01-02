@@ -1,0 +1,376 @@
+{
+  "content_id": "whb-cond-03-04",
+  "locale": "en-US",
+  "slug": "what-is-the-difference-between-surface-condensation-and-interstitial-condensation",
+  "translation_of": "whb-cond-03-04",
+  "topic_id": "condensation",
+  "seo_title": "Surface Condensation vs. Interstitial Condensation | Why Homes Behave",
+  "meta_description": "Learn how visible surface condensation differs from hidden interstitial condensation in wall and roof cavities, including air leakage versus vapor diffusion, seasonal drying balance, and the limitations of the Glaser method.",
+  "h1": "What Is the Difference Between Surface and Interstitial Condensation?",
+  "dek": "Both follow the same dew-point physics, but differ greatly in location, visibility, and drying difficulty. Condensation hidden within building assemblies is hard to detect and can have more serious long-term consequences than ordinary surface fogging.",
+  "answer_first": "Surface condensation occurs on visible indoor surfaces such as window glass, mirrors, or cold corners. It is easier to notice and dry. Interstitial condensation occurs in hidden cavities and interfaces within multilayer walls, roofs, or floors, often when air leakage or vapor diffusion brings moisture into the assembly. If moisture accumulates faster than the assembly can dry, hidden mold, insulation failure, or structural decay may result. Actual risk depends strongly on local climate, air-barrier continuity, and the vapor permeability of the materials.",
+  "risk_level": "RED",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "NISTIR-4821"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "statement": "Surface condensation forms on visible indoor surfaces when the surface temperature falls to or below the dew point of nearby air. It is generally easier to notice promptly and wipe dry. The U.S. EPA advises drying wet materials within 24–48 hours to help prevent mold.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S06"
+      ],
+      "confidence": "high",
+      "claim_type": "physical_principle",
+      "text": "Surface condensation forms on visible indoor surfaces when the surface temperature falls to or below the dew point of nearby air. It is generally easier to notice promptly and wipe dry. The U.S. EPA advises drying wet materials within 24–48 hours to help prevent mold.",
+      "risk_level": "GREEN",
+      "supports": "ISO 13788 and EPA building-moisture guidance support the principle that surface condensation depends on the relationship between local surface temperature and the dew point of surrounding air. EPA also provides general guidance on wet surfaces and drying.",
+      "limitations": "ISO 13788 provides a simplified hygrothermal calculation framework, while EPA guidance offers general residential recommendations. Individual surfaces still require temperature and humidity measurements."
+    },
+    {
+      "claim_id": "C02",
+      "statement": "Interstitial condensation occurs in hidden cavities or at material interfaces within multilayer envelope assemblies such as walls, roofs, and floors. Because it is difficult to see and dries slowly, persistent condensation can degrade wet insulation, corrode metal components, promote hidden mold, and decay timber members.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "Interstitial condensation occurs in hidden cavities or at material interfaces within multilayer envelope assemblies such as walls, roofs, and floors. Because it is difficult to see and dries slowly, persistent condensation can degrade wet insulation, corrode metal components, promote hidden mold, and decay timber members.",
+      "risk_level": "GREEN",
+      "supports": "ISO 13788 and EPA and WHO moisture and mold resources support the concern that concealed moisture within assemblies can go unnoticed and, if persistent, affect material durability and indoor air quality.",
+      "limitations": "These sources describe general risks; they do not establish that a particular wall cavity is wet or contains mold. On-site inspection is required."
+    },
+    {
+      "claim_id": "C03",
+      "statement": "In many residential cases, moisture carried into assemblies by air leakage through gaps and penetrations can greatly exceed moisture transported by vapor diffusion through intact materials. Continuity of the air barrier is therefore often more important than selecting a vapor retarder alone.",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "In many residential cases, moisture carried into assemblies by air leakage through gaps and penetrations can greatly exceed moisture transported by vapor diffusion through intact materials. Continuity of the air barrier is therefore often more important than selecting a vapor retarder alone.",
+      "risk_level": "GREEN",
+      "supports": "EPA moisture-control guidance and Building Science Corporation's moisture-control digest explain that air leakage can carry moisture into assemblies, while vapor diffusion is a distinct transport mechanism through materials.",
+      "limitations": "The relative contributions of the two mechanisms depend on opening size, pressure differences, material vapor permeance, and climate. A single order-of-magnitude comparison cannot be applied to every home."
+    },
+    {
+      "claim_id": "C04",
+      "statement": "Air leakage and conductive thermal bridging are different mechanisms of moisture and heat transport. However, junctions such as window-to-wall interfaces may have both discontinuities in airtightness and insulation defects, so air paths and solid heat-flow paths must be assessed separately.",
+      "source_ids": [
+        "S02",
+        "S04",
+        "NISTIR-4821"
+      ],
+      "confidence": "high",
+      "claim_type": "building_physics",
+      "text": "Air leakage and conductive thermal bridging are different mechanisms of moisture and heat transport. However, junctions such as window-to-wall interfaces may have both discontinuities in airtightness and insulation defects, so air paths and solid heat-flow paths must be assessed separately.",
+      "supports": "NISTIR 4821 identifies window-to-wall junctions and other interfaces as locations where air leakage, air-barrier discontinuities, insulation defects, and thermal bridges may coexist. EPA and Building Science Corporation separately describe moisture transport by air leakage and the distinct role of solid thermal bridges.",
+      "limitations": "NISTIR 4821 provides examples of envelope-junction defects; it does not mean every junction has all of them. The simplified ISO 13788 method does not model air leakage and cannot quantify the combined effects of the two mechanisms.",
+      "risk_level": "GREEN"
+    },
+    {
+      "claim_id": "C05",
+      "statement": "The steady-state Glaser method in ISO 13788 can provide an initial assessment of condensation potential within assemblies. However, it uses monthly average steady-state assumptions and omits capillary transport, moisture buffering by materials, rain penetration, and air leakage. A simplified calculation alone therefore cannot establish that a real assembly is free of moisture risk.",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "confidence": "high",
+      "claim_type": "standard_guideline",
+      "text": "The steady-state Glaser method in ISO 13788 can provide an initial assessment of condensation potential within assemblies. However, it uses monthly average steady-state assumptions and omits capillary transport, moisture buffering by materials, rain penetration, and air leakage. A simplified calculation alone therefore cannot establish that a real assembly is free of moisture risk.",
+      "risk_level": "GREEN",
+      "supports": "ISO 13788 and ASHRAE Fundamentals support using the simplified Glaser method as an initial hygrothermal screening tool, while noting its steady-state and monthly-average assumptions.",
+      "limitations": "The simplified model does not cover all dynamic hygrothermal phenomena. Its results alone cannot prove that a real assembly will never become wet."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "ISO 13788 — Hygrothermal performance of building components and building elements",
+      "publisher": "International Organization for Standardization (ISO)",
+      "url": "https://www.iso.org/standard/51615.html",
+      "source_type": "standard",
+      "supports": "Supports the international standard framework for assessing critical surface humidity and interstitial condensation using the Glaser method, as well as known limitations of the steady-state model, including its omission of capillary effects and airflow leakage.",
+      "limitations": "ISO 13788 is a simplified steady-state calculation standard. In complex climates, such as those with alternating heating and cooling seasons or high humidity and rainfall, projects may require transient hygrothermal simulation, such as coupled heat-and-moisture analysis, and field investigation.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance",
+      "source_type": "government",
+      "supports": "Supports the distinction between surface condensation and concealed moisture in assemblies, the risk of air leakage carrying moisture into cavities, climate-appropriate vapor-control strategies, and the importance of balancing wetting and drying.",
+      "limitations": "EPA guidance addresses general design, construction, and maintenance. The safety of a particular wall depends on the local climate zone, indoor pressure differences, and the detailed layer assembly.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "Supports fundamental principles of vapor diffusion, convective moisture transport by air, temperature gradients, and material vapor permeance.",
+      "limitations": "The handbook provides general building-physics principles and does not assess concealed conditions in any specific existing home.",
+      "claim_ids": [
+        "C05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S04",
+      "title": "BSD-012: Moisture Control for New Residential Buildings",
+      "publisher": "Building Science Corporation",
+      "url": "https://buildingscience.com/documents/digests/bsd-012-moisture-control-for-new-residential-buildings",
+      "source_type": "technical_institution",
+      "supports": "Supports key building-science principles: air leakage often transports more moisture than vapor diffusion alone, and assemblies should avoid low-permeance vapor barriers on both sides while preserving a drying path.",
+      "limitations": "BSC technical digests are largely based on building practices across North American climate zones. Reinforced-concrete walls and lightweight timber-frame walls differ significantly in moisture storage and drying behavior, so guidance must be matched to the specific assembly.",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S05",
+      "title": "WHO Guidelines for Indoor Air Quality: Dampness and Mould",
+      "publisher": "World Health Organization (WHO)",
+      "url": "https://www.who.int/publications/i/item/9789289041683",
+      "source_type": "intergovernmental",
+      "supports": "Supports the health context that concealed dampness and persistent moisture accumulation within assemblies can promote mold growth and raise indoor-air-quality concerns.",
+      "limitations": "The report focuses on the relationship between dampness, mold exposure, and health; it does not provide construction specifications for envelope repairs or invasive inspections.",
+      "claim_ids": [
+        "C02"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S06",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government",
+      "supports": "Supports the general 24–48-hour drying guidance for visible wet surfaces and surface condensation.",
+      "limitations": "This principle mainly applies to accessible indoor surfaces that can be dried. Moisture concealed within an assembly generally cannot be resolved merely by wiping the surface or briefly running a dehumidifier.",
+      "claim_ids": [
+        "C01"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "NISTIR-4821",
+      "title": "NISTIR 4821: Envelope Design Guidelines for Federal Office Buildings: Thermal Integrity and Airtightness",
+      "publisher": "National Institute of Standards and Technology (NIST), U.S. Department of Commerce",
+      "source_type": "government",
+      "url": "https://www.wbdg.org/FFC/NIST/nist4821.pdf",
+      "published_at": "",
+      "accessed_at": "2027-01-01",
+      "supports": "NISTIR 4821 identifies window-to-wall, floor-to-wall, and wall-to-roof junctions as locations where air leakage, air-barrier discontinuities, insulation defects, and thermal bridges may occur, and explains that these defects can jointly affect envelope hygrothermal performance.",
+      "limitations": "The guide is based on federal office-building design and construction and lists examples of possible envelope defects. It does not establish that all residential walls have these problems."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "core-difference",
+      "text": "Key Differences: Location, Visibility, and Drying Difficulty"
+    },
+    {
+      "type": "paragraph",
+      "text": "Condensation does not occur only on visible window glass and bathroom mirrors. Building physics distinguishes surface condensation from interstitial condensation according to where it occurs and the severity of its potential consequences. Both arise from the same physical principle: moist air cools below its dew point and liquid water forms. Their potential effects on a building, however, are very different."
+    },
+    {
+      "type": "table",
+      "caption": "Comparison of Surface and Interstitial Condensation",
+      "headers": [
+        "Comparison",
+        "Surface Condensation",
+        "Interstitial Condensation"
+      ],
+      "rows": [
+        [
+          "Location",
+          "Visible indoor surfaces (glass, window frames, mirrors, cold exterior-wall corners)",
+          "Inside multilayer envelope assemblies (insulation, wall cavities, behind sheathing, within roof framing)"
+        ],
+        [
+          "Visibility",
+          "High; fogging or droplets are usually immediately visible",
+          "Low; often noticed only after stains, bulging, musty odors, or decay appear"
+        ],
+        [
+          "Main moisture source",
+          "Indoor moisture directly contacting a cold surface",
+          "Air leaking through gaps (often the dominant pathway) and vapor diffusion through materials"
+        ],
+        [
+          "Drying and recovery",
+          "Faster; can often be addressed through ventilation, wiping, or humidity reduction",
+          "Slower; exterior layers and low-permeance materials can impede drying, allowing moisture to accumulate"
+        ],
+        [
+          "Long-term risk",
+          "Depends on duration; if dried within 24–48 hours, effects are often limited to the local surface",
+          "Higher; if wetting persistently exceeds drying, insulation failure, corrosion, hidden mold, and structural deterioration may result"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05",
+        "S06"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "The classification and long-term risk context are based on ISO 13788, U.S. EPA moisture-control guidance, and WHO reports. This table compares general risk concepts and does not indicate that any particular home has concealed moisture."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "air-leakage-vs-diffusion",
+      "text": "How Does Moisture Get Into Walls? Air Leakage vs. Vapor Diffusion"
+    },
+    {
+      "type": "paragraph",
+      "text": "When people think about interstitial condensation, they often first imagine water vapor passing through a wall by vapor diffusion. However, building-science research and practice repeatedly show that substantial moisture often enters wall or roof cavities not by diffusing through intact drywall or paint, but through air leakage at small gaps around electrical boxes, pipe penetrations, ceiling fixtures, and window-frame joints."
+    },
+    {
+      "type": "table",
+      "caption": "Comparison of the Two Main Moisture-Transport Paths Into Assemblies",
+      "headers": [
+        "Transport mechanism",
+        "Driving force",
+        "Typical pathway",
+        "Relative impact and control priority"
+      ],
+      "rows": [
+        [
+          "Air leakage (convective transport)",
+          "Wind pressure, stack effect (temperature-driven buoyancy), and mechanical ventilation pressure differences",
+          "Window-to-wall joints, electrical outlets and switch boxes, pipe penetrations, and attic access hatches",
+          "Often transports much more moisture than diffusion alone; a continuous air barrier is critical"
+        ],
+        [
+          "Vapor diffusion",
+          "Water-vapor pressure difference across the assembly (from higher to lower vapor pressure)",
+          "Through materials such as drywall, wood, insulation, and paint",
+          "Relatively slow, but vapor-control layers must still suit the local climate and preserve a drying direction"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "The relative roles of air leakage and vapor diffusion are summarized from U.S. EPA moisture-control material and Building Science Corporation technical guidance. Their actual proportions depend on wall openings and pressure conditions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "drying-balance-and-climate",
+      "text": "Why Is the Ability to Dry More Important Than Whether Moisture Gets In?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Strictly speaking, most building envelopes are exposed to some moisture during certain seasons. Whether an assembly develops a problem often depends on whether seasonal or annual wetting exceeds its drying potential. During a cold winter heating season, moisture tends to move from the warm interior toward the cold exterior. In a hot, humid summer with prolonged air-conditioning use—especially in subtropical or maritime climates—the direction can reverse: warm, humid outdoor air is driven toward the cooler interior."
+    },
+    {
+      "type": "paragraph",
+      "text": "This explains why copying construction details from cold climates or installing low-permeance membranes on both sides (a double vapor-barrier trap) can create problems. If moisture enters through construction gaps or incidental water intrusion but cannot readily dry toward either the interior or exterior, it can repeatedly condense and accumulate at cooler interfaces."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S04",
+        "NISTIR-4821"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "The discussion of concealed wetting, drying potential, and window-to-wall junction defects draws on EPA, Building Science Corporation, and NISTIR 4821. NISTIR 4821 notes that envelope junctions may have air-barrier discontinuities, insulation defects, and thermal bridges; it does not imply that every junction has all these defects."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "modeling-limits",
+      "text": "Calculation Tools vs. Field Conditions: Limitations of ISO 13788 (Glaser Method)"
+    },
+    {
+      "type": "paragraph",
+      "text": "During building design, engineers may refer to the Glaser calculation method in ISO 13788, which uses monthly average temperature and humidity and material vapor permeance to check whether conditions inside a wall may reach the dew point. This is a useful initial screening tool, but it is a simplified steady-state model. It does not account for convective moisture carried by air leakage, capillary water absorption and moisture buffering by materials, rain penetration through exterior walls, or solar-driven reversal of vapor flow. Therefore, even if a calculation does not predict condensation, real-world performance still depends on airtight construction, rainwater management, and indoor air-conditioning practices."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Have High-Risk Signs Assessed by a Professional",
+      "text": "Signs that are difficult to explain by surface condensation—such as widespread blistering or peeling on interior walls, a persistent musty odor without visible droplets, or an unusually damp and cold interior wall surface in an air-conditioned room outside the winter season—may indicate concealed moisture or leakage within the assembly. Do not hastily cover the surface with impermeable vapor-barrier wallpaper or sealant paint, as this may block drying toward the interior. Have a building-envelope professional investigate using instruments such as moisture meters, infrared thermography, or localized inspection."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C05"
+      ],
+      "text": "The scope and assumptions of the ISO 13788 Glaser method are summarized from the ISO standard and the ASHRAE Fundamentals handbook. Different assembly systems require further assessment based on climate and construction details."
+    }
+  ],
+  "related_articles": [
+    "what-role-does-thermal-bridging-play-in-window-condensation",
+    "why-can-a-skylight-collect-more-condensation",
+    "why-can-a-closet-door-show-condensation"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "robots": "inherit"
+}

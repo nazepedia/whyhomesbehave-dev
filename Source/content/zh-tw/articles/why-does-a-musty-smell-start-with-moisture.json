@@ -1,0 +1,195 @@
+{
+  "robots": "inherit",
+  "seo_title": "為什麼發霉的味道從水分開始？｜住宅現象研究室",
+  "meta_description": "CDC 說黴菌味道發霉，並長在潮濕處。只清氣味、不把水弄乾，狀況還在。",
+  "h1": "為什麼發霉的味道要從水分看起？",
+  "dek": "氣味是某樣東西一直濕著的線索。它不是在測量是哪一種黴菌，也不能用香味解決。",
+  "answer_first": "CDC 說黴菌可以有發霉味，長在有水分的地方，如果看到或聞到就應該清除並處理水。美國環保署說在 24 到 48 小時內弄乾濕材料，通常可以避免黴菌，室內濕度應低於 60%，理想 30% 到 50%。氣味首先指向水分。",
+  "claim_ids": [
+    "MST-01",
+    "MST-02",
+    "MST-03"
+  ],
+  "source_ids": [
+    "CDC-MOLD",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "MST-01",
+      "text": "發霉味是清除黴菌並處理水分的理由，不只是除臭。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "CDC-MOLD"
+      ],
+      "supports": "CDC 說如果看到或聞到黴菌，要清除並處理水分問題。",
+      "limitations": "CDC 不會憑氣味描述鑑定種類。"
+    },
+    {
+      "claim_id": "MST-02",
+      "text": "漏水或濺濕後在 24 到 48 小時內弄乾，通常可避免黴菌。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "美國環保署寫了這個窗口。",
+      "limitations": "「多數情況」不是「每一種材料」。"
+    },
+    {
+      "claim_id": "MST-03",
+      "text": "即使還沒有人指出是哪種黴菌，持續的發霉味也是水分問題。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "CDC-MOLD",
+        "EPA-MOLD"
+      ],
+      "supports": "兩個機構都把水分控制放在氣味處理之前。",
+      "limitations": "氣味可以有其他原因；這些頁面談的是黴菌，不是每一種氣味。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "CDC-MOLD",
+      "title": "Mold",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "source_type": "Public-health guidance",
+      "url": "https://www.cdc.gov/mold-health/about/index.html",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國疾病管制與預防中心說明黴菌生長在有水分的地方，包括漏水周圍或淹水之後；它可長在紙、木材、石膏板、地毯與織物上。室內濕度應盡量保持偏低，全天不高於 50%，必要時用冷氣或除濕機。清理黴菌的同時必須處理水分問題。淹水後應在 24 到 48 小時內弄乾。",
+      "limitations": "這是與健康相關的清理與預防說明，不是針對單一建築的診斷，也不是施工規範。"
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "美國環保署建議室內相對濕度低於 60%，理想是 30% 到 50%；漏水或濺濕後於 24 到 48 小時內弄乾；窗、牆或管線出現結露時應擦乾表面並降低水氣來源；淋浴時開浴室排風扇或窗戶；煮飯或使用洗碗機時排氣或開窗；乾衣機盡可能排到室外；必要時使用冷氣或除濕機。該頁也說明為冷水管加裝保溫可幫助減少結露，並可在可行時增加空氣流動。",
+      "limitations": "這是給一般民眾的說明，不能代替房屋檢查，也不能判定污漬是否為漏水，或提供醫療建議。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-clue",
+      "text": "發霉味是水分線索"
+    },
+    {
+      "type": "paragraph",
+      "text": "CDC 說黴菌可以有發霉味，看到或聞到就是清除的理由。他們指引裡接著的那一半更重要：你還必須處理水分問題。氣味本身不能指出種類，也不能證明空氣不安全。它確實說明水曾經存在。"
+    },
+    {
+      "type": "source_note",
+      "text": "CDC 把發霉味與清除黴菌、處理水分放在一起。",
+      "source_ids": [
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where",
+      "text": "這些水分通常在哪裡"
+    },
+    {
+      "type": "paragraph",
+      "text": "CDC 列出屋頂、窗戶或管線漏水以及淹水，作為黴菌生長的地方，並點名紙、石膏板、地毯和織物。美國環保署把窗、牆和管線上的結露加上，作為高濕的訊號。潮濕一週後衣櫥有味道，可能是存放的織物結露。管線漏水後的味道是另一段歷史。兩者仍然從水開始。"
+    },
+    {
+      "type": "source_note",
+      "text": "美國環保署把結露和漏水一起當成濕度訊號。",
+      "source_ids": [
+        "EPA-MOLD",
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "time",
+      "text": "濕著的時間有影響"
+    },
+    {
+      "type": "paragraph",
+      "text": "美國環保署說漏水或濺濕後若在 24 到 48 小時內弄乾，多數情況下黴菌不會生長。CDC 對淹水給了同一個 24 到 48 小時窗口。材料濕超過這個窗口之後出現的發霉味，和這些陳述一致。它不是可以用噴霧歸零的計時器。"
+    },
+    {
+      "type": "source_note",
+      "text": "兩個機構都使用 24 到 48 小時的乾燥窗口。",
+      "source_ids": [
+        "EPA-MOLD",
+        "CDC-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-perfume",
+      "text": "香味不改變水"
+    },
+    {
+      "type": "paragraph",
+      "text": "蓋住氣味，並沒有處理 CDC 說必須處理的水分。用美國環保署列出的步驟降低濕度——排氣、在室外空氣有幫助時通風、冷氣或除濕機——並弄乾或移除一直濕著的材料。本頁不能告訴你一個房間是否可以安全居住。"
+    },
+    {
+      "type": "table",
+      "caption": "發霉味確立了什麼、沒有確立什麼",
+      "headers": [
+        "觀察",
+        "與來源一致的部分",
+        "尚未確立"
+      ],
+      "rows": [
+        [
+          "發霉味",
+          "曾經有水分可供黴菌",
+          "哪一種菌，或醫療診斷"
+        ],
+        [
+          "淹水後的氣味",
+          "材料可能濕太久",
+          "每一件物品都必須丟棄"
+        ],
+        [
+          "氣味加上濕窗戶",
+          "可能涉及濕度或冷表面",
+          "基礎已經失效"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "先找到水，再處理氣味。",
+        "新的漏水在 24 到 48 小時內弄乾。",
+        "讓每日濕度朝向 CDC 的「不高於 50%」。",
+        "不要把本頁當成房間的放行檢測。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "氣味不是檢查",
+      "text": "看不見的濕隔熱材或牆腔可以有味道而沒有可見斑塊。如果表面乾了氣味還在，需要有人到現場看。"
+    }
+  ],
+  "related_articles": [
+    "can-condensation-lead-to-mold-growth",
+    "why-is-my-house-so-humid",
+    "why-do-basements-feel-damp-in-summer"
+  ],
+  "related_topic_ids": [
+    "moisture",
+    "condensation"
+  ],
+  "content_id": "MUSTY-SMELL-MOISTURE",
+  "locale": "zh-TW",
+  "slug": "why-does-a-musty-smell-start-with-moisture",
+  "translation_of": "MUSTY-SMELL-MOISTURE",
+  "topic_id": "moisture"
+}

@@ -1,0 +1,124 @@
+{
+  "robots": "inherit",
+  "seo_title": "단열되지 않은 콘크리트 바닥에 결로가 생기는 이유｜주택 현상 연구실",
+  "meta_description": "아래쪽에 단열이 없는 콘크리트 슬래브가 지하실 공기보다 차가워져 공기 중 수분이 바닥 표면에 응결하는 이유를 설명합니다.",
+  "h1": "단열되지 않은 바닥에 물이 맺히는 이유는?",
+  "dek": "콘크리트가 지하실 공기보다 차가우면 공기 중 수분이 바닥에 응결할 수 있습니다. EPA는 아래쪽에 단열이 없는 슬래브가 특히 더 차가운 경우가 많다고 설명합니다. 이는 슬래브 아래에서 물이 올라오는 현상과는 다른 경로입니다.",
+  "answer_first": "아래쪽에 단열이 없는 콘크리트 슬래브는 지하실 공기보다 차가운 경우가 많습니다. EPA는 이런 상황에서 공기 중 수분이 더 차가운 슬래브에 응결할 수 있다고 설명합니다. 물은 실내 공기에서 온 것이며 반드시 토양에서 콘크리트를 통과해 올라온 것은 아닙니다.",
+  "claim_ids": [
+    "USLC-01",
+    "USLC-02"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ"
+  ],
+  "claims": [
+    {
+      "claim_id": "USLC-01",
+      "text": "콘크리트 슬래브는 특히 아래쪽에 단열이 없을 때 지하실 공기보다 차가운 경우가 많으며, 그 결과 공기 중 수분이 더 차가운 슬래브에 응결할 수 있습니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "EPA 주택 개조 페이지의 지하실 바닥 절에서 온도 관계와 결로 결과를 설명합니다.",
+      "limitations": "'그런 경우가 많다'는 페이지의 표현이지 모든 슬래브의 측정 결과는 아닙니다. 온도 차이도 제시하지 않습니다."
+    },
+    {
+      "claim_id": "USLC-02",
+      "text": "같은 절은 슬래브를 통해 올라오는 액체 물이나 수증기를 별개의 문제로 제시합니다.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "페이지는 결로를 설명하기 전에 물이 액체 또는 수증기 형태로 슬래브를 통해 올라올 수 있다고 먼저 언급합니다.",
+      "limitations": "두 종류의 수분을 구별하는 방법은 제시하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2026-12-31",
+      "supports": "아래쪽 단열이 없는 슬래브는 더 차가운 경우가 많아 실내 공기의 수분이 표면에 응결할 수 있으며, 슬래브 아래에서 올라오는 물은 별개의 문제라는 점.",
+      "limitations": "주택 개조 안내의 경고이며 바닥 슬래브의 열 계산이나 바닥재 규격이 아닙니다."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "여름에는 위층에 비가 오지 않아도 지하실 바닥이 젖을 수 있습니다. 슬래브가 공기보다 차갑다면 상대습도가 100%에 이르지 않아도 바닥 표면에 물이 응결할 수 있습니다. 이는 표면 온도 문제이며 '땅속에서 물이 올라온다'는 설명과는 물의 이동 방향이 반대입니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-slab-is-the-cold-surface",
+      "text": "슬래브가 차가운 표면입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 특히 아래쪽에 단열이 없는 콘크리트 슬래브가 지하실 공기보다 차가운 경우가 많다고 설명합니다. 이런 상황에서는 공기 중 수분이 더 차가운 슬래브에 응결합니다. 설명의 순서는 먼저 차가워지고 그다음 결로가 생긴다는 것입니다. 단열을 언급하는 이유는 슬래브와 토양 또는 실외 사이의 열 흐름을 바꾸어 슬래브가 아래쪽의 낮은 온도에 가까워지지 않게 하기 때문입니다. 단열을 추가하면 영원히 마른다고 말하지는 않습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "단열되지 않은 슬래브가 더 차가워져 결로가 생길 수 있다는 설명은 EPA 지하실 바닥 절에 있습니다.",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-second-path-comes-from-below",
+      "text": "아래에서 올라오는 물은 다른 종류의 문제입니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "같은 절은 또 다른 가능성으로 액체 물 및/또는 수증기가 슬래브를 통해 올라오는 현상을 먼저 설명합니다. 그 물의 발생원은 슬래브 아래입니다. 결로의 수분 발생원은 슬래브 위쪽의 공기입니다. 둘 다 바닥을 젖게 만들며 촉감도 비슷할 수 있습니다. 페이지가 두 현상을 별개의 문제로 나누는 이유는 '바닥이 젖었다'는 말만으로 모두 설명할 수 없기 때문입니다."
+    },
+    {
+      "type": "table",
+      "caption": "바닥 표면의 물은 두 방향에서 올 수 있습니다.",
+      "headers": [
+        "물의 이동 방향",
+        "EPA의 설명",
+        "혼동할 때 생길 수 있는 오해"
+      ],
+      "rows": [
+        [
+          "공기 중 수분이 더 차가운 슬래브에 응결함.",
+          "특히 아래쪽 단열이 부족하면 슬래브가 공기보다 차가움.",
+          "반드시 구조적 누수라고 오해할 수 있음."
+        ],
+        [
+          "슬래브 아래의 물 또는 수증기가 위로 올라옴.",
+          "습한 상태가 지속될 수 있음.",
+          "단지 방의 습도가 높아 결로가 생겼다고 오해할 수 있음."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "이 글은 바닥 단열 공사를 결정하지 않습니다",
+      "text": "페이지에는 두께, 자재 또는 시공 방법이 없습니다. 슬래브가 결로가 생길 만큼 차가워질 수 있다는 조건을 설명하고, 슬래브 아래에서 올라오는 물과 혼동하지 말라고 안내할 뿐입니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-water-vapor-come-up-through-a-concrete-slab",
+    "why-can-carpet-make-a-basement-slab-colder-and-wetter",
+    "why-do-cold-surfaces-collect-water-first"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "UNINSULATED-SLAB-CONDENSATION",
+  "locale": "ko",
+  "slug": "why-can-an-uninsulated-slab-collect-condensation",
+  "translation_of": "UNINSULATED-SLAB-CONDENSATION",
+  "topic_id": "condensation"
+}

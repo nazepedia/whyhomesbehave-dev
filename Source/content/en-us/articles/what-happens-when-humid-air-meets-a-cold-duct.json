@@ -1,0 +1,175 @@
+{
+  "content_id": "what-happens-when-humid-air-meets-a-cold-duct",
+  "locale": "en-US",
+  "slug": "what-happens-when-humid-air-meets-a-cold-duct",
+  "translation_of": "what-happens-when-humid-air-meets-a-cold-duct",
+  "topic_id": "moisture",
+  "seo_title": "What Happens When Humid Air Meets a Cold Duct? Dew Point and Condensation",
+  "meta_description": "When a duct surface is colder than the dew point of the surrounding air, water vapor may condense into droplets. Discontinuous insulation, air leaks at joints, and high humidity can increase the risk of duct moisture.",
+  "h1": "What Happens When Humid Air Meets a Cold Duct?",
+  "dek": "Whether condensation forms on the outside of a duct depends on the relationship between its surface temperature and the dew point of the surrounding air, not simply on the air-conditioner setpoint.",
+  "answer_first": "When humid air contacts a duct surface that is colder than the air's dew point, water vapor may condense. Appropriate insulation, airtight joints, and condensate drainage can help reduce the effects of moisture on the duct and nearby materials.",
+  "claim_ids": ["C01", "C02", "C03"],
+  "source_ids": ["S01", "S02", "S03"],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "When humid air contacts the exterior surface of a duct that is below the dew point of that air, water vapor may condense into liquid water.",
+      "source_ids": ["S02", "S03"],
+      "risk_level": "GREEN",
+      "supports": "The sources, Should You Have the Air Ducts in Your Home Cleaned? and Building Science Introduction — Moisture Flow, cover the principles and practical issues relevant to this claim and support this general explanation. The scope of support is limited to the sources' actual content.",
+      "limitations": "The sources do not inspect or measure the specific home discussed in this article. Actual results depend on the building, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C02",
+      "text": "Cold ducts that are not adequately insulated or sealed are more likely to develop condensation when located in warm, humid, unconditioned spaces. The moisture may then affect the duct, insulation, and nearby materials.",
+      "source_ids": ["S01", "S02"],
+      "risk_level": "YELLOW",
+      "supports": "The sources, Sufficient Cavity Space for Flex Ducts and Should You Have the Air Ducts in Your Home Cleaned?, cover the principles and practical issues relevant to this claim and support this general explanation. The scope of support is limited to the sources' actual content.",
+      "limitations": "The sources do not inspect or measure the specific home discussed in this article. Actual results depend on the building, materials, climate, equipment, and operating conditions."
+    },
+    {
+      "claim_id": "C03",
+      "text": "Reducing the risk of condensation on the outside of a duct generally requires checking the continuity of insulation, the airtightness of joints, and the humidity of the surrounding air.",
+      "source_ids": ["S01", "S02"],
+      "risk_level": "GREEN",
+      "supports": "The sources, Sufficient Cavity Space for Flex Ducts and Should You Have the Air Ducts in Your Home Cleaned?, cover the principles and practical issues relevant to this claim and support this general explanation. The scope of support is limited to the sources' actual content.",
+      "limitations": "The sources do not inspect or measure the specific home discussed in this article. Actual results depend on the building, materials, climate, equipment, and operating conditions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Sufficient Cavity Space for Flex Ducts",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/resource-guides/sufficient-cavity-space-flex-ducts",
+      "supports": "Explains that condensation may occur when warm, humid air contacts the cold surface of a duct carrying conditioned air, and that inadequately insulated ducts can contribute to corrosion and mold risks in nearby materials.",
+      "limitations": "The article focuses on duct layout and installation. It does not provide a universal dew-point threshold or insulation thickness for all duct systems.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Should You Have the Air Ducts in Your Home Cleaned?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned",
+      "supports": "Defines condensation as occurring when a surface temperature falls below the dew point of the surrounding air, and recommends properly sealing and insulating ducts and managing condensate from cooling coils.",
+      "limitations": "The material mainly discusses moisture and maintenance in residential duct systems. Not all water appearing around a duct has the same source or cause.",
+      "accessed_at": "2027-01-01",
+      "source_type": "technical_organization",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "U.S. Department of Energy Building America Solution Center / PNNL",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "Explains that air can carry water vapor and that moisture may condense when humid air moves across a surface below its dew point.",
+      "limitations": "This is a general explanation of moisture-transport principles. The actual amount of condensation depends on air moisture content, surface temperature, and airflow conditions.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "When an air conditioner is running, the temperature inside its supply ducts falls. If the air outside the ducts is warm and humid, water vapor may encounter a cold exterior duct surface. Whenever that surface is below the dew point of the surrounding air, some of the water vapor can turn into droplets. The principle is the same as water forming on the outside of a cold drink glass on a warm day."
+    },
+    {
+      "type": "source_note",
+      "source_ids": ["S02", "S03"],
+      "text": "The EPA and DOE Building America materials use dew point to explain condensation on cold surfaces and the way air carries moisture.",
+      "claim_ids": ["C01"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "where-condensation-appears",
+      "text": "Where Can Condensation Appear?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If ducts are located in an attic, crawl space, garage, or another unconditioned area, the surrounding air may be warmer and more humid than the duct surface. Inadequate insulation, leaking joints, or damaged insulation can make it easier for humid air to contact the cold exterior of the duct. Condensate may remain on a metal surface or be absorbed by the insulation, eventually affecting a ceiling, wood, or other nearby materials.",
+      "claim_ids": ["C02"]
+    },
+    {
+      "type": "source_note",
+      "source_ids": ["S01", "S02"],
+      "text": "PNNL explains that inadequately insulated cold ducts can contribute to moisture problems in nearby materials. The EPA recommends sealing and insulating ducts located in unconditioned spaces.",
+      "claim_ids": ["C02"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-insulation-matters",
+      "text": "Why Are Duct Insulation and Air Sealing Important?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Insulation helps prevent the outside of a duct from becoming excessively cold. Sealing joints reduces the chance that humid air will contact the cold surface. If insulation seams are not continuously joined, or if gaps remain where a duct passes through a wall, localized cold spots may still form. Simply adding more insulation thickness may not solve every condensation problem if damaged insulation, air leakage, or high surrounding humidity is left unaddressed.",
+      "claim_ids": ["C03"]
+    },
+    {
+      "type": "source_note",
+      "source_ids": ["S01", "S02"],
+      "text": "The sources emphasize duct insulation, sealing, and condensate management. The actual repair method should be selected according to duct material, location, and system design.",
+      "claim_ids": ["C03"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "distinguish-normal-condensate",
+      "text": "Not All Water Around a Duct Comes from Exterior Condensation"
+    },
+    {
+      "type": "paragraph",
+      "text": "An air conditioner's cooling coil normally removes moisture from the air. The resulting condensate should flow through a drain pan and drain line. If the pan holds standing water, the drain is blocked, or a duct connection leaks, water may appear from another part of the system. Checking where the water stains appear, whether droplets are present on the duct exterior, and whether the insulation is damp can help narrow down the cause.",
+      "claim_ids": ["C03"]
+    },
+    {
+      "type": "source_note",
+      "source_ids": ["S02"],
+      "text": "The EPA identifies the cooling coil, condensate pan, and drainage condition as important parts of moisture management in duct systems.",
+      "claim_ids": ["C03"]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "If insulation is saturated, water stains appear on a ceiling, or standing water and odors persist inside the duct system, have a qualified HVAC technician inspect it. Simply adding more material to the outside may not address the source of the moisture.",
+      "claim_ids": ["C02", "C03"],
+      "title": "Important Considerations"
+    },
+    {
+      "type": "source_note",
+      "source_ids": ["S01", "S02"],
+      "text": "PNNL and EPA materials both indicate that duct moisture problems require identifying the water source and checking insulation, sealing, and cooling-coil drainage.",
+      "claim_ids": ["C02", "C03"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-takeaway",
+      "text": "Key Takeaways"
+    },
+    {
+      "type": "paragraph",
+      "text": "When humid air meets a cold duct, the key question is whether the duct surface is below the dew point. Continuous insulation, airtight joints, and appropriate indoor humidity control can reduce the risk of condensation on the exterior of the duct. If water is already present, distinguish exterior condensation from cooling-coil drainage problems and plumbing leaks.",
+      "claim_ids": ["C01", "C02", "C03"]
+    },
+    {
+      "type": "source_note",
+      "source_ids": ["S01", "S02", "S03"],
+      "text": "The cited sources support the building-physics principles summarized here. Actual results are also affected by materials, construction, climate, and operating conditions.",
+      "claim_ids": ["C01", "C02", "C03"]
+    }
+  ],
+  "related_articles": [
+    "how-does-relative-humidity-change-with-temperature",
+    "what-is-the-role-of-ventilation-in-moisture-control",
+    "why-can-a-house-feel-damp-even-when-the-hygrometer-reads-low"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

@@ -1,0 +1,169 @@
+{
+  "robots": "inherit",
+  "seo_title": "室內側水氣阻隔為什麼可能妨礙往內乾燥｜住宅現象研究室",
+  "meta_description": "說明室內側低透濕層為什麼會擋住構造往室內乾燥，以及這個風險如何隨冷側在哪一邊而改變。",
+  "h1": "室內側的水氣阻隔為什麼可能讓構造不容易往內乾燥？",
+  "dek": "水蒸氣一般從暖側走向冷側，但哪一側是冷側會隨季節改變。BSD-106 寫，裝在室內側的水氣阻隔會阻止構造往室內乾燥。",
+  "answer_first": "若一層很低透濕的材料放在室內側，它不只擋住室外進來的水蒸氣，也擋住構造裡的水往室內散。BSD-106 寫，室內側的水氣阻隔會阻止構造往內乾燥，而且這種阻隔是寒冷氣候的做法，被用到其他氣候時往往缺少理由。這不是叫人去撕掉某一層。",
+  "claim_ids": [
+    "IVBD-01",
+    "IVBD-02",
+    "IVBD-03",
+    "IVBD-04"
+  ],
+  "source_ids": [
+    "BSC-BSD-106",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "IVBD-01",
+      "text": "一般而言，水蒸氣從建築構造的暖側移向冷側；困難在於判斷哪一側是冷側，因此不同氣候、冬夏需要不同策略。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106 以此說明為什麼水氣控制不能只有一種全年做法。",
+      "limitations": "「一般而言」是該文的限定。它不是某一面牆全年的方向圖。"
+    },
+    {
+      "claim_id": "IVBD-02",
+      "text": "裝在構造室內側的水氣阻隔，會阻止構造往室內方向乾燥。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106 將此列為室內側水氣阻隔的後果。",
+      "limitations": "沒有說每一棟房子的室內側塑膠都必須拆除。是否造成問題取決於氣候、其餘材料，以及水是不是已經進入構造。"
+    },
+    {
+      "claim_id": "IVBD-03",
+      "text": "水氣控制的基本原則是把氣態水擋在外面，若已經進去則要讓它能出去；錯誤使用水氣阻隔正導致更多水分問題。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106 以這兩句概括原則與誤用的後果，並寫水氣阻隔原是寒冷氣候的做法，擴散到其他氣候時往往出於不了解而非需要。",
+      "limitations": "原則不是施工圖。該文的氣候分區建議未被引用為本文的做法。"
+    },
+    {
+      "claim_id": "IVBD-04",
+      "text": "延伸教材寫，建築專業人員指出，在炎熱潮濕氣候不應在牆或天花內使用水氣緩阻層，只應在樓板之下使用。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech 水分說明如此引述建築專業人員的一般看法，並再次提醒不要把緩阻層和氣密層混淆。",
+      "limitations": "這是教材中的一般氣候陳述，沒有定義讀者所在地是否屬於該氣候，也沒有指示改造既有牆體。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2026-12-31",
+      "supports": "水蒸氣由暖側向冷側、冷側會變；室內側阻隔阻止往內乾燥；原則是擋在外面並讓進來的能出去；誤用增加水分問題。",
+      "limitations": "2011 年專業摘要。氣候分區的具體構造建議不在本文轉成步驟。不能用它遠端判定一面牆有沒有被困住水分。"
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "教材引述：炎熱潮濕氣候的牆與天花不宜使用緩阻層，緩阻層只宜在樓板下。",
+      "limitations": "一般事實說明，不是現地氣候分類，也不是拆除指令。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "一層幾乎不透水蒸氣的材料，雙向都會難通過。放在室內側時，它不只有「擋住室外」的那一面故事，還有「構造內部的水不容易回到室內」的另一面。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-cold-side-moves",
+      "text": "冷側不是全年貼在同一個面上"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106 寫，一般而言水蒸氣從構造的暖側移向冷側。難的是判斷哪一側是冷側。邏輯上，不同氣候要有不同策略，也必須考慮夏天和冬天的差別。冬天室內較暖時，驅動常常由內往外；夏天若室內被冷卻、牆外又熱又濕，驅動可以反過來。"
+    },
+    {
+      "type": "source_note",
+      "text": "暖側到冷側，以及冬夏冷側會變，出自 BSD-106 的原則段。",
+      "source_ids": [
+        "BSC-BSD-106"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "interior-layer-blocks-both-ways",
+      "text": "室內側的阻隔也擋住往內的乾燥"
+    },
+    {
+      "type": "paragraph",
+      "text": "同一篇直接寫：裝在構造室內側的水氣阻隔，會阻止構造往內乾燥。若水已經因為雨水、潮濕空氣或施工水分進入構造，這一層讓它少了一條往房間乾燥的路。該文把基本原則寫成：氣態的水要擋在外面，若進去了要讓它能出來。並寫錯誤使用水氣阻隔正在增加水分問題；這種阻隔本是寒冷氣候的產物，傳到其他氣候常常是因為不了解，而不是因為那裡需要。"
+    },
+    {
+      "type": "table",
+      "caption": "同一層材料，在不同句子裡扮演的角色。",
+      "headers": [
+        "條件",
+        "室內側低透濕層可能做的事",
+        "資料沒有允許的跳躍"
+      ],
+      "rows": [
+        [
+          "水蒸氣想從室內往外",
+          "它減緩這條擴散。",
+          "不能證明這在該氣候是必要的。"
+        ],
+        [
+          "構造裡已經有水，室內側較乾燥",
+          "它減緩往室內乾燥。",
+          "不能證明這面牆已經損壞。"
+        ],
+        [
+          "炎熱潮濕氣候的牆或天花",
+          "延伸教材引述不宜在那裡使用緩阻層。",
+          "不能代替對某一面既有牆的判斷，也沒有叫人自行拆除。"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "炎熱潮濕氣候不宜在牆與天花使用緩阻層，是 Virginia Tech 教材引述的一般看法。",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "這篇沒有拆除或加裝的指示",
+      "text": "位置錯了可能困住水分，位置對了在寒冷氣候可能是刻意的。本文沒有足夠資料替任何地址選擇一側。看到牆面變色，也不能只用這篇認定是室內側阻隔造成的。"
+    }
+  ],
+  "related_articles": [
+    "what-does-a-vapor-retarder-do-that-an-air-barrier-does-not",
+    "why-does-water-vapor-tend-to-move-toward-the-colder-side",
+    "can-adding-insulation-make-moisture-problems-worse"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "INTERIOR-VAPOR-BARRIER-DRYING",
+  "locale": "zh-TW",
+  "slug": "why-can-an-interior-vapor-barrier-slow-inward-drying",
+  "translation_of": "INTERIOR-VAPOR-BARRIER-DRYING",
+  "topic_id": "moisture"
+}

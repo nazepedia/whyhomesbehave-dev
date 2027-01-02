@@ -1,0 +1,14 @@
+{
+  "產生時間": "2027-01-01T14:34:49+09:00",
+  "GitHub Repo": "https://github.com/nazepedia/whyhomesbehave-dev",
+  "掃描資料夾": "Source/content/zh-tw/articles/",
+  "JSON 檔案總數": 200,
+  "成功解析文章數": 200,
+  "有問題文章數": 15,
+  "問題項目總數": 73,
+  "格式錯誤 JSON 數": 0,
+  "空白 JSON 略過數": 0,
+  "輸出問題清單": "P:\\pCloudSync\\網站開發\\Nazepedia\\WhyHomesBehave\\Tool\\schema_repair_issue_list.json",
+  "輸出檔案列表": "P:\\pCloudSync\\網站開發\\Nazepedia\\WhyHomesBehave\\Tool\\schema_repair_issue_list.txt",
+  "輸出 GitHub Prompt": "P:\\pCloudSync\\網站開發\\Nazepedia\\WhyHomesBehave\\Tool\\GITHUB_SCHEMA_REPAIR_PROMPT.md"
+}

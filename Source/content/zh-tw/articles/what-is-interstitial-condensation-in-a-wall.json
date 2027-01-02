@@ -1,0 +1,215 @@
+{
+  "content_id": "what-is-interstitial-condensation-in-a-wall",
+  "locale": "zh-TW",
+  "slug": "what-is-interstitial-condensation-in-a-wall",
+  "translation_of": "what-is-interstitial-condensation-in-a-wall",
+  "topic_id": "condensation",
+  "seo_title": "牆體內部結露是什麼？了解牆內水氣與冷凝風險",
+  "meta_description": "牆體內部結露是水分在牆體層次或空腔內凝結。空氣滲漏、蒸氣擴散、氣候與材料配置都會影響風險。",
+  "h1": "牆壁構造內的結露是什麼？",
+  "dek": "牆內結露可能發生在保溫層或覆板附近，未必能從室內直接看見；評估時必須考慮空氣滲漏、蒸氣擴散與乾燥能力。",
+  "answer_first": "牆體內部結露是水分在構造層內凝結。濕空氣滲入、材料水氣擴散及低溫表面都可能參與其中，實際風險取決於整體牆體與氣候。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "risk_level": "YELLOW",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "牆體內部結露是水分在牆體層次或空腔內部的材料表面形成液態水，而非只出現在室內可見表面。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "引用來源「Building Science Introduction — Moisture Flow、Chapter 22. Humidifiers — Visible Condensation」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "水氣可透過材料擴散，也可隨空氣經由縫隙流動；空氣滲漏可能把水氣帶入牆體，並在較冷的內部表面凝結。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「BSD-163: Controlling Cold-Weather Condensation Using Insulation、Building Science Introduction — Moisture Flow」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "牆內結露風險取決於氣候、室內濕度、各層熱阻與水氣透過性、氣密層位置及牆體乾燥能力。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「BSD-163: Controlling Cold-Weather Condensation Using Insulation、Chapter 22. Humidifiers — Visible Condensation」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    },
+    {
+      "claim_id": "C04",
+      "text": "牆體內部結露未必能從室內表面直接看見；長期含水可能影響建材，但單一潮濕跡象不足以確認成因。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "引用來源「Building Science Introduction — Moisture Flow、Chapter 22. Humidifiers — Visible Condensation」涵蓋本主張涉及的熱濕傳遞或住宅建築構造原則，可支持此處的基本機制說明。",
+      "limitations": "來源提供一般技術原理或指引，未對個別住宅進行現場檢測或數值模擬；實際結果仍依構造、氣候、法規與使用條件而異。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "BSD-163: Controlling Cold-Weather Condensation Using Insulation",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/digests/bsd-controlling-cold-weather-condensation-using-insulation?searchterm=interstitial+condensation",
+      "supports": "支持寒冷天候牆體內結露常與空氣滲漏有關，外保溫可提高敏感層溫度並降低部分結露風險。",
+      "limitations": "文章聚焦寒冷氣候與特定建築物理分析；不同氣候、材料與牆體配置仍需個別評估。",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_organization",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "支持水氣可透過空氣流動、蒸氣擴散、液態水及毛細作用移動；濕空氣遇到低於露點的表面可能凝結。",
+      "limitations": "概論性資料，未提供特定牆體完整熱濕計算或設計值。",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Chapter 22. Humidifiers — Visible Condensation",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch22/S24_Ch22_si.aspx",
+      "supports": "支持建築圍護結構內部可能出現隱蔽結露，溫度、室內濕度、材料熱性能與水氣控制層會影響風險。",
+      "limitations": "章節主要討論加濕器與圍護結構，不是特定牆體設計規範。",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "definition",
+      "text": "牆體內部結露是什麼？"
+    },
+    {
+      "type": "paragraph",
+      "text": "牆體內部結露（interstitial condensation）是水分在牆體材料層或空腔內部凝結成液態水。它和窗玻璃上看得見的水滴不同，可能發生在石膏板背面、保溫層附近、外牆覆板或其他較冷的內部界面，因此不一定能從室內表面直接看到。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "本段「牆體內部結露（interstitial condensa」的說明參照 Building Science Introduction — Moisture Flow、Chapter 22. Humidifiers — Visible Condensation；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-transport-paths",
+      "text": "水氣如何進入牆體？"
+    },
+    {
+      "type": "paragraph",
+      "text": "水氣不只會以蒸氣形式穿過材料，也可能隨空氣穿過電線盒、管線孔、板材接縫及構件交界。蒸氣擴散由材料兩側水蒸氣壓差推動；空氣滲漏則是濕空氣被壓力差帶進牆體。Building Science Corporation 指出，寒冷天候的牆內結露常與空氣滲漏有關，不能只用蒸氣擴散解釋。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "本段「水氣不只會以蒸氣形式穿過材料，也可能隨空氣穿過電線盒、管」的說明參照 BSD-163: Controlling Cold-Weather Condensation Using Insulation、Building Science Introduction — Moisture Flow；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "assembly-dependency",
+      "text": "為什麼不能套用單一防潮公式？"
+    },
+    {
+      "type": "paragraph",
+      "text": "牆體各層材料、厚度、保溫位置、蒸氣控制層位置、外牆雨水管理方式和當地氣候，都會影響內部溫度與乾燥方向。某種牆體在寒冷地區可行，不代表在炎熱潮濕或長時間冷房的地區也同樣安全；設計應依完整構造和季節性條件評估。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "本段「牆體各層材料、厚度、保溫位置、蒸氣控制層位置、外牆雨水管」的說明參照 BSD-163: Controlling Cold-Weather Condensation Using Insulation、Chapter 22. Humidifiers — Visible Condensation；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "other-moisture-sources",
+      "text": "牆內潮濕不一定就是結露"
+    },
+    {
+      "type": "paragraph",
+      "text": "因為水分可能藏在封閉牆體內，室內異味、塗層變色或局部潮濕，並不能單獨證明是牆內結露；雨水滲漏、管線漏水、地面水氣及其他原因也可能造成相似結果。長期含水會增加材料劣化風險，必要時應由具相關經驗的專業人員檢查。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "本段「因為水分可能藏在封閉牆體內，室內異味、塗層變色或局部潮濕」的說明參照 Building Science Introduction — Moisture Flow、Chapter 22. Humidifiers — Visible Condensation；來源提供一般技術原理或實務指引，實際表現仍受住宅構造、氣候與施工細節影響。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "牆體結露分析不能只看室內相對濕度。若涉及保溫層配置、蒸氣控制層或外牆改造，應評估整個牆體組合與當地氣候。",
+      "title": "牆體結露分析不能只看室內相對濕度"
+    }
+  ],
+  "related_articles": [
+    "how-does-exterior-insulation-change-interior-condensation-risk",
+    "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture"
+  ],
+  "related_topic_ids": [],
+  "robots": "inherit"
+}

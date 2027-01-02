@@ -1,0 +1,124 @@
+{
+  "robots": "inherit",
+  "seo_title": "嚴寒時加濕器為什麼會讓窗戶結露｜住宅現象研究室",
+  "meta_description": "說明嚴寒中加濕器為何更容易讓冷玻璃結露，以及 EPA 如何用表面水分判斷加濕設定過高。",
+  "h1": "很冷的天氣裡，加濕器為什麼會把窗戶弄濕？",
+  "dek": "加濕器提高的是空氣裡的水。玻璃在嚴寒中更冷。EPA 把冷表面上的過多水分，直接讀成加濕設定過高，並刊出隨室外變冷而下降的上限。",
+  "answer_first": "很冷時玻璃更冷，能忍受的室內水氣更少。若加濕器把水氣加到超過這個表面條件，水就凝在窗上。EPA 寫，窗戶和其他冷表面若有過多水分，就是 humidistat 設得太高，並建議這時關掉加濕器。",
+  "claim_ids": [
+    "HCWW-01",
+    "HCWW-02",
+    "HCWW-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "HCWW-01",
+      "text": "冷表面出現過多水分時，EPA 將 humidistat 視為設得太高，並把關掉加濕器列為控制做法。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "窗戶水分節與控制清單。",
+      "limitations": "沒有說任何濕度的加濕器都不能用，也沒有考慮不同玻璃。"
+    },
+    {
+      "claim_id": "HCWW-02",
+      "text": "頁面的室內相對濕度上限在室外 -20°F 時降到 15%，在 20°F 時為 35%。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "表列數字。",
+      "limitations": "出處敘述不完全一致；不是個人健康或設備指令。"
+    },
+    {
+      "claim_id": "HCWW-03",
+      "text": "頁面寫，沒有適當水氣阻隔的建築不建議使用加濕器，因為水分可能累積並造成損壞，並建議就此諮詢營建承包商。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "原句包含「諮詢承包商以判斷水氣阻隔是否足夠」。",
+      "limitations": "本文不能代替那個判斷，也不認定讀者的牆有或沒有阻隔。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "表面水分表示加濕過高、冷天上限下降，以及缺乏適當阻隔時不建議使用加濕器。",
+      "limitations": "一般指引。阻隔是否足夠被頁面交給承包商，不由本文判斷。表的出處敘述不完全一致。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "加濕器做的事就是把水加進空氣。嚴寒裡，窗戶室內側更冷，同樣一份水更容易超過玻璃能保持乾燥的程度。水出現在窗上，是這兩個條件疊在一起。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-surface-is-the-indicator",
+      "text": "頁面用冷表面上的水看設定"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 寫：若過多水分集在窗戶和其他冷表面，你的 humidistat 就設得太高。控制清單更直接：注意到窗戶和其他表面有水分時，關掉加濕器或煤油暖氣這類設備。兩句都從已經看見的表面水出發，而不是從一個全年固定百分比出發。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-allowed-percentage-is-lower-in-deep-cold",
+      "text": "表在嚴寒時給的百分比更低"
+    },
+    {
+      "type": "paragraph",
+      "text": "同一頁的上限在 20°F 是 35%，到 -20°F 是 15%。天氣愈冷，頁面愈不允許用相對濕度的中間值去加水。這和「房間感覺乾、所以可以盡量加濕」相反：感覺來自溫度與濕度一起，玻璃只看自己冷不冷。"
+    },
+    {
+      "type": "source_note",
+      "text": "加濕設定、上限表與表面水分的關係，都在 EPA 住宅水分頁。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vapor-barriers-are-a-separate-caution",
+      "text": "頁面還把建築的阻隔分開說"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 另寫：沒有適當水氣阻隔的建築不建議使用加濕器，因為水分累積可能造成損壞；並說應請營建承包商判斷房子的阻隔是否足夠。這不是本文能看圖回答的。它只說明頁面不把加濕器看成與構造無關的小家電。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "關掉與否不是這篇的指令",
+      "text": "頁面的邏輯是：表面已經持續有過多水分時，加濕設定相對該頁是高的。它沒有測量你的玻璃，也沒有處理醫療上需要較高濕度的情況。"
+    }
+  ],
+  "related_articles": [
+    "why-can-a-humidifier-and-wet-windows-happen-together",
+    "why-does-colder-weather-lower-the-humidity-a-window-can-tolerate",
+    "why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "HUMIDIFIER-COLD-WEATHER-WINDOWS",
+  "locale": "zh-TW",
+  "slug": "why-can-a-humidifier-in-very-cold-weather-wet-the-windows",
+  "translation_of": "HUMIDIFIER-COLD-WEATHER-WINDOWS",
+  "topic_id": "condensation"
+}

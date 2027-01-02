@@ -1,0 +1,141 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Efficient Windows May Show Less Condensation | Why Homes Behave",
+  "meta_description": "Explains why EPA says more efficient windows may be less prone to condensation, without guaranteeing zero moisture or recommending replacement.",
+  "h1": "Why Might a More Efficient Window Show Less Condensation?",
+  "dek": "Three times on its remodeling page, EPA uses the same careful wording: more efficient windows may be less prone to condensation and associated mold. The phrasing keeps “may” and does not turn it into a reason to replace windows.",
+  "answer_first": "EPA notes that more efficient windows may be less prone to condensation and related mold growth. That is a possibility, not a guarantee, and not the sole benefit mentioned on the page. The same section notes that energy savings alone may not always justify replacement costs. This article does not recommend replacing windows.",
+  "claim_ids": [
+    "EFWC-01",
+    "EFWC-02",
+    "EFWC-03"
+  ],
+  "source_ids": [
+    "EPA-REMODEL-IAQ",
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "EFWC-01",
+      "text": "EPA’s remodeling page states that more efficient windows may be less prone to condensation and associated mold growth.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "Consistent wording appears in the basement, bathroom, and kitchen remodeling window sections.",
+      "limitations": "“May” is the page’s own qualifier. With no window type, climate, or indoor humidity conditions given, it cannot serve as product performance. Mold is noted there as a linked risk; this article gives no health or cleanup advice."
+    },
+    {
+      "claim_id": "EFWC-02",
+      "text": "The basement section notes that replacement costs may not always be justified on energy savings alone, though new windows may offer other benefits.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "The page places reduced condensation among “other benefits” rather than promising cost payback.",
+      "limitations": "Provides no cost figures and cannot be used to make a replacement decision."
+    },
+    {
+      "claim_id": "EFWC-03",
+      "text": "Condensation forms on window glass because the glass is cold; keeping interior glass warmer reduces condensation there.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA’s home moisture page explains this link between surface temperature and condensation, though without referencing efficiency labels.",
+      "limitations": "This explains only why “warmer glass” connects to less condensation; it does not prove the surface temperature of any particular efficient window."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2026-12-31",
+      "supports": "More efficient windows may show less condensation; energy savings alone may not always justify replacement costs.",
+      "limitations": "A conditional statement repeated across remodeling scenarios. Not a product catalog, and does not cover pre-1978 lead-paint practices; the page adds a separate caution that is outside this article’s scope."
+    },
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "Condensation occurs because glass is cold; warmer interior glass reduces condensation.",
+      "limitations": "Not linked to energy-efficiency labels, so one cannot back-calculate the surface temperature of every labeled product."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "Glass that resists heat flow better tends to stay less cold on its indoor side in chilly weather. Because condensation requires a cold surface, efficiency and condensation can intersect. EPA connects the two strictly with “may” and stops short of making it a case to replace windows."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-sentence-is-conditional",
+      "text": "The Page Deliberately Says “May”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Across its basement, bathroom, and kitchen sections, the remodeling page repeats that more efficient windows may be less prone to condensation and associated mold growth. The basement section notes first that energy savings alone may not always justify the cost of replacement, even though new windows may have other benefits. Condensation sits under those other benefits, still framed as a possibility."
+    },
+    {
+      "type": "source_note",
+      "text": "The conditional wording (“may” show less condensation) and cost caveat come from EPA’s remodeling page.",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-the-link-exists-at-all",
+      "text": "Glass Temperature Explains Why the Link Exists at All"
+    },
+    {
+      "type": "paragraph",
+      "text": "The home moisture page does not discuss efficiency ratings, yet it supplies the middle step: excess moisture condenses on glass because the glass is cold, and steps that keep interior glass warmer reduce condensation there. If a window keeps its indoor glass less cold, it engages that mechanism—without measuring any labeled window on its own."
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "“Efficient windows will not condense.” The page says may be less prone, not never.",
+        "“You should replace them.” The same paragraph notes cost may not always pay off, and this article makes no recommendation.",
+        "“Indoor humidity stops mattering.” Even warmer glass can collect water if the dew point sits higher still."
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "Condensation occurs because glass is cold; warmer interior glass reduces condensation.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "Lead Paint and Mold Stay Outside the Conclusion",
+      "text": "EPA separately cautions that paint on windows built before 1978 may contain lead. That is a dust hazard tied to disturbing painted surfaces during replacement, not this article’s condensation mechanism. References to mold keep only the page’s original caution and do not become health or remediation advice."
+    }
+  ],
+  "related_articles": [
+    "why-do-windows-get-condensation-on-the-inside",
+    "why-do-storm-windows-keep-interior-glass-warmer",
+    "what-is-thermal-bridging-in-a-house"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "EFFICIENT-WINDOW-LESS-CONDENSATION",
+  "locale": "en-US",
+  "slug": "why-might-a-more-efficient-window-show-less-condensation",
+  "translation_of": "EFFICIENT-WINDOW-LESS-CONDENSATION",
+  "topic_id": "condensation"
+}

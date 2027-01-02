@@ -1,0 +1,191 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why Cold Surfaces Collect Water First | Why Homes Behave",
+  "meta_description": "The first wet surface is the one that reaches the dew point. EPA names windows, walls, and cold pipes as the places to watch.",
+  "h1": "Why Do Cold Surfaces Collect Water First?",
+  "dek": "Water does not choose a surface at random. It appears where the air is cooled to its dew point.",
+  "answer_first": "The National Weather Service says air cooled to its dew point becomes saturated, and further cooling forces vapor into liquid. The coldest surface in a room reaches that temperature first. EPA points to windows, walls, and pipes as the condensation people should dry, and specifically says insulating cold-water pipes helps prevent it.",
+  "claim_ids": [
+    "CSF-01",
+    "CSF-02",
+    "CSF-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT",
+    "EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "CSF-01",
+      "text": "The coldest surface reaches saturation first.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "Dew point is the saturation temperature; colder surfaces get there sooner.",
+      "limitations": "The page does not list building materials."
+    },
+    {
+      "claim_id": "CSF-02",
+      "text": "Insulating cold-water pipes is a stated way to reduce pipe condensation.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA says to cover cold-water pipes with insulation.",
+      "limitations": "It does not give an insulation thickness."
+    },
+    {
+      "claim_id": "CSF-03",
+      "text": "Wet windows, walls, and pipes together suggest high indoor humidity.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPA groups that condensation as a sign of high humidity.",
+      "limitations": "One wet pipe can still be a local cold spot in otherwise moderate air."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The National Weather Service defines dew point as the temperature to which air must be cooled, at constant pressure, to reach 100 percent relative humidity. A higher dew point means more moisture in the air. Its example contrasts 30 degrees with a 30-degree dew point (100 percent relative humidity) and 80 degrees with a 60-degree dew point (50 percent relative humidity): the warmer case feels muggier because the dew point is higher.",
+      "limitations": "The page explains outdoor comfort. The definition can be applied to indoor air, but the page is not a home inspection guide and its numbers are outdoor examples, not indoor targets."
+    },
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "EPA says to keep indoor relative humidity below 60 percent, ideally 30 to 50 percent; dry wet materials within 24–48 hours; treat condensation on windows, walls, or pipes as a sign to dry the surface and reduce the moisture source; run a bathroom fan or open a window when showering; exhaust or open windows when cooking or using a dishwasher; vent clothes dryers outdoors where possible; and use air conditioners or dehumidifiers when needed. It also says covering cold-water pipes with insulation helps prevent condensation, and that more air movement can help.",
+      "limitations": "This is general public guidance. It does not inspect a house, identify whether a stain is a leak, or give medical advice."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "order",
+      "text": "The order is a temperature order"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dew point is one temperature for a given body of air. Surfaces colder than that temperature can hold liquid; warmer ones cannot. Glass, tile, and metal usually lose heat faster than a painted interior wall, so they show water while the wall still looks dry."
+    },
+    {
+      "type": "source_note",
+      "text": "The definition orders surfaces by temperature, not by material superstition.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pipes",
+      "text": "Pipes are the example EPA names"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA says covering cold-water pipes with insulation helps prevent condensation. The pipe is cold because water inside it is cold. Insulation does not remove humidity. It keeps room air from touching a surface that is below the dew point."
+    },
+    {
+      "type": "source_note",
+      "text": "Pipe insulation is a surface-temperature measure, not a dehumidifier.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-everywhere",
+      "text": "Water everywhere means the dew point is high"
+    },
+    {
+      "type": "paragraph",
+      "text": "If many surfaces are wet, the air’s dew point is high relative to much of the room, which is EPA’s “high humidity” case. The response they give is to dry what is wet and reduce moisture from showers, cooking, and unvented appliances, aiming below 60 percent relative humidity."
+    },
+    {
+      "type": "source_note",
+      "text": "Widespread condensation is treated as a humidity problem.",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "limits",
+      "text": "A cold surface is not a leak by default"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rain through a crack and dew on a pipe can look similar in a photo. The mechanism here only explains condensation. A stain that grows in dry weather, or water under pressure, needs a different explanation."
+    },
+    {
+      "type": "table",
+      "caption": "Which surface wets first",
+      "headers": [
+        "Surface",
+        "Why it is often first",
+        "What insulation changes"
+      ],
+      "rows": [
+        [
+          "Window glass",
+          "Closest to outdoor cold",
+          "Not covered by EPA’s pipe tip"
+        ],
+        [
+          "Cold-water pipe",
+          "Carries cold water",
+          "EPA says insulation helps"
+        ],
+        [
+          "Interior wall",
+          "Usually warmer",
+          "Wets only if dew point is very high"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Find the coldest wet surface before you treat the whole room.",
+        "Insulate sweating pipes as EPA suggests.",
+        "Lower moisture if several surfaces are wet at once.",
+        "Do not call every drip a roof leak."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Metal feels colder than it is",
+      "text": "Metal conducts heat from your hand quickly, so it feels colder. The condensation test is still whether its temperature is below the dew point."
+    }
+  ],
+  "related_articles": [
+    "why-do-cold-water-pipes-sweat",
+    "why-can-windows-be-wet-when-the-room-feels-dry",
+    "why-do-windows-get-condensation-on-the-inside"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "COLD-SURFACES-FIRST",
+  "locale": "en-US",
+  "slug": "why-do-cold-surfaces-collect-water-first",
+  "translation_of": "COLD-SURFACES-FIRST",
+  "topic_id": "condensation"
+}

@@ -1,0 +1,114 @@
+{
+  "robots": "inherit",
+  "seo_title": "廚房和浴室排風為什麼不能排進閣樓｜住宅現象研究室",
+  "meta_description": "說明廚浴排風的終點應是室外，以及排進閣樓為什麼被視為把水分留在建築裡。",
+  "h1": "廚浴排風為什麼不能排進閣樓？",
+  "dek": "風扇若只把濕空氣送到樓板以上，水氣仍在房子裡。EPA 明確寫不要排進閣樓。能源部指南把這種接法稱為主要水分來源。",
+  "answer_first": "浴室和廚房的排風應把水分排到室外，而不是閣樓。EPA 把這句和烘衣機排到室外放在一起。能源部閣樓指南進一步說，排進閣樓是主要水分來源，也是不良做法。",
+  "claim_ids": [
+    "FNIA-01",
+    "FNIA-02"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "DOE-DURABLE-ATTICS"
+  ],
+  "claims": [
+    {
+      "claim_id": "FNIA-01",
+      "text": "浴室與廚房排風應把水分排到室外，不要排進閣樓。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPA 控制清單原句。",
+      "limitations": "無風量與無如何確認終點的步驟。"
+    },
+    {
+      "claim_id": "FNIA-02",
+      "text": "居住空間的排風若排入閣樓，是主要水分來源和不良做法。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "DOE-DURABLE-ATTICS"
+      ],
+      "supports": "耐久閣樓指南的警告，並點名廚房爐具、浴室排風與烘衣機。",
+      "limitations": "指南提到可能違反當地法規與黴菌，本文不解釋法規、也不做黴菌評估。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "廚浴排風的終點是室外而不是閣樓。",
+      "limitations": "原則，不是檢測。"
+    },
+    {
+      "source_id": "DOE-DURABLE-ATTICS",
+      "title": "Consumer Guide to Durable Attics (DOE/EE-2466)",
+      "publisher": "U.S. Department of Energy, Energy Saver",
+      "source_type": "Government consumer guide",
+      "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Durable%20Attics_081221.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "排入閣樓被稱為主要水分來源與不良做法。",
+      "limitations": "消費者指南。發現問題時指南建議必要時找專業承包商，本文不提供改管。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "排風扇的價值在於終點。若終點是閣樓，浴室變乾只是把水氣搬到一個更冷、更不容易被看見的空間。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-pages-one-destination",
+      "text": "兩份資料指定同一個終點"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA 寫：浴室和廚房使用排風，把水分排到室外，而不是排進閣樓。能源部指南用更重的詞：把居住空間的排風排進閣樓，提供了主要的水分來源，是不良做法。它點名許多家裡的廚房爐具、浴室排風和烘衣機仍然排進閣樓，而不是外面。"
+    },
+    {
+      "type": "source_note",
+      "text": "終點要求見 EPA；「主要水分來源」的用語見能源部閣樓指南。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME",
+        "DOE-DURABLE-ATTICS"
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "「有風就代表排到室外。」風只證明葉片在轉。",
+        "「排進閣樓至少離開了浴室。」水氣沒有離開建築。",
+        "「這篇可以判斷管路接去哪。」沒有。那要看得到管線終點。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "改正接法不是本文的步驟",
+      "text": "指南寫若發現應改正，並在需要時聯繫專業承包商。法規是否禁止，依當地規定，本文沒有彙整。"
+    }
+  ],
+  "related_articles": [
+    "why-is-bathroom-or-dryer-air-a-problem-in-an-attic",
+    "why-does-a-bathroom-stay-humid-after-showering",
+    "why-should-a-clothes-dryer-vent-outdoors"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "FANS-NOT-INTO-ATTIC",
+  "locale": "zh-TW",
+  "slug": "why-must-bath-and-kitchen-fans-not-dump-air-into-the-attic",
+  "translation_of": "FANS-NOT-INTO-ATTIC",
+  "topic_id": "moisture"
+}

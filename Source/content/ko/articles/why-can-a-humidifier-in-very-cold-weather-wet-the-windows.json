@@ -1,0 +1,124 @@
+{
+  "claim_ids": [
+    "HCWW-01",
+    "HCWW-02",
+    "HCWW-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME"
+  ],
+  "claims": [
+    {
+      "claim_id": "HCWW-01",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "text": "차가운 표면에 과도한 수분이 있을 때 EPA는 humidistat 설정이 너무 높다고 판단하며 가습기를 끄는 방법을 제시합니다.",
+      "supports": "창문 수분 관련 절과 관리 목록입니다.",
+      "limitations": "어떤 습도에서도 가습기를 사용하면 안 된다고 말하지 않으며 유리 종류의 차이도 고려하지 않습니다."
+    },
+    {
+      "claim_id": "HCWW-02",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "text": "페이지에 제시된 실내 상대습도 상한은 실외 기온이 -20°F일 때 15%, 20°F일 때 35%입니다.",
+      "supports": "페이지 표에 제시된 수치입니다.",
+      "limitations": "출처 설명에는 완전히 일치하지 않는 부분이 있습니다. 개인 건강이나 장비 사용 지침을 의미하지 않습니다."
+    },
+    {
+      "claim_id": "HCWW-03",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "text": "적절한 수증기 차단층이 없는 건물은 수분이 쌓여 손상될 수 있으므로 가습기 사용을 권장하지 않으며, 차단층이 충분한지 건축업자에게 문의하라고 페이지는 설명합니다.",
+      "supports": "수증기 차단층이 충분한지 건축업자에게 확인하라고 권하는 원문에 근거합니다.",
+      "limitations": "이 글은 그 판단을 대신하지 않으며 독자의 벽에 차단층이 있는지 없는지 단정하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2026-12-31",
+      "supports": "표면의 물기가 가습 과다를 나타낸다는 점, 추울수록 상한값이 낮아진다는 점, 적절한 차단층이 없을 때 가습기를 권장하지 않는다는 점을 뒷받침합니다.",
+      "limitations": "일반적인 안내입니다. 차단층이 충분한지는 페이지가 건축업자에게 판단을 맡기며 이 글에서 판정하지 않습니다. 표 설명에는 불일치가 있습니다."
+    }
+  ],
+  "related_articles": [
+    "why-can-a-humidifier-and-wet-windows-happen-together",
+    "why-does-colder-weather-lower-the-humidity-a-window-can-tolerate",
+    "why-do-indoor-humidity-limits-drop-as-outdoor-air-gets-colder"
+  ],
+  "related_topic_ids": [
+    "condensation",
+    "moisture"
+  ],
+  "content_id": "HUMIDIFIER-COLD-WEATHER-WINDOWS",
+  "slug": "why-can-a-humidifier-in-very-cold-weather-wet-the-windows",
+  "translation_of": "HUMIDIFIER-COLD-WEATHER-WINDOWS",
+  "topic_id": "condensation",
+  "robots": "inherit",
+  "locale": "ko",
+  "seo_title": "혹한기에 가습기가 창문을 젖게 하는 이유｜주택 현상 연구실",
+  "meta_description": "혹한기에 가습기로 차가운 유리에 결로가 생기기 쉬운 이유와 EPA가 표면의 물기를 가습 설정 과다의 신호로 보는 방식을 설명합니다.",
+  "h1": "매우 추운 날씨에 가습기가 왜 창문을 젖게 할까요?",
+  "dek": "가습기는 공기 중 수분을 늘립니다. 혹한기에는 유리가 더 차가워집니다. EPA는 차가운 표면에 과도한 수분이 있으면 가습기 설정이 너무 높다고 보고, 바깥 기온이 내려갈수록 낮아지는 상한값을 제시합니다.",
+  "answer_first": "매우 추우면 유리가 더 차가워지고 실내 수증기를 받아들일 수 있는 여유가 줄어듭니다. 가습기가 표면 조건을 넘어설 만큼 수분을 더하면 창문에 물방울이 맺힙니다. EPA는 창문과 다른 차가운 표면에 과도한 수분이 있으면 humidistat 설정이 너무 높다고 설명하며, 이때 가습기를 끄도록 권합니다.",
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "가습기는 공기에 수분을 더합니다. 혹한기에는 창문 안쪽 유리가 더 차가워져 같은 양의 수분도 유리가 마른 상태를 유지할 수 있는 범위를 넘기 쉽습니다. 창문에 물이 생기는 것은 이 두 조건이 겹치기 때문입니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-surface-is-the-indicator",
+      "text": "페이지는 차가운 표면의 물기로 설정을 판단합니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 창문과 다른 차가운 표면에 과도한 수분이 모이면 humidistat 설정이 너무 높다고 설명합니다. 관리 목록은 더 직접적입니다. 창문이나 다른 표면에 물기가 보이면 가습기나 등유 난방기 같은 장비를 끄라고 적혀 있습니다. 두 설명 모두 연중 고정된 습도 비율이 아니라 이미 눈에 보이는 표면의 물기를 기준으로 삼습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-allowed-percentage-is-lower-in-deep-cold",
+      "text": "혹한에는 표의 허용 비율이 더 낮아집니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "같은 페이지의 상한은 실외 기온이 20°F일 때 35%, -20°F일 때 15%입니다. 날씨가 추울수록 페이지는 상대습도를 중간 수준으로 유지하는 것도 허용하지 않습니다. 이는 '방이 건조하게 느껴지니 최대한 가습해도 된다'는 생각과 반대입니다. 몸으로 느끼는 상태는 온도와 습도 모두에 좌우되지만, 유리는 자기 표면이 얼마나 차가운지에 영향을 받습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "가습 설정, 상한 표, 표면 물기의 관계는 EPA 주택 수분 관리 페이지에 나와 있습니다.",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vapor-barriers-are-a-separate-caution",
+      "text": "페이지는 건물의 수증기 차단층도 별도로 주의합니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPA는 적절한 수증기 차단층이 없는 건물에서는 수분이 쌓여 손상될 수 있으므로 가습기 사용을 권장하지 않는다고 적었습니다. 또한 주택의 차단층이 충분한지는 건축업자에게 판단을 의뢰하라고 권합니다. 이는 사진만 보고 이 글이 답할 수 있는 문제가 아닙니다. 페이지는 가습기를 건물 구조와 무관한 소형 가전으로 취급하지 않는다는 점을 보여줍니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "가습기를 끄라는 개인별 지시문은 아닙니다",
+      "text": "페이지의 논리는 표면에 과도한 물기가 계속 나타난다면 해당 페이지의 기준에서 가습 설정이 높다는 것입니다. 독자의 유리를 측정한 것이 아니며 의료상 더 높은 습도가 필요한 상황도 다루지 않습니다."
+    }
+  ]
+}

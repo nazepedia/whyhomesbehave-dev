@@ -1,0 +1,169 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why an Interior Vapor Barrier Can Slow Inward Drying | Why Homes Behave",
+  "meta_description": "Explains how a low-permeance layer on the interior side slows drying toward indoors, and why that risk shifts as the cold side changes with climate and season.",
+  "h1": "Why Can an Interior Vapor Barrier Slow Inward Drying?",
+  "dek": "Water vapor generally moves from the warm side of an assembly toward the cold side, but which side is cold changes with the seasons. BSD-106 notes that an interior vapor barrier stops an assembly from drying inward.",
+  "answer_first": "A layer that strongly resists water vapor slows movement in both directions. Placed on the interior side, it does not only block vapor moving outward—it also slows moisture inside the wall from drying back toward the room. BSD-106 notes that an interior vapor barrier prevents inward drying, adding that vapor barriers originated as a cold-climate practice often copied elsewhere without clear need. This is not advice to remove an existing layer.",
+  "claim_ids": [
+    "IVBD-01",
+    "IVBD-02",
+    "IVBD-03",
+    "IVBD-04"
+  ],
+  "source_ids": [
+    "BSC-BSD-106",
+    "VT-EXT-MOISTURE-2020"
+  ],
+  "claims": [
+    {
+      "claim_id": "IVBD-01",
+      "text": "In general, water vapor moves from the warm side of an assembly to the cold side; the challenge is identifying which side is cold, so different climates and seasons require different strategies.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106 uses this principle to explain why one year-round vapor strategy does not fit everywhere.",
+      "limitations": "“In general” is the source’s own qualifier—it is not a year-round direction chart for any specific wall."
+    },
+    {
+      "claim_id": "IVBD-02",
+      "text": "A vapor barrier installed on the interior side of an assembly prevents that assembly from drying toward the interior.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106 explicitly lists this consequence of interior vapor barriers.",
+      "limitations": "Does not state that interior plastic must be removed in every home. Whether trouble occurs depends on climate, surrounding materials, and whether moisture actually enters the assembly."
+    },
+    {
+      "claim_id": "IVBD-03",
+      "text": "The basic rule of vapor control is to keep vapor out, and if it gets in, let it out; misusing vapor barriers is contributing to more moisture problems.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "BSC-BSD-106"
+      ],
+      "supports": "BSD-106 summarizes the principle and misuse problem with these points, noting vapor barriers began as a cold-climate strategy often applied elsewhere out of misunderstanding rather than need.",
+      "limitations": "A principle is not a construction detail. Climate-zone prescriptions in the source are not converted into DIY steps here."
+    },
+    {
+      "claim_id": "IVBD-04",
+      "text": "University extension guidance cites building professionals as saying vapor retarders should not be used in walls or ceilings in hot, humid climates—only under slabs.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ],
+      "supports": "Virginia Tech’s moisture fact sheet cites this general view while reminding readers not to confuse vapor retarders with air barriers.",
+      "limitations": "A general climate statement, not a site-specific climate classification or an order to renovate existing walls."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BSC-BSD-106",
+      "title": "BSD-106: Understanding Vapor Barriers",
+      "publisher": "Building Science Corporation",
+      "source_type": "Professional building science digest",
+      "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
+      "published_at": "2011-04-15",
+      "accessed_at": "2026-12-31",
+      "supports": "Vapor moves warm-to-cold while the cold side shifts; interior vapor barriers prevent inward drying; keep vapor out and let moisture that enters escape; misuse increases moisture problems.",
+      "limitations": "2011 technical digest. Climate-zone assembly details are not turned into steps here, and it cannot remotely determine whether a given wall traps moisture."
+    },
+    {
+      "source_id": "VT-EXT-MOISTURE-2020",
+      "title": "ENERGY SERIES: What about Moisture? (Virginia Cooperative Extension 2908-9020 / BSE-307NP, 2020)",
+      "publisher": "Virginia Cooperative Extension, Virginia Tech",
+      "source_type": "University extension fact sheet",
+      "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
+      "published_at": "",
+      "accessed_at": "2026-12-31",
+      "supports": "Cites building professionals advising against vapor retarders in walls and ceilings in hot, humid climates, limiting them to under slabs.",
+      "limitations": "General extension fact sheet, not a local climate classification or demolition instruction."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "A material that barely lets water vapor pass restricts flow in both directions. When placed on the interior side, it does more than tell the story of “blocking vapor from indoors”—it also creates the opposite effect by making it harder for moisture already inside the assembly to dry back into the room."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-cold-side-moves",
+      "text": "The Cold Side Does Not Stay on the Same Face All Year"
+    },
+    {
+      "type": "paragraph",
+      "text": "BSD-106 explains that water vapor generally moves from the warm side of an assembly toward the cold side, and that the tricky part is knowing which side is cold. Logically, different climates need different strategies, and summer must be separated from winter. When indoor air is warmer in winter, vapor tends to drive outward; when air conditioning cools indoors during a hot, humid summer, that drive can reverse."
+    },
+    {
+      "type": "source_note",
+      "text": "The warm-to-cold rule and shifting seasonal cold side come from BSD-106’s principles section.",
+      "source_ids": [
+        "BSC-BSD-106"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "interior-layer-blocks-both-ways",
+      "text": "An Interior Barrier Blocks Drying Both Ways"
+    },
+    {
+      "type": "paragraph",
+      "text": "The same digest states plainly that an interior vapor barrier stops an assembly from drying inward. If water gets in from rain, damp air, or construction moisture, that layer closes off an escape route into the room. BSD-106 states the guiding principle simply: keep water vapor out, and if it gets in, let it out. It warns that misusing vapor barriers is leading to more moisture problems, noting they started as a cold-climate practice that spread elsewhere more often from misunderstanding than necessity."
+    },
+    {
+      "type": "table",
+      "caption": "The role one low-permeance layer plays under different conditions.",
+      "headers": [
+        "Condition",
+        "What an Interior Low-Permeance Layer May Do",
+        "What the Sources Do Not Let You Leap To"
+      ],
+      "rows": [
+        [
+          "Water vapor moving from indoors outward",
+          "Slows diffusion in that direction.",
+          "That the layer is necessary in your climate."
+        ],
+        [
+          "Moisture already inside the assembly while indoors is drier",
+          "Slows drying back toward the room.",
+          "That the wall is already damaged."
+        ],
+        [
+          "Walls or ceilings in a hot, humid climate",
+          "Extension guidance cites advice against using vapor retarders there.",
+          "Evaluating a specific existing wall or advising DIY removal."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "The note advising against vapor retarders in hot, humid climate walls and ceilings is cited as a general view in Virginia Tech’s fact sheet.",
+      "source_ids": [
+        "VT-EXT-MOISTURE-2020"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "No Removal or Installation Instructions Here",
+      "text": "In the wrong place, a vapor barrier can trap moisture; in the right place in a cold climate, it may be intentional. This article lacks enough information to pick a side for any address, and wall discoloration alone cannot prove an interior vapor barrier caused it."
+    }
+  ],
+  "related_articles": [
+    "what-does-a-vapor-retarder-do-that-an-air-barrier-does-not",
+    "why-does-water-vapor-tend-to-move-toward-the-colder-side",
+    "can-adding-insulation-make-moisture-problems-worse"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "INTERIOR-VAPOR-BARRIER-DRYING",
+  "locale": "en-US",
+  "slug": "why-can-an-interior-vapor-barrier-slow-inward-drying",
+  "translation_of": "INTERIOR-VAPOR-BARRIER-DRYING",
+  "topic_id": "moisture"
+}

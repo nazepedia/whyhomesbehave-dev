@@ -1,0 +1,176 @@
+{
+  "robots": "inherit",
+  "seo_title": "Why the Same Humidity Number Feels Different | Why Homes Behave",
+  "meta_description": "Fifty percent relative humidity is not one sensation. The Weather Service shows a warm 50 percent case feeling muggier than cold saturated air because the dew point is higher.",
+  "h1": "Why Can the Same Humidity Number Feel Different?",
+  "dek": "A percentage without a temperature is an incomplete sentence. The air’s dew point tells you how much water is actually there.",
+  "answer_first": "Relative humidity is a ratio at the current temperature, so the same percentage can describe very different amounts of moisture. The National Weather Service contrasts 100 percent relative humidity in cold air with 50 percent in warm air and says the warm case feels muggier because its dew point is higher.",
+  "claim_ids": [
+    "SAME-01",
+    "SAME-02",
+    "SAME-03"
+  ],
+  "source_ids": [
+    "NWS-DEWPOINT"
+  ],
+  "claims": [
+    {
+      "claim_id": "SAME-01",
+      "text": "Air at 80 degrees with a 60-degree dew point is 50 percent relative humidity and feels muggier than colder saturated air.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "The National Weather Service gives this comparison and says the warmer case feels more humid because the dew point is higher.",
+      "limitations": "The temperatures are the page’s outdoor example. Indoor comfort also depends on air speed, clothing, and activity, which the page does not score."
+    },
+    {
+      "claim_id": "SAME-02",
+      "text": "Dew point, not relative humidity alone, is the Weather Service’s preferred clue to how much moisture is in the air.",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "The page says relative humidity can be misleading and that a higher dew point means more moisture.",
+      "limitations": "“More moisture” is not the same statement as “this room is unhealthy.”"
+    },
+    {
+      "claim_id": "SAME-03",
+      "text": "Two rooms reporting the same relative humidity can still hold different amounts of water if their temperatures differ.",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "That follows from the definition: relative humidity is tied to the current temperature, while dew point tracks moisture.",
+      "limitations": "A consumer hygrometer’s accuracy is not stated on the Weather Service page."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "The National Weather Service defines dew point as the temperature to which air must be cooled, at constant pressure, to reach 100 percent relative humidity. A higher dew point means more moisture in the air. Its example contrasts 30 degrees with a 30-degree dew point (100 percent relative humidity) and 80 degrees with a 60-degree dew point (50 percent relative humidity): the warmer case feels muggier because the dew point is higher.",
+      "limitations": "The page explains outdoor comfort. The definition can be applied to indoor air, but the page is not a home inspection guide and its numbers are outdoor examples, not indoor targets."
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "the-example",
+      "text": "The Weather Service’s own comparison"
+    },
+    {
+      "type": "paragraph",
+      "text": "At 30 degrees with a dew point of 30, relative humidity is 100 percent. At 80 degrees with a dew point of 60, relative humidity is 50 percent. The second case holds more moisture and feels heavier, even though the percentage is lower. That is the opposite of reading the percentage as a universal “wetness score.”"
+    },
+    {
+      "type": "source_note",
+      "text": "The page says relative humidity is often misleading and points readers to dew point instead.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "indoors",
+      "text": "What changes when the same idea is indoors"
+    },
+    {
+      "type": "paragraph",
+      "text": "A cool bedroom and a warm kitchen can both read near 50 percent and still be different. The warmer room is closer to the muggy side of the Weather Service example. A cold room at the same percentage is closer to saturation, which is why its windows may be the first to show water even when the air does not feel tropical."
+    },
+    {
+      "type": "paragraph",
+      "text": "Air movement matters too. A fan does not remove water, yet it changes how skin feels. That sensation is not a drop in dew point."
+    },
+    {
+      "type": "source_note",
+      "text": "Indoors, the definition still holds, but the page itself is about outdoor comfort.",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-a-health-number",
+      "text": "A feeling is not a health measurement"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nothing on the dew-point page sets an indoor health limit. EPA’s separate mold page is the one that offers a household relative-humidity range. Use the Weather Service page to stop misreading the percentage, not to decide whether a person should see a clinician."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "practical-reading",
+      "text": "A practical way to compare two readings"
+    },
+    {
+      "type": "paragraph",
+      "text": "Write down temperature and relative humidity together. If you can, note dew point. Compare those pairs, not the percentages alone. A summer afternoon at 50 percent is not the same moisture condition as a winter morning at 50 percent."
+    },
+    {
+      "type": "table",
+      "caption": "Same percentage, different moisture story",
+      "headers": [
+        "Reading",
+        "Dew point clue from the Weather Service example",
+        "What people often conclude"
+      ],
+      "rows": [
+        [
+          "30° and 100 percent RH",
+          "Dew point equals 30; little moisture compared with a warm day",
+          "“The air is as wet as it can be, so it must feel muggy.”"
+        ],
+        [
+          "80° and 50 percent RH",
+          "Dew point is 60; the page says this feels more humid",
+          "“Fifty percent means the air is only half wet, so it is comfortable.”"
+        ],
+        [
+          "Two rooms, both 50 percent, different temperatures",
+          "The warmer room holds more water vapor",
+          "“The meters agree, so the rooms match.”"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "Never compare percentages from different temperatures as if they were the same.",
+        "Prefer dew point when you want the amount of moisture.",
+        "Do not treat a muggy feeling as a mold test.",
+        "Keep the Weather Service numbers as an illustration, not as your thermostat targets."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Units on the source page",
+      "text": "The Weather Service example is in degrees Fahrenheit. The relationship is the point. This article does not convert it into a new set of household rules."
+    }
+  ],
+  "related_articles": [
+    "what-does-relative-humidity-actually-measure",
+    "what-is-the-difference-between-humidity-and-dew-point",
+    "why-is-my-house-so-humid"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "content_id": "SAME-RH-FEELS-DIFFERENT",
+  "locale": "en-US",
+  "slug": "why-can-the-same-humidity-number-feel-different",
+  "translation_of": "SAME-RH-FEELS-DIFFERENT",
+  "topic_id": "moisture"
+}
