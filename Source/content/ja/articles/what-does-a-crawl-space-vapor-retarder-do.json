@@ -49,9 +49,9 @@
   "sources": [
     {
       "source_id": "BASC-CRAWL",
-      "title": "非通気・断熱床下空間",
-      "publisher": "米国エネルギー省 Building America Solution Center",
-      "source_type": "建築科学ガイダンス",
+      "title": "Unvented, Insulated Crawlspaces",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
       "url": "https://basc.pnnl.gov/resource-guides/unvented-insulated-crawlspaces",
       "published_at": "",
       "accessed_at": "2026-12-30",
@@ -60,9 +60,9 @@
     },
     {
       "source_id": "EPA-GUIDE",
-      "title": "建物の設計・施工・維持管理における水分管理ガイダンス",
-      "publisher": "米国環境保護庁（EPA）",
-      "source_type": "政府機関の建築ガイダンス",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government building guidance",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0",
       "published_at": "",
       "accessed_at": "2026-12-30",

@@ -49,9 +49,9 @@
   "sources": [
     {
       "source_id": "BSC-BSD-106",
-      "title": "BSD-106: 방습층 이해하기",
+      "title": "BSD-106: Understanding Vapor Barriers",
       "publisher": "Building Science Corporation",
-      "source_type": "건축 과학 전문 자료",
+      "source_type": "Professional building science digest",
       "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
       "published_at": "2011-04-15",
       "accessed_at": "2026-12-31",
@@ -60,9 +60,9 @@
     },
     {
       "source_id": "DOE-HOUSE-SYSTEM-2006",
-      "title": "주택은 하나의 시스템입니다(2006년 1월)",
-      "publisher": "미국 에너지부(U.S. Department of Energy)",
-      "source_type": "정부 소비자 안내서",
+      "title": "Your House Is a System (January 2006)",
+      "publisher": "U.S. Department of Energy",
+      "source_type": "Government consumer brochure",
       "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
       "published_at": "",
       "accessed_at": "2026-12-31",

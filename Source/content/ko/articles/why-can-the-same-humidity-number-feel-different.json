@@ -53,7 +53,7 @@
       "source_type": "Meteorological explainer",
       "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2026-12-30",
       "supports": "국립기상청은 이슬점을 일정한 기압에서 공기를 냉각해 상대습도가 100%가 되는 온도로 정의합니다. 이슬점이 높을수록 공기 중 수증기가 많습니다. 페이지의 예에서는 기온 30°F·이슬점 30°F일 때 상대습도 100%, 기온 80°F·이슬점 60°F일 때 상대습도 50%이며, 후자가 이슬점이 더 높아 더 후텁지근하게 느껴집니다.",
       "limitations": "해당 페이지는 실외 체감을 다룹니다. 정의는 실내 공기에도 적용되지만 주택 점검 안내서는 아니며 예시 숫자도 실내 목표값이 아닙니다."
     }

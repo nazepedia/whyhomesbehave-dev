@@ -49,9 +49,9 @@
   "sources": [
     {
       "source_id": "BASC-CRAWL",
-      "title": "비환기형 단열 크롤 스페이스",
-      "publisher": "미국 에너지부 Building America Solution Center",
-      "source_type": "건축 과학 지침",
+      "title": "Unvented, Insulated Crawlspaces",
+      "publisher": "U.S. Department of Energy, Building America Solution Center",
+      "source_type": "Building-science guidance",
       "url": "https://basc.pnnl.gov/resource-guides/unvented-insulated-crawlspaces",
       "published_at": "",
       "accessed_at": "2026-12-30",
@@ -60,9 +60,9 @@
     },
     {
       "source_id": "EPA-GUIDE",
-      "title": "건물 설계·시공·유지관리 수분 제어 지침",
-      "publisher": "미국 환경보호청(EPA)",
-      "source_type": "정부 건축 지침",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government building guidance",
       "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0",
       "published_at": "",
       "accessed_at": "2026-12-30",

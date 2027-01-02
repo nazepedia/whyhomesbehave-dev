@@ -97,7 +97,7 @@
       "source_type": "Engineering handbook chapter",
       "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch25/F25_Ch25_ip.aspx",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "열·공기·수분 이동이 서로 연관된다는 점을 설명합니다. 건물 전체 구성을 고려하지 않으면 외피의 에너지 성능 개선이 수분 문제를 일으킬 수 있습니다.",
       "limitations": "건물 외피에 관한 기술 자료로 원리를 주로 다룹니다. 구조 세부 사항과 기후 자료가 없으면 특정 개보수 결과를 예측할 수 없습니다."
     },
@@ -108,7 +108,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/vapor-barriers",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "방습층의 필요성과 등급이 기후 구역 및 외장재에 따라 달라진다고 설명합니다. 투습성이 낮은 층이 다른 계절에는 건조를 방해할 수도 있습니다.",
       "limitations": "미국 기후 구역과 건축 규정 개념을 개괄한 페이지입니다. 다른 국가의 지역 규정이나 벽체 구성에 그대로 적용할 수는 없습니다."
     },
@@ -119,7 +119,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-air-barriers-vs-vapor-barriers-continuous-sealed-wrb-walls",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "기밀층과 방습층을 구분하고, 공기가 운반하는 수분을 제어하려면 연속적인 기밀층이 필요하다고 설명합니다. 방습층의 위치는 기후와 구조에 따라 달라집니다.",
       "limitations": "미국의 벽체 구성을 중심으로 한 설명이며 모든 기후나 지붕 유형에 적용되는 보편적인 층 구성도는 아닙니다."
     },
@@ -130,7 +130,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/building-envelope-building-science-intro-heat-flow",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "열 이동과 단열의 역할, 틈·공극·압축·압력 불균형·기밀층의 어긋남이 실제 성능을 낮추는 방식을 설명합니다.",
       "limitations": "입문 수준의 개요입니다. 단열재 선택을 안내하거나 특정 구조의 수분 위험을 판정하지는 않습니다."
     },
@@ -141,7 +141,7 @@
       "source_type": "Building-science guidance",
       "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
       "published_at": "",
-      "accessed_at": "2027-01-02",
+      "accessed_at": "2027-01-01",
       "supports": "액체 물 이동, 모세관 작용, 공기 운반 수분과 수증기 확산을 구분하고 수분 제어 방식이 기후, 단열 및 건물 구조에 따라 달라진다고 설명합니다.",
       "limitations": "입문 자료입니다. 구체적인 개보수 판단에는 빗물 관리, 배수, 기밀층, 방습 대책과 기존 구조 평가가 추가로 필요합니다."
     }

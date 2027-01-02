@@ -23,7 +23,7 @@
 | `translation_of` | 跨語系配對識別碼；必須等於 `content_id`。 |
 | `topic_id` | `PreservedConfig/navigation.json` 中已存在的主題 ID。 |
 | `seo_title`、`meta_description` | 當地語系的搜尋標題及摘要。 |
-| `h1`、`dek`、`answer_first` | 前端文章標題、引言及直接回答。 |
+| `h1`、`dek`、`answer_first` | 前端文章標題、引言及直接回答；三者均為必填非空字串，尤其 `answer_first` 不可省略、不可為空或只填佔位文字。 |
 | `claim_ids`、`source_ids` | 索引欄位，必須分別與內含證據紀錄一致。 |
 | `claims`、`sources` | Claim 證據及來源紀錄。 |
 | `content_blocks` | 有順序的結構化正文區塊。 |
@@ -109,7 +109,7 @@
 ### 使用方式
 
 1. 複製 `Source/templates/article.json` 至目標語系的 `Source/content/<locale>/articles/<slug>.json`。
-2. 將所有 `__PLACEHOLDER__` 替換成已查證、符合該欄位型態的實際值；不可留下任何 placeholder、`YYYY-MM-DD` 或範例識別碼。
+2. 將所有 `__PLACEHOLDER__` 替換成已查證、符合該欄位型態的實際值；不可留下任何 placeholder、`YYYY-MM-DD` 或範例識別碼。`answer_first` 必須輸出非空、完整且直接回答文章標題問題的句子或短段落，不可留空、設為 `null` 或只重複標題。
 3. `locale` 必須與目標目錄及建置器使用的語系代碼完全一致；不可自行猜測大小寫或新增未啟用語系。
 4. `slug` 必須與 JSON 檔名（不含副檔名）完全一致，並依專案雙語／多語配對規則維持一致。
 5. `content_id` 必須是穩定且唯一的文章識別碼；依適用的配對規則設定 `translation_of`。若規格要求兩者相同，必須完全相同。
@@ -123,7 +123,7 @@
 
 ### AI 輸出前的強制檢查
 
-- [ ] 所有必要頂層欄位均存在，型態正確。
+- [ ] 所有必要頂層欄位均存在，型態正確；`answer_first` 是非空、直接回答問題的完整內容。
 - [ ] 所有 placeholder 均已替換；沒有虛構或猜測的 metadata。
 - [ ] 檔名、`slug`、`locale`、`content_id`、`translation_of` 符合目錄及配對規則。
 - [ ] 每個 Claim 都有一個或多個有效 Source；每個 Source 至少支持一個 Claim。
