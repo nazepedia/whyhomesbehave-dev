@@ -1,0 +1,202 @@
+{
+  "content_id": "why-can-a-basement-with-carpet-feel-damper",
+  "locale": "ko",
+  "slug": "why-can-a-basement-with-carpet-feel-damper",
+  "translation_of": "why-can-a-basement-with-carpet-feel-damper",
+  "topic_id": "moisture",
+  "seo_title": "카펫을 깐 지하실이 더 눅눅하게 느껴지는 이유는?｜주택 현상 연구실",
+  "meta_description": "지하실 카펫은 바닥에서 올라오는 수분을 머금거나 차가운 콘크리트 슬래브 표면의 결로로 젖을 수 있습니다. 표면 청소만 하기보다 수분의 발생 원인을 찾는 것이 중요합니다.",
+  "h1": "카펫을 깐 지하실이 더 눅눅하게 느껴지는 이유는?",
+  "dek": "카펫 자체가 습기를 만들어 내는 것은 아닙니다. 다만 수분이 잘 마르지 않게 하거나 콘크리트 슬래브 표면의 온도를 바꿀 수 있습니다.",
+  "answer_first": "지하실 카펫이 더 눅눅하게 느껴지는 것은 카펫과 밑깔개가 수분을 머금기 때문일 수 있고, 카펫으로 인해 차가운 콘크리트 슬래브 표면에서 결로가 더 쉽게 생기기 때문일 수도 있습니다. 지면에서 스며드는 물과 수증기 상승도 함께 확인해야 합니다.",
+  "claim_ids": [
+    "C3-01",
+    "C3-02",
+    "C3-03"
+  ],
+  "source_ids": [
+    "S-CARPET-EPA-REMODEL",
+    "S-CARPET-EPA-MOLD"
+  ],
+  "claims": [
+    {
+      "claim_id": "C3-01",
+      "text": "카펫과 밑깔개는 표면 아래에 수분을 가두어 알아차리기 어렵고 건조도 더디게 만들 수 있습니다. 카펫 표면만 청소했다고 해서 밑깔개나 바탕층까지 말랐다는 뜻은 아닙니다.",
+      "source_ids": [
+        "S-CARPET-EPA-REMODEL",
+        "S-CARPET-EPA-MOLD"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "인용 자료인 「Remodeling Your Home and Indoor Air Quality」와 「Mold Course Chapter 3: Finding Mold and Moisture」는 이 주장과 관련된 열·수분 이동 및 주택 건축 구조의 원리를 다루며, 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "자료는 일반적인 기술 원리나 지침을 제공할 뿐, 개별 주택을 현장 조사하거나 수치로 시뮬레이션한 결과는 아닙니다. 실제 결과는 구조, 기후, 법규 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C3-02",
+      "text": "단열이 충분하지 않은 지하실 콘크리트 슬래브는 실내 공기보다 차가울 수 있습니다. 카펫이 단열층처럼 작용하면 슬래브 표면이 더 차가워질 수 있으며, 실내 공기 중 수분이 차가운 표면에 닿으면 결로가 생길 수 있습니다.",
+      "source_ids": [
+        "S-CARPET-EPA-REMODEL"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "인용 자료인 「Remodeling Your Home and Indoor Air Quality」는 이 주장과 관련된 열·수분 이동 및 주택 건축 구조의 원리를 다루며, 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "자료는 일반적인 기술 원리나 지침을 제공할 뿐, 개별 주택을 현장 조사하거나 수치로 시뮬레이션한 결과는 아닙니다. 실제 결과는 구조, 기후, 법규 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C3-03",
+      "text": "지하실 카펫이 젖는 원인은 액체 상태의 물이나 수증기가 콘크리트 슬래브를 통과하는 것일 수도 있습니다. 따라서 눅눅하다는 느낌만으로 침수 원인을 하나로 단정할 수는 없습니다.",
+      "source_ids": [
+        "S-CARPET-EPA-REMODEL"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "인용 자료인 「Remodeling Your Home and Indoor Air Quality」는 이 주장과 관련된 열·수분 이동 및 주택 건축 구조의 원리를 다루며, 여기서 설명하는 기본 메커니즘을 뒷받침합니다.",
+      "limitations": "자료는 일반적인 기술 원리나 지침을 제공할 뿐, 개별 주택을 현장 조사하거나 수치로 시뮬레이션한 결과는 아닙니다. 실제 결과는 구조, 기후, 법규 및 사용 조건에 따라 달라집니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-CARPET-EPA-REMODEL",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "supports": "지하실 콘크리트 슬래브를 통해 액체 상태의 물이나 수증기가 위로 이동할 수 있음을 설명합니다. 또한 카펫이 콘크리트 슬래브 표면을 더 차갑게 만들어 공기 중 수분이 더 차가운 표면에서 응결하고 카펫을 젖게 할 수 있음을 설명합니다.",
+      "limitations": "이 페이지는 일반적인 주택 관리 권고를 제공하며, 카펫이 젖었다는 사실만으로 지하수, 모세관 현상에 의한 수분 상승, 누수 또는 실내 결로 중 어느 것이 수분의 원인인지 판단할 수는 없습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    },
+    {
+      "source_id": "S-CARPET-EPA-MOLD",
+      "title": "Mold Course Chapter 3: Finding Mold and Moisture",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/mold-course-chapter-3",
+      "supports": "카펫 뒷면과 패드도 건조해야 한다는 점, 지하실이 주택에서 습기가 자주 발생하는 공간이라는 점, 카펫이나 패드 아래에 숨은 곰팡이는 직접 눈으로 확인하기 어려울 수 있다는 점을 설명합니다.",
+      "limitations": "이 자료는 주로 곰팡이와 습기의 확인 및 관리에 관한 것이며, 현장에서 수분 발생 원인을 조사하는 일을 대신할 수 없습니다.",
+      "accessed_at": "2027-01-01",
+      "source_type": "government",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "지하실에 카펫을 깔면 노출된 바닥보다 더 눅눅하게 느껴지는 경우가 있습니다. 그렇다고 카펫 자체가 수분을 만들어 낸다는 뜻은 아닙니다. 오히려 카펫과 밑깔개가 바닥 표면의 열과 습기 조건을 바꾸거나, 이미 존재하던 수분을 눈에 잘 띄지 않는 곳에 가두는 경우가 많습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-CARPET-EPA-REMODEL",
+        "S-CARPET-EPA-MOLD"
+      ],
+      "text": "이 단락의 '지하실에 카펫을 깔면 노출된 바닥보다 더 눅눅하게 느껴질 수 있다'는 설명은 「Remodeling Your Home and Indoor Air Quality」 및 「Mold Course Chapter 3: Finding Mold and Moisture」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며, 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "why-carpet-retains-moisture",
+      "text": "카펫은 왜 습기를 머금기 쉬울까?"
+    },
+    {
+      "type": "paragraph",
+      "text": "카펫은 보통 섬유, 뒷면 층, 밑깔개 등 여러 겹으로 이루어져 있습니다. 바닥 위에서 물을 쏟거나 콘크리트 슬래브 아래에서 액체 상태의 물 또는 수증기가 들어오면 수분이 카펫 아래로 스며들 수 있습니다. 이러한 층은 단단한 바닥재보다 직접 확인하기 어렵고 완전히 건조하기도 더 어려울 수 있습니다. 따라서 표면을 만졌을 때 말라 있다고 해서 밑깔개와 바탕층까지 건조한 것은 아닙니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-CARPET-EPA-REMODEL",
+        "S-CARPET-EPA-MOLD"
+      ],
+      "text": "이 단락의 '카펫은 보통 섬유, 뒷면 층, 밑깔개 등 여러 겹으로 이루어져 있다. 바닥 위에서 물을 쏟으면'이라는 설명은 「Remodeling Your Home and Indoor Air Quality」 및 「Mold Course Chapter 3: Finding Mold and Moisture」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며, 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cold-slab-condensation",
+      "text": "차가운 콘크리트 슬래브도 결로를 일으킬 수 있다"
+    },
+    {
+      "type": "paragraph",
+      "text": "지하실 콘크리트 슬래브는 특히 아래쪽 단열이 충분하지 않을 때 지하실 공기보다 차가울 수 있습니다. 카펫은 바닥 위쪽에 단열 효과를 더하므로 경우에 따라 콘크리트 슬래브 표면을 오히려 더 차갑게 만들 수 있습니다. 수증기를 포함한 실내 공기가 차가운 슬래브 표면에 닿고 표면 온도가 당시 공기의 이슬점보다 낮으면 결로가 생겨 카펫 밑면이 젖을 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-CARPET-EPA-REMODEL"
+      ],
+      "text": "이 단락의 '지하실 콘크리트 슬래브는 특히 아래쪽 단열이 충분하지 않을 때 지하실 공기보다 차가울 수 있다'는 설명은 「Remodeling Your Home and Indoor Air Quality」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며, 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "또 다른 가능성은 수분이 콘크리트 슬래브를 직접 통과하는 것입니다. EPA는 지하실 바닥에서 액체 상태의 물이나 수증기가 위로 이동해 카펫을 오랫동안 젖은 상태로 만들 수 있다고 설명합니다. 이는 실내 공기의 단순한 결로와는 다르므로 바닥, 기초 외부의 배수, 지면 경사 및 지하실의 습기 발생 원인을 함께 살펴봐야 합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-CARPET-EPA-REMODEL"
+      ],
+      "text": "이 단락의 '또 다른 가능성은 수분이 콘크리트 슬래브를 직접 통과하는 것이다. EPA는 지하실 바닥에서'라는 설명은 「Remodeling Your Home and Indoor Air Quality」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며, 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-check",
+      "text": "먼저 어떤 징후를 살펴볼 수 있을까?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "습기가 외벽 가장자리, 모서리 또는 바닥 균열 주변에 집중되어 있는가?",
+        "비가 온 뒤나 특정 계절에 더 심해지는가? 벽에 물 얼룩이나 누수 흔적이 함께 나타나는가?",
+        "카펫 밑면, 밑깔개 및 걸레받이 주변에 냄새, 변색 또는 장기간의 습기가 있는가?",
+        "지하실에 제습, 배수, 빗물받이 배수 유도 또는 환기 부족과 같은 문제가 있는가?"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-CARPET-EPA-REMODEL",
+        "S-CARPET-EPA-MOLD"
+      ],
+      "text": "이 단락의 '먼저 어떤 징후를 살펴볼 수 있을까?'에 관한 설명은 「Remodeling Your Home and Indoor Air Quality」 및 「Mold Course Chapter 3: Finding Mold and Moisture」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며, 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "카펫이나 밑깔개가 계속 젖어 있거나 곰팡이 냄새가 나거나 눈에 보이는 곰팡이가 생겼다면 방향제나 표면 청소로 문제를 가리려 해서는 안 됩니다. 먼저 수분의 발생 원인을 찾아 해결한 다음, 젖은 자재를 완전히 청소하고 건조할 수 있는지 평가해야 합니다.",
+      "title": "카펫이나 밑깔개가 계속 젖어 있는 경우"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-CARPET-EPA-MOLD"
+      ],
+      "text": "이 단락의 '먼저 어떤 징후를 살펴볼 수 있을까?'에 관한 설명은 「Mold Course Chapter 3: Finding Mold and Moisture」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며, 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "takeaway-basement-carpet",
+      "text": "핵심 정리"
+    },
+    {
+      "type": "paragraph",
+      "text": "지하실 카펫이 더 눅눅하게 느껴지는 것은 지면이나 실내 공기에서 온 수분을 머금기 때문일 수도 있고, 단열 효과로 콘크리트 슬래브 표면이 더 차가워져 결로 가능성이 커지기 때문일 수도 있습니다. 카펫은 습기 문제를 드러내는 위치 중 하나일 뿐, 반드시 수분이 처음 발생한 곳은 아닙니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S-CARPET-EPA-REMODEL",
+        "S-CARPET-EPA-MOLD"
+      ],
+      "text": "이 단락의 '지하실 카펫이 더 눅눅하게 느껴지는 것은 지면이나 실내 공기에서 온 수분을 머금기 때문일 수 있다'는 설명은 「Remodeling Your Home and Indoor Air Quality」 및 「Mold Course Chapter 3: Finding Mold and Moisture」를 참고했습니다. 자료는 일반적인 기술 원리와 실무 지침을 제공하며, 실제 상태는 주택 구조, 기후 및 시공 세부 사항에 따라 달라집니다."
+    }
+  ],
+  "related_articles": [
+    "what-is-the-effect-of-a-humidifier-on-a-forced-air-system",
+    "why-can-a-house-in-a-humid-climate-need-different-strategies"
+  ],
+  "related_topic_ids": [
+    "moisture"
+  ],
+  "robots": "inherit",
+  "risk_level": "YELLOW"
+}
