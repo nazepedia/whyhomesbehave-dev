@@ -1,0 +1,333 @@
+{
+  "robots": "inherit",
+  "seo_title": "열용량(열질량)이란? 주택 온도 변화에 미치는 영향｜주택 현상 연구실",
+  "meta_description": "열용량이 큰 자재는 열을 저장해 온도 변화를 늦춥니다. 단열과는 다르며 기후, 일사, 단열층과의 위치에 따라 효과가 달라집니다.",
+  "h1": "열용량(열질량)은 주택에 어떤 영향을 줄까?",
+  "dek": "콘크리트나 벽돌 같은 무거운 자재는 열을 저장해 실내 온도 변화를 늦출 수 있습니다. 하지만 열용량은 단열 성능과 같은 개념이 아닙니다.",
+  "answer_first": "열용량(열질량)은 자재가 열을 저장했다가 방출하는 능력입니다. 콘크리트, 벽돌, 석재 등은 온도 변화를 늦출 수 있지만 열이 통과하는 것을 막는 단열재와는 역할이 다릅니다. 효과는 기후, 일사, 환기, 자재가 단열층 안쪽에 있는지 바깥쪽에 있는지에 따라 달라집니다.",
+  "claim_ids": [
+    "clm-b06-10-01",
+    "clm-b06-10-02",
+    "clm-b06-10-03",
+    "clm-b06-10-04",
+    "clm-b06-10-05"
+  ],
+  "source_ids": [
+    "src-ashrae-fundamentals",
+    "src-doe-energysaver-thermal-mass",
+    "src-ornl-envelope",
+    "src-bsc-pressures-airflow",
+    "src-abri-building-physics"
+  ],
+  "claims": [
+    {
+      "claim_id": "clm-b06-10-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-thermal-mass"
+      ],
+      "text": "열용량이 큰 자재는 많은 열을 저장해 온도 변화를 늦출 수 있습니다.",
+      "supports": "ASHRAE Fundamentals와 DOE 고열용량 건축 자료는 자재의 열용량과 온도 변화의 시간 지연을 설명합니다.",
+      "limitations": "열용량은 자재 두께, 밀도, 비열, 경계 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "clm-b06-10-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-ornl-envelope"
+      ],
+      "text": "열용량은 단열과 다르며 열 이동 자체를 반드시 억제하지는 않습니다.",
+      "supports": "DOE와 ASHRAE 자료는 열용량과 열저항을 서로 다른 열적 특성으로 다룹니다.",
+      "limitations": "무거운 자재가 있다는 이유만으로 열손실이 작아지는 것은 아닙니다."
+    },
+    {
+      "claim_id": "clm-b06-10-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "src-doe-energysaver-thermal-mass",
+        "src-ashrae-fundamentals"
+      ],
+      "text": "열용량의 효과는 낮과 밤의 온도 차나 일사가 있는 기후에서 나타나기 쉽고 자재가 실내측에 배치되었는지도 영향을 줍니다.",
+      "supports": "DOE 고열용량 설계 자료는 기후와 자재 배치가 열용량 효과에 관련된다고 설명합니다.",
+      "limitations": "고온다습하고 밤에도 따뜻한 기후에서는 낮의 열을 밤에 방출하지 못할 수 있습니다."
+    },
+    {
+      "claim_id": "clm-b06-10-04",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-doe-energysaver-thermal-mass",
+        "src-ornl-envelope",
+        "src-bsc-pressures-airflow"
+      ],
+      "text": "열용량 자재는 실내 온도의 최고점을 늦추거나 낮 동안 온도 변화를 완화할 수 있습니다.",
+      "supports": "ORNL과 ASHRAE 자료는 열용량이 온도 변화의 폭과 시간에 미치는 영향을 설명합니다.",
+      "limitations": "효과는 건물 설계, 일사 차단, 환기, 단열에 따라 달라집니다."
+    },
+    {
+      "claim_id": "clm-b06-10-05",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "src-abri-building-physics",
+        "src-doe-energysaver-thermal-mass",
+        "src-bsc-pressures-airflow"
+      ],
+      "text": "젖은 자재나 지붕·벽체 구성에서는 열용량뿐 아니라 습기 이동과 건조 능력도 고려해야 합니다.",
+      "supports": "BSC 수분 관리 자료는 건물의 열과 수분 이동을 함께 평가해야 한다고 설명합니다.",
+      "limitations": "열용량만으로 특정 벽체 구성의 안전성을 판단할 수 없습니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-ashrae-fundamentals",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
+      "organization": "ASHRAE（美國冷凍空調工程師學會）",
+      "source_type": "professional_association",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
+      "supports": "열용량의 개념과 무거운 자재가 열을 저장해 온도 변화를 늦추는 방식을 설명합니다.",
+      "limitations": "전문 건축 물리 자료이며 특정 주택의 온도 변화를 실측한 것은 아닙니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-doe-energysaver-thermal-mass",
+      "title": "High-Thermal-Mass Construction",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "source_type": "national_lab",
+      "url": "https://basc.pnnl.gov/resource-guides/high-thermal-mass-construction",
+      "supports": "고열용량 자재를 주택 설계에 활용하는 방식과 단열·일사 제어의 조합을 설명합니다.",
+      "limitations": "일반 설계 자료이며 모든 기후에서 같은 효과를 보장하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE",
+      "published_at": ""
+    },
+    {
+      "source_id": "src-ornl-envelope",
+      "title": "Variables Influenced by Thermal Mass and Its Impact on Energy Performance in Buildings",
+      "organization": "橡樹嶺國家實驗室（Oak Ridge National Laboratory, ORNL）",
+      "source_type": "national_lab",
+      "url": "https://www.ornl.gov/publication/variables-influenced-thermal-mass-and-its-impact-energy-performance-buildings",
+      "supports": "열용량과 실내 온도 변화, 자재 배치, 기후의 상호작용을 설명합니다.",
+      "limitations": "연구 결과는 특정 자재와 기후 조건에 기반하며 다른 주택에 그대로 적용할 수 없습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Oak Ridge National Laboratory (ORNL)"
+    },
+    {
+      "source_id": "src-bsc-pressures-airflow",
+      "title": "BSD-012: Moisture Control for New Residential Buildings",
+      "organization": "Building Science Corporation（專業建築物理研究機構）",
+      "source_type": "professional_organization",
+      "url": "https://buildingscience.com/documents/digests/bsd-012-moisture-control-for-new-residential-buildings",
+      "supports": "열용량이 온도 변동의 최고점과 시간 지연에 미치는 영향을 설명합니다.",
+      "limitations": "연구 보고서이며 특정 주택의 에너지 절감량을 산정하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Building Science Corporation"
+    },
+    {
+      "source_id": "src-abri-building-physics",
+      "title": "屋頂綠化隔熱效能影響因子及組合最適化研究",
+      "organization": "中華民國（台灣）內政部建築研究所（ABRI）",
+      "source_type": "government_research",
+      "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39363",
+      "supports": "건물 외피의 열과 수분 이동, 자재 층의 건조 경로를 설명합니다.",
+      "limitations": "일반 건축과학 자료이며 개별 주택의 벽체 구성을 설계하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Architecture and Building Research Institute, Ministry of the Interior, Taiwan"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-thermal-mass-is",
+      "text": "열용량이 큰 자재는 온도가 바뀌기까지 많은 열을 흡수하거나 방출합니다. 콘크리트, 벽돌, 석재처럼 무거운 자재는 실내 온도 변화를 늦출 수 있습니다. 이를 열용량 또는 열질량이라고 합니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "열용량은 단열과 같은 개념이 아니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "단열재는 열이 자재를 통과하는 속도를 늦춥니다. 반면 열용량이 큰 자재는 열을 저장했다가 나중에 방출합니다. 무거운 콘크리트 벽이 열을 저장해도 단열되지 않았다면 열은 계속 외부로 이동할 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-doe-energysaver-thermal-mass"
+      ],
+      "claim_ids": [
+        "clm-b06-10-01"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "caption": "열용량과 단열의 차이",
+      "headers": [
+        "특성",
+        "주요 역할",
+        "자재 예시"
+      ],
+      "rows": [
+        [
+          "열용량",
+          "열을 저장해 온도 변화를 늦춘다",
+          "콘크리트, 벽돌, 석재"
+        ],
+        [
+          "단열",
+          "열 이동을 늦춘다",
+          "유리섬유, 경질 폼, 셀룰로오스"
+        ],
+        [
+          "열용량＋단열",
+          "열을 저장하면서 외부로의 열 이동을 줄인다",
+          "단열층 안쪽에 배치한 무거운 바닥이나 벽"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "thermal-lag-and-not-insulation",
+      "text": "열용량 효과는 낮에 태양이나 외기로부터 열을 받고 밤에 온도가 내려갈 때 저장된 열을 방출할 수 있는 환경에서 더 잘 나타납니다. 낮과 밤의 온도 차가 작은 지역에서는 자재가 식을 시간이 부족해 열이 쌓이고 실내를 더 덥게 만들 수도 있습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "자재를 어디에 배치하는지도 중요하다"
+    },
+    {
+      "type": "paragraph",
+      "text": "열용량이 큰 바닥이나 벽이 단열층 안쪽에 있으면 실내 온도 변화를 완화하기 쉽습니다. 무거운 자재가 단열층 바깥에 있으면 실내 온도 변화에 미치는 효과가 작을 수 있습니다. 일사 차단, 야간 환기, 단열의 연속성도 함께 고려해야 합니다."
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-ashrae-fundamentals",
+        "src-ornl-envelope"
+      ],
+      "claim_ids": [
+        "clm-b06-10-02"
+      ],
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "caption": "기후와 설계 조건에 따른 열용량 효과",
+      "headers": [
+        "조건",
+        "기대할 수 있는 효과",
+        "주의점"
+      ],
+      "rows": [
+        [
+          "낮과 밤의 온도 차가 큼",
+          "밤에 열을 방출해 낮 최고 온도를 늦출 수 있다",
+          "밤에 외기로 냉각할 경로가 필요하다"
+        ],
+        [
+          "낮에 일사가 강함",
+          "일사열을 저장해 온도 상승을 늦출 수 있다",
+          "차양이 없으면 저장 열량이 커질 수 있다"
+        ],
+        [
+          "밤에도 고온다습함",
+          "저장된 열을 방출하지 못해 실내에 열이 남을 수 있다",
+          "열용량만으로 쾌적성을 개선할 수 없다"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-thermal-mass",
+        "src-ashrae-fundamentals"
+      ],
+      "claim_ids": [
+        "clm-b06-10-03"
+      ],
+      "text": "열용량만으로 주택의 쾌적성이 결정되지는 않습니다. 자재, 기후, 일사, 환기, 단열층의 위치를 함께 평가해야 합니다. 고온다습한 지역에서는 밤에 냉각할 수 있는지, 실내에 습기를 들이지 않고 열을 내보낼 수 있는지도 중요합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "depends-on-climate-and-design",
+      "text": "무거운 자재는 온도 변화를 늦추지만 열을 차단하지는 않습니다. 기후에 맞지 않는 배치나 부족한 단열은 저장된 열이 실내에 남게 만들 수 있습니다.",
+      "title": "열용량이 큰 자재를 추가한다고 반드시 에너지가 절약되는 것은 아닙니다"
+    },
+    {
+      "type": "table",
+      "caption": "不同氣候與設計條件下，熱質量對住宅的可能影響",
+      "headers": [
+        "氣候與使用條件",
+        "典型熱物理互動",
+        "對室內的可能結果"
+      ],
+      "rows": [
+        [
+          "晝夜溫差大、乾燥氣候＋外隔熱＋外遮陽＋夜間換氣",
+          "日間吸收室內多餘熱量（或冬季被動吸收可控日照），夜間靠涼爽空氣帶走儲熱",
+          "溫度起伏明顯平緩，通常有助於減少冷暖氣尖峰需求"
+        ],
+        [
+          "亞熱帶／熱帶高濕、晝夜溫差小＋未遮陽西曬牆或混凝土平屋頂",
+          "日間強烈吸收太陽熱，但夜晚室外依然悶熱且濕度偏高，熱量難以迅速排出",
+          "傍晚與深夜牆面天花板持續放熱，延長室內悶熱並增加空調負荷"
+        ],
+        [
+          "只有晚上回家短時間開冷氣的間歇使用住宅",
+          "已蓄熱的混凝土牆面在開機時持續向外放熱，空調必須同時冷卻空氣與牆體",
+          "初期降溫體感較慢，表面輻射溫度仍可能偏高"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "也因為如此，隔熱層裝在熱質量的哪一側十分關鍵：在多數講求穩定室溫的設計中，將隔熱放在高熱質量構造的「外側」，可以擋住室外太陽與極端氣溫直接加熱牆體，同時讓內側牆體穩定調節室內溫度。但在只有短暫回家才需要開空調或暖氣的空間裡，過大的裸露內側熱質量有時反而讓房間變涼或變暖的速度變慢。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-doe-energysaver-thermal-mass",
+        "src-ornl-envelope",
+        "src-bsc-pressures-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-10-04"
+      ],
+      "text": "依據美國能源部、橡樹嶺國家實驗室與 Building Science Corporation 原則，熱質量效益仰賴晝夜溫差、外隔熱配置、遮陽與夜間通風條件互相配合。"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "src-abri-building-physics",
+        "src-doe-energysaver-thermal-mass",
+        "src-bsc-pressures-airflow"
+      ],
+      "claim_ids": [
+        "clm-b06-10-05"
+      ],
+      "text": "依據內政部建築研究所亞熱帶建築物理原則及美國能源部／BSC 指南，在溫差小且高濕未遮陽的條件下，高熱質量外殼可能延長夜間悶熱。"
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "台灣公寓與老屋的常見體感",
+      "text": "台灣常見的鋼筋混凝土公寓或頂樓空間，夏天太陽下山後明明室外稍稍降溫，牆壁摸起來卻依然溫熱、不開冷氣就很難散去，正是「高熱質量外殼＋日間蓄熱＋夜間散熱條件不足」的典型展現。同時在濕熱氣候夜晚若想靠開窗「夜間排熱」，也須留意當時戶外濕度是否偏高，避免雖帶走了部分顯熱卻引入過多水氣，結果仍取決於當天氣候條件。"
+    }
+  ],
+  "related_articles": [
+    "why-can-an-attic-stay-hot-even-after-sunset",
+    "how-does-insulation-in-a-wall-change-heat-flow",
+    "how-does-roof-color-affect-attic-temperature",
+    "what-is-the-difference-between-conduction-convection-and-radiation-in-a-house"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "whb-b06-10",
+  "locale": "ko",
+  "slug": "what-is-thermal-mass-and-how-does-it-affect-a-house",
+  "translation_of": "whb-b06-10",
+  "topic_id": "heat-airflow"
+}
