@@ -1,0 +1,146 @@
+{
+  "robots": "inherit",
+  "seo_title": "住宅に計画された給気経路が必要な理由｜住宅現象研究室",
+  "meta_description": "住宅では水分を排出すると同時に、意図した給気経路を確保する必要があります。偶然できた隙間だけに頼れない理由を説明します。",
+  "h1": "住宅にはなぜ計画された新鮮な空気の経路が必要なのか？",
+  "dek": "水分や汚染物質を外へ出すには、屋外の空気が入る経路も必要です。経路を計画しなければ、空気は残された隙間から入ってきます。EPAは新鮮な空気の供給源と、余分な水分を排出する能力の両方を求めています。",
+  "answer_first": "EPAは住宅に新鮮な空気の供給源と、余分な水分を排出する手段が必要だと述べています。別のガイドでは、機械換気は壁や窓の隙間に頼らず、ダクトとファンで新鮮な空気を取り入れると説明しています。大量の排気に対して補給空気が不足すると、住宅が過度に減圧される可能性も警告されています。",
+  "claim_ids": [
+    "PFAP-01",
+    "PFAP-02",
+    "PFAP-03"
+  ],
+  "source_ids": [
+    "EPA-MOISTURE-HOME",
+    "EPA-CARE-AIR",
+    "EPA-REMODEL-IAQ"
+  ],
+  "claims": [
+    {
+      "claim_id": "PFAP-01",
+      "text": "住宅には新鮮な空気の供給源があり、余分な水分を排出できる必要があります。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOISTURE-HOME"
+      ],
+      "supports": "EPAの住宅内湿気に関するページで、空気循環について述べた後に記載されています。",
+      "limitations": "給気源の形式や必要風量は規定していません。"
+    },
+    {
+      "claim_id": "PFAP-02",
+      "text": "機械換気は壁や窓の穴に頼らず、ダクトとファンで新鮮な空気を取り入れます。屋外へ排気するキッチン・浴室ファンも換気量を増やします。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-CARE-AIR"
+      ],
+      "supports": "「Care for Your Air」の換気および機械換気の説明が根拠です。",
+      "limitations": "同ページは汚染物質の希釈も扱っています。この記事では汚染物質の種類や健康影響を追加していません。"
+    },
+    {
+      "claim_id": "PFAP-03",
+      "text": "大風量の排気には補給空気が必要となる場合があり、過度な減圧を避けることが重要です。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ],
+      "supports": "キッチン換気の項にある制限事項です。",
+      "limitations": "すべての住宅に特定の給気設備を設置しなければならないという意味ではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOISTURE-HOME",
+      "title": "What are the main ways to control moisture in your home?",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      "published_at": "2026-02-18",
+      "accessed_at": "2027-01-02",
+      "supports": "新鮮な空気の供給源と余分な水分を排出する能力の両方が必要であること。",
+      "limitations": "原則を述べた文であり、風量基準はありません。"
+    },
+    {
+      "source_id": "EPA-CARE-AIR",
+      "title": "Care for Your Air: A Guide to Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/care-your-air-guide-indoor-air-quality",
+      "published_at": "2026-08-17",
+      "accessed_at": "2027-01-02",
+      "supports": "機械換気はダクトとファンを使い、隙間に頼らないこと。屋外排気式のキッチン・浴室ファンは換気を増やします。",
+      "limitations": "室内空気の一般ガイドであり、特定の換気システムを指定していません。"
+    },
+    {
+      "source_id": "EPA-REMODEL-IAQ",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government guidance webpage",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "published_at": "2026-02-17",
+      "accessed_at": "2027-01-02",
+      "supports": "大風量の排気では過度な減圧を避けるため、補給空気を考慮する必要があります。",
+      "limitations": "制限事項の説明であり、設備カタログではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "住宅を気密にすると、水分やにおいは自然に外へ漏れにくくなります。同時に、屋外の空気も望む場所から自然に入ってこなくなります。換気には、外へ出る経路と、計画された給気経路の両方が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "both-directions-are-named",
+      "text": "排気と給気の両方が必要とされている"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAの住宅内湿気に関するページは、新鮮な空気の供給源を確保し、余分な水分を排出できるようにすることを求めています。室内空気のガイドは、窓を開ける方法と機械換気を区別しています。機械換気では壁や窓の穴に頼らず、ダクトとファンで新鮮な空気を取り入れます。屋外へ排気する浴室・キッチンファンも換気を増やし、汚染物質の除去に役立つと説明されています。"
+    },
+    {
+      "type": "source_note",
+      "text": "新鮮な空気の供給と排湿は住宅内湿気のページに、隙間に頼らない機械換気は室内空気ガイドに記載されています。",
+      "source_ids": [
+        "EPA-MOISTURE-HOME",
+        "EPA-CARE-AIR"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "unplanned-paths-are-the-leftover-cracks",
+      "text": "計画がなければ、残された隙間が空気の通り道になる"
+    },
+    {
+      "type": "paragraph",
+      "text": "大風量の排気に補給空気がなければ、住宅が過度に減圧される可能性があると、EPAの改修ガイドは警告しています。減圧されても空気の流入は起こりますが、そのとき最も通りやすい隙間を通ります。その隙間が乾燥しているとは限らず、燃焼機器から離れているとも限りません。「新鮮な空気があるか」と「どこから空気が入るか」は別の問題です。"
+    },
+    {
+      "type": "source_note",
+      "text": "大風量の排気では、過度な減圧を避けるため補給空気を考慮する必要があります。",
+      "source_ids": [
+        "EPA-REMODEL-IAQ"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "この記事は換気設備を選定しません",
+      "text": "3つの資料はいずれも、特定の型番の購入を求めていません。また、住宅に必要な換気回数も示していません。すべての隙間を塞ぐ一方で、意図された給気・排気経路を設けないことがなぜ問題になるのかを説明しています。"
+    }
+  ],
+  "related_articles": [
+    "how-is-whole-house-ventilation-different-from-a-window",
+    "why-can-a-large-exhaust-fan-depressurize-a-house",
+    "how-does-ventilation-remove-indoor-moisture"
+  ],
+  "related_topic_ids": [
+    "heat-airflow",
+    "moisture"
+  ],
+  "content_id": "PLANNED-FRESH-AIR-PATH",
+  "locale": "ja",
+  "slug": "why-does-a-house-need-a-planned-fresh-air-path",
+  "translation_of": "PLANNED-FRESH-AIR-PATH",
+  "topic_id": "heat-airflow"
+}
