@@ -17,33 +17,33 @@
   "claims": [
     {
       "claim_id": "VTCS-01",
-      "text": "通常，水蒸氣會從建築構造的暖側移向冷側。",
+      "text": "일반적으로 수증기는 건물 구조의 따뜻한 쪽에서 차가운 쪽으로 이동합니다.",
       "risk_level": "YELLOW",
       "source_ids": [
         "BSC-BSD-106"
       ],
-      "supports": "BSD-106 的一般原則。",
-      "limitations": "「一般而言」不代表每面牆、每個時刻都朝同一方向移動。"
+      "supports": "BSD-106에 제시된 일반 원칙입니다.",
+      "limitations": "‘일반적으로’라는 표현은 모든 벽체와 모든 시점에 이동 방향이 같다는 뜻이 아닙니다."
     },
     {
       "claim_id": "VTCS-02",
-      "text": "由於冷側不容易判斷，不同氣候及夏冬季節需要不同策略。",
+      "text": "차가운 쪽이 어디인지 판단하기 어려우므로 기후와 계절에 따라 서로 다른 수분 제어 전략이 필요합니다.",
       "risk_level": "YELLOW",
       "source_ids": [
         "BSC-BSD-106"
       ],
-      "supports": "同一來源對原則的限定。",
-      "limitations": "本文不採用該來源後續列出的氣候構造清單。"
+      "supports": "같은 자료에서 해당 원칙에 붙인 조건과 주의 사항입니다.",
+      "limitations": "이 글은 그 자료의 후속 기후별 벽체 구성 목록을 시공 처방으로 가져오지 않습니다."
     },
     {
       "claim_id": "VTCS-03",
-      "text": "水蒸氣通常由高濃度處向低濃度處擴散；暖空氣能容納的水蒸氣比冷空氣多。",
+      "text": "수증기는 대체로 농도가 높은 곳에서 낮은 곳으로 확산하며, 따뜻한 공기는 차가운 공기보다 더 많은 수증기를 포함할 수 있습니다.",
       "risk_level": "YELLOW",
       "source_ids": [
         "VT-EXT-MOISTURE-2020"
       ],
-      "supports": "Virginia Tech 教材同時說明濃度移動方向與溫度對含水容量的影響。",
-      "limitations": "容量差異是一般教學說明，不是特定牆體的蒸氣壓計算。"
+      "supports": "Virginia Tech 자료는 수증기의 확산 방향과 온도에 따른 공기의 수분 보유 능력을 함께 설명합니다.",
+      "limitations": "수분 보유 능력의 차이는 일반적인 교육 설명이며, 특정 벽체의 증기압을 계산한 결과는 아닙니다."
     }
   ],
   "sources": [
@@ -55,8 +55,8 @@
       "url": "https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers",
       "published_at": "2011-04-15",
       "accessed_at": "2026-12-31",
-      "supports": "一般方向暖側至冷側，以及冷側會隨氣候與季節改變。",
-      "limitations": "這是一般原則而非構造圖。來源警告阻隔層誤用風險，但本文不提供拆除步驟。"
+      "supports": "일반적으로 따뜻한 쪽에서 차가운 쪽으로 이동한다는 방향과, 차가운 쪽이 기후와 계절에 따라 달라진다는 점을 설명합니다.",
+      "limitations": "일반 원칙이지 특정 벽체의 층 구성도는 아닙니다. 잘못된 방습층 적용의 위험도 언급하지만 이 글은 제거 절차를 제공하지 않습니다."
     },
     {
       "source_id": "VT-EXT-MOISTURE-2020",
@@ -66,8 +66,8 @@
       "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9020/BSE-307.pdf",
       "published_at": "",
       "accessed_at": "2026-12-31",
-      "supports": "擴散由高濃度到低濃度；暖空氣能含較多水蒸氣。",
-      "limitations": "未提供蒸氣壓數值。"
+      "supports": "확산은 농도가 높은 곳에서 낮은 곳으로 진행하며 따뜻한 공기가 더 많은 수증기를 포함할 수 있다는 점을 설명합니다.",
+      "limitations": "구체적인 증기압 수치는 제공하지 않습니다."
     }
   ],
   "content_blocks": [
