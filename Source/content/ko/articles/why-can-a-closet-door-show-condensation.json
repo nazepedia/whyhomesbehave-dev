@@ -1,0 +1,257 @@
+{
+  "content_id": "whb-cond-03-07",
+  "locale": "ko",
+  "slug": "why-can-a-closet-door-show-condensation",
+  "translation_of": "whb-cond-03-07",
+  "topic_id": "condensation",
+  "seo_title": "옷장 문에 결로가 생기는 이유는?｜주택 현상 연구실",
+  "meta_description": "옷장 문 안쪽과 바깥쪽에 결로가 생기는 서로 다른 미기후 조건을 설명합니다. 외벽에 접한 차가운 공간과 문짝의 단열, 욕실 습기와 거울 미닫이문, 내부의 젖은 의류 축적, 유기 소재의 곰팡이 위험 및 누수 구별법을 다룹니다.",
+  "h1": "옷장 문에 결로가 생기는 이유는?",
+  "dek": "옷장 문은 온도, 습도, 공기 흐름 조건이 서로 다른 두 미기후 공간을 나눕니다. 결로가 문 안쪽에 생기는지 바깥쪽에 생기는지는 어느 쪽이 더 차가운지, 어느 쪽에 수증기가 더 많은지, 그리고 거울이나 금속 부속처럼 물을 흡수하지 않는 표면이 있는지에 따라 달라집니다.",
+  "answer_first": "옷장 문에 결로가 생기는 주된 이유는 문짝이 실내의 열과 공기 흐름을 차단해 옷장 내부, 특히 외벽에 접한 곳이나 모서리를 더 낮은 온도로 유지하기 때문입니다. 옷장 안이나 인접한 방의 습한 공기가 차가운 문짝, 거울 미닫이문 또는 금속 부속에 닿으면 이슬점에 도달해 물방울이 맺힐 수 있습니다. 안쪽 결로는 차가운 외벽, 정체된 공기, 옷장 안에 갇힌 습기와 관련되는 경우가 많고, 바깥쪽 결로는 욕실에서 퍼진 습기가 차가운 문 표면에 닿을 때 흔히 나타납니다. 실제 원인은 양쪽의 온습도 조건에 따라 다르므로 배관 누수 가능성도 확인해야 합니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "text": "차가운 외벽, 냉난방이 되지 않는 차고 또는 건물 모서리에 바짝 붙은 밀폐형 옷장은 문짝이 실내의 따뜻한 공기를 차단하고 공기 흐름도 부족해 내부 온도가 인접한 방보다 훨씬 낮아질 수 있습니다. 그 결과 문 안쪽과 뒷벽을 포함한 옷장 내부 표면에 결로가 더 쉽게 생깁니다.",
+      "risk_level": "YELLOW",
+      "supports": "「Indoor Humidity and Window Condensation Guidance」와 「Moisture Control Guidance for Building Design, Construction and Maintenance (EPA 402-F-13053)」 자료는 이 주장과 관련된 원리와 실무 문제를 다루며 일반적인 설명의 근거가 됩니다. 뒷받침 범위는 자료에 실제로 수록된 내용에 한정됩니다.",
+      "limitations": "자료는 이 글에서 다루는 개별 주택을 현장 조사하거나 측정하지 않았습니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C02",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "text": "옷장 문이 더 차가운 옷장 내부와 더 따뜻하고 습한 침실 또는 인접 욕실(예: 샤워 후 퍼져 나온 습기)을 나누고 있다면 문짝 자체나 문에 부착된 거울, 금속 부속, 레일 등 차가운 표면의 방 쪽 바깥면에 국부적인 결로가 생길 수 있습니다.",
+      "risk_level": "YELLOW",
+      "supports": "「Indoor Humidity and Window Condensation Guidance」와 「ASHRAE Handbook — Fundamentals」 자료는 이 주장과 관련된 원리와 실무 문제를 다루며 일반적인 설명의 근거가 됩니다. 뒷받침 범위는 자료에 실제로 수록된 내용에 한정됩니다.",
+      "limitations": "자료는 이 글에서 다루는 개별 주택을 현장 조사하거나 측정하지 않았습니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C03",
+      "source_ids": [
+        "S01",
+        "S04"
+      ],
+      "text": "밀폐되어 공기가 정체된 옷장에 완전히 마르지 않은 옷, 수건, 가죽 제품 또는 신발을 보관하면 내부 수분원이 국부적인 수증기 농도를 높여 제한된 공간의 상대습도와 이슬점을 빠르게 올릴 수 있습니다.",
+      "risk_level": "YELLOW",
+      "supports": "「Indoor Humidity and Window Condensation Guidance」와 「A Brief Guide to Mold, Moisture and Your Home」 자료는 이 주장과 관련된 원리와 실무 문제를 다루며 일반적인 설명의 근거가 됩니다. 뒷받침 범위는 자료에 실제로 수록된 내용에 한정됩니다.",
+      "limitations": "자료는 이 글에서 다루는 개별 주택을 현장 조사하거나 측정하지 않았습니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "C04",
+      "source_ids": [
+        "S04",
+        "S05"
+      ],
+      "text": "옷장 내부에는 목재, 섬유, 종이 상자, 가죽 등 다공성 유기 소재가 많습니다. 국부적인 상대습도가 장기간 높게 유지되고(미국 EPA는 실내 전체를 60% 미만, 이상적으로 약 30~50%로 유지할 것을 권고) 젖은 상태가 24~48시간 이내에 해소되지 않으면 곰팡이 발생 위험이 크게 높아집니다.",
+      "risk_level": "YELLOW",
+      "supports": "「A Brief Guide to Mold, Moisture and Your Home」와 「WHO Guidelines for Indoor Air Quality: Dampness and Mould」 자료는 이 주장과 관련된 원리와 실무 문제를 다루며 일반적인 설명의 근거가 됩니다. 뒷받침 범위는 자료에 실제로 수록된 내용에 한정됩니다.",
+      "limitations": "자료는 이 글에서 다루는 개별 주택을 현장 조사하거나 측정하지 않았습니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건에 따라 달라집니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Indoor Humidity and Window Condensation Guidance",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "url": "https://www.cmhc-schl.gc.ca/",
+      "source_type": "government",
+      "supports": "외벽에 맞닿은 밀폐형 옷장은 따뜻한 공기의 순환이 부족해 차가운 공간이 될 수 있으며, 벽과 문 주변의 결로 및 곰팡이 위험이 커진다는 주거 실무 설명을 뒷받침합니다.",
+      "limitations": "CMHC 지침은 추운 겨울철 주택 경험을 주된 배경으로 합니다. 연중 습도가 높은 지역에서도 장마철이나 환기되지 않는 욕실 주변에서는 비슷한 공기 정체 문제가 생길 수 있습니다.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Moisture Control Guidance for Building Design, Construction and Maintenance (EPA 402-F-13053)",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance",
+      "source_type": "government",
+      "supports": "국부적인 차가운 표면, 부족한 공기 흐름, 열저항 또는 칸막이에 의한 차단이 실내 미기후의 온도 차와 결로를 유발한다는 건축 물리 원리를 뒷받침합니다.",
+      "limitations": "EPA 문서는 일반적인 습기 관리 및 설계 개념을 제공하며 특정 옷장 치수나 목재 문짝의 함수율에 관한 개별 정량 기준을 다루지 않습니다.",
+      "claim_ids": [
+        "C01"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "ASHRAE Handbook — Fundamentals",
+      "publisher": "ASHRAE",
+      "url": "https://www.ashrae.org/technical-resources/ashrae-handbook",
+      "source_type": "professional_association",
+      "supports": "표면 소재의 열전도율과 열용량이 표면 온도의 반응 속도에 미치는 영향, 그리고 따뜻하고 습한 공기가 차가운 표면에 닿아 이슬점에 도달하면 응결하는 원리를 뒷받침합니다.",
+      "limitations": "기초 자료는 개별 주택의 침실과 욕실이 인접한 배치에 대해 하나의 예측 모델을 제시하지 않습니다. 실제로 어느 쪽에 결로가 생기는지는 그때그때 양쪽의 온도와 습도 차이에 따라 달라집니다.",
+      "claim_ids": [
+        "C02"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S04",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "source_type": "government",
+      "supports": "실내 상대습도를 60% 미만(이상적으로 약 30~50%)으로 유지하고 젖은 자재를 24~48시간 이내에 건조하면 유기 소재의 곰팡이 발생 위험을 낮추는 데 도움이 된다는 권고를 뒷받침합니다.",
+      "limitations": "일반적인 실내 곰팡이 예방 참고 자료입니다. 옷장 내부는 미기후가 폐쇄되어 있으므로 방 중앙의 습도계가 정상 범위를 보여도 옷장 안의 국부 습도는 상당히 높을 수 있습니다.",
+      "claim_ids": [
+        "C03",
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S05",
+      "title": "WHO Guidelines for Indoor Air Quality: Dampness and Mould",
+      "publisher": "World Health Organization (WHO)",
+      "url": "https://www.who.int/publications/i/item/9789289041683",
+      "source_type": "intergovernmental",
+      "supports": "실내의 장기적인 습기와 눈에 보이는 곰팡이가 건강에 미칠 수 있는 잠재적 위험에 관한 일반적인 공중보건 배경을 뒷받침합니다.",
+      "limitations": "WHO 보고서는 집단 수준의 노출 근거를 종합한 것이며 개별 옷장이나 국부적인 문 결로 면적에 대한 건강 위험 임계값을 정하지 않습니다.",
+      "claim_ids": [
+        "C04"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "inside-vs-outside",
+      "text": "먼저 물기가 '어느 면'에 나타나는지 살펴보세요: 옷장 문 안쪽과 방을 향한 바깥쪽"
+    },
+    {
+      "type": "paragraph",
+      "text": "결로는 창문이나 외벽에만 생긴다고 생각하는 사람이 많습니다. 그래서 옷장 문을 만졌을 때 축축하고 차갑거나 물방울까지 맺혀 있으면 벽 안의 수도관이 새는 것은 아닌지 걱정하기도 합니다. 하지만 주택의 미기후를 보면 옷장 문은 온도와 습도가 서로 다를 수 있는 두 공간의 경계에 있습니다. 문에 결로가 생겼다면 수분이 '문 안쪽'에 있는지 '방을 향한 바깥쪽'에 있는지를 관찰하는 것이 원인을 찾는 중요한 단서가 됩니다."
+    },
+    {
+      "type": "table",
+      "caption": "옷장 문의 각 면에서 결로가 나타나는 일반적인 조건 비교",
+      "headers": [
+        "결로가 나타나는 위치",
+        "일반적인 공간의 온습도 조건",
+        "김이나 물방울이 먼저 생기기 쉬운 부위",
+        "배경이 되는 물리적 메커니즘"
+      ],
+      "rows": [
+        [
+          "옷장을 향한 '안쪽'",
+          "옷장이 차가운 외벽, 냉난방이 되지 않는 공간 또는 건물 모서리에 밀착되어 있고 문이 오랫동안 닫혀 있음. 옷장 안에 약간 젖은 옷이나 신발이 있거나 방의 따뜻하고 습한 공기가 조금씩 스며듦.",
+          "외벽 쪽 옷장 뒷벽, 문 안쪽 하단, 차가운 금속 옷걸이 봉과 경첩.",
+          "닫힌 문이 실내의 따뜻한 공기를 차단해 옷장 안 공기가 정체되고 표면이 차가워져 내부에서 먼저 이슬점 조건에 도달함."
+        ],
+        [
+          "방을 향한 '바깥쪽'",
+          "옷장 자체는 차갑고 문짝은 얇아 단열 성능이 제한적임. 바깥쪽은 욕실, 실내 건조 공간 또는 여러 사람이 함께 자 습도가 높아지기 쉬운 침실과 인접함.",
+          "거울 미닫이문, 얇은 문짝 표면, 알루미늄 미닫이 레일, 금속 손잡이.",
+          "따뜻하고 습한 실내 공기가 차가운 옷장에 의해 냉각된 문 표면이나 열전도율이 높은 금속 부속·거울에 닿아 이슬점에 도달한 뒤 응결함."
+        ],
+        [
+          "여름철 냉방 공간(방향이 반대로 바뀌는 경우)",
+          "침실을 장시간 강하게 냉방해 낮은 온도로 유지하는 반면 문 밖 복도나 옷장 안은 냉방되지 않고 습도가 높은 설비 공간 또는 외벽과 연결되어 있음.",
+          "차가운 쪽의 반대 면 또는 금속 부속 주변.",
+          "원리는 같지만 따뜻한 면과 차가운 면이 서로 바뀜. 문 주변으로 공기가 새면 틈에 결로가 더 집중되기 쉬움."
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "text": "옷장 내부의 미기후 온도 차와 결로가 나타나는 면의 메커니즘은 CMHC 주택 지침, 미국 EPA의 습기 제어 문서 및 ASHRAE의 기본 이론을 바탕으로 정리했습니다. 실제 원인을 판단할 때는 인접한 급수·배수관의 누수 여부도 함께 확인해야 합니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mirror-and-hardware",
+      "text": "거울 미닫이문과 금속 레일에서 결로가 특히 뚜렷한 이유는?"
+    },
+    {
+      "type": "paragraph",
+      "text": "현대식 안방에는 넓은 거울 미닫이문을 단 옷장이 욕실 문 바로 옆에 설치되는 경우가 많습니다. 샤워 중 퍼져 나온 따뜻하고 습한 공기가 침실로 들어와 뒷면이 차가운 옷장 공간과 맞닿은 거울 유리에 닿으면 거울 전체가 쉽게 흐려지고 물방울이 흘러내릴 수도 있습니다. 나뭇결 무늬 판재나 도장면은 소량의 수분을 어느 정도 흡수하거나 감출 수 있지만, 거울과 금속 레일은 물을 흡수하지 않으므로 아주 작은 결로도 바로 눈에 띕니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "또한 금속 손잡이, 경첩, 위아래 레일은 목재 문짝보다 열전도율이 훨씬 높습니다. 문 양쪽에 온도 차가 있으면 이런 금속 부속에서 문 전체 중 가장 먼저 작은 물방울이 맺히는 경우가 많습니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "trapped-moisture-and-mold",
+      "text": "밀폐된 옷장의 추가 위험: 국부적인 미기후와 유기 소재의 곰팡이"
+    },
+    {
+      "type": "paragraph",
+      "text": "단순히 유리에 김이 서리는 것과 비교하면 옷장 내부가 지속적으로 축축한 상태는 더 주의해야 합니다. 옷장에는 목재, 면·마 소재 의류, 가죽, 종이 상자처럼 습기를 잘 흡수하고 곰팡이가 자라기 쉬운 유기 소재가 가득하기 때문입니다. 방 중앙의 습도계가 45~50%를 표시하더라도 외벽에 붙어 있고 오랫동안 닫혀 있는 옷장 안은 온도가 더 낮고 국부 상대습도는 더 높을 수 있습니다. 물건을 너무 빽빽하게 넣어 공기 흐름을 막고, 세탁 후 아직 완전히 마르지 않은 옷이나 젖은 우비와 신발까지 넣으면 습기가 빠져나갈 곳이 거의 없어집니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "미국 EPA와 WHO의 일반 지침에 따르면 실내 상대습도를 60% 미만(이상적으로 30~50%)으로 유지하고 젖은 부분을 24~48시간 이내에 완전히 말리면 곰팡이 성장을 억제하는 데 도움이 됩니다. 따라서 여건이 된다면 루버형 문을 사용하거나 외벽 쪽 뒷판에 물건을 바짝 붙이지 않거나 건조한 날 문을 열어 환기하는 등 옷장 안에 적절한 통기 여유를 두는 것이 문 표면만 닦는 것보다 중요할 수 있습니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "숨은 배관 누수 가능성을 먼저 배제하세요",
+      "text": "숨은 배관 누수 가능성을 먼저 배제하세요"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S05"
+      ],
+      "claim_ids": [
+        "C03",
+        "C04"
+      ],
+      "text": "실외 온도 차가 크지 않고 방의 습도도 높지 않은데 옷장 문이나 뒷판에 뚜렷한 물 얼룩이나 국부적인 습기가 반복해서 나타난다면, 특히 욕실 벽, 배수 수직관 또는 에어컨 배수관에 인접해 있다면 단순 결로가 아닐 수 있습니다. 배관 누수나 방수층 손상이 관련되었을 가능성도 있습니다. 원인을 판단하기 어렵다면 전문가에게 습기 및 배관 점검을 의뢰하는 것이 좋습니다."
+    }
+  ],
+  "related_articles": [
+    "why-do-mirrors-fog-even-with-a-bathroom-fan",
+    "what-is-the-difference-between-surface-condensation-and-interstitial-condensation",
+    "how-does-indoor-air-temperature-affect-window-condensation"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "robots": "inherit"
+}
