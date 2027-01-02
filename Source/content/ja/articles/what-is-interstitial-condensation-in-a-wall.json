@@ -1,0 +1,215 @@
+{
+  "robots": "inherit",
+  "seo_title": "壁体内結露とは？壁の内部にたまる水分と結露リスク｜住宅現象研究室",
+  "meta_description": "壁体内結露は壁の層や空洞の中で水分が凝結する現象です。空気漏れ、水蒸気拡散、気候、材料構成がリスクに影響します。",
+  "h1": "壁体内結露とは何か？",
+  "dek": "壁体内結露は断熱材や外壁下地の近くで起こることがあり、室内から直接見えない場合があります。空気漏れ、水蒸気拡散、乾燥能力を含めて考える必要があります。",
+  "answer_first": "壁体内結露とは、壁の構造層の内部で水分が液体になる現象です。湿った空気の侵入、材料を通る水蒸気拡散、低温の表面が関係します。実際のリスクは壁全体の構成と気候によって異なります。",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "壁体内結露とは、壁の層や空洞の内部の材料表面に液体の水ができることであり、室内から見える表面だけに起こるものではありません。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "PNNLとASHRAEの資料は、構造内部の水分移動と結露の一般的な仕組みを扱っています。",
+      "limitations": "一般原理の説明であり、特定の壁の含水量を測定したものではありません。"
+    },
+    {
+      "claim_id": "C02",
+      "text": "水蒸気は材料を通って拡散するほか、空気とともに隙間を流れることがあります。空気漏れは水分を壁内へ運び、冷たい内部表面で結露する可能性があります。",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "Building Science CorporationとPNNLは、空気移動と水蒸気拡散を異なる水分移動経路として説明しています。",
+      "limitations": "実際の影響は圧力差、材料、気候、施工状態によって変わります。"
+    },
+    {
+      "claim_id": "C03",
+      "text": "壁体内結露のリスクは、気候、室内湿度、各層の熱抵抗と透湿性、気密層の位置、壁体が乾燥できる能力に左右されます。",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "BSD-163とASHRAEの資料は、壁体構成や冷側の条件が結露リスクに関係することを説明しています。",
+      "limitations": "特定の壁体設計を提示する規格ではなく、現場評価の代わりにはなりません。"
+    },
+    {
+      "claim_id": "C04",
+      "text": "壁体内結露は室内側から直接見えない場合があります。長期的な湿潤は建材に影響する可能性がありますが、一つの湿り跡だけでは原因を確定できません。",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "PNNLとASHRAEの資料は、隠れた水分移動や構造内部の結露の可能性を説明しています。",
+      "limitations": "臭い、変色、局所的な湿りだけで結露と断定することはできません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "BSD-163: Controlling Cold-Weather Condensation Using Insulation",
+      "publisher": "Building Science Corporation",
+      "url": "https://www.buildingscience.com/documents/digests/bsd-controlling-cold-weather-condensation-using-insulation?searchterm=interstitial+condensation",
+      "supports": "寒冷時の壁体内結露が空気漏れと関係する場合があり、外側の断熱によって敏感な層の温度を上げ、結露リスクの一部を下げられることを説明しています。",
+      "limitations": "寒冷気候と特定の建築物理分析に焦点を当てています。異なる気候、材料、壁体構成は個別に評価する必要があります。",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_organization",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Building Science Introduction — Moisture Flow",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. Department of Energy (DOE)",
+      "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "supports": "水分は空気移動、水蒸気拡散、液体水、毛細管現象によって移動し、湿った空気が露点より低い表面に触れると結露する可能性があると説明しています。",
+      "limitations": "一般的な概説であり、特定の壁体に対する熱湿計算や設計値は示していません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "national_lab",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Chapter 22. Humidifiers — Visible Condensation",
+      "publisher": "ASHRAE",
+      "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch22/S24_Ch22_si.aspx",
+      "supports": "建物外皮の内部で隠れた結露が起こる可能性があり、温度、室内湿度、材料の熱性能、水蒸気制御層がリスクに影響すると説明しています。",
+      "limitations": "加湿器と建物外皮に関する章であり、特定の壁体の設計規格ではありません。",
+      "accessed_at": "2027-01-01",
+      "source_type": "professional_association",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "definition",
+      "text": "壁体内結露とは何か？"
+    },
+    {
+      "type": "paragraph",
+      "text": "壁体内結露（interstitial condensation）とは、壁の材料層や空洞の内部で水分が液体になる現象です。窓ガラスに見える水滴とは異なり、石こうボードの裏、断熱材の近く、外壁下地、その他の冷たい内部境界で起こることがあり、室内側から直接見えない場合があります。",
+      "claim_ids": [
+        "C01"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C01"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moisture-transport-paths",
+      "text": "水分はどのように壁体へ入るのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "水分は水蒸気として材料を通過するだけでなく、電気ボックス、配管穴、板材の継ぎ目、部材の接合部から空気とともに移動することもあります。水蒸気拡散は材料両側の水蒸気圧差で起こります。一方、空気漏れでは圧力差によって湿った空気が壁内へ運ばれます。Building Science Corporationは、寒冷時の壁体内結露は空気漏れと関係する場合があり、拡散だけでは説明できないと述べています。",
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "claim_ids": [
+        "C02"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "assembly-dependency",
+      "text": "なぜ一つの防湿公式を当てはめられないのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "壁体の材料と厚さ、断熱材の位置、水蒸気制御層の位置、外壁の雨水管理、地域の気候は、内部温度と乾燥方向に影響します。寒冷地で機能する壁体が、高温多湿の地域や長時間冷房する地域でも安全とは限りません。設計は壁全体の構成と季節条件に基づいて評価する必要があります。",
+      "claim_ids": [
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "claim_ids": [
+        "C03"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "other-moisture-sources",
+      "text": "壁内の湿りが必ずしも結露とは限らない"
+    },
+    {
+      "type": "paragraph",
+      "text": "水分は閉じた壁体の中に隠れることがあります。室内の臭い、塗装の変色、局所的な湿りだけで壁体内結露だと証明することはできません。雨水の浸入、配管漏れ、地面からの水蒸気なども似た症状を起こします。長期間の湿潤は材料劣化のリスクを高めるため、必要に応じて経験のある専門家による調査が必要です。",
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C04"
+      ],
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "断熱材の配置、水蒸気制御層、外壁の改修を検討する場合は、壁体全体の層構成と地域の気候を評価する必要があります。",
+      "title": "壁体内結露の評価は室内相対湿度だけではできません"
+    }
+  ],
+  "related_articles": [
+    "how-does-exterior-insulation-change-interior-condensation-risk",
+    "why-can-a-cold-pipe-in-a-wall-cause-hidden-moisture"
+  ],
+  "related_topic_ids": [],
+  "content_id": "what-is-interstitial-condensation-in-a-wall",
+  "locale": "ja",
+  "slug": "what-is-interstitial-condensation-in-a-wall",
+  "translation_of": "what-is-interstitial-condensation-in-a-wall",
+  "topic_id": "condensation",
+  "risk_level": "YELLOW"
+}
