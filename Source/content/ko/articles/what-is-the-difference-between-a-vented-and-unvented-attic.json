@@ -1,0 +1,288 @@
+{
+  "robots": "inherit",
+  "seo_title": "통기식 다락과 비통기식 다락의 차이｜경계와 습기 관리 비교",
+  "meta_description": "통기식과 비통기식(조절형) 다락의 열·기밀 경계, 덕트 환경, 수분 관리, 법규 조건을 비교합니다. 모든 주택에 통하는 단일 방식은 없습니다.",
+  "h1": "통기식 다락과 비통기식 다락은 어떻게 다를까?",
+  "dek": "근본적인 차이는 통기구 유무만이 아닙니다. 주택의 열·기밀 경계를 천장에 둘지 지붕판 아래에 둘지입니다. 적합한 방식은 기후, 덕트 위치, 습기 관리 조건에 따라 달라집니다.",
+  "answer_first": "통기식 다락은 주택의 열·기밀 경계를 천장면에 두고 다락을 외기와 연결합니다. 여름에는 열기를 배출하고 조건에 따라 겨울에는 유입된 소량의 습기도 내보냅니다. 반면 비통기식(조절형) 다락은 경계를 지붕판 아래로 옮겨 다락을 건물 외피 안에 포함합니다. 어느 방식이 항상 더 좋은 것은 아니며 기후, 설비 배치, 습기 관리, 법규에 따라 적합성이 달라집니다.",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "통기식 다락은 보통 다락 바닥 또는 최상층 천장면에 열·기밀 경계를 둡니다. 비통기식 다락은 경계를 지붕판 안쪽으로 옮겨 다락을 조절된 건물 외피 안에 포함합니다.",
+      "supports": "PNNL과 DOE 자료는 통기식·비통기식 다락의 경계 위치와 단열 원리를 설명합니다.",
+      "limitations": "개별 지붕 구조나 지역 법규를 평가한 자료는 아닙니다."
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "통기식 다락은 설계된 외기 급·배기 경로로 여름철 열 축적을 줄이고 조건에 따라 다락으로 들어온 수분을 배출합니다. 그러나 환기는 천장 기밀 처리를 대신할 수 없습니다.",
+      "supports": "PNNL과 ASHRAE 자료는 다락 통기 경로와 공기·수분 이동 원리를 설명합니다.",
+      "limitations": "환기 성능은 개구 면적, 바람, 부력, 장애물, 시공 상태에 따라 달라집니다."
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "text": "비통기식 다락은 기후와 지붕 구성에 따라 연속적인 공기 제어, 단열, 수분 관리를 설계해 민감한 지붕 층의 온도를 적절히 유지하고 습한 공기 유입을 제한해야 합니다.",
+      "supports": "PNNL과 DOE 자료는 다락의 단열, 기밀, 수분 관리를 설명합니다.",
+      "limitations": "특정 자재 구성이 모든 기후에 적합하다는 뜻은 아닙니다."
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "비통기식 지붕 구성의 허용 여부와 필요한 단열 배치는 적용되는 주택 규정, 기후 구역, 자재 특성에 따라 달라질 수 있습니다. 현지의 현행 규정과 지붕 전체 구성을 기준으로 판단해야 합니다.",
+      "supports": "2021 IRC Chapter 8은 지붕·천장 구조의 규정 체계를 제공합니다.",
+      "limitations": "단열 R값 비율, 방화 피복, 조항은 규정 판본과 지방정부의 채택 상황에 따라 달라집니다."
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "적절한 지붕 열·습기 제어 구성을 설계하지 않은 채 기존 통기구를 막으면 원래의 건조·환기 경로가 바뀌어 수분 축적 위험이 커질 수 있습니다. 개조 전에 현지 규정에 익숙한 전문가의 평가가 필요합니다.",
+      "supports": "PNNL과 IRC 자료는 통기식 다락의 공기 경로와 비통기식 지붕 구성의 요구사항을 설명합니다.",
+      "limitations": "특정 주택의 개조가 안전한지를 판정하는 자료는 아닙니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "Air Sealing and Insulating Ceilings in Vented Attics",
+      "organization": "美國西北太平洋國家實驗室／美國能源部（PNNL / U.S. DOE）",
+      "url": "https://basc.pnnl.gov/resource-guides/air-sealing-and-insulating-ceilings-vented-attics",
+      "source_type": "national_lab",
+      "supports": "통기·비통기 다락의 경계 정의, 처마·용마루 통기 경로, 덕트 위치, 결로면 관리, 통기구를 임의로 막지 말아야 한다는 원칙을 설명합니다.",
+      "limitations": "북미 목조 경사지붕과 기후 구역을 전제로 한 안내서입니다. 콘크리트 평지붕 등에는 구조 세부 사항을 그대로 적용할 수 없습니다.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "Pacific Northwest National Laboratory (PNNL), U.S. DOE",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "Types of Insulation",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "url": "https://bsesc.energy.gov/energy-basics/types-insulation",
+      "source_type": "government",
+      "supports": "다락 단열과 환기가 냉난방 부하 및 다락 설비의 온도 환경에 미치는 기본 영향을 설명합니다.",
+      "limitations": "주택 교육용 일반 자료이며 기후별 공학 계산이나 지붕 법규 검사를 세분화하지 않습니다.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-03"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE), Building Science Education",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "2021 International Residential Code — Chapter 8: Roof-Ceiling Construction",
+      "organization": "國際法規委員會（International Code Council, ICC）",
+      "url": "https://codes.iccsafe.org/content/IRC2021P2/chapter-8-roof-ceiling-construction",
+      "source_type": "model_code",
+      "supports": "비통기식 지붕 구성에 관한 IRC/IECC 규정 체계, 결로 관리, 기후 구역, 화재 보호 원칙을 뒷받침합니다.",
+      "limitations": "단열 R값, 방화 피복, 조항은 규정 판본과 지방정부 채택에 따라 달라지므로 시공 전 현행 규정을 확인해야 합니다.",
+      "claim_ids": [
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "International Code Council (ICC)"
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 25: Heat, Air, and Moisture Control in Building Assemblies",
+      "organization": "美國冷凍空調工程師學會（ASHRAE）",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch25/F25_Ch25_si.aspx",
+      "source_type": "professional_association",
+      "supports": "다락 환기의 열·습기 이동, 부력과 풍압에 의한 통기, 습기가 차가운 지붕판에 닿을 때 결로가 생기는 원리를 설명합니다.",
+      "limitations": "공학 원칙과 모델을 다루며 개별 주택의 누수 이력이나 시공 결함을 조사하지 않습니다.",
+      "claim_ids": [
+        "CLM-02"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "boundary-location",
+      "text": "통기구 개수보다 중요한 것은 '열 경계를 어디에 두는가'이다"
+    },
+    {
+      "type": "paragraph",
+      "text": "경사지붕 다락 설계에는 통기식 다락(vented attic)과 비통기식 다락(unvented attic, 밀폐형 또는 조절형 다락이라고도 함)이라는 대표적인 두 방식이 있습니다. 차이를 이해하려면 건물 단면도에 선을 그어 주택의 단열·기밀 경계를 어디에 둘지 생각해 보면 쉽습니다."
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "통기식 다락: 경계선을 최상층 천장면에 둡니다. 거주 공간은 천장 아래에서 보호되고 다락은 처마 흡기구와 용마루 또는 높은 위치의 배기구를 통해 외기와 연결된 비조절 공간입니다.",
+        "비통기식 다락: 경계선을 지붕판 안쪽으로 옮깁니다. 외부 통기구를 두지 않고 다락 전체를 주택의 열·기밀 경계 안에 포함해 온습도 환경을 실내에 가깝게 유지합니다."
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "side-by-side-comparison",
+      "text": "통기식 다락과 비통기식 다락의 핵심 차이"
+    },
+    {
+      "type": "table",
+      "caption": "통기식 다락과 비통기식 다락의 주요 특징 비교",
+      "headers": [
+        "비교 항목",
+        "통기식 다락(Vented)",
+        "비통기식 다락(Unvented / Conditioned)"
+      ],
+      "rows": [
+        [
+          "열·기밀 경계",
+          "천장면",
+          "지붕판 안쪽"
+        ],
+        [
+          "다락 온습도 환경",
+          "외기 기후에 가까움(여름 고온, 겨울 저온)",
+          "실내 조절 조건에 가까워 온도 변화가 완만함"
+        ],
+        [
+          "다락 내부의 공조 덕트",
+          "큰 온도 차에 노출되어 열손실과 결로 위험이 커질 수 있음",
+          "열 경계 안에 위치해 덕트 온도 부하가 크게 줄어듦"
+        ],
+        [
+          "수분 배출 전략",
+          "연속된 외기 급·배기 흐름으로 건조를 촉진",
+          "기밀성 단열층으로 지붕판 온도와 수증기 확산을 관리"
+        ],
+        [
+          "지붕 형태 적응성",
+          "급·배기 경로를 연속적으로 만들기 쉬운 단순 경사지붕에 적합",
+          "복잡한 지붕 형태에서 통기 경로 설계가 어려울 때 이점이 있을 수 있음"
+        ],
+        [
+          "주요 관리 사항",
+          "조명과 점검구를 포함해 천장 기밀을 확보하고 처마 흡기를 막지 않음",
+          "법규상 단열 비율과 방화 피복 요건을 지키고 지붕 누수가 눈에 잘 띄지 않을 수 있음을 고려"
+        ]
+      ]
+    },
+    {
+      "type": "source_note",
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "condensation-and-climate-rules",
+      "text": "왜 비통기식 다락은 수분 관리와 법규 조건이 더 중요할까?"
+    },
+    {
+      "type": "paragraph",
+      "text": "통기식 다락에서는 흡기와 배기 경로가 확보되면 여름철 열기를 자연 환기나 바람으로 내보낼 수 있습니다. 한랭 지역에서는 겨울에 실내에서 조금 새어 들어온 습기를 배출하고 지붕판을 차갑게 유지해 눈이 녹았다 다시 얼면서 생기는 아이스댐 위험을 낮출 수도 있습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "비통기식 다락에서는 외기가 지붕판 안쪽을 말리기 위해 들어오지 않습니다. 따라서 건축 물리 설계의 허용 오차가 더 작습니다. 따뜻하고 습한 실내 공기가 투습성 단열재를 통과해 겨울철 차가운 지붕판에 닿으면 판재 뒷면에 결로가 생길 수 있습니다. IRC와 같은 규정 체계는 기후 구역에 따라 지붕판의 결로면 쪽에 충분한 비율의 기밀·저투습 단열재를 두어 표면 온도를 실내 이슬점보다 높게 유지하도록 합니다. 필요한 비율과 방화 피복 조건은 규정 판본과 지역 채택 규정에 따라 달라집니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "어느 한 방식이 언제나 더 좋은 것은 아닙니다",
+      "text": "통기식 또는 비통기식 다락의 선택은 지역 기후와 습도, 다락에 공조 설비와 덕트를 둘 필요, 지붕 형상, 방수 유지관리, 예산, 현행 건축 규정에 따라 달라집니다. 설계와 시공이 적절하다면 두 방식 모두 안정적으로 기능할 수 있습니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "기존 다락 통기구를 평가 없이 막지 마세요",
+      "text": "여름 다락이 너무 덥거나 겨울에 춥다는 이유로 처마나 용마루 통기구를 직접 막고 싶을 수 있습니다. 하지만 지붕판 쪽에 규정에 맞는 기밀·단열·수증기 제어 구성을 설계하지 않은 채 통기구만 막으면 수분이 갇혀 지붕판 결로, 부식, 곰팡이로 이어질 수 있습니다. 지붕 안쪽에 스프레이 폼을 시공하는 경우에도 향후 누수 확인, 방화·착화 방지 피복, 지역 건축 규정을 사전에 확인해야 합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-a-duct-in-an-unconditioned-space-lose-heat",
+    "why-can-a-closed-attic-hatch-cause-heat-problems",
+    "why-can-an-upstairs-bedroom-be-hotter-at-night"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "whb-what-is-the-difference-between-a-vented-and-unvented-attic",
+  "locale": "ko",
+  "slug": "what-is-the-difference-between-a-vented-and-unvented-attic",
+  "translation_of": "whb-what-is-the-difference-between-a-vented-and-unvented-attic",
+  "topic_id": "heat-airflow",
+  "risk_level": "YELLOW"
+}
