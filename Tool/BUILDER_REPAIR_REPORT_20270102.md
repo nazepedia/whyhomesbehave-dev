@@ -67,3 +67,11 @@
 ## Delivery
 
 本修復應以獨立 Draft PR 合併前審查；在本機完整建置結果為零錯誤前，不標記為可合併。
+
+
+### 補充檢查（修復分支完整回讀）
+
+- 逐篇重新讀取 23 組繁中／日文／韓文文章，共 69 個 JSON，檢查 `answer_first` 非空、`content_id`／`translation_of`／`slug`／`topic_id`、`claim_ids`、`source_ids)、相關文章與主題、Claim source mapping 與 risk level，以及正文區塊簽章。23 組 JA／KO 對繁中基準均無差異。
+- 按每筆 `source_id` 核對 23 組的 `publisher`、`source_type`、`url`、`published_at`、`accessed_at`；均與 zh-TW 對應來源一致。
+- 對 23 篇韓文版本的 SEO、標題、摘要、直接回答、Claim 說明、來源支持／限制、正文文字、表格、清單及 callout 做殘留漢字掃描。發現兩篇韓文文章仍有繁體中文的 Claim／Source 說明，已補翻成韓文並再次掃描；未再發現殘留 CJK。
+- 最新補充修正提交：`5ee1692e69ac51db6de959b1bc3d31bcfa1230d69d850e6ed452439d91958467`（閣樓浴室／烘衣排風、地毯地下室文章的韓文證據欄位）及 `15e4ffe895e3114b9a7ad23667972dc4a5b3c2aaddb0ec1d89da2c7c003a1cfe`（水蒸氣移動與窗戶結露文章的韓文證據欄位）。
