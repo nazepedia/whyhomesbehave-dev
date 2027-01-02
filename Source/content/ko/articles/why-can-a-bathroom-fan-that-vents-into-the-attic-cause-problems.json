@@ -1,0 +1,213 @@
+{
+  "slug": "why-can-a-bathroom-fan-that-vents-into-the-attic-cause-problems",
+  "topic_id": "moisture",
+  "seo_title": "욕실 환풍기를 다락으로 배출하면 왜 습기 문제가 생길까?",
+  "meta_description": "욕실 배기를 다락으로 보내면 습한 공기가 차가운 지붕 부재에서 결로를 일으켜 단열재의 습윤, 곰팡이, 목재 열화 위험을 높일 수 있습니다. 원인과 점검 사항을 알아봅니다.",
+  "h1": "욕실 환풍기를 다락으로 배출하면 왜 문제가 생길까?",
+  "dek": "환풍기는 욕실의 습기를 빼내지만, 배출구가 다락에 있다면 수증기를 그저 다른, 더 쉽게 차가워지는 공간으로 옮기는 셈입니다.",
+  "answer_first": "욕실 환풍기는 습한 공기를 실외로 직접 배출해야 합니다. 덕트가 다락에서 끝나면 수증기가 차가운 지붕 밑판, 목재 부재 또는 단열재에 닿아 결로가 생길 수 있습니다. 습기가 장기간 반복되면 곰팡이와 자재 열화 위험이 높아집니다. 실제 영향은 기후, 다락 온도, 배기량, 구조 및 기밀 상태에 따라 달라집니다.",
+  "claim_ids": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "샤워를 하면 욕실 공기 중 수증기가 증가합니다. 욕실 환기의 목적 중 하나는 이 습기를 실외로 직접 배출하는 것입니다.",
+      "source_ids": [
+        "S01"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Remodeling Your Home and Indoor Air Quality」 자료는 이 주장과 관련된 원리와 실무 문제를 다루며 일반적인 설명의 근거가 됩니다. 자료에 실제로 수록된 내용의 범위 안에서만 뒷받침합니다.",
+      "limitations": "자료는 이 글에서 다루는 개별 주택을 현장 점검하거나 측정하지 않았습니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건을 바탕으로 판단해야 합니다."
+    },
+    {
+      "claim_id": "C02",
+      "text": "배기 덕트가 습한 공기를 다락으로 내보내면 수증기가 차가운 지붕 밑판, 지붕 트러스의 금속 연결부 또는 단열재 주변에서 응결해 자재가 젖거나 곰팡이와 부후가 생길 위험을 높일 수 있습니다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "risk_level": "YELLOW",
+      "supports": "「Getting Started: Seal and Insulate DIY Guide」와 「Building Enclosure: Building Science - Intro Moisture Flow」 자료는 이 주장과 관련된 원리와 실무 문제를 다루며 일반적인 설명의 근거가 됩니다. 자료에 실제로 수록된 내용의 범위 안에서만 뒷받침합니다.",
+      "limitations": "자료는 이 글에서 다루는 개별 주택을 현장 점검하거나 측정하지 않았습니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건을 바탕으로 판단해야 합니다."
+    },
+    {
+      "claim_id": "C03",
+      "text": "뚜렷한 결로가 발생하는지는 배기량, 작동 시간, 다락 온도, 지붕 구조, 환기 및 기밀 상태에 따라 달라집니다. 환풍기 작동 소리만으로 배기가 올바르게 이루어지는지 판단할 수는 없습니다.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "risk_level": "GREEN",
+      "supports": "「Remodeling Your Home and Indoor Air Quality」, 「Getting Started: Seal and Insulate DIY Guide」, 「Building Enclosure: Building Science - Intro Moisture Flow」 자료는 이 주장과 관련된 원리와 실무 문제를 다루며 일반적인 설명의 근거가 됩니다. 자료에 실제로 수록된 내용의 범위 안에서만 뒷받침합니다.",
+      "limitations": "자료는 이 글에서 다루는 개별 주택을 현장 점검하거나 측정하지 않았습니다. 실제 결과는 건물 구조, 자재, 기후, 설비 및 사용 조건을 바탕으로 판단해야 합니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Remodeling Your Home and Indoor Air Quality",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
+      "source_type": "Government technical resource",
+      "supports": "욕실 환기 시 습기를 다락이나 건물 내부 공간이 아니라 실외로 배출해야 한다는 점을 설명합니다. 욕실 환기는 습기와 곰팡이 위험을 낮추는 데 도움이 됩니다.",
+      "limitations": "이 자료는 실내 공기질과 리모델링 권고에 초점을 두며, 기후별로 특정 다락에서 발생하는 결로 가능성을 수치화하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S02",
+      "title": "Getting Started: Seal and Insulate DIY Guide",
+      "publisher": "ENERGY STAR",
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/getting-started",
+      "source_type": "Government technical resource",
+      "supports": "주방, 욕실 또는 건조기의 습한 공기를 다락으로 배출하는 것은 주의해야 할 습기 문제라고 설명합니다. 젖은 단열재와 곰팡이·부후가 생긴 목재 부재는 다락에 습기 문제가 있다는 징후일 수 있습니다.",
+      "limitations": "이 자료는 점검과 개선을 위한 안내서이며 다양한 지붕 구조에 대한 완전한 결로 계산을 제공하지 않습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    },
+    {
+      "source_id": "S03",
+      "title": "Building Enclosure: Building Science - Intro Moisture Flow",
+      "publisher": "U.S. Department of Energy, Building Science Education",
+      "url": "https://bsesc.energy.gov/energy-basics/building-enclosure-building-science-intro-moisture-flow",
+      "source_type": "Government technical resource",
+      "supports": "공기 흐름을 통해 습기가 건물 외피 내부로 이동할 수 있으며, 습한 공기가 차가운 표면과 만나면 결로가 생길 수 있다고 설명합니다. 기밀 시공과 수분 관리는 이를 제어하는 방법 중 하나입니다.",
+      "limitations": "원리를 설명하는 자료로, 개별 지붕의 층 구성을 대상으로 한 열·습기 분석을 대신할 수 없습니다.",
+      "accessed_at": "2027-01-01",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "paragraph",
+      "text": "욕실 환풍기가 샤워 후 습한 공기를 빨아낸다고 해서 그 공기를 지붕 아래 다락으로 배출해도 되는 것은 아닙니다. 덕트가 다락 안에서 끝나면 원래 많은 실내 수증기를 받아서는 안 되는 공간으로 습기를 보내게 됩니다. 결로가 생기기 쉬운 조건에서는 지붕 부재와 단열재가 오랫동안 젖어 있을 수 있습니다.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "이 단락에서 확인할 수 있는 정보는 열거한 자료에 근거합니다. 실제 결과는 건물 구조, 기후 및 설비 조건에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moist-air-in-attic",
+      "text": "습한 공기는 왜 다락에서 문제를 일으킬까?"
+    },
+    {
+      "type": "paragraph",
+      "text": "샤워를 하면 수증기가 실내 공기에 더해집니다. 배기 덕트가 이 공기를 차가운 다락으로 보내면 습한 공기가 온도가 낮은 지붕 밑판, 금속 고정 부품 또는 목재 부재와 접촉합니다. 표면 온도가 공기의 이슬점보다 낮으면 물방울이 맺힐 수 있습니다. 습윤이 반복되거나 오래 지속되면 목재, 종이 표면 자재, 먼지가 쌓이는 곳에서 곰팡이나 열화가 발생할 가능성이 커집니다.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "미국 환경보호청(EPA)은 욕실 배기를 실외로 직접 연결할 것을 권고합니다. ENERGY STAR는 습기를 다락으로 배출하는 것을 점검해야 할 문제로 제시합니다. 결로 자체는 표면 온도와 공기의 이슬점에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-only-the-duct-outlet",
+      "text": "문제는 덕트의 배출구에만 있는 것이 아니다"
+    },
+    {
+      "type": "paragraph",
+      "text": "덕트가 지붕 환기구 근처에 연결되어 있거나 출구 주변에서 공기 흐름이 느껴지더라도 배기가 확실하게 실외로 나간다는 뜻은 아닙니다. 다락 환기는 지붕 공간의 열과 습기를 관리하기 위한 것이며 욕실 배기 덕트를 대신할 수 없습니다. 덕트 연결부가 느슨하거나 손상되었거나 단열이 부족하거나 지나치게 길면 다락 안으로 수증기가 새거나 덕트 바깥 표면에 결로가 생길 수 있습니다.",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "이 단락에서 확인할 수 있는 정보는 열거한 자료에 근거합니다. 실제 결과는 건물 구조, 기후 및 설비 조건에 따라 달라집니다."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-to-check",
+      "text": "점검할 때 무엇을 확인해야 할까?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "배기 덕트가 실외 전용 배기 후드까지 연속적으로 연결되어 있는지 확인합니다. 다락, 처마 안쪽 또는 다른 밀폐 공간에서 끝나는지 확인하세요.",
+        "덕트 연결부가 고정되어 있는지, 균열이나 분리가 없는지, 차가운 공간을 지나는 구간이 설계에 맞게 적절히 단열되어 있는지 점검합니다.",
+        "단열재의 습기, 지붕 밑판의 물자국, 곰팡이 냄새 또는 목재 변색에 주의합니다. 이런 징후가 있으면 수분 발생 원인을 더 조사해야 합니다.",
+        "다락에 안전하게 들어가기 어렵거나 부후, 광범위한 곰팡이 또는 전기 설비 주변의 습윤이 나타나면 자격을 갖춘 전문가에게 평가를 의뢰하세요."
+      ],
+      "claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "style": "unordered"
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "text": "덕트 연결부가 단단히 고정되어 있는지, 균열이나 분리된 곳이 없는지, 차가운 공간을 지나는 구간이 설계에 따라 적절히 단열되어 있는지 점검합니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "text": "단열재가 젖었는지, 지붕 밑판에 물자국이 있는지, 곰팡이 냄새가 나는지, 목재 색이 변했는지 살펴봅니다. 이런 현상은 수분 발생 원인을 더 조사해야 한다는 신호일 수 있습니다.",
+      "title": "다락을 배기구로 사용하지 마세요",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "type": "source_note",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S01"
+      ],
+      "text": "다락에 안전하게 들어가기 어렵거나 부후, 광범위한 곰팡이, 전기 설비 주변의 습윤이 발견되면 자격을 갖춘 전문가에게 평가를 의뢰해야 합니다."
+    }
+  ],
+  "related_articles": [
+    "how-does-a-clothes-dryer-vent-affect-indoor-air",
+    "what-is-the-role-of-soffit-vents-in-attic-ventilation"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "robots": "inherit",
+  "content_id": "WHB-ZHTW-009-001",
+  "translation_of": "WHB-ZHTW-009-001",
+  "locale": "ko"
+}
