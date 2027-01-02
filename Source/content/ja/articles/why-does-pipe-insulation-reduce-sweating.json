@@ -1,0 +1,191 @@
+{
+  "robots": "inherit",
+  "seo_title": "配管の保温で「汗」が減る理由｜住宅現象研究室",
+  "meta_description": "EPAは冷水管に保温材を付けるよう勧めています。保温は室内を乾燥させるのではなく、室内空気が露点以下の表面に触れるのを防ぎます。",
+  "h1": "配管の保温で、なぜ結露を減らせるのか？",
+  "dek": "配管に水滴が付くのは、管が冷たいからです。保温しても部屋が乾燥するわけではありません。室内の空気が冷たい金属面に触れないようにします。",
+  "answer_first": "米国EPAは、冷水管に保温材を付けることを結露防止に役立つ方法として挙げています。配管の「汗」は結露です。室内の空気が管の表面で露点まで冷やされるためで、露点は気象庁が説明する温度です。保温材は室内空気が触れる面を、より暖かい外側の表面に変えます。",
+  "claim_ids": [
+    "PIP-01",
+    "PIP-02",
+    "PIP-03"
+  ],
+  "source_ids": [
+    "EPA-MOLD",
+    "NWS-DEWPOINT"
+  ],
+  "claims": [
+    {
+      "claim_id": "PIP-01",
+      "text": "米国EPAは、結露を防ぐ助けとして冷水管に保温材を付けることを勧めています。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "一般向けガイドにそのように記載されています。",
+      "limitations": "R値は示されていません。"
+    },
+    {
+      "claim_id": "PIP-02",
+      "text": "空気が接する表面を露点より高く保てば、配管の結露は止まります。",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ],
+      "supports": "露点以下の温度で液体が生じるという定義に基づきます。",
+      "limitations": "実際にその表面温度を変えられる場合に限り、保温材が役立ちます。"
+    },
+    {
+      "claim_id": "PIP-03",
+      "text": "配管を保温しても、部屋の湿度自体は下がりません。",
+      "risk_level": "YELLOW",
+      "source_ids": [
+        "EPA-MOLD"
+      ],
+      "supports": "EPAは湿度を下げることと配管の保温を別々の対策として列挙しています。",
+      "limitations": "部屋の空気が乾燥すれば、保温していない配管でも結露が止まることがあります。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "EPA-MOLD",
+      "title": "A Brief Guide to Mold, Moisture and Your Home",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "Government indoor-air guidance",
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "published_at": "",
+      "accessed_at": "2027-01-02",
+      "supports": "室内相対湿度を60%未満、理想的には30～50%に保つこと、濡れた場所を24～48時間以内に乾かすこと、窓・壁・配管の結露を拭き取り水分源を減らすこと、シャワー時に浴室ファンや窓を使うこと、調理時に換気すること、乾燥機を可能な限り屋外へ排気すること、必要に応じて冷房や除湿機を使うことを勧めています。また、冷水管の保温が結露の低減に役立ち、可能であれば空気循環を増やすことも説明しています。",
+      "limitations": "一般向けの説明であり、住宅検査の代わりにはなりません。汚れが漏水によるものかどうかの判定や、医療上の助言は行っていません。"
+    },
+    {
+      "source_id": "NWS-DEWPOINT",
+      "title": "Dew Point vs Humidity",
+      "publisher": "U.S. National Weather Service",
+      "source_type": "Meteorological explainer",
+      "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+      "published_at": "",
+      "accessed_at": "2026-12-30",
+      "supports": "米国気象局は露点を、気圧一定のもとで空気を相対湿度100%まで冷却したときの温度と定義しています。露点が高いほど空気中の水蒸気が多くなります。ページの例は、気温30・露点30で相対湿度100%、気温80・露点60で相対湿度50%です。後者のほうが露点が高いため、より蒸し暑く感じます。",
+      "limitations": "このページは屋外の体感を扱っています。定義は室内空気にも当てはまりますが、住宅検査のガイドではなく、例の数値も室内の目標値ではありません。"
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sweat",
+      "text": "配管の「汗」は結露"
+    },
+    {
+      "type": "paragraph",
+      "text": "冷たい水が管の表面を、湿った室内空気の露点より低くします。水蒸気は金属の上で液体になり、滴り落ちます。この説明に当てはまるなら、管の内部から水が漏れているとは限りません。気象局の露点の定義が、この仕組みを説明します。"
+    },
+    {
+      "type": "source_note",
+      "text": "冷たい管で起こる露点現象は、通常の結露です。",
+      "source_ids": [
+        "NWS-DEWPOINT"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "wrap",
+      "text": "保温材が変えるもの"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPAの指示は冷水管を覆うことです。保温材の外側は、裸の金属より暖かく保たれます。冷たさが室内空気へ伝わりにくくなるためです。外側の表面が露点より高ければ、空気中の水分はそこで液体になりません。隙間、端部の露出、濡れてしまった保温材があると、この考え方は成り立ちにくくなります。"
+    },
+    {
+      "type": "source_note",
+      "text": "EPAは配管の保温を結露防止の方法として挙げています。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "not-dehu",
+      "text": "除湿機ではない"
+    },
+    {
+      "type": "paragraph",
+      "text": "部屋の水蒸気量はそのままです。複数の表面が濡れている場合、EPAの湿度目安（60%未満、理想は30～50%）も引き続き関係します。保温は局所的な対策です。結露する配管が多い地下室では、空気の露点も考える必要があります。"
+    },
+    {
+      "type": "source_note",
+      "text": "湿度管理と保温は別々の対策です。",
+      "source_ids": [
+        "EPA-MOLD"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "install",
+      "text": "重要なのはブランドより、表面を連続して覆うこと"
+    },
+    {
+      "type": "paragraph",
+      "text": "この記事は厚さや製品を指定しません。冷たい表面を室内空気が直接触れないように覆うことが要点です。ゆるく巻いて裸の銅管が見えていれば、その露出部分には水滴が付き続けます。"
+    },
+    {
+      "type": "table",
+      "caption": "裸の配管と保温された配管。",
+      "headers": [
+        "状態",
+        "空気が触れる表面",
+        "結果"
+      ],
+      "rows": [
+        [
+          "裸の冷たい管",
+          "露点より低い金属面",
+          "結露する"
+        ],
+        [
+          "連続した保温材",
+          "より暖かい外側の表面",
+          "外側が十分に暖かければ結露は減る、または起きない"
+        ],
+        [
+          "裂け目や未被覆の端部",
+          "金属面が露出している",
+          "露出部分に水滴が付く"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "手が届く範囲の冷水管を、曲がり部分も含めて覆います。",
+        "圧力がかかった状態で漏れている管を保温で隠さないでください。それは結露とは別の問題です。",
+        "外側の表面がまだ濡れるなら、室内湿度を下げます。",
+        "水を吸って濡れた保温材は交換を検討します。"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "温水管は別の状況です",
+      "text": "この記事が扱うのは露点より低い冷たい表面です。温水管は、この理由では結露しません。"
+    }
+  ],
+  "related_articles": [
+    "why-do-cold-water-pipes-sweat",
+    "why-do-cold-surfaces-collect-water-first",
+    "what-is-the-difference-between-humidity-and-dew-point"
+  ],
+  "related_topic_ids": [
+    "condensation"
+  ],
+  "content_id": "PIPE-INSULATION-SWEAT",
+  "locale": "ja",
+  "slug": "why-does-pipe-insulation-reduce-sweating",
+  "translation_of": "PIPE-INSULATION-SWEAT",
+  "topic_id": "condensation"
+}
