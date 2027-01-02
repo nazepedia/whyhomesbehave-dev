@@ -1,0 +1,295 @@
+{
+  "robots": "inherit",
+  "seo_title": "窓からの日射熱は室温にどう影響する？SHGCと日よけの解説｜住宅現象研究室",
+  "meta_description": "太陽の短波放射が窓を通って室内の熱に変わる二つの経路を説明します。SHGCとU値、窓の方位、太陽高度、内外の日よけの違いも比較します。",
+  "h1": "窓からの日射熱は室温にどう影響するのか？",
+  "dek": "日光はガラスを通るだけでなく、床や家具を暖めて熱に変わります。室温への影響は窓の向き、SHGC、日よけ、換気、室内の蓄熱量によって異なります。",
+  "answer_first": "窓から入る日射熱は主に二つの経路で室内に影響します。短波の太陽放射の多くはガラスを通過して床、壁、家具に吸収され、熱に変わります。別の一部はガラス自体に吸収され、暖まったガラスから対流と長波放射で室内外へ熱が放出されます。普通のガラスは室内物体が出す長波赤外線を通しにくく、窓を閉めていると熱が蓄積しやすくなります。影響の大きさはSHGC、方位、日射角度、内外の日よけ、換気や空調によって変わります。",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "太陽の短波放射は窓ガラスを通って室内に入り、床、壁、家具に吸収されます。吸収されたエネルギーは熱に変わり、日射取得の一部となります。",
+      "supports": "LBNLとASHRAEの資料は、ガラスを通る日射と室内面への吸収を説明しています。",
+      "limitations": "個別住宅の室温上昇を測定した資料ではありません。"
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "太陽エネルギーの一部はガラスに吸収されてガラスを暖め、その後、室内外への対流と長波熱放射によって熱を移動させます。",
+      "supports": "LBNLとASHRAEの資料は、ガラスの光学的な吸収・透過と熱収支を扱っています。",
+      "limitations": "熱の分配はガラス構成や周囲の条件によって異なります。"
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "SHGCは窓から室内に入る太陽熱の割合を示し、U値は温度差による窓全体の熱移動を示します。両者は異なる性能指標であり、相互に置き換えられません。",
+      "supports": "NFRCとDOEはSHGCとU-factorを別々の性能指標として扱っています。",
+      "limitations": "標準化された製品評価は、住宅の方位、日よけ、天候や室内の蓄熱を再現するものではありません。"
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ],
+      "text": "窓の方位、太陽高度、日よけの位置は、直射日光が室内に入る時間と強さを変えます。外付け日よけは、日射がガラスを通過する前に一部を遮ります。",
+      "supports": "DOEのパッシブソーラー設計資料とASHRAEの資料は、太陽角度や日よけと日射取得の関係を説明しています。",
+      "limitations": "実際の遮蔽は周辺建物、樹木、窓形状や季節によって変わります。"
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "日射取得の設計は気候と季節に合わせる必要があります。寒い季節には窓からの日射と熱質量を利用できる一方、暑い時期には過熱を抑える日よけが必要となる場合があります。",
+      "supports": "LBNLとDOEの資料は、窓の日射取得とパッシブソーラー設計の季節的な使い分けを説明しています。",
+      "limitations": "一般原則であり、特定住宅の年間エネルギー性能を計算したものではありません。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "WINDOW and THERM Software Tools for Window Thermal and Solar Performance",
+      "organization": "勞倫斯柏克萊國家實驗室（Lawrence Berkeley National Laboratory, LBNL）",
+      "url": "https://windows.lbl.gov/software-tools",
+      "source_type": "national_lab",
+      "supports": "窓の光・熱の物理、Low-Eコーティングが短波・長波放射を調整する仕組み、内付けと外付けの日よけの違いを支えます。",
+      "limitations": "典型的なガラスシステムや試験条件を扱う資料であり、実際の室温上昇は室内の蓄熱、部屋の大きさ、換気にも左右されます。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-03",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL)"
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "Residential Product Certification",
+      "organization": "美國國家門窗評級委員會（National Fenestration Rating Council, NFRC）",
+      "url": "https://nfrc.org/residential/",
+      "source_type": "rating_organization",
+      "supports": "SHGCが窓から室内に入る太陽熱の割合を示し、U-factorなどとは別の指標として評価されることを説明しています。",
+      "limitations": "製品の標準評価であり、住宅の方位、日よけ、気象、室内の熱質量や時間ごとの温度をシミュレーションしたものではありません。",
+      "claim_ids": [
+        "CLM-03"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "National Fenestration Rating Council (NFRC)"
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Guide to Passive Solar Home Design",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf",
+      "source_type": "government",
+      "supports": "日射が室内に入り、表面に吸収され、熱質量に蓄えられる過程と、日よけや熱の分配に関する設計原則を説明しています。",
+      "limitations": "パッシブソーラー設計の一般原則であり、特定住宅の方位、ガラス仕様、気候についての個別計算ではありません。",
+      "claim_ids": [
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
+      "organization": "美國冷凍空調工程師學會（ASHRAE）",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
+      "source_type": "professional_association",
+      "supports": "窓の日射取得、ガラスの光学的な透過・吸収と長波熱収支、太陽高度が立面の日射強度に与える影響の計算原理を支えます。",
+      "limitations": "工学的な計算モデルを示す資料です。周辺建物の反射、樹木の季節変化、窓枠の影などは実際の取得熱を変えます。",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-04"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-paths-of-solar-gain",
+      "text": "日光は室内に入った後、どうして「逃げにくい熱」になるのか？"
+    },
+    {
+      "type": "paragraph",
+      "text": "外気温がそれほど高くなくても、午後の日差しが閉め切った部屋に差し込むと、室内が暖かくなることがあります。太陽の短波放射が窓に届くと、主に二つの経路で室内の日射取得につながります。"
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "直接透過：可視光や近赤外線を含む短波の太陽エネルギーの一部がガラスを通り、床、カーペット、ソファ、壁に吸収されて熱に変わります。暖まった物体は周囲の空気も暖めます。",
+        "吸収後の放熱：別の一部はガラスや窓枠に吸収され、温度を上げます。その後、対流と長波赤外線放射によって室内外へ熱を放出します。"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "室内の家具や床が暖まると、より長波長の赤外線を放射します。普通のガラスはこの長波放射を通しにくいため、熱はそのまま屋外へ戻りにくくなります。窓を閉めていると室内外の空気交換も限られ、熱が徐々に蓄積します。日射で暖まったガラスや床の近くにいる人は、冷房中でも放射熱によって顔や足元に熱さを感じることがあります。"
+    },
+    {
+      "type": "source_note",
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "shgc-vs-u-factor",
+      "text": "二つの重要な指標を理解する：SHGCとU値は別のもの"
+    },
+    {
+      "type": "paragraph",
+      "text": "窓の熱性能を評価するとき、混同されやすいのが太陽熱取得率（SHGC）とU値（U-factor）です。両者は異なる熱移動を表すため、気候や建物の方位と合わせて判断する必要があります。"
+    },
+    {
+      "type": "table",
+      "caption": "窓の主要な熱性能指標と日よけ方法の比較",
+      "headers": [
+        "指標・方法",
+        "主に表す仕組み",
+        "数値・方法の意味",
+        "使用時の条件"
+      ],
+      "rows": [
+        [
+          "SHGC（太陽熱取得率）",
+          "短波日射が室内の総日射取得に変わる割合",
+          "0～1。低いほど日射熱の流入を抑える。",
+          "暑く日射の強い面では低めが選ばれやすい。寒冷地の冬の日射利用では高めが有利な場合もある。"
+        ],
+        [
+          "U値（U-factor）",
+          "温度差による日射以外の熱移動のしやすさ",
+          "低いほど窓全体の断熱性能が高い。",
+          "冬夏の温度差が大きい場合に重要だが、強い日射への対策を単独では表さない。"
+        ],
+        [
+          "外付け日よけ（庇、外付けブラインド、植栽）",
+          "ガラスに到達する前に日射を遮る。",
+          "吸収・反射した熱の多くを屋外に残す。",
+          "効果が高いことが多いが、風圧、構造、眺望、維持管理を考慮する。"
+        ],
+        [
+          "内付け日よけ（カーテン、室内ブラインド）",
+          "光の一部を反射し、直射を和らげる。",
+          "日射の一部はガラスを通過した後であり、窓とカーテンの間に熱が残る。",
+          "明るい裏地は反射に役立つが、間の熱気を排出できなければ室温にも影響する。"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Low-Eガラスは、薄いコーティングで波長ごとの特性を調整します。可視光をなるべく取り入れながら、仕様によって近赤外の日射を反射してSHGCを下げたり、長波熱放射の交換を減らしてU値を改善したりします。"
+    },
+    {
+      "type": "source_note",
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "orientation-and-sun-angle",
+      "text": "方位と太陽高度：東西向きの窓が暑くなりやすい理由"
+    },
+    {
+      "type": "paragraph",
+      "text": "同じ窓でも、設置する方角によって日射の受け方は大きく変わります。北半球の中低緯度では、夏の正午は太陽高度が高く、南向きの窓は適切な深さの庇やバルコニーで直射を遮りやすくなります。一方、朝の東向きと午後の西向きの窓には、太陽高度の低い日射が差し込みます。水平の庇だけでは遮りにくく、垂直ルーバー、調整式の外付けブラインド、植栽などが必要になる場合があります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "特に西向きの部屋では、午後の日射が強まる時間帯に屋外気温も高くなりがちです。壁の蓄熱、高い外気温、低い角度からの強い日射が重なり、夕方まで室内が暑くなりやすくなります。"
+    },
+    {
+      "type": "source_note",
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "日射取得は必ずしも悪くない。季節と気候が鍵",
+      "text": "冬が寒く日射が貴重な地域や高地では、冬の低い角度の太陽光を南向きの窓（南半球では北向き）から取り込み、熱容量の大きい床に蓄えることで、パッシブソーラー暖房に役立つ場合があります。一方、年間を通じて高温多湿の地域では、余分な日射を遮ることが主な課題になりやすいです。"
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "断熱フィルムや外付け日よけを追加する際の注意",
+      "text": "既存窓にフィルムを貼ったり、SHGCの低いガラスへ交換したりする場合は、既存のコーティングやガラス材との適合性を事前に確認してください。熱応力による破損やメーカー保証への影響が生じる可能性があります。避難経路、自然採光、換気機能、建物外観や耐風規則も考慮が必要です。"
+    },
+    {
+      "type": "source_note",
+      "text": "この段落は、関連資料に基づく一般的な建築物理の説明です。個別住宅への適用には構造、気候、材料、施工状態の確認が必要です。",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-an-upstairs-bedroom-be-hotter-at-night",
+    "why-can-a-house-with-good-insulation-still-feel-cold",
+    "how-does-a-ceiling-fan-change-perceived-temperature"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "whb-how-does-solar-gain-through-windows-affect-room-temperature",
+  "locale": "ja",
+  "slug": "how-does-solar-gain-through-windows-affect-room-temperature",
+  "translation_of": "whb-how-does-solar-gain-through-windows-affect-room-temperature",
+  "topic_id": "heat-airflow",
+  "risk_level": "GREEN"
+}

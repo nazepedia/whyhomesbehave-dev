@@ -1,0 +1,295 @@
+{
+  "robots": "inherit",
+  "seo_title": "창문을 통한 일사열이 실내 온도에 미치는 영향 | SHGC와 차양 안내",
+  "meta_description": "태양의 단파 복사가 창문을 통과해 실내 열로 바뀌는 두 경로를 설명합니다. SHGC와 U값, 창 방향, 태양 고도, 실내외 차양의 차이도 비교합니다.",
+  "h1": "창문을 통한 일사열은 실내 온도에 어떤 영향을 줄까?",
+  "dek": "햇빛은 유리를 통과할 뿐 아니라 바닥과 가구를 데워 열로 바뀝니다. 실내 온도에 미치는 영향은 창 방향, SHGC, 차양, 환기, 실내 열용량에 따라 달라집니다.",
+  "answer_first": "창문을 통해 들어오는 일사열은 주로 두 경로로 실내에 영향을 줍니다. 단파 태양 복사의 상당 부분은 유리를 통과해 바닥, 벽, 가구에 흡수된 뒤 열로 바뀝니다. 일부 에너지는 유리 자체에 흡수되어 유리를 데운 다음 대류와 장파 복사로 실내외에 열을 방출합니다. 일반 유리는 실내 물체가 방출하는 장파 적외선을 잘 통과시키지 못하고 창문을 닫으면 열이 축적되기 쉽습니다. 영향의 크기는 SHGC, 창 방향, 일사각, 실내외 차양, 환기와 냉방 조건에 따라 달라집니다.",
+  "claim_ids": [
+    "CLM-01",
+    "CLM-02",
+    "CLM-03",
+    "CLM-04",
+    "CLM-05"
+  ],
+  "source_ids": [
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "SRC-04"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "태양의 단파 복사는 창유리를 통과해 실내로 들어오고 바닥, 벽, 가구에 흡수됩니다. 흡수된 에너지는 열로 바뀌어 일사 취득의 일부가 됩니다.",
+      "supports": "LBNL의 창호·채광 자료와 ASHRAE 열전달 자료는 유리를 통과한 일사와 실내 표면 흡수를 설명합니다.",
+      "limitations": "개별 주택의 실내 온도 상승을 측정한 자료는 아닙니다."
+    },
+    {
+      "claim_id": "CLM-02",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ],
+      "text": "태양 에너지의 일부는 유리에 흡수되어 유리를 데우고, 이후 대류와 장파 열복사를 통해 실내외로 전달됩니다.",
+      "supports": "LBNL과 ASHRAE 자료는 유리의 광학적 흡수·투과와 열수지를 다룹니다.",
+      "limitations": "열의 분배는 유리 구성과 주변 조건에 따라 달라집니다."
+    },
+    {
+      "claim_id": "CLM-03",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03"
+      ],
+      "text": "SHGC는 창문을 통해 실내로 들어오는 태양열의 비율을 나타내고, U값은 온도 차이에 따른 창 전체의 열 이동을 나타냅니다. 서로 다른 성능 지표이므로 대체할 수 없습니다.",
+      "supports": "NFRC 평가 자료와 DOE 창호 자료는 SHGC와 U-factor를 별도의 성능 지표로 다룹니다.",
+      "limitations": "표준화된 제품 평가는 주택 방향, 차양, 날씨, 실내 열용량을 재현하지 않습니다."
+    },
+    {
+      "claim_id": "CLM-04",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ],
+      "text": "창 방향, 태양 고도, 차양 위치는 직사광이 실내로 들어오는 시간과 강도를 바꿉니다. 외부 차양은 햇빛이 유리를 통과하기 전에 일부를 차단합니다.",
+      "supports": "DOE의 패시브 솔라 설계 자료와 ASHRAE 열전달 자료는 태양 각도, 차양과 일사 취득의 관계를 설명합니다.",
+      "limitations": "실제 차폐 효과는 주변 건물, 나무, 창 형상, 계절에 따라 달라집니다."
+    },
+    {
+      "claim_id": "CLM-05",
+      "risk_level": "GREEN",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ],
+      "text": "일사 취득 전략은 기후와 계절에 맞춰야 합니다. 추운 계절에는 창문 일사와 열용량을 활용할 수 있지만 더운 시기에는 과열을 막기 위한 차양이 필요할 수 있습니다.",
+      "supports": "LBNL과 DOE 자료는 창문 일사 취득과 패시브 솔라 설계의 계절별 활용을 설명합니다.",
+      "limitations": "일반 원칙이며 특정 주택의 연간 에너지 성능을 계산한 것은 아닙니다."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "WINDOW and THERM Software Tools for Window Thermal and Solar Performance",
+      "organization": "勞倫斯柏克萊國家實驗室（Lawrence Berkeley National Laboratory, LBNL）",
+      "url": "https://windows.lbl.gov/software-tools",
+      "source_type": "national_lab",
+      "supports": "창문의 광학·열 물리, Low-E 코팅이 단파·장파 복사를 조절하는 원리, 실내외 차양의 차이를 뒷받침합니다.",
+      "limitations": "일반적인 유리 시스템과 시험 조건을 다루며 실제 실내 온도 상승은 실내 열용량, 공간 크기, 환기에도 영향을 받습니다.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-03",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL)"
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "Residential Product Certification",
+      "organization": "美國國家門窗評級委員會（National Fenestration Rating Council, NFRC）",
+      "url": "https://nfrc.org/residential/",
+      "source_type": "rating_organization",
+      "supports": "SHGC가 창문을 통해 실내로 들어오는 태양열의 비율을 뜻하며 U-factor 등과 별도로 평가된다고 설명합니다.",
+      "limitations": "제품 표준 평가이며 주택 방향, 차양, 기상, 실내 열용량이나 시간별 온도를 모의하지 않습니다.",
+      "claim_ids": [
+        "CLM-03"
+      ],
+      "accessed_at": "2027-01-01",
+      "published_at": "",
+      "publisher": "National Fenestration Rating Council (NFRC)"
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Guide to Passive Solar Home Design",
+      "organization": "美國能源部（U.S. Department of Energy, DOE）",
+      "url": "https://www.energy.gov/sites/prod/files/guide_to_passive_solar_home_design.pdf",
+      "source_type": "government",
+      "supports": "일사 에너지가 실내로 들어와 표면에 흡수되고 열용량에 저장되는 과정, 차양과 열 분배의 설계 원칙을 설명합니다.",
+      "limitations": "패시브 솔라 설계의 일반 원칙이며 특정 주택의 방향, 유리 사양, 기후에 대한 개별 계산은 아닙니다.",
+      "claim_ids": [
+        "CLM-03",
+        "CLM-04",
+        "CLM-05"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "published_at": ""
+    },
+    {
+      "source_id": "SRC-04",
+      "title": "ASHRAE Handbook — Fundamentals, Chapter 4: Heat Transfer",
+      "organization": "美國冷凍空調工程師學會（ASHRAE）",
+      "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch04/F25_Ch04_si.aspx",
+      "source_type": "professional_association",
+      "supports": "창문 일사 취득, 유리의 광학적 투과·흡수와 장파 열수지, 태양 고도가 입면 일사 강도에 주는 영향의 계산 원리를 뒷받침합니다.",
+      "limitations": "공학 계산 모델을 제공하는 자료입니다. 주변 건물 반사, 나무의 계절 변화, 창틀 그림자 등은 실제 일사 취득량을 바꿉니다.",
+      "claim_ids": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-04"
+      ],
+      "accessed_at": "2027-01-01",
+      "publisher": "ASHRAE",
+      "published_at": ""
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "two-paths-of-solar-gain",
+      "text": "햇빛은 실내에 들어온 뒤 어떻게 빠져나가기 어려운 열이 될까?"
+    },
+    {
+      "type": "paragraph",
+      "text": "외기 온도가 아주 높지 않아도 오후 햇빛이 닫힌 방으로 들어오면 실내가 따뜻해질 수 있습니다. 태양의 단파 복사가 창에 도달하면 주로 두 경로로 실내 일사 취득이 발생합니다."
+    },
+    {
+      "type": "list",
+      "style": "unordered",
+      "items": [
+        "직접 투과: 가시광과 근적외선을 포함한 단파 태양 에너지 일부가 유리를 통과해 바닥, 카펫, 소파, 벽에 흡수되어 열로 바뀝니다. 데워진 물체는 주변 공기도 데웁니다.",
+        "흡수 후 방출: 다른 일부는 유리나 창틀에 흡수되어 온도를 높입니다. 이후 대류와 장파 적외선 복사로 실내외에 열을 방출합니다."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "실내 가구와 바닥이 데워지면 더 긴 파장의 적외선을 방출합니다. 일반 유리는 이런 장파 복사를 잘 통과시키지 못해 열이 곧바로 실외로 되돌아가기 어렵습니다. 창문을 닫으면 실내외 공기 교환도 제한되어 열이 점차 쌓입니다. 일사로 데워진 유리나 바닥 가까이에 있는 사람은 냉방 중에도 복사열 때문에 얼굴이나 발이 뜨겁다고 느낄 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "shgc-vs-u-factor",
+      "text": "두 가지 핵심 지표: SHGC와 U값은 서로 다르다"
+    },
+    {
+      "type": "paragraph",
+      "text": "창문의 열 성능을 평가할 때 혼동하기 쉬운 지표는 태양열 취득계수(SHGC)와 U값(U-factor)입니다. 두 지표는 서로 다른 열 이동을 나타내므로 기후와 건물 방향을 함께 고려해야 합니다."
+    },
+    {
+      "type": "table",
+      "caption": "창문의 주요 열 성능 지표와 차양 전략 비교",
+      "headers": [
+        "지표·방법",
+        "주로 나타내는 메커니즘",
+        "수치·방법의 의미",
+        "사용 시 고려 조건"
+      ],
+      "rows": [
+        [
+          "SHGC(태양열 취득계수)",
+          "단파 일사가 실내 총 태양열 취득으로 바뀌는 비율",
+          "0~1. 낮을수록 일사열 유입을 더 많이 억제한다.",
+          "덥고 일사가 강한 면에는 낮은 값이 선호되지만, 추운 지역의 겨울 일사 활용에는 높은 값이 유리할 수 있다."
+        ],
+        [
+          "U값(U-factor)",
+          "온도 차이에 따른 비일사 열 이동의 용이성",
+          "낮을수록 창 전체의 단열 성능이 높다.",
+          "겨울과 여름의 실내외 온도 차이가 클 때 중요하지만 강한 일사 차단을 단독으로 나타내지는 않는다."
+        ],
+        [
+          "외부 차양(처마, 외부 블라인드, 식재)",
+          "유리에 도달하기 전에 일사를 차단한다.",
+          "흡수·반사된 열의 상당 부분을 실외에 남긴다.",
+          "효과가 큰 경우가 많지만 풍압, 구조, 조망, 유지관리를 고려해야 한다."
+        ],
+        [
+          "내부 차양(커튼, 실내 블라인드)",
+          "빛 일부를 반사하고 직사광을 완화한다.",
+          "일부 복사는 이미 유리를 통과했기 때문에 창과 커튼 사이에 열이 남는다.",
+          "밝은 뒷면은 반사에 유리하지만 사이의 더운 공기를 배출하지 못하면 실내 온도에도 영향을 준다."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Low-E 유리는 얇은 코팅으로 파장별 특성을 조절합니다. 가시광은 최대한 통과시키면서 사양에 따라 근적외선 일사를 반사해 SHGC를 낮추거나 장파 열복사 교환을 줄여 U값을 개선할 수 있습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "orientation-and-sun-angle",
+      "text": "창 방향과 태양 고도: 동·서향 창이 더 쉽게 더워지는 이유"
+    },
+    {
+      "type": "paragraph",
+      "text": "같은 창문이라도 설치 방향에 따라 일사를 받는 방식이 크게 달라집니다. 북반구 중저위도에서는 여름 정오의 태양 고도가 높아 적절한 깊이의 처마나 발코니가 남향 창의 직사광을 가리기 쉽습니다. 반면 아침 동향과 오후 서향 창에는 태양 고도가 낮은 햇빛이 비스듬히 들어옵니다. 수평 처마만으로는 막기 어려워 수직 차양판, 조절식 외부 블라인드, 식재가 필요할 수 있습니다."
+    },
+    {
+      "type": "paragraph",
+      "text": "특히 서향 방은 오후 햇빛이 강해지는 시간에 외기 온도도 높은 경우가 많습니다. 벽의 축열, 높은 외기 온도, 낮은 각도의 강한 일사가 겹치면 저녁까지 실내가 더워지기 쉽습니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "source_ids": [
+        "SRC-03",
+        "SRC-04"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "일사 취득이 항상 나쁜 것은 아니다. 계절과 기후가 핵심이다",
+      "text": "겨울이 춥고 햇빛이 귀한 지역이나 고지대에서는 겨울의 낮은 각도 햇빛을 남향 창(남반구에서는 북향 창)으로 들여 열용량이 큰 바닥에 저장하면 패시브 솔라 난방에 도움이 될 수 있습니다. 반면 연중 덥고 습한 지역에서는 과도한 일사를 차단하는 것이 주요 과제가 되기 쉽습니다."
+    },
+    {
+      "type": "callout",
+      "tone": "caution",
+      "title": "단열 필름이나 외부 차양을 추가할 때의 주의사항",
+      "text": "기존 창에 필름을 붙이거나 SHGC가 낮은 유리로 교체하려면 기존 코팅과 유리 재질의 호환성을 먼저 확인해야 합니다. 열응력 파손이나 제조사 보증에 영향을 줄 수 있습니다. 비상 대피, 자연 채광, 환기 기능, 건물 외관, 내풍 규정도 함께 고려해야 합니다."
+    },
+    {
+      "type": "source_note",
+      "text": "이 단락은 관련 자료에 근거한 일반적인 건축 물리 설명입니다. 개별 주택에 적용하려면 구조, 기후, 자재, 시공 상태를 확인해야 합니다.",
+      "source_ids": [
+        "SRC-01",
+        "SRC-03"
+      ]
+    }
+  ],
+  "related_articles": [
+    "why-can-an-upstairs-bedroom-be-hotter-at-night",
+    "why-can-a-house-with-good-insulation-still-feel-cold",
+    "how-does-a-ceiling-fan-change-perceived-temperature"
+  ],
+  "related_topic_ids": [
+    "heat-airflow"
+  ],
+  "content_id": "whb-how-does-solar-gain-through-windows-affect-room-temperature",
+  "locale": "ko",
+  "slug": "how-does-solar-gain-through-windows-affect-room-temperature",
+  "translation_of": "whb-how-does-solar-gain-through-windows-affect-room-temperature",
+  "topic_id": "heat-airflow",
+  "risk_level": "GREEN"
+}
