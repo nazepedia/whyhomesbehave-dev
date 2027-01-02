@@ -17,33 +17,33 @@
   "claims": [
     {
       "claim_id": "MSGP-01",
-      "text": "2006 年能源部手冊指出，若將家中細小縫隙集中在一處，可能相當於一扇敞開的窗。",
+      "text": "2006년 미국 에너지부 안내서는 집 안의 작은 틈을 모두 한곳에 모으면 열린 창문 하나에 맞먹을 수도 있다고 비유합니다.",
       "risk_level": "YELLOW",
       "source_ids": [
         "DOE-HOUSE-SYSTEM-2006"
       ],
-      "supports": "手冊原文為「could be equal to an open window」，並以冬天是否會敞開窗戶作對照。",
-      "limitations": "這是比喻，不是鼓風門測試；沒有提供面積或換氣次數，不能用於個別住宅能源計算。"
+      "supports": "안내서 원문은 ‘could be equal to an open window’라고 표현하며, 겨울에 창문을 열어 둘 것인지 묻는 비교를 사용합니다.",
+      "limitations": "이는 비유이지 블로어도어 시험 결과가 아닙니다. 개구부 면적이나 시간당 환기 횟수를 제시하지 않으므로 특정 주택의 에너지 사용량을 계산하는 데 사용할 수 없습니다."
     },
     {
       "claim_id": "MSGP-02",
-      "text": "漏氣會造成穿堂風，並增加供暖與供冷費用。",
+      "text": "공기 누설은 외풍을 일으키고 난방 및 냉방 비용을 증가시킬 수 있습니다.",
       "risk_level": "YELLOW",
       "source_ids": [
         "DOE-HOUSE-SYSTEM-2006"
       ],
-      "supports": "同一節對漏氣後果的說明。",
-      "limitations": "未提供金額；費用影響取決於氣候與設備。"
+      "supports": "같은 절에서 공기 누설의 결과를 설명합니다.",
+      "limitations": "비용 수치는 제시하지 않으며 실제 영향은 기후와 설비에 따라 달라집니다."
     },
     {
       "claim_id": "MSGP-03",
-      "text": "自然滲入由風與溫差驅動，因此細縫不會持續以固定流量漏風。",
+      "text": "자연 침기는 바람과 온도 차에 의해 발생하므로 작은 틈에서 나오는 공기 흐름이 항상 일정한 것은 아닙니다.",
       "risk_level": "YELLOW",
       "source_ids": [
         "DOE-BSESC-WIND-WASH"
       ],
-      "supports": "DOE 建築科學教育頁面說明自然滲入的驅動因素。",
-      "limitations": "這項說明只指出流量會變化，不計算變化幅度。"
+      "supports": "DOE 건축 과학 교육 자료는 자연 침기를 유발하는 요인으로 바람과 온도 차를 설명합니다.",
+      "limitations": "이 설명은 유량이 달라진다는 점만 다루며 변화의 크기를 계산하지 않습니다."
     }
   ],
   "sources": [
@@ -55,8 +55,8 @@
       "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/yourhouseisasystem.pdf",
       "published_at": "",
       "accessed_at": "2026-12-31",
-      "supports": "細縫合計可能相當於一扇窗的比喻，以及漏氣造成穿堂風與冷暖費用增加。",
-      "limitations": "2006 年消費者手冊中的比喻，明確不是實測值。"
+      "supports": "작은 틈을 모두 합치면 창문 하나와 맞먹을 수 있다는 비유, 그리고 공기 누설이 외풍과 냉난방 비용 증가를 일으킬 수 있다는 설명을 제공합니다.",
+      "limitations": "2006년 소비자 안내서의 비유이며 측정값은 아닙니다."
     },
     {
       "source_id": "DOE-BSESC-WIND-WASH",
@@ -66,8 +66,8 @@
       "url": "https://bsesc.energy.gov/energy-basics/soffit-and-fascia-are-installed-reducing-wind-washing",
       "published_at": "",
       "accessed_at": "2026-12-31",
-      "supports": "風與溫差會驅動自然滲入，用來避免誤解為縫隙永遠等量漏風。",
-      "limitations": "未提供流量數據。"
+      "supports": "바람과 온도 차가 자연 침기를 일으킨다는 점을 설명하여 틈에서 항상 같은 양의 공기가 샌다고 오해하지 않도록 합니다.",
+      "limitations": "공기 유량 수치는 제공하지 않습니다."
     }
   ],
   "content_blocks": [
